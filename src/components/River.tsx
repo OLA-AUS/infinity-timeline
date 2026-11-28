@@ -33,11 +33,13 @@
 // river instead (TopicRiver.tsx), with only the events related to the map's subject.
 import { Html, Line, Stars } from '@react-three/drei';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
-import { type MutableRefObject, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { createContext, type MutableRefObject, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import type { Dataset, SpaceTag, TimelineEvent } from '../types';
 import { FIELDS } from '../types';
-import { colorOf, FIELD_COLOR, laneOffset, laneX, PERSONAL_LANE_GAP, personalLaneOffset, riverX } from '../lib/time';
+import { colorOf, laneX, riverX } from '../lib/time';
+import { type LaneLayout, type LaneLine, THREAD_SPACING } from '../lib/laneLayout';
+import type { Lifeline } from '../lib/lifelines';
 import { formatShort, formatYear } from '../lib/dates';
 import { resolveEventDate, type ResolvedDate } from '../lib/dateDispute';
 import { importanceMap, LOD_THRESHOLD } from '../lib/importance';
@@ -84,8 +86,14 @@ interface Props {
   topic?: TopicProps;
   /** Visible personal spaces, in lane order — each is drawn as its own lane. */
   spaces: SpaceTag[];
+  /** Where every lane sits sideways (normal, or focused on one space). See src/lib/laneLayout.ts. */
+  lanes: LaneLayout;
+  /** In a focused space: each person's lifeline (src/lib/lifelines.ts). */
+  lifelines?: Lifeline[];
   /** Slide the camera sideways to this offset (e.g. a personal lane on a phone); null = automatic. */
   sideFocus: number | null;
+  /** Tap a lane's floating name: a space id to focus it, or 'world' to go back to the main river. */
+  onPickLane?: (key: string) => void;
 }
 
 /** Years that get a big faint label beside the full river. */
@@ -101,6 +109,13 @@ type Cursor = MutableRefObject<{ x: number; y: number } | null>;
 /** A fanned-out cluster: its events (sorted by date) and where in 3D the ring is centred. */
 type FanState = { ids: string[]; at: [number, number, number] } | null;
 
+/**
+ * Where an item sits sideways. Normally its field or personal lane; when a space is in focus,
+ * its lifeline slot (or a single collapsed line for everything else). Provided by Scene.
+ */
+const LaneCtx = createContext<LaneLayout['xOf']>(laneX);
+const useLaneX = () => useContext(LaneCtx);
+
 /** Is a moment inside the window (or is there no window)? */
 const inside = (w: TimeWindow | null, t: number) => !w || (t >= w.start && t < w.end);
 
@@ -108,7 +123,7 @@ const inside = (w: TimeWindow | null, t: number) => !w || (t >= w.start && t < w
  * The water and one coloured line per field lane. Inside a window: a brighter, wider stretch.
  * Outside it: a dark veil over the water and lanes, so the squeezed rest of history fades back.
  */
-function Lanes({ scale, spaces }: { scale: TimeScale; spaces: SpaceTag[] }) {
+function Lanes({ scale, layout, onPick }: { scale: TimeScale; layout: LaneLayout; onPick?: (key: string) => void }) {
   const from = scale.sMin - 10;
   const to = scale.sMax + 30;
   const { lanes, water, bright, veils, personalWater } = useMemo(() => {
@@ -118,18 +133,15 @@ function Lanes({ scale, spaces }: { scale: TimeScale; spaces: SpaceTag[] }) {
       for (let s = from; s <= to; s += 2) pts.push([xAt(s) + offset, 0, -s]);
       return pts;
     };
-    const lanes = [
-      ...FIELDS.map((f) => ({ key: f, color: FIELD_COLOR[f], pts: line(laneOffset(f)), personal: false })),
-      ...spaces.map((sp) => ({ key: sp.id, color: sp.color, pts: line(personalLaneOffset(sp.lane)), personal: true })),
-    ];
-    // A ribbon of water from `left` to `right` of the river's centre line (half-width if one number).
-    const ribbon = (s0: number, s1: number, half: number, y: number, step: number, right = half) => {
+    const lanes = layout.lines.map((l) => ({ ...l, pts: line(l.offset) }));
+    // A ribbon of water from `left` to `right` of the river's centre line.
+    const ribbon = (s0: number, s1: number, left: number, right: number, y: number, step: number) => {
       const verts: number[] = [];
       const idx: number[] = [];
       let i = 0;
       for (let s = s0; s <= s1 + 1e-6; s += step, i++) {
         const x = xAt(s);
-        verts.push(x - half, y, -s, x + right, y, -s);
+        verts.push(x + left, y, -s, x + right, y, -s);
         if (i > 0) {
           const a = (i - 1) * 2;
           idx.push(a, a + 1, a + 2, a + 1, a + 3, a + 2);
@@ -143,22 +155,21 @@ function Lanes({ scale, spaces }: { scale: TimeScale; spaces: SpaceTag[] }) {
     const w = scale.window;
     const a = w ? scale.toS(w.start) : 0;
     const b = w ? scale.toS(w.end) : 0;
-    // Personal lanes sit on their own strip of water beside the main river, with a gap.
-    const edge = spaces.length ? personalLaneOffset(spaces.length - 1) + PERSONAL_LANE_GAP / 2 : 0;
-    const far = Math.max(9, edge + 0.5);
+    const far = layout.extent;
     return {
       lanes,
-      water: ribbon(from, to, 8, -0.4, 1),
-      personalWater: spaces.length ? ribbon(from, to, -(personalLaneOffset(0) - PERSONAL_LANE_GAP / 2), -0.4, 1, edge) : null,
-      bright: w ? ribbon(a, b, 10.5, -0.38, 0.5, Math.max(10.5, edge + 0.5)) : null,
-      veils: w ? [ribbon(from, a, 9, 0.05, 1, far), ribbon(b, to, 9, 0.05, 1, far)] : [],
+      water: ribbon(from, to, layout.water.left, layout.water.right, -0.4, 1),
+      // Personal lanes sit on their own strip of water beside the main river, with a gap.
+      personalWater: layout.sideWater ? ribbon(from, to, layout.sideWater.left, layout.sideWater.right, -0.4, 1) : null,
+      bright: w ? ribbon(a, b, -far, far, -0.38, 0.5) : null,
+      veils: w ? [ribbon(from, a, -far, far, 0.05, 1), ribbon(b, to, -far, far, 0.05, 1)] : [],
     };
-  }, [scale, from, to, spaces]);
+  }, [scale, from, to, layout]);
   useEffect(() => () => { water.dispose(); personalWater?.dispose(); bright?.dispose(); veils.forEach((v) => v.dispose()); }, [water, personalWater, bright, veils]);
   return (
     <group>
       <mesh geometry={water}>
-        <meshBasicMaterial color="#123063" transparent opacity={0.35} side={THREE.DoubleSide} />
+        <meshBasicMaterial color={layout.focus ? '#2a2448' : '#123063'} transparent opacity={0.35} side={THREE.DoubleSide} />
       </mesh>
       {personalWater && (
         <mesh geometry={personalWater}>
@@ -170,10 +181,10 @@ function Lanes({ scale, spaces }: { scale: TimeScale; spaces: SpaceTag[] }) {
           <meshBasicMaterial color="#2f6bff" transparent opacity={0.32} side={THREE.DoubleSide} depthWrite={false} />
         </mesh>
       )}
-      {lanes.map(({ key, color, pts, personal }) => (
-        <Line key={key} points={pts} color={color} lineWidth={personal ? 2.2 : 1.5} transparent opacity={personal ? 0.75 : 0.55} />
+      {lanes.map(({ key, color, pts, width, opacity }) => (
+        <Line key={key} points={pts} color={color} lineWidth={width} transparent opacity={opacity} />
       ))}
-      <LaneNames scale={scale} spaces={spaces} />
+      <LaneNames scale={scale} lines={layout.lines.filter((l) => l.name)} onPick={onPick} />
       {veils.map((v, i) => (
         <mesh key={i} geometry={v} renderOrder={2}>
           <meshBasicMaterial color="#05070f" transparent opacity={0.6} side={THREE.DoubleSide} depthWrite={false} />
@@ -184,22 +195,57 @@ function Lanes({ scale, spaces }: { scale: TimeScale; spaces: SpaceTag[] }) {
 }
 
 /**
+ * A focused space's people, each a thread from birth to death: partners' threads come together
+ * at marriage and part at divorce, children branch off their parents at birth, coloured by family
+ * name. Lives with no death date fade out. Points are sampled along the river so the threads
+ * follow its bends.
+ */
+function Lifelines({ scale, lines }: { scale: TimeScale; lines: Lifeline[] }) {
+  const drawn = useMemo(
+    () =>
+      lines.map((l) => {
+        const pts: [number, number, number][] = [];
+        for (let i = 1; i < l.points.length; i++) {
+          const p = l.points[i - 1];
+          const q = l.points[i];
+          const s0 = scale.toS(p.year);
+          const s1 = scale.toS(q.year);
+          const n = Math.max(1, Math.ceil(Math.abs(s1 - s0) / 1.5));
+          for (let k = i === 1 ? 0 : 1; k <= n; k++) {
+            const year = scale.toYear(s0 + ((s1 - s0) * k) / n);
+            const f = q.year === p.year ? 1 : (year - p.year) / (q.year - p.year);
+            const slot = p.slot + (q.slot - p.slot) * f;
+            pts.push([meander(year) + slot * THREAD_SPACING, 0.05, -scale.toS(year)]);
+          }
+        }
+        return { key: l.personId, color: l.color, pts, faded: l.openEnded };
+      }),
+    [lines, scale],
+  );
+  return (
+    <group>
+      {drawn.map((d) => d.pts.length > 1 && <Line key={d.key} points={d.pts} color={d.color} lineWidth={2.4} transparent opacity={d.faded ? 0.45 : 0.9} />)}
+    </group>
+  );
+}
+
+/**
  * Each personal lane's name ("Family"), floating on the lane a little ahead of the camera so
  * it's always in view as you travel. Moved every frame, not re-rendered.
  */
-function LaneNames({ scale, spaces }: { scale: TimeScale; spaces: SpaceTag[] }) {
+function LaneNames({ scale, lines, onPick }: { scale: TimeScale; lines: LaneLine[]; onPick?: (key: string) => void }) {
   const { camera } = useThree();
   const groups = useRef<(THREE.Group | null)[]>([]);
   const v = useMemo(() => new THREE.Vector3(), []);
   useFrame(() => {
-    spaces.forEach((sp, i) => {
+    lines.forEach((ln, i) => {
       // The nearest point ahead on the lane that's on screen (where the river bends, the
       // stretch just ahead of the camera can be off to the side).
       let at: [number, number, number] | null = null;
       for (const ahead of [9, 14, 20, 28, 38, 50]) {
         const s = Math.min(scale.sMax + 20, -camera.position.z + ahead);
         const year = scale.toYear(s);
-        at = [meander(year) + personalLaneOffset(sp.lane), 0.15, -s];
+        at = [meander(year) + ln.offset, 0.15, -s];
         v.set(...at).project(camera);
         if (v.z < 1 && Math.abs(v.x) < 0.8 && Math.abs(v.y) < 0.8) break;
       }
@@ -208,10 +254,14 @@ function LaneNames({ scale, spaces }: { scale: TimeScale; spaces: SpaceTag[] }) 
   });
   return (
     <>
-      {spaces.map((sp, i) => (
-        <group key={sp.id} ref={(g) => { groups.current[i] = g; }}>
-          <Html center distanceFactor={16} zIndexRange={[4, 0]} style={{ pointerEvents: 'none' }}>
-            <div className="lane-name" style={{ borderColor: sp.color, color: sp.color }}>{sp.name}</div>
+      {lines.map((ln, i) => (
+        <group key={ln.key} ref={(g) => { groups.current[i] = g; }}>
+          <Html center distanceFactor={16} zIndexRange={[4, 0]} style={{ pointerEvents: onPick ? 'auto' : 'none' }}>
+            {onPick ? (
+              <button className="lane-name" style={{ borderColor: ln.color, color: ln.color }} onClick={() => onPick(ln.key)} title={ln.key === 'world' ? 'Back to the main river' : `Open ${ln.name}`}>{ln.key === 'world' ? '↩ ' : ''}{ln.name}</button>
+            ) : (
+              <div className="lane-name" style={{ borderColor: ln.color, color: ln.color }}>{ln.name}</div>
+            )}
           </Html>
         </group>
       ))}
@@ -349,7 +399,8 @@ function EventNode({ ev, resolved, scale, onClick, highlighted, selected, showLa
   const hasMap = debates > 0;
   const imported = ev.provenance?.importedFrom === 'wikidata';
   const radius = hasMap ? 0.5 : imported ? 0.26 : 0.32;
-  const pos = place(scale, resolved.date.best, laneX(ev), 0.6);
+  const xOf = useLaneX();
+  const pos = place(scale, resolved.date.best, xOf(ev), 0.6);
 
   useFrame(({ camera, size, clock }, dt) => {
     // Magnifier: bigger the closer the cursor is (screen distance), eased so it feels smooth.
@@ -420,15 +471,16 @@ function FaintDots({ events, faint, outside, resolved, scale, mobile, onSelect }
   mobile: boolean;
   onSelect: (id: string) => void;
 }) {
+  const xOf = useLaneX();
   const ref = useRef<THREE.InstancedMesh>(null);
   const [hover, setHover] = useState<number | null>(null);
   const points = useMemo(
     () =>
       events.map((ev) => {
-        const [x, , z] = place(scale, resolved.get(ev.id)!.date.best, laneX(ev), 0);
+        const [x, , z] = place(scale, resolved.get(ev.id)!.date.best, xOf(ev), 0);
         return new THREE.Vector3(x + (hash01(ev.id) - 0.5) * 1.2, 0.15 + hash01(ev.id, 7) * 1.1, z);
       }),
-    [events, resolved, scale],
+    [events, resolved, scale, xOf],
   );
 
   useLayoutEffect(() => {
@@ -485,9 +537,10 @@ function EntityNode({ en, scale, onOpen, highlighted, mobile, outside: out }: {
   mobile: boolean;
   outside: boolean;
 }) {
+  const xOf = useLaneX();
   const [hover, setHover] = useState(false);
   return (
-    <group position={place(scale, en.founded.best, laneX(en), -0.1)}>
+    <group position={place(scale, en.founded.best, xOf(en), -0.1)}>
       <mesh scale={highlighted ? 2.2 : hover ? 1.5 : 1}>
         <octahedronGeometry args={[0.22]} />
         <meshStandardMaterial color={en.space?.color ?? '#ffffff'} emissive={highlighted ? '#ffe066' : en.space?.color ?? '#8899aa'} emissiveIntensity={highlighted ? 2 : 0.6} transparent opacity={out ? 0.2 : 1} />
@@ -521,15 +574,16 @@ function EntityDots({ entities, scale, win, mobile, onOpen }: {
   mobile: boolean;
   onOpen: (id: string) => void;
 }) {
+  const xOf = useLaneX();
   const ref = useRef<THREE.InstancedMesh>(null);
   const [hover, setHover] = useState<number | null>(null);
   const points = useMemo(
     () =>
       entities.map((en) => {
-        const [x, , z] = place(scale, en.founded.best, laneX(en), 0);
+        const [x, , z] = place(scale, en.founded.best, xOf(en), 0);
         return new THREE.Vector3(x + (hash01(en.id, 3) - 0.5) * 1.2, -0.1 - hash01(en.id, 11) * 0.3, z);
       }),
-    [entities, scale],
+    [entities, scale, xOf],
   );
   useLayoutEffect(() => {
     const mesh = ref.current;
@@ -832,7 +886,7 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void }) 
   // A personal lane is beyond a phone's screen, so on phones the camera goes all the way to it.
   // `sideFocus` (a lane chosen in the legend) wins over the highlighted item.
   const focusItem = highlightId ? (byId.get(highlightId) ?? data.entities.find((e) => e.id === highlightId)) : undefined;
-  const autoSide = focusItem ? laneX(focusItem) * (mobile ? (focusItem.space ? 1 : 0.8) : 0.3) : 0;
+  const autoSide = focusItem ? props.lanes.xOf(focusItem) * (mobile ? (focusItem.space ? 1 : 0.8) : 0.3) : 0;
   const sidewaysTarget = props.sideFocus ?? autoSide;
 
   /** Put the camera where `pose` says, for the scale currently drawn, and report the time there. */
@@ -886,7 +940,12 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void }) 
   // ---- Dates, importance and which events are drawn ----
   const resolved = useMemo(() => new Map(data.events.map((e) => [e.id, resolveEventDate(e, data)])), [data]);
   const importance = useMemo(() => importanceMap(data), [data]);
-  const events = useMemo(() => (showImported ? data.events : data.events.filter((e) => e.provenance?.importedFrom !== 'wikidata')), [data.events, showImported]);
+  // Focused on a space: only its items are drawn; the world and other spaces are single lines.
+  const focus = props.lanes.focus;
+  const events = useMemo(
+    () => data.events.filter((e) => (focus ? e.space?.id === focus : showImported || e.provenance?.importedFrom !== 'wikidata')),
+    [data.events, showImported, focus],
+  );
   const win = display.window;
   const outside = useMemo(() => new Set(events.filter((e) => !inside(win, resolved.get(e.id)!.date.best)).map((e) => e.id)), [events, resolved, win]);
 
@@ -910,7 +969,7 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void }) 
     const offscreen: string[] = [];
     for (const ev of events) {
       if (outside.has(ev.id)) continue; // drawn as dim dots, never bubbles
-      tmp.set(...place(scale, resolved.get(ev.id)!.date.best, laneX(ev), 0.6));
+      tmp.set(...place(scale, resolved.get(ev.id)!.date.best, props.lanes.xOf(ev), 0.6));
       up.copy(tmp).setY(tmp.y + 1);
       const dist = camera.position.distanceTo(tmp);
       tmp.project(camera);
@@ -949,7 +1008,7 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void }) 
 
   // ---- Fan-out rings and the bubble menu ----
   const cursor = useRef<{ x: number; y: number } | null>(null);
-  const posOf = (id: string) => place(display, resolved.get(id)!.date.best, laneX(byId.get(id)!), 0.6);
+  const posOf = (id: string) => place(display, resolved.get(id)!.date.best, props.lanes.xOf(byId.get(id)!), 0.6);
 
   const bubbleClick = (id: string) => {
     const stack = overlapping(planRef.current, id);
@@ -1005,7 +1064,7 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void }) 
   // thousands from the Wikidata import, only the most-covered few in view do (plus a highlighted
   // one) and the rest are faint markers, so the river stays fast on a phone.
   const { entityNodes, entityDots } = useMemo(() => {
-    const dated = data.entities.filter((en) => !en.space?.undated /* no birth date: nowhere to draw them */);
+    const dated = data.entities.filter((en) => !en.space?.undated /* no birth date: nowhere to draw them */ && (!focus || en.space?.id === focus));
     const imported = (en: Dataset['entities'][number]) => en.provenance?.importedFrom === 'wikidata';
     const bulk = showImported ? dated.filter(imported) : [];
     const budget = level === 'full' ? ENTITY_BUDGET.full : ENTITY_BUDGET.expanded;
@@ -1021,20 +1080,21 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void }) 
       entityNodes: [...dated.filter((en) => !imported(en)), ...bulk.filter((en) => major.has(en.id))],
       entityDots: bulk.filter((en) => !major.has(en.id)),
     };
-  }, [data.entities, showImported, level, win, highlightId]);
+  }, [data.entities, showImported, level, win, highlightId, focus]);
 
   const faint = useMemo(() => new Set(plan.faint), [plan]);
   const selectedEv = selectedId ? byId.get(selectedId) : undefined;
   const fanEvents = fan ? fan.ids.map((id) => byId.get(id)!).filter(Boolean) : [];
 
   return (
-    <>
+    <LaneCtx.Provider value={props.lanes.xOf}>
       <color attach="background" args={['#05070f']} />
       <fog attach="fog" args={['#05070f', 20, 90]} />
       <ambientLight intensity={0.4} />
       <pointLight position={[0, 10, 0]} intensity={1} />
       <Stars radius={150} depth={60} count={3000} factor={4} fade speed={0.5} />
-      <Lanes scale={display} spaces={props.spaces} />
+      <Lanes scale={display} layout={props.lanes} onPick={props.onPickLane} />
+      {props.lifelines && <Lifelines scale={display} lines={props.lifelines} />}
       <Particles />
       <Ticks scale={display} />
       <EndCaps scale={display} mobile={mobile} onContinue={props.onContinue} onCollapse={props.onCollapse} />
@@ -1046,7 +1106,7 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void }) 
         return (
           <group key={id}>
             <EventNode ev={ev} resolved={r} scale={display} onClick={() => bubbleClick(id)} highlighted={highlightId === id} selected={selectedId === id} showLabel={showLabel} mobile={mobile} cursor={cursor} />
-            {spanVisible(r.date, display) && <UncertaintySpan resolved={r} lane={laneX(ev)} color={colorOf(ev)} y={0.6} scale={display} dim={!!ev.provenance} />}
+            {spanVisible(r.date, display) && <UncertaintySpan resolved={r} lane={props.lanes.xOf(ev)} color={colorOf(ev)} y={0.6} scale={display} dim={!!ev.provenance} />}
           </group>
         );
       })}
@@ -1076,7 +1136,7 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void }) 
           onClose={() => onSelect(null)}
         />
       )}
-    </>
+    </LaneCtx.Provider>
   );
 }
 

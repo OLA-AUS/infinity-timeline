@@ -67,6 +67,26 @@ All of these are defined in `src/lib/personal.ts`:
 - **Dates:** GEDCOM's date words (`ABT`, `BEF`, `AFT`, `BET … AND`, `EST`, `CAL`, `FROM … TO`) keep their fuzziness.
 - **Skipped items:** anything unreadable is listed for the user, never guessed. Media files are not imported.
 - **Living people:** anyone with no death record, born within the last 100 years (or with no birth date), is marked `living`.
+- **Family links:** `CHIL` gives each child their parents (`parentIds`), `DIV` becomes a `divorce` event, `IMMI` an `arrival` and `EMIG` an emigration.
+
+### Family lifelines and the focus view
+
+**Event kinds:** a personal event can be a `birth`, `marriage`, `divorce`, `death`, `arrival` or `other` (`PersonalEvent.kind`). Each kind has its own marker colour (`FAMILY_KIND_COLOR` in `src/lib/time.ts`). A divorce or separation is its own kind, so a partner leaving is never shown as a death.
+
+**Lifelines** (`src/lib/lifelines.ts`, pure and tested): each person is a thread from birth to death.
+
+- **Partners:** threads come together at marriage and run side by side. A divorce parts them again, and both threads carry on.
+- **Children:** a child's thread branches off between its parents' threads at birth, then settles into its own column.
+- **Order:** a couple sits together, with their older children on the left and younger on the right, each child's family nested the same way. Siblings stay next to where they branch off.
+- **Colour:** threads are coloured by family name, oldest family first ("née" names count). A family that marries in arrives in its own colour.
+- **Open ends:** with no death date and not marked living, a life is drawn for 75 years and fades out.
+
+**Focus view** (`src/lib/laneLayout.ts`, pure and tested): tap a space's chip, or its floating name on the river, and that space becomes the whole river, drawn as lifelines.
+
+- The world river shrinks to a single line on the far left.
+- Other spaces shrink to single lines on whichever side they were on. For example, focusing Friends in [World] [Family] [Friends] [Work] gives World · Family | Friends | Work.
+- Tap a single line's name to switch to it. "↩ World" (in the legend, or on the world line) goes back to the main river.
+- While a space is focused, the legend shows the marker colours, and search picks inside that space keep the focus.
 
 ## The next phase
 

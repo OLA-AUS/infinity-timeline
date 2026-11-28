@@ -37,7 +37,16 @@ export const personalLaneOffset = (lane: number) => PERSONAL_LANE_START + lane *
 export const laneX = (item: { field: Field; space?: SpaceTag }) => (item.space ? personalLaneOffset(item.space.lane) : laneOffset(item.field));
 
 /** An event's or person's colour: its field's colour, or its personal space's. */
-export const colorOf = (item: { field: Field; space?: SpaceTag }) => item.space?.color ?? FIELD_COLOR[item.field];
+/** Family moments get their own colours, the same in every space, so they read at a glance. */
+export const FAMILY_KIND_COLOR: Record<string, string> = {
+  birth: '#3ddc97', // green
+  marriage: '#ffd166', // gold
+  divorce: '#ff8a5b', // orange: a parting, not an ending
+  death: '#9aa3b5', // grey
+  arrival: '#5cc8ff', // blue: arriving somewhere new
+};
+export const colorOf = (item: { field: Field; space?: SpaceTag }) =>
+  (item.space?.familyKind && FAMILY_KIND_COLOR[item.space.familyKind]) || (item.space?.color ?? FIELD_COLOR[item.field]);
 
 /** 3D point for a year in a lane. The river runs away from the camera along −z. */
 export const position = (year: Year, field: Field, y = 0): [number, number, number] => {

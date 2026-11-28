@@ -69,10 +69,12 @@ const INDI_EVENTS: Record<string, { kind: PersonalEvent['kind']; verb: string }>
   BAPM: { kind: 'other', verb: 'Baptism of' },
   DEAT: { kind: 'death', verb: 'Death of' },
   BURI: { kind: 'other', verb: 'Burial of' },
+  IMMI: { kind: 'arrival', verb: 'Arrival of' },
+  EMIG: { kind: 'other', verb: 'Emigration of' },
 };
 const FAM_EVENTS: Record<string, { kind: PersonalEvent['kind']; verb: string }> = {
   MARR: { kind: 'marriage', verb: 'Marriage of' },
-  DIV: { kind: 'other', verb: 'Divorce of' },
+  DIV: { kind: 'divorce', verb: 'Divorce of' },
 };
 
 /**
@@ -150,6 +152,11 @@ export function importGedcom(text: string, thisYear: number): GedcomResult {
 
   for (const r of roots.filter((x) => x.tag === 'FAM')) {
     const partners = ['HUSB', 'WIFE'].map((t) => personByXref.get(child(r, t)?.value ?? '')).filter((p): p is PersonalPerson => !!p);
+    // Children of this family get its partners as their parents, so their lifelines branch off.
+    for (const c of children(r, 'CHIL')) {
+      const kid = personByXref.get(c.value ?? '');
+      if (kid && partners.length) kid.parentIds = [...new Set([...(kid.parentIds ?? []), ...partners.map((p) => p.id)])];
+    }
     if (!partners.length) continue;
     const names = partners.map((p) => p.name).join(' and ');
     for (const [tag, info] of Object.entries(FAM_EVENTS)) {

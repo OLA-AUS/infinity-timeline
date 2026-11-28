@@ -547,3 +547,5 @@ button.danger { margin-top: 12px; background: #2a1016; border-color: #ff5c6c88; 
 @media (max-width: 760px) {
   .map-side.sheet { background: #080c18; } /* solid, so the strip and map don't show through the text */
 }
+button.lane-name { cursor: pointer; font-family: inherit; min-height: 34px; padding: 4px 14px; }
+button.lane-name:hover { background: #18203acc; }

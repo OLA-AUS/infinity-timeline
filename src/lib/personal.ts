@@ -28,6 +28,9 @@ const EXTRA_COLORS = ['#ffb3c7', '#b8e1ff', '#d4f7b0', '#ffe3a3'];
 /** Votes, as on public claims: "well sourced" moves strength/status, "agree" is opinion only. */
 export interface Votes { up: number; down: number }
 
+export type FamilyEventKind = 'birth' | 'marriage' | 'divorce' | 'death' | 'arrival' | 'other';
+export const FAMILY_EVENT_KINDS: FamilyEventKind[] = ['birth', 'marriage', 'divorce', 'death', 'arrival', 'other'];
+
 export interface PersonalPerson {
   id: string;
   name: string;
@@ -37,6 +40,8 @@ export interface PersonalPerson {
   living?: boolean;
   note?: string;
   gedcomId?: string; // the @I12@ it came from, so a re-import can find it
+  /** Their mother and/or father in this space, so their lifeline branches off their parents' at birth. */
+  parentIds?: string[];
   archived?: boolean;
 }
 
@@ -48,7 +53,12 @@ export interface PersonalEvent {
   summary: string;
   peopleIds: string[]; // people in this space
   sourceIds: string[]; // sources in this space that back it up
-  kind?: 'birth' | 'marriage' | 'death' | 'other';
+  /**
+   * What kind of moment it is, which sets its colour on the river and how lifelines behave:
+   * marriage brings two lifelines together, divorce parts them (without either ending), death
+   * ends one, arrival marks someone coming to a new place (e.g. a convict ship landing).
+   */
+  kind?: FamilyEventKind;
   gedcomId?: string;
   archived?: boolean;
 }
@@ -316,7 +326,7 @@ export function spaceToDataset(space: PersonalSpace, lane: number): Pick<Dataset
     summary: e.summary,
     topicIds: disputed.has(e.id) ? [topicId(e.id)] : [],
     peopleIds: e.peopleIds.filter((p) => personIds.has(p)).map(P),
-    space: tag,
+    space: e.kind && e.kind !== 'other' ? { ...tag, familyKind: e.kind } : tag,
   }));
 
   const links: EventLink[] = live(space.links)
@@ -454,12 +464,14 @@ export function spaceErrors(s: unknown): string[] {
     checkId(p, 'person');
     if (p.born !== undefined) errs.push(...dateErrors(p.born, `${p.name} (born)`));
     if (p.died !== undefined) errs.push(...dateErrors(p.died, `${p.name} (died)`));
+    if (p.parentIds !== undefined && (!Array.isArray(p.parentIds) || !p.parentIds.every(isStr) || p.parentIds.length > 2)) errs.push(`${p.name}: parents must be a list of up to two people.`);
   }
   for (const e of s.events as unknown[]) {
     if (!isObj(e) || !isStr(e.title)) { errs.push('An event has no title.'); continue; }
     checkId(e, 'event');
     errs.push(...dateErrors(e.date, e.title));
     if (!Array.isArray(e.peopleIds) || !Array.isArray(e.sourceIds)) errs.push(`${e.title}: peopleIds and sourceIds must be lists.`);
+    if (e.kind !== undefined && !FAMILY_EVENT_KINDS.includes(e.kind as FamilyEventKind)) errs.push(`${e.title}: unknown kind “${String(e.kind)}”.`);
   }
   for (const x of s.sources as unknown[]) {
     if (!isObj(x) || !isStr(x.title)) { errs.push('A source has no title.'); continue; }

@@ -81,6 +81,8 @@ export interface SpaceTag {
   lane: number; // 0 = the first personal lane beside the main river
   /** A person with no known birth date: listed in the space, but not drawn on the river. */
   undated?: boolean;
+  /** For family moments: birth, marriage, divorce, death, arrival… (sets the marker's colour). */
+  familyKind?: 'birth' | 'marriage' | 'divorce' | 'death' | 'arrival' | 'other';
 }
 
 export type PenaltyType = 'criminal_fraud' | 'civil_settlement' | 'regulatory_fine' | 'warning' | 'retraction';
