@@ -76,15 +76,15 @@ const BULK = path.join(ROOT, 'data/bulk');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /** GET with retries: waits longer after each failure and respects "Retry-After" / maxlag. */
-async function getJSON(url, { tries = 6 } = {}) {
+async function getJSON(url, { tries = 8 } = {}) {
   for (let attempt = 1; ; attempt++) {
-    let wait = 2000 * 2 ** (attempt - 1);
+    let wait = Math.min(60_000, 2000 * 2 ** (attempt - 1)); // 2s, 4s, 8s … up to a minute
     try {
       const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT, Accept: 'application/json' } });
       if (res.ok) {
         const body = await res.json();
         // The item API reports "servers are busy" (maxlag) as an error inside a 200 response.
-        if (body?.error?.code === 'maxlag') throw Object.assign(new Error('Wikidata is busy (maxlag)'), { wait: 5000 });
+        if (body?.error?.code === 'maxlag') throw Object.assign(new Error('Wikidata is busy (maxlag)'), { wait: 30_000 });
         if (body?.error) throw new Error(`${body.error.code}: ${body.error.info}`);
         return body;
       }
@@ -107,7 +107,9 @@ async function fetchItems(qids, { props = 'labels|descriptions|claims|sitelinks/
   const out = new Map();
   const batches = chunks(qids, 50);
   for (const [i, batch] of batches.entries()) {
-    const url = `${API}?action=wbgetentities&format=json&maxlag=5&languages=en|mul&sitefilter=enwiki&props=${encodeURIComponent(props)}&ids=${batch.join('|')}`;
+    // No maxlag: that's for bots that *edit* Wikidata. We only read, at a gentle pace, and it
+    // turned every request away while Wikidata's servers were running behind.
+    const url = `${API}?action=wbgetentities&format=json&languages=en|mul&sitefilter=enwiki&props=${encodeURIComponent(props)}&ids=${batch.join('|')}`;
     const body = await getJSON(url);
     for (const [id, e] of Object.entries(body.entities ?? {})) if (!e.missing) out.set(id, e);
     if ((i + 1) % 20 === 0 || i === batches.length - 1) console.log(`  fetched ${Math.min((i + 1) * 50, qids.length)} / ${qids.length}`);
