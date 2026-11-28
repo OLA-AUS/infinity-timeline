@@ -59,14 +59,67 @@ export function statements(entity, prop) {
   return preferred.length ? preferred : all;
 }
 
+// ---- Calendars -------------------------------------------------------------------------
+// Wikidata stores many older dates in the Julian calendar (calendar model Q1985786). The query
+// service converts them to the modern (Gregorian) calendar for the WW2 importer; the item API
+// doesn't, so we do it here.
+//
+// Convention, as on Wikipedia: dates *before* the Gregorian reform (15 October 1582) stay as
+// written in the Julian calendar, because that's the date every history book gives (the Battle
+// of Hastings is 14 October 1066, not "20 October"). Julian dates after the reform, from places
+// that hadn't switched yet, are converted so everything later lines up on one calendar
+// (Jacob Bernoulli, born 27 December 1654 Julian = 6 January 1655).
+export const JULIAN = 'http://www.wikidata.org/entity/Q1985786';
+const REFORM = { y: 1582, m: 10, d: 15 };
+
+/** A Julian calendar date → its day number (Julian Day Number). Years ≥ 1 only. */
+export function julianToJdn(y, m, d) {
+  const a = Math.floor((14 - m) / 12);
+  const yy = y + 4800 - a;
+  const mm = m + 12 * a - 3;
+  return d + Math.floor((153 * mm + 2) / 5) + 365 * yy + Math.floor(yy / 4) - 32083;
+}
+
+/** A day number → Gregorian calendar date. */
+export function jdnToGregorian(jdn) {
+  const a = jdn + 32044;
+  const b = Math.floor((4 * a + 3) / 146097);
+  const c = a - Math.floor((146097 * b) / 4);
+  const d = Math.floor((4 * c + 3) / 1461);
+  const e = c - Math.floor((1461 * d) / 4);
+  const m = Math.floor((5 * e + 2) / 153);
+  return { y: 100 * b + d - 4800 + Math.floor(m / 10), m: m + 3 - 12 * Math.floor(m / 10), d: e - Math.floor((153 * m + 2) / 5) + 1 };
+}
+
+const pad = (n, w) => String(n).padStart(w, '0');
+
+/**
+ * A Wikidata time string in the Julian calendar → the same moment as a Gregorian time string,
+ * if it's day-precise and after the 1582 reform; otherwise unchanged (see the convention above).
+ */
+export function toGregorianTime(time, precision, calendarmodel) {
+  if (calendarmodel !== JULIAN || precision < 11) return time;
+  const m = /^\+(\d+)-(\d\d)-(\d\d)(T.*)$/.exec(time);
+  if (!m) return time; // BCE or unusual: leave as written
+  const [y, mo, d] = [Number(m[1]), Number(m[2]), Number(m[3])];
+  if (!mo || !d) return time;
+  const g = jdnToGregorian(julianToJdn(y, mo, d));
+  const afterReform = g.y > REFORM.y || (g.y === REFORM.y && (g.m > REFORM.m || (g.m === REFORM.m && g.d >= REFORM.d)));
+  return afterReform ? `+${pad(g.y, 4)}-${pad(g.m, 2)}-${pad(g.d, 2)}${m[4]}` : time;
+}
+
 /** A date property → our ranges (one per statement), using the same maths as the WW2 importer. */
 export function timeRanges(entity, prop) {
   return statements(entity, prop)
     .map((s) => {
       const v = s.mainsnak.datavalue?.value;
       if (!v?.time) return null;
-      const q = (p) => s.qualifiers?.[p]?.find((x) => x.snaktype === 'value')?.datavalue?.value?.time;
-      return valueToRange(v.time, v.precision, q('P1319'), q('P1326'));
+      // Qualifier dates are taken to be in the same calendar as the main value.
+      const q = (p) => {
+        const t = s.qualifiers?.[p]?.find((x) => x.snaktype === 'value')?.datavalue?.value;
+        return t?.time && toGregorianTime(t.time, t.precision ?? 11, t.calendarmodel ?? v.calendarmodel);
+      };
+      return valueToRange(toGregorianTime(v.time, v.precision, v.calendarmodel), v.precision, q('P1319'), q('P1326'));
     })
     .filter(Boolean);
 }
