@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3494883",
+  "title": "Battle of Sarmisegetusa",
+  "summary": "Roman siege of Sarmizegetusa, the capital of Dacia (106)",
+  "field": "politics",
+  "date": {
+    "earliest": 106,
+    "latest": 107,
+    "best": 106.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3494883"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3494883",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Sarmizegetusa",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2078442",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3494883"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1546180",
+  "title": "Battle of Stephaniana",
+  "summary": "1344 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1344.330601,
+    "latest": 1344.415301,
+    "best": 1344.372951,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1546180"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1546180",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Stephaniana",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2658255",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1546180"
+      ]
+    }
+  ]
+}

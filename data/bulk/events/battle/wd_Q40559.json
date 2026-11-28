@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q40559",
+  "title": "Battle of Le Mans",
+  "summary": "1871 Prussian victory during the Franco-Prussian War",
+  "field": "politics",
+  "date": {
+    "earliest": 1871.024658,
+    "latest": 1871.027397,
+    "best": 1871.026027,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q40559"
+    ]
+  },
+  "end": {
+    "earliest": 1871.030137,
+    "latest": 1871.032877,
+    "best": 1871.031507,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q40559"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q40559",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Le_Mans",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q46083",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q40559"
+      ]
+    }
+  ]
+}

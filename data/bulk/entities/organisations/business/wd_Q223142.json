@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q223142",
+  "name": "Box Office Mojo",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1999,
+    "latest": 2000,
+    "best": 1999.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q223142"
+    ]
+  },
+  "description": "website that tracks box office revenue",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q223142",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Box_Office_Mojo",
+    "sitelinks": 60,
+    "manualEdits": false
+  }
+}

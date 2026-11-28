@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1061090",
+  "title": "Battle of Philippi",
+  "summary": "1861 early battle of the American Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": 1861.419178,
+    "latest": 1861.421918,
+    "best": 1861.420548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1061090"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1061090",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Philippi_(1861)",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1061090"
+      ]
+    }
+  ]
+}

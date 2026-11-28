@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q486124",
+  "title": "Battle of Badr",
+  "summary": "624 battle between the Muslims and the Quraysh near Badr (present-day Saudi Arabia)",
+  "field": "politics",
+  "date": {
+    "earliest": 624.193989,
+    "latest": 624.196721,
+    "best": 624.195355,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q486124"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q486124",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Badr",
+    "sitelinks": 81,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q111939431",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q486124"
+      ]
+    },
+    {
+      "to": "wd_Q488278",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q488278"
+      ]
+    }
+  ]
+}

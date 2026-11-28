@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2435881",
+  "title": "Battle of Ravenna",
+  "summary": "432 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 432,
+    "latest": 433,
+    "best": 432.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2435881"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2435881",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Rimini_(432)",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q124154559",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2435881"
+      ]
+    }
+  ]
+}

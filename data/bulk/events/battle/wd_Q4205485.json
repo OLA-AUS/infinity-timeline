@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4205485",
+  "title": "Battle of Ichkeria",
+  "summary": "1842 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1842.408219,
+    "latest": 1842.410959,
+    "best": 1842.409589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4205485"
+    ]
+  },
+  "end": {
+    "earliest": 1842.416438,
+    "latest": 1842.419178,
+    "best": 1842.417808,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4205485"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4205485",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ichkeria",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q382116",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4205485"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q679589",
+  "title": "First War of Kappel",
+  "summary": "1529 armed conflict in Switzerland",
+  "field": "politics",
+  "date": {
+    "earliest": 1529,
+    "latest": 1530,
+    "best": 1529.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q679589"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q679589",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/First_War_of_Kappel",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q240243",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q679589"
+      ]
+    }
+  ]
+}

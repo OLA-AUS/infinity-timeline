@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q49077",
+  "title": "Six-Day War",
+  "summary": "1967 war between Israel and Egypt, Jordan, and Syria",
+  "field": "politics",
+  "date": {
+    "earliest": 1967.424658,
+    "latest": 1967.427397,
+    "best": 1967.426027,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q49077"
+    ]
+  },
+  "end": {
+    "earliest": 1967.438356,
+    "latest": 1967.441096,
+    "best": 1967.439726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q49077"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q49077",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Six-Day_War",
+    "sitelinks": 109,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q322607",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q49077"
+      ]
+    }
+  ]
+}

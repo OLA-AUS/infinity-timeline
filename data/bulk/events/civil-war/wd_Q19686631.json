@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q19686631",
+  "title": "Yemeni Civil War",
+  "summary": "ongoing civil war in the state of Yemen",
+  "field": "politics",
+  "date": {
+    "earliest": 2014.706849,
+    "latest": 2014.709589,
+    "best": 2014.708219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q19686631"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q19686631",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)",
+    "sitelinks": 61,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q19682450",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q19686631"
+      ]
+    }
+  ]
+}

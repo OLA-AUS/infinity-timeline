@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2530225",
+  "title": "Battle of Atoleiros",
+  "summary": "1384 battle in Portugal",
+  "field": "politics",
+  "date": {
+    "earliest": 1384.262295,
+    "latest": 1384.265027,
+    "best": 1384.263661,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2530225"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2530225",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Atoleiros",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2105495",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2530225"
+      ]
+    }
+  ]
+}

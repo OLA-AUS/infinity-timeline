@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4087313",
+  "title": "Battle of Peking",
+  "summary": "1900 battle of the Boxer Rebellion",
+  "field": "politics",
+  "date": {
+    "earliest": 1900.616438,
+    "latest": 1900.619178,
+    "best": 1900.617808,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4087313"
+    ]
+  },
+  "end": {
+    "earliest": 1900.619178,
+    "latest": 1900.621918,
+    "best": 1900.620548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4087313"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4087313",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Peking_(1900)",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150229",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4087313"
+      ]
+    },
+    {
+      "to": "wd_Q4337436",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q4337436"
+      ]
+    }
+  ]
+}

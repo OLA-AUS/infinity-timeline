@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q206752",
+  "title": "Treaty of Campo Formio",
+  "summary": "Closing treaty of the War of the First Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1797.794521,
+    "latest": 1797.79726,
+    "best": 1797.79589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q206752"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q206752",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Treaty_of_Campo_Formio",
+    "sitelinks": 51,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q567459",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q567459"
+      ]
+    },
+    {
+      "to": "wd_Q568387",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q568387"
+      ]
+    }
+  ]
+}

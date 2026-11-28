@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4871707",
+  "title": "Battle of Megara",
+  "summary": "424 BCE battle between Athens and Megara",
+  "field": "politics",
+  "date": {
+    "earliest": -424,
+    "latest": -423,
+    "best": -423.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4871707"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4871707",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Megara",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33745",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4871707"
+      ]
+    }
+  ]
+}

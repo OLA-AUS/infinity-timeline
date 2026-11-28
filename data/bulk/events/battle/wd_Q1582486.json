@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1582486",
+  "title": "Battle of Auberoche",
+  "summary": "1345 Middle Ages battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1345.80274,
+    "latest": 1345.805479,
+    "best": 1345.80411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1582486"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1582486",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Auberoche",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12551",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1582486"
+      ]
+    }
+  ]
+}

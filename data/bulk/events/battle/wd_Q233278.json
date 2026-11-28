@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q233278",
+  "title": "Operation Spark",
+  "summary": "1943 military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 1943.030137,
+    "latest": 1943.032877,
+    "best": 1943.031507,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q233278"
+    ]
+  },
+  "end": {
+    "earliest": 1943.079452,
+    "latest": 1943.082192,
+    "best": 1943.080822,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q233278"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q233278",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Iskra",
+    "sitelinks": 29,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151860",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q233278"
+      ]
+    }
+  ]
+}

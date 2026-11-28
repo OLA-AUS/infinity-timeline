@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q12823517",
+  "title": "Battle of Ican",
+  "summary": "1864 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1864.956284,
+    "latest": 1864.959016,
+    "best": 1864.95765,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q12823517"
+    ]
+  },
+  "end": {
+    "earliest": 1864.961749,
+    "latest": 1864.964481,
+    "best": 1864.963115,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q12823517"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q12823517",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ican",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q25591101",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q12823517"
+      ]
+    }
+  ]
+}

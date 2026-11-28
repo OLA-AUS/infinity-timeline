@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4130572",
+  "title": "Vyoshenskaya Uprising",
+  "summary": "1919 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1919.432877,
+    "latest": 1919.435616,
+    "best": 1919.434247,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4130572"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4130572",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Vyoshenskaya_Uprising",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q79911",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4130572"
+      ]
+    }
+  ]
+}

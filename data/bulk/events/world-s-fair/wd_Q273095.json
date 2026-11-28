@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q273095",
+  "title": "Great Exhibition",
+  "summary": "1st World's Fair in 1851 in London, England",
+  "field": "culture",
+  "date": {
+    "earliest": 1851.328767,
+    "latest": 1851.331507,
+    "best": 1851.330137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q273095"
+    ]
+  },
+  "end": {
+    "earliest": 1851.786301,
+    "latest": 1851.789041,
+    "best": 1851.787671,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q273095"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q273095",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Great_Exhibition",
+    "sitelinks": 50,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1114964",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q273095"
+      ]
+    }
+  ]
+}

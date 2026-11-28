@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4870314",
+  "title": "Battle of Antioch",
+  "summary": "613 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 613,
+    "latest": 614,
+    "best": 613.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4870314"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4870314",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Antioch_(613)",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2326099",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4870314"
+      ]
+    },
+    {
+      "to": "wd_Q2915236",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q4870314"
+      ]
+    }
+  ]
+}

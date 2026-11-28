@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q716922",
+  "title": "Battle of Valenciennes",
+  "summary": "1656 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1656.377049,
+    "latest": 1656.379781,
+    "best": 1656.378415,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q716922"
+    ]
+  },
+  "end": {
+    "earliest": 1656.538251,
+    "latest": 1656.540984,
+    "best": 1656.539617,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q716922"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q716922",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Valenciennes_(1656)",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q617333",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q716922"
+      ]
+    }
+  ]
+}

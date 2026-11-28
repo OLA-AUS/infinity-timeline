@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2889520",
+  "title": "Battle of Nicopolis",
+  "summary": "48 BCE battle",
+  "field": "politics",
+  "date": {
+    "earliest": -48,
+    "latest": -47,
+    "best": -47.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2889520"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2889520",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Nicopolis_(48_BC)",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q18408280",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2889520"
+      ]
+    }
+  ]
+}

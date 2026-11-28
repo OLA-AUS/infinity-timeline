@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q712464",
+  "title": "General Sherman incident",
+  "summary": "battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1866.676712,
+    "latest": 1866.679452,
+    "best": 1866.678082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q712464"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q712464",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/General_Sherman_incident",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q485415",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q712464"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q18821624",
+  "title": "Battle of Amran",
+  "summary": "2014 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 2014.087671,
+    "latest": 2014.090411,
+    "best": 2014.089041,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q18821624"
+    ]
+  },
+  "end": {
+    "earliest": 2014.520548,
+    "latest": 2014.523288,
+    "best": 2014.521918,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q18821624"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q18821624",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Amran",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q19121521",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q19121521"
+      ]
+    },
+    {
+      "to": "wd_Q255997",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q18821624"
+      ]
+    }
+  ]
+}

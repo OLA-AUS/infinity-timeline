@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q547651",
+  "title": "Battle of Bazeilles",
+  "summary": "1870 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1870.663014,
+    "latest": 1870.665753,
+    "best": 1870.664384,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q547651"
+    ]
+  },
+  "end": {
+    "earliest": 1870.665753,
+    "latest": 1870.668493,
+    "best": 1870.667123,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q547651"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q547651",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bazeilles",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q46083",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q547651"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q13557465",
+  "title": "Operation Sarajevo",
+  "summary": "World War II battle fought in March-April 1945 near Sarajevo",
+  "field": "politics",
+  "date": {
+    "earliest": 1945.235616,
+    "latest": 1945.238356,
+    "best": 1945.236986,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q13557465"
+    ]
+  },
+  "end": {
+    "earliest": 1945.271233,
+    "latest": 1945.273973,
+    "best": 1945.272603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q13557465"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q13557465",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sarajevo_Operation",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q626006",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q13557465"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q325712",
+  "name": "Milwaukee Art Museum",
+  "kind": "institution",
+  "field": "culture",
+  "founded": {
+    "earliest": 1882,
+    "latest": 2002,
+    "best": 1882.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q325712"
+    ]
+  },
+  "description": "art museum in Milwaukee, Wisconsin",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q325712",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Milwaukee_Art_Museum",
+    "sitelinks": 22,
+    "conflictingValues": [
+      "+1882-00-0",
+      "+1888-01-0",
+      "+2001-01-0"
+    ],
+    "manualEdits": false
+  }
+}

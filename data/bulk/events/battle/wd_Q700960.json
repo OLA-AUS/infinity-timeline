@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q700960",
+  "title": "Battle of Kiev",
+  "summary": "1943 battle, part of the Eastern Front of World War II",
+  "field": "politics",
+  "date": {
+    "earliest": 1943.838356,
+    "latest": 1943.841096,
+    "best": 1943.839726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q700960"
+    ]
+  },
+  "end": {
+    "earliest": 1943.972603,
+    "latest": 1943.975342,
+    "best": 1943.973973,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q700960"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q700960",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kiev_(1943)",
+    "sitelinks": 29,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q189266",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q700960"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4870260",
+  "title": "Battle of Alfambra",
+  "summary": "1938 part of battle of Teruel",
+  "field": "politics",
+  "date": {
+    "earliest": 1938.09589,
+    "latest": 1938.09863,
+    "best": 1938.09726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4870260"
+    ]
+  },
+  "end": {
+    "earliest": 1938.10137,
+    "latest": 1938.10411,
+    "best": 1938.10274,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4870260"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4870260",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Alfambra",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q10859",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4870260"
+      ]
+    }
+  ]
+}

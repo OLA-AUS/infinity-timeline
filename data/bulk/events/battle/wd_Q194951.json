@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q194951",
+  "title": "Battle of Haram",
+  "summary": "1128 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1125,
+    "latest": 1129,
+    "best": 1125.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q194951"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q194951",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Haram",
+    "sitelinks": 6,
+    "conflictingValues": [
+      "+1125-00-0",
+      "+1128-00-0"
+    ],
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q25894038",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q194951"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q994881",
+  "title": "Battle of Kempen",
+  "summary": "1642 battle of the thirty years' war",
+  "field": "politics",
+  "date": {
+    "earliest": 1642.043836,
+    "latest": 1642.046575,
+    "best": 1642.045205,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q994881"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q994881",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kempen",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1615804",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q994881"
+      ]
+    }
+  ]
+}

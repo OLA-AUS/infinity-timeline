@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q100792185",
+  "title": "Typhoon Molave",
+  "summary": "Pacific typhoon in 2020",
+  "field": "science",
+  "date": {
+    "earliest": 2020.814208,
+    "latest": 2020.81694,
+    "best": 2020.815574,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q100792185"
+    ]
+  },
+  "end": {
+    "earliest": 2020.825137,
+    "latest": 2020.827869,
+    "best": 2020.826503,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q100792185"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q100792185",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Typhoon_Molave",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q100986340",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q100986340"
+      ]
+    }
+  ]
+}

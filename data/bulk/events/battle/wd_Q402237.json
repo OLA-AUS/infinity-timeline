@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q402237",
+  "title": "Battle of Zappolino",
+  "summary": "1325 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1325.871233,
+    "latest": 1325.873973,
+    "best": 1325.872603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q402237"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q402237",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Zappolino",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q7968673",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q402237"
+      ]
+    }
+  ]
+}

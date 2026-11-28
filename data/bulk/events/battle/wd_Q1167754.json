@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1167754",
+  "title": "Battle of Whitestone Hill",
+  "summary": "1863 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1863.671233,
+    "latest": 1863.673973,
+    "best": 1863.672603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1167754"
+    ]
+  },
+  "end": {
+    "earliest": 1863.676712,
+    "latest": 1863.679452,
+    "best": 1863.678082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1167754"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1167754",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Whitestone_Hill",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3778746",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1167754"
+      ]
+    }
+  ]
+}

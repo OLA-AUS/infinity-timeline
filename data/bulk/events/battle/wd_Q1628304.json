@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1628304",
+  "title": "Battle of Magetobria",
+  "summary": "early battle of the Gallic Wars",
+  "field": "politics",
+  "date": {
+    "earliest": -63,
+    "latest": -62,
+    "best": -62.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1628304"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1628304",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Magetobriga",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q202161",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q1628304"
+      ]
+    },
+    {
+      "to": "wd_Q202161",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1628304"
+      ]
+    }
+  ]
+}

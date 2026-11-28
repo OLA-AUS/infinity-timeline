@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q653582",
+  "title": "Siege of Marienburg",
+  "summary": "1410 siege for the Malbork Castle",
+  "field": "politics",
+  "date": {
+    "earliest": 1410.564384,
+    "latest": 1410.567123,
+    "best": 1410.565753,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q653582"
+    ]
+  },
+  "end": {
+    "earliest": 1410.715068,
+    "latest": 1410.717808,
+    "best": 1410.716438,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q653582"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q653582",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Marienburg_(1410)",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q937255",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q653582"
+      ]
+    }
+  ]
+}

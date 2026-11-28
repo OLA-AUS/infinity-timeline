@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1509221",
+  "title": "Battle of Orchomenus",
+  "summary": "85 BCE battle",
+  "field": "politics",
+  "date": {
+    "earliest": -86,
+    "latest": -85,
+    "best": -85.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1509221"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1509221",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Orchomenus",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1647768",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1509221"
+      ]
+    }
+  ]
+}

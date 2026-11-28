@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2888162",
+  "title": "Battle of Bizani",
+  "summary": "1913 battle between Greek and Ottoman forces",
+  "field": "politics",
+  "date": {
+    "earliest": 1913,
+    "latest": 1914,
+    "best": 1913.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2888162"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2888162",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bizani",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q177918",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2888162"
+      ]
+    }
+  ]
+}

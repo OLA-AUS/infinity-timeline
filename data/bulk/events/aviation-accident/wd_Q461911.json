@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q461911",
+  "title": "Swissair Flight 111",
+  "summary": "Aviation accident in 1998",
+  "field": "technology",
+  "date": {
+    "earliest": 1998.668493,
+    "latest": 1998.671233,
+    "best": 1998.669863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q461911"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q461911",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Swissair_Flight_111",
+    "sitelinks": 29,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1434078",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q1434078"
+      ]
+    }
+  ]
+}

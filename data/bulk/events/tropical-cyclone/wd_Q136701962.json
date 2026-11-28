@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136701962",
+  "title": "Typhoon Kalmaegi",
+  "summary": "Pacific typhoon in 2025",
+  "field": "science",
+  "date": {
+    "earliest": 2025.830137,
+    "latest": 2025.832877,
+    "best": 2025.831507,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136701962"
+    ]
+  },
+  "end": {
+    "earliest": 2025.849315,
+    "latest": 2025.852055,
+    "best": 2025.850685,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136701962"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136701962",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Typhoon_Kalmaegi",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136722069",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136701962"
+      ]
+    }
+  ]
+}

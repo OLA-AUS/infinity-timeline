@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4871152",
+  "title": "Battle of Guadarrama",
+  "summary": "1936 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1936.560109,
+    "latest": 1936.562842,
+    "best": 1936.561475,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4871152"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4871152",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Guadarrama",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q10859",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4871152"
+      ]
+    }
+  ]
+}

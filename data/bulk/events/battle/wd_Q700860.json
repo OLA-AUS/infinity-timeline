@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q700860",
+  "title": "Battle of Eckmühl",
+  "summary": "1809 battle of the War of the Fifth Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1809.30411,
+    "latest": 1809.306849,
+    "best": 1809.305479,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q700860"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q700860",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Eckm%C3%BChl",
+    "sitelinks": 21,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q684324",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q700860"
+      ]
+    }
+  ]
+}

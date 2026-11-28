@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2890615",
+  "title": "Battle of Mouquet Farm",
+  "summary": "engagement in the Battle of the Somme, 1916",
+  "field": "politics",
+  "date": {
+    "earliest": 1916.734973,
+    "latest": 1916.737705,
+    "best": 1916.736339,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2890615"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2890615",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Fighting_for_Mouquet_Farm",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q132568",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2890615"
+      ]
+    }
+  ]
+}

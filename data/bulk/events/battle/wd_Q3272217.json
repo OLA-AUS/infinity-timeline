@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3272217",
+  "title": "Battle of Kunyang",
+  "summary": "battle between Wang Mang and Liu Xiu in 23 AD",
+  "field": "politics",
+  "date": {
+    "earliest": 23,
+    "latest": 24,
+    "best": 23.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3272217"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3272217",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kunyang",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1469307",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3272217"
+      ]
+    }
+  ]
+}

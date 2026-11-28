@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q306150",
+  "title": "Polish–Austrian War",
+  "summary": "1809 war during the War of the Fifth Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1809,
+    "latest": 1810,
+    "best": 1809.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q306150"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q306150",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Austro-Polish_War",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q684324",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q306150"
+      ]
+    }
+  ]
+}

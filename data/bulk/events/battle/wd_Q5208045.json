@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q5208045",
+  "title": "Dade Massacre",
+  "summary": "1835 Second Seminole War battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1835.989041,
+    "latest": 1835.991781,
+    "best": 1835.990411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q5208045"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q5208045",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Dade_battle",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2976715",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q5208045"
+      ]
+    }
+  ]
+}

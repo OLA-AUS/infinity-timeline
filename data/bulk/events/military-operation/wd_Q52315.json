@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q52315",
+  "title": "Operation Little Saturn",
+  "summary": "1942 military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 1942.945205,
+    "latest": 1942.947945,
+    "best": 1942.946575,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q52315"
+    ]
+  },
+  "end": {
+    "earliest": 1943.131507,
+    "latest": 1943.134247,
+    "best": 1943.132877,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q52315"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q52315",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Little_Saturn",
+    "sitelinks": 25,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q38789",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q52315"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2889853",
+  "title": "Battle of Saint Cast",
+  "summary": "1758 military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 1758.693151,
+    "latest": 1758.69589,
+    "best": 1758.694521,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2889853"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2889853",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Saint-Cast",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2889853"
+      ]
+    }
+  ]
+}

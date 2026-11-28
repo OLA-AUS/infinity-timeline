@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q699665",
+  "title": "Battle of Dürenstein",
+  "summary": "1805 battle during the War of the Third Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1805.860274,
+    "latest": 1805.863014,
+    "best": 1805.861644,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q699665"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q699665",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_D%C3%BCrenstein",
+    "sitelinks": 18,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q249232",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q699665"
+      ]
+    }
+  ]
+}

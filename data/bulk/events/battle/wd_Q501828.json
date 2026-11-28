@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q501828",
+  "title": "Battle of Mazyr",
+  "summary": "1649 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1649.10411,
+    "latest": 1649.106849,
+    "best": 1649.105479,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q501828"
+    ]
+  },
+  "end": {
+    "earliest": 1649.106849,
+    "latest": 1649.109589,
+    "best": 1649.108219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q501828"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q501828",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Mazyr",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q641479",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q501828"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2254950",
+  "title": "Battle of Chios",
+  "summary": "201 BC battle of the Cretan War",
+  "field": "politics",
+  "date": {
+    "earliest": -201,
+    "latest": -200,
+    "best": -200.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2254950"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2254950",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Chios_(201_BC)",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2338771",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2254950"
+      ]
+    }
+  ]
+}

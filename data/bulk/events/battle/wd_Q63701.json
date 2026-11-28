@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q63701",
+  "title": "Battle of Saint-Omer",
+  "summary": "1340 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1340.565574,
+    "latest": 1340.568306,
+    "best": 1340.56694,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q63701"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q63701",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Saint-Omer",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12551",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q63701"
+      ]
+    }
+  ]
+}

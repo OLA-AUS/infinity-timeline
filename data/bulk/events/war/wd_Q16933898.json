@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q16933898",
+  "title": "French invasion of Normandy",
+  "summary": "wars in Normandy from 1200 to 1204",
+  "field": "politics",
+  "date": {
+    "earliest": 1202,
+    "latest": 1203,
+    "best": 1202.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q16933898"
+    ]
+  },
+  "end": {
+    "earliest": 1204,
+    "latest": 1205,
+    "best": 1204.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q16933898"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q16933898",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Invasion_of_Normandy_by_Philip_II_of_France",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q4763630",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q16933898"
+      ]
+    }
+  ]
+}

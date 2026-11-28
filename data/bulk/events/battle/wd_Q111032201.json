@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q111032201",
+  "title": "Battle of Okhtyrka",
+  "summary": "battle in the 2022 Russian invasion of Ukraine",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.147945,
+    "latest": 2022.150685,
+    "best": 2022.149315,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q111032201"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q111032201",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Okhtyrka",
+    "sitelinks": 24,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q110999040",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q111032201"
+      ]
+    }
+  ]
+}

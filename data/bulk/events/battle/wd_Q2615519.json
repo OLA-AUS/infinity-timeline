@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2615519",
+  "title": "Battle of Żarnów",
+  "summary": "1655 battle of the Second Northern War; Swedish victory",
+  "field": "politics",
+  "date": {
+    "earliest": 1655.706849,
+    "latest": 1655.709589,
+    "best": 1655.708219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2615519"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2615519",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_%C5%BBarn%C3%B3w",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q654006",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2615519"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2889433",
+  "title": "Battle of Muroyama",
+  "summary": "battle in 1183 in Japan",
+  "field": "politics",
+  "date": {
+    "earliest": 1184.032787,
+    "latest": 1184.035519,
+    "best": 1184.034153,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2889433"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2889433",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Muroyama",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q737542",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2889433"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q11050010",
+  "title": "Operation Rübezahl",
+  "summary": "1944 World War II military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 1944.661202,
+    "latest": 1944.663934,
+    "best": 1944.662568,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q11050010"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q11050010",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_R%C3%BCbezahl",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q626006",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q11050010"
+      ]
+    }
+  ]
+}

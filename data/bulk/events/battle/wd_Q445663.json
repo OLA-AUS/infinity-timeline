@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q445663",
+  "title": "Battle of Saladen",
+  "summary": "1703 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1703.238356,
+    "latest": 1703.241096,
+    "best": 1703.239726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q445663"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q445663",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Salo%C4%8Diai_(1703)",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151616",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q445663"
+      ]
+    }
+  ]
+}

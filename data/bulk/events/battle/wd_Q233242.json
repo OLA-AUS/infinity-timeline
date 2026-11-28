@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q233242",
+  "title": "Second Battle of the Isonzo",
+  "summary": "1915 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1915.542466,
+    "latest": 1915.545205,
+    "best": 1915.543836,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q233242"
+    ]
+  },
+  "end": {
+    "earliest": 1915.586301,
+    "latest": 1915.589041,
+    "best": 1915.587671,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q233242"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q233242",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Second_Battle_of_the_Isonzo",
+    "sitelinks": 20,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q681517",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q233242"
+      ]
+    }
+  ]
+}

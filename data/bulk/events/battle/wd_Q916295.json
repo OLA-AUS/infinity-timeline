@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q916295",
+  "title": "Battle of Northampton",
+  "summary": "1460 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1460.521858,
+    "latest": 1460.52459,
+    "best": 1460.523224,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q916295"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q916295",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Northampton_(1460)",
+    "sitelinks": 22,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q127751",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q916295"
+      ]
+    }
+  ]
+}

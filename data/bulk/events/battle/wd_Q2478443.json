@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2478443",
+  "title": "Battle of Ephesus",
+  "summary": "498 BCE battle during the Ionian Revolt",
+  "field": "politics",
+  "date": {
+    "earliest": -498,
+    "latest": -497,
+    "best": -497.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2478443"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2478443",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ephesus_(498_BC)",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q208261",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2478443"
+      ]
+    }
+  ]
+}

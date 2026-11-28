@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q219508",
+  "name": "Citigroup",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1812.456284,
+    "latest": 1998.769863,
+    "best": 1812.45765,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q219508"
+    ]
+  },
+  "description": "American investment bank and financial services corporation",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q219508",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Citigroup",
+    "sitelinks": 50,
+    "conflictingValues": [
+      "+1812-06-1",
+      "+1998-10-0"
+    ],
+    "manualEdits": false
+  }
+}

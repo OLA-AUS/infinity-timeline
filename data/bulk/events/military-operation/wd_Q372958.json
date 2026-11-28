@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q372958",
+  "title": "Battle of Medenine",
+  "summary": "1943 battle in Tunisia",
+  "field": "politics",
+  "date": {
+    "earliest": 1943.175342,
+    "latest": 1943.178082,
+    "best": 1943.176712,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q372958"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q372958",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Medenine",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q852365",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q372958"
+      ]
+    }
+  ]
+}

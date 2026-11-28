@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q377681",
+  "title": "Battle of Oak Grove",
+  "summary": "1862 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1862.479452,
+    "latest": 1862.482192,
+    "best": 1862.480822,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q377681"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q377681",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Oak_Grove",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q377681"
+      ]
+    }
+  ]
+}

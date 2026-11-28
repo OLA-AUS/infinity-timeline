@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q209716",
+  "title": "First Siege of Zaragoza",
+  "summary": "1808 Siege during the Peninsular War",
+  "field": "politics",
+  "date": {
+    "earliest": 1808.453552,
+    "latest": 1808.456284,
+    "best": 1808.454918,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q209716"
+    ]
+  },
+  "end": {
+    "earliest": 1808.617486,
+    "latest": 1808.620219,
+    "best": 1808.618852,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q209716"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q209716",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Zaragoza_(1808)",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2427013",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q2427013"
+      ]
+    }
+  ]
+}

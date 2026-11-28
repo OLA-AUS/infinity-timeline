@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3142821",
+  "title": "Siege of Hiuchi",
+  "summary": "siege in 1183 in Japan",
+  "field": "politics",
+  "date": {
+    "earliest": 1183.328767,
+    "latest": 1183.413699,
+    "best": 1183.371233,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3142821"
+    ]
+  },
+  "end": {
+    "earliest": 1183.380822,
+    "latest": 1183.383562,
+    "best": 1183.382192,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3142821"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3142821",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Hiuchi",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q737542",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3142821"
+      ]
+    }
+  ]
+}

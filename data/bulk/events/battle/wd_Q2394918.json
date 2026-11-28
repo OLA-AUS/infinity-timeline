@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2394918",
+  "title": "Battle of Callao",
+  "summary": "1866 naval battle between Spain and Peru",
+  "field": "politics",
+  "date": {
+    "earliest": 1866.331507,
+    "latest": 1866.334247,
+    "best": 1866.332877,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2394918"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2394918",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Callao",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q742813",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2394918"
+      ]
+    }
+  ]
+}

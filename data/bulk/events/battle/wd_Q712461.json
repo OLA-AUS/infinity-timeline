@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q712461",
+  "title": "Battle of Aizu",
+  "summary": "1868 battle of the Boshin War",
+  "field": "politics",
+  "date": {
+    "earliest": 1868.846995,
+    "latest": 1868.849727,
+    "best": 1868.848361,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q712461"
+    ]
+  },
+  "end": {
+    "earliest": 1868.833333,
+    "latest": 1868.915301,
+    "best": 1868.874317,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q712461"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q712461",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Aizu",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q309184",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q712461"
+      ]
+    }
+  ]
+}

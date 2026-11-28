@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3891504",
+  "title": "Battle of Pozoblanco",
+  "summary": "1937 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1937.175342,
+    "latest": 1937.178082,
+    "best": 1937.176712,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3891504"
+    ]
+  },
+  "end": {
+    "earliest": 1937.287671,
+    "latest": 1937.290411,
+    "best": 1937.289041,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3891504"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3891504",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Pozoblanco",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q10859",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3891504"
+      ]
+    }
+  ]
+}

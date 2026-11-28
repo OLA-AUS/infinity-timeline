@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q477778",
+  "title": "Battle of Frastanz",
+  "summary": "1499 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1499.29863,
+    "latest": 1499.30137,
+    "best": 1499.3,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q477778"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q477778",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Frastanz",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q165136",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q477778"
+      ]
+    }
+  ]
+}

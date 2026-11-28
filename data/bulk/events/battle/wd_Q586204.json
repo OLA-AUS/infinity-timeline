@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q586204",
+  "title": "Battle of Malakoff",
+  "summary": "1855 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1855.460274,
+    "latest": 1855.463014,
+    "best": 1855.461644,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q586204"
+    ]
+  },
+  "end": {
+    "earliest": 1855.684932,
+    "latest": 1855.687671,
+    "best": 1855.686301,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q586204"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q586204",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Malakoff",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q254106",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q586204"
+      ]
+    }
+  ]
+}

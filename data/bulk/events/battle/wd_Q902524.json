@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q902524",
+  "title": "Battle of Rovereto",
+  "summary": "1796 battle during the War of the First Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1796.674863,
+    "latest": 1796.677596,
+    "best": 1796.67623,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q902524"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q902524",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Rovereto",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q207318",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q902524"
+      ]
+    }
+  ]
+}

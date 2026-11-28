@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1073030",
+  "title": "Sieges of Nagashima",
+  "summary": "1571 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1570,
+    "latest": 1571,
+    "best": 1570.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1073030"
+    ]
+  },
+  "end": {
+    "earliest": 1574.780822,
+    "latest": 1574.783562,
+    "best": 1574.782192,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1073030"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1073030",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sieges_of_Nagashima",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q859815",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1073030"
+      ]
+    }
+  ]
+}

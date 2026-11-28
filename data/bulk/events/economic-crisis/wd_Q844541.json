@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q844541",
+  "title": "United States subprime mortgage crisis",
+  "summary": "2007 mortgage crisis in the United States",
+  "field": "economics",
+  "date": {
+    "earliest": 2007,
+    "latest": 2008,
+    "best": 2007.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q844541"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q844541",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Subprime_mortgage_crisis",
+    "sitelinks": 32,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q896666",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q896666"
+      ]
+    }
+  ]
+}

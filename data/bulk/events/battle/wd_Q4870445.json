@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4870445",
+  "title": "Battle of Beirut",
+  "summary": "1941 battle over control of the city during World War II",
+  "field": "politics",
+  "date": {
+    "earliest": 1941.526027,
+    "latest": 1941.528767,
+    "best": 1941.527397,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4870445"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4870445",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Beirut_(1941)",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q770698",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4870445"
+      ]
+    }
+  ]
+}

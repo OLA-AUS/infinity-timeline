@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q546317",
+  "title": "Battle of Prestonpans",
+  "summary": "battle in Scotland during the Jacobite rising of 1745",
+  "field": "politics",
+  "date": {
+    "earliest": 1745.720548,
+    "latest": 1745.723288,
+    "best": 1745.721918,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q546317"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q546317",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Prestonpans",
+    "sitelinks": 18,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q7470324",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q546317"
+      ]
+    }
+  ]
+}

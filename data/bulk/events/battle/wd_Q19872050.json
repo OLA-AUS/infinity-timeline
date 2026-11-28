@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q19872050",
+  "title": "Battle of Allenstein",
+  "summary": "1807 battle during the War of the Fourth Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1807.090411,
+    "latest": 1807.093151,
+    "best": 1807.091781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q19872050"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q19872050",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Allenstein",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q605977",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q19872050"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2025660",
+  "title": "Battle of Brest",
+  "summary": "1794 battle of the Kościuszko Uprising",
+  "field": "politics",
+  "date": {
+    "earliest": 1794.715068,
+    "latest": 1794.717808,
+    "best": 1794.716438,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2025660"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2025660",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Brest_(1794)",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q849176",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2025660"
+      ]
+    }
+  ]
+}

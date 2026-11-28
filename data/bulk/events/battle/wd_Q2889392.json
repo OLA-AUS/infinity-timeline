@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2889392",
+  "title": "Battle of Montijo",
+  "summary": "1644 battle between Portugal and Spain",
+  "field": "politics",
+  "date": {
+    "earliest": 1644.398907,
+    "latest": 1644.401639,
+    "best": 1644.400273,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2889392"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2889392",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Montijo",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1501724",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2889392"
+      ]
+    }
+  ]
+}

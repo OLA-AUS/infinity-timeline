@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q690573",
+  "title": "Battle of Brignais",
+  "summary": "1362 battle in France",
+  "field": "politics",
+  "date": {
+    "earliest": 1362.260274,
+    "latest": 1362.263014,
+    "best": 1362.261644,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q690573"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q690573",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Brignais",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12551",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q690573"
+      ]
+    }
+  ]
+}

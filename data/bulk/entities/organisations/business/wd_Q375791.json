@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q375791",
+  "name": "Standard Oil",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1870,
+    "latest": 1891,
+    "best": 1870.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q375791"
+    ]
+  },
+  "ended": {
+    "earliest": 1911,
+    "latest": 1912,
+    "best": 1911.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q375791"
+    ]
+  },
+  "description": "defunct American oil company (1870–1911)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q375791",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Standard_Oil",
+    "sitelinks": 47,
+    "conflictingValues": [
+      "+1870-00-0",
+      "+1882-00-0",
+      "+1890-00-0"
+    ],
+    "manualEdits": false
+  }
+}

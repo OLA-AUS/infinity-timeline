@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q111018339",
+  "title": "Battle of Konotop",
+  "summary": "battle in the 2022 Russian invasion of Ukraine",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.147945,
+    "latest": 2022.150685,
+    "best": 2022.149315,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q111018339"
+    ]
+  },
+  "end": {
+    "earliest": 2022.153425,
+    "latest": 2022.156164,
+    "best": 2022.154795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q111018339"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q111018339",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Konotop_(2022)",
+    "sitelinks": 24,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q110999040",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q111018339"
+      ]
+    }
+  ]
+}

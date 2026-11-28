@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q856897",
+  "name": "Kellogg's",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1906,
+    "latest": 1907,
+    "best": 1906.135616,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q856897"
+    ]
+  },
+  "description": "American food company",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q856897",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kellogg%27s",
+    "sitelinks": 37,
+    "conflictingValues": [
+      "+1906-00-0",
+      "+1906-02-1"
+    ],
+    "manualEdits": false
+  }
+}

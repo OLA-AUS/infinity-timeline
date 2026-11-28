@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q570919",
+  "title": "Battle of Coulmiers",
+  "summary": "1870 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1870.854795,
+    "latest": 1870.857534,
+    "best": 1870.856164,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q570919"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q570919",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Coulmiers",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q46083",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q570919"
+      ]
+    }
+  ]
+}

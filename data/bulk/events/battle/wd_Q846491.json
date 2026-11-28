@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q846491",
+  "title": "Battle of Vercellae",
+  "summary": "Final battle of the Cimbrian war",
+  "field": "politics",
+  "date": {
+    "earliest": -101,
+    "latest": -100,
+    "best": -100.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q846491"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q846491",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Vercellae",
+    "sitelinks": 25,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q903199",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q846491"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2984734",
+  "title": "Battle of Arlon",
+  "summary": "1793 battle in future Belgium",
+  "field": "politics",
+  "date": {
+    "earliest": 1793.435616,
+    "latest": 1793.438356,
+    "best": 1793.436986,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2984734"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2984734",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Arlon_(1793)",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q18817",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2984734"
+      ]
+    }
+  ]
+}

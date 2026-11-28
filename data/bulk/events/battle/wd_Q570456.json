@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q570456",
+  "title": "Battle of Warsaw",
+  "summary": "fought in September 1831 between Imperial Russia and Poland",
+  "field": "politics",
+  "date": {
+    "earliest": 1831.679452,
+    "latest": 1831.682192,
+    "best": 1831.680822,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q570456"
+    ]
+  },
+  "end": {
+    "earliest": 1831.684932,
+    "latest": 1831.687671,
+    "best": 1831.686301,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q570456"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q570456",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Warsaw_(1831)",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q462964",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q570456"
+      ]
+    }
+  ]
+}

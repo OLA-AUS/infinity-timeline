@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2705872",
+  "title": "Battle of Baltim",
+  "summary": "battle in 1973 during Yom Kippur War",
+  "field": "politics",
+  "date": {
+    "earliest": 1973.769863,
+    "latest": 1973.772603,
+    "best": 1973.771233,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2705872"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2705872",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Baltim",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q49100",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2705872"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q386601",
+  "title": "Battle of Kaiserslautern",
+  "summary": "1793 battle during the War of the First Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1793.912329,
+    "latest": 1793.915068,
+    "best": 1793.913699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q386601"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q386601",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kaiserslautern",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q18817",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q386601"
+      ]
+    }
+  ]
+}

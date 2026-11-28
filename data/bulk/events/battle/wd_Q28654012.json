@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q28654012",
+  "title": "Battle of Kulbiyow",
+  "summary": "2017 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.071233,
+    "latest": 2017.073973,
+    "best": 2017.072603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q28654012"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q28654012",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kulbiyow",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1052332",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q28654012"
+      ]
+    }
+  ]
+}

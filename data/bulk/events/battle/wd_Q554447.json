@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q554447",
+  "title": "Battle of Kalisz",
+  "summary": "1706 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1706.824658,
+    "latest": 1706.827397,
+    "best": 1706.826027,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q554447"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q554447",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kalisz",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151616",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q554447"
+      ]
+    }
+  ]
+}

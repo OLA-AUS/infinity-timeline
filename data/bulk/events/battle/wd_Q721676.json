@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q721676",
+  "title": "Battle of Warka",
+  "summary": "1656 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1656.265027,
+    "latest": 1656.26776,
+    "best": 1656.266393,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q721676"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q721676",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Warka",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q631163",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q721676"
+      ]
+    },
+    {
+      "to": "wd_Q654006",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q721676"
+      ]
+    }
+  ]
+}

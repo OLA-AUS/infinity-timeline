@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4872423",
+  "title": "Battle of Spring Hill",
+  "summary": "battle which occurred on 29 November 1864",
+  "field": "politics",
+  "date": {
+    "earliest": 1864.909836,
+    "latest": 1864.912568,
+    "best": 1864.911202,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4872423"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4872423",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Spring_Hill",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4872423"
+      ]
+    }
+  ]
+}

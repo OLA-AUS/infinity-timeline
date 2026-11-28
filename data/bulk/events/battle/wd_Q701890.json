@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q701890",
+  "title": "Battle of Pungdo",
+  "summary": "1894 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1894.561644,
+    "latest": 1894.564384,
+    "best": 1894.563014,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q701890"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q701890",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Pungdo",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q178687",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q701890"
+      ]
+    }
+  ]
+}

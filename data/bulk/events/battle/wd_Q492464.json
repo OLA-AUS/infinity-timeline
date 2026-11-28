@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q492464",
+  "title": "Battle of Masoller",
+  "summary": "1904 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1904.666667,
+    "latest": 1904.669399,
+    "best": 1904.668033,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q492464"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q492464",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Masoller",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6107175",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q492464"
+      ]
+    }
+  ]
+}

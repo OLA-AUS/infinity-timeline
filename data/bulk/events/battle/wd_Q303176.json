@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q303176",
+  "title": "Battle of Manila",
+  "summary": "mock battle in 1898 during the Spanish–American War",
+  "field": "politics",
+  "date": {
+    "earliest": 1898.613699,
+    "latest": 1898.616438,
+    "best": 1898.615068,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q303176"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q303176",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Manila_(1898)",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12583",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q303176"
+      ]
+    }
+  ]
+}

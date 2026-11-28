@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q842670",
+  "title": "Battle of Bulair",
+  "summary": "1913 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1913.068493,
+    "latest": 1913.071233,
+    "best": 1913.069863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q842670"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q842670",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bulair",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q177918",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q842670"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2339158",
+  "title": "Battle of Millarapue",
+  "summary": "1557 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1557.912329,
+    "latest": 1557.915068,
+    "best": 1557.913699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2339158"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2339158",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Millarapue",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q431806",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2339158"
+      ]
+    }
+  ]
+}

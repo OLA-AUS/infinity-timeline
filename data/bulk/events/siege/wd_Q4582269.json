@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4582269",
+  "title": "Siege of Malmö",
+  "summary": "1677 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1677.441096,
+    "latest": 1677.443836,
+    "best": 1677.442466,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4582269"
+    ]
+  },
+  "end": {
+    "earliest": 1677.506849,
+    "latest": 1677.509589,
+    "best": 1677.508219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4582269"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4582269",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Malm%C3%B6",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q166001",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4582269"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q335330",
+  "title": "Battle of Philippi",
+  "summary": "battle of the Roman civil war",
+  "field": "politics",
+  "date": {
+    "earliest": -41.246575,
+    "latest": -41.243836,
+    "best": -41.245205,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q335330"
+    ]
+  },
+  "end": {
+    "earliest": -41.191781,
+    "latest": -41.189041,
+    "best": -41.190411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q335330"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q335330",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Philippi",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2583092",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q335330"
+      ]
+    }
+  ]
+}

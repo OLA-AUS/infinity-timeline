@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q105584",
+  "name": "Rotten Tomatoes",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1998.630137,
+    "latest": 1998.632877,
+    "best": 1998.631507,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q105584"
+    ]
+  },
+  "description": "American review aggregator for film and television",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q105584",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rotten_Tomatoes",
+    "sitelinks": 76,
+    "manualEdits": false
+  }
+}

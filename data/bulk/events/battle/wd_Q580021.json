@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q580021",
+  "title": "Battle of Caldera Bay",
+  "summary": "1891 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1891.306849,
+    "latest": 1891.309589,
+    "best": 1891.308219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q580021"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q580021",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Caldera_Bay",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2704441",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q580021"
+      ]
+    }
+  ]
+}

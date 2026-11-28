@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q425617",
+  "title": "Battle of Verneuil",
+  "summary": "1424 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1424.625683,
+    "latest": 1424.628415,
+    "best": 1424.627049,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q425617"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q425617",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Verneuil",
+    "sitelinks": 19,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12551",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q425617"
+      ]
+    }
+  ]
+}

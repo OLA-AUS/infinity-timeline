@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2389095",
+  "title": "Operation Excess",
+  "summary": "1941 military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 1941.024658,
+    "latest": 1941.027397,
+    "best": 1941.026027,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2389095"
+    ]
+  },
+  "end": {
+    "earliest": 1941.027397,
+    "latest": 1941.030137,
+    "best": 1941.028767,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2389095"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2389095",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Excess",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q682452",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2389095"
+      ]
+    },
+    {
+      "to": "wd_Q702176",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2389095"
+      ]
+    }
+  ]
+}

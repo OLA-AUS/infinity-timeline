@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1975400",
+  "title": "Battle of the Nile",
+  "summary": "47 BCE battle between Julius Caesar and Ptolemy XIII",
+  "field": "politics",
+  "date": {
+    "earliest": -47,
+    "latest": -46,
+    "best": -46.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1975400"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1975400",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Nile_(47_BC)",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q9377266",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1975400"
+      ]
+    }
+  ]
+}

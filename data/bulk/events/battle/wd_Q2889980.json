@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2889980",
+  "title": "Battle of Shinohara",
+  "summary": "battle in 1183 in Japan",
+  "field": "politics",
+  "date": {
+    "earliest": 1183.471233,
+    "latest": 1183.473973,
+    "best": 1183.472603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2889980"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2889980",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Shinohara",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q737542",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2889980"
+      ]
+    }
+  ]
+}

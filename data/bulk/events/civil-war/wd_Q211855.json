@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q211855",
+  "title": "Finnish Civil War",
+  "summary": "1918 civil war in Finland",
+  "field": "politics",
+  "date": {
+    "earliest": 1918.071233,
+    "latest": 1918.073973,
+    "best": 1918.072603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q211855"
+    ]
+  },
+  "end": {
+    "earliest": 1918.367123,
+    "latest": 1918.369863,
+    "best": 1918.368493,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q211855"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q211855",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Finnish_Civil_War",
+    "sitelinks": 60,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q79911",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q211855"
+      ]
+    }
+  ]
+}

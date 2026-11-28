@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2889924",
+  "title": "Battle of San Romano",
+  "summary": "1432 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1432.415301,
+    "latest": 1432.418033,
+    "best": 1432.416667,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2889924"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2889924",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_San_Romano",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2506432",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2889924"
+      ]
+    }
+  ]
+}

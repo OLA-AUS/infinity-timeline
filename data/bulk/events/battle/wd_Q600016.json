@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q600016",
+  "title": "Battle of Jargeau",
+  "summary": "1429 battle during the Hundred Years' War",
+  "field": "politics",
+  "date": {
+    "earliest": 1429.465753,
+    "latest": 1429.468493,
+    "best": 1429.467123,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q600016"
+    ]
+  },
+  "end": {
+    "earliest": 1429.468493,
+    "latest": 1429.471233,
+    "best": 1429.469863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q600016"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q600016",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Jargeau",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12551",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q600016"
+      ]
+    },
+    {
+      "to": "wd_Q1618756",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q600016"
+      ]
+    }
+  ]
+}

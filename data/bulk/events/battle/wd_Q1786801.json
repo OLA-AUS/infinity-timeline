@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1786801",
+  "title": "Battle of the Crater",
+  "summary": "1864 American Civil War battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1864.576503,
+    "latest": 1864.579235,
+    "best": 1864.577869,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1786801"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1786801",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Crater",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1786801"
+      ]
+    }
+  ]
+}

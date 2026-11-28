@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q692074",
+  "title": "Battle of Ivankovac",
+  "summary": "1805 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1805.627397,
+    "latest": 1805.630137,
+    "best": 1805.628767,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q692074"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q692074",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ivankovac",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q368689",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q692074"
+      ]
+    }
+  ]
+}

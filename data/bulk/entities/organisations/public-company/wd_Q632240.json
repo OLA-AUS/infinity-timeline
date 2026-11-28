@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q632240",
+  "name": "Eli Lilly and Company",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1875,
+    "latest": 1902,
+    "best": 1875.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q632240"
+    ]
+  },
+  "description": "American pharmaceutical company",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q632240",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Eli_Lilly_and_Company",
+    "sitelinks": 39,
+    "conflictingValues": [
+      "+1875-00-0",
+      "+1901-00-0"
+    ],
+    "manualEdits": false
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q699902",
+  "title": "Siege of Belgrade",
+  "summary": "1688 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1688.576503,
+    "latest": 1688.579235,
+    "best": 1688.577869,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q699902"
+    ]
+  },
+  "end": {
+    "earliest": 1688.680328,
+    "latest": 1688.68306,
+    "best": 1688.681694,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q699902"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q699902",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Belgrade_(1688)",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q74623",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q699902"
+      ]
+    }
+  ]
+}

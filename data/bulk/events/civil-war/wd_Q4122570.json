@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4122570",
+  "title": "War of the South",
+  "summary": "1799-1800 armed conflict in French Saint Domingue",
+  "field": "politics",
+  "date": {
+    "earliest": 1799.454795,
+    "latest": 1799.457534,
+    "best": 1799.456164,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4122570"
+    ]
+  },
+  "end": {
+    "earliest": 1800.575342,
+    "latest": 1800.578082,
+    "best": 1800.576712,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4122570"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4122570",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/War_of_the_South",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q655480",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4122570"
+      ]
+    },
+    {
+      "to": "wd_Q689128",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4122570"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q194329",
+  "title": "Battle of Five Forks",
+  "summary": "1865 American Civil War history",
+  "field": "politics",
+  "date": {
+    "earliest": 1865.246575,
+    "latest": 1865.249315,
+    "best": 1865.247945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q194329"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q194329",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Five_Forks",
+    "sitelinks": 20,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q194329"
+      ]
+    }
+  ]
+}

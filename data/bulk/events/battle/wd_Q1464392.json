@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1464392",
+  "title": "Battle of Burdigala",
+  "summary": "battle",
+  "field": "politics",
+  "date": {
+    "earliest": -107,
+    "latest": -106,
+    "best": -106.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1464392"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1464392",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Burdigala",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q903199",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1464392"
+      ]
+    }
+  ]
+}

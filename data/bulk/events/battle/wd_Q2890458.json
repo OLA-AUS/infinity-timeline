@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2890458",
+  "title": "Battle of Zutphen",
+  "summary": "1586 European battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1586.723288,
+    "latest": 1586.726027,
+    "best": 1586.724658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2890458"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2890458",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Zutphen",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q164432",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2890458"
+      ]
+    }
+  ]
+}

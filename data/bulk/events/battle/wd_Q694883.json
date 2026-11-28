@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q694883",
+  "title": "Battle of Erastfer",
+  "summary": "1702 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1702.021918,
+    "latest": 1702.024658,
+    "best": 1702.023288,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q694883"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q694883",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Erastfer",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151616",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q694883"
+      ]
+    }
+  ]
+}

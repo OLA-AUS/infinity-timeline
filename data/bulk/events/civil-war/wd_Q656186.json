@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q656186",
+  "title": "Fronde",
+  "summary": "series of civil wars in France between 1648 and 1653",
+  "field": "politics",
+  "date": {
+    "earliest": 1648,
+    "latest": 1649,
+    "best": 1648.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q656186"
+    ]
+  },
+  "end": {
+    "earliest": 1653,
+    "latest": 1654,
+    "best": 1653.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q656186"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q656186",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Fronde",
+    "sitelinks": 46,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q617333",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q656186"
+      ]
+    }
+  ]
+}

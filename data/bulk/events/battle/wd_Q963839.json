@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q963839",
+  "title": "Battle of Adys",
+  "summary": "battle of the First Punic War in which Rome defeated Carthage",
+  "field": "politics",
+  "date": {
+    "earliest": -255,
+    "latest": -254,
+    "best": -254.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q963839"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q963839",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Adys",
+    "sitelinks": 20,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6286",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q963839"
+      ]
+    }
+  ]
+}

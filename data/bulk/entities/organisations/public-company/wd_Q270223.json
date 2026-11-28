@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q270223",
+  "name": "E.ON",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 2000.456284,
+    "latest": 2000.459016,
+    "best": 2000.45765,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q270223"
+    ]
+  },
+  "description": "European utility company based in Germany",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q270223",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/E.ON",
+    "sitelinks": 37,
+    "manualEdits": false
+  }
+}

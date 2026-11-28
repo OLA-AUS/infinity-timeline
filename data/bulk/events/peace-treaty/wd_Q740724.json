@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q740724",
+  "title": "Treaty of Paris",
+  "summary": "1814 treaty",
+  "field": "politics",
+  "date": {
+    "earliest": 1814.408219,
+    "latest": 1814.410959,
+    "best": 1814.409589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q740724"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q740724",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1814)",
+    "sitelinks": 47,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q233688",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q740724"
+      ]
+    }
+  ]
+}

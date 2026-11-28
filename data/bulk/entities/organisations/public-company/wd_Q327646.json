@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q327646",
+  "name": "Enron",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1985,
+    "latest": 1986,
+    "best": 1985.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q327646"
+    ]
+  },
+  "ended": {
+    "earliest": 2001,
+    "latest": 2002,
+    "best": 2001.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q327646"
+    ]
+  },
+  "description": "American energy company",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q327646",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Enron",
+    "sitelinks": 42,
+    "manualEdits": false
+  }
+}

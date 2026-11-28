@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q277345",
+  "title": "Battle of Mylae",
+  "summary": "first real naval battle between Carthage and the Roman Republic in the First Punic War",
+  "field": "politics",
+  "date": {
+    "earliest": -260,
+    "latest": -259,
+    "best": -259.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q277345"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q277345",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Mylae",
+    "sitelinks": 29,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6286",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q277345"
+      ]
+    }
+  ]
+}

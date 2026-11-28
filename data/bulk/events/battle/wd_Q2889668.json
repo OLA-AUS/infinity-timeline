@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2889668",
+  "title": "Battle of Poplar Grove",
+  "summary": "1900 battle of the Second Boer War",
+  "field": "politics",
+  "date": {
+    "earliest": 1900.178082,
+    "latest": 1900.180822,
+    "best": 1900.179452,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2889668"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2889668",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Poplar_Grove",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q215112",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2889668"
+      ]
+    },
+    {
+      "to": "wd_Q2888447",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q2888447"
+      ]
+    }
+  ]
+}

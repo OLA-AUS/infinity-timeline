@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q55595759",
+  "title": "Battle of Meskiana",
+  "summary": "battle in North Africa in 698",
+  "field": "politics",
+  "date": {
+    "earliest": 698,
+    "latest": 699,
+    "best": 698.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q55595759"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q55595759",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Meskiana",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q925960",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q55595759"
+      ]
+    }
+  ]
+}

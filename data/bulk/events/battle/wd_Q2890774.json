@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2890774",
+  "title": "Battle of the Saw",
+  "summary": "238 BCE battle",
+  "field": "politics",
+  "date": {
+    "earliest": -238,
+    "latest": -237,
+    "best": -237.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2890774"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2890774",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Saw",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1132393",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2890774"
+      ]
+    }
+  ]
+}

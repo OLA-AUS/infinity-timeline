@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q172240",
+  "title": "Battles for Vilnius",
+  "summary": "1918-1919 battles of Polish self-defense units and the Red Army for the control of Vilnius",
+  "field": "politics",
+  "date": {
+    "earliest": 1918.99726,
+    "latest": 1919,
+    "best": 1918.99863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q172240"
+    ]
+  },
+  "end": {
+    "earliest": 1919.010959,
+    "latest": 1919.013699,
+    "best": 1919.012329,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q172240"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q172240",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Vilnius_(January_1919)",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q186284",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q172240"
+      ]
+    }
+  ]
+}

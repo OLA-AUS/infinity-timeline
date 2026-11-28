@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q27839492",
+  "title": "Battle of Rautu",
+  "summary": "1918 battle of the Finnish Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": 1918.257534,
+    "latest": 1918.260274,
+    "best": 1918.258904,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q27839492"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q27839492",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Rautu",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q211855",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q27839492"
+      ]
+    }
+  ]
+}

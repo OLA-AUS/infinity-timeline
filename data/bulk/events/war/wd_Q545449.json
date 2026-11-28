@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q545449",
+  "title": "Iraq War",
+  "summary": "2003–2011 war after an American-led invasion",
+  "field": "politics",
+  "date": {
+    "earliest": 2003.213699,
+    "latest": 2003.216438,
+    "best": 2003.215068,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q545449"
+    ]
+  },
+  "end": {
+    "earliest": 2011.953425,
+    "latest": 2011.956164,
+    "best": 2011.954795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q545449"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q545449",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Iraq_War",
+    "sitelinks": 111,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q185729",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q545449"
+      ]
+    },
+    {
+      "to": "wd_Q47015896",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q545449"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q765175",
+  "title": "Battle of Yenidje",
+  "summary": "1912 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1912.836066,
+    "latest": 1912.838798,
+    "best": 1912.837432,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q765175"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q765175",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Yenidje",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q177918",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q765175"
+      ]
+    }
+  ]
+}

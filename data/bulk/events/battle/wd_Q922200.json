@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q922200",
+  "title": "Battle of Montiel",
+  "summary": "1369 battle in La Mancha, Castile",
+  "field": "politics",
+  "date": {
+    "earliest": 1369.19726,
+    "latest": 1369.2,
+    "best": 1369.19863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q922200"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q922200",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Montiel",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12551",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q922200"
+      ]
+    }
+  ]
+}

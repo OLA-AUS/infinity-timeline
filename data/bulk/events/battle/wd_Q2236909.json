@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2236909",
+  "title": "Battle of Gran",
+  "summary": "Ottoman-Holy Roman Empire battle in 1685",
+  "field": "politics",
+  "date": {
+    "earliest": 1685.621918,
+    "latest": 1685.624658,
+    "best": 1685.623288,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2236909"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2236909",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Esztergom_(1685)",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q74623",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2236909"
+      ]
+    }
+  ]
+}

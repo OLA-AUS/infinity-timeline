@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q72454",
+  "title": "Battle of Kerch Strait",
+  "summary": "1790 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1790,
+    "latest": 1791,
+    "best": 1790.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q72454"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q72454",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kerch_Strait_(1790)",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q123210",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q72454"
+      ]
+    }
+  ]
+}

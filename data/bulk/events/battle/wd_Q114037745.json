@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q114037745",
+  "title": "Battle of Kupiansk",
+  "summary": "battle in the 2022 Russian invasion of Ukraine",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.684932,
+    "latest": 2022.687671,
+    "best": 2022.686301,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q114037745"
+    ]
+  },
+  "end": {
+    "earliest": 2022.706849,
+    "latest": 2022.709589,
+    "best": 2022.708219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q114037745"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q114037745",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kupiansk",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q110999040",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q114037745"
+      ]
+    }
+  ]
+}

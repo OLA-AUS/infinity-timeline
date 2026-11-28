@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2701563",
+  "title": "Siege of Calais",
+  "summary": "1349 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1349.99726,
+    "latest": 1350,
+    "best": 1349.99863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2701563"
+    ]
+  },
+  "end": {
+    "earliest": 1350,
+    "latest": 1350.00274,
+    "best": 1350.00137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2701563"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2701563",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Calais",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12551",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2701563"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4871066",
+  "title": "Battle of Fredrikshamn",
+  "summary": "1790 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1790.367123,
+    "latest": 1790.369863,
+    "best": 1790.368493,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4871066"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4871066",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Fredrikshamn",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q870196",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4871066"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q256563",
+  "title": "Battle of the Dardanelles",
+  "summary": "1656 naval battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1656.483607,
+    "latest": 1656.486339,
+    "best": 1656.484973,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q256563"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q256563",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Dardanelles_(1656)",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q699602",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q256563"
+      ]
+    }
+  ]
+}

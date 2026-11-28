@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q7509852",
+  "title": "Siege of Bangkok",
+  "summary": "1688 siege of the French fortress in Bangkok by Siamese forces",
+  "field": "politics",
+  "date": {
+    "earliest": 1688.415301,
+    "latest": 1688.497268,
+    "best": 1688.456284,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7509852"
+    ]
+  },
+  "end": {
+    "earliest": 1688.86612,
+    "latest": 1688.868852,
+    "best": 1688.867486,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7509852"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q7509852",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Bangkok",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q7506756",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q7509852"
+      ]
+    }
+  ]
+}

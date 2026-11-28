@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q715562",
+  "title": "Battle of Ueno",
+  "summary": "1868 battle of the Boshin War",
+  "field": "politics",
+  "date": {
+    "earliest": 1868.505464,
+    "latest": 1868.508197,
+    "best": 1868.506831,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q715562"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q715562",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ueno",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q309184",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q715562"
+      ]
+    }
+  ]
+}

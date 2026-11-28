@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q602786",
+  "title": "Battle of Saalfeld",
+  "summary": "1806 battle during the War of the Fourth Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1806.772603,
+    "latest": 1806.775342,
+    "best": 1806.773973,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q602786"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q602786",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Saalfeld",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q605977",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q602786"
+      ]
+    }
+  ]
+}

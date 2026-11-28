@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q968551",
+  "title": "Battle of Mount Scorobas",
+  "summary": "battle",
+  "field": "politics",
+  "date": {
+    "earliest": -88,
+    "latest": -87,
+    "best": -87.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q968551"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q968551",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Mount_Scorobas",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1647768",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q968551"
+      ]
+    }
+  ]
+}

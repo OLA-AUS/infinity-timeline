@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q728480",
+  "title": "Battle of Rocroi",
+  "summary": "1643 French victory against Spanish forces",
+  "field": "politics",
+  "date": {
+    "earliest": 1643.378082,
+    "latest": 1643.380822,
+    "best": 1643.379452,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q728480"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q728480",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Rocroi",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q617333",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q728480"
+      ]
+    }
+  ]
+}

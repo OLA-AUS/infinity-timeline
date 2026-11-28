@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4872322",
+  "title": "Battle of Sassello",
+  "summary": "1800 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1800.271233,
+    "latest": 1800.273973,
+    "best": 1800.272603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4872322"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4872322",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Sassello",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q26749",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4872322"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q858913",
+  "title": "Battle of Cassano",
+  "summary": "1799 battle of the War of the Second Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1799.317808,
+    "latest": 1799.320548,
+    "best": 1799.319178,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q858913"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q858913",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Cassano_(1799)",
+    "sitelinks": 19,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q26749",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q858913"
+      ]
+    }
+  ]
+}

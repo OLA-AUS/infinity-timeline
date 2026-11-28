@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q558435",
+  "title": "Siege of Mainz",
+  "summary": "1793 siege during the War of the First Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1793.282192,
+    "latest": 1793.284932,
+    "best": 1793.283562,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q558435"
+    ]
+  },
+  "end": {
+    "earliest": 1793.556164,
+    "latest": 1793.558904,
+    "best": 1793.557534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q558435"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q558435",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Mainz_(1793)",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q18817",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q558435"
+      ]
+    }
+  ]
+}

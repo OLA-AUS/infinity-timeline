@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3636251",
+  "title": "Battle of Wadi Al-Batin",
+  "summary": "battle taking place in 1991",
+  "field": "politics",
+  "date": {
+    "earliest": 1991.123288,
+    "latest": 1991.126027,
+    "best": 1991.124658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3636251"
+    ]
+  },
+  "end": {
+    "earliest": 1991.136986,
+    "latest": 1991.139726,
+    "best": 1991.138356,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3636251"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3636251",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Wadi_al-Batin",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q37643",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3636251"
+      ]
+    }
+  ]
+}

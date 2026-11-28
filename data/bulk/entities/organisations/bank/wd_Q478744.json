@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q478744",
+  "name": "Bank of Amsterdam",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1609.082192,
+    "latest": 1609.084932,
+    "best": 1609.083562,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q478744"
+    ]
+  },
+  "ended": {
+    "earliest": 1820,
+    "latest": 1821,
+    "best": 1820.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q478744"
+    ]
+  },
+  "description": "Early (Dutch) bank",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q478744",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bank_of_Amsterdam",
+    "sitelinks": 17,
+    "manualEdits": false
+  }
+}

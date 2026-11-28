@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q739000",
+  "name": "Geely",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1986.846575,
+    "latest": 2004,
+    "best": 1986.847945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q739000"
+    ]
+  },
+  "description": "Chinese automotive manufacturing company",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q739000",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Geely",
+    "sitelinks": 49,
+    "conflictingValues": [
+      "+1986-11-0",
+      "+2003-00-0"
+    ],
+    "manualEdits": false
+  }
+}

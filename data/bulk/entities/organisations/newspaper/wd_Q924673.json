@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q924673",
+  "name": "New York Herald",
+  "kind": "publication",
+  "field": "culture",
+  "founded": {
+    "earliest": 1835.342466,
+    "latest": 1835.345205,
+    "best": 1835.343836,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q924673"
+    ]
+  },
+  "ended": {
+    "earliest": 1924,
+    "latest": 1925,
+    "best": 1924.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q924673"
+    ]
+  },
+  "description": "newspaper of New York City (1835-1924)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q924673",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_New_York_Herald",
+    "sitelinks": 20,
+    "manualEdits": false
+  }
+}

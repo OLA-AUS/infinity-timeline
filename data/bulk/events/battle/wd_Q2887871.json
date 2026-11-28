@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2887871",
+  "title": "Battle of Argaon",
+  "summary": "1803 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1803.909589,
+    "latest": 1803.912329,
+    "best": 1803.910959,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2887871"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2887871",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Argaon",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q233642",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2887871"
+      ]
+    }
+  ]
+}

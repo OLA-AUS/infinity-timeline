@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q208484",
+  "title": "Lebanese Civil War",
+  "summary": "1975–1990 Civil War in Lebanon",
+  "field": "politics",
+  "date": {
+    "earliest": 1975.279452,
+    "latest": 1975.282192,
+    "best": 1975.280822,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q208484"
+    ]
+  },
+  "end": {
+    "earliest": 1990.780822,
+    "latest": 1990.783562,
+    "best": 1990.782192,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q208484"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q208484",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lebanese_Civil_War",
+    "sitelinks": 64,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q208199",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q208484"
+      ]
+    },
+    {
+      "to": "wd_Q2479435",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q2479435"
+      ]
+    },
+    {
+      "to": "wd_Q321936",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q208484"
+      ]
+    }
+  ]
+}

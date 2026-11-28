@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q686995",
+  "title": "Battle of Le Mans",
+  "summary": "1793 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1793.947945,
+    "latest": 1793.950685,
+    "best": 1793.949315,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q686995"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q686995",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Le_Mans_(1793)",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8628",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q686995"
+      ]
+    }
+  ]
+}

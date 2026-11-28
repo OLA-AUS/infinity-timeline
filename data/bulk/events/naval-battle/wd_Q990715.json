@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q990715",
+  "title": "Battle of Lake Erie",
+  "summary": "battle in the War of 1812",
+  "field": "politics",
+  "date": {
+    "earliest": 1813.690411,
+    "latest": 1813.693151,
+    "best": 1813.691781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q990715"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q990715",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Lake_Erie",
+    "sitelinks": 18,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q26013",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q990715"
+      ]
+    }
+  ]
+}

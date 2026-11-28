@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q20009066",
+  "title": "Battle of Cadore",
+  "summary": "1508 battle between Venetian and Holy Roman Empire forces",
+  "field": "politics",
+  "date": {
+    "earliest": 1508.166667,
+    "latest": 1508.169399,
+    "best": 1508.168033,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q20009066"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q20009066",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Cadore",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q636365",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q20009066"
+      ]
+    }
+  ]
+}

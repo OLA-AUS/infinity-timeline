@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q161853",
+  "name": "Hero of Alexandria",
+  "kind": "person",
+  "field": "science",
+  "founded": {
+    "earliest": 10,
+    "latest": 11,
+    "best": 10.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q161853"
+    ]
+  },
+  "ended": {
+    "earliest": 75,
+    "latest": 76,
+    "best": 75.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q161853"
+    ]
+  },
+  "description": "ancient Greek mathematician and engineer",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q161853",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hero_of_Alexandria",
+    "sitelinks": 78,
+    "manualEdits": false
+  }
+}

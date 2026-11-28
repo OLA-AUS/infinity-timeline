@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1025134",
+  "title": "Battle of Focșani",
+  "summary": "battle in 1789 during the Russo-Turkish war",
+  "field": "politics",
+  "date": {
+    "earliest": 1789.580822,
+    "latest": 1789.583562,
+    "best": 1789.582192,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1025134"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1025134",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Foc%C8%99ani",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q123210",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1025134"
+      ]
+    }
+  ]
+}

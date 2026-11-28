@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2890200",
+  "title": "Battle of Tofrek",
+  "summary": "1885 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1885.219178,
+    "latest": 1885.221918,
+    "best": 1885.220548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2890200"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2890200",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tofrek",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q31944",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2890200"
+      ]
+    }
+  ]
+}

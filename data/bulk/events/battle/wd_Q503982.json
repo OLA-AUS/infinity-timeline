@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q503982",
+  "title": "Battle of Mycale",
+  "summary": "479 BCE battle that decisively ended Xerxes's invasion of Greece",
+  "field": "politics",
+  "date": {
+    "earliest": -479,
+    "latest": -478,
+    "best": -478.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q503982"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q503982",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Mycale",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1122337",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q503982"
+      ]
+    }
+  ]
+}

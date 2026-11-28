@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2375910",
+  "title": "Battle of Fougères",
+  "summary": "1793 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1793.838356,
+    "latest": 1793.841096,
+    "best": 1793.839726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2375910"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2375910",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Foug%C3%A8res",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8628",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2375910"
+      ]
+    }
+  ]
+}

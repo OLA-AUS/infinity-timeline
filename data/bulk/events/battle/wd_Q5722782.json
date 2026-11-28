@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q5722782",
+  "title": "Battle of Corrales",
+  "summary": "1866 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1866.082192,
+    "latest": 1866.084932,
+    "best": 1866.083562,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q5722782"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q5722782",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Pehuaj%C3%B3",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q58947",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q5722782"
+      ]
+    }
+  ]
+}

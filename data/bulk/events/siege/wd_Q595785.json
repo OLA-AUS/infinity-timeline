@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q595785",
+  "title": "Siege of Riga",
+  "summary": "1656 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1656.636612,
+    "latest": 1656.639344,
+    "best": 1656.637978,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q595785"
+    ]
+  },
+  "end": {
+    "earliest": 1656.759563,
+    "latest": 1656.762295,
+    "best": 1656.760929,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q595785"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q595785",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Riga_(1656)",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q654006",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q595785"
+      ]
+    }
+  ]
+}

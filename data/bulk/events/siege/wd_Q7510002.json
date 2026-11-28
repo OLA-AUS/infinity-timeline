@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q7510002",
+  "title": "Siege of Florence",
+  "summary": "part of the barbarian invasion of the Roman Empire",
+  "field": "politics",
+  "date": {
+    "earliest": 405,
+    "latest": 406,
+    "best": 405.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7510002"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q7510002",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Florence_(405)",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q123774059",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q7510002"
+      ]
+    }
+  ]
+}

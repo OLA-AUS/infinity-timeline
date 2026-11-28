@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q17277303",
+  "title": "Battle of Halys",
+  "summary": "battle between the Roman Republic and the Kingdom of Pontus, 82 BCE",
+  "field": "politics",
+  "date": {
+    "earliest": -82,
+    "latest": -81,
+    "best": -81.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q17277303"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q17277303",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Halys",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1991765",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q17277303"
+      ]
+    }
+  ]
+}

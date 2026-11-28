@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1890225",
+  "title": "Battle of Verona",
+  "summary": "403",
+  "field": "politics",
+  "date": {
+    "earliest": 402.413699,
+    "latest": 404,
+    "best": 402.454795,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1890225"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1890225",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Verona_(402)",
+    "sitelinks": 13,
+    "conflictingValues": [
+      "+0402-06-0",
+      "+0403-00-0"
+    ],
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3625654",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1890225"
+      ]
+    }
+  ]
+}

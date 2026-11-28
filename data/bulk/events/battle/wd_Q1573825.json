@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1573825",
+  "title": "Battle of Sobraon",
+  "summary": "1846 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1846.109589,
+    "latest": 1846.112329,
+    "best": 1846.110959,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1573825"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1573825",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Sobraon",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q582584",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1573825"
+      ]
+    }
+  ]
+}

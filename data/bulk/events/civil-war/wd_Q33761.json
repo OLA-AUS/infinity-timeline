@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q33761",
+  "title": "Arab Spring",
+  "summary": "protests and revolutions in the Arab world in the 2010s",
+  "field": "politics",
+  "date": {
+    "earliest": 2010.958904,
+    "latest": 2010.961644,
+    "best": 2010.960274,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q33761"
+    ]
+  },
+  "end": {
+    "earliest": 2012.915301,
+    "latest": 2013,
+    "best": 2012.95765,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q33761"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q33761",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Arab_Spring",
+    "sitelinks": 112,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q17512479",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q17512479"
+      ]
+    },
+    {
+      "to": "wd_Q178810",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q178810"
+      ]
+    }
+  ]
+}

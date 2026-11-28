@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2195153",
+  "title": "Battle of Paducah",
+  "summary": "1864 American Civil War battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1864.229508,
+    "latest": 1864.23224,
+    "best": 1864.230874,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2195153"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2195153",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Paducah",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2195153"
+      ]
+    }
+  ]
+}

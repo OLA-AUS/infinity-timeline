@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q203681",
+  "title": "Battle of Pharsalus",
+  "summary": "48 BCE decisive battle of Caesar's Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": -47.571038,
+    "latest": -47.393443,
+    "best": -47.569672,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q203681"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q203681",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Pharsalus",
+    "sitelinks": 46,
+    "conflictingValues": [
+      "-0048-06-0",
+      "-0048-06-2",
+      "-0048-08-0"
+    ],
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1238338",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q203681"
+      ]
+    }
+  ]
+}

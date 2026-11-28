@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q692513",
+  "title": "Battle of Yiling",
+  "summary": "battle between warlords Sun Quan and Cao Cao (208)",
+  "field": "politics",
+  "date": {
+    "earliest": 208,
+    "latest": 209,
+    "best": 208.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q692513"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q692513",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Yiling_(208)",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q830059",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q692513"
+      ]
+    }
+  ]
+}

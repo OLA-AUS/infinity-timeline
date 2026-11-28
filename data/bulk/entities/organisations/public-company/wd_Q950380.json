@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q950380",
+  "name": "CBS Corporation",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1997.912329,
+    "latest": 2006,
+    "best": 1997.913699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q950380"
+    ]
+  },
+  "ended": {
+    "earliest": 2000.286885,
+    "latest": 2019.926027,
+    "best": 2000.288251,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q950380"
+    ]
+  },
+  "description": "American mass media company (2005–2019)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q950380",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/CBS_Corporation",
+    "sitelinks": 32,
+    "conflictingValues": [
+      "+1997-11-3",
+      "+2005-12-3"
+    ],
+    "manualEdits": false
+  }
+}

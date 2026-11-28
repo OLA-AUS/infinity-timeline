@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2890900",
+  "title": "Battle of the Faubourg St Antoine",
+  "summary": "1652 battle in France",
+  "field": "politics",
+  "date": {
+    "earliest": 1652.5,
+    "latest": 1652.502732,
+    "best": 1652.501366,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2890900"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2890900",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Faubourg_St_Antoine",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q656186",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2890900"
+      ]
+    }
+  ]
+}

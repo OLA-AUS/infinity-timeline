@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q656522",
+  "title": "Battle of Condore",
+  "summary": "1758 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1758.936986,
+    "latest": 1758.939726,
+    "best": 1758.938356,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q656522"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q656522",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Condore",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q656522"
+      ]
+    }
+  ]
+}

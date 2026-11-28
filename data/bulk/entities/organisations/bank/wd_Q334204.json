@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q334204",
+  "name": "Morgan Stanley",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1924,
+    "latest": 2008.543716,
+    "best": 2008.54235,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q334204"
+    ]
+  },
+  "description": "U.S. investment bank",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q334204",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Morgan_Stanley",
+    "sitelinks": 49,
+    "conflictingValues": [
+      "+1924-00-0",
+      "+1931-00-0",
+      "+1935-00-0",
+      "+2008-07-1"
+    ],
+    "manualEdits": false
+  }
+}

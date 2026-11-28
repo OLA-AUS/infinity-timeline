@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q28454537",
+  "title": "Battle of Lutsk",
+  "summary": "1916 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1916.428962,
+    "latest": 1916.431694,
+    "best": 1916.430328,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q28454537"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q28454537",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Lutsk",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q221967",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q28454537"
+      ]
+    }
+  ]
+}

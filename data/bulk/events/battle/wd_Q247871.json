@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q247871",
+  "title": "Battle of Talana Hill",
+  "summary": "1899 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1899.8,
+    "latest": 1899.80274,
+    "best": 1899.80137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q247871"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q247871",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Talana_Hill",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q215112",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q247871"
+      ]
+    }
+  ]
+}

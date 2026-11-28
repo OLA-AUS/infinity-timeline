@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q110772098",
+  "title": "2022 Africa floods",
+  "summary": "historical Event",
+  "field": "science",
+  "date": {
+    "earliest": 2022,
+    "latest": 2023,
+    "best": 2022.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q110772098"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q110772098",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2022_Africa_floods",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q118316106",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q118316106"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4870969",
+  "title": "Battle of Empel",
+  "summary": "1585 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1585.931507,
+    "latest": 1585.934247,
+    "best": 1585.932877,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4870969"
+    ]
+  },
+  "end": {
+    "earliest": 1585.934247,
+    "latest": 1585.936986,
+    "best": 1585.935616,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4870969"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4870969",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Empel",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q164432",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4870969"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3180547",
+  "title": "Battle of Tomaszów Mazowiecki",
+  "summary": "1939 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1939.679452,
+    "latest": 1939.682192,
+    "best": 1939.680822,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3180547"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3180547",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tomasz%C3%B3w_Mazowiecki",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150812",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3180547"
+      ]
+    }
+  ]
+}

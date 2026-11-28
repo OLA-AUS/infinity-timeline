@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q33132",
+  "title": "Battle of Gettysburg",
+  "summary": "1863 battle of the American Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": 1863.49589,
+    "latest": 1863.49863,
+    "best": 1863.49726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q33132"
+    ]
+  },
+  "end": {
+    "earliest": 1863.50137,
+    "latest": 1863.50411,
+    "best": 1863.50274,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q33132"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q33132",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Gettysburg",
+    "sitelinks": 58,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q33132"
+      ]
+    }
+  ]
+}

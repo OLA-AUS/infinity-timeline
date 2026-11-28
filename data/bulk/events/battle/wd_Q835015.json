@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q835015",
+  "title": "Battle of Jingxing",
+  "summary": "battle",
+  "field": "politics",
+  "date": {
+    "earliest": -205,
+    "latest": -204,
+    "best": -204.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q835015"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q835015",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Jingxing",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1151705",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q835015"
+      ]
+    }
+  ]
+}

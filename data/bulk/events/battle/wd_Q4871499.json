@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4871499",
+  "title": "Battle of Kuisegawa",
+  "summary": "",
+  "field": "politics",
+  "date": {
+    "earliest": 1600.800546,
+    "latest": 1600.803279,
+    "best": 1600.801913,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4871499"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4871499",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kuisegawa",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q234188",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q234188"
+      ]
+    }
+  ]
+}

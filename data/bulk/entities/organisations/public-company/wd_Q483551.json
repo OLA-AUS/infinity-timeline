@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q483551",
+  "name": "Walmart",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1962.49863,
+    "latest": 1969.832877,
+    "best": 1962.5,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q483551"
+    ]
+  },
+  "description": "U.S. discount retailer based in Arkansas",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q483551",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Walmart",
+    "sitelinks": 84,
+    "conflictingValues": [
+      "+1962-07-0",
+      "+1969-10-3"
+    ],
+    "manualEdits": false
+  }
+}

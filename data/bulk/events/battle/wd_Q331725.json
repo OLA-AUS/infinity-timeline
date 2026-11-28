@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q331725",
+  "title": "Battle of Domstadtl",
+  "summary": "1758 battle between the Habsburg Monarchy and the Kingdom of Prussia",
+  "field": "politics",
+  "date": {
+    "earliest": 1758.493151,
+    "latest": 1758.49589,
+    "best": 1758.494521,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q331725"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q331725",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Domstadtl",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q331725"
+      ]
+    }
+  ]
+}

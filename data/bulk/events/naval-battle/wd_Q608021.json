@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q608021",
+  "title": "Battle of Naupactus",
+  "summary": "Athenian navy under Phormio against Peloponnesian fleet",
+  "field": "politics",
+  "date": {
+    "earliest": -429,
+    "latest": -428,
+    "best": -428.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q608021"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q608021",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Naupactus",
+    "sitelinks": 18,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33745",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q608021"
+      ]
+    }
+  ]
+}

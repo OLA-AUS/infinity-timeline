@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q111013267",
+  "title": "Battle of Antonov Airport",
+  "summary": "battle in the 2022 Russian invasion of Ukraine",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.147945,
+    "latest": 2022.150685,
+    "best": 2022.149315,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q111013267"
+    ]
+  },
+  "end": {
+    "earliest": 2022.150685,
+    "latest": 2022.153425,
+    "best": 2022.152055,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q111013267"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q111013267",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Antonov_Airport",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q110999040",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q111013267"
+      ]
+    }
+  ]
+}

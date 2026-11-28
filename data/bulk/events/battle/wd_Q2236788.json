@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2236788",
+  "title": "Battle of Agridi",
+  "summary": "1232 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1232.453552,
+    "latest": 1232.456284,
+    "best": 1232.454918,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2236788"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2236788",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Agridi",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q510588",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2236788"
+      ]
+    }
+  ]
+}

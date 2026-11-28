@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2985003",
+  "title": "Battle of Rossignol",
+  "summary": "1914 battle of the First World War",
+  "field": "politics",
+  "date": {
+    "earliest": 1914.638356,
+    "latest": 1914.641096,
+    "best": 1914.639726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2985003"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2985003",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Rossignol",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q687572",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2985003"
+      ]
+    }
+  ]
+}

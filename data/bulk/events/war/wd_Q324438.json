@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q324438",
+  "title": "War of the Pyrenees",
+  "summary": "1793–1795 war",
+  "field": "politics",
+  "date": {
+    "earliest": 1793.178082,
+    "latest": 1793.180822,
+    "best": 1793.179452,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q324438"
+    ]
+  },
+  "end": {
+    "earliest": 1795.553425,
+    "latest": 1795.556164,
+    "best": 1795.554795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q324438"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q324438",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/War_of_the_Pyrenees",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q18817",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q324438"
+      ]
+    },
+    {
+      "to": "wd_Q667080",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q324438"
+      ]
+    }
+  ]
+}

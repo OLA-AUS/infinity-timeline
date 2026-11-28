@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1231054",
+  "title": "Battle of Gaza",
+  "summary": "battle in 312 BCE",
+  "field": "politics",
+  "date": {
+    "earliest": -312,
+    "latest": -311,
+    "best": -311.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1231054"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1231054",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Gaza_(312_BC)",
+    "sitelinks": 21,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1925514",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1231054"
+      ]
+    }
+  ]
+}

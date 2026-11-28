@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q550305",
+  "title": "Battle of Hallue",
+  "summary": "1870 battle of the Franco-Prussian War",
+  "field": "politics",
+  "date": {
+    "earliest": 1870.975342,
+    "latest": 1870.978082,
+    "best": 1870.976712,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q550305"
+    ]
+  },
+  "end": {
+    "earliest": 1870.978082,
+    "latest": 1870.980822,
+    "best": 1870.979452,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q550305"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q550305",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Hallue",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q46083",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q550305"
+      ]
+    }
+  ]
+}

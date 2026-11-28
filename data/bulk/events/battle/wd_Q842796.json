@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q842796",
+  "title": "First Battle of St Albans",
+  "summary": "1455 conflict",
+  "field": "politics",
+  "date": {
+    "earliest": 1455.386301,
+    "latest": 1455.389041,
+    "best": 1455.387671,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q842796"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q842796",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/First_Battle_of_St_Albans",
+    "sitelinks": 28,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q127751",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q842796"
+      ]
+    }
+  ]
+}

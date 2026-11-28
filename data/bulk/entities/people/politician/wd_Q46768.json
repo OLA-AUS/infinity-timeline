@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q46768",
+  "name": "Maximian",
+  "kind": "person",
+  "field": "politics",
+  "founded": {
+    "earliest": 240,
+    "latest": 251,
+    "best": 240.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q46768"
+    ]
+  },
+  "ended": {
+    "earliest": 310.49589,
+    "latest": 310.580822,
+    "best": 310.538356,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q46768"
+    ]
+  },
+  "description": "Roman emperor",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q46768",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Maximian",
+    "sitelinks": 66,
+    "conflictingValues": [
+      "+0240-01-0",
+      "+0250-01-0"
+    ],
+    "manualEdits": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q174253",
+  "title": "Battle of Tegyra",
+  "summary": "374 BCE battle",
+  "field": "politics",
+  "date": {
+    "earliest": -375,
+    "latest": -374,
+    "best": -374.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q174253"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q174253",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tegyra",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q499229",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q174253"
+      ]
+    }
+  ]
+}

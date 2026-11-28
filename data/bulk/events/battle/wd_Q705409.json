@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q705409",
+  "title": "Battle of Helsingborg",
+  "summary": "battle in Sweden 1710",
+  "field": "politics",
+  "date": {
+    "earliest": 1710.186301,
+    "latest": 1710.189041,
+    "best": 1710.187671,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q705409"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q705409",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Helsingborg",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151616",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q705409"
+      ]
+    }
+  ]
+}

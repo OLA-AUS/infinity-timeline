@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2670926",
+  "title": "Battle of Seminara",
+  "summary": "1495 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1495.487671,
+    "latest": 1495.490411,
+    "best": 1495.489041,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2670926"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2670926",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Seminara",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1355145",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2670926"
+      ]
+    }
+  ]
+}

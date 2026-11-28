@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3817010",
+  "title": "Operation Coup de Main",
+  "summary": "1944 airborne forces operation by the British Army during the Normandy landings",
+  "field": "politics",
+  "date": {
+    "earliest": 1944.428962,
+    "latest": 1944.431694,
+    "best": 1944.430328,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3817010"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3817010",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Capture_of_the_Caen_Canal_and_Orne_River_bridges",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q16470",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3817010"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1799032",
+  "title": "Battle of Camerinum",
+  "summary": "294 BCE battle",
+  "field": "politics",
+  "date": {
+    "earliest": -295,
+    "latest": -294,
+    "best": -294.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1799032"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1799032",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Camerinum",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3984897",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1799032"
+      ]
+    }
+  ]
+}

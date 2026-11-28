@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4352802",
+  "title": "Battle of Bengtskär",
+  "summary": "1941 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1941.564384,
+    "latest": 1941.567123,
+    "best": 1941.565753,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4352802"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4352802",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bengtsk%C3%A4r",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q122100",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4352802"
+      ]
+    }
+  ]
+}

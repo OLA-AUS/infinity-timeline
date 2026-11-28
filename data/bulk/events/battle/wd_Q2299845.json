@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2299845",
+  "title": "Battle of Tigranocerta",
+  "summary": "battle fought in 69 BCE",
+  "field": "politics",
+  "date": {
+    "earliest": -68.238356,
+    "latest": -68.235616,
+    "best": -68.236986,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2299845"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2299845",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tigranocerta",
+    "sitelinks": 26,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1764124",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2299845"
+      ]
+    }
+  ]
+}

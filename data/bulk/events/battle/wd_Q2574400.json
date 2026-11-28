@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2574400",
+  "title": "Battle of the Rosebud",
+  "summary": "1876 battle between the US and Native American tribes",
+  "field": "politics",
+  "date": {
+    "earliest": 1876.459016,
+    "latest": 1876.461749,
+    "best": 1876.460383,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2574400"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2574400",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Rosebud",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q430053",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2574400"
+      ]
+    }
+  ]
+}

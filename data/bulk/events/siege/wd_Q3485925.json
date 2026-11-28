@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3485925",
+  "title": "Siege de Lille",
+  "summary": "1792 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1792.73224,
+    "latest": 1792.734973,
+    "best": 1792.733607,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3485925"
+    ]
+  },
+  "end": {
+    "earliest": 1792.76776,
+    "latest": 1792.770492,
+    "best": 1792.769126,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3485925"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3485925",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Lille_(1792)",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q18817",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3485925"
+      ]
+    }
+  ]
+}

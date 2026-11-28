@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2889640",
+  "title": "Battle of Pont-Charrault",
+  "summary": "1793 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1793.210959,
+    "latest": 1793.213699,
+    "best": 1793.212329,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2889640"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2889640",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Pont-Charrault",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8628",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2889640"
+      ]
+    }
+  ]
+}

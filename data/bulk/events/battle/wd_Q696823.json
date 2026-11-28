@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q696823",
+  "title": "Battle for Caen",
+  "summary": "1944 part of the Battle of Normandy in WWII",
+  "field": "politics",
+  "date": {
+    "earliest": 1944.428962,
+    "latest": 1944.431694,
+    "best": 1944.430328,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q696823"
+    ]
+  },
+  "end": {
+    "earliest": 1944.595628,
+    "latest": 1944.598361,
+    "best": 1944.596995,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q696823"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q696823",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_for_Caen",
+    "sitelinks": 27,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8641370",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q696823"
+      ]
+    }
+  ]
+}

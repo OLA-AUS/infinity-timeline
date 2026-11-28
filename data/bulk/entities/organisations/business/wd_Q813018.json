@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q813018",
+  "name": "Bear Stearns",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1923,
+    "latest": 1924,
+    "best": 1923.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q813018"
+    ]
+  },
+  "ended": {
+    "earliest": 2008,
+    "latest": 2009,
+    "best": 2008.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q813018"
+    ]
+  },
+  "description": "American investment company based in New York, New York USA (1923 - 2008)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q813018",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bear_Stearns",
+    "sitelinks": 31,
+    "manualEdits": false
+  }
+}

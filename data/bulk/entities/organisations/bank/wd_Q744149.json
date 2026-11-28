@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q744149",
+  "name": "Wells Fargo",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1852,
+    "latest": 1853,
+    "best": 1852.211749,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q744149"
+    ]
+  },
+  "description": "American multinational banking and financial services company",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q744149",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Wells_Fargo",
+    "sitelinks": 49,
+    "conflictingValues": [
+      "+1852-00-0",
+      "+1852-03-1"
+    ],
+    "manualEdits": false
+  }
+}

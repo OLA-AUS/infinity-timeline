@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2888284",
+  "title": "Battle of Cesenatico",
+  "summary": "1815 battle during the Neapolitan War",
+  "field": "politics",
+  "date": {
+    "earliest": 1815.306849,
+    "latest": 1815.309589,
+    "best": 1815.308219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2888284"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2888284",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Cesenatico",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q298864",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2888284"
+      ]
+    }
+  ]
+}

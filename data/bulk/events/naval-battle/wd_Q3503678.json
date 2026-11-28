@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3503678",
+  "title": "Battle of Helsingborg",
+  "summary": "1362 Danish victory",
+  "field": "politics",
+  "date": {
+    "earliest": 1362.515068,
+    "latest": 1362.517808,
+    "best": 1362.516438,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3503678"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3503678",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Helsingborg_(1362)",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q317210",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3503678"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q16992",
+  "title": "Battle of Przemyśl",
+  "summary": "1918 battle of Polish-Ukrainian War",
+  "field": "politics",
+  "date": {
+    "earliest": 1918.835616,
+    "latest": 1918.838356,
+    "best": 1918.836986,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q16992"
+    ]
+  },
+  "end": {
+    "earliest": 1918.863014,
+    "latest": 1918.865753,
+    "best": 1918.864384,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q16992"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q16992",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Przemy%C5%9Bl_(1918)",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q842774",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q16992"
+      ]
+    }
+  ]
+}

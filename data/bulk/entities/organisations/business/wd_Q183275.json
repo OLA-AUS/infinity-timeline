@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q183275",
+  "name": "Mitsubishi",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1870,
+    "latest": 1951,
+    "best": 1870.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q183275"
+    ]
+  },
+  "description": "group of autonomous, Japanese multinational companies",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q183275",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mitsubishi",
+    "sitelinks": 70,
+    "conflictingValues": [
+      "+1870-00-0",
+      "+1950-00-0"
+    ],
+    "manualEdits": false
+  }
+}

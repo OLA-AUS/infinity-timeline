@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q233594",
+  "title": "Second War of Kappel",
+  "summary": "conflict",
+  "field": "politics",
+  "date": {
+    "earliest": 1531.775342,
+    "latest": 1531.778082,
+    "best": 1531.776712,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q233594"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q233594",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Second_War_of_Kappel",
+    "sitelinks": 18,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q240243",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q233594"
+      ]
+    }
+  ]
+}

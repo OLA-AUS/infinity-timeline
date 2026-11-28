@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q745979",
+  "title": "Battle of Chancellorsville",
+  "summary": "1863 major battle of the American Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": 1863.326027,
+    "latest": 1863.328767,
+    "best": 1863.327397,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q745979"
+    ]
+  },
+  "end": {
+    "earliest": 1863.342466,
+    "latest": 1863.345205,
+    "best": 1863.343836,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q745979"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q745979",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Chancellorsville",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q745979"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q479762",
+  "title": "Battle of Eckernförde",
+  "summary": "1849 battle near Eckernförde, Germany",
+  "field": "politics",
+  "date": {
+    "earliest": 1849.257534,
+    "latest": 1849.260274,
+    "best": 1849.258904,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q479762"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q479762",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Eckernf%C3%B6rde",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q685683",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q479762"
+      ]
+    }
+  ]
+}

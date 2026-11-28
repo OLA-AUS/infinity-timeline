@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q597618",
+  "title": "Battle of Szőreg",
+  "summary": "1848 battle during the Hungarian Revolution",
+  "field": "politics",
+  "date": {
+    "earliest": 1849.591781,
+    "latest": 1849.594521,
+    "best": 1849.593151,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q597618"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q597618",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Sz%C5%91reg",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q473716",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q597618"
+      ]
+    }
+  ]
+}

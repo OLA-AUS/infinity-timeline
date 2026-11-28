@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q683044",
+  "title": "Battle of Minden",
+  "summary": "1759 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1759.580822,
+    "latest": 1759.583562,
+    "best": 1759.582192,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q683044"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q683044",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Minden",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q683044"
+      ]
+    }
+  ]
+}

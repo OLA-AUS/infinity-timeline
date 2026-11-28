@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q846876",
+  "title": "Stockholm Bloodbath",
+  "summary": "massacre",
+  "field": "politics",
+  "date": {
+    "earliest": 1520.849727,
+    "latest": 1520.852459,
+    "best": 1520.851093,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q846876"
+    ]
+  },
+  "end": {
+    "earliest": 1520.855191,
+    "latest": 1520.857923,
+    "best": 1520.856557,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q846876"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q846876",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Stockholm_Bloodbath",
+    "sitelinks": 44,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q688308",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q846876"
+      ]
+    }
+  ]
+}

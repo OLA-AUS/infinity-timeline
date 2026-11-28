@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q668634",
+  "title": "Battle of Modlin",
+  "summary": "1939 battle between Nazi Germany and Polish forces",
+  "field": "politics",
+  "date": {
+    "earliest": 1939.69863,
+    "latest": 1939.70137,
+    "best": 1939.7,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q668634"
+    ]
+  },
+  "end": {
+    "earliest": 1939.742466,
+    "latest": 1939.745205,
+    "best": 1939.743836,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q668634"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q668634",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Modlin",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150812",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q668634"
+      ]
+    }
+  ]
+}

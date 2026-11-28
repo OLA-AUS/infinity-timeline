@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q173395",
+  "name": "Cisco",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1984,
+    "latest": 2022,
+    "best": 1984.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q173395"
+    ]
+  },
+  "description": "American multinational technology company",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q173395",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Cisco",
+    "sitelinks": 69,
+    "conflictingValues": [
+      "+1984-01-0",
+      "+2021-00-0"
+    ],
+    "manualEdits": false
+  }
+}

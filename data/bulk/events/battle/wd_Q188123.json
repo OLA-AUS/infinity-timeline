@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q188123",
+  "title": "Battle of Villiers",
+  "summary": "1870 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1870.909589,
+    "latest": 1870.912329,
+    "best": 1870.910959,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q188123"
+    ]
+  },
+  "end": {
+    "earliest": 1870.920548,
+    "latest": 1870.923288,
+    "best": 1870.921918,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q188123"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q188123",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Villiers",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q46083",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q188123"
+      ]
+    }
+  ]
+}

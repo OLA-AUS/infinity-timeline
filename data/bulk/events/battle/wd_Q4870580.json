@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4870580",
+  "title": "Battle of Bréville",
+  "summary": "1944 battle of the invasion of Normandy in WWII",
+  "field": "politics",
+  "date": {
+    "earliest": 1944.448087,
+    "latest": 1944.45082,
+    "best": 1944.449454,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4870580"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4870580",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Br%C3%A9ville",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8641370",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4870580"
+      ]
+    }
+  ]
+}

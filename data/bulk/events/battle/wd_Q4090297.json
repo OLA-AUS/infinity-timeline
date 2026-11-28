@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4090297",
+  "title": "Battle of Wilno",
+  "summary": "1939 battle of World War II",
+  "field": "politics",
+  "date": {
+    "earliest": 1939.712329,
+    "latest": 1939.715068,
+    "best": 1939.713699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4090297"
+    ]
+  },
+  "end": {
+    "earliest": 1939.715068,
+    "latest": 1939.717808,
+    "best": 1939.716438,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4090297"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4090297",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Wilno_(1939)",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150812",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4090297"
+      ]
+    }
+  ]
+}

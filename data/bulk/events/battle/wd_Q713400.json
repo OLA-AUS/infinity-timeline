@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q713400",
+  "title": "Battle in Berlin",
+  "summary": "1945 military operations in the city of Berlin near the end of World War II",
+  "field": "politics",
+  "date": {
+    "earliest": 1945.306849,
+    "latest": 1945.309589,
+    "best": 1945.308219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q713400"
+    ]
+  },
+  "end": {
+    "earliest": 1945.331507,
+    "latest": 1945.334247,
+    "best": 1945.332877,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q713400"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q713400",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_in_Berlin",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q154182",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q713400"
+      ]
+    }
+  ]
+}

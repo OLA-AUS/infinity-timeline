@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2495510",
+  "title": "Battle of Reval",
+  "summary": "1790 battle of the Russo-Swedish War",
+  "field": "politics",
+  "date": {
+    "earliest": 1790.361644,
+    "latest": 1790.364384,
+    "best": 1790.363014,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2495510"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2495510",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Reval",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q870196",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2495510"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q999235",
+  "title": "Battle of Ager Falernus",
+  "summary": "skirmish between the armies of Rome and Carthage during the Second Punic War",
+  "field": "politics",
+  "date": {
+    "earliest": -217,
+    "latest": -216,
+    "best": -216.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q999235"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q999235",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ager_Falernus",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6271",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q999235"
+      ]
+    }
+  ]
+}

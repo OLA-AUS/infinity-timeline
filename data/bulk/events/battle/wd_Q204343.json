@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q204343",
+  "title": "Battle of Sellasia",
+  "summary": "ancient battle between Macedon and Sparta",
+  "field": "politics",
+  "date": {
+    "earliest": -222,
+    "latest": -221,
+    "best": -221.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q204343"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q204343",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Sellasia",
+    "sitelinks": 24,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1474893",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q204343"
+      ]
+    }
+  ]
+}

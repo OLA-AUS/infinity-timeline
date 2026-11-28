@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1010245",
+  "title": "Battle of Ghazni",
+  "summary": "1839 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1839.556164,
+    "latest": 1839.558904,
+    "best": 1839.557534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1010245"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1010245",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ghazni",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q989092",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1010245"
+      ]
+    }
+  ]
+}

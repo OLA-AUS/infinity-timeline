@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q319637",
+  "title": "Battle of Bruderholz",
+  "summary": "1499 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1499.219178,
+    "latest": 1499.221918,
+    "best": 1499.220548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q319637"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q319637",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bruderholz",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q165136",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q319637"
+      ]
+    }
+  ]
+}

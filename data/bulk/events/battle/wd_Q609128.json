@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q609128",
+  "title": "Battle of Laufach",
+  "summary": "battle of Frohnhofen",
+  "field": "politics",
+  "date": {
+    "earliest": 1866.528767,
+    "latest": 1866.531507,
+    "best": 1866.530137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q609128"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q609128",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Frohnhofen",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q153650",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q609128"
+      ]
+    }
+  ]
+}

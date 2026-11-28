@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2339774",
+  "title": "Wolseley Expedition",
+  "summary": "1870 Red River Rebellion military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 1870,
+    "latest": 1871,
+    "best": 1870.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2339774"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2339774",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Wolseley_expedition",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q765499",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2339774"
+      ]
+    }
+  ]
+}

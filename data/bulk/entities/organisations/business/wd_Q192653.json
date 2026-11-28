@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q192653",
+  "name": "Czech Airlines",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1923.761644,
+    "latest": 1992.584699,
+    "best": 1923.763014,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q192653"
+    ]
+  },
+  "description": "Czech holding company, former airline",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q192653",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Czech_Airlines",
+    "sitelinks": 58,
+    "conflictingValues": [
+      "+1923-10-0",
+      "+1992-08-0"
+    ],
+    "manualEdits": false
+  }
+}

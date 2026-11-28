@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4871585",
+  "title": "Battle of Locus Castrorum",
+  "summary": "battle between the forces of rival Roman emperors Otho and Vitellius (69 AD)",
+  "field": "politics",
+  "date": {
+    "earliest": 69,
+    "latest": 70,
+    "best": 69.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4871585"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4871585",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Locus_Castorum",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q470596",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4871585"
+      ]
+    }
+  ]
+}

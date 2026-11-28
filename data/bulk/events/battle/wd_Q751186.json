@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q751186",
+  "title": "Battle of Fredericksburg",
+  "summary": "1862 major battle of the American Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": 1862.942466,
+    "latest": 1862.945205,
+    "best": 1862.943836,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q751186"
+    ]
+  },
+  "end": {
+    "earliest": 1862.953425,
+    "latest": 1862.956164,
+    "best": 1862.954795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q751186"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q751186",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Fredericksburg",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q751186"
+      ]
+    }
+  ]
+}

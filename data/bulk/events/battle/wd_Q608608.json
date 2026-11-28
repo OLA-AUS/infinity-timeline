@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q608608",
+  "title": "Battle of Leuze",
+  "summary": "1691 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1691.712329,
+    "latest": 1691.715068,
+    "best": 1691.713699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q608608"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q608608",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Leuze",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q152218",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q608608"
+      ]
+    }
+  ]
+}

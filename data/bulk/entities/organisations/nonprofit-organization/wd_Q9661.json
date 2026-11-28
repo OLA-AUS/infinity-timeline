@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q9661",
+  "name": "Mozilla",
+  "kind": "institution",
+  "field": "culture",
+  "founded": {
+    "earliest": 1998.158904,
+    "latest": 2005.589041,
+    "best": 1998.160274,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q9661"
+    ]
+  },
+  "description": "open source software developer of Firefox and others",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q9661",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mozilla",
+    "sitelinks": 53,
+    "conflictingValues": [
+      "+1998-02-2",
+      "+2005-08-0"
+    ],
+    "manualEdits": false
+  }
+}

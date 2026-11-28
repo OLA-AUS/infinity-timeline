@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q857063",
+  "name": "Citibank",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1812,
+    "latest": 1866,
+    "best": 1812.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q857063"
+    ]
+  },
+  "description": "American multinational bank",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q857063",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Citibank",
+    "sitelinks": 47,
+    "conflictingValues": [
+      "+1812-00-0",
+      "+1865-00-0"
+    ],
+    "manualEdits": false
+  }
+}

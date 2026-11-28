@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4087375",
+  "title": "Battle of Zhvanets",
+  "summary": "1653 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1653.665753,
+    "latest": 1653.747945,
+    "best": 1653.706849,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4087375"
+    ]
+  },
+  "end": {
+    "earliest": 1653.953425,
+    "latest": 1653.956164,
+    "best": 1653.954795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4087375"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4087375",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Zhvanets",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q641479",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4087375"
+      ]
+    }
+  ]
+}

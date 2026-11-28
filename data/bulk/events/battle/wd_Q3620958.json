@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3620958",
+  "title": "Battle of Memel",
+  "summary": "1945 battle that took place during world war 2 on the Eastern Front",
+  "field": "politics",
+  "date": {
+    "earliest": 1944.759563,
+    "latest": 1944.762295,
+    "best": 1944.760929,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3620958"
+    ]
+  },
+  "end": {
+    "earliest": 1945.073973,
+    "latest": 1945.076712,
+    "best": 1945.075342,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3620958"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3620958",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Memel",
+    "sitelinks": 19,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q189266",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3620958"
+      ]
+    }
+  ]
+}

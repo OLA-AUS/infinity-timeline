@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q734463",
+  "title": "Expo 2000",
+  "summary": "World exposition in Hanover, Germany in 2000",
+  "field": "culture",
+  "date": {
+    "earliest": 2000,
+    "latest": 2001,
+    "best": 2000.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q734463"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q734463",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Expo_2000",
+    "sitelinks": 20,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1054110",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q1054110"
+      ]
+    }
+  ]
+}

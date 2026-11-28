@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q575648",
+  "title": "Operation Kita",
+  "summary": "1945 military operation in World War II",
+  "field": "politics",
+  "date": {
+    "earliest": 1945.109589,
+    "latest": 1945.112329,
+    "best": 1945.110959,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q575648"
+    ]
+  },
+  "end": {
+    "earliest": 1945.136986,
+    "latest": 1945.139726,
+    "best": 1945.138356,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q575648"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q575648",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Kita",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q184425",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q575648"
+      ]
+    }
+  ]
+}

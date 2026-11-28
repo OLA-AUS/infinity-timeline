@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q305331",
+  "title": "Battle of Carlisle",
+  "summary": "1863 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1863.49589,
+    "latest": 1863.49863,
+    "best": 1863.49726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q305331"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q305331",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Carlisle",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q305331"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q836844",
+  "title": "Battle of al-Qadisiyyah",
+  "summary": "636 AD battle between the Sasanian Empire and the Rashidun Caliphate",
+  "field": "politics",
+  "date": {
+    "earliest": 636.874317,
+    "latest": 636.877049,
+    "best": 636.875683,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q836844"
+    ]
+  },
+  "end": {
+    "earliest": 636.882514,
+    "latest": 636.885246,
+    "best": 636.88388,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q836844"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q836844",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_al-Qadisiyyah",
+    "sitelinks": 43,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q887684",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q836844"
+      ]
+    },
+    {
+      "to": "wd_Q887684",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q836844"
+      ]
+    }
+  ]
+}

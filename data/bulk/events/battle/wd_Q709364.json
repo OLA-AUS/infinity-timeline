@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q709364",
+  "title": "Battle of South Henan",
+  "summary": "1941 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1941.079452,
+    "latest": 1941.082192,
+    "best": 1941.080822,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q709364"
+    ]
+  },
+  "end": {
+    "earliest": 1941.161644,
+    "latest": 1941.164384,
+    "best": 1941.163014,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q709364"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q709364",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_South_Henan",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q170314",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q709364"
+      ]
+    }
+  ]
+}

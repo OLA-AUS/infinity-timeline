@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q63652",
+  "title": "Siege of Bellegarde",
+  "summary": "1793 siege during the War of the First Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1793.389041,
+    "latest": 1793.391781,
+    "best": 1793.390411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q63652"
+    ]
+  },
+  "end": {
+    "earliest": 1793.476712,
+    "latest": 1793.479452,
+    "best": 1793.478082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q63652"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q63652",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Bellegarde_(1793)",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q324438",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q63652"
+      ]
+    }
+  ]
+}

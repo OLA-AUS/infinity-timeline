@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2887900",
+  "title": "Battle of Aspindza",
+  "summary": "1770 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1770.29863,
+    "latest": 1770.30137,
+    "best": 1770.3,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2887900"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2887900",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Aspindza",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q123070",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2887900"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q4995",
+  "name": "SABMiller",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1895,
+    "latest": 2002.413699,
+    "best": 2002.371233,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4995"
+    ]
+  },
+  "ended": {
+    "earliest": 2016.773224,
+    "latest": 2016.775956,
+    "best": 2016.77459,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4995"
+    ]
+  },
+  "description": "multinational brewing and beverage company",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4995",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/SABMiller",
+    "sitelinks": 34,
+    "conflictingValues": [
+      "+1895-01-0",
+      "+2002-05-0"
+    ],
+    "manualEdits": false
+  }
+}

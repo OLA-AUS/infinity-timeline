@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q695312",
+  "title": "Battle of Breslau",
+  "summary": "1757 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1757.890411,
+    "latest": 1757.893151,
+    "best": 1757.891781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q695312"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q695312",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Breslau_(1757)",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q695312"
+      ]
+    }
+  ]
+}

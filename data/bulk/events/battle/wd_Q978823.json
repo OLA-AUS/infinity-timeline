@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q978823",
+  "title": "Battle of Civetot",
+  "summary": "1096 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1096.803279,
+    "latest": 1096.806011,
+    "best": 1096.804645,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q978823"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q978823",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Civetot",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q51650",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q978823"
+      ]
+    }
+  ]
+}

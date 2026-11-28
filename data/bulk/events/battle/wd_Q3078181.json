@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3078181",
+  "title": "Operation Minsk",
+  "summary": "1919 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1919,
+    "latest": 1920,
+    "best": 1919.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3078181"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3078181",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Minsk",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q186284",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3078181"
+      ]
+    }
+  ]
+}

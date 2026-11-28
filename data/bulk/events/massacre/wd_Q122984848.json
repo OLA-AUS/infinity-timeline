@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q122984848",
+  "title": "Holit massacre",
+  "summary": "7 October 2023 mass murder by Hamas in Israel",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.764384,
+    "latest": 2023.767123,
+    "best": 2023.765753,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q122984848"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q122984848",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Holit_attack",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q122976243",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q122984848"
+      ]
+    },
+    {
+      "to": "wd_Q123572171",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q123572171"
+      ]
+    }
+  ]
+}

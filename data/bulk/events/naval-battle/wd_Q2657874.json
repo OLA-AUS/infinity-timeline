@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2657874",
+  "title": "Battle of Hogland",
+  "summary": "naval battle in 1788",
+  "field": "politics",
+  "date": {
+    "earliest": 1788.540984,
+    "latest": 1788.543716,
+    "best": 1788.54235,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2657874"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2657874",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Hogland",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q870196",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2657874"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2888026",
+  "title": "Battle of Ostrołęka",
+  "summary": "1807 battle during the War of the Fourth Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1807.123288,
+    "latest": 1807.126027,
+    "best": 1807.124658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2888026"
+    ]
+  },
+  "end": {
+    "earliest": 1807.126027,
+    "latest": 1807.128767,
+    "best": 1807.127397,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2888026"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2888026",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ostro%C5%82%C4%99ka_(1807)",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q605977",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2888026"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q940722",
+  "title": "Battle of Ümera",
+  "summary": "1210 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1210,
+    "latest": 1211,
+    "best": 1210.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q940722"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q940722",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_%C3%9Cmera",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q196409",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q940722"
+      ]
+    }
+  ]
+}

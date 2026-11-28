@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2591793",
+  "title": "Warsaw Uprising",
+  "summary": "armed uprising by Polish forces against the Russian garrison of Warsaw in 1794",
+  "field": "politics",
+  "date": {
+    "earliest": 1794.290411,
+    "latest": 1794.293151,
+    "best": 1794.291781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2591793"
+    ]
+  },
+  "end": {
+    "earliest": 1794.29589,
+    "latest": 1794.29863,
+    "best": 1794.29726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2591793"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2591793",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Warsaw_Uprising_(1794)",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q849176",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2591793"
+      ]
+    }
+  ]
+}

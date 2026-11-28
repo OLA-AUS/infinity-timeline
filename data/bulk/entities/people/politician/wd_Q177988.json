@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q177988",
+  "name": "Tacitus",
+  "kind": "person",
+  "field": "politics",
+  "founded": {
+    "earliest": 200,
+    "latest": 201,
+    "best": 200.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q177988"
+    ]
+  },
+  "ended": {
+    "earliest": 276.415301,
+    "latest": 276.497268,
+    "best": 276.456284,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q177988"
+    ]
+  },
+  "description": "Roman emperor from 275 to 276",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q177988",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tacitus_(emperor)",
+    "sitelinks": 64,
+    "manualEdits": false
+  }
+}

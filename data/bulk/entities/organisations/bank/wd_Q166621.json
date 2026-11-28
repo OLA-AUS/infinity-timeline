@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q166621",
+  "name": "Mizuho Financial Group",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1999,
+    "latest": 2004,
+    "best": 1999.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q166621"
+    ]
+  },
+  "description": "Japanese holding company",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q166621",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mizuho_Financial_Group",
+    "sitelinks": 28,
+    "conflictingValues": [
+      "+1999-01-0",
+      "+2003-01-0"
+    ],
+    "manualEdits": false
+  }
+}

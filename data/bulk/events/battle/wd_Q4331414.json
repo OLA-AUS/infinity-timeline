@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4331414",
+  "title": "Odessa Operation",
+  "summary": "1919 military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 1919,
+    "latest": 1920,
+    "best": 1919.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4331414"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4331414",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Odessa_Operation_(1919)",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q79911",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4331414"
+      ]
+    }
+  ]
+}

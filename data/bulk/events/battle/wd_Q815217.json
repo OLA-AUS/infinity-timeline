@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q815217",
+  "title": "Siege of Toul",
+  "summary": "1870 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1870.621918,
+    "latest": 1870.624658,
+    "best": 1870.623288,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q815217"
+    ]
+  },
+  "end": {
+    "earliest": 1870.726027,
+    "latest": 1870.728767,
+    "best": 1870.727397,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q815217"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q815217",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Toul",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q46083",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q815217"
+      ]
+    }
+  ]
+}

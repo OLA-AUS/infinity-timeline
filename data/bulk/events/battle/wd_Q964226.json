@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q964226",
+  "title": "Battle of Pelekanon",
+  "summary": "1329 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1329.438356,
+    "latest": 1329.441096,
+    "best": 1329.439726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q964226"
+    ]
+  },
+  "end": {
+    "earliest": 1329.441096,
+    "latest": 1329.443836,
+    "best": 1329.442466,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q964226"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q964226",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Pelekanon",
+    "sitelinks": 24,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q630259",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q964226"
+      ]
+    }
+  ]
+}

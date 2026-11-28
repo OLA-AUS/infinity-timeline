@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1772061",
+  "title": "Battle of Monterey",
+  "summary": "1846 battle in California",
+  "field": "politics",
+  "date": {
+    "earliest": 1846.512329,
+    "latest": 1846.515068,
+    "best": 1846.513699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1772061"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1772061",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Monterey",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6683",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1772061"
+      ]
+    }
+  ]
+}

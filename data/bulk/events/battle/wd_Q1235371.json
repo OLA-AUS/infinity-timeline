@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1235371",
+  "title": "Battle of Melitene",
+  "summary": "576 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 576,
+    "latest": 577,
+    "best": 576.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1235371"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1235371",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Melitene_(576)",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2320020",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1235371"
+      ]
+    }
+  ]
+}

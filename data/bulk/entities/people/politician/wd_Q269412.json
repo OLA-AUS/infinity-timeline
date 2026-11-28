@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q269412",
+  "name": "George V",
+  "kind": "person",
+  "field": "politics",
+  "founded": {
+    "earliest": 1865.419178,
+    "latest": 1865.50411,
+    "best": 1865.420548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q269412"
+    ]
+  },
+  "ended": {
+    "earliest": 1936.051913,
+    "latest": 1936.054645,
+    "best": 1936.053279,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q269412"
+    ]
+  },
+  "description": "King of the United Kingdom from 1910 to 1936",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q269412",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/George_V",
+    "sitelinks": 109,
+    "conflictingValues": [
+      "+1865-06-0",
+      "+1865-07-0"
+    ],
+    "manualEdits": false
+  }
+}

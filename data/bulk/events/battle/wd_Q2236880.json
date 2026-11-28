@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2236880",
+  "title": "Battle of DimDim",
+  "summary": "battle between the Safavid Empire and the Sunni Kurds of the Ottoman Empire (1609-1610)",
+  "field": "politics",
+  "date": {
+    "earliest": 1609.832877,
+    "latest": 1609.915068,
+    "best": 1609.873973,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2236880"
+    ]
+  },
+  "end": {
+    "earliest": 1610,
+    "latest": 1611,
+    "best": 1610.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2236880"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2236880",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Dimdim",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2578094",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2236880"
+      ]
+    }
+  ]
+}

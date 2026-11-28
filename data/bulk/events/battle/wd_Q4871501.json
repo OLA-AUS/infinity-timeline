@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4871501",
+  "title": "Battle of Kumegawa",
+  "summary": "1333 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1333.476712,
+    "latest": 1333.479452,
+    "best": 1333.478082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4871501"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4871501",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kumegawa",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2888213",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q2888213"
+      ]
+    }
+  ]
+}

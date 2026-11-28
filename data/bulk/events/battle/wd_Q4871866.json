@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4871866",
+  "title": "Battle of Naqra",
+  "summary": "633 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 633.747945,
+    "latest": 633.750685,
+    "best": 633.749315,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4871866"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4871866",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Naqra",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1348630",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4871866"
+      ]
+    }
+  ]
+}

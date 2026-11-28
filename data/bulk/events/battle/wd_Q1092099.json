@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1092099",
+  "title": "Battle of Skuodas",
+  "summary": "1258 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1258,
+    "latest": 1260,
+    "best": 1258.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1092099"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1092099",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Skuodas_(1259)",
+    "sitelinks": 6,
+    "conflictingValues": [
+      "+1258-00-0",
+      "+1259-00-0"
+    ],
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q16362506",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1092099"
+      ]
+    }
+  ]
+}

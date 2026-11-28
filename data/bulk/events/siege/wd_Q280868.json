@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q280868",
+  "title": "Battle of Gergovia",
+  "summary": "victory of Gallic forces led by Vercingetorix over a Roman army led by Julius Caesar",
+  "field": "politics",
+  "date": {
+    "earliest": -52,
+    "latest": -51,
+    "best": -51.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q280868"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q280868",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Gergovia",
+    "sitelinks": 30,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q202161",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q280868"
+      ]
+    }
+  ]
+}

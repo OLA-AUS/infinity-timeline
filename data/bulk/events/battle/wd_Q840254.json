@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q840254",
+  "title": "Battle of Sewell's Point",
+  "summary": "1861 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1861.375342,
+    "latest": 1861.378082,
+    "best": 1861.376712,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q840254"
+    ]
+  },
+  "end": {
+    "earliest": 1861.378082,
+    "latest": 1861.380822,
+    "best": 1861.379452,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q840254"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q840254",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Sewell%27s_Point",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q840254"
+      ]
+    }
+  ]
+}

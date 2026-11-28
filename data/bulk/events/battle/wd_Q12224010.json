@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q12224010",
+  "title": "Battle of Menin",
+  "summary": "1793 military history",
+  "field": "politics",
+  "date": {
+    "earliest": 1793.69863,
+    "latest": 1793.70137,
+    "best": 1793.7,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q12224010"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q12224010",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Menin_(1793)",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q207318",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q12224010"
+      ]
+    }
+  ]
+}

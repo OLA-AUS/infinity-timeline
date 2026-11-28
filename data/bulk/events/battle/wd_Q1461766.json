@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1461766",
+  "title": "Battle of Rathmines",
+  "summary": "1649 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1649.583562,
+    "latest": 1649.586301,
+    "best": 1649.584932,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1461766"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1461766",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Rathmines",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1672808",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1461766"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q60849900",
+  "title": "Kursk Arc",
+  "summary": "1943 military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 1943,
+    "latest": 1944,
+    "best": 1943.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q60849900"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q60849900",
+    "retrievedAt": "2026-11-28",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q189266",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q60849900"
+      ]
+    }
+  ]
+}

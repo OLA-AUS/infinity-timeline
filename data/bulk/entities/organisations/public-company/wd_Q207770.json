@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q207770",
+  "name": "Pirelli",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1872.07377,
+    "latest": 1921,
+    "best": 1872.075137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q207770"
+    ]
+  },
+  "description": "Italian multinational tyre manufacturer based in the city of Milan",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q207770",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pirelli",
+    "sitelinks": 53,
+    "conflictingValues": [
+      "+1872-01-2",
+      "+1920-00-0"
+    ],
+    "manualEdits": false
+  }
+}

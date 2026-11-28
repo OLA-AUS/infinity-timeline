@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q83002",
+  "title": "First Battle of al-Faw",
+  "summary": "1986 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1986.112329,
+    "latest": 1986.115068,
+    "best": 1986.113699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q83002"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q83002",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/First_Battle_of_al-Faw",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q82664",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q83002"
+      ]
+    }
+  ]
+}

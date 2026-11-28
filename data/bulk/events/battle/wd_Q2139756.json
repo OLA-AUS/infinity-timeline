@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2139756",
+  "title": "Battle of Bryn Glas",
+  "summary": "1402 battle in Wales",
+  "field": "politics",
+  "date": {
+    "earliest": 1402.471233,
+    "latest": 1402.473973,
+    "best": 1402.472603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2139756"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2139756",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bryn_Glas",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q4126360",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2139756"
+      ]
+    }
+  ]
+}

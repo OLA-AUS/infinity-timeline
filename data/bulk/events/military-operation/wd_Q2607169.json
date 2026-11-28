@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2607169",
+  "title": "Operation Gibraltar",
+  "summary": "1965 covert Pakistani military operation in Indian-administered Jammu and Kashmir",
+  "field": "politics",
+  "date": {
+    "earliest": 1965.580822,
+    "latest": 1965.665753,
+    "best": 1965.623288,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2607169"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2607169",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Gibraltar",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q233583",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q233583"
+      ]
+    },
+    {
+      "to": "wd_Q233583",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2607169"
+      ]
+    }
+  ]
+}

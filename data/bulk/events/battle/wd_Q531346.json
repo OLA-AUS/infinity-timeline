@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q531346",
+  "title": "Battle of Valverde",
+  "summary": "1862 battle of the American Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": 1862.136986,
+    "latest": 1862.139726,
+    "best": 1862.138356,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q531346"
+    ]
+  },
+  "end": {
+    "earliest": 1862.139726,
+    "latest": 1862.142466,
+    "best": 1862.141096,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q531346"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q531346",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Valverde",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q531346"
+      ]
+    }
+  ]
+}

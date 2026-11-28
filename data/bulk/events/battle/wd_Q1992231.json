@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1992231",
+  "title": "Battle of Albert",
+  "summary": "1916 part of the battle of the Somme",
+  "field": "politics",
+  "date": {
+    "earliest": 1916.497268,
+    "latest": 1916.5,
+    "best": 1916.498634,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1992231"
+    ]
+  },
+  "end": {
+    "earliest": 1916.530055,
+    "latest": 1916.532787,
+    "best": 1916.531421,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1992231"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1992231",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Albert_(1916)",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q132568",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1992231"
+      ]
+    }
+  ]
+}

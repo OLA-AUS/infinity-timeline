@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2889368",
+  "title": "Battle of Montemurlo",
+  "summary": "1537 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1537.583562,
+    "latest": 1537.586301,
+    "best": 1537.584932,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2889368"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2889368",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Montemurlo",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2452024",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2889368"
+      ]
+    }
+  ]
+}

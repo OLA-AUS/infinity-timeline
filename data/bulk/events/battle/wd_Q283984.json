@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q283984",
+  "title": "Battle of Ihtiman",
+  "summary": "1355 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1355,
+    "latest": 1356,
+    "best": 1355.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q283984"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q283984",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ihtiman",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3622689",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q283984"
+      ]
+    }
+  ]
+}

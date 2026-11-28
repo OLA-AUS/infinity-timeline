@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q16207132",
+  "title": "Battle of Constantinople",
+  "summary": "battle",
+  "field": "politics",
+  "date": {
+    "earliest": 378,
+    "latest": 379,
+    "best": 378.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q16207132"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q16207132",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Constantinople_(378)",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1366196",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q16207132"
+      ]
+    }
+  ]
+}

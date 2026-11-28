@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q200682",
+  "title": "Battle of Queenston Heights",
+  "summary": "war of 1812 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1812.781421,
+    "latest": 1812.784153,
+    "best": 1812.782787,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q200682"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q200682",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Queenston_Heights",
+    "sitelinks": 18,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q26013",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q200682"
+      ]
+    }
+  ]
+}

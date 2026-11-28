@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1438686",
+  "title": "Battle of Plymouth",
+  "summary": "1652 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1652.650273,
+    "latest": 1652.653005,
+    "best": 1652.651639,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1438686"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1438686",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Plymouth_(1652)",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1151913",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1438686"
+      ]
+    }
+  ]
+}

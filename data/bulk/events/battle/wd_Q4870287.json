@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4870287",
+  "title": "Battle of Amanus Pass",
+  "summary": "Roman victory over Parthian army in 39BC",
+  "field": "politics",
+  "date": {
+    "earliest": -39,
+    "latest": -38,
+    "best": -38.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4870287"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4870287",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Amanus_Pass",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q55630237",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4870287"
+      ]
+    }
+  ]
+}

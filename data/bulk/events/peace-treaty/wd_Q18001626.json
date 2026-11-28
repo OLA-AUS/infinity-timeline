@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q18001626",
+  "title": "Minsk Protocol",
+  "summary": "peace treaty",
+  "field": "politics",
+  "date": {
+    "earliest": 2014.676712,
+    "latest": 2014.679452,
+    "best": 2014.678082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q18001626"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q18001626",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Minsk_Protocol",
+    "sitelinks": 29,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q19249259",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q19249259"
+      ]
+    },
+    {
+      "to": "wd_Q19359929",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q18001626"
+      ]
+    }
+  ]
+}

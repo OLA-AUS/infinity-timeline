@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q601359",
+  "title": "Battle of Fort Donelson",
+  "summary": "1862 battle of the American Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": 1862.112329,
+    "latest": 1862.115068,
+    "best": 1862.113699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q601359"
+    ]
+  },
+  "end": {
+    "earliest": 1862.126027,
+    "latest": 1862.128767,
+    "best": 1862.127397,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q601359"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q601359",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Fort_Donelson",
+    "sitelinks": 20,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q601359"
+      ]
+    }
+  ]
+}

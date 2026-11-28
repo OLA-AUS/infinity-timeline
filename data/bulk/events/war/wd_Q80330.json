@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q80330",
+  "title": "English Civil War",
+  "summary": "series of armed conflicts and political machinations between Parliamentarians and Royalists",
+  "field": "politics",
+  "date": {
+    "earliest": 1642,
+    "latest": 1643,
+    "best": 1642.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q80330"
+    ]
+  },
+  "end": {
+    "earliest": 1651.671233,
+    "latest": 1651.673973,
+    "best": 1651.672603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q80330"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q80330",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/English_Civil_War",
+    "sitelinks": 100,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2577772",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q80330"
+      ]
+    }
+  ]
+}

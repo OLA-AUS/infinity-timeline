@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q753193",
+  "name": "Russian-American Company",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1799.515068,
+    "latest": 1799.517808,
+    "best": 1799.516438,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q753193"
+    ]
+  },
+  "ended": {
+    "earliest": 1881,
+    "latest": 1882,
+    "best": 1881.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q753193"
+    ]
+  },
+  "description": "company",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q753193",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Russian-American_Company",
+    "sitelinks": 36,
+    "manualEdits": false
+  }
+}

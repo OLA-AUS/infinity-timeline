@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2597432",
+  "title": "Battle of Modon",
+  "summary": "1500 naval battle between the Venetians and the Ottomans",
+  "field": "politics",
+  "date": {
+    "earliest": 1500.558904,
+    "latest": 1500.561644,
+    "best": 1500.560274,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2597432"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2597432",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Modon_(1500)",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1153331",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2597432"
+      ]
+    }
+  ]
+}

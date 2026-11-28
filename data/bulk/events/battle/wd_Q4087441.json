@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4087441",
+  "title": "Battle of Cantenna",
+  "summary": "71 BC battle",
+  "field": "politics",
+  "date": {
+    "earliest": -71,
+    "latest": -70,
+    "best": -70.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4087441"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4087441",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Cantenna",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q194378",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4087441"
+      ]
+    }
+  ]
+}

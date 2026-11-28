@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q898338",
+  "title": "Battle of Turnhout",
+  "summary": "1789 battle between the Habsburg Monarchy and the Belgian émigré army",
+  "field": "politics",
+  "date": {
+    "earliest": 1789.819178,
+    "latest": 1789.821918,
+    "best": 1789.820548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q898338"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q898338",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Turnhout_(1789)",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q896479",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q898338"
+      ]
+    }
+  ]
+}

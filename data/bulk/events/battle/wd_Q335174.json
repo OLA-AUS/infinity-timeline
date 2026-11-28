@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q335174",
+  "title": "Battle of Vila Velha",
+  "summary": "1762 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1762.758904,
+    "latest": 1762.761644,
+    "best": 1762.760274,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q335174"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q335174",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Vila_Velha",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q335174"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q384091",
+  "title": "Battle of Mukden",
+  "summary": "1905 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1905.09863,
+    "latest": 1905.10137,
+    "best": 1905.1,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q384091"
+    ]
+  },
+  "end": {
+    "earliest": 1905.150685,
+    "latest": 1905.153425,
+    "best": 1905.152055,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q384091"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q384091",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Mukden",
+    "sitelinks": 29,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q159950",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q384091"
+      ]
+    }
+  ]
+}

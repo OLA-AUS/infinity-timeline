@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q656871",
+  "name": "University of Khartoum",
+  "kind": "institution",
+  "field": "science",
+  "founded": {
+    "earliest": 1902,
+    "latest": 1957,
+    "best": 1902.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q656871"
+    ]
+  },
+  "description": "university in Sudan",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q656871",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/University_of_Khartoum",
+    "sitelinks": 28,
+    "conflictingValues": [
+      "+1902-00-0",
+      "+1956-01-0"
+    ],
+    "manualEdits": false
+  }
+}

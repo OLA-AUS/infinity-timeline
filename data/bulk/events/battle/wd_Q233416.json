@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q233416",
+  "title": "Second Battle of St Albans",
+  "summary": "1461 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1461.128767,
+    "latest": 1461.131507,
+    "best": 1461.130137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q233416"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q233416",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Second_Battle_of_St_Albans",
+    "sitelinks": 22,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q127751",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q233416"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q697697",
+  "title": "Battle of Zborov",
+  "summary": "1917 WW1 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1917.49589,
+    "latest": 1917.49863,
+    "best": 1917.49726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q697697"
+    ]
+  },
+  "end": {
+    "earliest": 1917.49863,
+    "latest": 1917.50137,
+    "best": 1917.5,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q697697"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q697697",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Zborov_(1917)",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q690308",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q697697"
+      ]
+    }
+  ]
+}

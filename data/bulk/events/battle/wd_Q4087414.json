@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4087414",
+  "title": "Battle of Beicang",
+  "summary": "1900 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1900.591781,
+    "latest": 1900.594521,
+    "best": 1900.593151,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4087414"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4087414",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Beicang",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150229",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4087414"
+      ]
+    }
+  ]
+}

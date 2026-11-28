@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q508088",
+  "title": "Siege of Olomouc",
+  "summary": "1758 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1758.336986,
+    "latest": 1758.339726,
+    "best": 1758.338356,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q508088"
+    ]
+  },
+  "end": {
+    "earliest": 1758.49863,
+    "latest": 1758.50137,
+    "best": 1758.5,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q508088"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q508088",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Olomouc",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q508088"
+      ]
+    }
+  ]
+}

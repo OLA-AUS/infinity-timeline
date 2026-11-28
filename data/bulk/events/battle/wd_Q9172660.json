@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q9172660",
+  "title": "Battle of Vilnius",
+  "summary": "1702 battle of the Great Northern War",
+  "field": "politics",
+  "date": {
+    "earliest": 1702,
+    "latest": 1703,
+    "best": 1702.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q9172660"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q9172660",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Vilnius_(1702)",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151616",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q9172660"
+      ]
+    }
+  ]
+}

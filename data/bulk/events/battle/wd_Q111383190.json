@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q111383190",
+  "title": "Battle of Slavutych",
+  "summary": "battle in the 2022 Russian invasion of Ukraine",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.208219,
+    "latest": 2022.210959,
+    "best": 2022.209589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q111383190"
+    ]
+  },
+  "end": {
+    "earliest": 2022.232877,
+    "latest": 2022.235616,
+    "best": 2022.234247,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q111383190"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q111383190",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Slavutych",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q110999040",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q111383190"
+      ]
+    }
+  ]
+}

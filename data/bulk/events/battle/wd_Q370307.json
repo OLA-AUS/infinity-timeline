@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q370307",
+  "title": "Battle of Kandahar",
+  "summary": "1880 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1880.666667,
+    "latest": 1880.669399,
+    "best": 1880.668033,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q370307"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q370307",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kandahar_(1880)",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q233507",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q370307"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q709385",
+  "title": "Battle of Nanchang",
+  "summary": "1939 battle of the Second Sino-Japanese war",
+  "field": "politics",
+  "date": {
+    "earliest": 1939.350685,
+    "latest": 1939.353425,
+    "best": 1939.352055,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q709385"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q709385",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Nanchang",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q170314",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q709385"
+      ]
+    }
+  ]
+}

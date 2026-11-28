@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2890489",
+  "title": "Battle of Bouin",
+  "summary": "1793 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1793.928767,
+    "latest": 1793.931507,
+    "best": 1793.930137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2890489"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2890489",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bouin",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8628",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2890489"
+      ]
+    }
+  ]
+}

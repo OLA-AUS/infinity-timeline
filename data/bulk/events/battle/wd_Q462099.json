@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q462099",
+  "title": "Battle of Calven",
+  "summary": "1499 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1499.386301,
+    "latest": 1499.389041,
+    "best": 1499.387671,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q462099"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q462099",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Calven",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q165136",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q462099"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q695057",
+  "title": "Battle of Fehrbellin",
+  "summary": "1675 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1675.487671,
+    "latest": 1675.545205,
+    "best": 1675.489041,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q695057"
+    ]
+  },
+  "end": {
+    "earliest": 1675.490411,
+    "latest": 1675.547945,
+    "best": 1675.491781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q695057"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q695057",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Fehrbellin",
+    "sitelinks": 18,
+    "conflictingValues": [
+      "+1675-06-2",
+      "+1675-07-1"
+    ],
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q166001",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q695057"
+      ]
+    },
+    {
+      "to": "wd_Q646322",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q695057"
+      ]
+    }
+  ]
+}

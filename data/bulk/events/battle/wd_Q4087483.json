@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4087483",
+  "title": "Battle of Yangcun",
+  "summary": "1900 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1900.594521,
+    "latest": 1900.59726,
+    "best": 1900.59589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4087483"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4087483",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Yangcun",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150229",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4087483"
+      ]
+    }
+  ]
+}

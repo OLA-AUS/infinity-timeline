@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q82778",
+  "name": "Pliny the Elder",
+  "kind": "person",
+  "field": "culture",
+  "founded": {
+    "earliest": 20,
+    "latest": 30,
+    "best": 25,
+    "precision": "decade",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q82778"
+    ]
+  },
+  "ended": {
+    "earliest": 79,
+    "latest": 80,
+    "best": 79.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q82778"
+    ]
+  },
+  "description": "Roman military commander and writer (AD23/24–79)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q82778",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pliny_the_Elder",
+    "sitelinks": 127,
+    "manualEdits": false
+  }
+}

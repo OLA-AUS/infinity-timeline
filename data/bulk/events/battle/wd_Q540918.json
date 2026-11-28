@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q540918",
+  "title": "Battle of Ujście",
+  "summary": "1655 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1655.558904,
+    "latest": 1655.561644,
+    "best": 1655.560274,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q540918"
+    ]
+  },
+  "end": {
+    "earliest": 1655.561644,
+    "latest": 1655.564384,
+    "best": 1655.563014,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q540918"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q540918",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Uj%C5%9Bcie",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q654006",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q540918"
+      ]
+    }
+  ]
+}

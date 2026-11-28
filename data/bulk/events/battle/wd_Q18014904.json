@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q18014904",
+  "title": "Battle of Tacna",
+  "summary": "1880 battle in Peru",
+  "field": "politics",
+  "date": {
+    "earliest": 1880.398907,
+    "latest": 1880.401639,
+    "best": 1880.400273,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q18014904"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q18014904",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tacna",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q152004",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q18014904"
+      ]
+    }
+  ]
+}

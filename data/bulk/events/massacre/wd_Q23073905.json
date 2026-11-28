@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q23073905",
+  "title": "Waterloo Bay massacre",
+  "summary": "massacre in Australia",
+  "field": "politics",
+  "date": {
+    "earliest": 1849.372603,
+    "latest": 1849.375342,
+    "best": 1849.373973,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q23073905"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q23073905",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Waterloo_Bay_massacre",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2889339",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q23073905"
+      ]
+    }
+  ]
+}

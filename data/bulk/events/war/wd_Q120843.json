@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q120843",
+  "title": "Second Chechen War",
+  "summary": "war in Chechnya",
+  "field": "politics",
+  "date": {
+    "earliest": 1999.649315,
+    "latest": 1999.652055,
+    "best": 1999.650685,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q120843"
+    ]
+  },
+  "end": {
+    "earliest": 2009.287671,
+    "latest": 2009.290411,
+    "best": 2009.289041,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q120843"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q120843",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Second_Chechen_War",
+    "sitelinks": 64,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q185729",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q185729"
+      ]
+    }
+  ]
+}

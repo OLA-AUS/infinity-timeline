@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q159950",
+  "title": "Russo-Japanese War",
+  "summary": "conflict between the Russian and Japanese empires from 1904 to 1905",
+  "field": "politics",
+  "date": {
+    "earliest": 1904.103825,
+    "latest": 1904.106557,
+    "best": 1904.105191,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q159950"
+    ]
+  },
+  "end": {
+    "earliest": 1905.676712,
+    "latest": 1905.679452,
+    "best": 1905.678082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q159950"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q159950",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Russo-Japanese_War",
+    "sitelinks": 93,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q548067",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q159950"
+      ]
+    }
+  ]
+}

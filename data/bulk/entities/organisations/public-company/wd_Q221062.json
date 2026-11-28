@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q221062",
+  "name": "DuPont",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1802.545205,
+    "latest": 2015.939726,
+    "best": 1802.546575,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q221062"
+    ]
+  },
+  "description": "American multinational chemical company",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q221062",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/DuPont",
+    "sitelinks": 43,
+    "conflictingValues": [
+      "+1802-07-1",
+      "+2015-12-0"
+    ],
+    "manualEdits": false
+  }
+}

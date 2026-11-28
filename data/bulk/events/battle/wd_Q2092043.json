@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2092043",
+  "title": "Battle of Arques",
+  "summary": "1303 battle in France",
+  "field": "politics",
+  "date": {
+    "earliest": 1303.254795,
+    "latest": 1303.257534,
+    "best": 1303.256164,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2092043"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2092043",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Arques_(1303)",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q195983",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2092043"
+      ]
+    }
+  ]
+}

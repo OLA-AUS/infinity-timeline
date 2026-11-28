@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1347209",
+  "title": "Battle of Praga",
+  "summary": "1794 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1794.841096,
+    "latest": 1794.843836,
+    "best": 1794.842466,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1347209"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1347209",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Praga",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q849176",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1347209"
+      ]
+    }
+  ]
+}

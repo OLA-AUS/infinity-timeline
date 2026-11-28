@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q853668",
+  "title": "Battle of Trifanum",
+  "summary": "battle",
+  "field": "politics",
+  "date": {
+    "earliest": -340,
+    "latest": -339,
+    "best": -339.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q853668"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q853668",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Trifanum",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q737907",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q853668"
+      ]
+    }
+  ]
+}

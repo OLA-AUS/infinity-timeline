@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q570204",
+  "title": "Battle of the Kalka River",
+  "summary": "1223 middle ages battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1223.410959,
+    "latest": 1223.413699,
+    "best": 1223.412329,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q570204"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q570204",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Kalka_River",
+    "sitelinks": 49,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2092093",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q570204"
+      ]
+    }
+  ]
+}

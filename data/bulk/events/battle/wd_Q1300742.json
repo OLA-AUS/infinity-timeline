@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1300742",
+  "title": "Battle of Flodden",
+  "summary": "1513 battle during the War of the League of Cambrai between England and Scotland",
+  "field": "politics",
+  "date": {
+    "earliest": 1513.687671,
+    "latest": 1513.690411,
+    "best": 1513.689041,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1300742"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1300742",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Flodden",
+    "sitelinks": 25,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q636365",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1300742"
+      ]
+    }
+  ]
+}

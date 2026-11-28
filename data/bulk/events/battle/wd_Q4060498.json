@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4060498",
+  "title": "Invasion of Åland",
+  "summary": "1918 Swedish/German invasion of the Åland Islands",
+  "field": "politics",
+  "date": {
+    "earliest": 1918.123288,
+    "latest": 1918.126027,
+    "best": 1918.124658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4060498"
+    ]
+  },
+  "end": {
+    "earliest": 1918.665753,
+    "latest": 1918.747945,
+    "best": 1918.706849,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4060498"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4060498",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Invasion_of_%C3%85land",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q211855",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4060498"
+      ]
+    }
+  ]
+}

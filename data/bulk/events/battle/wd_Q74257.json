@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q74257",
+  "title": "Siege of Cassel",
+  "summary": "1762 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1762.747945,
+    "latest": 1762.832877,
+    "best": 1762.790411,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q74257"
+    ]
+  },
+  "end": {
+    "earliest": 1762.832877,
+    "latest": 1762.915068,
+    "best": 1762.873973,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q74257"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q74257",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Cassel_(1762)",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q74257"
+      ]
+    }
+  ]
+}

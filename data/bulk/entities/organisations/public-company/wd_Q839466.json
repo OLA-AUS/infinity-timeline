@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q839466",
+  "name": "Domino's Pizza",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1960,
+    "latest": 1961,
+    "best": 1960.441257,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q839466"
+    ]
+  },
+  "description": "American pizza restaurant chain",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q839466",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Domino%27s",
+    "sitelinks": 57,
+    "conflictingValues": [
+      "+1960-00-0",
+      "+1960-06-1"
+    ],
+    "manualEdits": false
+  }
+}

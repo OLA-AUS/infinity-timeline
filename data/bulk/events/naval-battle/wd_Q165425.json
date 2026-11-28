@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q165425",
+  "title": "Battle of Lepanto",
+  "summary": "1571 naval battle between the Holy League and the Ottoman Empire",
+  "field": "politics",
+  "date": {
+    "earliest": 1571.764384,
+    "latest": 1571.767123,
+    "best": 1571.765753,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q165425"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q165425",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Lepanto",
+    "sitelinks": 72,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q961430",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q165425"
+      ]
+    }
+  ]
+}

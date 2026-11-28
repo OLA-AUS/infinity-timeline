@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4870242",
+  "title": "Battle of Alapan",
+  "summary": "1898 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1898.40274,
+    "latest": 1898.405479,
+    "best": 1898.40411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4870242"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4870242",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Alapan",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q422082",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4870242"
+      ]
+    }
+  ]
+}

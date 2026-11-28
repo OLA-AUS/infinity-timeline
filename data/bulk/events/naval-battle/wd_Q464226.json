@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q464226",
+  "title": "Battle of Lagos",
+  "summary": "1759 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1759.630137,
+    "latest": 1759.632877,
+    "best": 1759.631507,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q464226"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q464226",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Lagos",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q464226"
+      ]
+    }
+  ]
+}

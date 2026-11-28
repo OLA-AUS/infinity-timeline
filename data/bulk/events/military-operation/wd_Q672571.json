@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q672571",
+  "title": "Operation Kutuzov",
+  "summary": "1943 military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 1943.526027,
+    "latest": 1943.528767,
+    "best": 1943.527397,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q672571"
+    ]
+  },
+  "end": {
+    "earliest": 1943.627397,
+    "latest": 1943.630137,
+    "best": 1943.628767,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q672571"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q672571",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Kutuzov",
+    "sitelinks": 29,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q189266",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q672571"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q86458103",
+  "title": "COVID-19 pandemic in Europe",
+  "summary": "ongoing coronavirus pandemic in Europe",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.062842,
+    "latest": 2020.065574,
+    "best": 2020.064208,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q86458103"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q86458103",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_Europe",
+    "sitelinks": 30,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q81068910",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q86458103"
+      ]
+    }
+  ]
+}

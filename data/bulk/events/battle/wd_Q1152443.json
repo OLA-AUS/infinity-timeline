@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1152443",
+  "title": "Battle of Bassignano",
+  "summary": "1745 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1745.736986,
+    "latest": 1745.739726,
+    "best": 1745.738356,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1152443"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1152443",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bassignano",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q32929",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1152443"
+      ]
+    }
+  ]
+}

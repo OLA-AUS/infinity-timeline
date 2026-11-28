@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q154942",
+  "title": "Battle of Königgrätz",
+  "summary": "1866 decisive battle of the Austro-Prussian War",
+  "field": "politics",
+  "date": {
+    "earliest": 1866.50137,
+    "latest": 1866.50411,
+    "best": 1866.50274,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q154942"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q154942",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_K%C3%B6niggr%C3%A4tz",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q153650",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q154942"
+      ]
+    }
+  ]
+}

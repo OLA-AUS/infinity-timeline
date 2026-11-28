@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2498565",
+  "title": "First Battle of Lamia",
+  "summary": "battle of the First Macedonian War",
+  "field": "politics",
+  "date": {
+    "earliest": -209,
+    "latest": -208,
+    "best": -208.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2498565"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2498565",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/First_Battle_of_Lamia",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q75626",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2498565"
+      ]
+    }
+  ]
+}

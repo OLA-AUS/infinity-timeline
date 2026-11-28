@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2887916",
+  "title": "Battle of Aughrim",
+  "summary": "1691 battle in Ireland",
+  "field": "politics",
+  "date": {
+    "earliest": 1691.553425,
+    "latest": 1691.556164,
+    "best": 1691.554795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2887916"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2887916",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Aughrim",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2320981",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2887916"
+      ]
+    }
+  ]
+}

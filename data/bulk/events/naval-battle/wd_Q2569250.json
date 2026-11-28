@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2569250",
+  "title": "Battle of Embata",
+  "summary": "naval battle during the Social War (356 BC)",
+  "field": "politics",
+  "date": {
+    "earliest": -356,
+    "latest": -355,
+    "best": -355.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2569250"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2569250",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Embata",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q387020",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2569250"
+      ]
+    }
+  ]
+}

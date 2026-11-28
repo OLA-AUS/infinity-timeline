@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2011225",
+  "title": "Battle of Polonka",
+  "summary": "1660 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1660.491803,
+    "latest": 1660.494536,
+    "best": 1660.493169,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2011225"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2011225",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Polonka",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q631991",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2011225"
+      ]
+    }
+  ]
+}

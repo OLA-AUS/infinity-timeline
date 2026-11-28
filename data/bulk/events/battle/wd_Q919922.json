@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q919922",
+  "title": "Battle of Majorca",
+  "summary": "battle in the beginning of Spanish civil war in Mallorca (1936)",
+  "field": "politics",
+  "date": {
+    "earliest": 1936.622951,
+    "latest": 1936.625683,
+    "best": 1936.624317,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q919922"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q919922",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Mallorca",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q10859",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q919922"
+      ]
+    }
+  ]
+}

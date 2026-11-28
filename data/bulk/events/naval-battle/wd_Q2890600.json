@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2890600",
+  "title": "Battle of Hudson's Bay",
+  "summary": "naval battle in 1697",
+  "field": "politics",
+  "date": {
+    "earliest": 1697.676712,
+    "latest": 1697.679452,
+    "best": 1697.678082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2890600"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2890600",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Hudson%27s_Bay",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q152218",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2890600"
+      ]
+    }
+  ]
+}

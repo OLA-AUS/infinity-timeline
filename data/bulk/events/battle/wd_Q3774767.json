@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3774767",
+  "title": "Battle of Gythium",
+  "summary": "part of the War against Nabis",
+  "field": "politics",
+  "date": {
+    "earliest": -195,
+    "latest": -194,
+    "best": -194.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3774767"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3774767",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Gythium",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2073517",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3774767"
+      ]
+    }
+  ]
+}

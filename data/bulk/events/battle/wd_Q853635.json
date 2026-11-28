@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q853635",
+  "title": "Battle of Suessula",
+  "summary": "battle",
+  "field": "politics",
+  "date": {
+    "earliest": -343,
+    "latest": -342,
+    "best": -342.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q853635"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q853635",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Suessula",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3782240",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q853635"
+      ]
+    }
+  ]
+}

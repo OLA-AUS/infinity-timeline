@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4871240",
+  "title": "Battle of Hollabrunn",
+  "summary": "1809 combat during the War of the Fifth Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1809,
+    "latest": 1810,
+    "best": 1809.519178,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4871240"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4871240",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Hollabrunn_(1809)",
+    "sitelinks": 6,
+    "conflictingValues": [
+      "+1809-00-0",
+      "+1809-07-0"
+    ],
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q684324",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4871240"
+      ]
+    }
+  ]
+}

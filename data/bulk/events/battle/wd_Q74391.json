@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q74391",
+  "title": "Battle of Nauheim",
+  "summary": "1762 battle of the Seven Years' War",
+  "field": "politics",
+  "date": {
+    "earliest": 1762.660274,
+    "latest": 1762.663014,
+    "best": 1762.661644,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q74391"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q74391",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Nauheim",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q74391"
+      ]
+    }
+  ]
+}

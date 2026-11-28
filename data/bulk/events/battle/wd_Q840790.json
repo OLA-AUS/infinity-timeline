@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q840790",
+  "title": "Battle of Saltanovka",
+  "summary": "1812 battle during the French invasion of Russia",
+  "field": "politics",
+  "date": {
+    "earliest": 1812.557377,
+    "latest": 1812.560109,
+    "best": 1812.558743,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q840790"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q840790",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Saltanovka",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q179250",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q840790"
+      ]
+    }
+  ]
+}

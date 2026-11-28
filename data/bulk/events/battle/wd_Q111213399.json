@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q111213399",
+  "title": "Battle of Brovary",
+  "summary": "battle in the 2022 invasion of Ukraine",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.183562,
+    "latest": 2022.186301,
+    "best": 2022.184932,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q111213399"
+    ]
+  },
+  "end": {
+    "earliest": 2022.246575,
+    "latest": 2022.249315,
+    "best": 2022.247945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q111213399"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q111213399",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Brovary",
+    "sitelinks": 19,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q110999040",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q111213399"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4870744",
+  "title": "Battle of Chuncheon",
+  "summary": "1950 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1950.479452,
+    "latest": 1950.482192,
+    "best": 1950.480822,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4870744"
+    ]
+  },
+  "end": {
+    "earliest": 1950.490411,
+    "latest": 1950.493151,
+    "best": 1950.491781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4870744"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4870744",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Chuncheon",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8663",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4870744"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2363492",
+  "title": "Battle of El Guettar",
+  "summary": "1943 battle in Tunisia",
+  "field": "politics",
+  "date": {
+    "earliest": 1943.221918,
+    "latest": 1943.224658,
+    "best": 1943.223288,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2363492"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2363492",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_El_Guettar",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q852365",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2363492"
+      ]
+    }
+  ]
+}

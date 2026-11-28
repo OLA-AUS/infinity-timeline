@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2984929",
+  "title": "USS Constellation vs La Vengeance",
+  "summary": "1800 action between US and French frigates",
+  "field": "politics",
+  "date": {
+    "earliest": 1800.084932,
+    "latest": 1800.087671,
+    "best": 1800.086301,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2984929"
+    ]
+  },
+  "end": {
+    "earliest": 1800.087671,
+    "latest": 1800.090411,
+    "best": 1800.089041,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2984929"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2984929",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/USS_Constellation_vs_La_Vengeance",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q655480",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2984929"
+      ]
+    }
+  ]
+}

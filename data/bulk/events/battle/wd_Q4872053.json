@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4872053",
+  "title": "Battle of Piraeus",
+  "summary": "battle over the government of Athens in 403 BC",
+  "field": "politics",
+  "date": {
+    "earliest": -403,
+    "latest": -402,
+    "best": -402.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4872053"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4872053",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Piraeus",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6644963",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4872053"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q763004",
+  "title": "Battle of Artenay",
+  "summary": "1870 battle of the Franco-Prussian War",
+  "field": "politics",
+  "date": {
+    "earliest": 1870.772603,
+    "latest": 1870.775342,
+    "best": 1870.773973,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q763004"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q763004",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Artenay",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q46083",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q763004"
+      ]
+    }
+  ]
+}

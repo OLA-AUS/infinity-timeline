@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q551247",
+  "title": "Battle of Lübeck",
+  "summary": "1806 battle during the War of the Fourth Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1806.849315,
+    "latest": 1806.852055,
+    "best": 1806.850685,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q551247"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q551247",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_L%C3%BCbeck",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q605977",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q551247"
+      ]
+    }
+  ]
+}

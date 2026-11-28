@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q551428",
+  "title": "Battle of Beaune-la-Rolande",
+  "summary": "1870 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1870.906849,
+    "latest": 1870.909589,
+    "best": 1870.908219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q551428"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q551428",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Beaune-la-Rolande",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q46083",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q551428"
+      ]
+    }
+  ]
+}

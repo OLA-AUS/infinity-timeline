@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q371620",
+  "title": "First Battle of Benghazi",
+  "summary": "2011 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.123288,
+    "latest": 2011.126027,
+    "best": 2011.124658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q371620"
+    ]
+  },
+  "end": {
+    "earliest": 2011.136986,
+    "latest": 2011.139726,
+    "best": 2011.138356,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q371620"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q371620",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/First_Battle_of_Benghazi",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q81545",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q371620"
+      ]
+    }
+  ]
+}

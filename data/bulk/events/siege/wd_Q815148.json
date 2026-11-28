@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q815148",
+  "title": "Siege of Harfleur",
+  "summary": "siege in 1415",
+  "field": "politics",
+  "date": {
+    "earliest": 1415.627397,
+    "latest": 1415.630137,
+    "best": 1415.628767,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q815148"
+    ]
+  },
+  "end": {
+    "earliest": 1415.723288,
+    "latest": 1415.726027,
+    "best": 1415.724658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q815148"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q815148",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Harfleur",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12551",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q815148"
+      ]
+    }
+  ]
+}

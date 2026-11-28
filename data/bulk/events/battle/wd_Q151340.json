@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q151340",
+  "title": "Battle of France",
+  "summary": "Nazi German invasion of France in 1940",
+  "field": "politics",
+  "date": {
+    "earliest": 1940.355191,
+    "latest": 1940.357923,
+    "best": 1940.356557,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q151340"
+    ]
+  },
+  "end": {
+    "earliest": 1940.480874,
+    "latest": 1940.483607,
+    "best": 1940.48224,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q151340"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q151340",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_France",
+    "sitelinks": 75,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q216184",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q151340"
+      ]
+    }
+  ]
+}

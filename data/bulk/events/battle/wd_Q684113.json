@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q684113",
+  "title": "Battle of Lautulae",
+  "summary": "battle",
+  "field": "politics",
+  "date": {
+    "earliest": -315,
+    "latest": -314,
+    "best": -314.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q684113"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q684113",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Lautulae",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3953988",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q684113"
+      ]
+    }
+  ]
+}

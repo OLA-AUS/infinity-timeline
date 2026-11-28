@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q524989",
+  "name": "NCR Corporation",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1884,
+    "latest": 1975,
+    "best": 1884.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q524989"
+    ]
+  },
+  "description": "American software, consulting and technology company",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q524989",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/NCR_Voyix",
+    "sitelinks": 27,
+    "conflictingValues": [
+      "+1884-01-0",
+      "+1974-00-0"
+    ],
+    "manualEdits": false
+  }
+}

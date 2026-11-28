@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q345678",
+  "name": "Roger Bruce Chaffee",
+  "kind": "person",
+  "field": "politics",
+  "founded": {
+    "earliest": 1935.123288,
+    "latest": 1935.126027,
+    "best": 1935.124658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q345678"
+    ]
+  },
+  "ended": {
+    "earliest": 1967.071233,
+    "latest": 1967.073973,
+    "best": 1967.072603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q345678"
+    ]
+  },
+  "description": "United States Navy commander, NASA astronaut (1935–1967)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q345678",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Roger_B._Chaffee",
+    "sitelinks": 46,
+    "manualEdits": false
+  }
+}

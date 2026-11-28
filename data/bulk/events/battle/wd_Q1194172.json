@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1194172",
+  "title": "Battle of Novi",
+  "summary": "1799 battle during the War of the Second Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1799.619178,
+    "latest": 1799.621918,
+    "best": 1799.620548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1194172"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1194172",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Novi_(1799)",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q26749",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1194172"
+      ]
+    }
+  ]
+}

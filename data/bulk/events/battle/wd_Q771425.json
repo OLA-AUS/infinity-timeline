@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q771425",
+  "title": "Battle of Valutino",
+  "summary": "1812 battle during the French invasion of Russia",
+  "field": "politics",
+  "date": {
+    "earliest": 1812.628415,
+    "latest": 1812.631148,
+    "best": 1812.629781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q771425"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q771425",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Valutino",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q179250",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q771425"
+      ]
+    }
+  ]
+}

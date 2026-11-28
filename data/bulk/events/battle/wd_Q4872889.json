@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4872889",
+  "title": "Battle of the Clearwater",
+  "summary": "1877 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1877.523288,
+    "latest": 1877.526027,
+    "best": 1877.524658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4872889"
+    ]
+  },
+  "end": {
+    "earliest": 1877.526027,
+    "latest": 1877.528767,
+    "best": 1877.527397,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4872889"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4872889",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Clearwater",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1456086",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4872889"
+      ]
+    }
+  ]
+}

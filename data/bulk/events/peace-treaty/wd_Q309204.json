@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q309204",
+  "title": "Camp David Accords",
+  "summary": "1978 political agreement between Egypt and Israel",
+  "field": "politics",
+  "date": {
+    "earliest": 1978.709589,
+    "latest": 1978.712329,
+    "best": 1978.710959,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q309204"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q309204",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Camp_David_Accords",
+    "sitelinks": 50,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1129412",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q1129412"
+      ]
+    }
+  ]
+}

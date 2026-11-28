@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q182530",
+  "title": "Battle of Badajoz",
+  "summary": "1936 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1936.612022,
+    "latest": 1936.614754,
+    "best": 1936.613388,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q182530"
+    ]
+  },
+  "end": {
+    "earliest": 1936.617486,
+    "latest": 1936.620219,
+    "best": 1936.618852,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q182530"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q182530",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Badajoz_(1936)",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q10859",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q182530"
+      ]
+    }
+  ]
+}

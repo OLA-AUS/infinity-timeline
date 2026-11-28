@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q572883",
+  "title": "Battle of Verdun",
+  "summary": "1792 battle during the War of the First Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1792.65847,
+    "latest": 1792.661202,
+    "best": 1792.659836,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q572883"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q572883",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Verdun_(1792)",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q207318",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q572883"
+      ]
+    }
+  ]
+}

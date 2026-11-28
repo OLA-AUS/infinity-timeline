@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q107331319",
+  "title": "Siege of Ighriben",
+  "summary": "siege during the Battle of Annual (1921)",
+  "field": "politics",
+  "date": {
+    "earliest": 1921.539726,
+    "latest": 1921.542466,
+    "best": 1921.541096,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q107331319"
+    ]
+  },
+  "end": {
+    "earliest": 1921.553425,
+    "latest": 1921.556164,
+    "best": 1921.554795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q107331319"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q107331319",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Igueriben",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1138460",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q1138460"
+      ]
+    },
+    {
+      "to": "wd_Q766437",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q107331319"
+      ]
+    }
+  ]
+}

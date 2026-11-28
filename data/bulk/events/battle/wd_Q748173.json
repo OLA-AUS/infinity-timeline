@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q748173",
+  "title": "Battle of Salis",
+  "summary": "1609 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1609.221918,
+    "latest": 1609.224658,
+    "best": 1609.223288,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q748173"
+    ]
+  },
+  "end": {
+    "earliest": 1609.224658,
+    "latest": 1609.227397,
+    "best": 1609.226027,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q748173"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q748173",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Salis",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q598774",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q748173"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q359",
+  "name": "WikiLeaks",
+  "kind": "government",
+  "field": "politics",
+  "founded": {
+    "earliest": 2006.756164,
+    "latest": 2006.758904,
+    "best": 2006.757534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q359"
+    ]
+  },
+  "description": "organization that publishes leaks provided by anonymous sources",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q359",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/WikiLeaks",
+    "sitelinks": 139,
+    "manualEdits": false
+  }
+}

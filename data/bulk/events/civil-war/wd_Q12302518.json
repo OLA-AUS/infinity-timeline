@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q12302518",
+  "title": "Afghan Civil War",
+  "summary": "1996-2001 military conflict in Afghanistan",
+  "field": "politics",
+  "date": {
+    "earliest": 1996.737705,
+    "latest": 1996.740437,
+    "best": 1996.739071,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q12302518"
+    ]
+  },
+  "end": {
+    "earliest": 2001.764384,
+    "latest": 2001.767123,
+    "best": 2001.765753,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q12302518"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q12302518",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Afghan_Civil_War_(1996%E2%80%932001)",
+    "sitelinks": 29,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q182865",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q182865"
+      ]
+    },
+    {
+      "to": "wd_Q185729",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q12302518"
+      ]
+    }
+  ]
+}

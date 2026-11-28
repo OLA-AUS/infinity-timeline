@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q11688220",
+  "title": "Battle of Petelia",
+  "summary": "battle of the 2nd Punic War, in 208 BC",
+  "field": "politics",
+  "date": {
+    "earliest": -208,
+    "latest": -207,
+    "best": -207.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q11688220"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q11688220",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Petelia",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6271",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q11688220"
+      ]
+    }
+  ]
+}

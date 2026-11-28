@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q632926",
+  "title": "Battle of Kranji",
+  "summary": "1942 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1942.106849,
+    "latest": 1942.109589,
+    "best": 1942.108219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q632926"
+    ]
+  },
+  "end": {
+    "earliest": 1942.109589,
+    "latest": 1942.112329,
+    "best": 1942.110959,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q632926"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q632926",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kranji",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q296754",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q632926"
+      ]
+    }
+  ]
+}

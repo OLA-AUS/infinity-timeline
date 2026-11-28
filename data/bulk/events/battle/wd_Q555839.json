@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q555839",
+  "title": "Battle of Berezina",
+  "summary": "1812 battle during the French invasion of Russia",
+  "field": "politics",
+  "date": {
+    "earliest": 1812.901639,
+    "latest": 1812.904372,
+    "best": 1812.903005,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q555839"
+    ]
+  },
+  "end": {
+    "earliest": 1812.909836,
+    "latest": 1812.912568,
+    "best": 1812.911202,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q555839"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q555839",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Berezina",
+    "sitelinks": 32,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q179250",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q555839"
+      ]
+    }
+  ]
+}

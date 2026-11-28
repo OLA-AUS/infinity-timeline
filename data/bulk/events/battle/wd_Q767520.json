@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q767520",
+  "title": "Battle of Upperville",
+  "summary": "1863 American Civil War battle in the Gettysburg Campaign",
+  "field": "politics",
+  "date": {
+    "earliest": 1863.468493,
+    "latest": 1863.471233,
+    "best": 1863.469863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q767520"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q767520",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Upperville",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q767520"
+      ]
+    }
+  ]
+}

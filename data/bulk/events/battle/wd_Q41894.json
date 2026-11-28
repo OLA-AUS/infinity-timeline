@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q41894",
+  "title": "Battle of New Orleans",
+  "summary": "battle of the War of 1812",
+  "field": "politics",
+  "date": {
+    "earliest": 1815.019178,
+    "latest": 1815.021918,
+    "best": 1815.020548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q41894"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q41894",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_New_Orleans",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q26013",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q41894"
+      ]
+    }
+  ]
+}

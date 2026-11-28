@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q492671",
+  "title": "Battle of Triangle Hill",
+  "summary": "battle in 1952",
+  "field": "politics",
+  "date": {
+    "earliest": 1952.784153,
+    "latest": 1952.786885,
+    "best": 1952.785519,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q492671"
+    ]
+  },
+  "end": {
+    "earliest": 1952.898907,
+    "latest": 1952.901639,
+    "best": 1952.900273,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q492671"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q492671",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Triangle_Hill",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8663",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q492671"
+      ]
+    }
+  ]
+}

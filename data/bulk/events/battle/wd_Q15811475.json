@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q15811475",
+  "title": "Battle of Hundheim",
+  "summary": "1866 battle between Prussia and Baden",
+  "field": "politics",
+  "date": {
+    "earliest": 1866.556164,
+    "latest": 1866.558904,
+    "best": 1866.557534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q15811475"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q15811475",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Hundheim",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q153650",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q15811475"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q762",
+  "name": "Leonardo da Vinci",
+  "kind": "person",
+  "field": "politics",
+  "founded": {
+    "earliest": 1452.286885,
+    "latest": 1452.289617,
+    "best": 1452.288251,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q762"
+    ]
+  },
+  "ended": {
+    "earliest": 1519.331507,
+    "latest": 1519.334247,
+    "best": 1519.332877,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q762"
+    ]
+  },
+  "description": "Italian Renaissance polymath (1452−1519)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q762",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+    "sitelinks": 309,
+    "manualEdits": false
+  }
+}

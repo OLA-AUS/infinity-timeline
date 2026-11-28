@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q764793",
+  "title": "Battle of Fornovo",
+  "summary": "1495 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1495.509589,
+    "latest": 1495.512329,
+    "best": 1495.510959,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q764793"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q764793",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Fornovo",
+    "sitelinks": 19,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1355145",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q764793"
+      ]
+    }
+  ]
+}

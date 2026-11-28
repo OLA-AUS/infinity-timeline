@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q644960",
+  "title": "Battle of the Boyne",
+  "summary": "1690 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1690.49589,
+    "latest": 1690.526027,
+    "best": 1690.49726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q644960"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q644960",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Boyne",
+    "sitelinks": 39,
+    "conflictingValues": [
+      "+1690-07-0",
+      "+1690-07-1"
+    ],
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2320981",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q644960"
+      ]
+    }
+  ]
+}

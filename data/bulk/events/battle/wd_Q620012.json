@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q620012",
+  "title": "Siege of Strasbourg",
+  "summary": "siege during the Franco-German war in 1870",
+  "field": "politics",
+  "date": {
+    "earliest": 1870.621918,
+    "latest": 1870.624658,
+    "best": 1870.623288,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q620012"
+    ]
+  },
+  "end": {
+    "earliest": 1870.739726,
+    "latest": 1870.742466,
+    "best": 1870.741096,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q620012"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q620012",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Strasbourg",
+    "sitelinks": 19,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q46083",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q620012"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q18219624",
+  "title": "Siege of Mainz",
+  "summary": "1792 siege during the War of the First Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1792.795082,
+    "latest": 1792.797814,
+    "best": 1792.796448,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q18219624"
+    ]
+  },
+  "end": {
+    "earliest": 1792.803279,
+    "latest": 1792.806011,
+    "best": 1792.804645,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q18219624"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q18219624",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Mainz_(1792)",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q18817",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q18219624"
+      ]
+    }
+  ]
+}

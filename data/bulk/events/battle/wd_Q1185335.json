@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1185335",
+  "title": "Battle of Weihaiwei",
+  "summary": "1895 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1895.052055,
+    "latest": 1895.054795,
+    "best": 1895.053425,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1185335"
+    ]
+  },
+  "end": {
+    "earliest": 1895.115068,
+    "latest": 1895.117808,
+    "best": 1895.116438,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1185335"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1185335",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Weihaiwei",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q178687",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1185335"
+      ]
+    }
+  ]
+}

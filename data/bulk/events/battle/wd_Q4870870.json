@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4870870",
+  "title": "Battle of Didao",
+  "summary": "battle between states of Shu Han and Cao Wei (255)",
+  "field": "politics",
+  "date": {
+    "earliest": 255.665753,
+    "latest": 255.747945,
+    "best": 255.706849,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4870870"
+    ]
+  },
+  "end": {
+    "earliest": 255.860274,
+    "latest": 255.863014,
+    "best": 255.861644,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4870870"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4870870",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Didao",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1195833",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4870870"
+      ]
+    }
+  ]
+}

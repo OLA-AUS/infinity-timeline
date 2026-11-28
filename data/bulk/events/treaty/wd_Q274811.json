@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q274811",
+  "title": "Élysée Treaty",
+  "summary": "treaty",
+  "field": "politics",
+  "date": {
+    "earliest": 1963.057534,
+    "latest": 1963.060274,
+    "best": 1963.058904,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q274811"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q274811",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/%C3%89lys%C3%A9e_Treaty",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q60727566",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q274811"
+      ]
+    }
+  ]
+}

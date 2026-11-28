@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q954923",
+  "title": "Siege of Zhongdu",
+  "summary": "siege in 1215 between the Mongols and the Jurchen Jin Dynasty",
+  "field": "politics",
+  "date": {
+    "earliest": 1215,
+    "latest": 1216,
+    "best": 1215.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q954923"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q954923",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sieges_of_Zhongdu",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1014253",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q954923"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3544422",
+  "title": "Battle of Serres",
+  "summary": "1205 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1205.413699,
+    "latest": 1205.49589,
+    "best": 1205.454795,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3544422"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3544422",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Serres_(1205)",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3544429",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3544422"
+      ]
+    }
+  ]
+}

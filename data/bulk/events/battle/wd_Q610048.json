@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q610048",
+  "title": "Battle of Balikpapan",
+  "summary": "1942 battle of World War II",
+  "field": "politics",
+  "date": {
+    "earliest": 1942.060274,
+    "latest": 1942.063014,
+    "best": 1942.061644,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q610048"
+    ]
+  },
+  "end": {
+    "earliest": 1942.063014,
+    "latest": 1942.065753,
+    "best": 1942.064384,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q610048"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q610048",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Balikpapan_(1942)",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q184425",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q610048"
+      ]
+    }
+  ]
+}

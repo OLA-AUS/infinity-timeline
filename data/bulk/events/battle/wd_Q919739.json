@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q919739",
+  "title": "Battle of Schwechat",
+  "summary": "1848 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1848.827869,
+    "latest": 1848.830601,
+    "best": 1848.829235,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q919739"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q919739",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Schwechat",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q473716",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q919739"
+      ]
+    }
+  ]
+}

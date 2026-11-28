@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4337448",
+  "title": "Siege of Smolensk",
+  "summary": "1654 event",
+  "field": "politics",
+  "date": {
+    "earliest": 1654.413699,
+    "latest": 1654.49589,
+    "best": 1654.454795,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4337448"
+    ]
+  },
+  "end": {
+    "earliest": 1654.726027,
+    "latest": 1654.728767,
+    "best": 1654.727397,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4337448"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4337448",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Smolensk_(1654)",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q631991",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4337448"
+      ]
+    }
+  ]
+}

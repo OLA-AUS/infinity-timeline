@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q124000346",
+  "title": "Gaza war protests in Israel",
+  "summary": "protests",
+  "field": "politics",
+  "date": {
+    "earliest": 2023,
+    "latest": 2024,
+    "best": 2023.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q124000346"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q124000346",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gaza_war_protests_in_Israel",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q123034716",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q124000346"
+      ]
+    }
+  ]
+}
