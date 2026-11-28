@@ -21,10 +21,17 @@ const EVENT_SCHEMA = '../../../schema/event.schema.json';
  * "Directly" keeps the query fast; narrower kinds (e.g. "naval battle") get their own line
  * in the config.
  */
-export function selectionQuery({ cls, occupation, minSitelinks, limit }) {
-  const pattern = occupation ? `?item wdt:P31 wd:Q5 ; wdt:P106 wd:${occupation} .` : `?item wdt:P31 wd:${cls} .`;
+export function selectionQuery({ cls, occupation, property, minSitelinks, limit }) {
+  // A line picks items by type (class), by occupation (people), or — for things Wikidata dates
+  // with a special property rather than a type, like inventions and discoveries (P575) — by
+  // having that property at all.
+  const pattern = occupation
+    ? `?item wdt:P31 wd:Q5 ; wdt:P106 wd:${occupation} .`
+    : property
+      ? `?item wdt:${property} ?when .`
+      : `?item wdt:P31 wd:${cls} .`;
   return `
-SELECT ?item ?sitelinks WHERE {
+SELECT DISTINCT ?item ?sitelinks WHERE {
   ${pattern}
   ?item wikibase:sitelinks ?sitelinks .
   FILTER(?sitelinks >= ${Number(minSitelinks)})
@@ -124,6 +131,9 @@ export function timeRanges(entity, prop) {
     .filter(Boolean);
 }
 
+/** The Wikidata id a config line is about: its class, occupation or date property. */
+export const lineId = (line) => line.class ?? line.occupation ?? line.property;
+
 /** Item ids a property points to (e.g. P361 "part of" → ['Q362']). */
 export function itemTargets(entity, prop) {
   return statements(entity, prop)
@@ -153,18 +163,28 @@ function provenanceFor(entity, { retrievedAt, sitelinks, conflicting, wikipedia 
 /**
  * An event item → our event JSON, or null (no English name, no usable date, or before minYear).
  * The date is "point in time" (P585) or "start time" (P580), whichever is more precise; if an
- * item has neither, "inception" (P571). "End time" (P582) becomes the end.
+ * item has neither, "inception" (P571). "End time" (P582) becomes the end, or "dissolved" (P576)
+ * for things like states and dynasties. A line that picks items by a date property (e.g. P575
+ * "time of discovery or invention") uses that property as the date.
  */
-export function entityToEvent(entity, { field, retrievedAt, sitelinks, minYear = -Infinity }) {
+export function entityToEvent(entity, { field, retrievedAt, sitelinks, minYear = -Infinity, dateProp }) {
   const b = basics(entity);
   if (!b) return null;
+  if (dateProp) {
+    const main = mergeValues(timeRanges(entity, dateProp), entity.id);
+    if (!main || main.date.best < minYear) return null;
+    const ev = { $schema: EVENT_SCHEMA, id: `wd_${entity.id}`, title: b.label, summary: b.description, field, date: main.date, topicIds: [] };
+    ev.provenance = provenanceFor(entity, { retrievedAt, sitelinks, conflicting: main.conflicting, wikipedia: b.wikipedia });
+    return ev;
+  }
   const points = timeRanges(entity, 'P585');
   const starts = timeRanges(entity, 'P580');
   let chosen = starts.length && (!points.length || finest(starts) < finest(points)) ? starts : points;
   if (!chosen.length) chosen = timeRanges(entity, 'P571');
   const main = mergeValues(chosen, entity.id);
   if (!main || main.date.best < minYear) return null;
-  const end = mergeValues(timeRanges(entity, 'P582'), entity.id);
+  const endTimes = timeRanges(entity, 'P582');
+  const end = mergeValues(endTimes.length ? endTimes : timeRanges(entity, 'P576'), entity.id);
 
   const event = { $schema: EVENT_SCHEMA, id: `wd_${entity.id}`, title: b.label, summary: b.description, field, date: main.date };
   if (end && end.date.best >= main.date.best) event.end = end.date;

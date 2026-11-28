@@ -39,6 +39,7 @@ import {
   entityToEntity,
   entityToEvent,
   labelMatches,
+  lineId,
   parseSelectionRows,
   relationBindings,
   scaled,
@@ -166,21 +167,21 @@ function writeItem(file, data, previousPath) {
 // ---- Steps ---------------------------------------------------------------------------
 
 /** Step 1: check the config's ids against Wikidata's English names. Returns the usable lines. */
-async function checkedLines(lines, idKey) {
-  const items = await fetchItems(lines.map((l) => l[idKey]), { props: 'labels' });
+async function checkedLines(lines) {
+  const items = await fetchItems(lines.map(lineId), { props: 'labels' });
   return lines.filter((l) => {
-    const actual = items.get(l[idKey])?.labels?.en?.value;
+    const actual = items.get(lineId(l))?.labels?.en?.value;
     if (labelMatches(l.label, actual)) return true;
-    console.warn(`⚠ Skipping "${l.label}": Wikidata calls ${l[idKey]} "${actual ?? '(missing)'}". Fix the id in data/import/wikidata-all.json.`);
+    console.warn(`⚠ Skipping "${l.label}": Wikidata calls ${lineId(l)} "${actual ?? '(missing)'}". Fix the id in data/import/wikidata-all.json.`);
     return false;
   });
 }
 
 /** Step 2: pick items for each line. */
-async function pick(lines, idKey) {
+async function pick(lines) {
   const picks = [];
   for (const line of lines) {
-    const q = selectionQuery({ cls: idKey === 'class' ? line.class : undefined, occupation: idKey === 'occupation' ? line.occupation : undefined, minSitelinks: line.minSitelinks, limit: scaled(line.limit, SCALE) });
+    const q = selectionQuery({ cls: line.class, occupation: line.occupation, property: line.property, minSitelinks: line.minSitelinks, limit: scaled(line.limit, SCALE) });
     try {
       const rows = parseSelectionRows(await sparql(q));
       console.log(`  ${line.label}: ${rows.length}`);
@@ -195,8 +196,8 @@ async function pick(lines, idKey) {
 
 async function importEvents(alreadyHave) {
   console.log('\nEvents');
-  const lines = await checkedLines(CONFIG.events, 'class');
-  const picks = await pick(lines, 'class');
+  const lines = await checkedLines(CONFIG.events);
+  const picks = await pick(lines);
   const assigned = assignItems(picks, { skip: takenByOthers('events') });
   claim('events', assigned);
   console.log(`  ${assigned.size} events to fetch`);
@@ -206,7 +207,7 @@ async function importEvents(alreadyHave) {
   const events = new Map();
   for (const [qid, { line, sitelinks }] of assigned) {
     const e = items.get(qid);
-    const ev = e && entityToEvent(e, { field: line.field, retrievedAt: today, sitelinks, minYear: CONFIG.minYear });
+    const ev = e && entityToEvent(e, { field: line.field, retrievedAt: today, sitelinks, minYear: CONFIG.minYear, dateProp: line.property });
     if (!ev) {
       stats.skipped++;
       continue;
@@ -227,8 +228,8 @@ async function importEvents(alreadyHave) {
 
 async function importEntities(section, idKey, folder, kindOf) {
   console.log(`\n${folder[0].toUpperCase()}${folder.slice(1)}`);
-  const lines = await checkedLines(CONFIG[section], idKey);
-  const picks = await pick(lines, idKey);
+  const lines = await checkedLines(CONFIG[section]);
+  const picks = await pick(lines);
   const existing = existingQids(path.join(BULK, 'entities', folder));
   const assigned = assignItems(picks, { skip: takenByOthers(folder) });
   claim(folder, assigned);

@@ -22,7 +22,7 @@ Two importers fill the river with real dates. Both open a pull request rather th
 
 An item that fits several lines is filed under the first. Every Wikidata item lives in exactly one place (curated events, bulk events, organisations or people), so ids never clash.
 
-Dates: events use "point in time" or "start time" (whichever is more precise), else "inception"; "end time" is the end. People sit at birth and end at death; organisations at founding and end when dissolved. Deprecated values are ignored, preferred ones win, and "earliest/latest date" qualifiers widen the glowing span. Anything before `minYear` (3500 BCE) is skipped for now: the river doesn't reach deep time yet.
+Dates: events use "point in time" or "start time" (whichever is more precise), else "inception"; "end time" is the end, or "dissolved" for states, empires and dynasties (so they show as spans). A line with `"property"` instead of `"class"` (e.g. P575, time of discovery or invention) picks every item with that date and uses it. People sit at birth and end at death; organisations at founding and end when dissolved. Deprecated values are ignored, preferred ones win, and "earliest/latest date" qualifiers widen the glowing span. Anything before `minYear` (3500 BCE) is skipped for now: the river doesn't reach deep time yet.
 
 **Calendars.** Wikidata stores many older dates in the Julian calendar. Following Wikipedia's convention, dates before the Gregorian reform (15 October 1582) stay as written (the Battle of Hastings is 14 October 1066), and Julian dates after it are converted to the modern calendar, so later dates all line up (Jacob Bernoulli: 27 December 1654 Julian → 6 January 1655).
 
