@@ -39,7 +39,7 @@ concurrency:
 jobs:
   import:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 330 # GitHub allows up to 6 hours; run events, organisations and people separately for big configs
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
