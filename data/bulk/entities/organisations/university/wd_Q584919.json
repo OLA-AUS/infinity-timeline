@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q584919",
+  "name": "University of Madrid",
+  "kind": "institution",
+  "field": "science",
+  "founded": {
+    "earliest": 1943.572603,
+    "latest": 1943.575342,
+    "best": 1943.573973,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q584919"
+    ]
+  },
+  "ended": {
+    "earliest": 1970,
+    "latest": 1971,
+    "best": 1970.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q584919"
+    ]
+  },
+  "description": "former name of the Complutense University of Madrid (1943-1970)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q584919",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Central_University_of_Madrid",
+    "sitelinks": 11,
+    "manualEdits": false
+  }
+}

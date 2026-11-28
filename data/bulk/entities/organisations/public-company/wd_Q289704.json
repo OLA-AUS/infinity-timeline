@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q289704",
+  "name": "Old Mutual",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1845,
+    "latest": 2000,
+    "best": 1845.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q289704"
+    ]
+  },
+  "description": "pan-African investment, savings, insurance, and banking group",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q289704",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Old_Mutual",
+    "sitelinks": 16,
+    "conflictingValues": [
+      "+1845-01-0",
+      "+1885-00-0",
+      "+1999-00-0"
+    ],
+    "manualEdits": false
+  }
+}

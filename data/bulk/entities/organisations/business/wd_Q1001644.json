@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q1001644",
+  "name": "Budweiser Budvar",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1895,
+    "latest": 1968,
+    "best": 1895.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1001644"
+    ]
+  },
+  "description": "brewery in České Budějovice, Czechia",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1001644",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Budweiser_Budvar_Brewery",
+    "sitelinks": 25,
+    "conflictingValues": [
+      "+1895-01-0",
+      "+1967-00-0"
+    ],
+    "manualEdits": false
+  }
+}

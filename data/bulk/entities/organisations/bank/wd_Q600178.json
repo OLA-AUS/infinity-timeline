@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q600178",
+  "name": "The Hongkong and Shanghai Banking Corporation Limited",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1865.167123,
+    "latest": 1868,
+    "best": 1865.168493,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q600178"
+    ]
+  },
+  "description": "banking services company based in Hong Kong",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q600178",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/HSBC_Hong_Kong",
+    "sitelinks": 14,
+    "conflictingValues": [
+      "+1865-03-0",
+      "+1867-00-0"
+    ],
+    "manualEdits": false
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q267949",
+  "name": "Westwood Studios",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1985,
+    "latest": 1993,
+    "best": 1985.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q267949"
+    ]
+  },
+  "ended": {
+    "earliest": 2004,
+    "latest": 2005,
+    "best": 2004.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q267949"
+    ]
+  },
+  "description": "American video game developer",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q267949",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Westwood_Studios",
+    "sitelinks": 27,
+    "conflictingValues": [
+      "+1985-01-0",
+      "+1992-00-0"
+    ],
+    "manualEdits": false
+  }
+}

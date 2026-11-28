@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q3551587",
+  "name": "University of France",
+  "kind": "institution",
+  "field": "science",
+  "founded": {
+    "earliest": 1806.353425,
+    "latest": 1808.210383,
+    "best": 1806.354795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3551587"
+    ]
+  },
+  "description": "former university in France",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3551587",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/University_of_France",
+    "sitelinks": 13,
+    "conflictingValues": [
+      "+1806-05-1",
+      "+1808-03-1"
+    ],
+    "manualEdits": false
+  }
+}

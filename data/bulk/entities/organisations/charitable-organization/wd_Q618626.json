@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q618626",
+  "name": "Gladstone's Library",
+  "kind": "funder",
+  "field": "economics",
+  "founded": {
+    "earliest": 1890,
+    "latest": 1900,
+    "best": 1890.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q618626"
+    ]
+  },
+  "description": "residential library in Hawarden, Wales",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q618626",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gladstone%27s_Library",
+    "sitelinks": 7,
+    "conflictingValues": [
+      "+1890-00-0",
+      "+1899-00-0"
+    ],
+    "manualEdits": false
+  }
+}

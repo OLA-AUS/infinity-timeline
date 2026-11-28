@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q1797817",
+  "name": "Hampton University",
+  "kind": "institution",
+  "field": "science",
+  "founded": {
+    "earliest": 1868,
+    "latest": 1985,
+    "best": 1868.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1797817"
+    ]
+  },
+  "description": "historically black university in Virginia",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1797817",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hampton_University",
+    "sitelinks": 11,
+    "conflictingValues": [
+      "+1868-01-0",
+      "+1930-00-0",
+      "+1984-00-0"
+    ],
+    "manualEdits": false
+  }
+}

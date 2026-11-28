@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q101859",
+  "name": "VfL Wolfsburg",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1945.69589,
+    "latest": 2001.043836,
+    "best": 1945.69726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q101859"
+    ]
+  },
+  "description": "association football club from Wolfsburg, Lower Saxony, Germany",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q101859",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/VfL_Wolfsburg",
+    "sitelinks": 81,
+    "conflictingValues": [
+      "+1945-09-1",
+      "+2001-01-1"
+    ],
+    "manualEdits": false
+  }
+}

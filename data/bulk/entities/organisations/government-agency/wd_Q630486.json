@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q630486",
+  "name": "Metsähallitus",
+  "kind": "government",
+  "field": "politics",
+  "founded": {
+    "earliest": 1851,
+    "latest": 1860,
+    "best": 1851.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q630486"
+    ]
+  },
+  "description": "state-owned enterprise in Finland",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q630486",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mets%C3%A4hallitus",
+    "sitelinks": 13,
+    "conflictingValues": [
+      "+1851-00-0",
+      "+1859-00-0"
+    ],
+    "manualEdits": false
+  }
+}

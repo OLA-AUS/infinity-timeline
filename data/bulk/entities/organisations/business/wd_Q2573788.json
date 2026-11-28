@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q2573788",
+  "name": "ALROSA Air Company",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 2000,
+    "latest": 2004,
+    "best": 2000.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2573788"
+    ]
+  },
+  "description": "airline based in Mirny, Russia",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2573788",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Alrosa_(airline)",
+    "sitelinks": 23,
+    "conflictingValues": [
+      "+2000-00-0",
+      "+2003-00-0"
+    ],
+    "manualEdits": false
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q62299",
+  "name": "Jolla",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 2011,
+    "latest": 2024,
+    "best": 2011.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q62299"
+    ]
+  },
+  "ended": {
+    "earliest": 2023,
+    "latest": 2024,
+    "best": 2023.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q62299"
+    ]
+  },
+  "description": "Finland-based developer of smartphones",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q62299",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jolla",
+    "sitelinks": 25,
+    "conflictingValues": [
+      "+2011-00-0",
+      "+2023-00-0"
+    ],
+    "manualEdits": false
+  }
+}

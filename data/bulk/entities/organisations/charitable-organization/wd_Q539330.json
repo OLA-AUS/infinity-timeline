@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q539330",
+  "name": "Brighton College",
+  "kind": "funder",
+  "field": "economics",
+  "founded": {
+    "earliest": 1845,
+    "latest": 1919.00274,
+    "best": 1919.00137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q539330"
+    ]
+  },
+  "description": "school in Brighton and Hove, UK",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q539330",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Brighton_College",
+    "sitelinks": 6,
+    "conflictingValues": [
+      "+1845-00-0",
+      "+1919-01-0"
+    ],
+    "manualEdits": false
+  }
+}

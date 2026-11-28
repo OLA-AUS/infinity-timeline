@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q59114",
+  "name": "Constructor University Bremen",
+  "kind": "institution",
+  "field": "science",
+  "founded": {
+    "earliest": 2001,
+    "latest": 2023,
+    "best": 2001.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q59114"
+    ]
+  },
+  "description": "university",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q59114",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Constructor_University",
+    "sitelinks": 19,
+    "conflictingValues": [
+      "+2001-00-0",
+      "+2022-00-0"
+    ],
+    "manualEdits": false
+  }
+}
