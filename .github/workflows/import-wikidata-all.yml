@@ -1,0 +1,75 @@
+# Imports events, organisations and people from all of history out of Wikidata
+# (npm run import:all, following data/import/wikidata-all.json) and opens a pull request with
+# the result, so the data is reviewed like any other edit. Never pushes to main directly.
+#
+# Run it by hand: GitHub → Actions → "Import all history from Wikidata" → Run workflow.
+#   • what:  all / events / organisations / people
+#   • scale: 1 = the full config; 0.1 = a tenth of each limit (a quick trial run)
+# A full run takes roughly 20–40 minutes.
+#
+# One-time setup (same as the WW2 import):
+#   • Settings → Actions → General → Workflow permissions →
+#     tick "Allow GitHub Actions to create and approve pull requests".
+#   • Optional: Settings → Secrets and variables → Actions → Variables →
+#     WIKIDATA_USER_AGENT = "your-project/1.0 (contact@example.org)".
+# Note: pull requests opened by this workflow don't trigger other workflows (a GitHub rule),
+# so the checks run here, before the pull request is opened.
+name: Import all history from Wikidata
+
+on:
+  workflow_dispatch:
+    inputs:
+      what:
+        description: What to import
+        type: choice
+        options: [all, events, organisations, people]
+        default: all
+      scale:
+        description: Size (1 = full config, 0.1 = a tenth, for a trial run)
+        default: '1'
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: import-wikidata-all
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Import
+        run: npm run import:all -- --only "${{ inputs.what }}" --scale "${{ inputs.scale }}"
+        env:
+          WIKIDATA_USER_AGENT: ${{ vars.WIKIDATA_USER_AGENT }}
+      - name: Check
+        run: npm run validate:data && npm test
+      - name: Open a pull request if anything changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain data/)" ]; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          stamp="$(date -u +%Y-%m-%d-%H%M)"
+          branch="data/wikidata-all-${{ inputs.what }}-$stamp"
+          count="$(git status --porcelain data/ | wc -l | tr -d ' ')"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add data/
+          git commit -q -m "Data: import ${{ inputs.what }} from Wikidata (scale ${{ inputs.scale }})"
+          git push -u origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "Data: ${{ inputs.what }} from Wikidata, scale ${{ inputs.scale }} ($count files)" \
+            --body "Automatic import from Wikidata (\`npm run import:all -- --only ${{ inputs.what }} --scale ${{ inputs.scale }}\`), following \`data/import/wikidata-all.json\`. Files go to \`data/bulk/\`. The import log (Actions tab) lists any config lines that were skipped because a Wikidata id didn't match its name. Files marked \`manualEdits: true\` were left alone. Spot-check a few items against Wikidata before merging."

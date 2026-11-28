@@ -60,7 +60,10 @@ export interface Entity {
   kind: EntityKind;
   field: Field;
   founded: FuzzyDate; // born / founded — its position on the river
+  ended?: FuzzyDate; // died / dissolved, if it has
   description: string;
+  /** Where an imported record came from (same shape as an event's). */
+  provenance?: TimelineEvent['provenance'];
   demo?: boolean; // true = fictional placeholder; the UI says so
   /** Set only for people in a personal space (src/lib/personal.ts). Never in data/ files. */
   space?: SpaceTag;

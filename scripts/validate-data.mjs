@@ -27,6 +27,9 @@ const KINDS = [
   { kind: 'event', dir: 'events', check: checkEvent },
   { kind: 'entity', dir: 'entities', check: checkEntity },
   { kind: 'source', dir: 'sources', check: checkSource },
+  // The big all-history import (npm run import:all) lives in data/bulk/ — see docs/IMPORTING.md.
+  { kind: 'event', dir: 'bulk/events', check: checkEvent },
+  { kind: 'entity', dir: 'bulk/entities', check: checkEntity },
 ];
 
 const problems = [];
@@ -51,7 +54,7 @@ for (const p of problems) {
   if (inCI) console.log(`::error file=${p.path}::${p.message}`);
   console.log(`✗ ${p.path}: ${p.message}`);
 }
-const counts = KINDS.map(({ kind }) => `${files.filter((f) => f.kind === kind).length} ${kind}${kind === 'entity' ? ' files' : 's'}`).join(', ');
+const counts = ['event', 'entity', 'source'].map((kind) => `${files.filter((f) => f.kind === kind).length} ${kind}${kind === 'entity' ? ' files' : 's'}`).join(', ');
 if (problems.length) {
   console.log(`\n${problems.length} problem(s) in data/ (${counts}).`);
   process.exit(1);
