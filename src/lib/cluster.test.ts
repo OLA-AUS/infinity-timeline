@@ -135,3 +135,24 @@ describe('search', () => {
     expect(r.eventId).toBe('ev_moon');
   });
 });
+
+describe('screen budget', () => {
+  const item = (id: string, x: number, importance: number, pinned = false) => ({ id, x, y: 100, r: 5, importance, major: true, pinned, labelW: 10, labelH: 10 });
+  const many = Array.from({ length: 50 }, (_, i) => item(`e${i}`, i * 100, i));
+
+  it('keeps only the most important bubbles and turns the rest into dots', () => {
+    const p = planScreen(many, { minRadius: 1, gap: 0, maxBubbles: 10 });
+    expect(p.bubbles.map((b) => b.id)).toEqual(Array.from({ length: 10 }, (_, i) => `e${49 - i}`));
+    expect(p.faint).toHaveLength(40);
+  });
+
+  it('always keeps a pinned (highlighted) bubble, even if unimportant', () => {
+    const p = planScreen([...many, item('mine', 9999, 0, true)], { minRadius: 1, gap: 0, maxBubbles: 5 });
+    expect(p.bubbles[0].id).toBe('mine');
+  });
+
+  it('caps labels', () => {
+    const p = planScreen(many, { minRadius: 1, gap: 0, maxLabels: 7 });
+    expect(p.bubbles.filter((b) => b.showLabel)).toHaveLength(7);
+  });
+});

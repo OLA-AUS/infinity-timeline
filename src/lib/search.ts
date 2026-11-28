@@ -20,6 +20,8 @@ export interface SearchResult {
   date: FuzzyDate; // where on the river it lives
   eventId?: string; // for claims: the event its debate hangs off
   score: number;
+  /** For items from the bulk import that aren't loaded yet: which tile to fetch first (src/lib/bulk.ts). */
+  tile?: number;
 }
 
 /** Lower-case and strip accents, so "Écrit" matches "ecrit". */
@@ -40,7 +42,7 @@ function matchScore(text: string, words: string[], weight: number): number {
 }
 
 /** Best match of the query against a title (counts more) and some extra text. */
-function score(title: string, extra: string, words: string[]): number {
+export function score(title: string, extra: string, words: string[]): number {
   const inTitle = matchScore(title, words, 2);
   if (inTitle) return inTitle;
   return matchScore(`${title} ${extra}`, words, 1);
