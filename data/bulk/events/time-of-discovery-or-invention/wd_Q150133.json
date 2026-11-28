@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q150133",
+  "title": "2804 Yrjö",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1941.29589,
+    "latest": 1941.29863,
+    "best": 1941.29726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q150133"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q150133",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2804_Yrj%C3%B6",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150136",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q150133"
+      ]
+    }
+  ]
+}

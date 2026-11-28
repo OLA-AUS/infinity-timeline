@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140647",
+  "title": "1545 Thernöe",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1941.786301,
+    "latest": 1941.789041,
+    "best": 1941.787671,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140647"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140647",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1545_Thern%C3%B6e",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140659",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140647"
+      ]
+    }
+  ]
+}

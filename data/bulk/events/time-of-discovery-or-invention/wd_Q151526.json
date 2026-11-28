@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q151526",
+  "title": "341 California",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1892.73224,
+    "latest": 1892.734973,
+    "best": 1892.733607,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q151526"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q151526",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/341_California",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151541",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q151526"
+      ]
+    }
+  ]
+}

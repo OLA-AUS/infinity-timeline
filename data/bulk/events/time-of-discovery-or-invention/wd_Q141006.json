@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141006",
+  "title": "1577 Reiss",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1949.049315,
+    "latest": 1949.052055,
+    "best": 1949.050685,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141006"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141006",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1577_Reiss",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141009",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141006"
+      ]
+    }
+  ]
+}

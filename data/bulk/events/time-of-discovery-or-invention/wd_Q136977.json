@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136977",
+  "title": "1205 Ebella",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1931.761644,
+    "latest": 1931.764384,
+    "best": 1931.763014,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136977"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136977",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1205_Ebella",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136984",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136977"
+      ]
+    }
+  ]
+}

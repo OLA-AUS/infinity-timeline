@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q150976",
+  "title": "318 Magdalena",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1891.728767,
+    "latest": 1891.731507,
+    "best": 1891.730137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q150976"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q150976",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/318_Magdalena",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150993",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q150976"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138283",
+  "title": "1352 Wawel",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1935.090411,
+    "latest": 1935.093151,
+    "best": 1935.091781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138283"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138283",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1352_Wawel",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138290",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138290"
+      ]
+    }
+  ]
+}

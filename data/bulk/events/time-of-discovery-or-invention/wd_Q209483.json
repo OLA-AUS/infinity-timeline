@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q209483",
+  "title": "93 Minerva",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1867.643836,
+    "latest": 1867.646575,
+    "best": 1867.645205,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q209483"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q209483",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/93_Minerva",
+    "sitelinks": 48,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q208090",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q208090"
+      ]
+    }
+  ]
+}

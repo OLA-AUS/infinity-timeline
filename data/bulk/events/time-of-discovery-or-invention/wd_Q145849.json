@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q145849",
+  "title": "1915 Quetzálcoatl",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1953.183562,
+    "latest": 1953.186301,
+    "best": 1953.184932,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q145849"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q145849",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1915_Quetz%C3%A1lcoatl",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q145859",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q145849"
+      ]
+    }
+  ]
+}

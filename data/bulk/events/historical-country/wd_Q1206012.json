@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1206012",
+  "title": "German Reich",
+  "summary": "official name for the German nation state from 1871 to 1945, and name of Germany until 1949",
+  "field": "politics",
+  "date": {
+    "earliest": 1871,
+    "latest": 1871.049315,
+    "best": 1871.00137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1206012"
+    ]
+  },
+  "end": {
+    "earliest": 1949.389041,
+    "latest": 1949.767123,
+    "best": 1949.390411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1206012"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1206012",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/German_Reich",
+    "sitelinks": 51,
+    "conflictingValues": [
+      "+1871-01-0",
+      "+1871-01-1"
+    ],
+    "manualEdits": false
+  }
+}

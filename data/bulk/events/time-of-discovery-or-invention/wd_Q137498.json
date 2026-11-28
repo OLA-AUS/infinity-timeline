@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137498",
+  "title": "1274 Delportia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1932.907104,
+    "latest": 1932.909836,
+    "best": 1932.90847,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137498"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137498",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1274_Delportia",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137505",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137498"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q154671",
+  "title": "480 Hansa",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1901.383562,
+    "latest": 1901.386301,
+    "best": 1901.384932,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q154671"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q154671",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/480_Hansa",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q154710",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q154671"
+      ]
+    }
+  ]
+}

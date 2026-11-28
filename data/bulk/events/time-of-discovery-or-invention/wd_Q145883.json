@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q145883",
+  "title": "1917 Cuyo",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1968,
+    "latest": 1968.002732,
+    "best": 1968.001366,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q145883"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q145883",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1917_Cuyo",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q145891",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q145883"
+      ]
+    }
+  ]
+}

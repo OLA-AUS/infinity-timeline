@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q145859",
+  "title": "1916 Boreas",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1953.665753,
+    "latest": 1953.668493,
+    "best": 1953.667123,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q145859"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q145859",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1916_Boreas",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q145883",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q145859"
+      ]
+    }
+  ]
+}

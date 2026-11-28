@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q146613",
+  "title": "1998 Titius",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1938.147945,
+    "latest": 1938.150685,
+    "best": 1938.149315,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q146613"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q146613",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1998_Titius",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q734327",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q146613"
+      ]
+    }
+  ]
+}

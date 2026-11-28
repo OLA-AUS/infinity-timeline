@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q173708",
+  "title": "Perseids",
+  "summary": "prolific meteor shower associated with the comet Swift-Tuttle",
+  "field": "science",
+  "date": {
+    "earliest": -36,
+    "latest": -35,
+    "best": -35.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q173708"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q173708",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Perseids",
+    "sitelinks": 64,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q126026",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q173708"
+      ]
+    }
+  ]
+}

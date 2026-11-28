@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140824",
+  "title": "1561 Fricke",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1941.123288,
+    "latest": 1941.126027,
+    "best": 1941.124658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140824"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140824",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1561_Fricke",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140827",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140824"
+      ]
+    }
+  ]
+}

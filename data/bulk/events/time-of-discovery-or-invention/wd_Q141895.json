@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141895",
+  "title": "1649 Fabre",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1951.156164,
+    "latest": 1951.158904,
+    "best": 1951.157534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141895"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141895",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1649_Fabre",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141912",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141895"
+      ]
+    }
+  ]
+}

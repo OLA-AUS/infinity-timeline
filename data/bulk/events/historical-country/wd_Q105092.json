@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q105092",
+  "title": "Kingdom of Mercia",
+  "summary": "one of the kingdoms of the Anglo-Saxon Heptarchy",
+  "field": "politics",
+  "date": {
+    "earliest": 527,
+    "latest": 528,
+    "best": 527.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q105092"
+    ]
+  },
+  "end": {
+    "earliest": 918,
+    "latest": 919,
+    "best": 918.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q105092"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q105092",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mercia",
+    "sitelinks": 69,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q105313",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q105313"
+      ]
+    }
+  ]
+}

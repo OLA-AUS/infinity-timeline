@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q148000",
+  "title": "218 Bianca",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1880.674863,
+    "latest": 1880.677596,
+    "best": 1880.67623,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q148000"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q148000",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/218_Bianca",
+    "sitelinks": 47,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q148050",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q148000"
+      ]
+    }
+  ]
+}

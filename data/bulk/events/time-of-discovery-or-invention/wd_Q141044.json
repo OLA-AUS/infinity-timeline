@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141044",
+  "title": "158 Koronis",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1876.008197,
+    "latest": 1876.010929,
+    "best": 1876.009563,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141044"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141044",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/158_Koronis",
+    "sitelinks": 48,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141165",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141044"
+      ]
+    }
+  ]
+}

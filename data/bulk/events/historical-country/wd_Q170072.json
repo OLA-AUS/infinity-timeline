@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q170072",
+  "title": "Dutch Republic",
+  "summary": "predecessor state of the Netherlands (1581–1795)",
+  "field": "politics",
+  "date": {
+    "earliest": 1581.564384,
+    "latest": 1581.567123,
+    "best": 1581.565753,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q170072"
+    ]
+  },
+  "end": {
+    "earliest": 1795.049315,
+    "latest": 1795.052055,
+    "best": 1795.050685,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q170072"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q170072",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Dutch_Republic",
+    "sitelinks": 82,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q188553",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q170072"
+      ]
+    }
+  ]
+}

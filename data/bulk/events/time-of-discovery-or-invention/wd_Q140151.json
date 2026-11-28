@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140151",
+  "title": "1501 Baade",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1938.8,
+    "latest": 1938.80274,
+    "best": 1938.80137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140151"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140151",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1501_Baade",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140164",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140151"
+      ]
+    }
+  ]
+}

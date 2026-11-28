@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q154499",
+  "title": "458 Hercynia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1900.720548,
+    "latest": 1900.723288,
+    "best": 1900.721918,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q154499"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q154499",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/458_Hercynia",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q154525",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q154499"
+      ]
+    }
+  ]
+}

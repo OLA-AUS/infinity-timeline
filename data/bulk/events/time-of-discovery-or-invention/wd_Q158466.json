@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q158466",
+  "title": "984 Gretia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1922.652055,
+    "latest": 1922.654795,
+    "best": 1922.653425,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q158466"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q158466",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/984_Gretia",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q158471",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q158466"
+      ]
+    }
+  ]
+}

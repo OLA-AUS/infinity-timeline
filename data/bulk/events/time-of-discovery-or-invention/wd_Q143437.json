@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q143437",
+  "title": "1766 Slipher",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1962.682192,
+    "latest": 1962.684932,
+    "best": 1962.683562,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q143437"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q143437",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1766_Slipher",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q143440",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q143437"
+      ]
+    }
+  ]
+}

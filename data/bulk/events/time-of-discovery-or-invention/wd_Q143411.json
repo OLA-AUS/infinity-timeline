@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q143411",
+  "title": "1764 Cogshall",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1953.849315,
+    "latest": 1953.852055,
+    "best": 1953.850685,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q143411"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q143411",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1764_Cogshall",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q143415",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q143411"
+      ]
+    }
+  ]
+}

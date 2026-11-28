@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q155005",
+  "title": "508 Princetonia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1903.29863,
+    "latest": 1903.30137,
+    "best": 1903.3,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q155005"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q155005",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/508_Princetonia",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q155007",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q155007"
+      ]
+    }
+  ]
+}

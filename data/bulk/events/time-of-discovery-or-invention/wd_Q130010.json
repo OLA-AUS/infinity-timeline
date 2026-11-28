@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q130010",
+  "title": "2055 Dvořák",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1974.134247,
+    "latest": 1974.136986,
+    "best": 1974.135616,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q130010"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q130010",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2055_Dvo%C5%99%C3%A1k",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q582392",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q582392"
+      ]
+    }
+  ]
+}

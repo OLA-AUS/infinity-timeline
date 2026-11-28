@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q11531",
+  "title": "1004 Belopolskya",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1923.676712,
+    "latest": 1923.679452,
+    "best": 1923.678082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q11531"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q11531",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1004_Belopolskya",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q11533",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q11533"
+      ]
+    }
+  ]
+}

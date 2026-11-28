@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141554",
+  "title": "1620 Geographos",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1951.70137,
+    "latest": 1951.70411,
+    "best": 1951.70274,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141554"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141554",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1620_Geographos",
+    "sitelinks": 43,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141559",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141554"
+      ]
+    }
+  ]
+}

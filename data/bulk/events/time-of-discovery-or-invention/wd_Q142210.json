@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142210",
+  "title": "1676 Kariba",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1939.452055,
+    "latest": 1939.454795,
+    "best": 1939.453425,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142210"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142210",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1676_Kariba",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142232",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142232"
+      ]
+    }
+  ]
+}

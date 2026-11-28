@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q686204",
+  "title": "NGC 1792",
+  "summary": "galaxy",
+  "field": "science",
+  "date": {
+    "earliest": 1826.756164,
+    "latest": 1826.758904,
+    "best": 1826.757534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q686204"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q686204",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/NGC_1792",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q748385",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q686204"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q157604",
+  "title": "881 Athene",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1917.553425,
+    "latest": 1917.556164,
+    "best": 1917.554795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q157604"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q157604",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/881_Athene",
+    "sitelinks": 43,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q157607",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q157604"
+      ]
+    }
+  ]
+}

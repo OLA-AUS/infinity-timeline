@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q154548",
+  "title": "463 Lola",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1900.830137,
+    "latest": 1900.832877,
+    "best": 1900.831507,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q154548"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q154548",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/463_Lola",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q503915",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q154548"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137088",
+  "title": "1219 Britta",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1932.098361,
+    "latest": 1932.101093,
+    "best": 1932.099727,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137088"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137088",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1219_Britta",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137100",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137088"
+      ]
+    }
+  ]
+}

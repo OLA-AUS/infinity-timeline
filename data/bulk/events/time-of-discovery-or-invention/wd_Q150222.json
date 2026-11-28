@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q150222",
+  "title": "285 Regina",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1889.586301,
+    "latest": 1889.589041,
+    "best": 1889.587671,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q150222"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q150222",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/285_Regina",
+    "sitelinks": 43,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q110252",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q150222"
+      ]
+    }
+  ]
+}

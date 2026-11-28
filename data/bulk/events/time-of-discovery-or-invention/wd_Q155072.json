@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q155072",
+  "title": "518 Halawe",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1903.8,
+    "latest": 1903.80274,
+    "best": 1903.80137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q155072"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q155072",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/518_Halawe",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q155092",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q155072"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137079",
+  "title": "1218 Aster",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1932.076503,
+    "latest": 1932.079235,
+    "best": 1932.077869,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137079"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137079",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1218_Aster",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137088",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137088"
+      ]
+    }
+  ]
+}

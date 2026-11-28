@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q157014",
+  "title": "770 Bali",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1913.830137,
+    "latest": 1913.832877,
+    "best": 1913.831507,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q157014"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q157014",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/770_Bali",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q157021",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q157014"
+      ]
+    }
+  ]
+}

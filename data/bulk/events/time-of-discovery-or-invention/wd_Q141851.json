@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141851",
+  "title": "1643 Brown",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1951.673973,
+    "latest": 1951.676712,
+    "best": 1951.675342,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141851"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141851",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1643_Brown",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141863",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141863"
+      ]
+    }
+  ]
+}

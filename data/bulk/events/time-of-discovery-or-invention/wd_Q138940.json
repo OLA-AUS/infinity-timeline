@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138940",
+  "title": "1418 Fayeta",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1903.723288,
+    "latest": 1903.726027,
+    "best": 1903.724658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138940"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138940",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1418_Fayeta",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138957",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138940"
+      ]
+    }
+  ]
+}

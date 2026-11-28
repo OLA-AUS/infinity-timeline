@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137825",
+  "title": "1306 Scythia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1930.553425,
+    "latest": 1930.556164,
+    "best": 1930.554795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137825"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137825",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1306_Scythia",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137826",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137825"
+      ]
+    }
+  ]
+}

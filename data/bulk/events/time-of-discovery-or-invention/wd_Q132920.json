@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q132920",
+  "title": "1072 Malva",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1926.756164,
+    "latest": 1926.758904,
+    "best": 1926.757534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q132920"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q132920",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1072_Malva",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q132926",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q132920"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q17167",
+  "title": "Roman Republic",
+  "summary": "period of ancient Roman civilization (509 BC–27 BC)",
+  "field": "politics",
+  "date": {
+    "earliest": -509,
+    "latest": -508,
+    "best": -508.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q17167"
+    ]
+  },
+  "end": {
+    "earliest": -27,
+    "latest": -26,
+    "best": -26.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q17167"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q17167",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Roman_Republic",
+    "sitelinks": 124,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1747689",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q17167"
+      ]
+    },
+    {
+      "to": "wd_Q2277",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q2277"
+      ]
+    }
+  ]
+}

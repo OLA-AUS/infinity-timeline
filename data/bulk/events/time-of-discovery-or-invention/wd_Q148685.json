@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q148685",
+  "title": "232 Russia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1883.082192,
+    "latest": 1883.084932,
+    "best": 1883.083562,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q148685"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q148685",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/232_Russia",
+    "sitelinks": 46,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q148701",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q148685"
+      ]
+    }
+  ]
+}

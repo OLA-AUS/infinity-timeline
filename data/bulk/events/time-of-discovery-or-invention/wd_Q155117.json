@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q155117",
+  "title": "521 Brixia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1904.02459,
+    "latest": 1904.027322,
+    "best": 1904.025956,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q155117"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q155117",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/521_Brixia",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q155129",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q155117"
+      ]
+    }
+  ]
+}

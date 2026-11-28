@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q146875",
+  "title": "2017 Wesson",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1903.717808,
+    "latest": 1903.720548,
+    "best": 1903.719178,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q146875"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q146875",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2017_Wesson",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q146879",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q146875"
+      ]
+    }
+  ]
+}

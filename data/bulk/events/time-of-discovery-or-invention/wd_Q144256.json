@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144256",
+  "title": "1819 Laputa",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1948.603825,
+    "latest": 1948.606557,
+    "best": 1948.605191,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144256"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144256",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1819_Laputa",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144277",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144256"
+      ]
+    }
+  ]
+}

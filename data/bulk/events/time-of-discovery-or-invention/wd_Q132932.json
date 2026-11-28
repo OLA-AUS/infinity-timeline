@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q132932",
+  "title": "1075 Helina",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1926.742466,
+    "latest": 1926.745205,
+    "best": 1926.743836,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q132932"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q132932",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1075_Helina",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q132934",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q132932"
+      ]
+    }
+  ]
+}

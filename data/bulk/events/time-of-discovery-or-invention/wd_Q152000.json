@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q152000",
+  "title": "369 Aëria",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1893.50411,
+    "latest": 1893.506849,
+    "best": 1893.505479,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q152000"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q152000",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/369_A%C3%ABria",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q152007",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q152000"
+      ]
+    }
+  ]
+}

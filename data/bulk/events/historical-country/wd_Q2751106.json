@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2751106",
+  "title": "Duchy of Mecklenburg-Strelitz",
+  "summary": "former German duchy",
+  "field": "politics",
+  "date": {
+    "earliest": 1701.180822,
+    "latest": 1701.183562,
+    "best": 1701.182192,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2751106"
+    ]
+  },
+  "end": {
+    "earliest": 1815,
+    "latest": 1816,
+    "best": 1815.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2751106"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2751106",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Duchy_of_Mecklenburg-Strelitz",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12548",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2751106"
+      ]
+    }
+  ]
+}

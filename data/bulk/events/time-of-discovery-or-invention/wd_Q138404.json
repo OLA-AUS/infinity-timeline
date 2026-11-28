@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138404",
+  "title": "1362 Griqua",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1935.578082,
+    "latest": 1935.580822,
+    "best": 1935.579452,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138404"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138404",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1362_Griqua",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138417",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138404"
+      ]
+    }
+  ]
+}

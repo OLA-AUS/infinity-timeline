@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q146821",
+  "title": "201 Penelope",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1879.59726,
+    "latest": 1879.6,
+    "best": 1879.59863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q146821"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q146821",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/201_Penelope",
+    "sitelinks": 46,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144570",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q146821"
+      ]
+    }
+  ]
+}

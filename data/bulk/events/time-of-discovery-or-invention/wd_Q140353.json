@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140353",
+  "title": "1517 Beograd",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1938.213699,
+    "latest": 1938.216438,
+    "best": 1938.215068,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140353"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140353",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1517_Beograd",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140362",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140362"
+      ]
+    }
+  ]
+}

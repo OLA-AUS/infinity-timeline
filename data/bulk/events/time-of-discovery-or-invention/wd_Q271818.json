@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q271818",
+  "title": "Virgo Cluster",
+  "summary": "galaxy cluster",
+  "field": "science",
+  "date": {
+    "earliest": 1781,
+    "latest": 1782,
+    "best": 1781.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q271818"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q271818",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Virgo_Cluster",
+    "sitelinks": 44,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q175760",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q271818"
+      ]
+    }
+  ]
+}

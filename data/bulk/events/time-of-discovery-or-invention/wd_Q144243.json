@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144243",
+  "title": "1818 Brahms",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1939.619178,
+    "latest": 1939.621918,
+    "best": 1939.620548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144243"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144243",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1818_Brahms",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144256",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144243"
+      ]
+    }
+  ]
+}

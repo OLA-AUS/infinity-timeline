@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q155672",
+  "title": "582 Olympia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1906.060274,
+    "latest": 1906.063014,
+    "best": 1906.061644,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q155672"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q155672",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/582_Olympia",
+    "sitelinks": 43,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q155678",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q155672"
+      ]
+    }
+  ]
+}

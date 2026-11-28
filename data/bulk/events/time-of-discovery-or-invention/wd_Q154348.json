@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q154348",
+  "title": "451 Patientia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1899.923288,
+    "latest": 1899.926027,
+    "best": 1899.924658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q154348"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q154348",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/451_Patientia",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q154374",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q154348"
+      ]
+    }
+  ]
+}

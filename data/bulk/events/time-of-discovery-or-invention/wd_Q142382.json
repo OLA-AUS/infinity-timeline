@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142382",
+  "title": "1688 Wilkens",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1951.167123,
+    "latest": 1951.169863,
+    "best": 1951.168493,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142382"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142382",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1688_Wilkens",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142388",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142382"
+      ]
+    }
+  ]
+}

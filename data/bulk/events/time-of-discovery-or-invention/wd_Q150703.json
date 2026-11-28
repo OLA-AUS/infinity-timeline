@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q150703",
+  "title": "304 Olga",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1891.120548,
+    "latest": 1891.123288,
+    "best": 1891.121918,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q150703"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q150703",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/304_Olga",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150730",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q150703"
+      ]
+    }
+  ]
+}

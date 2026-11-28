@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q152411",
+  "title": "exa",
+  "summary": "prefix denoting 10 to the 18th power",
+  "field": "science",
+  "date": {
+    "earliest": 1975,
+    "latest": 1976,
+    "best": 1975.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q152411"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q152411",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Exa-",
+    "sitelinks": 45,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q110796",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q110796"
+      ]
+    }
+  ]
+}

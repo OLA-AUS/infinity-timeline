@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q102279",
+  "title": "2675 Tolkien",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1982.282192,
+    "latest": 1982.284932,
+    "best": 1982.283562,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q102279"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q102279",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2675_Tolkien",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q149926",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q102279"
+      ]
+    }
+  ]
+}

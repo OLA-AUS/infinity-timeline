@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q139328",
+  "title": "1451 Granö",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1938.142466,
+    "latest": 1938.145205,
+    "best": 1938.143836,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q139328"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q139328",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1451_Gran%C3%B6",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q139332",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q139328"
+      ]
+    }
+  ]
+}

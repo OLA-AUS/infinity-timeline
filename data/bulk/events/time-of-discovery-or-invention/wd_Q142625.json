@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142625",
+  "title": "1704 Wachmann",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1924.180328,
+    "latest": 1924.18306,
+    "best": 1924.181694,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142625"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142625",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1704_Wachmann",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142628",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142628"
+      ]
+    }
+  ]
+}

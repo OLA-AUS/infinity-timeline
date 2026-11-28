@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q145147",
+  "title": "1878 Hughes",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1933.627397,
+    "latest": 1933.630137,
+    "best": 1933.628767,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q145147"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q145147",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1878_Hughes",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q145169",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q145147"
+      ]
+    }
+  ]
+}

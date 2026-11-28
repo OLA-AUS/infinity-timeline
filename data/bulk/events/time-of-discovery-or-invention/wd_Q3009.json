@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3009",
+  "title": "3 Juno",
+  "summary": "large asteroid in the asteroid belt, the third asteroid discovered, in 1804, by German astronomer Karl Harding",
+  "field": "science",
+  "date": {
+    "earliest": 1804.666667,
+    "latest": 1804.669399,
+    "best": 1804.668033,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3009"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3009",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/3_Juno",
+    "sitelinks": 84,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3030",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q3030"
+      ]
+    }
+  ]
+}

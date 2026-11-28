@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140810",
+  "title": "1560 Strattonia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1942.920548,
+    "latest": 1942.923288,
+    "best": 1942.921918,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140810"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140810",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1560_Strattonia",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140824",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140810"
+      ]
+    }
+  ]
+}

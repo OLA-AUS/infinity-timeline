@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q302333",
+  "title": "1958 Chandra",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1970.728767,
+    "latest": 1970.731507,
+    "best": 1970.730137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q302333"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q302333",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1958_Chandra",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q656827",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q302333"
+      ]
+    }
+  ]
+}

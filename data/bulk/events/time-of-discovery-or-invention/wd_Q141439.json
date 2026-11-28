@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141439",
+  "title": "1613 Smiley",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1950.706849,
+    "latest": 1950.709589,
+    "best": 1950.708219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141439"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141439",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1613_Smiley",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141443",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141439"
+      ]
+    }
+  ]
+}

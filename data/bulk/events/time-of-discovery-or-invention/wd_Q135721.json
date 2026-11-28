@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q135721",
+  "title": "1080 Orchis",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1927.660274,
+    "latest": 1927.663014,
+    "best": 1927.661644,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q135721"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q135721",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1080_Orchis",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q135735",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q135721"
+      ]
+    }
+  ]
+}

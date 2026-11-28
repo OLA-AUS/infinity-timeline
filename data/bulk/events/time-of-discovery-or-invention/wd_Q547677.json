@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q547677",
+  "title": "1996 Adams",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1961.789041,
+    "latest": 1961.791781,
+    "best": 1961.790411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q547677"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q547677",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1996_Adams",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q722276",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q547677"
+      ]
+    }
+  ]
+}

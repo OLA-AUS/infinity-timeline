@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138483",
+  "title": "1373 Cincinnati",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1935.660274,
+    "latest": 1935.663014,
+    "best": 1935.661644,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138483"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138483",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1373_Cincinnati",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138485",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138483"
+      ]
+    }
+  ]
+}

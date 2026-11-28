@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q150114",
+  "title": "28 Bellona",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1854.161644,
+    "latest": 1854.164384,
+    "best": 1854.163014,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q150114"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q150114",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/28_Bellona",
+    "sitelinks": 48,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q108343",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q108343"
+      ]
+    }
+  ]
+}

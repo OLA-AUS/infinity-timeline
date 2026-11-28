@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q132850",
+  "title": "1046 Edwin",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1924.915301,
+    "latest": 1924.918033,
+    "best": 1924.916667,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q132850"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q132850",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1046_Edwin",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q132852",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q132850"
+      ]
+    }
+  ]
+}

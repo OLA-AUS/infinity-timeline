@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q733799",
+  "title": "Kingdom of the Hwicce",
+  "summary": "Anglo-Saxon kingdom in south west Britain",
+  "field": "politics",
+  "date": {
+    "earliest": 577,
+    "latest": 578,
+    "best": 577.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q733799"
+    ]
+  },
+  "end": {
+    "earliest": 780,
+    "latest": 790,
+    "best": 785,
+    "precision": "decade",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q733799"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q733799",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hwicce",
+    "sitelinks": 25,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q105092",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q105092"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140765",
+  "title": "1555 Dejan",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1941.70411,
+    "latest": 1941.706849,
+    "best": 1941.705479,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140765"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140765",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1555_Dejan",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140777",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140765"
+      ]
+    }
+  ]
+}

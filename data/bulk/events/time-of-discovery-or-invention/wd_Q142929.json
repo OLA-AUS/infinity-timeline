@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142929",
+  "title": "1730 Marceline",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1936.79235,
+    "latest": 1936.795082,
+    "best": 1936.793716,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142929"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142929",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1730_Marceline",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142952",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142929"
+      ]
+    }
+  ]
+}

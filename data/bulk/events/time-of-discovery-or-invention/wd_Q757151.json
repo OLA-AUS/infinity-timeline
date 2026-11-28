@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q757151",
+  "title": "1024 Hale",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1923.917808,
+    "latest": 1923.920548,
+    "best": 1923.919178,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q757151"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q757151",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1024_Hale",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q118939",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q118939"
+      ]
+    }
+  ]
+}

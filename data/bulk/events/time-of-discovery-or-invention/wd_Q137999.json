@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137999",
+  "title": "1321 Majuba",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1934.345205,
+    "latest": 1934.347945,
+    "best": 1934.346575,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137999"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137999",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1321_Majuba",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138015",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138015"
+      ]
+    }
+  ]
+}

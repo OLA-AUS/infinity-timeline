@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q155601",
+  "title": "567 Eleutheria",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1905.40274,
+    "latest": 1905.405479,
+    "best": 1905.40411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q155601"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q155601",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/567_Eleutheria",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q155607",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q155601"
+      ]
+    }
+  ]
+}

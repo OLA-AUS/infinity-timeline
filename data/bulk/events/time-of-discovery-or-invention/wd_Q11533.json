@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q11533",
+  "title": "1005 Arago",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1923.676712,
+    "latest": 1923.679452,
+    "best": 1923.678082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q11533"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q11533",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1005_Arago",
+    "sitelinks": 43,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q11534",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q11533"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140399",
+  "title": "1522 Kokkola",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1938.879452,
+    "latest": 1938.882192,
+    "best": 1938.880822,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140399"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140399",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1522_Kokkola",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140410",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140399"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q156701",
+  "title": "715 Transvaalia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1911.30411,
+    "latest": 1911.306849,
+    "best": 1911.305479,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q156701"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q156701",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/715_Transvaalia",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q156712",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q156701"
+      ]
+    }
+  ]
+}

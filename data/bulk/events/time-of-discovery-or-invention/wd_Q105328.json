@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q105328",
+  "title": "5 Astraea",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1845.934247,
+    "latest": 1845.936986,
+    "best": 1845.935616,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q105328"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q105328",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/5_Astraea",
+    "sitelinks": 69,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q107509",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q105328"
+      ]
+    }
+  ]
+}

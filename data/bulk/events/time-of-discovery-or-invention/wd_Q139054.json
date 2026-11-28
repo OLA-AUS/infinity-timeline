@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q139054",
+  "title": "1426 Riviera",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1937.246575,
+    "latest": 1937.249315,
+    "best": 1937.247945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q139054"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q139054",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1426_Riviera",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q139068",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q139054"
+      ]
+    }
+  ]
+}

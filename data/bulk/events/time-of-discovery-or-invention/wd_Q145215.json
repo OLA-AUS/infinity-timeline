@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q145215",
+  "title": "1881 Shao",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1940.587432,
+    "latest": 1940.590164,
+    "best": 1940.588798,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q145215"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q145215",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1881_Shao",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q145225",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q145225"
+      ]
+    }
+  ]
+}

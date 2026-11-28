@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138957",
+  "title": "1419 Danzig",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1929.676712,
+    "latest": 1929.679452,
+    "best": 1929.678082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138957"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138957",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1419_Danzig",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138978",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138957"
+      ]
+    }
+  ]
+}

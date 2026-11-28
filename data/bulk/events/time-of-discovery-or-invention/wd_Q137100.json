@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137100",
+  "title": "1220 Crocus",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1932.112022,
+    "latest": 1932.114754,
+    "best": 1932.113388,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137100"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137100",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1220_Crocus",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137114",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137114"
+      ]
+    }
+  ]
+}

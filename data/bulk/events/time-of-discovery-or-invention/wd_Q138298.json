@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138298",
+  "title": "1354 Botha",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1935.252055,
+    "latest": 1935.254795,
+    "best": 1935.253425,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138298"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138298",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1354_Botha",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138300",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138298"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q741044",
+  "title": "NGC 103",
+  "summary": "open cluster in the constellation Cassiopeia",
+  "field": "science",
+  "date": {
+    "earliest": 1829.758904,
+    "latest": 1829.761644,
+    "best": 1829.760274,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q741044"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q741044",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/NGC_103",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q14276",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q14276"
+      ]
+    }
+  ]
+}

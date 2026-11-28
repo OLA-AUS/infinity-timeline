@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q143773",
+  "title": "1789 Dobrovolsky",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1966.630137,
+    "latest": 1966.632877,
+    "best": 1966.631507,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q143773"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q143773",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1789_Dobrovolsky",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q143794",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q143794"
+      ]
+    }
+  ]
+}

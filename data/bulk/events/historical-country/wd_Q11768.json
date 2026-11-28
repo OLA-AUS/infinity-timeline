@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q11768",
+  "title": "Ancient Egypt",
+  "summary": "Egyptian civilization from the 4th millennium BC",
+  "field": "politics",
+  "date": {
+    "earliest": -4000,
+    "latest": -3000,
+    "best": -3500,
+    "precision": "millennium",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q11768"
+    ]
+  },
+  "end": {
+    "earliest": -30,
+    "latest": -29,
+    "best": -29.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q11768"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q11768",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ancient_Egypt",
+    "sitelinks": 193,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q11696332",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q11696332"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141163",
+  "title": "1590 Tsiolkovskaja",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1933.49589,
+    "latest": 1933.49863,
+    "best": 1933.49726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141163"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141163",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1590_Tsiolkovskaja",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141176",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141163"
+      ]
+    }
+  ]
+}

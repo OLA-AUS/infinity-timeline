@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q139114",
+  "title": "1431 Luanda",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1937.572603,
+    "latest": 1937.575342,
+    "best": 1937.573973,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q139114"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q139114",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1431_Luanda",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q139123",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q139114"
+      ]
+    }
+  ]
+}

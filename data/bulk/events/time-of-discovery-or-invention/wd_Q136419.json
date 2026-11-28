@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136419",
+  "title": "1142 Aetolia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1930.063014,
+    "latest": 1930.065753,
+    "best": 1930.064384,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136419"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136419",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1142_Aetolia",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136430",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136430"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q146304",
+  "title": "1950 Wempe",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1942.221918,
+    "latest": 1942.224658,
+    "best": 1942.223288,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q146304"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q146304",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1950_Wempe",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q146318",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q146304"
+      ]
+    }
+  ]
+}

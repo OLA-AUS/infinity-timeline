@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q697787",
+  "title": "Duchy of Limburg",
+  "summary": "duchy in Western Europe between 1065-1795",
+  "field": "politics",
+  "date": {
+    "earliest": 1065,
+    "latest": 1066,
+    "best": 1065.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q697787"
+    ]
+  },
+  "end": {
+    "earliest": 1795,
+    "latest": 1796,
+    "best": 1795.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q697787"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q697787",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Duchy_of_Limburg",
+    "sitelinks": 32,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q58296",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q697787"
+      ]
+    }
+  ]
+}

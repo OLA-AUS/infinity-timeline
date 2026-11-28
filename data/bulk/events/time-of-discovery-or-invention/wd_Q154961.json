@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q154961",
+  "title": "503 Evelyn",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1903.049315,
+    "latest": 1903.052055,
+    "best": 1903.050685,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q154961"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q154961",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/503_Evelyn",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q154972",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q154961"
+      ]
+    }
+  ]
+}

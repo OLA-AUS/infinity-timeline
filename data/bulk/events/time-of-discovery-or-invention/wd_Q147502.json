@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q147502",
+  "title": "2096 Väinö",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1939.794521,
+    "latest": 1939.79726,
+    "best": 1939.79589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q147502"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q147502",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2096_V%C3%A4in%C3%B6",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q147504",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q147502"
+      ]
+    }
+  ]
+}

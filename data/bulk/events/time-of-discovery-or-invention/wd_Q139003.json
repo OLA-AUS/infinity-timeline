@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q139003",
+  "title": "1421 Esperanto",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1936.210383,
+    "latest": 1936.213115,
+    "best": 1936.211749,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q139003"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q139003",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1421_Esperanto",
+    "sitelinks": 45,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q139005",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q139003"
+      ]
+    }
+  ]
+}

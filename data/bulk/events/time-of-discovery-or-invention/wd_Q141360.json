@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141360",
+  "title": "1607 Mavis",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1950.671233,
+    "latest": 1950.673973,
+    "best": 1950.672603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141360"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141360",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1607_Mavis",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141367",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141360"
+      ]
+    }
+  ]
+}

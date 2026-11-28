@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141583",
+  "title": "1622 Chacornac",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1952.202186,
+    "latest": 1952.204918,
+    "best": 1952.203552,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141583"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141583",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1622_Chacornac",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141586",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141583"
+      ]
+    }
+  ]
+}

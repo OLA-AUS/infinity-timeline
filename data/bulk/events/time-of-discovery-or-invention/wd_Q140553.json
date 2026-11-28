@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140553",
+  "title": "1537 Transylvania",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1940.653005,
+    "latest": 1940.655738,
+    "best": 1940.654372,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140553"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140553",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1537_Transylvania",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140558",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140553"
+      ]
+    }
+  ]
+}

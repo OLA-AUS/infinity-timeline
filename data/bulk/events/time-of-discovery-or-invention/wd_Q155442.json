@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q155442",
+  "title": "550 Senta",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1904.874317,
+    "latest": 1904.877049,
+    "best": 1904.875683,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q155442"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q155442",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/550_Senta",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q155454",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q155442"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q80702",
+  "title": "Spanish Empire",
+  "summary": "colonial empire governed by Spain between 1492 and 1976",
+  "field": "politics",
+  "date": {
+    "earliest": 1402,
+    "latest": 1403,
+    "best": 1402.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q80702"
+    ]
+  },
+  "end": {
+    "earliest": 1976.153005,
+    "latest": 1976.155738,
+    "best": 1976.154372,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q80702"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q80702",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Spanish_Empire",
+    "sitelinks": 105,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q377350",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q80702"
+      ]
+    }
+  ]
+}

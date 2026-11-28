@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q14337",
+  "title": "Messier 89",
+  "summary": "Galaxy",
+  "field": "science",
+  "date": {
+    "earliest": 1781.208219,
+    "latest": 1781.210959,
+    "best": 1781.209589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q14337"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q14337",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Messier_89",
+    "sitelinks": 54,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q271818",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q14337"
+      ]
+    }
+  ]
+}

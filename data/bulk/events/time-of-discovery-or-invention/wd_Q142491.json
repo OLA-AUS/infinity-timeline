@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142491",
+  "title": "1696 Nurmela",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1939.208219,
+    "latest": 1939.210959,
+    "best": 1939.209589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142491"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142491",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1696_Nurmela",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142499",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142491"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q152648",
+  "title": "409 Aspasia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1895.936986,
+    "latest": 1895.939726,
+    "best": 1895.938356,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q152648"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q152648",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/409_Aspasia",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q152663",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q152648"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q139234",
+  "title": "1444 Pannonia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1938.013699,
+    "latest": 1938.016438,
+    "best": 1938.015068,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q139234"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q139234",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1444_Pannonia",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q139249",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q139234"
+      ]
+    }
+  ]
+}

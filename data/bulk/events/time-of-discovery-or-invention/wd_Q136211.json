@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136211",
+  "title": "1125 China",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1957.827397,
+    "latest": 1957.830137,
+    "best": 1957.828767,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136211"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136211",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1125_China",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136212",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136211"
+      ]
+    }
+  ]
+}

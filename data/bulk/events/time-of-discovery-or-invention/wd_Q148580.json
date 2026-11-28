@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q148580",
+  "title": "2291 Kevo",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1941.210959,
+    "latest": 1941.213699,
+    "best": 1941.212329,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q148580"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q148580",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2291_Kevo",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q148590",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q148580"
+      ]
+    }
+  ]
+}

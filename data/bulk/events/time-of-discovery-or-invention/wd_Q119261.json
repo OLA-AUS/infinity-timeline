@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q119261",
+  "title": "1027 Aesculapia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1923.860274,
+    "latest": 1923.863014,
+    "best": 1923.861644,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q119261"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q119261",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1027_Aesculapia",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q119279",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q119261"
+      ]
+    }
+  ]
+}

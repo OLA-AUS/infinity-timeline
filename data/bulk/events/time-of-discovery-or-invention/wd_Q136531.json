@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136531",
+  "title": "1151 Ithaka",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1929.684932,
+    "latest": 1929.687671,
+    "best": 1929.686301,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136531"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136531",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1151_Ithaka",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q549318",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136531"
+      ]
+    }
+  ]
+}

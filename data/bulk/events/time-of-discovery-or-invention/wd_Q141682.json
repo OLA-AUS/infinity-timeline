@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141682",
+  "title": "1630 Milet",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1952.15847,
+    "latest": 1952.161202,
+    "best": 1952.159836,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141682"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141682",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1630_Milet",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141701",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141682"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144299",
+  "title": "1822 Waterman",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1950.561644,
+    "latest": 1950.564384,
+    "best": 1950.563014,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144299"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144299",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1822_Waterman",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144323",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144323"
+      ]
+    }
+  ]
+}

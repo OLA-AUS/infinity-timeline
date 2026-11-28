@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q253094",
+  "title": "Kingdom of Hungary",
+  "summary": "Crownland of the Habsburg Monarchy from 1526 and the Austrian Empire from 1804 until 1867",
+  "field": "politics",
+  "date": {
+    "earliest": 1526.860274,
+    "latest": 1526.863014,
+    "best": 1526.861644,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q253094"
+    ]
+  },
+  "end": {
+    "earliest": 1867,
+    "latest": 1868,
+    "best": 1867.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q253094"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q253094",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Hungary_(1526%E2%80%931867)",
+    "sitelinks": 30,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q131964",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q131964"
+      ]
+    }
+  ]
+}

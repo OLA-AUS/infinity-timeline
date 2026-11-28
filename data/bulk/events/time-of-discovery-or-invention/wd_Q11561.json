@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q11561",
+  "title": "1020 Arcadia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1924.180328,
+    "latest": 1924.18306,
+    "best": 1924.181694,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q11561"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q11561",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1020_Arcadia",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q11564",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q11564"
+      ]
+    }
+  ]
+}

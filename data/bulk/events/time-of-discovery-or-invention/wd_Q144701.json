@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144701",
+  "title": "1849 Kresák",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1942.035616,
+    "latest": 1942.038356,
+    "best": 1942.036986,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144701"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144701",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1849_Kres%C3%A1k",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144721",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144721"
+      ]
+    }
+  ]
+}

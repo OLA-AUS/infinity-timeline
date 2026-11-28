@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q156985",
+  "title": "762 Pulcova",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1913.671233,
+    "latest": 1913.673973,
+    "best": 1913.672603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q156985"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q156985",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/762_Pulcova",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q156988",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q156985"
+      ]
+    }
+  ]
+}

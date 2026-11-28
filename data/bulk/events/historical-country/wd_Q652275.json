@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q652275",
+  "title": "County of Cerdanya",
+  "summary": "former country",
+  "field": "politics",
+  "date": {
+    "earliest": 798,
+    "latest": 799,
+    "best": 798.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q652275"
+    ]
+  },
+  "end": {
+    "earliest": 1403,
+    "latest": 1404,
+    "best": 1403.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q652275"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q652275",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/County_of_Cerdanya",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q15581",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q652275"
+      ]
+    },
+    {
+      "to": "wd_Q836676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q652275"
+      ]
+    }
+  ]
+}

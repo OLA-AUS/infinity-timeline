@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136458",
+  "title": "1147 Stavropolis",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1929.441096,
+    "latest": 1929.443836,
+    "best": 1929.442466,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136458"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136458",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1147_Stavropolis",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136468",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136458"
+      ]
+    }
+  ]
+}

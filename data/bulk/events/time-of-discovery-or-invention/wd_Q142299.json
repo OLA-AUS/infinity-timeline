@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142299",
+  "title": "1682 Karel",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1949.583562,
+    "latest": 1949.586301,
+    "best": 1949.584932,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142299"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142299",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1682_Karel",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142317",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142299"
+      ]
+    }
+  ]
+}

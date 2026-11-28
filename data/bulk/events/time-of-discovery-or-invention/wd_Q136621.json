@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136621",
+  "title": "1160 Illyria",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1929.687671,
+    "latest": 1929.690411,
+    "best": 1929.689041,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136621"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136621",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1160_Illyria",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136642",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136621"
+      ]
+    }
+  ]
+}

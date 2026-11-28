@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q139123",
+  "title": "1432 Ethiopia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1937.580822,
+    "latest": 1937.583562,
+    "best": 1937.582192,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q139123"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q139123",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1432_Ethiopia",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q139129",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q139123"
+      ]
+    }
+  ]
+}

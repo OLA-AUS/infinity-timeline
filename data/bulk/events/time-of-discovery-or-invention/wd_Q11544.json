@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q11544",
+  "title": "1010 Marlene",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1923.863014,
+    "latest": 1923.865753,
+    "best": 1923.864384,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q11544"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q11544",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1010_Marlene",
+    "sitelinks": 43,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q11546",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q11544"
+      ]
+    }
+  ]
+}

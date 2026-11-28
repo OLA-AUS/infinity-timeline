@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q149202",
+  "title": "2486 Metsähovi",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1939.219178,
+    "latest": 1939.221918,
+    "best": 1939.220548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q149202"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q149202",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2486_Mets%C3%A4hovi",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q149212",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q149202"
+      ]
+    }
+  ]
+}

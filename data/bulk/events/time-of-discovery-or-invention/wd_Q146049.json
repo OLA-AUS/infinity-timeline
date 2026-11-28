@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q146049",
+  "title": "1926 Demiddelaer",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1935.331507,
+    "latest": 1935.334247,
+    "best": 1935.332877,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q146049"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q146049",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1926_Demiddelaer",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q146069",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q146049"
+      ]
+    }
+  ]
+}

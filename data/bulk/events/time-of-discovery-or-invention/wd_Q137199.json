@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137199",
+  "title": "1233 Kobresia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1931.772603,
+    "latest": 1931.775342,
+    "best": 1931.773973,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137199"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137199",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1233_Kobresia",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137204",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137199"
+      ]
+    }
+  ]
+}

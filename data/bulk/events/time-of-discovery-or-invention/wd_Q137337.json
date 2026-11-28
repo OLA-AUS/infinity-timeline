@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137337",
+  "title": "1252 Celestia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1933.134247,
+    "latest": 1933.136986,
+    "best": 1933.135616,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137337"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137337",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1252_Celestia",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137344",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137337"
+      ]
+    }
+  ]
+}

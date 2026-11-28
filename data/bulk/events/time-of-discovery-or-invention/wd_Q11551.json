@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q11551",
+  "title": "1014 Semphyra",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1924.076503,
+    "latest": 1924.079235,
+    "best": 1924.077869,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q11551"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q11551",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1014_Semphyra",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q11552",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q11551"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q145990",
+  "title": "1921 Pala",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1973.717808,
+    "latest": 1973.720548,
+    "best": 1973.719178,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q145990"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q145990",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1921_Pala",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q145995",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q145990"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q143389",
+  "title": "1763 Williams",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1953.780822,
+    "latest": 1953.783562,
+    "best": 1953.782192,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q143389"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q143389",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1763_Williams",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q143411",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q143389"
+      ]
+    }
+  ]
+}

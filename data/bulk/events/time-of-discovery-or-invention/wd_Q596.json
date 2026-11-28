@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q596",
+  "title": "Ceres",
+  "summary": "dwarf planet in the asteroid belt",
+  "field": "science",
+  "date": {
+    "earliest": 1801,
+    "latest": 1801.00274,
+    "best": 1801.00137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q596"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q596",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)",
+    "sitelinks": 146,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3002",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q596"
+      ]
+    }
+  ]
+}

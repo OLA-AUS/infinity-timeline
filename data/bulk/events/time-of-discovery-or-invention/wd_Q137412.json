@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137412",
+  "title": "1263 Varsavia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1933.221918,
+    "latest": 1933.224658,
+    "best": 1933.223288,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137412"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137412",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1263_Varsavia",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137416",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137412"
+      ]
+    }
+  ]
+}

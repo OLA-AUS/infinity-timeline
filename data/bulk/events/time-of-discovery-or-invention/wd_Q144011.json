@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144011",
+  "title": "1804 Chebotarev",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1967.260274,
+    "latest": 1967.263014,
+    "best": 1967.261644,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144011"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144011",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1804_Chebotarev",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144031",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144011"
+      ]
+    }
+  ]
+}

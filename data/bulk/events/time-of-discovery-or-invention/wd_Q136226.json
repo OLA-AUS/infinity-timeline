@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136226",
+  "title": "1128 Astrid",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1929.186301,
+    "latest": 1929.189041,
+    "best": 1929.187671,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136226"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136226",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1128_Astrid",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136240",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136226"
+      ]
+    }
+  ]
+}

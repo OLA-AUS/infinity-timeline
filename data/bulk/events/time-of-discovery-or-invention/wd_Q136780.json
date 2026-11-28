@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136780",
+  "title": "1176 Lucidor",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1930.871233,
+    "latest": 1930.873973,
+    "best": 1930.872603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136780"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136780",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1176_Lucidor",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136794",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136780"
+      ]
+    }
+  ]
+}

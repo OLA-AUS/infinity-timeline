@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141885",
+  "title": "1647 Menelaus",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1957.473973,
+    "latest": 1957.476712,
+    "best": 1957.475342,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141885"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141885",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1647_Menelaus",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141892",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141885"
+      ]
+    }
+  ]
+}

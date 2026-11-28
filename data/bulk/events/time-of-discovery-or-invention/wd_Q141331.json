@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141331",
+  "title": "1604 Tombaugh",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1931.224658,
+    "latest": 1931.227397,
+    "best": 1931.226027,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141331"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141331",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1604_Tombaugh",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141335",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141331"
+      ]
+    }
+  ]
+}

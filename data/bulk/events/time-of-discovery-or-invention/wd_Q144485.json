@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144485",
+  "title": "1834 Palach",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1969.638356,
+    "latest": 1969.641096,
+    "best": 1969.639726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144485"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144485",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1834_Palach",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144504",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144485"
+      ]
+    }
+  ]
+}

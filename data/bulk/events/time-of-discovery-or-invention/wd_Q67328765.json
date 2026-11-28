@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q67328765",
+  "title": "2I/Borisov",
+  "summary": "interstellar comet passing through the Solar System, discovered in August 2019",
+  "field": "science",
+  "date": {
+    "earliest": 2019.660274,
+    "latest": 2019.663014,
+    "best": 2019.661644,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q67328765"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q67328765",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2I/Borisov",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q135193382",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q135193382"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q901974",
+  "title": "Free City of Danzig",
+  "summary": "Napoleonic semi-independent city state",
+  "field": "politics",
+  "date": {
+    "earliest": 1807.687671,
+    "latest": 1807.690411,
+    "best": 1807.689041,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q901974"
+    ]
+  },
+  "end": {
+    "earliest": 1814.00274,
+    "latest": 1814.005479,
+    "best": 1814.00411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q901974"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q901974",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Free_City_of_Danzig_(Napoleonic)",
+    "sitelinks": 30,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q27306",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q27306"
+      ]
+    }
+  ]
+}

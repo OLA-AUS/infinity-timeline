@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136811",
+  "title": "1179 Mally",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1931.210959,
+    "latest": 1931.213699,
+    "best": 1931.212329,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136811"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136811",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1179_Mally",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136820",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136811"
+      ]
+    }
+  ]
+}

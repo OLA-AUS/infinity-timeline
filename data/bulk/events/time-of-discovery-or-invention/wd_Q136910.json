@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136910",
+  "title": "1196 Sheba",
+  "summary": "main belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1931.383562,
+    "latest": 1931.386301,
+    "best": 1931.384932,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136910"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136910",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1196_Sheba",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136919",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136910"
+      ]
+    }
+  ]
+}

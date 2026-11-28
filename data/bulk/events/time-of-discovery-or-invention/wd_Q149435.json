@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q149435",
+  "title": "2535 Hämeenlinna",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1939.128767,
+    "latest": 1939.131507,
+    "best": 1939.130137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q149435"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q149435",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2535_H%C3%A4meenlinna",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q149438",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q149435"
+      ]
+    }
+  ]
+}

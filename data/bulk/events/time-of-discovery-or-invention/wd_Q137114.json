@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137114",
+  "title": "1221 Amor",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1932.193989,
+    "latest": 1932.196721,
+    "best": 1932.195355,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137114"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137114",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1221_Amor",
+    "sitelinks": 47,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137112",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137114"
+      ]
+    }
+  ]
+}

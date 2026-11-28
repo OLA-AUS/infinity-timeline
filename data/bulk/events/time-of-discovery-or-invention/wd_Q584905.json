@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q584905",
+  "title": "SN 1987A",
+  "summary": "supernova",
+  "field": "science",
+  "date": {
+    "earliest": 1987.145205,
+    "latest": 1987.147945,
+    "best": 1987.146575,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q584905"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q584905",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/SN_1987A",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q49957",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q584905"
+      ]
+    }
+  ]
+}

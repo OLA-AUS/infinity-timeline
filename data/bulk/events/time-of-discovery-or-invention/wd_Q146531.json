@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q146531",
+  "title": "1981 Midas",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1973.175342,
+    "latest": 1973.178082,
+    "best": 1973.176712,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q146531"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q146531",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1981_Midas",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q746405",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q146531"
+      ]
+    }
+  ]
+}

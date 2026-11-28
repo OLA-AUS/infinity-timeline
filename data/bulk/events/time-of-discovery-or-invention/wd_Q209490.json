@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q209490",
+  "title": "99 Dike",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1868.404372,
+    "latest": 1868.407104,
+    "best": 1868.405738,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q209490"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q209490",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/99_Dike",
+    "sitelinks": 47,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q11521",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q11521"
+      ]
+    }
+  ]
+}

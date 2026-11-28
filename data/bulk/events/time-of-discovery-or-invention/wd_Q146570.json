@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q146570",
+  "title": "199 Byblis",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1879.517808,
+    "latest": 1879.520548,
+    "best": 1879.519178,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q146570"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q146570",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/199_Byblis",
+    "sitelinks": 44,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q146680",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q146570"
+      ]
+    }
+  ]
+}

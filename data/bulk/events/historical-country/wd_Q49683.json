@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q49683",
+  "title": "Grand Duchy of Lithuania",
+  "summary": "Eastern European monarchical state that existed from 1236 to 1795",
+  "field": "politics",
+  "date": {
+    "earliest": 1236,
+    "latest": 1237,
+    "best": 1236.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q49683"
+    ]
+  },
+  "end": {
+    "earliest": 1795,
+    "latest": 1796,
+    "best": 1795.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q49683"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q49683",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Grand_Duchy_of_Lithuania",
+    "sitelinks": 80,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q172107",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q49683"
+      ]
+    },
+    {
+      "to": "wd_Q2577289",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q2577289"
+      ]
+    }
+  ]
+}

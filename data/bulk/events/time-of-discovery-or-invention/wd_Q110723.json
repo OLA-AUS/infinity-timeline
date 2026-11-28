@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q110723",
+  "title": "506 Marion",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1903.128767,
+    "latest": 1903.131507,
+    "best": 1903.130137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q110723"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q110723",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/506_Marion",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q154999",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q110723"
+      ]
+    }
+  ]
+}

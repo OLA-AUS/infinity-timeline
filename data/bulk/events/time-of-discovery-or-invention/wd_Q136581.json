@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136581",
+  "title": "1156 Kira",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1928.142077,
+    "latest": 1928.144809,
+    "best": 1928.143443,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136581"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136581",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1156_Kira",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136582",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136581"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q119282",
+  "title": "1029 La Plata",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1924.322404,
+    "latest": 1924.325137,
+    "best": 1924.32377,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q119282"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q119282",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1029_La_Plata",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q121353",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q121353"
+      ]
+    }
+  ]
+}

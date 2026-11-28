@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140488",
+  "title": "1530 Rantaseppä",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1938.706849,
+    "latest": 1938.709589,
+    "best": 1938.708219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140488"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140488",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1530_Rantasepp%C3%A4",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140504",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140488"
+      ]
+    }
+  ]
+}

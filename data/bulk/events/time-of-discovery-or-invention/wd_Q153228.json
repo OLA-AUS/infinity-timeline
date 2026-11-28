@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q153228",
+  "title": "426 Hippo",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1897.646575,
+    "latest": 1897.649315,
+    "best": 1897.647945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q153228"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q153228",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/426_Hippo",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q153275",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q153228"
+      ]
+    }
+  ]
+}

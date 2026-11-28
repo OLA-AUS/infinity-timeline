@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q119257",
+  "title": "1026 Ingrid",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1923.613699,
+    "latest": 1923.616438,
+    "best": 1923.615068,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q119257"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q119257",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1026_Ingrid",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q119261",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q119257"
+      ]
+    }
+  ]
+}

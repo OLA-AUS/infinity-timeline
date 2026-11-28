@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144304",
+  "title": "1821 Aconcagua",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1950.476712,
+    "latest": 1950.479452,
+    "best": 1950.478082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144304"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144304",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1821_Aconcagua",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144299",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144299"
+      ]
+    }
+  ]
+}

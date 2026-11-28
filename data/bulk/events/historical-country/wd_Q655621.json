@@ -1,0 +1,49 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q655621",
+  "title": "Principality of Transylvania",
+  "summary": "semi-independent principality in Eastern Europe between 1570 and 1711",
+  "field": "politics",
+  "date": {
+    "earliest": 1111,
+    "latest": 1570.624658,
+    "best": 1570.623288,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q655621"
+    ]
+  },
+  "end": {
+    "earliest": 1711,
+    "latest": 1712,
+    "best": 1711.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q655621"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q655621",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Principality_of_Transylvania_(1570%E2%80%931711)",
+    "sitelinks": 45,
+    "conflictingValues": [
+      "+1111-00-0",
+      "+1570-08-1"
+    ],
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3113481",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q655621"
+      ]
+    }
+  ]
+}

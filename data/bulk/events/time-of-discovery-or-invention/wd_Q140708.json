@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140708",
+  "title": "1550 Tito",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1937.909589,
+    "latest": 1937.912329,
+    "best": 1937.910959,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140708"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140708",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1550_Tito",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140730",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140708"
+      ]
+    }
+  ]
+}

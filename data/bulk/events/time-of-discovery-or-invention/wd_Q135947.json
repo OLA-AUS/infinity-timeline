@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q135947",
+  "title": "1102 Pepita",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1928.844262,
+    "latest": 1928.846995,
+    "best": 1928.845628,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q135947"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q135947",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1102_Pepita",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q135954",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q135954"
+      ]
+    }
+  ]
+}

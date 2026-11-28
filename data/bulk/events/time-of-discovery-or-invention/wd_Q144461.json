@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144461",
+  "title": "1832 Mrkos",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1969.608219,
+    "latest": 1969.610959,
+    "best": 1969.609589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144461"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144461",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1832_Mrkos",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144479",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144479"
+      ]
+    }
+  ]
+}

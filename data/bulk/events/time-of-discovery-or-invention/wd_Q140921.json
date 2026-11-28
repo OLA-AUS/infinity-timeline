@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140921",
+  "title": "1571 Cesco",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1950.213699,
+    "latest": 1950.216438,
+    "best": 1950.215068,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140921"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140921",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1571_Cesco",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140924",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140921"
+      ]
+    }
+  ]
+}

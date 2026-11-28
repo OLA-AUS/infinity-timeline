@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136161",
+  "title": "1119 Euboea",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1927.819178,
+    "latest": 1927.821918,
+    "best": 1927.820548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136161"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136161",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1119_Euboea",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136178",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136161"
+      ]
+    }
+  ]
+}

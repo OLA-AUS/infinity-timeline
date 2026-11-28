@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q22880",
+  "title": "Electoral Palatinate",
+  "summary": "state of the Holy Roman Empire (1085–1803)",
+  "field": "politics",
+  "date": {
+    "earliest": 1085,
+    "latest": 1086,
+    "best": 1085.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q22880"
+    ]
+  },
+  "end": {
+    "earliest": 1803.317808,
+    "latest": 1803.320548,
+    "best": 1803.319178,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q22880"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q22880",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Electoral_Palatinate",
+    "sitelinks": 52,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12548",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q22880"
+      ]
+    }
+  ]
+}

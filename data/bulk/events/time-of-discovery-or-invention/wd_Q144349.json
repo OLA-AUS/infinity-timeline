@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144349",
+  "title": "1826 Miller",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1955.70137,
+    "latest": 1955.70411,
+    "best": 1955.70274,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144349"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144349",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1826_Miller",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144382",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144349"
+      ]
+    }
+  ]
+}

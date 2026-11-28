@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141473",
+  "title": "1616 Filipoff",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1950.2,
+    "latest": 1950.20274,
+    "best": 1950.20137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141473"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141473",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1616_Filipoff",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141491",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141473"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q620765",
+  "title": "Lydia",
+  "summary": "Iron Age kingdom and then province in Asia Minor (1200–546 BC)",
+  "field": "politics",
+  "date": {
+    "earliest": -1200,
+    "latest": -1199,
+    "best": -1199.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q620765"
+    ]
+  },
+  "end": {
+    "earliest": -546,
+    "latest": -545,
+    "best": -545.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q620765"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q620765",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lydia",
+    "sitelinks": 86,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q389688",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q389688"
+      ]
+    }
+  ]
+}

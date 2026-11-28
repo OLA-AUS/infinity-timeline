@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138770",
+  "title": "1400 Tirela",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1936.877049,
+    "latest": 1936.879781,
+    "best": 1936.878415,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138770"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138770",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1400_Tirela",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138779",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138770"
+      ]
+    }
+  ]
+}

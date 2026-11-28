@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138862",
+  "title": "1409 Isko",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1937.019178,
+    "latest": 1937.021918,
+    "best": 1937.020548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138862"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138862",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1409_Isko",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138877",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138862"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137060",
+  "title": "1215 Boyer",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1932.04918,
+    "latest": 1932.051913,
+    "best": 1932.050546,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137060"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137060",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1215_Boyer",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137061",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137060"
+      ]
+    }
+  ]
+}

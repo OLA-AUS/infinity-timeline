@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q154401",
+  "title": "Slovak Republic",
+  "summary": "1939–1945 client state of Nazi Germany",
+  "field": "politics",
+  "date": {
+    "earliest": 1939.19726,
+    "latest": 1939.2,
+    "best": 1939.19863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q154401"
+    ]
+  },
+  "end": {
+    "earliest": 1945,
+    "latest": 1946,
+    "best": 1945.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q154401"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q154401",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Slovak_Republic_(1939%E2%80%931945)",
+    "sitelinks": 55,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2454585",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q154401"
+      ]
+    },
+    {
+      "to": "wd_Q853348",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q853348"
+      ]
+    }
+  ]
+}

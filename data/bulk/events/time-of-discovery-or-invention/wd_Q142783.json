@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142783",
+  "title": "1717 Arlon",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1954.019178,
+    "latest": 1954.021918,
+    "best": 1954.020548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142783"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142783",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1717_Arlon",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142787",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142783"
+      ]
+    }
+  ]
+}

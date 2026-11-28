@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136178",
+  "title": "1120 Cannonia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1928.693989,
+    "latest": 1928.696721,
+    "best": 1928.695355,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136178"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136178",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1120_Cannonia",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136191",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136178"
+      ]
+    }
+  ]
+}

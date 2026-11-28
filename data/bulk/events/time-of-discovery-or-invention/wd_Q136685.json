@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136685",
+  "title": "1167 Dubiago",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1930.586301,
+    "latest": 1930.589041,
+    "best": 1930.587671,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136685"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136685",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1167_Dubiago",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136686",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136685"
+      ]
+    }
+  ]
+}

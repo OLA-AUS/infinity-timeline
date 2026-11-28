@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144413",
+  "title": "1829 Dawson",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1967.342466,
+    "latest": 1967.345205,
+    "best": 1967.343836,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144413"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144413",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1829_Dawson",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144434",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144413"
+      ]
+    }
+  ]
+}

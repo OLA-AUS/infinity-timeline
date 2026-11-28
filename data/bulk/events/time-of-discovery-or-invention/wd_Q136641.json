@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136641",
+  "title": "1162 Larissa",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1930.010959,
+    "latest": 1930.013699,
+    "best": 1930.012329,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136641"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136641",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1162_Larissa",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136657",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136641"
+      ]
+    }
+  ]
+}

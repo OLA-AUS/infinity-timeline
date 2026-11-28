@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q139165",
+  "title": "1437 Diomedes",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1937.586301,
+    "latest": 1937.589041,
+    "best": 1937.587671,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q139165"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q139165",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1437_Diomedes",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q139175",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q139165"
+      ]
+    }
+  ]
+}

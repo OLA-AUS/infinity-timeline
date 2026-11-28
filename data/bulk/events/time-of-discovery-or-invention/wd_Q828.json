@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q828",
+  "title": "Americas",
+  "summary": "North America and South America taken together as a single continent or landmass",
+  "field": "science",
+  "date": {
+    "earliest": -30000,
+    "latest": 1492.781421,
+    "best": 1492.780055,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q828"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q828",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Americas",
+    "sitelinks": 267,
+    "conflictingValues": [
+      "+1492-10-1",
+      "-30000-00-"
+    ],
+    "manualEdits": false
+  }
+}

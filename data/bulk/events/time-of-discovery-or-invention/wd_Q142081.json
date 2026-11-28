@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142081",
+  "title": "1666 van Gent",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1930.553425,
+    "latest": 1930.556164,
+    "best": 1930.554795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142081"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142081",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1666_van_Gent",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142100",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142081"
+      ]
+    }
+  ]
+}

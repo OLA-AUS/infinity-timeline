@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q139433",
+  "title": "1459 Magnya",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1937.841096,
+    "latest": 1937.843836,
+    "best": 1937.842466,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q139433"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q139433",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1459_Magnya",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q139455",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q139433"
+      ]
+    }
+  ]
+}

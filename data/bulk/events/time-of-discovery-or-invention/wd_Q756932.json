@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q756932",
+  "title": "1640 Nemo",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1951.663014,
+    "latest": 1951.665753,
+    "best": 1951.664384,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q756932"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q756932",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1640_Nemo",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141832",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141832"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1801",
+  "title": "lanthanum",
+  "summary": "chemical element with symbol La and atomic number 57",
+  "field": "science",
+  "date": {
+    "earliest": 1839,
+    "latest": 1839.084932,
+    "best": 1839.042466,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1801"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1801",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lanthanum",
+    "sitelinks": 143,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1385",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q1801"
+      ]
+    }
+  ]
+}

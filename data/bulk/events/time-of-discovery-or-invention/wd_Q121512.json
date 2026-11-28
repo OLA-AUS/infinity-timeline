@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q121512",
+  "title": "1037 Davidweilla",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1924.825137,
+    "latest": 1924.827869,
+    "best": 1924.826503,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q121512"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q121512",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1037_Davidweilla",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q121528",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q121512"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q238445",
+  "title": "Emirate of Granada",
+  "summary": "historic Iberian state (1238–1492)",
+  "field": "politics",
+  "date": {
+    "earliest": 1238,
+    "latest": 1239,
+    "best": 1238.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q238445"
+    ]
+  },
+  "end": {
+    "earliest": 1492.002732,
+    "latest": 1492.005464,
+    "best": 1492.004098,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q238445"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q238445",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Emirate_of_Granada",
+    "sitelinks": 66,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1796202",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q238445"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q135808",
+  "title": "109 Felicitas",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1869.769863,
+    "latest": 1869.772603,
+    "best": 1869.771233,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q135808"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q135808",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/109_Felicitas",
+    "sitelinks": 49,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q135916",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q135808"
+      ]
+    }
+  ]
+}

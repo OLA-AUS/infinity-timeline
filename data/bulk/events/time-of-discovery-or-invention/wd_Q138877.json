@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138877",
+  "title": "1410 Margret",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1937.019178,
+    "latest": 1937.021918,
+    "best": 1937.020548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138877"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138877",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1410_Margret",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138891",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138877"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q151235",
+  "title": "329 Svea",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1892.218579,
+    "latest": 1892.221311,
+    "best": 1892.219945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q151235"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q151235",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/329_Svea",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151271",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q151235"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q107534",
+  "title": "14 Irene",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1851.378082,
+    "latest": 1851.380822,
+    "best": 1851.379452,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q107534"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q107534",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/14_Irene",
+    "sitelinks": 60,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q107528",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q107534"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136010",
+  "title": "1107 Lictoria",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1929.241096,
+    "latest": 1929.243836,
+    "best": 1929.242466,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136010"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136010",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1107_Lictoria",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136011",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136010"
+      ]
+    }
+  ]
+}

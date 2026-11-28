@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q146176",
+  "title": "1937 Locarno",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1973.964384,
+    "latest": 1973.967123,
+    "best": 1973.965753,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q146176"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q146176",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1937_Locarno",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q146179",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q146176"
+      ]
+    }
+  ]
+}

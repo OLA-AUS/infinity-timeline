@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q107509",
+  "title": "6 Hebe",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1847.49589,
+    "latest": 1847.49863,
+    "best": 1847.49726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q107509"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q107509",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/6_Hebe",
+    "sitelinks": 65,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q107495",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q107495"
+      ]
+    }
+  ]
+}

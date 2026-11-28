@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138057",
+  "title": "1326 Losaka",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1934.531507,
+    "latest": 1934.534247,
+    "best": 1934.532877,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138057"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138057",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1326_Losaka",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138077",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138057"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138041",
+  "title": "1325 Inanda",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1934.531507,
+    "latest": 1934.534247,
+    "best": 1934.532877,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138041"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138041",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1325_Inanda",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138057",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138041"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136370",
+  "title": "1138 Attica",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1929.890411,
+    "latest": 1929.893151,
+    "best": 1929.891781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136370"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136370",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1138_Attica",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136379",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136370"
+      ]
+    }
+  ]
+}

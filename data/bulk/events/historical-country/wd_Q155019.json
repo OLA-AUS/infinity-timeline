@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q155019",
+  "title": "Duchy of Lorraine",
+  "summary": "former state",
+  "field": "politics",
+  "date": {
+    "earliest": 959,
+    "latest": 960,
+    "best": 959.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q155019"
+    ]
+  },
+  "end": {
+    "earliest": 1766,
+    "latest": 1767,
+    "best": 1766.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q155019"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q155019",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Duchy_of_Lorraine",
+    "sitelinks": 45,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12548",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q155019"
+      ]
+    }
+  ]
+}

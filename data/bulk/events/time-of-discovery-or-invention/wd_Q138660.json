@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138660",
+  "title": "1391 Carelia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1936.125683,
+    "latest": 1936.128415,
+    "best": 1936.127049,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138660"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138660",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1391_Carelia",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138668",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138660"
+      ]
+    }
+  ]
+}

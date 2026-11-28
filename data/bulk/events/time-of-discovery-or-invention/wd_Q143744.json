@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q143744",
+  "title": "1787 Chiny",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1950.715068,
+    "latest": 1950.717808,
+    "best": 1950.716438,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q143744"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q143744",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1787_Chiny",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q143749",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q143744"
+      ]
+    }
+  ]
+}

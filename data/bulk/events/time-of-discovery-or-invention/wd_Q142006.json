@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142006",
+  "title": "1659 Punkaharju",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1940.989071,
+    "latest": 1940.991803,
+    "best": 1940.990437,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142006"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142006",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1659_Punkaharju",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142021",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142006"
+      ]
+    }
+  ]
+}

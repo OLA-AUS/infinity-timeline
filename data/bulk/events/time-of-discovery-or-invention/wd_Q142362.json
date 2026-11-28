@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142362",
+  "title": "1686 De Sitter",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1935.739726,
+    "latest": 1935.742466,
+    "best": 1935.741096,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142362"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142362",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1686_De_Sitter",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142366",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142362"
+      ]
+    }
+  ]
+}

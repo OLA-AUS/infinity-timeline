@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q155184",
+  "title": "526 Jena",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1904.199454,
+    "latest": 1904.202186,
+    "best": 1904.20082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q155184"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q155184",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/526_Jena",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q155209",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q155184"
+      ]
+    }
+  ]
+}

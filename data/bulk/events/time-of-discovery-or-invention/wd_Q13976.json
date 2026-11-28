@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q13976",
+  "title": "Messier 60",
+  "summary": "galaxy",
+  "field": "science",
+  "date": {
+    "earliest": 1779.273973,
+    "latest": 1779.276712,
+    "best": 1779.275342,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q13976"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q13976",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Messier_60",
+    "sitelinks": 52,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q271818",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q13976"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142236",
+  "title": "1678 Hveen",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1940.989071,
+    "latest": 1940.991803,
+    "best": 1940.990437,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142236"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142236",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1678_Hveen",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142253",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142236"
+      ]
+    }
+  ]
+}

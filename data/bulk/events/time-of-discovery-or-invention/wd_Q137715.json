@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137715",
+  "title": "1298 Nocturna",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1934.016438,
+    "latest": 1934.019178,
+    "best": 1934.017808,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137715"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137715",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1298_Nocturna",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137722",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137715"
+      ]
+    }
+  ]
+}

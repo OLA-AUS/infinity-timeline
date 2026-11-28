@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q230791",
+  "title": "Kingdom of Scotland",
+  "summary": "historic sovereign kingdom on the British Isles from the 9th century and up to 1707",
+  "field": "politics",
+  "date": {
+    "earliest": 800,
+    "latest": 900,
+    "best": 850,
+    "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q230791"
+    ]
+  },
+  "end": {
+    "earliest": 1707.326027,
+    "latest": 1707.328767,
+    "best": 1707.327397,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q230791"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q230791",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Scotland",
+    "sitelinks": 75,
+    "manualEdits": false
+  }
+}

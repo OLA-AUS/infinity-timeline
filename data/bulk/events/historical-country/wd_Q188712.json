@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q188712",
+  "title": "Empire of Japan",
+  "summary": "empire in the Asia-Pacific region from 1868 to 1947",
+  "field": "politics",
+  "date": {
+    "earliest": 1868.005464,
+    "latest": 1868.008197,
+    "best": 1868.006831,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q188712"
+    ]
+  },
+  "end": {
+    "earliest": 1947.334247,
+    "latest": 1947.336986,
+    "best": 1947.335616,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q188712"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q188712",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Empire_of_Japan",
+    "sitelinks": 97,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q769960",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q769960"
+      ]
+    }
+  ]
+}

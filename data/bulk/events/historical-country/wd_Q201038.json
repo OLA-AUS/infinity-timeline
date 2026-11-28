@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q201038",
+  "title": "Roman Kingdom",
+  "summary": "period of Roman history when the city and its territory were ruled by kings (c.753–c.509 BC)",
+  "field": "politics",
+  "date": {
+    "earliest": -752.69863,
+    "latest": -752.69589,
+    "best": -752.69726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q201038"
+    ]
+  },
+  "end": {
+    "earliest": -509,
+    "latest": -508,
+    "best": -508.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q201038"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q201038",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Roman_Kingdom",
+    "sitelinks": 79,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q17167",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q17167"
+      ]
+    }
+  ]
+}

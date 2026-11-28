@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q132866",
+  "title": "1052 Belgica",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1925.871233,
+    "latest": 1925.873973,
+    "best": 1925.872603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q132866"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q132866",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1052_Belgica",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q132869",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q132866"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141706",
+  "title": "1632 Sieböhme",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1941.153425,
+    "latest": 1941.156164,
+    "best": 1941.154795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141706"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141706",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1632_Sieb%C3%B6hme",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141730",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141706"
+      ]
+    }
+  ]
+}

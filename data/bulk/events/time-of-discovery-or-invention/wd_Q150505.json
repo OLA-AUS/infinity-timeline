@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q150505",
+  "title": "299 Thora",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1890.761644,
+    "latest": 1890.764384,
+    "best": 1890.763014,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q150505"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q150505",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/299_Thora",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150557",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q150505"
+      ]
+    }
+  ]
+}

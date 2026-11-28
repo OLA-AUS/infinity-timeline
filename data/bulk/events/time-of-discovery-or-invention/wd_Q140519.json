@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140519",
+  "title": "1533 Saimaa",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1939.049315,
+    "latest": 1939.052055,
+    "best": 1939.050685,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140519"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140519",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1533_Saimaa",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140524",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140519"
+      ]
+    }
+  ]
+}

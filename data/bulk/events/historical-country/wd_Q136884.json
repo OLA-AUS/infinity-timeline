@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136884",
+  "title": "Lazica",
+  "summary": "former country",
+  "field": "politics",
+  "date": {
+    "earliest": -100,
+    "latest": 0,
+    "best": -50,
+    "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136884"
+    ]
+  },
+  "end": {
+    "earliest": 700,
+    "latest": 800,
+    "best": 750,
+    "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136884"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136884",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lazica",
+    "sitelinks": 28,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q325493",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q325493"
+      ]
+    }
+  ]
+}

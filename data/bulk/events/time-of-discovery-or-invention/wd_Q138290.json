@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138290",
+  "title": "1353 Maartje",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1935.117808,
+    "latest": 1935.120548,
+    "best": 1935.119178,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138290"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138290",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1353_Maartje",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138298",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138290"
+      ]
+    }
+  ]
+}

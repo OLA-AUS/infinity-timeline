@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q154710",
+  "title": "481 Emita",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1902.115068,
+    "latest": 1902.117808,
+    "best": 1902.116438,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q154710"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q154710",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/481_Emita",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q154719",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q154710"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q956451",
+  "title": "Kingdom of Dyfed",
+  "summary": "kingdom in west of Wales",
+  "field": "politics",
+  "date": {
+    "earliest": 410,
+    "latest": 420,
+    "best": 415,
+    "precision": "decade",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q956451"
+    ]
+  },
+  "end": {
+    "earliest": 920,
+    "latest": 921,
+    "best": 920.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q956451"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q956451",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Dyfed",
+    "sitelinks": 21,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q837136",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q837136"
+      ]
+    }
+  ]
+}

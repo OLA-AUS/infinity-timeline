@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142499",
+  "title": "1697 Koskenniemi",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1940.685792,
+    "latest": 1940.688525,
+    "best": 1940.687158,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142499"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142499",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1697_Koskenniemi",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142514",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142499"
+      ]
+    }
+  ]
+}

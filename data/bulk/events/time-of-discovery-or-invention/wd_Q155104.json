@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q155104",
+  "title": "520 Franziska",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1903.819178,
+    "latest": 1903.821918,
+    "best": 1903.820548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q155104"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q155104",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/520_Franziska",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q155117",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q155104"
+      ]
+    }
+  ]
+}

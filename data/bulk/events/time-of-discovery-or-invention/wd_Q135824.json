@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q135824",
+  "title": "1092 Lilium",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1924.030055,
+    "latest": 1924.032787,
+    "best": 1924.031421,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q135824"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q135824",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1092_Lilium",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q135840",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q135840"
+      ]
+    }
+  ]
+}

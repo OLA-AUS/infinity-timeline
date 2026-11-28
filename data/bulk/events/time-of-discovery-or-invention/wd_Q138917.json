@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138917",
+  "title": "1415 Malautra",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1937.169863,
+    "latest": 1937.172603,
+    "best": 1937.171233,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138917"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138917",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1415_Malautra",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138920",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138917"
+      ]
+    }
+  ]
+}

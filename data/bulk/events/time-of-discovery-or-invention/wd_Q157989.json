@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q157989",
+  "title": "916 America",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1915.59726,
+    "latest": 1915.6,
+    "best": 1915.59863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q157989"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q157989",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/916_America",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q157993",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q157989"
+      ]
+    }
+  ]
+}

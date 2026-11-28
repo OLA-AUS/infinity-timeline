@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q143906",
+  "title": "1797 Schaumasse",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1936.871585,
+    "latest": 1936.874317,
+    "best": 1936.872951,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q143906"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q143906",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1797_Schaumasse",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q143909",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q143906"
+      ]
+    }
+  ]
+}

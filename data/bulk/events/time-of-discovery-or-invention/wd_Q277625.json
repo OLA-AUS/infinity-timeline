@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q277625",
+  "title": "2000 Herschel",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1960.57377,
+    "latest": 1960.576503,
+    "best": 1960.575137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q277625"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q277625",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2000_Herschel",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q146709",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q146709"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q107177",
+  "title": "55 Pandora",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1858.690411,
+    "latest": 1858.693151,
+    "best": 1858.691781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q107177"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q107177",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/55_Pandora",
+    "sitelinks": 52,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q155562",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q107177"
+      ]
+    }
+  ]
+}

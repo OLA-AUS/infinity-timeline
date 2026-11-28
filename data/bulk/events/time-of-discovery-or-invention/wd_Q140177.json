@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140177",
+  "title": "1503 Kuopio",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1938.953425,
+    "latest": 1938.956164,
+    "best": 1938.954795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140177"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140177",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1503_Kuopio",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140190",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140190"
+      ]
+    }
+  ]
+}

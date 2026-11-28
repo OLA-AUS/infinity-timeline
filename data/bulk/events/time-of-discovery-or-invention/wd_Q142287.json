@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142287",
+  "title": "1681 Steinmetz",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1948.893443,
+    "latest": 1948.896175,
+    "best": 1948.894809,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142287"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142287",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1681_Steinmetz",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142299",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142287"
+      ]
+    }
+  ]
+}

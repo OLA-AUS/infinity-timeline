@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q15787",
+  "title": "HIV",
+  "summary": "human retrovirus, cause of AIDS",
+  "field": "science",
+  "date": {
+    "earliest": 1983,
+    "latest": 1984,
+    "best": 1983.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q15787"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q15787",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/HIV",
+    "sitelinks": 116,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12199",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q12199"
+      ]
+    }
+  ]
+}

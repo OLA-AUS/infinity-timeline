@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q155319",
+  "title": "538 Friederike",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1904.543716,
+    "latest": 1904.546448,
+    "best": 1904.545082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q155319"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q155319",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/538_Friederike",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q155333",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q155319"
+      ]
+    }
+  ]
+}

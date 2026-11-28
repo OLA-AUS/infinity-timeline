@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q154570",
+  "title": "467 Laura",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1901.021918,
+    "latest": 1901.024658,
+    "best": 1901.023288,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q154570"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q154570",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/467_Laura",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q154572",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q154570"
+      ]
+    }
+  ]
+}

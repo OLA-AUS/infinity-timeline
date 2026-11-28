@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q150557",
+  "title": "300 Geraldina",
+  "summary": "outer main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1890.753425,
+    "latest": 1890.756164,
+    "best": 1890.754795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q150557"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q150557",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/300_Geraldina",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150590",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q150557"
+      ]
+    }
+  ]
+}

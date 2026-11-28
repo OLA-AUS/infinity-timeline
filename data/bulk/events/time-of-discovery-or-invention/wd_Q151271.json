@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q151271",
+  "title": "330 Adalberta",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1910.087671,
+    "latest": 1910.090411,
+    "best": 1910.089041,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q151271"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q151271",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/330_Adalberta",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151289",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q151271"
+      ]
+    }
+  ]
+}

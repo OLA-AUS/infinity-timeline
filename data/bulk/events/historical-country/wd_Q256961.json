@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q256961",
+  "title": "Electorate of Bavaria",
+  "summary": "state in the Holy Roman Empire",
+  "field": "politics",
+  "date": {
+    "earliest": 1623.150685,
+    "latest": 1623.153425,
+    "best": 1623.152055,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q256961"
+    ]
+  },
+  "end": {
+    "earliest": 1805.99726,
+    "latest": 1806,
+    "best": 1805.99863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q256961"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q256961",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Electorate_of_Bavaria",
+    "sitelinks": 43,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q154195",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q154195"
+      ]
+    }
+  ]
+}

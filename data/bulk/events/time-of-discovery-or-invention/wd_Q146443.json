@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q146443",
+  "title": "1967 Menzel",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1905.832877,
+    "latest": 1905.835616,
+    "best": 1905.834247,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q146443"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q146443",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1967_Menzel",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q146447",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q146443"
+      ]
+    }
+  ]
+}

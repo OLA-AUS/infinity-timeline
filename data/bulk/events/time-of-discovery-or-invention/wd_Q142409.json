@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142409",
+  "title": "1690 Mayrhofer",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1948.852459,
+    "latest": 1948.855191,
+    "best": 1948.853825,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142409"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142409",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1690_Mayrhofer",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142435",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142435"
+      ]
+    }
+  ]
+}

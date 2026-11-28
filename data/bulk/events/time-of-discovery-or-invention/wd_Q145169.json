@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q145169",
+  "title": "1879 Broederstroom",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1935.789041,
+    "latest": 1935.791781,
+    "best": 1935.790411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q145169"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q145169",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1879_Broederstroom",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q145197",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q145169"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q155289",
+  "title": "535 Montague",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1904.346995,
+    "latest": 1904.349727,
+    "best": 1904.348361,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q155289"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q155289",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/535_Montague",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q155292",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q155289"
+      ]
+    }
+  ]
+}

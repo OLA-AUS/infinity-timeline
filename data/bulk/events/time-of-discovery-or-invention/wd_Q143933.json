@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q143933",
+  "title": "1799 Koussevitzky",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1950.561644,
+    "latest": 1950.564384,
+    "best": 1950.563014,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q143933"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q143933",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1799_Koussevitzky",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q143963",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q143933"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q145449",
+  "title": "1896 Beer",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1971.816438,
+    "latest": 1971.819178,
+    "best": 1971.817808,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q145449"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q145449",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1896_Beer",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q27181",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q27181"
+      ]
+    }
+  ]
+}

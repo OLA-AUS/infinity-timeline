@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q124426",
+  "title": "2201 Oljato",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1947.945205,
+    "latest": 1947.947945,
+    "best": 1947.946575,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q124426"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q124426",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2201_Oljato",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q124413",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q124413"
+      ]
+    }
+  ]
+}

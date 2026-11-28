@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q752794",
+  "title": "1159 Granada",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1929.668493,
+    "latest": 1929.671233,
+    "best": 1929.669863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q752794"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q752794",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1159_Granada",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136621",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136621"
+      ]
+    }
+  ]
+}

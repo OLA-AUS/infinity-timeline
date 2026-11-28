@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q155017",
+  "title": "511 Davida",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1903.408219,
+    "latest": 1903.410959,
+    "best": 1903.409589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q155017"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q155017",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/511_Davida",
+    "sitelinks": 43,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q155021",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q155017"
+      ]
+    }
+  ]
+}

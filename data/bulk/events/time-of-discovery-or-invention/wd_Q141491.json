@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141491",
+  "title": "1617 Alschmitt",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1952.215847,
+    "latest": 1952.218579,
+    "best": 1952.217213,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141491"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141491",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1617_Alschmitt",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141497",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141491"
+      ]
+    }
+  ]
+}

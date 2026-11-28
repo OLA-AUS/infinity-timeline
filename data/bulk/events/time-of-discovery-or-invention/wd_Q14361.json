@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q14361",
+  "title": "Messier 98",
+  "summary": "galaxy in the constellation Coma Berenices",
+  "field": "science",
+  "date": {
+    "earliest": 1781.2,
+    "latest": 1781.20274,
+    "best": 1781.20137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q14361"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q14361",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Messier_98",
+    "sitelinks": 55,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q271818",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q14361"
+      ]
+    }
+  ]
+}

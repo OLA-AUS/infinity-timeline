@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137456",
+  "title": "1270 Datura",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1930.958904,
+    "latest": 1930.961644,
+    "best": 1930.960274,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137456"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137456",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1270_Datura",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137464",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137456"
+      ]
+    }
+  ]
+}

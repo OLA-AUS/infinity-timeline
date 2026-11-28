@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q584435",
+  "title": "Patani Kingdom",
+  "summary": "former country",
+  "field": "politics",
+  "date": {
+    "earliest": 1516,
+    "latest": 1517,
+    "best": 1516.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q584435"
+    ]
+  },
+  "end": {
+    "earliest": 1902,
+    "latest": 1903,
+    "best": 1902.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q584435"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q584435",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Patani_Kingdom",
+    "sitelinks": 26,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1094356",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q1094356"
+      ]
+    },
+    {
+      "to": "wd_Q1155700",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q584435"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137508",
+  "title": "1276 Ucclia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1933.063014,
+    "latest": 1933.065753,
+    "best": 1933.064384,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137508"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137508",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1276_Ucclia",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137519",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137508"
+      ]
+    }
+  ]
+}

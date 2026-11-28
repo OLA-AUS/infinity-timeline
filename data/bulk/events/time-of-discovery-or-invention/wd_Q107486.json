@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q107486",
+  "title": "8 Flora",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1847.794521,
+    "latest": 1847.79726,
+    "best": 1847.79589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q107486"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q107486",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/8_Flora",
+    "sitelinks": 65,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q107541",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q107486"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140745",
+  "title": "1552 Bessel",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1938.147945,
+    "latest": 1938.150685,
+    "best": 1938.149315,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140745"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140745",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1552_Bessel",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140748",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140745"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q139621",
+  "title": "1471 Tornio",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1938.706849,
+    "latest": 1938.709589,
+    "best": 1938.708219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q139621"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q139621",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1471_Tornio",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q139628",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q139621"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144833",
+  "title": "1858 Lobachevskij",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1972.628415,
+    "latest": 1972.631148,
+    "best": 1972.629781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144833"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144833",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1858_Lobachevskij",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144849",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144833"
+      ]
+    }
+  ]
+}

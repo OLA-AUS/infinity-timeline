@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q119279",
+  "title": "1028 Lydina",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1923.846575,
+    "latest": 1923.849315,
+    "best": 1923.847945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q119279"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q119279",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1028_Lydina",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q119282",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q119279"
+      ]
+    }
+  ]
+}

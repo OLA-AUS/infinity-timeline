@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q158014",
+  "title": "921 Jovita",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1919.673973,
+    "latest": 1919.676712,
+    "best": 1919.675342,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q158014"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q158014",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/921_Jovita",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q158016",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q158014"
+      ]
+    }
+  ]
+}

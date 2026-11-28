@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q150116",
+  "title": "280 Philia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1888.825137,
+    "latest": 1888.827869,
+    "best": 1888.826503,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q150116"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q150116",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/280_Philia",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150155",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q150155"
+      ]
+    }
+  ]
+}

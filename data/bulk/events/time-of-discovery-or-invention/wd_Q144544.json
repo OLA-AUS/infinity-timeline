@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144544",
+  "title": "1838 Ursa",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1971.8,
+    "latest": 1971.80274,
+    "best": 1971.80137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144544"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144544",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1838_Ursa",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144558",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144544"
+      ]
+    }
+  ]
+}

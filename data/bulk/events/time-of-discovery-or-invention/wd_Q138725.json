@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138725",
+  "title": "1398 Donnera",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1936.650273,
+    "latest": 1936.653005,
+    "best": 1936.651639,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138725"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138725",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1398_Donnera",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138734",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138725"
+      ]
+    }
+  ]
+}

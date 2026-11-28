@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q139107",
+  "title": "1430 Somalia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1937.506849,
+    "latest": 1937.509589,
+    "best": 1937.508219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q139107"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q139107",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1430_Somalia",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q139114",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q139107"
+      ]
+    }
+  ]
+}

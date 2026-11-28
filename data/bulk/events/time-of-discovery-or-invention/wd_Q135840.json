@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q135840",
+  "title": "1093 Freda",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1925.452055,
+    "latest": 1925.454795,
+    "best": 1925.453425,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q135840"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q135840",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1093_Freda",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q135849",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q135840"
+      ]
+    }
+  ]
+}

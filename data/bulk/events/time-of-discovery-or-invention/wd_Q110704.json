@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q110704",
+  "title": "449 Hamburga",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1899.830137,
+    "latest": 1899.832877,
+    "best": 1899.831507,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q110704"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q110704",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/449_Hamburga",
+    "sitelinks": 43,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q154333",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q110704"
+      ]
+    }
+  ]
+}

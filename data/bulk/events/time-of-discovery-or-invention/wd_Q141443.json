@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141443",
+  "title": "1614 Goldschmidt",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1952.295082,
+    "latest": 1952.297814,
+    "best": 1952.296448,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141443"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141443",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1614_Goldschmidt",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141465",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141443"
+      ]
+    }
+  ]
+}

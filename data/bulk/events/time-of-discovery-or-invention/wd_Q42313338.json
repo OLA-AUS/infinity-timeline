@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q42313338",
+  "title": "1I/ʻOumuamua",
+  "summary": "interstellar object passing through the Solar System, discovered in October 2017",
+  "field": "science",
+  "date": {
+    "earliest": 2017.79726,
+    "latest": 2017.8,
+    "best": 2017.79863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q42313338"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q42313338",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1I/%CA%BBOumuamua",
+    "sitelinks": 59,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q67328765",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q42313338"
+      ]
+    }
+  ]
+}

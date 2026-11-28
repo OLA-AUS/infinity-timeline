@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142042",
+  "title": "1662 Hoffmann",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1923.693151,
+    "latest": 1923.69589,
+    "best": 1923.694521,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142042"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142042",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1662_Hoffmann",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142048",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142042"
+      ]
+    }
+  ]
+}

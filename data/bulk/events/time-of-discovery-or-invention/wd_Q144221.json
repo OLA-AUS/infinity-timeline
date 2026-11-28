@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144221",
+  "title": "1816 Liberia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1936.076503,
+    "latest": 1936.079235,
+    "best": 1936.077869,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144221"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144221",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1816_Liberia",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144233",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144221"
+      ]
+    }
+  ]
+}

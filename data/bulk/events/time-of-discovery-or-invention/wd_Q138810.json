@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138810",
+  "title": "1404 Ajax",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1936.625683,
+    "latest": 1936.628415,
+    "best": 1936.627049,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138810"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138810",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1404_Ajax",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138816",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138816"
+      ]
+    }
+  ]
+}

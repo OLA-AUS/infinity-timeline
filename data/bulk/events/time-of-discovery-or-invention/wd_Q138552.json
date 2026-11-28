@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138552",
+  "title": "1381 Danubia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1930.632877,
+    "latest": 1930.635616,
+    "best": 1930.634247,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138552"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138552",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1381_Danubia",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138565",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138552"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q175211",
+  "title": "Kingdom of Germany",
+  "summary": "10th-century kingdom of Germany",
+  "field": "politics",
+  "date": {
+    "earliest": 843,
+    "latest": 844,
+    "best": 843.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q175211"
+    ]
+  },
+  "end": {
+    "earliest": 1806,
+    "latest": 1807,
+    "best": 1806.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q175211"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q175211",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Germany",
+    "sitelinks": 44,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12548",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q12548"
+      ]
+    },
+    {
+      "to": "wd_Q12548",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q175211"
+      ]
+    }
+  ]
+}

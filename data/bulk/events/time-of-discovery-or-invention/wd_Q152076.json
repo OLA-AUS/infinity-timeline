@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q152076",
+  "title": "3752 Camillo",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1985.619178,
+    "latest": 1985.621918,
+    "best": 1985.620548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q152076"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q152076",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/3752_Camillo",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q152091",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q152091"
+      ]
+    }
+  ]
+}

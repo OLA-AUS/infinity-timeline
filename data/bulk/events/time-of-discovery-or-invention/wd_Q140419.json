@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140419",
+  "title": "1524 Joensuu",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1939.712329,
+    "latest": 1939.715068,
+    "best": 1939.713699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140419"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140419",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1524_Joensuu",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140426",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140419"
+      ]
+    }
+  ]
+}

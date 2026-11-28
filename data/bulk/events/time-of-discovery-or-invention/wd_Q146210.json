@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q146210",
+  "title": "1940 Whipple",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1975.087671,
+    "latest": 1975.090411,
+    "best": 1975.089041,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q146210"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q146210",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1940_Whipple",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q146226",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q146226"
+      ]
+    }
+  ]
+}

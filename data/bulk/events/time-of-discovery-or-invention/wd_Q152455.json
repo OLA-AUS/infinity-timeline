@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q152455",
+  "title": "400 Ducrosa",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1895.2,
+    "latest": 1895.20274,
+    "best": 1895.20137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q152455"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q152455",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/400_Ducrosa",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q152488",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q152455"
+      ]
+    }
+  ]
+}

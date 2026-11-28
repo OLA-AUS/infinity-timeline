@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137124",
+  "title": "1223 Neckar",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1931.761644,
+    "latest": 1931.764384,
+    "best": 1931.763014,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137124"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137124",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1223_Neckar",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137127",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137127"
+      ]
+    }
+  ]
+}

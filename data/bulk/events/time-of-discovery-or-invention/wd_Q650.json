@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q650",
+  "title": "fluorine",
+  "summary": "chemical element with symbol F and atomic number 9",
+  "field": "science",
+  "date": {
+    "earliest": 1810,
+    "latest": 1811,
+    "best": 1810.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q650"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q650",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Fluorine",
+    "sitelinks": 177,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q654",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q650"
+      ]
+    }
+  ]
+}

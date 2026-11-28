@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q107115",
+  "title": "42 Isis",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1856.39071,
+    "latest": 1856.393443,
+    "best": 1856.392077,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q107115"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q107115",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/42_Isis",
+    "sitelinks": 48,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q107120",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q107120"
+      ]
+    }
+  ]
+}

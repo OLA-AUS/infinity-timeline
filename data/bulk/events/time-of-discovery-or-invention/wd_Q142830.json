@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142830",
+  "title": "1721 Wells",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1953.753425,
+    "latest": 1953.756164,
+    "best": 1953.754795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142830"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142830",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1721_Wells",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142837",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142837"
+      ]
+    }
+  ]
+}

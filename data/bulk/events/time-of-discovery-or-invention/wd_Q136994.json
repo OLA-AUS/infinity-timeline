@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136994",
+  "title": "1207 Ostenia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1931.871233,
+    "latest": 1931.873973,
+    "best": 1931.872603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136994"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136994",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1207_Ostenia",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137005",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136994"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q155614",
+  "title": "57 Mnemosyne",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1859.723288,
+    "latest": 1859.726027,
+    "best": 1859.724658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q155614"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q155614",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/57_Mnemosyne",
+    "sitelinks": 47,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q155659",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q155614"
+      ]
+    }
+  ]
+}

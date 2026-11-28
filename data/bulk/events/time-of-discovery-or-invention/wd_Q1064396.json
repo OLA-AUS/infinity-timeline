@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1064396",
+  "title": "NGC 4388",
+  "summary": "galaxy",
+  "field": "science",
+  "date": {
+    "earliest": 1784.29235,
+    "latest": 1784.295082,
+    "best": 1784.293716,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1064396"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1064396",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/NGC_4388",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q271818",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1064396"
+      ]
+    }
+  ]
+}

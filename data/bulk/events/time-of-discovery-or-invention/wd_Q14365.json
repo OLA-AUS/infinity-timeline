@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q14365",
+  "title": "Messier 100",
+  "summary": "Spiral galaxy in the constellation Coma Berenicies",
+  "field": "science",
+  "date": {
+    "earliest": 1781.2,
+    "latest": 1781.20274,
+    "best": 1781.20137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q14365"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q14365",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Messier_100",
+    "sitelinks": 56,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q271818",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q14365"
+      ]
+    }
+  ]
+}

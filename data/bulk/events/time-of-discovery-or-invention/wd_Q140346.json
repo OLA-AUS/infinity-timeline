@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140346",
+  "title": "1516 Henry",
+  "summary": "main belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1938.073973,
+    "latest": 1938.076712,
+    "best": 1938.075342,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140346"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140346",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1516_Henry",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140353",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140346"
+      ]
+    }
+  ]
+}

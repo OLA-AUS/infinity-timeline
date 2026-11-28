@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140889",
+  "title": "1569 Evita",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1948.587432,
+    "latest": 1948.590164,
+    "best": 1948.588798,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140889"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140889",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1569_Evita",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140904",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140889"
+      ]
+    }
+  ]
+}

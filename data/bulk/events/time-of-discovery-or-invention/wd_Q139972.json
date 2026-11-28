@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q139972",
+  "title": "1493 Sigrid",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1938.649315,
+    "latest": 1938.652055,
+    "best": 1938.650685,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q139972"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q139972",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1493_Sigrid",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q139976",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q139976"
+      ]
+    }
+  ]
+}

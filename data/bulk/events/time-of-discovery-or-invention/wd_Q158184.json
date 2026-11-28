@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q158184",
+  "title": "947 Monterosa",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1921.10411,
+    "latest": 1921.106849,
+    "best": 1921.105479,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q158184"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q158184",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/947_Monterosa",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q158187",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q158184"
+      ]
+    }
+  ]
+}

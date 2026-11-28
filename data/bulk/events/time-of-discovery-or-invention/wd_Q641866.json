@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q641866",
+  "title": "1957 Angara",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1970.246575,
+    "latest": 1970.249315,
+    "best": 1970.247945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q641866"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q641866",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1957_Angara",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q302333",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q641866"
+      ]
+    }
+  ]
+}

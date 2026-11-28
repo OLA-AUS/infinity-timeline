@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136323",
+  "title": "1134 Kepler",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1929.731507,
+    "latest": 1929.734247,
+    "best": 1929.732877,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136323"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136323",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1134_Kepler",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136343",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136343"
+      ]
+    }
+  ]
+}

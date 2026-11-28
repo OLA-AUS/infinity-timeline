@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q155579",
+  "title": "562 Salome",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1905.252055,
+    "latest": 1905.254795,
+    "best": 1905.253425,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q155579"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q155579",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/562_Salome",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q155580",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q155579"
+      ]
+    }
+  ]
+}

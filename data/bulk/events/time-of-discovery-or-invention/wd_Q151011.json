@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q151011",
+  "title": "32 Pomona",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1854.816438,
+    "latest": 1854.819178,
+    "best": 1854.817808,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q151011"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q151011",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/32_Pomona",
+    "sitelinks": 48,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151273",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q151273"
+      ]
+    }
+  ]
+}

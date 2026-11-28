@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141292",
+  "title": "1601 Patry",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1942.375342,
+    "latest": 1942.378082,
+    "best": 1942.376712,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141292"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141292",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1601_Patry",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141305",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141292"
+      ]
+    }
+  ]
+}

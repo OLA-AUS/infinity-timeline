@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q145240",
+  "title": "1883 Rimito",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1942.923288,
+    "latest": 1942.926027,
+    "best": 1942.924658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q145240"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q145240",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1883_Rimito",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q145256",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q145240"
+      ]
+    }
+  ]
+}

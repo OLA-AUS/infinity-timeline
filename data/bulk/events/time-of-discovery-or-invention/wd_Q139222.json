@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q139222",
+  "title": "1441 Bolyai",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1937.90137,
+    "latest": 1937.90411,
+    "best": 1937.90274,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q139222"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q139222",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1441_Bolyai",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q139219",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q139222"
+      ]
+    }
+  ]
+}

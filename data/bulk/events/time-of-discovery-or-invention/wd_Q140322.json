@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140322",
+  "title": "1513 Mátra",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1940.188525,
+    "latest": 1940.191257,
+    "best": 1940.189891,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140322"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140322",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1513_M%C3%A1tra",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140330",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140322"
+      ]
+    }
+  ]
+}

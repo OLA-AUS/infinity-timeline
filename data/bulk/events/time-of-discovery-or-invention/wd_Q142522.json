@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142522",
+  "title": "1699 Honkasalo",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1941.649315,
+    "latest": 1941.652055,
+    "best": 1941.650685,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142522"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142522",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1699_Honkasalo",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142574",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142522"
+      ]
+    }
+  ]
+}

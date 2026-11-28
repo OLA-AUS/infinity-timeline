@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q155793",
+  "title": "601 Nerthus",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1906.468493,
+    "latest": 1906.471233,
+    "best": 1906.469863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q155793"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q155793",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/601_Nerthus",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q155798",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q155793"
+      ]
+    }
+  ]
+}

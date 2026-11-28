@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q157504",
+  "title": "866 Fatme",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1917.150685,
+    "latest": 1917.153425,
+    "best": 1917.152055,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q157504"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q157504",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/866_Fatme",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q157514",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q157504"
+      ]
+    }
+  ]
+}

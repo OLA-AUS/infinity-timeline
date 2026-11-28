@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141225",
+  "title": "1597 Laugier",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1949.178082,
+    "latest": 1949.180822,
+    "best": 1949.179452,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141225"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141225",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1597_Laugier",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141238",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141225"
+      ]
+    }
+  ]
+}

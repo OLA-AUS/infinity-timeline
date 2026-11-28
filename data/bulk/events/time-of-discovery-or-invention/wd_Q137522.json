@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137522",
+  "title": "1278 Kenya",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1933.452055,
+    "latest": 1933.454795,
+    "best": 1933.453425,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137522"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137522",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1278_Kenya",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137530",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137522"
+      ]
+    }
+  ]
+}

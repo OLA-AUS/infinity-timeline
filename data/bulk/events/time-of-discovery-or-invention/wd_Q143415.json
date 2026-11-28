@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q143415",
+  "title": "1765 Wrubel",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1957.953425,
+    "latest": 1957.956164,
+    "best": 1957.954795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q143415"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q143415",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1765_Wrubel",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q143437",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q143437"
+      ]
+    }
+  ]
+}

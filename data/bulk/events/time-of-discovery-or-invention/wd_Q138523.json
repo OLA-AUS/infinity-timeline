@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138523",
+  "title": "1379 Lomonosowa",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1936.213115,
+    "latest": 1936.215847,
+    "best": 1936.214481,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138523"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138523",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1379_Lomonosowa",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138538",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138523"
+      ]
+    }
+  ]
+}

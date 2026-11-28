@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q146513",
+  "title": "198 Ampella",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1879.446575,
+    "latest": 1879.449315,
+    "best": 1879.447945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q146513"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q146513",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/198_Ampella",
+    "sitelinks": 44,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q146570",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q146513"
+      ]
+    }
+  ]
+}

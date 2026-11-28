@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q132912",
+  "title": "1069 Planckia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1927.073973,
+    "latest": 1927.076712,
+    "best": 1927.075342,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q132912"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q132912",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1069_Planckia",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q132917",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q132912"
+      ]
+    }
+  ]
+}

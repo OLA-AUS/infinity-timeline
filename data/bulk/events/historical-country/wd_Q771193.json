@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q771193",
+  "title": "Kingdom of Brittany",
+  "summary": "short-lived vassal-state of the Frankish Empire",
+  "field": "politics",
+  "date": {
+    "earliest": 851,
+    "latest": 852,
+    "best": 851.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q771193"
+    ]
+  },
+  "end": {
+    "earliest": 939,
+    "latest": 940,
+    "best": 939.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q771193"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q771193",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Brittany",
+    "sitelinks": 21,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q71747",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q71747"
+      ]
+    },
+    {
+      "to": "wd_Q842091",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q842091"
+      ]
+    }
+  ]
+}

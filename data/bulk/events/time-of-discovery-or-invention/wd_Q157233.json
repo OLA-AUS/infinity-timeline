@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q157233",
+  "title": "814 Tauris",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1916.002732,
+    "latest": 1916.005464,
+    "best": 1916.004098,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q157233"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q157233",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/814_Tauris",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q157240",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q157233"
+      ]
+    }
+  ]
+}

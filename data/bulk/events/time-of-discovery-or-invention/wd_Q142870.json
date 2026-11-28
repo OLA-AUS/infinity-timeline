@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142870",
+  "title": "1725 CrAO",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1930.717808,
+    "latest": 1930.720548,
+    "best": 1930.719178,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142870"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142870",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1725_CrAO",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142879",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142870"
+      ]
+    }
+  ]
+}

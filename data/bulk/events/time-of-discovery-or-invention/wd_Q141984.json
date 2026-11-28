@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141984",
+  "title": "1657 Roemera",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1961.175342,
+    "latest": 1961.178082,
+    "best": 1961.176712,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141984"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141984",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1657_Roemera",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141990",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141984"
+      ]
+    }
+  ]
+}

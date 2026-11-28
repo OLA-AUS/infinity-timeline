@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q179293",
+  "title": "Kingdom of Castile",
+  "summary": "European sovereign state (1065–1230)",
+  "field": "politics",
+  "date": {
+    "earliest": 1065,
+    "latest": 1066,
+    "best": 1065.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q179293"
+    ]
+  },
+  "end": {
+    "earliest": 1833.912329,
+    "latest": 1833.915068,
+    "best": 1833.913699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q179293"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q179293",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Castile",
+    "sitelinks": 67,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q217196",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q179293"
+      ]
+    },
+    {
+      "to": "wd_Q217196",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q179293"
+      ]
+    }
+  ]
+}

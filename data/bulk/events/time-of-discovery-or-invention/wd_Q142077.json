@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142077",
+  "title": "1665 Gaby",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1930.156164,
+    "latest": 1930.158904,
+    "best": 1930.157534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142077"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142077",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1665_Gaby",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142081",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142077"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136476",
+  "title": "1149 Volga",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1929.580822,
+    "latest": 1929.583562,
+    "best": 1929.582192,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136476"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136476",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1149_Volga",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136499",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136476"
+      ]
+    }
+  ]
+}

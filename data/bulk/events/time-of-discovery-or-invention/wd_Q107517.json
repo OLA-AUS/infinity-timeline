@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q107517",
+  "title": "16 Psyche",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1852.20765,
+    "latest": 1852.210383,
+    "best": 1852.209016,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q107517"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q107517",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/16_Psyche",
+    "sitelinks": 65,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142553",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q107517"
+      ]
+    }
+  ]
+}

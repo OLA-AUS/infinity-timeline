@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q139148",
+  "title": "1435 Garlena",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1936.893443,
+    "latest": 1936.896175,
+    "best": 1936.894809,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q139148"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q139148",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1435_Garlena",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q139158",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q139148"
+      ]
+    }
+  ]
+}

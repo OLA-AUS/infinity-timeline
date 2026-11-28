@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q143466",
+  "title": "1769 Carlostorres",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1966.646575,
+    "latest": 1966.649315,
+    "best": 1966.647945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q143466"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q143466",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1769_Carlostorres",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q143492",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q143466"
+      ]
+    }
+  ]
+}

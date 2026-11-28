@@ -1,0 +1,49 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q84263196",
+  "title": "COVID-19",
+  "summary": "contagious disease caused by SARS-CoV-2",
+  "field": "science",
+  "date": {
+    "earliest": 2019.915068,
+    "latest": 2020,
+    "best": 2019.957534,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q84263196"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q84263196",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/COVID-19",
+    "sitelinks": 228,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q81068910",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q84263196"
+      ]
+    },
+    {
+      "to": "wd_Q87070975",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q87070975"
+      ]
+    },
+    {
+      "to": "wd_Q89277064",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q89277064"
+      ]
+    }
+  ]
+}

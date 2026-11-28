@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q150202",
+  "title": "284 Amalia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1889.405479,
+    "latest": 1889.408219,
+    "best": 1889.406849,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q150202"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q150202",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/284_Amalia",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150222",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q150222"
+      ]
+    }
+  ]
+}

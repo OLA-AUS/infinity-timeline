@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q143364",
+  "title": "1762 Russell",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1953.767123,
+    "latest": 1953.769863,
+    "best": 1953.768493,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q143364"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q143364",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1762_Russell",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q143389",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q143364"
+      ]
+    }
+  ]
+}

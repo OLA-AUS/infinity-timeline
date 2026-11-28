@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136047",
+  "title": "111 Ate",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1870.616438,
+    "latest": 1870.619178,
+    "best": 1870.617808,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136047"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136047",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/111_Ate",
+    "sitelinks": 48,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136179",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136047"
+      ]
+    }
+  ]
+}

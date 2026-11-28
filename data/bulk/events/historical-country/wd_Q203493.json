@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q203493",
+  "title": "Kingdom of Romania",
+  "summary": "kingdom in Southeastern Europe between 1881 and 1947",
+  "field": "politics",
+  "date": {
+    "earliest": 1881.19726,
+    "latest": 1881.2,
+    "best": 1881.19863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q203493"
+    ]
+  },
+  "end": {
+    "earliest": 1947,
+    "latest": 1948,
+    "best": 1947.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q203493"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q203493",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Romania",
+    "sitelinks": 65,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q133356",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q133356"
+      ]
+    },
+    {
+      "to": "wd_Q147909",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q203493"
+      ]
+    },
+    {
+      "to": "wd_Q2685298",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q203493"
+      ]
+    }
+  ]
+}

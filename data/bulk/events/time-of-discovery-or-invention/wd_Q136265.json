@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136265",
+  "title": "1130 Skuld",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1929.668493,
+    "latest": 1929.671233,
+    "best": 1929.669863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136265"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136265",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1130_Skuld",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136276",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136265"
+      ]
+    }
+  ]
+}

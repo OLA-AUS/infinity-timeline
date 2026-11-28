@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q107661",
+  "title": "63 Ausonia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1861.109589,
+    "latest": 1861.112329,
+    "best": 1861.110959,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q107661"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q107661",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/63_Ausonia",
+    "sitelinks": 48,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q156063",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q107661"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q11541",
+  "title": "1009 Sirene",
+  "summary": "Mars-crosser asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1923.830137,
+    "latest": 1923.832877,
+    "best": 1923.831507,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q11541"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q11541",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1009_Sirene",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q11544",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q11544"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140507",
+  "title": "1532 Inari",
+  "summary": "main-belt asteroid discovered on 1938-09-16 by Yrjö Väisälä at Turku",
+  "field": "science",
+  "date": {
+    "earliest": 1938.706849,
+    "latest": 1938.709589,
+    "best": 1938.708219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140507"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140507",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1532_Inari",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140519",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140519"
+      ]
+    }
+  ]
+}

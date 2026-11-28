@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144976",
+  "title": "1867 Deiphobus",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1971.167123,
+    "latest": 1971.169863,
+    "best": 1971.168493,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144976"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144976",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1867_Deiphobus",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144993",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144976"
+      ]
+    }
+  ]
+}

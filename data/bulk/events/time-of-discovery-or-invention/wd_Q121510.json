@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q121510",
+  "title": "1036 Ganymed",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1924.808743,
+    "latest": 1924.811475,
+    "best": 1924.810109,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q121510"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q121510",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1036_Ganymed",
+    "sitelinks": 60,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q121512",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q121510"
+      ]
+    }
+  ]
+}

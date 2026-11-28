@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q154990",
+  "title": "505 Cava",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1902.635616,
+    "latest": 1902.638356,
+    "best": 1902.636986,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q154990"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q154990",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/505_Cava",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q110723",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q110723"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140228",
+  "title": "1507 Vaasa",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1939.69589,
+    "latest": 1939.69863,
+    "best": 1939.69726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140228"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140228",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1507_Vaasa",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140237",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140228"
+      ]
+    }
+  ]
+}

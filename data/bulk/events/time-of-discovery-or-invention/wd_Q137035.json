@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137035",
+  "title": "1211 Bressole",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1931.917808,
+    "latest": 1931.920548,
+    "best": 1931.919178,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137035"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137035",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1211_Bressole",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137036",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137035"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q11534",
+  "title": "1006 Lagrangea",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1923.69589,
+    "latest": 1923.69863,
+    "best": 1923.69726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q11534"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q11534",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1006_Lagrangea",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q11537",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q11534"
+      ]
+    }
+  ]
+}

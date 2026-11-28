@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q83546",
+  "title": "Grand Principality of Vladimir",
+  "summary": "Russian duchy in 12th-14th century",
+  "field": "politics",
+  "date": {
+    "earliest": 1125,
+    "latest": 1126,
+    "best": 1125.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q83546"
+    ]
+  },
+  "end": {
+    "earliest": 1389,
+    "latest": 1390,
+    "best": 1389.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q83546"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q83546",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Vladimir-Suzdal",
+    "sitelinks": 63,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q170770",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q170770"
+      ]
+    }
+  ]
+}

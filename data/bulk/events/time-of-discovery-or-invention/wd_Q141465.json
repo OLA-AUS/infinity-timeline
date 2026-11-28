@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141465",
+  "title": "1615 Bardwell",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1950.073973,
+    "latest": 1950.076712,
+    "best": 1950.075342,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141465"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141465",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1615_Bardwell",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141473",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141465"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136400",
+  "title": "1140 Crimea",
+  "summary": "main-belt asteroid orbiting the Sun",
+  "field": "science",
+  "date": {
+    "earliest": 1929.994521,
+    "latest": 1929.99726,
+    "best": 1929.99589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136400"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136400",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1140_Crimea",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136418",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136400"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q633573",
+  "title": "Kingdom of Rheged",
+  "summary": "former Celtic kingdom in Great Britain",
+  "field": "politics",
+  "date": {
+    "earliest": 500,
+    "latest": 600,
+    "best": 550,
+    "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q633573"
+    ]
+  },
+  "end": {
+    "earliest": 650,
+    "latest": 660,
+    "best": 655,
+    "precision": "decade",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q633573"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q633573",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rheged",
+    "sitelinks": 23,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q107299",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q107299"
+      ]
+    }
+  ]
+}

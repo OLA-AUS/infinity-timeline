@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q151343",
+  "title": "334 Chicago",
+  "summary": "outer main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1892.642077,
+    "latest": 1892.644809,
+    "best": 1892.643443,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q151343"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q151343",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/334_Chicago",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151359",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q151343"
+      ]
+    }
+  ]
+}

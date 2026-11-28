@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q150022",
+  "title": "275 Sapientia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1888.286885,
+    "latest": 1888.289617,
+    "best": 1888.288251,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q150022"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q150022",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/275_Sapientia",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150043",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q150022"
+      ]
+    }
+  ]
+}

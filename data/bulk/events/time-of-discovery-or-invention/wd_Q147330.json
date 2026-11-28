@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q147330",
+  "title": "207 Hedda",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1879.791781,
+    "latest": 1879.794521,
+    "best": 1879.793151,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q147330"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q147330",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/207_Hedda",
+    "sitelinks": 47,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q147375",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q147330"
+      ]
+    }
+  ]
+}

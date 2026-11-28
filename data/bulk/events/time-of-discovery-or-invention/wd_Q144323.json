@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144323",
+  "title": "1823 Gliese",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1951.673973,
+    "latest": 1951.676712,
+    "best": 1951.675342,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144323"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144323",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1823_Gliese",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144324",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144323"
+      ]
+    }
+  ]
+}

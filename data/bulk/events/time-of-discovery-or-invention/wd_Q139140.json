@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q139140",
+  "title": "1434 Margot",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1936.213115,
+    "latest": 1936.215847,
+    "best": 1936.214481,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q139140"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q139140",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1434_Margot",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q139148",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q139140"
+      ]
+    }
+  ]
+}

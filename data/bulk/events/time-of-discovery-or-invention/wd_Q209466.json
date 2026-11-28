@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q209466",
+  "title": "91 Aegina",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1866.841096,
+    "latest": 1866.843836,
+    "best": 1866.842466,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q209466"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q209466",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/91_Aegina",
+    "sitelinks": 47,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q211223",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q209466"
+      ]
+    }
+  ]
+}

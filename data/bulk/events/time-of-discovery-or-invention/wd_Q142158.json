@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142158",
+  "title": "1671 Chaika",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1934.753425,
+    "latest": 1934.756164,
+    "best": 1934.754795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142158"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142158",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1671_Chaika",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142168",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142158"
+      ]
+    }
+  ]
+}

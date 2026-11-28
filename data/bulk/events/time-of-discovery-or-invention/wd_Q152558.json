@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q152558",
+  "title": "403 Cyane",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1895.375342,
+    "latest": 1895.378082,
+    "best": 1895.376712,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q152558"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q152558",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/403_Cyane",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q152576",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q152576"
+      ]
+    }
+  ]
+}

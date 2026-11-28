@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q155927",
+  "title": "620 Drakonia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1906.816438,
+    "latest": 1906.819178,
+    "best": 1906.817808,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q155927"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q155927",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/620_Drakonia",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q155940",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q155927"
+      ]
+    }
+  ]
+}

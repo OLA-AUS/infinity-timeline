@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q156976",
+  "title": "760 Massinga",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1913.654795,
+    "latest": 1913.657534,
+    "best": 1913.656164,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q156976"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q156976",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/760_Massinga",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q156983",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q156976"
+      ]
+    }
+  ]
+}

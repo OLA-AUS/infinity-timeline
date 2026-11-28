@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141950",
+  "title": "1654 Bojeva",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1931.767123,
+    "latest": 1931.769863,
+    "best": 1931.768493,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141950"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141950",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1654_Bojeva",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141964",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141950"
+      ]
+    }
+  ]
+}

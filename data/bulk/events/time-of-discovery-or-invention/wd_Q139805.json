@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q139805",
+  "title": "1483 Hakoila",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1938.147945,
+    "latest": 1938.150685,
+    "best": 1938.149315,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q139805"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q139805",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1483_Hakoila",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q139807",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q139805"
+      ]
+    }
+  ]
+}

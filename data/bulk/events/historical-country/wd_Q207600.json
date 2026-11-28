@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q207600",
+  "title": "Aghlabids",
+  "summary": "dynasty",
+  "field": "politics",
+  "date": {
+    "earliest": 800,
+    "latest": 801,
+    "best": 800.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q207600"
+    ]
+  },
+  "end": {
+    "earliest": 909.216438,
+    "latest": 909.219178,
+    "best": 909.217808,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q207600"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q207600",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Aghlabid_dynasty",
+    "sitelinks": 56,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q160307",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q160307"
+      ]
+    }
+  ]
+}

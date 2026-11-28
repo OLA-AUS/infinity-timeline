@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q147672",
+  "title": "212 Medea",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1880.098361,
+    "latest": 1880.101093,
+    "best": 1880.099727,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q147672"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q147672",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/212_Medea",
+    "sitelinks": 46,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q147695",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q147672"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q131964",
+  "title": "Austrian Empire",
+  "summary": "Central European multinational Empire from 1804 to 1867",
+  "field": "politics",
+  "date": {
+    "earliest": 1804.60929,
+    "latest": 1804.612022,
+    "best": 1804.610656,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q131964"
+    ]
+  },
+  "end": {
+    "earliest": 1867.432877,
+    "latest": 1867.435616,
+    "best": 1867.434247,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q131964"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q131964",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Austrian_Empire",
+    "sitelinks": 105,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q172579",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q131964"
+      ]
+    },
+    {
+      "to": "wd_Q28513",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q28513"
+      ]
+    }
+  ]
+}

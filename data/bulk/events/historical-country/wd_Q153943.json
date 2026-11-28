@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q153943",
+  "title": "Kingdom of Westphalia",
+  "summary": "former country during Napoleon era (1807-1813)",
+  "field": "politics",
+  "date": {
+    "earliest": 1807,
+    "latest": 1808,
+    "best": 1807.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q153943"
+    ]
+  },
+  "end": {
+    "earliest": 1813,
+    "latest": 1814,
+    "best": 1813.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q153943"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q153943",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Westphalia",
+    "sitelinks": 50,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q529605",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q529605"
+      ]
+    }
+  ]
+}

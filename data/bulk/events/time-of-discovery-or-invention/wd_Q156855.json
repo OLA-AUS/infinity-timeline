@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q156855",
+  "title": "74 Galatea",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1862.657534,
+    "latest": 1862.660274,
+    "best": 1862.658904,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q156855"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q156855",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/74_Galatea",
+    "sitelinks": 48,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q156905",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q156855"
+      ]
+    }
+  ]
+}

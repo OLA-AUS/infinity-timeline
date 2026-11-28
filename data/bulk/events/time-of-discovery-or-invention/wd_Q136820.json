@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136820",
+  "title": "1180 Rita",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1931.268493,
+    "latest": 1931.271233,
+    "best": 1931.269863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136820"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136820",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1180_Rita",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136830",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136830"
+      ]
+    }
+  ]
+}

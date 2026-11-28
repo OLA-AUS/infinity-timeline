@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q156745",
+  "title": "723 Hammonia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1911.80274,
+    "latest": 1911.805479,
+    "best": 1911.80411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q156745"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q156745",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/723_Hammonia",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q156750",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q156745"
+      ]
+    }
+  ]
+}

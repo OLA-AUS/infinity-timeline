@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q158070",
+  "title": "930 Westphalia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1920.188525,
+    "latest": 1920.191257,
+    "best": 1920.189891,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q158070"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q158070",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/930_Westphalia",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q158074",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q158070"
+      ]
+    }
+  ]
+}

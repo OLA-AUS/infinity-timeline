@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137793",
+  "title": "1302 Werra",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1924.740437,
+    "latest": 1924.743169,
+    "best": 1924.741803,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137793"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137793",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1302_Werra",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137795",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137795"
+      ]
+    }
+  ]
+}

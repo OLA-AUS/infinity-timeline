@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142477",
+  "title": "1695 Walbeck",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1941.786301,
+    "latest": 1941.789041,
+    "best": 1941.787671,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142477"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142477",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1695_Walbeck",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142491",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142491"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140397",
+  "title": "1521 Seinäjoki",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1938.805479,
+    "latest": 1938.808219,
+    "best": 1938.806849,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140397"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140397",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1521_Sein%C3%A4joki",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140399",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140397"
+      ]
+    }
+  ]
+}

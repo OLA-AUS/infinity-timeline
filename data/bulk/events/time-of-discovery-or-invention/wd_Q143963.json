@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q143963",
+  "title": "1800 Aguilar",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1950.69589,
+    "latest": 1950.69863,
+    "best": 1950.69726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q143963"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q143963",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1800_Aguilar",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q143985",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q143985"
+      ]
+    }
+  ]
+}

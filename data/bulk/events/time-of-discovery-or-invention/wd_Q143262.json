@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q143262",
+  "title": "1755 Lorbach",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1936.852459,
+    "latest": 1936.855191,
+    "best": 1936.853825,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q143262"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q143262",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1755_Lorbach",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q143280",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q143280"
+      ]
+    }
+  ]
+}

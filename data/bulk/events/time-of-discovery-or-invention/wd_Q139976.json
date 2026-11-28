@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q139976",
+  "title": "1494 Savo",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1938.706849,
+    "latest": 1938.709589,
+    "best": 1938.708219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q139976"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q139976",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1494_Savo",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140003",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q139976"
+      ]
+    }
+  ]
+}

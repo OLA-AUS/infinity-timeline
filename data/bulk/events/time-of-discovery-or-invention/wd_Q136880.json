@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136880",
+  "title": "1190 Pelagia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1930.717808,
+    "latest": 1930.720548,
+    "best": 1930.719178,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136880"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136880",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1190_Pelagia",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136889",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136880"
+      ]
+    }
+  ]
+}

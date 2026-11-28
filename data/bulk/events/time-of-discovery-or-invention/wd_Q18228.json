@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q18228",
+  "title": "S/2006 S 3",
+  "summary": "moon of Saturn",
+  "field": "science",
+  "date": {
+    "earliest": 2006.010959,
+    "latest": 2006.013699,
+    "best": 2006.012329,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q18228"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q18228",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/S/2006_S_3",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q18340",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q18228"
+      ]
+    }
+  ]
+}

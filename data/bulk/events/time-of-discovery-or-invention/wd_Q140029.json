@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140029",
+  "title": "1497 Tampere",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1938.723288,
+    "latest": 1938.726027,
+    "best": 1938.724658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140029"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140029",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1497_Tampere",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140034",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140029"
+      ]
+    }
+  ]
+}

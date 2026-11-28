@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142343",
+  "title": "1685 Toro",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1948.540984,
+    "latest": 1948.543716,
+    "best": 1948.54235,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142343"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142343",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1685_Toro",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142362",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142343"
+      ]
+    }
+  ]
+}

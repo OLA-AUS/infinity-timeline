@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141418",
+  "title": "1612 Hirose",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1950.060274,
+    "latest": 1950.063014,
+    "best": 1950.061644,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141418"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141418",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1612_Hirose",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141439",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141439"
+      ]
+    }
+  ]
+}

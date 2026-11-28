@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1113217",
+  "title": "NGC 4651",
+  "summary": "galaxy",
+  "field": "science",
+  "date": {
+    "earliest": 1783.994521,
+    "latest": 1783.99726,
+    "best": 1783.99589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1113217"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1113217",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/NGC_4651",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q271818",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1113217"
+      ]
+    }
+  ]
+}

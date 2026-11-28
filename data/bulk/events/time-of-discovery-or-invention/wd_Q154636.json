@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q154636",
+  "title": "477 Italia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1901.641096,
+    "latest": 1901.643836,
+    "best": 1901.642466,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q154636"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q154636",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/477_Italia",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q154643",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q154636"
+      ]
+    }
+  ]
+}

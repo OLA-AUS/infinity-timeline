@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q143282",
+  "title": "1757 Porvoo",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1939.205479,
+    "latest": 1939.208219,
+    "best": 1939.206849,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q143282"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q143282",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1757_Porvoo",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q143307",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q143282"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q143168",
+  "title": "1748 Mauderli",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1966.682192,
+    "latest": 1966.684932,
+    "best": 1966.683562,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q143168"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q143168",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1748_Mauderli",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q143191",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q143168"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136917",
+  "title": "1198 Atlantis",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1931.682192,
+    "latest": 1931.684932,
+    "best": 1931.683562,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136917"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136917",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1198_Atlantis",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136924",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136917"
+      ]
+    }
+  ]
+}

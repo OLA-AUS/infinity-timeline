@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q153080",
+  "title": "East Francia",
+  "summary": "country in Western Europe from 843 to 962; predecessor to the Kingdom of Germany",
+  "field": "politics",
+  "date": {
+    "earliest": 843,
+    "latest": 844,
+    "best": 843.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q153080"
+    ]
+  },
+  "end": {
+    "earliest": 962,
+    "latest": 963,
+    "best": 962.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q153080"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q153080",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/East_Francia",
+    "sitelinks": 57,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12548",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q12548"
+      ]
+    }
+  ]
+}

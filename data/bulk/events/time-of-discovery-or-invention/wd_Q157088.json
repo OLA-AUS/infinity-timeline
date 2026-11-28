@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q157088",
+  "title": "787 Moskva",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1914.29863,
+    "latest": 1914.30137,
+    "best": 1914.3,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q157088"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q157088",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/787_Moskva",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q157093",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q157088"
+      ]
+    }
+  ]
+}

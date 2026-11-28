@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q151951",
+  "title": "365 Corduba",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1893.216438,
+    "latest": 1893.219178,
+    "best": 1893.217808,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q151951"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q151951",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/365_Corduba",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151959",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q151951"
+      ]
+    }
+  ]
+}

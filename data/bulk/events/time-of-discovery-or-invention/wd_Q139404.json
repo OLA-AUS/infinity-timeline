@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q139404",
+  "title": "1457 Ankara",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1937.586301,
+    "latest": 1937.589041,
+    "best": 1937.587671,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q139404"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q139404",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1457_Ankara",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q139407",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q139404"
+      ]
+    }
+  ]
+}

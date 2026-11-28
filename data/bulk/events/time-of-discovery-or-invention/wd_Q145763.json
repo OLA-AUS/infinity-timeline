@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q145763",
+  "title": "1911 Schubart",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1973.813699,
+    "latest": 1973.816438,
+    "best": 1973.815068,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q145763"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q145763",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1911_Schubart",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q145772",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q145772"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q734327",
+  "title": "1999 Hirayama",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1973.156164,
+    "latest": 1973.158904,
+    "best": 1973.157534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q734327"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q734327",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1999_Hirayama",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q277625",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q277625"
+      ]
+    }
+  ]
+}

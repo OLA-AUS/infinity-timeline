@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q132843",
+  "title": "1044 Teutonia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1924.355191,
+    "latest": 1924.357923,
+    "best": 1924.356557,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q132843"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q132843",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1044_Teutonia",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q132849",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q132843"
+      ]
+    }
+  ]
+}

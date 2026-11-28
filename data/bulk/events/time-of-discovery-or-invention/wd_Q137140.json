@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137140",
+  "title": "1226 Golia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1930.30411,
+    "latest": 1930.306849,
+    "best": 1930.305479,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137140"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137140",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1226_Golia",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137148",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137140"
+      ]
+    }
+  ]
+}

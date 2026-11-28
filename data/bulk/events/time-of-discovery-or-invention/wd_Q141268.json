@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141268",
+  "title": "160 Una",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1876.136612,
+    "latest": 1876.139344,
+    "best": 1876.137978,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141268"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141268",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/160_Una",
+    "sitelinks": 46,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141395",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141268"
+      ]
+    }
+  ]
+}

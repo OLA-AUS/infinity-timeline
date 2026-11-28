@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q107548",
+  "title": "13 Egeria",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1850.835616,
+    "latest": 1850.838356,
+    "best": 1850.836986,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q107548"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q107548",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/13_Egeria",
+    "sitelinks": 56,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q107534",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q107534"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q148750",
+  "title": "234 Barbara",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1883.610959,
+    "latest": 1883.613699,
+    "best": 1883.612329,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q148750"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q148750",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/234_Barbara",
+    "sitelinks": 47,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q148781",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q148750"
+      ]
+    }
+  ]
+}

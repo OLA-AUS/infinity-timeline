@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144789",
+  "title": "1855 Korolev",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1969.767123,
+    "latest": 1969.769863,
+    "best": 1969.768493,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144789"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144789",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1855_Korolev",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144811",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144789"
+      ]
+    }
+  ]
+}

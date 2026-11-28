@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136955",
+  "title": "1201 Strenua",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1931.70137,
+    "latest": 1931.70411,
+    "best": 1931.70274,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136955"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136955",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1201_Strenua",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136960",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136955"
+      ]
+    }
+  ]
+}

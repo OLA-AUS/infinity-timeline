@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q11553",
+  "title": "1016 Anitra",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1924.081967,
+    "latest": 1924.084699,
+    "best": 1924.083333,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q11553"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q11553",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1016_Anitra",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q11554",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q11553"
+      ]
+    }
+  ]
+}

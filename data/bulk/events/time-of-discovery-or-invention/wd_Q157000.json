@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q157000",
+  "title": "767 Bondia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1913.726027,
+    "latest": 1913.728767,
+    "best": 1913.727397,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q157000"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q157000",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/767_Bondia",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q157005",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q157005"
+      ]
+    }
+  ]
+}

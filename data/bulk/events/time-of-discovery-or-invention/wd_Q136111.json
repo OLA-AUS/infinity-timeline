@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136111",
+  "title": "1114 Lorraine",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1928.877049,
+    "latest": 1928.879781,
+    "best": 1928.878415,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136111"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136111",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1114_Lorraine",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136117",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136111"
+      ]
+    }
+  ]
+}

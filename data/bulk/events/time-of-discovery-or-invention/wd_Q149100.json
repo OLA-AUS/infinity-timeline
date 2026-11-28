@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q149100",
+  "title": "246 Asporina",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1885.175342,
+    "latest": 1885.178082,
+    "best": 1885.176712,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q149100"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q149100",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/246_Asporina",
+    "sitelinks": 44,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q149146",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q149100"
+      ]
+    }
+  ]
+}

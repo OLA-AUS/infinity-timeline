@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q150177",
+  "title": "2827 Vellamo",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1942.112329,
+    "latest": 1942.115068,
+    "best": 1942.113699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q150177"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q150177",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2827_Vellamo",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150183",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q150177"
+      ]
+    }
+  ]
+}

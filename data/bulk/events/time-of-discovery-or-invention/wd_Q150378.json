@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q150378",
+  "title": "293 Brasilia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1890.380822,
+    "latest": 1890.383562,
+    "best": 1890.382192,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q150378"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q150378",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/293_Brasilia",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150392",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q150378"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144277",
+  "title": "1820 Lohmann",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1949.583562,
+    "latest": 1949.586301,
+    "best": 1949.584932,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144277"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144277",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1820_Lohmann",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144304",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144277"
+      ]
+    }
+  ]
+}

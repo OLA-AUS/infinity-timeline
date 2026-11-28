@@ -1,0 +1,49 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q82069695",
+  "title": "SARS-CoV-2",
+  "summary": "virus that causes COVID-19",
+  "field": "science",
+  "date": {
+    "earliest": 2019.915068,
+    "latest": 2020,
+    "best": 2019.957534,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q82069695"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q82069695",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/SARS-CoV-2",
+    "sitelinks": 130,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q81068910",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q81068910"
+      ]
+    },
+    {
+      "to": "wd_Q84263196",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q84263196"
+      ]
+    },
+    {
+      "to": "wd_Q87070975",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q87070975"
+      ]
+    }
+  ]
+}

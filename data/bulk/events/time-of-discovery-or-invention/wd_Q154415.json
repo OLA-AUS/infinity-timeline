@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q154415",
+  "title": "454 Mathesis",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1900.235616,
+    "latest": 1900.238356,
+    "best": 1900.236986,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q154415"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q154415",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/454_Mathesis",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q154442",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q154442"
+      ]
+    }
+  ]
+}

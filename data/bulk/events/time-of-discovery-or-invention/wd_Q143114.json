@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q143114",
+  "title": "1743 Schmidt",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1960.729508,
+    "latest": 1960.73224,
+    "best": 1960.730874,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q143114"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q143114",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1743_Schmidt",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q122010",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q122010"
+      ]
+    }
+  ]
+}

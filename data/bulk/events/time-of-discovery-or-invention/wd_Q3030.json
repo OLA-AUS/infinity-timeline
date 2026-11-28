@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3030",
+  "title": "Vesta",
+  "summary": "second largest asteroid of the main asteroid belt",
+  "field": "science",
+  "date": {
+    "earliest": 1807.238356,
+    "latest": 1807.241096,
+    "best": 1807.239726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3030"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3030",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/4_Vesta",
+    "sitelinks": 96,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q105328",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q3030"
+      ]
+    }
+  ]
+}

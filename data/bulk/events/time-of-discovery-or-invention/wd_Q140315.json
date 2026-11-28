@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140315",
+  "title": "1512 Oulu",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1939.208219,
+    "latest": 1939.210959,
+    "best": 1939.209589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140315"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140315",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1512_Oulu",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140322",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140315"
+      ]
+    }
+  ]
+}

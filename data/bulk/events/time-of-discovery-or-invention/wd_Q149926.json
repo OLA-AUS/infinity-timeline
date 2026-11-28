@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q149926",
+  "title": "2676 Aarhus",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1933.646575,
+    "latest": 1933.649315,
+    "best": 1933.647945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q149926"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q149926",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2676_Aarhus",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q149935",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q149926"
+      ]
+    }
+  ]
+}

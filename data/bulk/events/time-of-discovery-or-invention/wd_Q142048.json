@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142048",
+  "title": "1663 van den Bos",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1926.589041,
+    "latest": 1926.591781,
+    "best": 1926.590411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142048"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142048",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1663_van_den_Bos",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142062",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142048"
+      ]
+    }
+  ]
+}

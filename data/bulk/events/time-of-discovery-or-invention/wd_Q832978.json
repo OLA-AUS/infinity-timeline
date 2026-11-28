@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q832978",
+  "title": "NGC 2359",
+  "summary": "HII region in the constellation Canis Major",
+  "field": "science",
+  "date": {
+    "earliest": 1785.082192,
+    "latest": 1785.084932,
+    "best": 1785.083562,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q832978"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q832978",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/NGC_2359",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q249924",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q832978"
+      ]
+    }
+  ]
+}

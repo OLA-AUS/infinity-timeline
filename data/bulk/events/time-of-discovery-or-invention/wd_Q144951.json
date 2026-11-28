@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144951",
+  "title": "1865 Cerberus",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1971.816438,
+    "latest": 1971.819178,
+    "best": 1971.817808,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144951"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144951",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1865_Cerberus",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144962",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144962"
+      ]
+    }
+  ]
+}

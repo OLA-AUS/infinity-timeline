@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q110319",
+  "title": "170 Maria",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1877.024658,
+    "latest": 1877.027397,
+    "best": 1877.026027,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q110319"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q110319",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/170_Maria",
+    "sitelinks": 46,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142707",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q110319"
+      ]
+    }
+  ]
+}

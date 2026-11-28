@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q132907",
+  "title": "1067 Lunaria",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1926.687671,
+    "latest": 1926.690411,
+    "best": 1926.689041,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q132907"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q132907",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1067_Lunaria",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q132909",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q132907"
+      ]
+    }
+  ]
+}

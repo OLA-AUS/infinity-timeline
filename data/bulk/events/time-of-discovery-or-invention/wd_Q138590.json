@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138590",
+  "title": "1385 Gelria",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1935.391781,
+    "latest": 1935.394521,
+    "best": 1935.393151,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138590"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138590",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1385_Gelria",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138601",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138590"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q151887",
+  "title": "360 Carlova",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1893.189041,
+    "latest": 1893.191781,
+    "best": 1893.190411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q151887"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q151887",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/360_Carlova",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151905",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q151887"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q70972",
+  "title": "Kingdom of France",
+  "summary": "monarchical state that ruled France from 987 to 1792, and again from 1814 to 1848 (except during the Hundred Days in 1815)",
+  "field": "politics",
+  "date": {
+    "earliest": 987,
+    "latest": 988,
+    "best": 987.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q70972"
+    ]
+  },
+  "end": {
+    "earliest": 1791.673973,
+    "latest": 1791.676712,
+    "best": 1791.675342,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q70972"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q70972",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_France",
+    "sitelinks": 88,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q69323",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q70972"
+      ]
+    }
+  ]
+}

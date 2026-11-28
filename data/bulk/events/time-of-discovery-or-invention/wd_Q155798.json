@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q155798",
+  "title": "602 Marianna",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1906.126027,
+    "latest": 1906.128767,
+    "best": 1906.127397,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q155798"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q155798",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/602_Marianna",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q155807",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q155798"
+      ]
+    }
+  ]
+}

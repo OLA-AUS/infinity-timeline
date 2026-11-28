@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q157021",
+  "title": "771 Libera",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1913.887671,
+    "latest": 1913.890411,
+    "best": 1913.889041,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q157021"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q157021",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/771_Libera",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q157023",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q157021"
+      ]
+    }
+  ]
+}

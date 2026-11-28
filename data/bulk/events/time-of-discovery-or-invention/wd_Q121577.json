@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q121577",
+  "title": "1041 Asta",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1925.219178,
+    "latest": 1925.221918,
+    "best": 1925.220548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q121577"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q121577",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1041_Asta",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q121593",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q121577"
+      ]
+    }
+  ]
+}

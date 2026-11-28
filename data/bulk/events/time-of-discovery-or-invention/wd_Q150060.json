@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q150060",
+  "title": "277 Elvira",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1888.336066,
+    "latest": 1888.338798,
+    "best": 1888.337432,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q150060"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q150060",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/277_Elvira",
+    "sitelinks": 43,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150070",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q150060"
+      ]
+    }
+  ]
+}

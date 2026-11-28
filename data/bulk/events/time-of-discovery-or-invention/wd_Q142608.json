@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142608",
+  "title": "1703 Barry",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1930.668493,
+    "latest": 1930.671233,
+    "best": 1930.669863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142608"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142608",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1703_Barry",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142625",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142625"
+      ]
+    }
+  ]
+}

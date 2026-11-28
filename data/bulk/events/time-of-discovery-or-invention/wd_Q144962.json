@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144962",
+  "title": "1866 Sisyphus",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1972.92623,
+    "latest": 1972.928962,
+    "best": 1972.927596,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144962"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144962",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1866_Sisyphus",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144976",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144962"
+      ]
+    }
+  ]
+}

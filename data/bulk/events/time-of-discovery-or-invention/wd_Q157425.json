@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q157425",
+  "title": "85 Io",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1865.715068,
+    "latest": 1865.717808,
+    "best": 1865.716438,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q157425"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q157425",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/85_Io",
+    "sitelinks": 47,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q157477",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q157425"
+      ]
+    }
+  ]
+}

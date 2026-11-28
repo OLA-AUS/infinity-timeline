@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137845",
+  "title": "1308 Halleria",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1931.191781,
+    "latest": 1931.194521,
+    "best": 1931.193151,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137845"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137845",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1308_Halleria",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137866",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137845"
+      ]
+    }
+  ]
+}

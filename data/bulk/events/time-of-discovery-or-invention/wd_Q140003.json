@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140003",
+  "title": "1495 Helsinki",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1938.720548,
+    "latest": 1938.723288,
+    "best": 1938.721918,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140003"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140003",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1495_Helsinki",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140008",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140003"
+      ]
+    }
+  ]
+}

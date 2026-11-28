@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q157545",
+  "title": "871 Amneris",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1917.364384,
+    "latest": 1917.367123,
+    "best": 1917.365753,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q157545"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q157545",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/871_Amneris",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q157549",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q157545"
+      ]
+    }
+  ]
+}

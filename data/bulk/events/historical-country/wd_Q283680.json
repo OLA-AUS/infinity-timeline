@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q283680",
+  "title": "Carchemish",
+  "summary": "ancient city in Turkey / Syria",
+  "field": "politics",
+  "date": {
+    "earliest": -1900,
+    "latest": -1320,
+    "best": -1320.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q283680"
+    ]
+  },
+  "end": {
+    "earliest": -900,
+    "latest": -800,
+    "best": -850,
+    "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q283680"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q283680",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Carchemish",
+    "sitelinks": 44,
+    "conflictingValues": [
+      "-1321-00-0",
+      "-1900-00-0"
+    ],
+    "manualEdits": false
+  }
+}

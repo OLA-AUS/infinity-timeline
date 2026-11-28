@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136967",
+  "title": "1203 Nanna",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1931.758904,
+    "latest": 1931.761644,
+    "best": 1931.760274,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136967"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136967",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1203_Nanna",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136973",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136967"
+      ]
+    }
+  ]
+}

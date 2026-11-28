@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q154719",
+  "title": "482 Petrina",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1902.167123,
+    "latest": 1902.169863,
+    "best": 1902.168493,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q154719"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q154719",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/482_Petrina",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q154727",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q154719"
+      ]
+    }
+  ]
+}

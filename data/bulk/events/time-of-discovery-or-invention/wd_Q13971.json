@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q13971",
+  "title": "Messier 59",
+  "summary": "galaxy",
+  "field": "science",
+  "date": {
+    "earliest": 1779.273973,
+    "latest": 1779.276712,
+    "best": 1779.275342,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q13971"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q13971",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Messier_59",
+    "sitelinks": 53,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q271818",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q13971"
+      ]
+    }
+  ]
+}

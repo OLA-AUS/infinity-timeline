@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q146023",
+  "title": "1924 Horus",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1960.729508,
+    "latest": 1960.73224,
+    "best": 1960.730874,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q146023"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q146023",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1924_Horus",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q146044",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q146023"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q153529",
+  "title": "Duchy of Milan",
+  "summary": "former duchy in Italy (1395–1447; 1450–1796)",
+  "field": "politics",
+  "date": {
+    "earliest": 1395.356164,
+    "latest": 1395.358904,
+    "best": 1395.357534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q153529"
+    ]
+  },
+  "end": {
+    "earliest": 1797.791781,
+    "latest": 1797.794521,
+    "best": 1797.793151,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q153529"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q153529",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Duchy_of_Milan",
+    "sitelinks": 61,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q729481",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q729481"
+      ]
+    },
+    {
+      "to": "wd_Q746443",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q153529"
+      ]
+    }
+  ]
+}

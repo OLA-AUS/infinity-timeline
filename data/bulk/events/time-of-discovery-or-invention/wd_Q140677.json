@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140677",
+  "title": "1548 Palomaa",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1935.230137,
+    "latest": 1935.232877,
+    "best": 1935.231507,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140677"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140677",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1548_Palomaa",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140689",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140677"
+      ]
+    }
+  ]
+}

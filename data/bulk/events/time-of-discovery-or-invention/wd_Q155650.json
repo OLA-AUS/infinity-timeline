@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q155650",
+  "title": "577 Rhea",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1905.8,
+    "latest": 1905.80274,
+    "best": 1905.80137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q155650"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q155650",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/577_Rhea",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q155652",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q155650"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q149012",
+  "title": "243 Ida",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1884.743169,
+    "latest": 1884.745902,
+    "best": 1884.744536,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q149012"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q149012",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/243_Ida",
+    "sitelinks": 69,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q149032",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q149012"
+      ]
+    }
+  ]
+}

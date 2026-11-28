@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1796196",
+  "title": "Kingdom of the Algarve",
+  "summary": "kingdom in Southwestern Europe between 1242 and 1910",
+  "field": "politics",
+  "date": {
+    "earliest": 1242,
+    "latest": 1243,
+    "best": 1242.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1796196"
+    ]
+  },
+  "end": {
+    "earliest": 1910,
+    "latest": 1911,
+    "best": 1910.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1796196"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1796196",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_the_Algarve",
+    "sitelinks": 22,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q45670",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1796196"
+      ]
+    },
+    {
+      "to": "wd_Q903779",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1796196"
+      ]
+    }
+  ]
+}

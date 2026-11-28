@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141912",
+  "title": "1650 Heckmann",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1937.775342,
+    "latest": 1937.778082,
+    "best": 1937.776712,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141912"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141912",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1650_Heckmann",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141928",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141928"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q148187",
+  "title": "221 Eos",
+  "summary": "Asteroid In The Asteroid Belt",
+  "field": "science",
+  "date": {
+    "earliest": 1882.046575,
+    "latest": 1882.049315,
+    "best": 1882.047945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q148187"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q148187",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/221_Eos",
+    "sitelinks": 47,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q148244",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q148187"
+      ]
+    }
+  ]
+}

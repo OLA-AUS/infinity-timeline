@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q121464",
+  "title": "1031 Arctica",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1924.428962,
+    "latest": 1924.431694,
+    "best": 1924.430328,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q121464"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q121464",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1031_Arctica",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q121472",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q121464"
+      ]
+    }
+  ]
+}

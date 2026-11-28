@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q132886",
+  "title": "1060 Magnolia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1925.613699,
+    "latest": 1925.616438,
+    "best": 1925.615068,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q132886"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q132886",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1060_Magnolia",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q132890",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q132886"
+      ]
+    }
+  ]
+}

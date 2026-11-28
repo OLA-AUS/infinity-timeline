@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q153133",
+  "title": "424 Gratia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1896.997268,
+    "latest": 1897,
+    "best": 1896.998634,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q153133"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q153133",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/424_Gratia",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q153180",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q153133"
+      ]
+    }
+  ]
+}

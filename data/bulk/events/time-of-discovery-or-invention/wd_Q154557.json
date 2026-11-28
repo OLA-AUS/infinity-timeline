@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q154557",
+  "title": "465 Alekto",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1901.032877,
+    "latest": 1901.035616,
+    "best": 1901.034247,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q154557"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q154557",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/465_Alekto",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q154562",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q154557"
+      ]
+    }
+  ]
+}

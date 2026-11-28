@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q135890",
+  "title": "1098 Hakone",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1928.677596,
+    "latest": 1928.680328,
+    "best": 1928.678962,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q135890"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q135890",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1098_Hakone",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q135894",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q135894"
+      ]
+    }
+  ]
+}

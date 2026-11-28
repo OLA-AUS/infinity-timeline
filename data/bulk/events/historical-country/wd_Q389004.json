@@ -1,0 +1,49 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q389004",
+  "title": "Principality of Wallachia",
+  "summary": "principality in Southeast Europe between 1310–1859",
+  "field": "politics",
+  "date": {
+    "earliest": 1330,
+    "latest": 1340,
+    "best": 1330.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q389004"
+    ]
+  },
+  "end": {
+    "earliest": 1859,
+    "latest": 1860,
+    "best": 1859.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q389004"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q389004",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Principality_of_Wallachia",
+    "sitelinks": 32,
+    "conflictingValues": [
+      "+1330-00-0",
+      "+1330-01-0"
+    ],
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q958291",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q958291"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q156242",
+  "title": "657 Gunlöd",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1908.060109,
+    "latest": 1908.062842,
+    "best": 1908.061475,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q156242"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q156242",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/657_Gunl%C3%B6d",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q156256",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q156242"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140426",
+  "title": "1525 Savonlinna",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1939.712329,
+    "latest": 1939.715068,
+    "best": 1939.713699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140426"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140426",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1525_Savonlinna",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140434",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140426"
+      ]
+    }
+  ]
+}

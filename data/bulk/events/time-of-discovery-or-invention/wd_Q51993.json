@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q51993",
+  "title": "Ebola hemorrhagic fever",
+  "summary": "human disease",
+  "field": "science",
+  "date": {
+    "earliest": 1976.650273,
+    "latest": 1976.653005,
+    "best": 1976.651639,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q51993"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q51993",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ebola",
+    "sitelinks": 150,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q15989108",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q51993"
+      ]
+    }
+  ]
+}

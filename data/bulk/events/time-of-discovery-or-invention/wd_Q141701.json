@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141701",
+  "title": "1631 Kopff",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1936.775956,
+    "latest": 1936.778689,
+    "best": 1936.777322,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141701"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141701",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1631_Kopff",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141706",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141701"
+      ]
+    }
+  ]
+}

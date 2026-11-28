@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q158171",
+  "title": "945 Barcelona",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1921.090411,
+    "latest": 1921.093151,
+    "best": 1921.091781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q158171"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q158171",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/945_Barcelona",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q158180",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q158171"
+      ]
+    }
+  ]
+}

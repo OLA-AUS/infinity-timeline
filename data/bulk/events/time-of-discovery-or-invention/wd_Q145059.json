@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q145059",
+  "title": "1871 Astyanax",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1971.224658,
+    "latest": 1971.227397,
+    "best": 1971.226027,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q145059"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q145059",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1871_Astyanax",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q145064",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q145059"
+      ]
+    }
+  ]
+}

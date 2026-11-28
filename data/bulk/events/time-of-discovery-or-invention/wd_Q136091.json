@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136091",
+  "title": "1112 Polonia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1928.620219,
+    "latest": 1928.622951,
+    "best": 1928.621585,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136091"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136091",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1112_Polonia",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136095",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136091"
+      ]
+    }
+  ]
+}

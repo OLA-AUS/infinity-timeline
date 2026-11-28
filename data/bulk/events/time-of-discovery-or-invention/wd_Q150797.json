@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q150797",
+  "title": "307 Nike",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1891.172603,
+    "latest": 1891.175342,
+    "best": 1891.173973,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q150797"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q150797",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/307_Nike",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150813",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q150797"
+      ]
+    }
+  ]
+}

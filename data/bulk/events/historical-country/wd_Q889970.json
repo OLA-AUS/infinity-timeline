@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q889970",
+  "title": "Jorvik",
+  "summary": "state",
+  "field": "politics",
+  "date": {
+    "earliest": 866,
+    "latest": 867,
+    "best": 866.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q889970"
+    ]
+  },
+  "end": {
+    "earliest": 954,
+    "latest": 955,
+    "best": 954.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q889970"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q889970",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Scandinavian_York",
+    "sitelinks": 28,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q107299",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q889970"
+      ]
+    }
+  ]
+}

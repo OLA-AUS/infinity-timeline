@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q179876",
+  "title": "Kingdom of England",
+  "summary": "historic kingdom on the British Isles (927–1649; 1660–1707)",
+  "field": "politics",
+  "date": {
+    "earliest": 927,
+    "latest": 928,
+    "best": 927.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q179876"
+    ]
+  },
+  "end": {
+    "earliest": 1707.356164,
+    "latest": 1707.358904,
+    "best": 1707.357534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q179876"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q179876",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_England",
+    "sitelinks": 92,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q330362",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q179876"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1796202",
+  "title": "Kingdom of Granada",
+  "summary": "former state (1492-1833)",
+  "field": "politics",
+  "date": {
+    "earliest": 1492.002732,
+    "latest": 1492.005464,
+    "best": 1492.004098,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1796202"
+    ]
+  },
+  "end": {
+    "earliest": 1833.742466,
+    "latest": 1833.745205,
+    "best": 1833.743836,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1796202"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1796202",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Granada_(Crown_of_Castile)",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q217196",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1796202"
+      ]
+    }
+  ]
+}

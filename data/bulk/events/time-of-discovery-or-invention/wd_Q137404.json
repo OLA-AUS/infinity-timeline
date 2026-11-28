@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137404",
+  "title": "1262 Sniadeckia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1933.221918,
+    "latest": 1933.224658,
+    "best": 1933.223288,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137404"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137404",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1262_Sniadeckia",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137412",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137404"
+      ]
+    }
+  ]
+}

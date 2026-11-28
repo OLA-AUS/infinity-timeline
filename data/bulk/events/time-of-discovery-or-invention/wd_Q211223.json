@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q211223",
+  "title": "92 Undina",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1867.512329,
+    "latest": 1867.515068,
+    "best": 1867.513699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q211223"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q211223",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/92_Undina",
+    "sitelinks": 45,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q209483",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q209483"
+      ]
+    }
+  ]
+}

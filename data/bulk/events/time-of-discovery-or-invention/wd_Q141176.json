@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q141176",
+  "title": "1591 Baize",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1951.410959,
+    "latest": 1951.413699,
+    "best": 1951.412329,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q141176"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q141176",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1591_Baize",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q141184",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q141176"
+      ]
+    }
+  ]
+}

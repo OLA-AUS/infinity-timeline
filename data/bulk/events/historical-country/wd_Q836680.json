@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q836680",
+  "title": "Duchy of Nassau",
+  "summary": "state",
+  "field": "politics",
+  "date": {
+    "earliest": 1806,
+    "latest": 1807,
+    "best": 1806.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q836680"
+    ]
+  },
+  "end": {
+    "earliest": 1866,
+    "latest": 1867,
+    "best": 1866.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q836680"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q836680",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Duchy_of_Nassau",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q27306",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q27306"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q224145",
+  "title": "Tarantula Nebula",
+  "summary": "H II region in the constellation Dorado",
+  "field": "science",
+  "date": {
+    "earliest": 1751,
+    "latest": 1752,
+    "best": 1751.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q224145"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q224145",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tarantula_Nebula",
+    "sitelinks": 59,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q49957",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q224145"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138463",
+  "title": "1370 Hella",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1935.663014,
+    "latest": 1935.665753,
+    "best": 1935.664384,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138463"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138463",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1370_Hella",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138468",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138463"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q135954",
+  "title": "1103 Sequoia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1928.855191,
+    "latest": 1928.857923,
+    "best": 1928.856557,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q135954"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q135954",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1103_Sequoia",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q135963",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q135954"
+      ]
+    }
+  ]
+}

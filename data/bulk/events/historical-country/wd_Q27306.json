@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q27306",
+  "title": "Kingdom of Prussia",
+  "summary": "former European state (1701–1918), part of the German Empire after 1871",
+  "field": "politics",
+  "date": {
+    "earliest": 1701.046575,
+    "latest": 1701.049315,
+    "best": 1701.047945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q27306"
+    ]
+  },
+  "end": {
+    "earliest": 1918.854795,
+    "latest": 1918.857534,
+    "best": 1918.856164,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q27306"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q27306",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Prussia",
+    "sitelinks": 91,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q38872",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q27306"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142366",
+  "title": "1687 Glarona",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1965.715068,
+    "latest": 1965.717808,
+    "best": 1965.716438,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142366"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142366",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1687_Glarona",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q142382",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q142366"
+      ]
+    }
+  ]
+}

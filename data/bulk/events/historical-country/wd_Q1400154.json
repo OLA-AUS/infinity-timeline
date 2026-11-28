@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1400154",
+  "title": "Federated Malay States",
+  "summary": "country & part of British Malaya",
+  "field": "politics",
+  "date": {
+    "earliest": 1895,
+    "latest": 1896,
+    "best": 1895.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1400154"
+    ]
+  },
+  "end": {
+    "earliest": 1946,
+    "latest": 1947,
+    "best": 1946.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1400154"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1400154",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Federated_Malay_States",
+    "sitelinks": 27,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q871091",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1400154"
+      ]
+    },
+    {
+      "to": "wd_Q976099",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q976099"
+      ]
+    }
+  ]
+}

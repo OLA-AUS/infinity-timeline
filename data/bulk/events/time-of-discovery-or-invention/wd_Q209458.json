@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q209458",
+  "title": "60 Echo",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1860.702186,
+    "latest": 1860.704918,
+    "best": 1860.703552,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q209458"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q209458",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/60_Echo",
+    "sitelinks": 47,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q155862",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q155862"
+      ]
+    }
+  ]
+}

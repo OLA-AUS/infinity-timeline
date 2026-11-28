@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q156900",
+  "title": "749 Malzovia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1913.257534,
+    "latest": 1913.260274,
+    "best": 1913.258904,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q156900"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q156900",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/749_Malzovia",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q156906",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q156900"
+      ]
+    }
+  ]
+}

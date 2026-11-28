@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q231392",
+  "title": "Kingdom of Asturias",
+  "summary": "former kingdom on the Iberian Peninsula",
+  "field": "politics",
+  "date": {
+    "earliest": 718,
+    "latest": 719,
+    "best": 718.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q231392"
+    ]
+  },
+  "end": {
+    "earliest": 924,
+    "latest": 925,
+    "best": 924.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q231392"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q231392",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Asturias",
+    "sitelinks": 67,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q175276",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q231392"
+      ]
+    }
+  ]
+}

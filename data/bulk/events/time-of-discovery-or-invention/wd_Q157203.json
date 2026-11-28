@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q157203",
+  "title": "809 Lundia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1915.608219,
+    "latest": 1915.610959,
+    "best": 1915.609589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q157203"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q157203",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/809_Lundia",
+    "sitelinks": 43,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q582408",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q157203"
+      ]
+    }
+  ]
+}

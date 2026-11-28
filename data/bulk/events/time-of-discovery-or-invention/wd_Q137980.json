@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137980",
+  "title": "132 Aethra",
+  "summary": "Mars-crossing asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1873.446575,
+    "latest": 1873.449315,
+    "best": 1873.447945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137980"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137980",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/132_Aethra",
+    "sitelinks": 48,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138103",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137980"
+      ]
+    }
+  ]
+}

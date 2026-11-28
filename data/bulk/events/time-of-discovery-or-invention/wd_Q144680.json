@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144680",
+  "title": "1848 Delvaux",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1933.627397,
+    "latest": 1933.630137,
+    "best": 1933.628767,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144680"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144680",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1848_Delvaux",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144701",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144680"
+      ]
+    }
+  ]
+}

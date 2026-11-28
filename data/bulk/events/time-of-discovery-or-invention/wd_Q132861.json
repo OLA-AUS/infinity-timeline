@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q132861",
+  "title": "1050 Meta",
+  "summary": "Asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1925.70137,
+    "latest": 1925.70411,
+    "best": 1925.70274,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q132861"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q132861",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1050_Meta",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q132864",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q132861"
+      ]
+    }
+  ]
+}

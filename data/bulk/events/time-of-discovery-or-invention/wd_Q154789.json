@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q154789",
+  "title": "486 Cremona",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1902.356164,
+    "latest": 1902.358904,
+    "best": 1902.357534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q154789"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q154789",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/486_Cremona",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q154798",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q154789"
+      ]
+    }
+  ]
+}

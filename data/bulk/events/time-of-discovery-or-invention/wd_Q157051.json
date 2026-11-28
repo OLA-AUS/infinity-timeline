@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q157051",
+  "title": "779 Nina",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1914.065753,
+    "latest": 1914.068493,
+    "best": 1914.067123,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q157051"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q157051",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/779_Nina",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q157057",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q157051"
+      ]
+    }
+  ]
+}

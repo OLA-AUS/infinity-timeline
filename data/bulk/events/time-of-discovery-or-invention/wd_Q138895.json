@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138895",
+  "title": "1412 Lagrula",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1937.049315,
+    "latest": 1937.052055,
+    "best": 1937.050685,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138895"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138895",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1412_Lagrula",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138902",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138895"
+      ]
+    }
+  ]
+}

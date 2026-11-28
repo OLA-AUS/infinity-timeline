@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136442",
+  "title": "1145 Robelmonte",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1929.090411,
+    "latest": 1929.093151,
+    "best": 1929.091781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136442"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136442",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1145_Robelmonte",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136455",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136455"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q121472",
+  "title": "1032 Pafuri",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1924.409836,
+    "latest": 1924.412568,
+    "best": 1924.411202,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q121472"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q121472",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1032_Pafuri",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q121476",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q121472"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137812",
+  "title": "1305 Pongola",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1928.546448,
+    "latest": 1928.54918,
+    "best": 1928.547814,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137812"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137812",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1305_Pongola",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137825",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137812"
+      ]
+    }
+  ]
+}

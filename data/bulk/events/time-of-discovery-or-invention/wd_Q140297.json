@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140297",
+  "title": "1511 Daléra",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1939.219178,
+    "latest": 1939.221918,
+    "best": 1939.220548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140297"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140297",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1511_Dal%C3%A9ra",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140315",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140315"
+      ]
+    }
+  ]
+}

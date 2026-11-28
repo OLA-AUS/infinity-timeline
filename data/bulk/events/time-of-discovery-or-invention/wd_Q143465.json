@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q143465",
+  "title": "1768 Appenzella",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1965.726027,
+    "latest": 1965.728767,
+    "best": 1965.727397,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q143465"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q143465",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1768_Appenzella",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q143466",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q143465"
+      ]
+    }
+  ]
+}

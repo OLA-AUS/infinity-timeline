@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2006756",
+  "title": "First Empire of Haiti",
+  "summary": "1804-1806 empire in the Caribbean",
+  "field": "politics",
+  "date": {
+    "earliest": 1804,
+    "latest": 1805,
+    "best": 1804.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2006756"
+    ]
+  },
+  "end": {
+    "earliest": 1806,
+    "latest": 1807,
+    "best": 1806.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2006756"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2006756",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/First_Empire_of_Haiti",
+    "sitelinks": 27,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2150951",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q2006756"
+      ]
+    }
+  ]
+}

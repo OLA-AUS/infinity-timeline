@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q567901",
+  "title": "1956 Artek",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1969.767123,
+    "latest": 1969.769863,
+    "best": 1969.768493,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q567901"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q567901",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1956_Artek",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q641866",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q641866"
+      ]
+    }
+  ]
+}

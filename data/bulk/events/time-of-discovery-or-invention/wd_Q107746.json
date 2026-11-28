@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q107746",
+  "title": "67 Asia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1861.290411,
+    "latest": 1861.293151,
+    "best": 1861.291781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q107746"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q107746",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/67_Asia",
+    "sitelinks": 47,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q156451",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q107746"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138433",
+  "title": "1365 Henyey",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1928.688525,
+    "latest": 1928.691257,
+    "best": 1928.689891,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138433"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138433",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1365_Henyey",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138439",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138433"
+      ]
+    }
+  ]
+}

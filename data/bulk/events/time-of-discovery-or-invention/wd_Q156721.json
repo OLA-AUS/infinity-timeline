@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q156721",
+  "title": "719 Albert",
+  "summary": "near-Earth asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1911.753425,
+    "latest": 1911.756164,
+    "best": 1911.754795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q156721"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q156721",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/719_Albert",
+    "sitelinks": 43,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q156729",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q156721"
+      ]
+    }
+  ]
+}

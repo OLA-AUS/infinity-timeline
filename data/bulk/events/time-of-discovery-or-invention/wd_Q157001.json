@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q157001",
+  "title": "766 Moguntia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1913.742466,
+    "latest": 1913.745205,
+    "best": 1913.743836,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q157001"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q157001",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/766_Moguntia",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q157000",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q157000"
+      ]
+    }
+  ]
+}

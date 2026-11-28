@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q157681",
+  "title": "894 Erda",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1918.421918,
+    "latest": 1918.424658,
+    "best": 1918.423288,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q157681"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q157681",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/894_Erda",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q157693",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q157681"
+      ]
+    }
+  ]
+}

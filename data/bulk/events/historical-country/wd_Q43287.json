@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q43287",
+  "title": "German Empire",
+  "summary": "German nation-state in Central Europe from 1871 to 1918",
+  "field": "politics",
+  "date": {
+    "earliest": 1871,
+    "latest": 1871.00274,
+    "best": 1871.00137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q43287"
+    ]
+  },
+  "end": {
+    "earliest": 1918.854795,
+    "latest": 1918.857534,
+    "best": 1918.856164,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q43287"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q43287",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/German_Empire",
+    "sitelinks": 129,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q207272",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q207272"
+      ]
+    }
+  ]
+}

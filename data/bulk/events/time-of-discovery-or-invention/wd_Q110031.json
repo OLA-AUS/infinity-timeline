@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q110031",
+  "title": "80 Sappho",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1864.333333,
+    "latest": 1864.336066,
+    "best": 1864.334699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q110031"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q110031",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/80_Sappho",
+    "sitelinks": 46,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q109916",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q109916"
+      ]
+    }
+  ]
+}

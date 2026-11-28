@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136845",
+  "title": "1184 Gaea",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1926.676712,
+    "latest": 1926.679452,
+    "best": 1926.678082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136845"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136845",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1184_Gaea",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136853",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136845"
+      ]
+    }
+  ]
+}

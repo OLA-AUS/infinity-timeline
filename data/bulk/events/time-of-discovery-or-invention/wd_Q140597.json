@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140597",
+  "title": "1540 Kevola",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1938.873973,
+    "latest": 1938.876712,
+    "best": 1938.875342,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140597"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140597",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1540_Kevola",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140610",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140597"
+      ]
+    }
+  ]
+}

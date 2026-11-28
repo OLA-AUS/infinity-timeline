@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q135789",
+  "title": "1089 Tama",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1927.876712,
+    "latest": 1927.879452,
+    "best": 1927.878082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q135789"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q135789",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1089_Tama",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q135805",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q135805"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144673",
+  "title": "1847 Stobbe",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1916.084699,
+    "latest": 1916.087432,
+    "best": 1916.086066,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144673"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144673",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1847_Stobbe",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144680",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144673"
+      ]
+    }
+  ]
+}

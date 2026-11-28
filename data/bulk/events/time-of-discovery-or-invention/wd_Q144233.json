@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144233",
+  "title": "1817 Katanga",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1939.465753,
+    "latest": 1939.468493,
+    "best": 1939.467123,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144233"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144233",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1817_Katanga",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144243",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144233"
+      ]
+    }
+  ]
+}

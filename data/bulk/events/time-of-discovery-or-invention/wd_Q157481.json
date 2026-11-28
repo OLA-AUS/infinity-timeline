@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q157481",
+  "title": "860 Ursina",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1917.057534,
+    "latest": 1917.060274,
+    "best": 1917.058904,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q157481"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q157481",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/860_Ursina",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q157486",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q157486"
+      ]
+    }
+  ]
+}

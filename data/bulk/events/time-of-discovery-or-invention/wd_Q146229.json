@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q146229",
+  "title": "1943 Anteros",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1973.194521,
+    "latest": 1973.19726,
+    "best": 1973.19589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q146229"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q146229",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1943_Anteros",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q146247",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q146229"
+      ]
+    }
+  ]
+}

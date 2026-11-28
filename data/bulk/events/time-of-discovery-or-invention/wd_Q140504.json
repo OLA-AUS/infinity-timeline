@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140504",
+  "title": "1531 Hartmut",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1938.709589,
+    "latest": 1938.712329,
+    "best": 1938.710959,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140504"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140504",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1531_Hartmut",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140507",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140507"
+      ]
+    }
+  ]
+}

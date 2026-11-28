@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q132897",
+  "title": "1064 Aethusa",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1926.583562,
+    "latest": 1926.586301,
+    "best": 1926.584932,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q132897"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q132897",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1064_Aethusa",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q132901",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q132897"
+      ]
+    }
+  ]
+}

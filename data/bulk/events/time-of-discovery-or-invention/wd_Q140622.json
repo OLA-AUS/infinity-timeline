@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140622",
+  "title": "1542 Schalén",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1941.649315,
+    "latest": 1941.652055,
+    "best": 1941.650685,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140622"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140622",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1542_Schal%C3%A9n",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140630",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140622"
+      ]
+    }
+  ]
+}

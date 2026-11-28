@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q150887",
+  "title": "311 Claudia",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1891.441096,
+    "latest": 1891.443836,
+    "best": 1891.442466,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q150887"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q150887",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/311_Claudia",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150890",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q150887"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3002",
+  "title": "2 Pallas",
+  "summary": "large asteroid of the main asteroid belt",
+  "field": "science",
+  "date": {
+    "earliest": 1802.235616,
+    "latest": 1802.238356,
+    "best": 1802.236986,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3002"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3002",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2_Pallas",
+    "sitelinks": 94,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3009",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q3002"
+      ]
+    }
+  ]
+}

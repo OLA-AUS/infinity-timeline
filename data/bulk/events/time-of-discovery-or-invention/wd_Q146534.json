@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q146534",
+  "title": "1984 Fedynskij",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1926.772603,
+    "latest": 1926.775342,
+    "best": 1926.773973,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q146534"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q146534",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1984_Fedynskij",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q146546",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q146534"
+      ]
+    }
+  ]
+}

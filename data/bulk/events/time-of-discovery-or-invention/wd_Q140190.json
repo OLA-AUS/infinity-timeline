@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140190",
+  "title": "1504 Lappeenranta",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1939.221918,
+    "latest": 1939.224658,
+    "best": 1939.223288,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140190"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140190",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1504_Lappeenranta",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140197",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140190"
+      ]
+    }
+  ]
+}

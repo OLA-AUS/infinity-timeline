@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q114631",
+  "title": "736 Harvard",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1912.874317,
+    "latest": 1912.877049,
+    "best": 1912.875683,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q114631"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q114631",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/736_Harvard",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q156840",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q114631"
+      ]
+    }
+  ]
+}

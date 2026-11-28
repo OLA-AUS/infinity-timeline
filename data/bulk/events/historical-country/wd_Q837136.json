@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q837136",
+  "title": "Kingdom of Deheubarth",
+  "summary": "kingdom in west Britain",
+  "field": "politics",
+  "date": {
+    "earliest": 920,
+    "latest": 921,
+    "best": 920.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q837136"
+    ]
+  },
+  "end": {
+    "earliest": 1197,
+    "latest": 1198,
+    "best": 1197.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q837136"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q837136",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Deheubarth",
+    "sitelinks": 29,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1483510",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q837136"
+      ]
+    }
+  ]
+}

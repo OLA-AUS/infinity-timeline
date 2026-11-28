@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q150020",
+  "title": "2750 Loviisa",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1940.994536,
+    "latest": 1940.997268,
+    "best": 1940.995902,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q150020"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q150020",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2750_Loviisa",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q290643",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q150020"
+      ]
+    }
+  ]
+}

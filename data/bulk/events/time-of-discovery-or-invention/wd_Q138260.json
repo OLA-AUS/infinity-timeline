@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138260",
+  "title": "1347 Patria",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1931.846575,
+    "latest": 1931.849315,
+    "best": 1931.847945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138260"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138260",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1347_Patria",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138265",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138260"
+      ]
+    }
+  ]
+}

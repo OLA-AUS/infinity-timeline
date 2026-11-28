@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136891",
+  "title": "1192 Prisma",
+  "summary": "main belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1931.205479,
+    "latest": 1931.208219,
+    "best": 1931.206849,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136891"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136891",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1192_Prisma",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136898",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136898"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140874",
+  "title": "1566 Icarus",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1949.484932,
+    "latest": 1949.487671,
+    "best": 1949.486301,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140874"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140874",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1566_Icarus",
+    "sitelinks": 54,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140876",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140874"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140939",
+  "title": "1573 Väisälä",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1949.819178,
+    "latest": 1949.821918,
+    "best": 1949.820548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140939"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140939",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1573_V%C3%A4is%C3%A4l%C3%A4",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140956",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140939"
+      ]
+    }
+  ]
+}

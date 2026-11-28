@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q143530",
+  "title": "1772 Gagarin",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1968.098361,
+    "latest": 1968.101093,
+    "best": 1968.099727,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q143530"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q143530",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1772_Gagarin",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q143543",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q143530"
+      ]
+    }
+  ]
+}

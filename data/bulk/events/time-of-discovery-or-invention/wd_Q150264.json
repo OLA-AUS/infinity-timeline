@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q150264",
+  "title": "288 Glauke",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1890.136986,
+    "latest": 1890.139726,
+    "best": 1890.138356,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q150264"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q150264",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/288_Glauke",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150280",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q150264"
+      ]
+    }
+  ]
+}

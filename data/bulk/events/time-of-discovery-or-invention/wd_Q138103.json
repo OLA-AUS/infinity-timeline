@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q138103",
+  "title": "133 Cyrene",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1873.621918,
+    "latest": 1873.624658,
+    "best": 1873.623288,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q138103"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q138103",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/133_Cyrene",
+    "sitelinks": 47,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138201",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q138103"
+      ]
+    }
+  ]
+}

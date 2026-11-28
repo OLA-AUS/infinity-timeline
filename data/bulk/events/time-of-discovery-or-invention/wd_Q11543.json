@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q11543",
+  "title": "101 Helena",
+  "summary": "main-belt asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1868.620219,
+    "latest": 1868.622951,
+    "best": 1868.621585,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q11543"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q11543",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/101_Helena",
+    "sitelinks": 49,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q11560",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q11543"
+      ]
+    }
+  ]
+}

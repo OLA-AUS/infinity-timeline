@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137795",
+  "title": "1303 Luthera",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1928.204918,
+    "latest": 1928.20765,
+    "best": 1928.206284,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137795"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137795",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1303_Luthera",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137809",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q137795"
+      ]
+    }
+  ]
+}

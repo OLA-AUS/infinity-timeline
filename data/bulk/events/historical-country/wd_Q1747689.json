@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1747689",
+  "title": "Ancient Rome",
+  "summary": "country that began growing on the Italian Peninsula from the 8th century BC",
+  "field": "politics",
+  "date": {
+    "earliest": -753,
+    "latest": -752,
+    "best": -752.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1747689"
+    ]
+  },
+  "end": {
+    "earliest": 476,
+    "latest": 477,
+    "best": 476.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1747689"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1747689",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ancient_Rome",
+    "sitelinks": 166,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12544",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q12544"
+      ]
+    }
+  ]
+}

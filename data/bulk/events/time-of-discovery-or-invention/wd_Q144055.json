@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q144055",
+  "title": "1807 Slovakia",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1971.632877,
+    "latest": 1971.635616,
+    "best": 1971.634247,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q144055"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q144055",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1807_Slovakia",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q144082",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q144055"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136853",
+  "title": "1185 Nikko",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1927.876712,
+    "latest": 1927.879452,
+    "best": 1927.878082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136853"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136853",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1185_Nikko",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136858",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136858"
+      ]
+    }
+  ]
+}

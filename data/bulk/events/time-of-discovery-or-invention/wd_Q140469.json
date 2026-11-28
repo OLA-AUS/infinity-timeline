@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140469",
+  "title": "1528 Conrada",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1940.10929,
+    "latest": 1940.112022,
+    "best": 1940.110656,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140469"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140469",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1528_Conrada",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q140474",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q140469"
+      ]
+    }
+  ]
+}

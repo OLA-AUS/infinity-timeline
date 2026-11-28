@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136343",
+  "title": "1135 Colchis",
+  "summary": "asteroid",
+  "field": "science",
+  "date": {
+    "earliest": 1929.753425,
+    "latest": 1929.756164,
+    "best": 1929.754795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136343"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136343",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/1135_Colchis",
+    "sitelinks": 44,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136350",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136343"
+      ]
+    }
+  ]
+}
