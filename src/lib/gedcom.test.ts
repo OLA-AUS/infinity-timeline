@@ -97,3 +97,27 @@ describe('GEDCOM import', () => {
     expect(() => importGedcom('hello world', 2026)).toThrow('GEDCOM');
   });
 });
+
+describe('family links for lifelines', () => {
+  const ged = [
+    '0 HEAD',
+    '0 @I1@ INDI', '1 NAME John /Smith/', '1 BIRT', '2 DATE 1798', '1 IMMI', '2 DATE 1821', '2 PLAC Sydney',
+    '0 @I2@ INDI', '1 NAME Mary /Brown/', '1 BIRT', '2 DATE 1805',
+    '0 @I3@ INDI', '1 NAME Thomas /Smith/', '1 BIRT', '2 DATE 1826',
+    '0 @F1@ FAM', '1 HUSB @I1@', '1 WIFE @I2@', '1 CHIL @I3@', '1 MARR', '2 DATE 1824', '1 DIV', '2 DATE 1840',
+    '0 TRLR',
+  ].join('\n');
+  const r = importGedcom(ged, 2026);
+  const byName = (n: string) => r.people.find((p) => p.name.startsWith(n))!;
+
+  it('gives children their parents', () => {
+    expect(byName('Thomas').parentIds?.sort()).toEqual([byName('John').id, byName('Mary').id].sort());
+  });
+
+  it('imports divorces and arrivals as their own kinds', () => {
+    expect(r.events.find((e) => e.title.startsWith('Divorce'))?.kind).toBe('divorce');
+    const arrival = r.events.find((e) => e.title.startsWith('Arrival'));
+    expect(arrival?.kind).toBe('arrival');
+    expect(arrival?.summary).toContain('Sydney');
+  });
+});

@@ -188,4 +188,23 @@ describe('export and import', () => {
     bad.space.events[1].id = bad.space.events[0].id;
     expect(spaceErrors(bad.space).join()).toContain('used twice');
   });
+
+  it('checks event kinds and parents in shared files', () => {
+    const ok = JSON.parse(exportSpace(family(), NOW));
+    ok.space.events[0].kind = 'divorce';
+    ok.space.people[0].parentIds = [ok.space.people[0].id + 'x'];
+    expect(spaceErrors(ok.space)).toEqual([]);
+    ok.space.events[0].kind = 'eloped';
+    ok.space.people[0].parentIds = 'mum';
+    const errs = spaceErrors(ok.space).join();
+    expect(errs).toContain('unknown kind');
+    expect(errs).toContain('parents must be');
+  });
+
+  it('tags family event kinds on the river so they get their own colours', () => {
+    const s = family();
+    s.events[0] = { ...s.events[0], kind: 'marriage' };
+    const ev = withSpaces(seed, [s]).events.find((e) => e.id === pid(s.id, s.events[0].id))!;
+    expect(ev.space?.familyKind).toBe('marriage');
+  });
 });

@@ -31,10 +31,11 @@ import { Breadcrumb, OverviewBar, ScaleBar } from './components/TimeNav';
 import { SearchBar } from './components/SearchBar';
 import { SpacesPanel } from './components/SpacesPanel';
 import { usePersonalSpaces } from './lib/usePersonalSpaces';
-import { votePersonal, withSpaces } from './lib/personal';
-import { personalLaneOffset } from './lib/time';
+import { parsePid, pid, votePersonal, withSpaces } from './lib/personal';
+import { familyLayout } from './lib/lifelines';
+import { laneLayout } from './lib/laneLayout';
 import type { SpaceTag } from './types';
-import { FIELD_COLOR } from './lib/time';
+import { FAMILY_KIND_COLOR, FIELD_COLOR } from './lib/time';
 import { resolveEventDate } from './lib/dateDispute';
 import { formatForWindow, makeScale, SCALE_LEVELS, type ScaleLevel } from './lib/timeScale';
 import {
@@ -77,10 +78,20 @@ export default function App() {
   const personal = usePersonalSpaces();
   const laneTags = useMemo<SpaceTag[]>(() => personal.spaces.filter((s) => !s.hidden).map((s, lane) => ({ id: s.id, name: s.name, color: s.color, lane })), [personal.spaces]);
   const [spacesOpen, setSpacesOpen] = useState(false);
-  // The lane the camera has been sent to from the legend (a space id), or null = follow the highlight.
+  // A space chosen from its chip (shown as the full river, its people as lifelines; the world and
+  // other spaces shrink to single lines beside it), 'world' = back to the main river, or null =
+  // the camera follows the highlighted item.
   const [laneFocus, setLaneFocus] = useState<string | null>(null);
-  const focusTag = laneTags.find((l) => l.id === laneFocus);
-  const sideFocus = focusTag ? personalLaneOffset(focusTag.lane) : laneFocus === 'world' ? 0 : null;
+  const focusSpace = personal.spaces.find((s) => s.id === laneFocus && !s.hidden);
+  const family = useMemo(() => (focusSpace ? familyLayout(focusSpace.people, focusSpace.events, new Date().getFullYear()) : null), [focusSpace]);
+  const lanes = useMemo(() => {
+    if (!focusSpace || !family) return laneLayout(laneTags, null);
+    const slots = new Map<string, number>();
+    family.eventSlot.forEach((v, k) => slots.set(pid(focusSpace.id, k), v));
+    family.personSlot.forEach((v, k) => slots.set(pid(focusSpace.id, k), v));
+    return laneLayout(laneTags, focusSpace.id, slots, family.width);
+  }, [laneTags, focusSpace, family]);
+  const sideFocus = laneFocus ? 0 : null;
   const [view, setView] = useState<ViewRequest>({ change: { stack: FULL_RIVER, anchor: { camera: true } }, seq: 0 });
   const stack = view.change.stack;
   const window_ = currentWindow(stack);
@@ -166,7 +177,8 @@ export default function App() {
   /** Fly to a date, with the scale its precision deserves, and highlight `id`. */
   const flyTo = useCallback((date: FuzzyDate, id: string) => {
     setHighlight(id);
-    setLaneFocus(null); // let the camera follow the highlighted item's lane
+    // Stay in a focused space when the pick is in it; otherwise let the camera follow the item.
+    setLaneFocus((f) => (f && f !== 'world' && parsePid(id)?.spaceId === f ? f : null));
     const lvl = levelForPrecision(date.precision);
     apply(lvl === 'full' ? { stack: FULL_RIVER, anchor: { at: date.best } } : chooseLevel(FULL_RIVER, lvl, date.best, date.best));
   }, [apply]);
@@ -398,6 +410,9 @@ export default function App() {
         topic={path && river ? { data, river, pos: topicPos, mobile, onPick: goToStop, onBranch: (id) => switchTo(id, 'branch') } : undefined}
         spaces={laneTags}
         sideFocus={sideFocus}
+        lanes={lanes}
+        lifelines={family?.lines}
+        onPickLane={(key) => setLaneFocus(key)}
       />
 
       {/* The main river's header: brand and the big date on one line, the scale bar under it,
@@ -420,21 +435,29 @@ export default function App() {
       {!path && (
         <footer className="hud-bottom">
           <div className="lanes">
-            {/* Personal lanes first, so they're always in reach without swiping along the legend. */}
+            {/* In a focused space, the way back comes first. Then personal lanes, so they're always in
+                reach without swiping along the legend. */}
+            {focusSpace && <button className="lane-chip" onClick={() => setLaneFocus('world')}>↩ World</button>}
             {laneTags.map((l) => (
               <button key={l.id} className={`lane-chip ${laneFocus === l.id ? 'on' : ''}`} onClick={() => setLaneFocus(laneFocus === l.id ? 'world' : l.id)} title={`${l.name} — only on this device`}>
                 <i style={{ background: l.color }} />{l.name}
               </button>
             ))}
-            {laneTags.length > 0 && laneFocus && laneFocus !== 'world' && <button className="lane-chip" onClick={() => setLaneFocus('world')}>↩ World</button>}
-            {FIELDS.map((f) => <span key={f}><i style={{ background: FIELD_COLOR[f] }} />{f}</span>)}
-            <span><i className="span-swatch" />uncertain date</span>
-            <span><i className="span-swatch disputed" />disputed date</span>
-            {importedCount > 0 && (
-              <label className="toggle">
-                <input type="checkbox" checked={showImported} onChange={(e) => setShowImported(e.target.checked)} />
-                {(bulk.manifest ? Math.max(importedCount, bulk.manifest.counts.events + importedCount - bulk.data.events.length) : importedCount).toLocaleString()} Wikidata events{bulk.loading ? ' · loading…' : ''}
-              </label>
+            {focusSpace ? (
+              // Focused: the colours of this space's markers (threads are coloured by family name).
+              Object.entries(FAMILY_KIND_COLOR).map(([k, c]) => <span key={k}><i style={{ background: c }} />{k}</span>)
+            ) : (
+              <>
+                {FIELDS.map((f) => <span key={f}><i style={{ background: FIELD_COLOR[f] }} />{f}</span>)}
+                <span><i className="span-swatch" />uncertain date</span>
+                <span><i className="span-swatch disputed" />disputed date</span>
+                {importedCount > 0 && (
+                  <label className="toggle">
+                    <input type="checkbox" checked={showImported} onChange={(e) => setShowImported(e.target.checked)} />
+                    {(bulk.manifest ? Math.max(importedCount, bulk.manifest.counts.events + importedCount - bulk.data.events.length) : importedCount).toLocaleString()} Wikidata events{bulk.loading ? ' · loading…' : ''}
+                  </label>
+                )}
+              </>
             )}
           </div>
           <OverviewBar window={window_} year={year} onTravel={(y) => setTargetS(sFor(scale, y))} />

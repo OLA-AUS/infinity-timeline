@@ -9,7 +9,10 @@ import type { FuzzyDate, SourceType } from '../types';
 import { formatDate } from '../lib/dates';
 import { parseDateText } from '../lib/dateInput';
 import { importGedcom } from '../lib/gedcom';
+import { FAMILY_KIND_COLOR } from '../lib/time';
 import {
+  FAMILY_EVENT_KINDS,
+  type FamilyEventKind,
   addMany,
   archive,
   createSpace,
@@ -227,7 +230,7 @@ function SpaceDetail({ space, onBack, onUpdate, onRemove, onShowEvent, onGoToLan
       </Section>
 
       <Section title={`People (${people.length})`}>
-        <AddPerson onAdd={(p) => onUpdate((s) => upsert(s, 'person', p, now()))} />
+        <AddPerson people={space.people.filter((p) => !p.archived)} onAdd={(p) => onUpdate((s) => upsert(s, 'person', p, now()))} />
         <ul className="item-list">
           {people.map((p) => (
             <li key={p.id}>
@@ -274,6 +277,7 @@ function AddEvent({ space, onUpdate, onAdded }: { space: PersonalSpace; onUpdate
   const [summary, setSummary] = useState('');
   const [who, setWho] = useState<string[]>([]);
   const [newPerson, setNewPerson] = useState('');
+  const [kind, setKind] = useState<FamilyEventKind>('other');
   const people = space.people.filter((p) => !p.archived);
   const date = parseDateText(when);
 
@@ -283,10 +287,10 @@ function AddEvent({ space, onUpdate, onAdded }: { space: PersonalSpace; onUpdate
     const added = newPerson.trim() ? { id: newId('person'), name: newPerson.trim() } : null;
     onUpdate((s) => {
       let next = added ? upsert(s, 'person', added, now()) : s;
-      next = upsert(next, 'event', { id, title: title.trim(), date, summary: summary.trim(), peopleIds: [...who, ...(added ? [added.id] : [])], sourceIds: [] }, now());
+      next = upsert(next, 'event', { id, title: title.trim(), date, summary: summary.trim(), peopleIds: [...who, ...(added ? [added.id] : [])], sourceIds: [], ...(kind !== 'other' ? { kind } : {}) }, now());
       return next;
     });
-    setTitle(''); setWhen(''); setSummary(''); setWho([]); setNewPerson('');
+    setTitle(''); setWhen(''); setSummary(''); setWho([]); setNewPerson(''); setKind('other');
     onAdded(id);
   };
 
@@ -295,6 +299,17 @@ function AddEvent({ space, onUpdate, onAdded }: { space: PersonalSpace; onUpdate
       <h4>Add an event</h4>
       <label className="field"><span>What happened</span><input value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Grandad enlists" required /></label>
       <DateField label="When" value={when} onChange={setWhen} required />
+      <fieldset className="field">
+        <legend>Kind</legend>
+        <div className="chip-picks">
+          {FAMILY_EVENT_KINDS.map((k) => (
+            <label key={k} className="toggle"><input type="radio" name="ev-kind" checked={kind === k} onChange={() => setKind(k)} />
+              {k !== 'other' && <span className="space-dot" style={{ background: FAMILY_KIND_COLOR[k] }} />} {KIND_LABEL[k]}
+            </label>
+          ))}
+        </div>
+        {(kind === 'marriage' || kind === 'divorce') && <small className="muted">Tick both partners below, so their lifelines {kind === 'marriage' ? 'join' : 'part'}.</small>}
+      </fieldset>
       <fieldset className="field">
         <legend>Who was there</legend>
         <div className="chip-picks">
@@ -310,8 +325,11 @@ function AddEvent({ space, onUpdate, onAdded }: { space: PersonalSpace; onUpdate
   );
 }
 
-function AddPerson({ onAdd }: { onAdd: (p: { id: string; name: string; born?: FuzzyDate; died?: FuzzyDate; living?: boolean }) => void }) {
+const KIND_LABEL: Record<FamilyEventKind, string> = { birth: 'Birth', marriage: 'Marriage', divorce: 'Divorce / separation', death: 'Death', arrival: 'Arrival', other: 'Other' };
+
+function AddPerson({ people, onAdd }: { people: { id: string; name: string }[]; onAdd: (p: { id: string; name: string; born?: FuzzyDate; died?: FuzzyDate; living?: boolean; parentIds?: string[] }) => void }) {
   const [name, setName] = useState('');
+  const [parents, setParents] = useState<string[]>([]);
   const [born, setBorn] = useState('');
   const [died, setDied] = useState('');
   const [living, setLiving] = useState(false);
@@ -322,14 +340,24 @@ function AddPerson({ onAdd }: { onAdd: (p: { id: string; name: string; born?: Fu
     <form className="space-form" onSubmit={(e) => {
       e.preventDefault();
       if (!ok) return;
-      onAdd({ id: newId('person'), name: name.trim(), ...(b ? { born: b } : {}), ...(d ? { died: d } : {}), living: living && !d });
-      setName(''); setBorn(''); setDied(''); setLiving(false);
+      onAdd({ id: newId('person'), name: name.trim(), ...(b ? { born: b } : {}), ...(d ? { died: d } : {}), living: living && !d, ...(parents.length ? { parentIds: parents } : {}) });
+      setName(''); setBorn(''); setDied(''); setLiving(false); setParents([]);
     }}>
       <h4>Add a person</h4>
       <label className="field"><span>Name</span><input value={name} onChange={(e) => setName(e.target.value)} placeholder="Uncle Ray" required /></label>
       <DateField label="Born" value={born} onChange={setBorn} />
       <DateField label="Died" value={died} onChange={setDied} />
       <label className="toggle"><input type="checkbox" checked={living} onChange={(e) => setLiving(e.target.checked)} disabled={!!d} /> Still living (always kept private)</label>
+      {people.length > 0 && (
+        <fieldset className="field">
+          <legend>Parents (their lifeline branches off these)</legend>
+          <div className="chip-picks">
+            {people.map((p) => (
+              <label key={p.id} className="toggle"><input type="checkbox" checked={parents.includes(p.id)} disabled={!parents.includes(p.id) && parents.length >= 2} onChange={(e) => setParents((w) => (e.target.checked ? [...w, p.id] : w.filter((x) => x !== p.id)))} />{p.name}</label>
+            ))}
+          </div>
+        </fieldset>
+      )}
       <button type="submit" className="primary" disabled={!ok}>Add person</button>
     </form>
   );

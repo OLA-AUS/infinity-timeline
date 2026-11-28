@@ -1,0 +1,52 @@
+import { describe, expect, it } from 'vitest';
+import { laneLayout, THREAD_SPACING } from './laneLayout';
+import { laneX } from './time';
+import type { SpaceTag } from '../types';
+
+const tag = (id: string, lane: number): SpaceTag => ({ id, name: id, color: '#fff', lane });
+const spaces = [tag('family', 0), tag('friends', 1), tag('work', 2)];
+const worldEvent = { id: 'w', field: 'politics' as const };
+const item = (id: string, sp: SpaceTag) => ({ id, field: 'culture' as const, space: sp });
+
+describe('lane layout', () => {
+  it('normal mode is the river as before', () => {
+    const L = laneLayout(spaces, null);
+    expect(L.focus).toBeNull();
+    expect(L.xOf(worldEvent)).toBe(laneX(worldEvent));
+    expect(L.xOf(item('f1', spaces[0]))).toBe(laneX(item('f1', spaces[0])));
+    expect(L.lines).toHaveLength(6 + 3);
+    expect(L.sideWater).not.toBeNull();
+  });
+
+  it('focusing Friends: world and Family become single lines on the left, Work on the right', () => {
+    const L = laneLayout(spaces, 'friends', new Map([['p1', 2], ['p2', -1]]), 6);
+    const at = (key: string) => L.lines.find((l) => l.key === key)!.offset;
+    expect(at('world')).toBeLessThan(at('family'));
+    expect(at('family')).toBeLessThan(L.water.left);
+    expect(at('work')).toBeGreaterThan(L.water.right);
+    expect(L.lines.map((l) => l.key)).toEqual(['world', 'family', 'work']); // no field lanes, no Friends line
+    expect(L.xOf(worldEvent)).toBe(at('world'));
+    expect(L.xOf(item('x', spaces[0]))).toBe(at('family'));
+    expect(L.xOf(item('x', spaces[2]))).toBe(at('work'));
+  });
+
+  it('spreads the focused space’s items by their lifeline slots', () => {
+    const L = laneLayout(spaces, 'friends', new Map([['p1', 2], ['p2', -1]]), 6);
+    expect(L.xOf(item('p1', spaces[1]))).toBeCloseTo(2 * THREAD_SPACING);
+    expect(L.xOf(item('p2', spaces[1]))).toBeCloseTo(-1 * THREAD_SPACING);
+    expect(L.xOf(item('unknown', spaces[1]))).toBe(0);
+  });
+
+  it('focusing the first space puts only the world on its left', () => {
+    const L = laneLayout(spaces, 'family', new Map(), 3);
+    expect(L.lines.filter((l) => l.offset < 0).map((l) => l.key)).toEqual(['world']);
+    expect(L.lines.filter((l) => l.offset > 0).map((l) => l.key)).toEqual(['friends', 'work']);
+  });
+
+  it('a big family widens the river', () => {
+    const small = laneLayout(spaces, 'family', new Map(), 3);
+    const big = laneLayout(spaces, 'family', new Map(), 40);
+    expect(big.water.right).toBeGreaterThan(small.water.right);
+    expect(big.extent).toBeGreaterThan(small.extent);
+  });
+});
