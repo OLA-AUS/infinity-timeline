@@ -41,13 +41,20 @@ export interface RiverPlan {
 export interface PlanOptions {
   minRadius: number; // never treat a bubble as smaller than this (keeps tap targets apart)
   gap: number; // bubbles closer than this (edge to edge) count as overlapping
+  /** At most this many bubbles (most important first; the rest become faint dots). Keeps busy periods fast. */
+  maxBubbles?: number;
+  /** At most this many labels at once. */
+  maxLabels?: number;
 }
 
-export function planScreen(items: ScreenItem[], { minRadius, gap }: PlanOptions): RiverPlan {
+export function planScreen(items: ScreenItem[], { minRadius, gap, maxBubbles = Infinity, maxLabels = Infinity }: PlanOptions): RiverPlan {
   const faint = items.filter((i) => !i.major && !i.pinned).map((i) => i.id);
-  const shown = items
+  const candidates = items
     .filter((i) => i.major || i.pinned)
     .sort((a, b) => Number(!!b.pinned) - Number(!!a.pinned) || b.importance - a.importance || a.id.localeCompare(b.id));
+  // Too many for one screen (a busy period of a big import): the least important become dots.
+  const shown = candidates.slice(0, maxBubbles);
+  faint.push(...candidates.slice(maxBubbles).map((i) => i.id));
 
   // Stacks: join every pair of overlapping bubbles (union–find keeps chains together).
   const parent = shown.map((_, i) => i);
@@ -74,7 +81,7 @@ export function planScreen(items: ScreenItem[], { minRadius, gap }: PlanOptions)
   const bubbles = shown.map((it) => {
     const r = Math.max(it.r, minRadius);
     const box = { x: it.x, y: it.y - (it.labelLift ?? r + it.labelH / 2 + 4), w: it.labelW, h: it.labelH };
-    const showLabel = !!it.pinned || fits(box);
+    const showLabel = !!it.pinned || (placed.length < maxLabels && fits(box));
     if (showLabel) placed.push(box);
     return { id: it.id, showLabel };
   });

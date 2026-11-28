@@ -52,6 +52,8 @@ import {
   type ViewChange,
 } from './lib/viewStack';
 import type { SearchResult } from './lib/search';
+import { visibleRange } from './lib/bulk';
+import { useBulkData } from './lib/useBulkData';
 
 /** Screens narrower than this get the mobile "dive" layout and bigger tap targets. */
 const MOBILE_WIDTH = 760;
@@ -73,7 +75,6 @@ export default function App() {
   const [world, setWorld] = useState<Dataset>(initial);
   // Personal spaces, only on this device, merged in as extra lanes.
   const personal = usePersonalSpaces();
-  const data = useMemo(() => withSpaces(world, personal.spaces), [world, personal.spaces]);
   const laneTags = useMemo<SpaceTag[]>(() => personal.spaces.filter((s) => !s.hidden).map((s, lane) => ({ id: s.id, name: s.name, color: s.color, lane })), [personal.spaces]);
   const [spacesOpen, setSpacesOpen] = useState(false);
   // The lane the camera has been sent to from the legend (a space id), or null = follow the highlight.
@@ -89,6 +90,14 @@ export default function App() {
   const [year, setYear] = useState(1900); // the time at the camera (for the big date readout)
   const yearRef = useRef(year);
   yearRef.current = year;
+
+  // The big Wikidata import streams in by period as you travel and expand (src/lib/useBulkData.ts):
+  // the most important items of all history first, finer detail the narrower the view.
+  const onScreen = useMemo(() => visibleRange(scale, scale.toS(year), window_), [scale, year, window_]);
+  const worldIds = useMemo(() => new Set(world.events.map((e) => e.id)), [world.events]);
+  const bulk = useBulkData(onScreen, worldIds);
+  const withBulk = useMemo(() => mergeDatasets(world, bulk.data), [world, bulk.data]);
+  const data = useMemo(() => withSpaces(withBulk, personal.spaces), [withBulk, personal.spaces]);
   const [selected, setSelected] = useState<string | null>(null); // the selected bubble on the main river
   const [path, setPath] = useState<Focus[] | null>(null); // open claim map breadcrumb, or null = river
   const [panel, setPanel] = useState<PanelTarget | null>(null); // open source/entity panel
@@ -287,6 +296,12 @@ export default function App() {
   /** A search result was picked. */
   const onPick = useCallback((r: SearchResult) => {
     setPanel(null);
+    // From the bulk import and not loaded yet: fetch its tile first, then come back here.
+    const loaded = r.kind === 'event' ? data.events.some((e) => e.id === r.id) : r.kind === 'entity' ? data.entities.some((e) => e.id === r.id) : true;
+    if (!loaded && r.tile !== undefined) {
+      bulk.ensureTile(r.tile).then(() => setPendingPick(r));
+      return;
+    }
     if (r.kind === 'event') return flyToEvent(r.id);
     if (r.kind === 'entity') {
       jumpToEntity(r.id);
@@ -294,7 +309,18 @@ export default function App() {
       return;
     }
     openClaim(r.id, r.eventId!); // a claim: fly to its event, then open the map at the claim
-  }, [flyToEvent, jumpToEntity, openClaim]);
+  }, [flyToEvent, jumpToEntity, openClaim, data, bulk]);
+
+  // Finish a pick once its tile has arrived and the item is on the river.
+  const [pendingPick, setPendingPick] = useState<SearchResult | null>(null);
+  useEffect(() => {
+    if (!pendingPick) return;
+    const here = pendingPick.kind === 'event' ? data.events.some((e) => e.id === pendingPick.id) : data.entities.some((e) => e.id === pendingPick.id);
+    if (here) {
+      setPendingPick(null);
+      onPick(pendingPick);
+    }
+  }, [pendingPick, data, onPick]);
 
   // Local demo voting. In production this posts to the API and is logged in the edit history.
   // Note the two separate signals: "agree" only touches the claim's opinion counts;
@@ -407,7 +433,7 @@ export default function App() {
             {importedCount > 0 && (
               <label className="toggle">
                 <input type="checkbox" checked={showImported} onChange={(e) => setShowImported(e.target.checked)} />
-                {importedCount} Wikidata WW2 events
+                {(bulk.manifest ? Math.max(importedCount, bulk.manifest.counts.events + importedCount - bulk.data.events.length) : importedCount).toLocaleString()} Wikidata events{bulk.loading ? ' · loading…' : ''}
               </label>
             )}
           </div>
@@ -433,6 +459,8 @@ export default function App() {
               data={data}
               mobile={mobile}
               onPick={onPick}
+              onOpenPanel={bulk.loadSearch}
+              bulkRows={bulk.searchRows}
               onOpenEvent={(id) => flyToEvent(id, [{ kind: 'event', id }])}
               onOpenClaim={openClaim}
               help={mobile

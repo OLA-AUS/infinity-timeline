@@ -3,15 +3,16 @@
   "version": "0.1.0",
   "description": "3D community-edited timeline of human history with source, author and funding transparency",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
+    "dev": "node scripts/build-tiles.mjs && vite",
+    "build": "node scripts/build-tiles.mjs && tsc && vite build",
     "preview": "vite preview",
     "test": "vitest run",
     "validate:data": "node scripts/validate-data.mjs",
     "import:ww2": "node scripts/import-wikidata-ww2.mjs",
     "check": "npm run validate:data && npm test && npm run build",
     "date": "node scripts/make-date.mjs",
-    "import:all": "node scripts/import-wikidata-all.mjs"
+    "import:all": "node scripts/import-wikidata-all.mjs",
+    "tiles": "node scripts/build-tiles.mjs"
   },
   "license": "AGPL-3.0-or-later",
   "dependencies": {

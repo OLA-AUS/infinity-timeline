@@ -5,3 +5,6 @@ dist
 # Personal-space exports hold private family data. They stay on your device — never commit them.
 *.infinity-space.json
 *.ged
+
+# Generated from data/bulk/ by scripts/build-tiles.mjs (runs before dev and build).
+public/tiles/

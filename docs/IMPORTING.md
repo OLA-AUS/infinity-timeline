@@ -35,6 +35,17 @@ Things to know:
 - **Wikidata is a source like any other.** Each date's source is its Wikidata item (shown as a reference work with an Explain breakdown), and dates can be disputed with evidence like any claim.
 - **Hand corrections stick.** Set `"manualEdits": true` in a file's provenance and the importer won't overwrite it.
 
-## Why `data/bulk/` isn't on the river yet
+## How `data/bulk/` gets onto the river
 
-Today every event is built into the page. With tens of thousands of events, people and organisations, that would make the site far too heavy for phones. The next step is to build `data/bulk/` into per-period files that the site fetches as you travel and expand, with the most important items always shown and the rest appearing as you zoom in.
+Building tens of thousands of items into the page would make it far too heavy for phones, so `data/bulk/` is **streamed**:
+
+1. `scripts/build-tiles.mjs` (runs automatically before `npm run dev` and `npm run build`) splits it into tiles in `public/tiles/` (generated, not committed):
+   - **tier 0**: the 1,500 most-covered events and 500 most-covered people/organisations of all history, in one file that always loads (the river's skeleton);
+   - **tier 1**: the next 15,000, in date-ordered tiles of about 500, loaded when the view spans **300 years or less**;
+   - **tier 2**: everything else, loaded when the view spans **40 years or less**;
+   - `search.json`: every item's title, fetched the first time search opens.
+2. The site (`src/lib/useBulkData.ts`, logic in `src/lib/bulk.ts`) works out which years are on screen, fetches the tiles for them once the view settles, keeps recently used tiles in a small cache, and never has more than 16 active at once.
+3. On screen, at most 60 bubbles (150 on desktop) and 30 labels (50) are drawn at once, the most important first; the rest are faint dots until you zoom in. Only the 25 most-covered imported people/organisations in view (60 when expanded) get a full diamond; the rest are faint markers (hover or click on desktop; on phones, find them through search).
+4. Searching finds every item, loaded or not. Picking one that isn't loaded fetches its tile first, then flies there.
+
+Tested with 60,000 generated items on a phone-sized screen: the page stayed responsive, expanding fetched only that period's tiles, and a search result from 642 AD loaded and opened.

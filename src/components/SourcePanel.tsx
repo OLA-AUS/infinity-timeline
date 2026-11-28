@@ -71,7 +71,7 @@ export function SourcePanel({ data, target, onOpen, onJump, onClose }: Props) {
   return (
     <div className="panel">
       <button className="close" onClick={onClose}>✕</button>
-      <div className="kicker">{e.space ? `person · ${e.space.name}${e.space.undated ? '' : ` · born ${formatShort(e.founded)}`}` : `${e.kind} · ${e.field} · founded ${formatShort(e.founded)}`}</div>
+      <div className="kicker">{e.space ? `person · ${e.space.name}${e.space.undated ? '' : ` · born ${formatShort(e.founded)}`}` : `${e.kind} · ${e.field} · ${e.kind === 'person' ? 'born' : 'founded'} ${formatShort(e.founded)}${e.ended ? ` · ${e.kind === 'person' ? 'died' : 'dissolved'} ${formatShort(e.ended)}` : ''}`}</div>
       {e.space && <div className="demo-flag personal">Personal space · only on this device</div>}
       <h3>{e.name}</h3>
       <p className="muted">{e.description}</p>

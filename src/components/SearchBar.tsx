@@ -13,6 +13,7 @@ import { FIELDS } from '../types';
 import { FIELD_COLOR } from '../lib/time';
 import { search, type SearchResult } from '../lib/search';
 import { trending } from '../lib/trending';
+import { mergeResults, searchBulk, type SearchRow } from '../lib/bulk';
 
 interface Props {
   data: Dataset;
@@ -24,18 +25,26 @@ interface Props {
   onOpenClaim: (claimId: string, eventId: string) => void;
   /** A short "how to get around" line, shown in the panel instead of taking space on the river. */
   help: string;
+  /** Called the first time the panel opens (e.g. to fetch the full search list). */
+  onOpenPanel?: () => void;
+  /** Every item of the bulk import (loaded or not), searched after the loaded data. */
+  bulkRows?: SearchRow[] | null;
 }
 
 const KIND_ICON: Record<SearchResult['kind'], string> = { event: '●', entity: '◆', claim: '❝' };
 
-export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help }: Props) {
+export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help, onOpenPanel, bulkRows }: Props) {
   const [query, setQuery] = useState('');
   const [fields, setFields] = useState<Field[]>([]); // empty = all fields
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
   const input = useRef<HTMLInputElement>(null);
   const dock = useRef<HTMLDivElement>(null);
-  const results = useMemo(() => search(data, query, { fields }), [data, query, fields]);
+  const loadedResults = useMemo(() => search(data, query, { fields }), [data, query, fields]);
+  // Only re-searched when you type or change filters, not when the river moves.
+  const bulkResults = useMemo(() => (bulkRows && query.trim() ? searchBulk(bulkRows, query, { fields }) : []), [bulkRows, query, fields]);
+  const results = useMemo(() => mergeResults(loadedResults, bulkResults), [loadedResults, bulkResults]);
+  useEffect(() => { if (open) onOpenPanel?.(); }, [open, onOpenPanel]);
   // Only worked out while the panel is open, so it costs nothing the rest of the time.
   const hot = useMemo(() => (open ? trending(data) : null), [open, data]);
   useEffect(() => setActive(0), [query, fields]);

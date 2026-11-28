@@ -29,7 +29,7 @@ const repoPath = (key: string) => key.replace(/^(\.\.\/)+/, '');
 export const WIKIDATA_SOURCE_PREFIX = 'wikidata:';
 
 /** A Source record for a Wikidata item, so it shows up (and is trust-scored) like any other source. */
-function wikidataSource(id: string, ev: TimelineEvent): Source {
+export function wikidataSource(id: string, ev: { title: string; provenance?: TimelineEvent['provenance'] }): Source {
   const qid = id.slice(WIKIDATA_SOURCE_PREFIX.length);
   const retrieved = ev.provenance?.retrievedAt ? Number(ev.provenance.retrievedAt.slice(0, 4)) : 2026;
   return {

@@ -461,7 +461,8 @@ function FaintDots({ events, faint, outside, resolved, scale, mobile, onSelect }
         onPointerOut={() => { setHover(null); document.body.style.cursor = 'auto'; }}
         onClick={(e) => { e.stopPropagation(); if (e.instanceId !== undefined && hoverable(e.instanceId)) onSelect(events[e.instanceId].id); }}
       >
-        <sphereGeometry args={[0.09, 8, 8]} />
+        {/* 20 triangles: at this size it looks round, and thousands of dots stay cheap to draw */}
+        <icosahedronGeometry args={[0.09, 0]} />
         <meshBasicMaterial transparent opacity={0.45} />
       </instancedMesh>
       {hovered && (
@@ -495,6 +496,72 @@ function EntityNode({ en, scale, onOpen, highlighted, mobile, outside: out }: {
       {!out && (hover || highlighted) && (
         <Html position={[0, 0.7, 0]} center distanceFactor={14} zIndexRange={[5, 0]} style={{ pointerEvents: 'none' }}>
           <div className="en-label">{en.name} <span>· {en.space ? 'born' : 'founded'} {formatShort(en.founded)}</span></div>
+        </Html>
+      )}
+    </group>
+  );
+}
+
+/** Most bubbles and labels on screen at once; everything else is a faint dot until you zoom in. */
+const SCREEN_BUDGET = { mobile: { maxBubbles: 60, maxLabels: 30 }, desktop: { maxBubbles: 150, maxLabels: 50 } };
+
+/** How many imported people/organisations get a full diamond at once (the rest are faint markers). */
+const ENTITY_BUDGET = { full: 25, expanded: 60 };
+
+/**
+ * Imported people and organisations that aren't among the most-covered in view: one instanced
+ * mesh of small faint diamonds (cheap however many there are). On desktop, hover shows the name
+ * and a click opens them; on phones they're too small to tap, so they're found through search
+ * or by expanding to a narrower period, where more of them become full diamonds.
+ */
+function EntityDots({ entities, scale, win, mobile, onOpen }: {
+  entities: Dataset['entities'];
+  scale: TimeScale;
+  win: TimeScale['window'];
+  mobile: boolean;
+  onOpen: (id: string) => void;
+}) {
+  const ref = useRef<THREE.InstancedMesh>(null);
+  const [hover, setHover] = useState<number | null>(null);
+  const points = useMemo(
+    () =>
+      entities.map((en) => {
+        const [x, , z] = place(scale, en.founded.best, laneX(en), 0);
+        return new THREE.Vector3(x + (hash01(en.id, 3) - 0.5) * 1.2, -0.1 - hash01(en.id, 11) * 0.3, z);
+      }),
+    [entities, scale],
+  );
+  useLayoutEffect(() => {
+    const mesh = ref.current;
+    if (!mesh) return;
+    const m = new THREE.Matrix4();
+    entities.forEach((en, i) => {
+      const sc = inside(win, en.founded.best) ? 1 : 0.6;
+      mesh.setMatrixAt(i, m.makeScale(sc, sc, sc).setPosition(points[i]));
+    });
+    mesh.instanceMatrix.needsUpdate = true;
+    mesh.computeBoundingSphere();
+  }, [entities, points, win]);
+
+  if (entities.length === 0) return null;
+  const hovered = hover !== null ? entities[hover] : undefined;
+  return (
+    <group>
+      <instancedMesh
+        key={`${entities.length}-${mobile}`}
+        ref={ref}
+        args={[undefined, undefined, entities.length]}
+        {...(mobile ? { raycast: () => null } : {})}
+        onPointerMove={(e) => { e.stopPropagation(); setHover(e.instanceId ?? null); document.body.style.cursor = 'pointer'; }}
+        onPointerOut={() => { setHover(null); document.body.style.cursor = 'auto'; }}
+        onClick={(e) => { e.stopPropagation(); if (e.instanceId !== undefined) onOpen(entities[e.instanceId].id); }}
+      >
+        <octahedronGeometry args={[0.1]} />
+        <meshBasicMaterial color="#c9d2e6" transparent opacity={0.35} />
+      </instancedMesh>
+      {hovered && (
+        <Html position={points[hover!].toArray()} center distanceFactor={10} zIndexRange={[6, 0]} style={{ pointerEvents: 'none' }}>
+          <div className="en-label">{hovered.name} <span>· {hovered.kind === 'person' ? 'born' : 'founded'} {formatShort(hovered.founded)}</span></div>
         </Html>
       )}
     </group>
@@ -871,7 +938,7 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void }) 
         labelLift: (radius + 0.6) * upPx,
       });
     }
-    const p = planScreen(items, { minRadius: mobile ? MIN_TAP_RADIUS.mobile : MIN_TAP_RADIUS.desktop, gap: 0 });
+    const p = planScreen(items, { minRadius: mobile ? MIN_TAP_RADIUS.mobile : MIN_TAP_RADIUS.desktop, gap: 0, ...(mobile ? SCREEN_BUDGET.mobile : SCREEN_BUDGET.desktop) });
     p.faint.push(...offscreen);
     const key = planKey(p);
     if (key !== lastKey.current) {
@@ -934,6 +1001,28 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void }) 
     };
   }, [gl, mobile]);
 
+  // People and organisations. Hand-picked and personal ones always get a full diamond; of the
+  // thousands from the Wikidata import, only the most-covered few in view do (plus a highlighted
+  // one) and the rest are faint markers, so the river stays fast on a phone.
+  const { entityNodes, entityDots } = useMemo(() => {
+    const dated = data.entities.filter((en) => !en.space?.undated /* no birth date: nowhere to draw them */);
+    const imported = (en: Dataset['entities'][number]) => en.provenance?.importedFrom === 'wikidata';
+    const bulk = showImported ? dated.filter(imported) : [];
+    const budget = level === 'full' ? ENTITY_BUDGET.full : ENTITY_BUDGET.expanded;
+    const major = new Set(
+      bulk
+        .filter((en) => inside(win, en.founded.best))
+        .sort((a, b) => (b.provenance?.sitelinks ?? 0) - (a.provenance?.sitelinks ?? 0))
+        .slice(0, budget)
+        .map((en) => en.id),
+    );
+    if (highlightId) major.add(highlightId);
+    return {
+      entityNodes: [...dated.filter((en) => !imported(en)), ...bulk.filter((en) => major.has(en.id))],
+      entityDots: bulk.filter((en) => !major.has(en.id)),
+    };
+  }, [data.entities, showImported, level, win, highlightId]);
+
   const faint = useMemo(() => new Set(plan.faint), [plan]);
   const selectedEv = selectedId ? byId.get(selectedId) : undefined;
   const fanEvents = fan ? fan.ids.map((id) => byId.get(id)!).filter(Boolean) : [];
@@ -964,9 +1053,10 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void }) 
 
       <FaintDots events={events} faint={faint} outside={outside} resolved={resolved} scale={display} mobile={mobile} onSelect={(id) => { setFan(null); onSelect(id); }} />
 
-      {data.entities.filter((en) => !en.space?.undated /* no birth date: nowhere to draw them */).map((en) => (
+      {entityNodes.map((en) => (
         <EntityNode key={en.id} en={en} scale={display} onOpen={() => onOpenEntity(en.id)} highlighted={highlightId === en.id} mobile={mobile} outside={!inside(win, en.founded.best)} />
       ))}
+      <EntityDots entities={entityDots} scale={display} win={win} mobile={mobile} onOpen={onOpenEntity} />
 
       {fan && !mobile && (
         <FanRing
