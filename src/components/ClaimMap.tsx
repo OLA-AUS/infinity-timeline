@@ -264,10 +264,18 @@ export function ClaimMap({ data, path, setPath, onClose, onOpenSource, onOpenEnt
   const focusStory = focus.kind === 'story' ? (data.stories ?? []).find((s) => s.id === focus.id) : undefined;
   const dateTopicEvent = focusTopic?.dateOf ? data.events.find((e) => e.id === focusTopic.dateOf) : undefined;
 
+  // The trail can be longer than the screen: keep its end (where you are now) in view.
+  const crumbsRef = useRef<HTMLElement>(null);
+  const trailKey = `${topic?.trail.map((t) => t.eventId).join('>') ?? ''}|${path.map((f) => f.id).join('>')}`;
+  useEffect(() => {
+    const el = crumbsRef.current;
+    if (el) el.scrollLeft = el.scrollWidth;
+  }, [trailKey]);
+
   return (
     <div className="map-overlay">
       <div className="map-header">
-        <nav className="crumbs" aria-label="Trail">
+        <nav className="crumbs" aria-label="Trail" ref={crumbsRef}>
           {/* The trail of events you've moved through, then the topic/claim you're in. */}
           {topic?.trail.map((t, i) => (
             <span key={`t${i}`} className="crumb">
@@ -289,7 +297,8 @@ export function ClaimMap({ data, path, setPath, onClose, onOpenSource, onOpenEnt
             );
           })}
         </nav>
-        <button className="close" onClick={onClose}>✕ {mobile ? 'Main river' : 'Back to main river'}</button>
+        {/* On phones just a ✕, so the trail (and the event you're on) gets the room. */}
+        <button className="close" onClick={onClose} aria-label="Back to main river" title="Back to main river">{mobile ? '✕' : '✕ Back to main river'}</button>
       </div>
 
       <div className="map-body">
