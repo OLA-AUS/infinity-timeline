@@ -4,10 +4,15 @@
       "Each line is one kind of thing. 'minSitelinks' = how many Wikipedia (and other wiki) language editions must cover an item for it to count as notable; 'limit' = most items of that kind, busiest first.",
       "'label' is the English name of the Wikidata class or occupation. The importer checks it before using the id, and skips the line with a warning if it doesn't match, so a wrong id can't import the wrong things.",
       "Order matters: an item that fits several lines is filed under the first one.",
+    "An event line can use \"property\" instead of \"class\" for things Wikidata dates with a special property rather than a type, e.g. P575 (time of discovery or invention): it picks every item with that property and uses it as the date.",
       "To add a kind of thing, add a line and open a pull request. Run with --scale 0.1 to try a small import first."
   ],
   "minYear": -3500,
   "events": [
+    { "class": "Q48349", "label": "empire", "field": "politics", "minSitelinks": 5, "limit": 500 },
+    { "class": "Q3024240", "label": "historical country", "field": "politics", "minSitelinks": 10, "limit": 3000 },
+    { "class": "Q164950", "label": "dynasty", "field": "politics", "minSitelinks": 8, "limit": 1000 },
+    { "class": "Q467011", "label": "invasion", "field": "politics", "minSitelinks": 4, "limit": 800 },
     { "class": "Q178561", "label": "battle", "field": "politics", "minSitelinks": 5, "limit": 12000 },
     { "class": "Q1261499", "label": "naval battle", "field": "politics", "minSitelinks": 3, "limit": 1500 },
     { "class": "Q188055", "label": "siege", "field": "politics", "minSitelinks": 3, "limit": 2000 },
@@ -46,6 +51,7 @@
     { "class": "Q159821", "label": "Summer Olympic Games", "field": "culture", "minSitelinks": 5, "limit": 100 },
     { "class": "Q82414", "label": "Winter Olympic Games", "field": "culture", "minSitelinks": 5, "limit": 60 },
     { "class": "Q5389", "label": "Olympic Games", "field": "culture", "minSitelinks": 5, "limit": 100 },
+    { "property": "P575", "label": "time of discovery or invention", "field": "science", "minSitelinks": 15, "limit": 4000 },
     { "class": "Q172754", "label": "world's fair", "field": "culture", "minSitelinks": 3, "limit": 300 }
   ],
   "organisations": [
@@ -72,6 +78,7 @@
     { "class": "Q2085381", "label": "publishing house", "field": "culture", "kind": "publication", "minSitelinks": 8, "limit": 600 }
   ],
   "people": [
+    { "occupation": "Q116", "label": "monarch", "field": "politics", "minSitelinks": 25, "limit": 3000 },
     { "occupation": "Q82955", "label": "politician", "field": "politics", "minSitelinks": 40, "limit": 8000 },
     { "occupation": "Q189290", "label": "military officer", "field": "politics", "minSitelinks": 22, "limit": 1500 },
     { "occupation": "Q193391", "label": "diplomat", "field": "politics", "minSitelinks": 30, "limit": 1600 },

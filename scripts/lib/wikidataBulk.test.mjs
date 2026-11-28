@@ -184,3 +184,30 @@ describe('calendars', () => {
     expect(Math.floor(en.founded.best)).toBe(1655);
   });
 });
+
+describe('round 4: states and inventions', () => {
+  it('picks items by a date property, once each', () => {
+    const q = selectionQuery({ property: 'P575', minSitelinks: 15, limit: 10 });
+    expect(q).toContain('?item wdt:P575 ?when');
+    expect(q).toContain('SELECT DISTINCT');
+  });
+
+  it('uses that property as the date for an invention', () => {
+    const e = entity('Q11035', 'telephone', { P575: [time('+1876-00-00T00:00:00Z', 9)], P571: [time('+1900-00-00T00:00:00Z', 9)] });
+    const ev = entityToEvent(e, { ...opts, field: 'science', dateProp: 'P575' });
+    expect(Math.floor(ev.date.best)).toBe(1876);
+    expect(checkEvent(ev, 'wd_Q11035')).toEqual([]);
+  });
+
+  it('gives states and dynasties a span from founding to dissolution', () => {
+    const e = entity('Q12544', 'Byzantine Empire', { P571: [time('+0395-00-00T00:00:00Z', 9)], P576: [time('+1453-05-29T00:00:00Z', 11)] });
+    const ev = entityToEvent(e, { ...opts, field: 'politics' });
+    expect(Math.floor(ev.date.best)).toBe(395);
+    expect(Math.floor(ev.end.best)).toBe(1453);
+  });
+
+  it('prefers end time over dissolved when both exist', () => {
+    const e = entity('Q9', 'War', { P580: [time('+1914-07-28T00:00:00Z', 11)], P582: [time('+1918-11-11T00:00:00Z', 11)], P576: [time('+1920-01-01T00:00:00Z', 9)] });
+    expect(Math.floor(entityToEvent(e, { ...opts, field: 'politics' }).end.best)).toBe(1918);
+  });
+});
