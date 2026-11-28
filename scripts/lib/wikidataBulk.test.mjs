@@ -2,7 +2,7 @@
 // shape Wikidata's item API (wbgetentities) returns, so nothing here touches the network.
 import { describe, expect, it } from 'vitest';
 import { relationsToLinks } from './wikidata.mjs';
-import { JULIAN, assignItems, chunks, jdnToGregorian, julianToJdn, toGregorianTime, entityToEntity, entityToEvent, labelMatches, parseSelectionRows, relationBindings, scaled, selectionQuery, slug, statements } from './wikidataBulk.mjs';
+import { JULIAN, assignItems, chunks, excludedByDescription, jdnToGregorian, julianToJdn, toGregorianTime, entityToEntity, entityToEvent, labelMatches, parseSelectionRows, relationBindings, scaled, selectionQuery, slug, statements } from './wikidataBulk.mjs';
 import { checkEntity, checkEvent } from './validate.mjs';
 
 /** A time statement as the item API returns it. */
@@ -186,6 +186,17 @@ describe('calendars', () => {
 });
 
 describe('round 4: states and inventions', () => {
+  it('leaves out items whose description has an excluded word', () => {
+    const line = { excludeDescriptions: ['asteroid', 'galaxy', 'moon of', 'island'] };
+    expect(excludedByDescription(line, 'main-belt asteroid')).toBe(true);
+    expect(excludedByDescription(line, 'Spiral GALAXY in the constellation Pisces')).toBe(true);
+    expect(excludedByDescription(line, 'moon of Saturn')).toBe(true);
+    expect(excludedByDescription(line, 'island in the South Atlantic')).toBe(true);
+    expect(excludedByDescription(line, 'telecommunications device')).toBe(false);
+    expect(excludedByDescription(line, 'Galaxys tab')).toBe(false); // whole words only
+    expect(excludedByDescription({}, 'main-belt asteroid')).toBe(false);
+  });
+
   it('picks items by a date property, once each', () => {
     const q = selectionQuery({ property: 'P575', minSitelinks: 15, limit: 10 });
     expect(q).toContain('?item wdt:P575 ?when');

@@ -40,6 +40,19 @@ ORDER BY DESC(?sitelinks) ?item
 LIMIT ${Number(limit)}`;
 }
 
+/**
+ * Is an item ruled out by its English description? A config line can list words in
+ * `excludeDescriptions` — e.g. the discoveries line skips "asteroid", "galaxy" and "island", because
+ * Wikidata gives thousands of star-catalogue objects and Pacific islands a "time of discovery", and
+ * those would crowd out inventions and scientific discoveries. Whole words, any case.
+ */
+export function excludedByDescription(line, description) {
+  const words = line.excludeDescriptions ?? [];
+  if (!words.length || !description) return false;
+  const esc = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return new RegExp(`\\b(?:${words.map(esc).join('|')})\\b`, 'i').test(description);
+}
+
 /** The query service's rows → [{ qid, sitelinks }]. */
 export function parseSelectionRows(bindings) {
   return bindings.map((b) => ({ qid: b.item.value.slice(b.item.value.lastIndexOf('/') + 1), sitelinks: Number(b.sitelinks.value) }));

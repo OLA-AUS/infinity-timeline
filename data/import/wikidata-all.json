@@ -5,7 +5,8 @@
       "'label' is the English name of the Wikidata class or occupation. The importer checks it before using the id, and skips the line with a warning if it doesn't match, so a wrong id can't import the wrong things.",
       "Order matters: an item that fits several lines is filed under the first one.",
     "An event line can use \"property\" instead of \"class\" for things Wikidata dates with a special property rather than a type, e.g. P575 (time of discovery or invention): it picks every item with that property and uses it as the date.",
-      "To add a kind of thing, add a line and open a pull request. Run with --scale 0.1 to try a small import first."
+      "A line can also list 'excludeDescriptions': words that rule an item out by its English description (whole words, any case). The discoveries line uses it so asteroids, galaxies and islands with a 'time of discovery' don't crowd out inventions.",
+    "To add a kind of thing, add a line and open a pull request. Run with --scale 0.1 to try a small import first."
   ],
   "minYear": -3500,
   "events": [
@@ -51,7 +52,8 @@
     { "class": "Q159821", "label": "Summer Olympic Games", "field": "culture", "minSitelinks": 5, "limit": 100 },
     { "class": "Q82414", "label": "Winter Olympic Games", "field": "culture", "minSitelinks": 5, "limit": 60 },
     { "class": "Q5389", "label": "Olympic Games", "field": "culture", "minSitelinks": 5, "limit": 100 },
-    { "property": "P575", "label": "time of discovery or invention", "field": "science", "minSitelinks": 15, "limit": 4000 },
+    { "property": "P575", "label": "time of discovery or invention", "field": "science", "minSitelinks": 15, "limit": 12000,
+      "excludeDescriptions": ["asteroid", "galaxy", "cluster", "nebula", "H II region", "HII region", "constellation", "moon of", "natural satellite", "star in", "star system", "binary star", "double star", "extrasolar planet", "exoplanet", "trojan", "dwarf planet", "centaur", "trans-Neptunian", "Kuiper", "prefix", "letter of", "island", "islands", "archipelago", "atoll", "country in", "sovereign state", "continent", "landmass", "territory", "lake in", "comet"] },
     { "class": "Q172754", "label": "world's fair", "field": "culture", "minSitelinks": 3, "limit": 300 }
   ],
   "organisations": [
