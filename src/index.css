@@ -533,3 +533,17 @@ button.danger { margin-top: 12px; background: #2a1016; border-color: #ff5c6c88; 
   .map-header .crumb { flex: none; }
   .map-header .close { flex: none; }
 }
+
+/* ---- Nothing should need a sideways scroll on a phone ---------------------------------- */
+.panel { overflow-x: hidden; }
+.spaces-panel .row, .personal-panel .row { flex-wrap: wrap; }
+.space-form .row > select { flex: 0 1 auto; max-width: 100%; }
+.space-form .row > input { flex: 1 1 150px; min-width: 0; }
+.space-form input[type=file] { max-width: 100%; }
+@media (max-width: 760px) {
+  .space-form .row > button { flex: 1 1 100%; } /* "Create" etc. get their own full-width line */
+  .map-header .close { min-width: 48px; min-height: 48px; padding: 0; font-size: 18px; }
+}
+@media (max-width: 760px) {
+  .map-side.sheet { background: #080c18; } /* solid, so the strip and map don't show through the text */
+}

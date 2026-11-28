@@ -394,16 +394,16 @@ export default function App() {
       {!path && (
         <footer className="hud-bottom">
           <div className="lanes">
-            {FIELDS.map((f) => <span key={f}><i style={{ background: FIELD_COLOR[f] }} />{f}</span>)}
-            <span><i className="span-swatch" />uncertain date</span>
-            <span><i className="span-swatch disputed" />disputed date</span>
-            {/* Personal lanes: tap one to slide over to it (on phones they're off to the side). */}
+            {/* Personal lanes first, so they're always in reach without swiping along the legend. */}
             {laneTags.map((l) => (
               <button key={l.id} className={`lane-chip ${laneFocus === l.id ? 'on' : ''}`} onClick={() => setLaneFocus(laneFocus === l.id ? 'world' : l.id)} title={`${l.name} — only on this device`}>
                 <i style={{ background: l.color }} />{l.name}
               </button>
             ))}
             {laneTags.length > 0 && laneFocus && laneFocus !== 'world' && <button className="lane-chip" onClick={() => setLaneFocus('world')}>↩ World</button>}
+            {FIELDS.map((f) => <span key={f}><i style={{ background: FIELD_COLOR[f] }} />{f}</span>)}
+            <span><i className="span-swatch" />uncertain date</span>
+            <span><i className="span-swatch disputed" />disputed date</span>
             {importedCount > 0 && (
               <label className="toggle">
                 <input type="checkbox" checked={showImported} onChange={(e) => setShowImported(e.target.checked)} />
