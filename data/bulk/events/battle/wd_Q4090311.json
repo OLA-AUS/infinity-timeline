@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4090311",
+  "title": "Battle of Miechów",
+  "summary": "1863 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1863.128767,
+    "latest": 1863.131507,
+    "best": 1863.130137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4090311"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4090311",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Miech%C3%B3w",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q473670",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4090311"
+      ]
+    }
+  ]
+}

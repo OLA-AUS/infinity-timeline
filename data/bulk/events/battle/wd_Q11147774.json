@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q11147774",
+  "title": "Mostar Operation",
+  "summary": "1945 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1945.09863,
+    "latest": 1945.10137,
+    "best": 1945.1,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q11147774"
+    ]
+  },
+  "end": {
+    "earliest": 1945.123288,
+    "latest": 1945.126027,
+    "best": 1945.124658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q11147774"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q11147774",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mostar_operation",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q626006",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q11147774"
+      ]
+    }
+  ]
+}

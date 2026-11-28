@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q371967",
+  "title": "Operation Moses",
+  "summary": "military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 1984.887978,
+    "latest": 1984.89071,
+    "best": 1984.889344,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q371967"
+    ]
+  },
+  "end": {
+    "earliest": 1985.010959,
+    "latest": 1985.013699,
+    "best": 1985.012329,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q371967"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q371967",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Moses",
+    "sitelinks": 27,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1351498",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q1351498"
+      ]
+    },
+    {
+      "to": "wd_Q2449944",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q371967"
+      ]
+    }
+  ]
+}

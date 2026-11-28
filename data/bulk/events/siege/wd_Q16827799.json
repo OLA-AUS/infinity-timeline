@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q16827799",
+  "title": "Siege of Constantinople",
+  "summary": "1411 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1411.131507,
+    "latest": 1411.134247,
+    "best": 1411.132877,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q16827799"
+    ]
+  },
+  "end": {
+    "earliest": 1411,
+    "latest": 1412,
+    "best": 1411.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q16827799"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q16827799",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(1411)",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q726261",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q16827799"
+      ]
+    }
+  ]
+}

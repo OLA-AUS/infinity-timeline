@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2890338",
+  "title": "Battle of Villalar",
+  "summary": "1521 battle during the Revolt of the Comuneros",
+  "field": "politics",
+  "date": {
+    "earliest": 1521.306849,
+    "latest": 1521.309589,
+    "best": 1521.308219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2890338"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2890338",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Villalar",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151663",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2890338"
+      ]
+    }
+  ]
+}

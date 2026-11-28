@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q689007",
+  "title": "Battle of Villinghausen",
+  "summary": "1761 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1761.534247,
+    "latest": 1761.536986,
+    "best": 1761.535616,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q689007"
+    ]
+  },
+  "end": {
+    "earliest": 1761.536986,
+    "latest": 1761.539726,
+    "best": 1761.538356,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q689007"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q689007",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Villinghausen",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q689007"
+      ]
+    }
+  ]
+}

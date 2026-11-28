@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q170400",
+  "title": "Battle of Kunersdorf",
+  "summary": "1759 battle of the Seven Years' War",
+  "field": "politics",
+  "date": {
+    "earliest": 1759.610959,
+    "latest": 1759.613699,
+    "best": 1759.612329,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q170400"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q170400",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kunersdorf",
+    "sitelinks": 29,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q170400"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2416094",
+  "title": "Battle of Utica",
+  "summary": "Battle of Caesar's Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": -49,
+    "latest": -48,
+    "best": -48.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2416094"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2416094",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Utica_(49_BC)",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1238338",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2416094"
+      ]
+    }
+  ]
+}

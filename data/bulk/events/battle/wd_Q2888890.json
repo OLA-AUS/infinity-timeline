@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2888890",
+  "title": "Battle of Kallo",
+  "summary": "battle at the fort at Kallo, a village close to Antwerp",
+  "field": "politics",
+  "date": {
+    "earliest": 1638.465753,
+    "latest": 1638.468493,
+    "best": 1638.467123,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2888890"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2888890",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kallo",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q164432",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2888890"
+      ]
+    }
+  ]
+}

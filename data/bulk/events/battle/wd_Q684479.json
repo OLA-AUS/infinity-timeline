@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q684479",
+  "title": "Battle of Wörth",
+  "summary": "1870 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1870.594521,
+    "latest": 1870.59726,
+    "best": 1870.59589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q684479"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q684479",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_W%C3%B6rth",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q46083",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q684479"
+      ]
+    }
+  ]
+}

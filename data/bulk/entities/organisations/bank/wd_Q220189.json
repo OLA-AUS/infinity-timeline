@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q220189",
+  "name": "HypoVereinsbank",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1998,
+    "latest": 2023.956164,
+    "best": 2009.954795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q220189"
+    ]
+  },
+  "description": "German bank of the UniCredit group",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q220189",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/HypoVereinsbank",
+    "sitelinks": 17,
+    "conflictingValues": [
+      "+1998-00-0",
+      "+2009-12-1",
+      "+2023-12-1"
+    ],
+    "manualEdits": false
+  }
+}

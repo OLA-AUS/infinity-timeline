@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2237785",
+  "title": "Battle of Vescera",
+  "summary": "682 battle between Byzantium and Umayyad Caliphate",
+  "field": "politics",
+  "date": {
+    "earliest": 682,
+    "latest": 683,
+    "best": 682.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2237785"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2237785",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Vescera",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q925960",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2237785"
+      ]
+    }
+  ]
+}

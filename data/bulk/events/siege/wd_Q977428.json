@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q977428",
+  "title": "Siege of Fort Pitt",
+  "summary": "1763 siege that was part of Pontiac's War",
+  "field": "politics",
+  "date": {
+    "earliest": 1763.471233,
+    "latest": 1763.473973,
+    "best": 1763.472603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q977428"
+    ]
+  },
+  "end": {
+    "earliest": 1763.605479,
+    "latest": 1763.608219,
+    "best": 1763.606849,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q977428"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q977428",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Fort_Pitt",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q179077",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q977428"
+      ]
+    }
+  ]
+}

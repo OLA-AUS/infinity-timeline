@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q690361",
+  "title": "Long War",
+  "summary": "border conflict between the Habsburg Monarchy and the Ottoman Empire over Balkan territories",
+  "field": "politics",
+  "date": {
+    "earliest": 1593.572603,
+    "latest": 1593.575342,
+    "best": 1593.573973,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q690361"
+    ]
+  },
+  "end": {
+    "earliest": 1606.860274,
+    "latest": 1606.863014,
+    "best": 1606.861644,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q690361"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q690361",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Long_Turkish_War",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q695212",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q690361"
+      ]
+    }
+  ]
+}

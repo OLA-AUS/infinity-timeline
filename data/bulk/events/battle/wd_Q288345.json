@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q288345",
+  "title": "Battle of Lincoln",
+  "summary": "battle of Lincoln, England in 1141",
+  "field": "politics",
+  "date": {
+    "earliest": 1141.087671,
+    "latest": 1141.090411,
+    "best": 1141.089041,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q288345"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q288345",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Lincoln_(1141)",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q743768",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q288345"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1260080",
+  "title": "drone strikes in Pakistan",
+  "summary": "United States drone strikes in Pakistan between 2004 and 2018",
+  "field": "politics",
+  "date": {
+    "earliest": 2018.063014,
+    "latest": 2018.065753,
+    "best": 2018.064384,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1260080"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1260080",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/American_drone_strikes_in_Pakistan",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q185729",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1260080"
+      ]
+    }
+  ]
+}

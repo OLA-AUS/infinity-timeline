@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q215502",
+  "name": "Henry Morgan",
+  "kind": "person",
+  "field": "politics",
+  "founded": {
+    "earliest": 1631.063014,
+    "latest": 1636,
+    "best": 1631.064384,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q215502"
+    ]
+  },
+  "ended": {
+    "earliest": 1688.647541,
+    "latest": 1688.650273,
+    "best": 1688.648907,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q215502"
+    ]
+  },
+  "description": "Welsh pirate (1635-1688)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q215502",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Henry_Morgan",
+    "sitelinks": 57,
+    "conflictingValues": [
+      "+1631-01-2",
+      "+1635-00-0"
+    ],
+    "manualEdits": false
+  }
+}

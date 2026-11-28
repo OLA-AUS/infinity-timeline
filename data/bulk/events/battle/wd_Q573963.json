@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q573963",
+  "title": "Battle of Kloster Kampen",
+  "summary": "1760 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1760.786885,
+    "latest": 1760.789617,
+    "best": 1760.788251,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q573963"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q573963",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kloster_Kampen",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q573963"
+      ]
+    }
+  ]
+}

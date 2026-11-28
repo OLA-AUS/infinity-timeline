@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q6286",
+  "title": "First Punic War",
+  "summary": "First War between Rome and Carthage",
+  "field": "politics",
+  "date": {
+    "earliest": -264,
+    "latest": -263,
+    "best": -263.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q6286"
+    ]
+  },
+  "end": {
+    "earliest": -241,
+    "latest": -240,
+    "best": -240.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q6286"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q6286",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/First_Punic_War",
+    "sitelinks": 64,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6271",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q6271"
+      ]
+    }
+  ]
+}

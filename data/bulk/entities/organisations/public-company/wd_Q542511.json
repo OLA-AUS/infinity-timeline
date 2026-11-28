@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q542511",
+  "name": "Hoechst",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1863.00274,
+    "latest": 1863.005479,
+    "best": 1863.00411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q542511"
+    ]
+  },
+  "ended": {
+    "earliest": 1999,
+    "latest": 2000,
+    "best": 1999.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q542511"
+    ]
+  },
+  "description": "German company",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q542511",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hoechst_AG",
+    "sitelinks": 28,
+    "manualEdits": false
+  }
+}

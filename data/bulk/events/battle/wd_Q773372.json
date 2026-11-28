@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q773372",
+  "title": "Second Battle of Fredericksburg",
+  "summary": "1863 battle of the American Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": 1863.334247,
+    "latest": 1863.336986,
+    "best": 1863.335616,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q773372"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q773372",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Second_Battle_of_Fredericksburg",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q773372"
+      ]
+    }
+  ]
+}

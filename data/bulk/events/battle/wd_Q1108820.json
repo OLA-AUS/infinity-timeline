@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1108820",
+  "title": "Battle of Cholet",
+  "summary": "1793 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1793.791781,
+    "latest": 1793.794521,
+    "best": 1793.793151,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1108820"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1108820",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Second_Battle_of_Cholet",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8628",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1108820"
+      ]
+    }
+  ]
+}

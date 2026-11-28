@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2659382",
+  "title": "Battle of Cartagena",
+  "summary": "1643 naval battle off Cartagena, Spain",
+  "field": "politics",
+  "date": {
+    "earliest": 1643.671233,
+    "latest": 1643.673973,
+    "best": 1643.672603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2659382"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2659382",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Cartagena_(1643)",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q617333",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2659382"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q510943",
+  "title": "Battle of Preston",
+  "summary": "1648 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1648.625683,
+    "latest": 1648.628415,
+    "best": 1648.627049,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q510943"
+    ]
+  },
+  "end": {
+    "earliest": 1648.631148,
+    "latest": 1648.63388,
+    "best": 1648.632514,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q510943"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q510943",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Preston_(1648)",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3025332",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q510943"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q577353",
+  "title": "Siege of Namur",
+  "summary": "siege in 1695",
+  "field": "politics",
+  "date": {
+    "earliest": 1695.49863,
+    "latest": 1695.50137,
+    "best": 1695.5,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q577353"
+    ]
+  },
+  "end": {
+    "earliest": 1695.676712,
+    "latest": 1695.679452,
+    "best": 1695.678082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q577353"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q577353",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Namur_(1695)",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q152218",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q577353"
+      ]
+    }
+  ]
+}

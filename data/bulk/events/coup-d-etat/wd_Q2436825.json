@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2436825",
+  "title": "Spanish coup of July 1936",
+  "summary": "military coup against the Second Spanish Republic",
+  "field": "politics",
+  "date": {
+    "earliest": 1936.540984,
+    "latest": 1936.543716,
+    "best": 1936.54235,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2436825"
+    ]
+  },
+  "end": {
+    "earliest": 1936.54918,
+    "latest": 1936.551913,
+    "best": 1936.550546,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2436825"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2436825",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Spanish_coup_of_July_1936",
+    "sitelinks": 21,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q10859",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q2436825"
+      ]
+    },
+    {
+      "to": "wd_Q10859",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q10859"
+      ]
+    },
+    {
+      "to": "wd_Q10859",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2436825"
+      ]
+    }
+  ]
+}

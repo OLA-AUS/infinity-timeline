@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q21685887",
+  "title": "Battle of Ramadi",
+  "summary": "2016 battle between Iraq and ISIL",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.106557,
+    "latest": 2016.10929,
+    "best": 2016.107923,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q21685887"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q21685887",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ramadi_(2015%E2%80%932016)",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q17984356",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q21685887"
+      ]
+    }
+  ]
+}

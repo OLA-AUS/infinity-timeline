@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q151290",
+  "title": "Battle of Moscow",
+  "summary": "1941 World War II campaign in Russia",
+  "field": "politics",
+  "date": {
+    "earliest": 1941.745205,
+    "latest": 1941.747945,
+    "best": 1941.746575,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q151290"
+    ]
+  },
+  "end": {
+    "earliest": 1942.29863,
+    "latest": 1942.30137,
+    "best": 1942.3,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q151290"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q151290",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Moscow",
+    "sitelinks": 65,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q189266",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q151290"
+      ]
+    }
+  ]
+}

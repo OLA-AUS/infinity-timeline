@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2889345",
+  "title": "Battle of Mir",
+  "summary": "1812 battle during the French invasion of Russia",
+  "field": "politics",
+  "date": {
+    "earliest": 1812.519126,
+    "latest": 1812.521858,
+    "best": 1812.520492,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2889345"
+    ]
+  },
+  "end": {
+    "earliest": 1812.521858,
+    "latest": 1812.52459,
+    "best": 1812.523224,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2889345"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2889345",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Mir_(1812)",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q179250",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2889345"
+      ]
+    }
+  ]
+}

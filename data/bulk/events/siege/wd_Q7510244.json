@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q7510244",
+  "title": "Siege of Mitsuji",
+  "summary": "1576 attack on the fortress in Osaka, Japan",
+  "field": "politics",
+  "date": {
+    "earliest": 1576.330601,
+    "latest": 1576.415301,
+    "best": 1576.372951,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7510244"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q7510244",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Mitsuji",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q859815",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q7510244"
+      ]
+    }
+  ]
+}

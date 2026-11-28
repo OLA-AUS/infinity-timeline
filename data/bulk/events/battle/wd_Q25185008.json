@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q25185008",
+  "title": "Battle of Arnhem",
+  "summary": "1813 battle during the War of the Sixth Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1813,
+    "latest": 1814,
+    "best": 1813.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q25185008"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q25185008",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Arnhem_(1813)",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138107",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q25185008"
+      ]
+    }
+  ]
+}

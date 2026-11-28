@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q186107",
+  "title": "Battle of Stockach",
+  "summary": "1799 battle during the War of the Second Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1799.227397,
+    "latest": 1799.230137,
+    "best": 1799.228767,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q186107"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q186107",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Stockach_(1799)",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q26749",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q186107"
+      ]
+    },
+    {
+      "to": "wd_Q840006",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q186107"
+      ]
+    }
+  ]
+}

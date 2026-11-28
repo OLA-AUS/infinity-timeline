@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q25544",
+  "title": "Battle of the Dardanelles",
+  "summary": "1807 battle of Russo-Turkish War",
+  "field": "politics",
+  "date": {
+    "earliest": 1807,
+    "latest": 1808,
+    "best": 1807.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q25544"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q25544",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Dardanelles_(1807)",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q209312",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q25544"
+      ]
+    }
+  ]
+}

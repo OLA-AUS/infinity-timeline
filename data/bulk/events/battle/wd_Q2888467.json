@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2888467",
+  "title": "Battle of Dubienka",
+  "summary": "1792 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1792.543716,
+    "latest": 1792.546448,
+    "best": 1792.545082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2888467"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2888467",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Dubienka",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1352215",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2888467"
+      ]
+    }
+  ]
+}

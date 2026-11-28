@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q83309",
+  "name": "Johann Strauss II",
+  "kind": "person",
+  "field": "culture",
+  "founded": {
+    "earliest": 1825.786301,
+    "latest": 1825.816438,
+    "best": 1825.787671,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q83309"
+    ]
+  },
+  "ended": {
+    "earliest": 1899.419178,
+    "latest": 1899.421918,
+    "best": 1899.420548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q83309"
+    ]
+  },
+  "description": "Austrian composer (1825-1899)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q83309",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Johann_Strauss_II",
+    "sitelinks": 90,
+    "conflictingValues": [
+      "+1825-10-1",
+      "+1825-10-2"
+    ],
+    "manualEdits": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2140288",
+  "title": "Battle of Williamsburg",
+  "summary": "1862 battle of the American Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": 1862.339726,
+    "latest": 1862.342466,
+    "best": 1862.341096,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2140288"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2140288",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Williamsburg",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2140288"
+      ]
+    }
+  ]
+}

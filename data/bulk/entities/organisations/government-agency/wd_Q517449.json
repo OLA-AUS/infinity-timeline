@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q517449",
+  "name": "Chamber of Deputies",
+  "kind": "government",
+  "field": "politics",
+  "founded": {
+    "earliest": 1841,
+    "latest": 1849,
+    "best": 1841.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q517449"
+    ]
+  },
+  "description": "parliament of the Grand Duchy of Luxembourg",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q517449",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Luxembourg)",
+    "sitelinks": 30,
+    "conflictingValues": [
+      "+1841-00-0",
+      "+1848-00-0"
+    ],
+    "manualEdits": false
+  }
+}

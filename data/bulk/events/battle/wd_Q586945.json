@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q586945",
+  "title": "Battle of Wyse Fork",
+  "summary": "1865 battle of the American Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": 1865.178082,
+    "latest": 1865.180822,
+    "best": 1865.179452,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q586945"
+    ]
+  },
+  "end": {
+    "earliest": 1865.186301,
+    "latest": 1865.189041,
+    "best": 1865.187671,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q586945"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q586945",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Wyse_Fork",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q586945"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1575254",
+  "title": "Battle of Roche-au-Moine",
+  "summary": "1214 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1214.49863,
+    "latest": 1214.50137,
+    "best": 1214.5,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1575254"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1575254",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_La_Roche-aux-Moines",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q19870743",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1575254"
+      ]
+    }
+  ]
+}

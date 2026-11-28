@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q907323",
+  "title": "Bremen-Verden Campaign",
+  "summary": "1675 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1675.70411,
+    "latest": 1675.706849,
+    "best": 1675.705479,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q907323"
+    ]
+  },
+  "end": {
+    "earliest": 1676.614754,
+    "latest": 1676.617486,
+    "best": 1676.61612,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q907323"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q907323",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bremen-Verden_campaign",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q166001",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q907323"
+      ]
+    }
+  ]
+}

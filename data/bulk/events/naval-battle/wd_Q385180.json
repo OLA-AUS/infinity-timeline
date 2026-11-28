@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q385180",
+  "title": "Battle of the Yalu River",
+  "summary": "battle in 1894",
+  "field": "politics",
+  "date": {
+    "earliest": 1894.709589,
+    "latest": 1894.712329,
+    "best": 1894.710959,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q385180"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q385180",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Yalu_River_(1894)",
+    "sitelinks": 22,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q178687",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q385180"
+      ]
+    }
+  ]
+}

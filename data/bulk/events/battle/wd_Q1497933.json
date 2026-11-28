@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1497933",
+  "title": "Battle of Haelen",
+  "summary": "1914 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1914.610959,
+    "latest": 1914.613699,
+    "best": 1914.612329,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1497933"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1497933",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Halen",
+    "sitelinks": 19,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q687572",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1497933"
+      ]
+    }
+  ]
+}

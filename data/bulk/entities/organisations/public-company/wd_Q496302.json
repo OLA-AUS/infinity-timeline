@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q496302",
+  "name": "Deere & Company",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1837,
+    "latest": 1869,
+    "best": 1837.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q496302"
+    ]
+  },
+  "description": "American agricultural and industrial auto manufacturing corporation",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q496302",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/John_Deere",
+    "sitelinks": 46,
+    "conflictingValues": [
+      "+1837-00-0",
+      "+1868-00-0"
+    ],
+    "manualEdits": false
+  }
+}

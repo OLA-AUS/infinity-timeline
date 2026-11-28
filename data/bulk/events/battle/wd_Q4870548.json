@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4870548",
+  "title": "Battle of Brentford",
+  "summary": "battle of 1642",
+  "field": "politics",
+  "date": {
+    "earliest": 1642.863014,
+    "latest": 1642.865753,
+    "best": 1642.864384,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4870548"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4870548",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Brentford_(1642)",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3142505",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4870548"
+      ]
+    }
+  ]
+}

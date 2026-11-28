@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q693265",
+  "title": "Battle of Assietta",
+  "summary": "1747 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1747.545205,
+    "latest": 1747.547945,
+    "best": 1747.546575,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q693265"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q693265",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Assietta",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q32929",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q693265"
+      ]
+    }
+  ]
+}

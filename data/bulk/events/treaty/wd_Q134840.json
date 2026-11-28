@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q134840",
+  "title": "Treaty of Verdun",
+  "summary": "843 treaty dividing the Frankish Empire between the grandsons of Charlemagne",
+  "field": "politics",
+  "date": {
+    "earliest": 843.580822,
+    "latest": 843.665753,
+    "best": 843.623288,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q134840"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q134840",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Treaty_of_Verdun",
+    "sitelinks": 70,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q835646",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q134840"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q52418",
+  "title": "Attack on Pearl Harbor",
+  "summary": "1941 Japanese surprise attack on the U.S",
+  "field": "politics",
+  "date": {
+    "earliest": 1941.931507,
+    "latest": 1941.934247,
+    "best": 1941.932877,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q52418"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q52418",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor",
+    "sitelinks": 89,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q184425",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q52418"
+      ]
+    },
+    {
+      "to": "wd_Q524272",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q52418"
+      ]
+    }
+  ]
+}

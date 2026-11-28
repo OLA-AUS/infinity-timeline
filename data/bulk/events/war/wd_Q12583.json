@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q12583",
+  "title": "Spanish–American War",
+  "summary": "1898 conflict between Spain and the United States",
+  "field": "politics",
+  "date": {
+    "earliest": 1898.312329,
+    "latest": 1898.315068,
+    "best": 1898.313699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q12583"
+    ]
+  },
+  "end": {
+    "earliest": 1898.608219,
+    "latest": 1898.610959,
+    "best": 1898.609589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q12583"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q12583",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Spanish%E2%80%93American_War",
+    "sitelinks": 89,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q847137",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q12583"
+      ]
+    }
+  ]
+}

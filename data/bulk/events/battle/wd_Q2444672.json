@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2444672",
+  "title": "Battle of Lutterberg",
+  "summary": "battle 1762",
+  "field": "politics",
+  "date": {
+    "earliest": 1762.556164,
+    "latest": 1762.558904,
+    "best": 1762.557534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2444672"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2444672",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Lutterberg_(1762)",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2444672"
+      ]
+    }
+  ]
+}

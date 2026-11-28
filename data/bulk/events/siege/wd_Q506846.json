@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q506846",
+  "title": "Siege of Neuss",
+  "summary": "1474 conflict",
+  "field": "politics",
+  "date": {
+    "earliest": 1474.572603,
+    "latest": 1474.575342,
+    "best": 1474.573973,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q506846"
+    ]
+  },
+  "end": {
+    "earliest": 1475.484932,
+    "latest": 1475.487671,
+    "best": 1475.486301,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q506846"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q506846",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Neuss",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q315342",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q506846"
+      ]
+    }
+  ]
+}

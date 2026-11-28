@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q330",
+  "title": "Battle of Marignano",
+  "summary": "1515 battle between Switzerland and France",
+  "field": "politics",
+  "date": {
+    "earliest": 1515.69863,
+    "latest": 1515.70137,
+    "best": 1515.7,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q330"
+    ]
+  },
+  "end": {
+    "earliest": 1515.70137,
+    "latest": 1515.70411,
+    "best": 1515.70274,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q330"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q330",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Marignano",
+    "sitelinks": 37,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q636365",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q330"
+      ]
+    }
+  ]
+}

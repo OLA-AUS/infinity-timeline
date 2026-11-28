@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q689374",
+  "title": "Battle of Trautenau",
+  "summary": "1866 battle of the Austro-Prussian War",
+  "field": "politics",
+  "date": {
+    "earliest": 1866.484932,
+    "latest": 1866.487671,
+    "best": 1866.486301,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q689374"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q689374",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Trautenau",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q153650",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q689374"
+      ]
+    }
+  ]
+}

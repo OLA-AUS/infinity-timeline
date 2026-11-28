@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2236860",
+  "title": "Battle of Batih",
+  "summary": "1652 battle during the Khmelnytsky Uprising",
+  "field": "politics",
+  "date": {
+    "earliest": 1652.415301,
+    "latest": 1652.418033,
+    "best": 1652.416667,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2236860"
+    ]
+  },
+  "end": {
+    "earliest": 1652.418033,
+    "latest": 1652.420765,
+    "best": 1652.419399,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2236860"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2236860",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Batih",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q641479",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2236860"
+      ]
+    }
+  ]
+}

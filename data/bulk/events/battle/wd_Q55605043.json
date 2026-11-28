@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q55605043",
+  "title": "Battle of Thermae",
+  "summary": "engagement during the First Punic War that took place in 259 BCE",
+  "field": "politics",
+  "date": {
+    "earliest": -259,
+    "latest": -258,
+    "best": -258.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q55605043"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q55605043",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Thermae",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6286",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q55605043"
+      ]
+    }
+  ]
+}

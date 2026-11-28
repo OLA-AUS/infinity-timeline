@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q286420",
+  "title": "Battle of Fundina",
+  "summary": "1876 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1876.584699,
+    "latest": 1876.587432,
+    "best": 1876.586066,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q286420"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q286420",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Fundina",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q4513932",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q286420"
+      ]
+    }
+  ]
+}

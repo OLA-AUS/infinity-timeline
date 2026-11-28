@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q101305942",
+  "title": "Battle of Shusha",
+  "summary": "battle in the 2020 Nagorno-Karabakh war",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.833333,
+    "latest": 2020.915301,
+    "best": 2020.874317,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q101305942"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q101305942",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Shusha_(2020)",
+    "sitelinks": 24,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q101429497",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q101305942"
+      ]
+    },
+    {
+      "to": "wd_Q99659280",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q101305942"
+      ]
+    }
+  ]
+}

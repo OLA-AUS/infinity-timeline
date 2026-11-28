@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2602904",
+  "title": "Battle of Cocherel",
+  "summary": "1364 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1364.371585,
+    "latest": 1364.374317,
+    "best": 1364.372951,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2602904"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2602904",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Cocherel",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12551",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2602904"
+      ]
+    }
+  ]
+}

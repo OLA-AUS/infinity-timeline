@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q282262",
+  "title": "Battle of Cromdale",
+  "summary": "1690 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1690.326027,
+    "latest": 1690.328767,
+    "best": 1690.327397,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q282262"
+    ]
+  },
+  "end": {
+    "earliest": 1690.328767,
+    "latest": 1690.331507,
+    "best": 1690.330137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q282262"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q282262",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Cromdale",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q7470324",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q282262"
+      ]
+    }
+  ]
+}

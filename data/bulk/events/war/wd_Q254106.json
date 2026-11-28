@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q254106",
+  "title": "Crimean War",
+  "summary": "military conflict fought between October 1853 – March 1856",
+  "field": "politics",
+  "date": {
+    "earliest": 1853.747945,
+    "latest": 1853.832877,
+    "best": 1853.790411,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q254106"
+    ]
+  },
+  "end": {
+    "earliest": 1856.084699,
+    "latest": 1856.163934,
+    "best": 1856.124317,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q254106"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q254106",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Crimean_War",
+    "sitelinks": 100,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q319260",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q254106"
+      ]
+    }
+  ]
+}

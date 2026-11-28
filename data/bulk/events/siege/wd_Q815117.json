@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q815117",
+  "title": "Siege of Athens",
+  "summary": "siege in Athens 87/86 BCE",
+  "field": "politics",
+  "date": {
+    "earliest": -86.334247,
+    "latest": -86.252055,
+    "best": -86.293151,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q815117"
+    ]
+  },
+  "end": {
+    "earliest": -85.838356,
+    "latest": -85.835616,
+    "best": -85.836986,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q815117"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q815117",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Athens_and_Piraeus_(87%E2%80%9386_BC)",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1647768",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q815117"
+      ]
+    }
+  ]
+}

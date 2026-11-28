@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q8763",
+  "name": "Fibonacci",
+  "kind": "person",
+  "field": "science",
+  "founded": {
+    "earliest": 1170,
+    "latest": 1171,
+    "best": 1170.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q8763"
+    ]
+  },
+  "ended": {
+    "earliest": 1200,
+    "latest": 1300,
+    "best": 1250,
+    "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q8763"
+    ]
+  },
+  "description": "Italian mathematician (c. 1170–c. 1240/50)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q8763",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Fibonacci",
+    "sitelinks": 126,
+    "manualEdits": false
+  }
+}

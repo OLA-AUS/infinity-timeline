@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q6891",
+  "title": "Battle of Bagradas",
+  "summary": "battle of the First Punic War with a Carthaginian victory",
+  "field": "politics",
+  "date": {
+    "earliest": -255,
+    "latest": -254,
+    "best": -254.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q6891"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q6891",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Bagradas_River_(255_BC)",
+    "sitelinks": 24,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6286",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q6891"
+      ]
+    }
+  ]
+}

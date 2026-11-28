@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q714641",
+  "name": "Australia and New Zealand Banking Group",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1835,
+    "latest": 1971,
+    "best": 1835.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q714641"
+    ]
+  },
+  "description": "Australian banking group",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q714641",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/ANZ_(bank)",
+    "sitelinks": 26,
+    "conflictingValues": [
+      "+1835-00-0",
+      "+1970-01-0"
+    ],
+    "manualEdits": false
+  }
+}

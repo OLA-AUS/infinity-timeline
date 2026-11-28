@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q608163",
+  "title": "Siege of Kraków",
+  "summary": "1655 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1655.731507,
+    "latest": 1655.734247,
+    "best": 1655.732877,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q608163"
+    ]
+  },
+  "end": {
+    "earliest": 1655.780822,
+    "latest": 1655.783562,
+    "best": 1655.782192,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q608163"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q608163",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Krak%C3%B3w",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q654006",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q608163"
+      ]
+    }
+  ]
+}

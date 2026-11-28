@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2889033",
+  "title": "Battle of La Favorite",
+  "summary": "1797 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1797.041096,
+    "latest": 1797.043836,
+    "best": 1797.042466,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2889033"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2889033",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_La_Favorita",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q18817",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2889033"
+      ]
+    },
+    {
+      "to": "wd_Q699511",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2889033"
+      ]
+    }
+  ]
+}

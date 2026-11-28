@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2744068",
+  "title": "Battle of Muros Bay",
+  "summary": "1543 naval battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1543.561644,
+    "latest": 1543.564384,
+    "best": 1543.563014,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2744068"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2744068",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Muros_Bay",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q15542964",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2744068"
+      ]
+    }
+  ]
+}

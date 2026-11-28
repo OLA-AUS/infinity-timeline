@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q913",
+  "name": "Socrates",
+  "kind": "person",
+  "field": "culture",
+  "founded": {
+    "earliest": -470,
+    "latest": -469,
+    "best": -469.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q913"
+    ]
+  },
+  "ended": {
+    "earliest": -398.876712,
+    "latest": -398.586301,
+    "best": -398.875342,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q913"
+    ]
+  },
+  "description": "5th-century BCE Greek philosopher",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q913",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Socrates",
+    "sitelinks": 278,
+    "manualEdits": false
+  }
+}

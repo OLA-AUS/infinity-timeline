@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q663450",
+  "title": "Battle of Krefeld",
+  "summary": "1758 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1758.473973,
+    "latest": 1758.476712,
+    "best": 1758.475342,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q663450"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q663450",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Krefeld",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q663450"
+      ]
+    }
+  ]
+}

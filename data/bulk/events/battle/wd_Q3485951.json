@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3485951",
+  "title": "Siege of Marseille",
+  "summary": "military battle in 1524 during the sixth war of Italy",
+  "field": "politics",
+  "date": {
+    "earliest": 1524.581967,
+    "latest": 1524.584699,
+    "best": 1524.583333,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3485951"
+    ]
+  },
+  "end": {
+    "earliest": 1524.666667,
+    "latest": 1524.748634,
+    "best": 1524.70765,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3485951"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3485951",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Marseille_(1524)",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q698281",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3485951"
+      ]
+    }
+  ]
+}

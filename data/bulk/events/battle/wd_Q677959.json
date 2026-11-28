@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q677959",
+  "title": "Battle of Hastenbeck",
+  "summary": "1757 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1757.564384,
+    "latest": 1757.567123,
+    "best": 1757.565753,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q677959"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q677959",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Hastenbeck",
+    "sitelinks": 20,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q677959"
+      ]
+    }
+  ]
+}

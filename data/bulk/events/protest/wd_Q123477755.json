@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q123477755",
+  "title": "Gaza war protests in the United States",
+  "summary": "protests following the 2023 Hamas-Israel war",
+  "field": "politics",
+  "date": {
+    "earliest": 2023,
+    "latest": 2024,
+    "best": 2023.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q123477755"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q123477755",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gaza_war_protests_in_the_United_States",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q123034716",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q123477755"
+      ]
+    }
+  ]
+}

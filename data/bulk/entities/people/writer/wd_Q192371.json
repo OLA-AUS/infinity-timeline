@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q192371",
+  "name": "Polycarp",
+  "kind": "person",
+  "field": "culture",
+  "founded": {
+    "earliest": 69,
+    "latest": 71,
+    "best": 69.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q192371"
+    ]
+  },
+  "ended": {
+    "earliest": 155.145205,
+    "latest": 155.147945,
+    "best": 155.146575,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q192371"
+    ]
+  },
+  "description": "bishop of Smyrna and martyr (69–155)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q192371",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Polycarp",
+    "sitelinks": 64,
+    "conflictingValues": [
+      "+0069-00-0",
+      "+0070-00-0"
+    ],
+    "manualEdits": false
+  }
+}

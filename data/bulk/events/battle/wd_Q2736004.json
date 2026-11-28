@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2736004",
+  "title": "Battle of Palo Alto",
+  "summary": "1846 battle of the Mexican-American War",
+  "field": "politics",
+  "date": {
+    "earliest": 1846.347945,
+    "latest": 1846.350685,
+    "best": 1846.349315,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2736004"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2736004",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Palo_Alto",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6683",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2736004"
+      ]
+    }
+  ]
+}

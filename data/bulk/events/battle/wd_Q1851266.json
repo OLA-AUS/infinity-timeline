@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1851266",
+  "title": "Battle of Cepeda",
+  "summary": "1820 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1820.084699,
+    "latest": 1820.087432,
+    "best": 1820.086066,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1851266"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1851266",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Cepeda_(1820)",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2697981",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1851266"
+      ]
+    }
+  ]
+}

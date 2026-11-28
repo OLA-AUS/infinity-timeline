@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q464517",
+  "title": "Siege of Tönning",
+  "summary": "1700 military action",
+  "field": "politics",
+  "date": {
+    "earliest": 1700.161644,
+    "latest": 1700.164384,
+    "best": 1700.163014,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q464517"
+    ]
+  },
+  "end": {
+    "earliest": 1700.580822,
+    "latest": 1700.665753,
+    "best": 1700.623288,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q464517"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q464517",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_T%C3%B6nning",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151616",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q464517"
+      ]
+    }
+  ]
+}

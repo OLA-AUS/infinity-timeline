@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1143181",
+  "title": "Battle of Entzheim",
+  "summary": "battle on 4 October 1674 near Entzheim during the Franco-Dutch War",
+  "field": "politics",
+  "date": {
+    "earliest": 1674.756164,
+    "latest": 1674.758904,
+    "best": 1674.757534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1143181"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1143181",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Entzheim",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q646322",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1143181"
+      ]
+    }
+  ]
+}

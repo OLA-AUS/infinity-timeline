@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q323365",
+  "title": "Battle of Kissingen",
+  "summary": "1866 battle between Bavarian and Prussian troops in the Austrian-Prussian War",
+  "field": "politics",
+  "date": {
+    "earliest": 1866.520548,
+    "latest": 1866.523288,
+    "best": 1866.521918,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q323365"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q323365",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kissingen",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q153650",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q323365"
+      ]
+    }
+  ]
+}

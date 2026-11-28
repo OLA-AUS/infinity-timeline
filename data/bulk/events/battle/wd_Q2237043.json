@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2237043",
+  "title": "Battle of New Market",
+  "summary": "1864 battle of the American Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": 1864.368852,
+    "latest": 1864.371585,
+    "best": 1864.370219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2237043"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2237043",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_New_Market",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2237043"
+      ]
+    }
+  ]
+}

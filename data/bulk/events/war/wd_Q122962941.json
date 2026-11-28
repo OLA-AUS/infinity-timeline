@@ -1,0 +1,49 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q122962941",
+  "title": "Gaza War",
+  "summary": "armed conflict around the Gaza Strip that started on 7 October 2023",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.764384,
+    "latest": 2023.767123,
+    "best": 2023.765753,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q122962941"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q122962941",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gaza_war",
+    "sitelinks": 120,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q122982851",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q122982851"
+      ]
+    },
+    {
+      "to": "wd_Q123034716",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q122962941"
+      ]
+    },
+    {
+      "to": "wd_Q133287207",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q133287207"
+      ]
+    }
+  ]
+}

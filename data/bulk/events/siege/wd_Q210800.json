@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q210800",
+  "title": "Siege of Port Arthur",
+  "summary": "1905 battle of the Russo-Japanese war",
+  "field": "politics",
+  "date": {
+    "earliest": 1904.581967,
+    "latest": 1904.584699,
+    "best": 1904.583333,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q210800"
+    ]
+  },
+  "end": {
+    "earliest": 1905.00274,
+    "latest": 1905.005479,
+    "best": 1905.00411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q210800"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q210800",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Port_Arthur",
+    "sitelinks": 27,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q159950",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q210800"
+      ]
+    }
+  ]
+}

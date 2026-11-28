@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1641241",
+  "title": "Battle of Guadalajara",
+  "summary": "1937 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1937.180822,
+    "latest": 1937.183562,
+    "best": 1937.182192,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1641241"
+    ]
+  },
+  "end": {
+    "earliest": 1937.221918,
+    "latest": 1937.224658,
+    "best": 1937.223288,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1641241"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1641241",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Guadalajara",
+    "sitelinks": 21,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q10859",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1641241"
+      ]
+    }
+  ]
+}

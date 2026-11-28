@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q6271",
+  "title": "Second Punic War",
+  "summary": "second war between the Roman Republic and Carthage, fought between 218 and 201 BCE",
+  "field": "politics",
+  "date": {
+    "earliest": -218,
+    "latest": -217,
+    "best": -217.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q6271"
+    ]
+  },
+  "end": {
+    "earliest": -201,
+    "latest": -200,
+    "best": -200.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q6271"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q6271",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Second_Punic_War",
+    "sitelinks": 76,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6334",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q6271"
+      ]
+    }
+  ]
+}

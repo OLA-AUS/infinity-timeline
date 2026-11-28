@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q13683",
+  "name": "NYSE Euronext Liffe",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 2007.254795,
+    "latest": 2007.257534,
+    "best": 2007.256164,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q13683"
+    ]
+  },
+  "ended": {
+    "earliest": 2013,
+    "latest": 2014,
+    "best": 2013.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q13683"
+    ]
+  },
+  "description": "former securities market",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q13683",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/NYSE_Euronext",
+    "sitelinks": 29,
+    "manualEdits": false
+  }
+}

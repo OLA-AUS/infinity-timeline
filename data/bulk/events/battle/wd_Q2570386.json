@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2570386",
+  "title": "Battle of al-Anbar",
+  "summary": "633 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 633,
+    "latest": 634,
+    "best": 633.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2570386"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2570386",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_al-Anbar",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q887684",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2570386"
+      ]
+    }
+  ]
+}

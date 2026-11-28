@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1573604",
+  "title": "Battle of Eupatoria",
+  "summary": "1855 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1855.128767,
+    "latest": 1855.131507,
+    "best": 1855.130137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1573604"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1573604",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Eupatoria",
+    "sitelinks": 18,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q254106",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1573604"
+      ]
+    }
+  ]
+}

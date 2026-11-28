@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q671340",
+  "title": "Battle of Maclodio",
+  "summary": "1427 middle ages battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1427.775342,
+    "latest": 1427.778082,
+    "best": 1427.776712,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q671340"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q671340",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Maclodio",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2506432",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q671340"
+      ]
+    }
+  ]
+}

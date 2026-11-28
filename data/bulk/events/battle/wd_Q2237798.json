@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2237798",
+  "title": "Battle of Thebes",
+  "summary": "335 BCE battle between Alexander the Great and the Greek city state of Thebes",
+  "field": "politics",
+  "date": {
+    "earliest": -335,
+    "latest": -334,
+    "best": -334.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2237798"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2237798",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Thebes",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q260684",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2237798"
+      ]
+    }
+  ]
+}

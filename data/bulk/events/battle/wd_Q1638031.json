@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1638031",
+  "title": "Battle of Brunkeberg",
+  "summary": "1471 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1471.772603,
+    "latest": 1471.775342,
+    "best": 1471.773973,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1638031"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1638031",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Brunkeberg",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1277593",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1638031"
+      ]
+    }
+  ]
+}

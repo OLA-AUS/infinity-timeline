@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q18718876",
+  "title": "Charlie Hebdo shooting",
+  "summary": "2015 terrorist attack in Paris, France",
+  "field": "politics",
+  "date": {
+    "earliest": 2015.016438,
+    "latest": 2015.019178,
+    "best": 2015.017808,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q18718876"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q18718876",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Charlie_Hebdo_shooting",
+    "sitelinks": 75,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q18748338",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q18718876"
+      ]
+    }
+  ]
+}

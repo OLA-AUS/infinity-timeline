@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2253305",
+  "title": "Battle of Richmond",
+  "summary": "1862 battle of the American Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": 1862.657534,
+    "latest": 1862.660274,
+    "best": 1862.658904,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2253305"
+    ]
+  },
+  "end": {
+    "earliest": 1862.660274,
+    "latest": 1862.663014,
+    "best": 1862.661644,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2253305"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2253305",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Richmond",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2253305"
+      ]
+    }
+  ]
+}

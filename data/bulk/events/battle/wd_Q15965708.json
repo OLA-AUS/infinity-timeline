@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q15965708",
+  "title": "Battle of Rapido River",
+  "summary": "1944 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1944.057377,
+    "latest": 1944.060109,
+    "best": 1944.058743,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q15965708"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q15965708",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Rapido_River",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q335288",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q15965708"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q430726",
+  "title": "Anglo-Spanish War",
+  "summary": "1585–1604 war between the kingdoms of Spain and England",
+  "field": "politics",
+  "date": {
+    "earliest": 1585,
+    "latest": 1586,
+    "best": 1585.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q430726"
+    ]
+  },
+  "end": {
+    "earliest": 1604,
+    "latest": 1605,
+    "best": 1604.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q430726"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q430726",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Anglo-Spanish_War_(1585%E2%80%931604)",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q164432",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q430726"
+      ]
+    },
+    {
+      "to": "wd_Q168442",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q430726"
+      ]
+    }
+  ]
+}

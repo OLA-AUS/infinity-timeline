@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q20870400",
+  "title": "Macau Incident",
+  "summary": "1799 Encounter of the French Revolutionary Wars",
+  "field": "politics",
+  "date": {
+    "earliest": 1799.071233,
+    "latest": 1799.073973,
+    "best": 1799.072603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q20870400"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q20870400",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Macau_Incident_(1799)",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q207318",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q20870400"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q690489",
+  "title": "Siege of Paris",
+  "summary": "1870 siege during the Franco-Prussian War",
+  "field": "politics",
+  "date": {
+    "earliest": 1870.715068,
+    "latest": 1870.717808,
+    "best": 1870.716438,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q690489"
+    ]
+  },
+  "end": {
+    "earliest": 1871.073973,
+    "latest": 1871.076712,
+    "best": 1871.075342,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q690489"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q690489",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Paris_(1870%E2%80%931871)",
+    "sitelinks": 27,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q46083",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q690489"
+      ]
+    }
+  ]
+}

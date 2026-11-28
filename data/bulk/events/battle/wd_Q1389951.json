@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1389951",
+  "title": "Battle of Panium",
+  "summary": "battle between Seleucid and Ptolemaic forces as part of the Fifth Syrian War",
+  "field": "politics",
+  "date": {
+    "earliest": -200,
+    "latest": -199,
+    "best": -199.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1389951"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1389951",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Panium",
+    "sitelinks": 19,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q372330",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1389951"
+      ]
+    }
+  ]
+}

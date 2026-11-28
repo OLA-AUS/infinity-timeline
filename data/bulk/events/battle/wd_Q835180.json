@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q835180",
+  "title": "Battle of Wofla",
+  "summary": "1542 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1542.654795,
+    "latest": 1542.657534,
+    "best": 1542.656164,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q835180"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q835180",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Wofla",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2915203",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q835180"
+      ]
+    },
+    {
+      "to": "wd_Q762191",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q835180"
+      ]
+    }
+  ]
+}

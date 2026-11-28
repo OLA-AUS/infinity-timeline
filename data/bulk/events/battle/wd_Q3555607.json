@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3555607",
+  "title": "Battle of Ecbatana",
+  "summary": "129 BCE battle between Seleucids and Parthians",
+  "field": "politics",
+  "date": {
+    "earliest": -129,
+    "latest": -128,
+    "best": -128.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3555607"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3555607",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Parthian_campaign_of_Antiochus_VII",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q4207759",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3555607"
+      ]
+    }
+  ]
+}

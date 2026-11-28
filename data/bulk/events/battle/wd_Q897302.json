@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q897302",
+  "title": "Battle of Podhajce",
+  "summary": "1667 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1667.761644,
+    "latest": 1667.764384,
+    "best": 1667.763014,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q897302"
+    ]
+  },
+  "end": {
+    "earliest": 1667.789041,
+    "latest": 1667.791781,
+    "best": 1667.790411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q897302"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q897302",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Podhajce_(1667)",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1132940",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q897302"
+      ]
+    },
+    {
+      "to": "wd_Q74623",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q897302"
+      ]
+    }
+  ]
+}

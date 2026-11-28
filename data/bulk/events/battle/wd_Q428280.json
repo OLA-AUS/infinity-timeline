@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q428280",
+  "title": "Battle of Pont-Barré",
+  "summary": "1793 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1793.717808,
+    "latest": 1793.720548,
+    "best": 1793.719178,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q428280"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q428280",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Pont-Barr%C3%A9",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8628",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q428280"
+      ]
+    }
+  ]
+}

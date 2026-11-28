@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q7510345",
+  "title": "Siege of Riga",
+  "summary": "siege during the French invasion of Russia (1812)",
+  "field": "politics",
+  "date": {
+    "earliest": 1812.497268,
+    "latest": 1812.581967,
+    "best": 1812.539617,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7510345"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q7510345",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Riga_(1812)",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q179250",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q7510345"
+      ]
+    }
+  ]
+}

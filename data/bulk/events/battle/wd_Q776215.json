@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q776215",
+  "title": "Battle of Arausio",
+  "summary": "battle between the ancient Roman Republic and several German tribes",
+  "field": "politics",
+  "date": {
+    "earliest": -104.241096,
+    "latest": -104.238356,
+    "best": -104.239726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q776215"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q776215",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Arausio",
+    "sitelinks": 29,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q903199",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q776215"
+      ]
+    }
+  ]
+}

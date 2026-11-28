@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q949495",
+  "title": "Battle of Ohaeawai",
+  "summary": "1845 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1845.49589,
+    "latest": 1845.580822,
+    "best": 1845.538356,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q949495"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q949495",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_%C5%8Chaeawai",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2470023",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q949495"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2334735",
+  "title": "Battle of Philippopolis",
+  "summary": "battle between Roman and Gothic forces (250)",
+  "field": "politics",
+  "date": {
+    "earliest": 250,
+    "latest": 251,
+    "best": 250.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2334735"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2334735",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Philippopolis_(250)",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q11924841",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2334735"
+      ]
+    }
+  ]
+}

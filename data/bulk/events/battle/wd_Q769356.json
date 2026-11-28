@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q769356",
+  "title": "Battle of Kápolna",
+  "summary": "1849 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1849.153425,
+    "latest": 1849.156164,
+    "best": 1849.154795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q769356"
+    ]
+  },
+  "end": {
+    "earliest": 1849.156164,
+    "latest": 1849.158904,
+    "best": 1849.157534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q769356"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q769356",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_K%C3%A1polna",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q473716",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q769356"
+      ]
+    }
+  ]
+}

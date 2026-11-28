@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q705962",
+  "title": "Greater Poland Uprising of 1806",
+  "summary": "1806 rebellion during the War of the Fourth Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1806,
+    "latest": 1807,
+    "best": 1806.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q705962"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q705962",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Greater_Poland_Uprising_(1806)",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q605977",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q705962"
+      ]
+    }
+  ]
+}

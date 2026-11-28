@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1887701",
+  "title": "Battle of Naxos",
+  "summary": "sea battle that took place during the Boeotian War",
+  "field": "politics",
+  "date": {
+    "earliest": -375.333333,
+    "latest": -375.251366,
+    "best": -375.29235,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1887701"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1887701",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Naxos",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q499229",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1887701"
+      ]
+    }
+  ]
+}

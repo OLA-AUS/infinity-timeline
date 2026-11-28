@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q524871",
+  "title": "Battle of Cyzicus",
+  "summary": "naval battle between Athens and Sparta in 410 BC",
+  "field": "politics",
+  "date": {
+    "earliest": -410,
+    "latest": -409,
+    "best": -409.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q524871"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q524871",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Cyzicus",
+    "sitelinks": 18,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33745",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q524871"
+      ]
+    }
+  ]
+}

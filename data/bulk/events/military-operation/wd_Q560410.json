@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q560410",
+  "title": "Operation Trio",
+  "summary": "1942 military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 1942.29863,
+    "latest": 1942.30137,
+    "best": 1942.3,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q560410"
+    ]
+  },
+  "end": {
+    "earliest": 1942.361644,
+    "latest": 1942.364384,
+    "best": 1942.363014,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q560410"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q560410",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Trio",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q626006",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q560410"
+      ]
+    }
+  ]
+}

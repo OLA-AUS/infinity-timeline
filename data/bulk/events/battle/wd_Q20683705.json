@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q20683705",
+  "title": "Battle of Jastków",
+  "summary": "battle in 1915 during the First World War",
+  "field": "politics",
+  "date": {
+    "earliest": 1915.586301,
+    "latest": 1915.589041,
+    "best": 1915.587671,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q20683705"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q20683705",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Jastk%C3%B3w",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q688339",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q20683705"
+      ]
+    }
+  ]
+}

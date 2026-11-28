@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q9173569",
+  "title": "Battle of Stavishche",
+  "summary": "1664 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1664.040984,
+    "latest": 1664.043716,
+    "best": 1664.04235,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q9173569"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q9173569",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Stavyshche",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q631991",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q9173569"
+      ]
+    }
+  ]
+}

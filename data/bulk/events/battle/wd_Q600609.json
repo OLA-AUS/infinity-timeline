@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q600609",
+  "title": "Battle of Durbe",
+  "summary": "battle in Latvia, 1260",
+  "field": "politics",
+  "date": {
+    "earliest": 1260.530055,
+    "latest": 1260.532787,
+    "best": 1260.531421,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q600609"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q600609",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Durbe",
+    "sitelinks": 26,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q16362506",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q600609"
+      ]
+    }
+  ]
+}

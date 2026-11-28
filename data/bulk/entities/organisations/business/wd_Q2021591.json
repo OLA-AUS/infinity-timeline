@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q2021591",
+  "name": "Olympic Airlines",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1957,
+    "latest": 2004,
+    "best": 1957.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2021591"
+    ]
+  },
+  "ended": {
+    "earliest": 2009,
+    "latest": 2010,
+    "best": 2009.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2021591"
+    ]
+  },
+  "description": "defunct national airline of Greece",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2021591",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Olympic_Airlines",
+    "sitelinks": 30,
+    "conflictingValues": [
+      "+1957-00-0",
+      "+2003-00-0"
+    ],
+    "manualEdits": false
+  }
+}

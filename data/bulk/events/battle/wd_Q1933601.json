@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1933601",
+  "title": "Battle of Alkmaar",
+  "summary": "1799 battle of the War of the second coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1799.750685,
+    "latest": 1799.753425,
+    "best": 1799.752055,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1933601"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1933601",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Alkmaar_(1799)",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q26749",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1933601"
+      ]
+    }
+  ]
+}

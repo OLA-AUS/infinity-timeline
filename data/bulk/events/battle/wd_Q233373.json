@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q233373",
+  "title": "Battle of Capua",
+  "summary": "battle of the Second Punic War that took place in 211 BCE when the Romans besieged and captured Capua",
+  "field": "politics",
+  "date": {
+    "earliest": -211,
+    "latest": -210,
+    "best": -210.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q233373"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q233373",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Capua_(211_BC)",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6271",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q233373"
+      ]
+    }
+  ]
+}

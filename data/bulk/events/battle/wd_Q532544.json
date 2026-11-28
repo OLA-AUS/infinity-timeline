@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q532544",
+  "title": "Battle of Svindax",
+  "summary": "1022 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1022,
+    "latest": 1023,
+    "best": 1022.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q532544"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q532544",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Svindax",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q862440",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q532544"
+      ]
+    }
+  ]
+}

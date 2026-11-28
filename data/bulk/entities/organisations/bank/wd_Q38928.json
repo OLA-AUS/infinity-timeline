@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q38928",
+  "name": "PNC Financial Services",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1845,
+    "latest": 1983,
+    "best": 1845.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q38928"
+    ]
+  },
+  "description": "North American bank",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q38928",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/PNC_Financial_Services",
+    "sitelinks": 24,
+    "conflictingValues": [
+      "+1845-00-0",
+      "+1982-00-0"
+    ],
+    "manualEdits": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q489057",
+  "title": "Battle of Carrickfergus",
+  "summary": "1597 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1597.832877,
+    "latest": 1597.915068,
+    "best": 1597.873973,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q489057"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q489057",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Carrickfergus_(1597)",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1361354",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q489057"
+      ]
+    }
+  ]
+}

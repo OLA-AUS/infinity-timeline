@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1788933",
+  "title": "Battle of Dertosa",
+  "summary": "\"battle of the Second Punic War, fought in the spring of 215 BCE on the south bank of the Ebro River across from the town of Dertosa\",battle",
+  "field": "politics",
+  "date": {
+    "earliest": -215,
+    "latest": -214,
+    "best": -214.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1788933"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1788933",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ibera",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6271",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1788933"
+      ]
+    }
+  ]
+}

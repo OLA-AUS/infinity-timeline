@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q820211",
+  "title": "massacre of Verden",
+  "summary": "massacre",
+  "field": "politics",
+  "date": {
+    "earliest": 782.747945,
+    "latest": 782.832877,
+    "best": 782.790411,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q820211"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q820211",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Massacre_of_Verden",
+    "sitelinks": 18,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q499909",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q820211"
+      ]
+    }
+  ]
+}

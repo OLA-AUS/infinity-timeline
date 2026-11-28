@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q140443",
+  "title": "Battle of Zelva",
+  "summary": "1792 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1792.505464,
+    "latest": 1792.508197,
+    "best": 1792.506831,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140443"
+    ]
+  },
+  "end": {
+    "earliest": 1792.508197,
+    "latest": 1792.510929,
+    "best": 1792.509563,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q140443"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q140443",
+    "retrievedAt": "2026-11-28",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1352215",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q140443"
+      ]
+    }
+  ]
+}

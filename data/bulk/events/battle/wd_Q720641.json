@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q720641",
+  "title": "Battle of Trencsén",
+  "summary": "1708 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1708.587432,
+    "latest": 1708.590164,
+    "best": 1708.588798,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q720641"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q720641",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Trencs%C3%A9n",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q595545",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q720641"
+      ]
+    }
+  ]
+}

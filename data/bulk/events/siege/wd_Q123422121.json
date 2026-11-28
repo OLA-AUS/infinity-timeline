@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q123422121",
+  "title": "Al-Shifa Hospital Siege",
+  "summary": "2023 military operation by the Israel Defense Forces in Gaza",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.832877,
+    "latest": 2024.213115,
+    "best": 2024.211749,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q123422121"
+    ]
+  },
+  "end": {
+    "earliest": 2024.248634,
+    "latest": 2024.251366,
+    "best": 2024.25,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q123422121"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q123422121",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Al-Shifa_Hospital_siege",
+    "sitelinks": 10,
+    "conflictingValues": [
+      "+2023-11-0",
+      "+2024-03-1"
+    ],
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q122962941",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q123422121"
+      ]
+    },
+    {
+      "to": "wd_Q123290408",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q123422121"
+      ]
+    },
+    {
+      "to": "wd_Q124086054",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q123422121"
+      ]
+    }
+  ]
+}

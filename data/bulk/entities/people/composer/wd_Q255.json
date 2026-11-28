@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q255",
+  "name": "Ludwig van Beethoven",
+  "kind": "person",
+  "field": "culture",
+  "founded": {
+    "earliest": 1770.956164,
+    "latest": 1770.958904,
+    "best": 1770.957534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q255"
+    ]
+  },
+  "ended": {
+    "earliest": 1827.230137,
+    "latest": 1827.232877,
+    "best": 1827.231507,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q255"
+    ]
+  },
+  "description": "German composer (1770-1827)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q255",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+    "sitelinks": 275,
+    "manualEdits": false
+  }
+}

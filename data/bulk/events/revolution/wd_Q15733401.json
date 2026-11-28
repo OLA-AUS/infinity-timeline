@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q15733401",
+  "title": "Revolution of Dignity",
+  "summary": "2014 revolution in Ukraine",
+  "field": "politics",
+  "date": {
+    "earliest": 2013.832877,
+    "latest": 2013.915068,
+    "best": 2013.873973,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q15733401"
+    ]
+  },
+  "end": {
+    "earliest": 2014.145205,
+    "latest": 2014.147945,
+    "best": 2014.146575,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q15733401"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q15733401",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Revolution_of_Dignity",
+    "sitelinks": 47,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q15224558",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q15733401"
+      ]
+    },
+    {
+      "to": "wd_Q15833607",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q15833607"
+      ]
+    },
+    {
+      "to": "wd_Q15860072",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q15860072"
+      ]
+    },
+    {
+      "to": "wd_Q15920546",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q15920546"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q941093",
+  "title": "Battle of Furnes",
+  "summary": "1297 battle in France",
+  "field": "politics",
+  "date": {
+    "earliest": 1297.632877,
+    "latest": 1297.635616,
+    "best": 1297.634247,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q941093"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q941093",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Furnes",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q195983",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q941093"
+      ]
+    }
+  ]
+}

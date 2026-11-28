@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q755966",
+  "title": "Battle of Nineveh",
+  "summary": "627 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 627.945205,
+    "latest": 627.947945,
+    "best": 627.946575,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q755966"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q755966",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Nineveh_(627)",
+    "sitelinks": 35,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2326099",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q755966"
+      ]
+    }
+  ]
+}

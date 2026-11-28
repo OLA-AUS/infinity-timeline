@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q111495010",
+  "title": "Berdiansk port attack",
+  "summary": "2022 missile strike during the Russian invasion of Ukraine",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.224658,
+    "latest": 2022.227397,
+    "best": 2022.226027,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q111495010"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q111495010",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Berdiansk_port_attack",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q110999040",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q111495010"
+      ]
+    }
+  ]
+}

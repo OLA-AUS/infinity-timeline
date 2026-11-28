@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q663502",
+  "title": "Battle of Pfaffenhofen",
+  "summary": "battle of the Austrian succession, 1745",
+  "field": "politics",
+  "date": {
+    "earliest": 1745.284932,
+    "latest": 1745.287671,
+    "best": 1745.286301,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q663502"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q663502",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Pfaffenhofen",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q32929",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q663502"
+      ]
+    }
+  ]
+}

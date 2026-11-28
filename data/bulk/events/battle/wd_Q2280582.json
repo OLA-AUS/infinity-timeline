@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2280582",
+  "title": "Battle of Velletri",
+  "summary": "1744 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1744.456284,
+    "latest": 1744.459016,
+    "best": 1744.45765,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2280582"
+    ]
+  },
+  "end": {
+    "earliest": 1744.60929,
+    "latest": 1744.612022,
+    "best": 1744.610656,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2280582"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2280582",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Velletri",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q32929",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2280582"
+      ]
+    }
+  ]
+}

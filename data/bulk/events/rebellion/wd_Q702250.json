@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q702250",
+  "title": "Kiel mutiny",
+  "summary": "revolt by sailors of the German High Seas Fleet on 1918",
+  "field": "politics",
+  "date": {
+    "earliest": 1918.747945,
+    "latest": 1918.832877,
+    "best": 1918.790411,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q702250"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q702250",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kiel_mutiny",
+    "sitelinks": 25,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q170306",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q170306"
+      ]
+    }
+  ]
+}

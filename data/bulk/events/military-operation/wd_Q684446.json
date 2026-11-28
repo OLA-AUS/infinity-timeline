@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q684446",
+  "title": "Operation Active Endeavour",
+  "summary": "2001 military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 2001.816438,
+    "latest": 2001.819178,
+    "best": 2001.817808,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q684446"
+    ]
+  },
+  "end": {
+    "earliest": 2016.833333,
+    "latest": 2016.915301,
+    "best": 2016.874317,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q684446"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q684446",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Active_Endeavour",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q185729",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q684446"
+      ]
+    }
+  ]
+}

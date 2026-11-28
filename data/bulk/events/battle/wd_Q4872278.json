@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4872278",
+  "title": "Battle of San Juan",
+  "summary": "1598 English force of 20 ships took San Juan from Spain for 65 days",
+  "field": "politics",
+  "date": {
+    "earliest": 1598.452055,
+    "latest": 1598.454795,
+    "best": 1598.453425,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4872278"
+    ]
+  },
+  "end": {
+    "earliest": 1598.493151,
+    "latest": 1598.49589,
+    "best": 1598.494521,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4872278"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4872278",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_San_Juan_(1598)",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q430726",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4872278"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q645723",
+  "title": "Battle of Ösel Island",
+  "summary": "1719 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1719.421918,
+    "latest": 1719.424658,
+    "best": 1719.423288,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q645723"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q645723",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_%C3%96sel_Island",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151616",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q645723"
+      ]
+    }
+  ]
+}

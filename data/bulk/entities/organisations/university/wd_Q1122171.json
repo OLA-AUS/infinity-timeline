@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q1122171",
+  "name": "Brno University of Technology",
+  "kind": "institution",
+  "field": "science",
+  "founded": {
+    "earliest": 1899,
+    "latest": 1957,
+    "best": 1899.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1122171"
+    ]
+  },
+  "description": "Czech technical university (1899-)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1122171",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Brno_University_of_Technology",
+    "sitelinks": 23,
+    "conflictingValues": [
+      "+1899-00-0",
+      "+1956-00-0"
+    ],
+    "manualEdits": false
+  }
+}

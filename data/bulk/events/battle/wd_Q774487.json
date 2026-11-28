@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q774487",
+  "title": "Battle of Aquae Sextiae",
+  "summary": "102 BCE battle of the Cimbrian War",
+  "field": "politics",
+  "date": {
+    "earliest": -102,
+    "latest": -101,
+    "best": -101.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q774487"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q774487",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Aquae_Sextiae",
+    "sitelinks": 25,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q903199",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q774487"
+      ]
+    }
+  ]
+}

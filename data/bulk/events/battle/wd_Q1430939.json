@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1430939",
+  "title": "Battle of Fontenoy",
+  "summary": "841 middle ages battle",
+  "field": "politics",
+  "date": {
+    "earliest": 841.479452,
+    "latest": 841.482192,
+    "best": 841.480822,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1430939"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1430939",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Fontenoy_(841)",
+    "sitelinks": 18,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1663986",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1430939"
+      ]
+    }
+  ]
+}

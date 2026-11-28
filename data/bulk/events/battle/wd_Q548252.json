@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q548252",
+  "title": "Battle of Lorraine",
+  "summary": "1914 battle of World War I",
+  "field": "politics",
+  "date": {
+    "earliest": 1914.616438,
+    "latest": 1914.619178,
+    "best": 1914.617808,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q548252"
+    ]
+  },
+  "end": {
+    "earliest": 1914.646575,
+    "latest": 1914.649315,
+    "best": 1914.647945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q548252"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q548252",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Lorraine",
+    "sitelinks": 20,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q687572",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q548252"
+      ]
+    }
+  ]
+}

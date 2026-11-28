@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3075969",
+  "title": "Battle of Steenbergen",
+  "summary": "battle in The Netherlands in 1583",
+  "field": "politics",
+  "date": {
+    "earliest": 1583.457534,
+    "latest": 1583.460274,
+    "best": 1583.458904,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3075969"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3075969",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Steenbergen_(1583)",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q164432",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3075969"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q74122",
+  "title": "Battle of Ölper",
+  "summary": "1761 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1761.780822,
+    "latest": 1761.783562,
+    "best": 1761.782192,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q74122"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q74122",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_%C3%96lper_(1761)",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q74122"
+      ]
+    }
+  ]
+}

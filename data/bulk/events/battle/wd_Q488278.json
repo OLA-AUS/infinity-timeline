@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q488278",
+  "title": "Battle of Uhud",
+  "summary": "early Islamic battle",
+  "field": "politics",
+  "date": {
+    "earliest": 625.221918,
+    "latest": 625.224658,
+    "best": 625.223288,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q488278"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q488278",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Uhud",
+    "sitelinks": 64,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q111939431",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q488278"
+      ]
+    }
+  ]
+}

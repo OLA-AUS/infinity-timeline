@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q577441",
+  "title": "Siege of Genoa",
+  "summary": "1800 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1800.29863,
+    "latest": 1800.30137,
+    "best": 1800.3,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q577441"
+    ]
+  },
+  "end": {
+    "earliest": 1800.421918,
+    "latest": 1800.424658,
+    "best": 1800.423288,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q577441"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q577441",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Genoa_(1800)",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q26749",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q577441"
+      ]
+    }
+  ]
+}

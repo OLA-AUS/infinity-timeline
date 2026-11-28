@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1572785",
+  "title": "Battle of Rabaul",
+  "summary": "1942 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1942.060274,
+    "latest": 1942.063014,
+    "best": 1942.061644,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1572785"
+    ]
+  },
+  "end": {
+    "earliest": 1942.084932,
+    "latest": 1942.161644,
+    "best": 1942.123288,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1572785"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1572785",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Rabaul_(1942)",
+    "sitelinks": 19,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q524272",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1572785"
+      ]
+    }
+  ]
+}

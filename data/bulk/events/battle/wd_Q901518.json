@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q901518",
+  "title": "Battle of Montebello",
+  "summary": "1800 battle fought during the French Revolutionary War",
+  "field": "politics",
+  "date": {
+    "earliest": 1800.435616,
+    "latest": 1800.438356,
+    "best": 1800.436986,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q901518"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q901518",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Montebello_(1800)",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q26749",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q901518"
+      ]
+    }
+  ]
+}

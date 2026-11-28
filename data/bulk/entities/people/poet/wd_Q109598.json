@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q109598",
+  "name": "Tibullus",
+  "kind": "person",
+  "field": "culture",
+  "founded": {
+    "earliest": -100,
+    "latest": 0,
+    "best": -50,
+    "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q109598"
+    ]
+  },
+  "ended": {
+    "earliest": -20,
+    "latest": -10,
+    "best": -15,
+    "precision": "decade",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q109598"
+    ]
+  },
+  "description": "Roman poet and writer of elegies (c. 55 BC - 19 BC)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q109598",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tibullus",
+    "sitelinks": 74,
+    "manualEdits": false
+  }
+}

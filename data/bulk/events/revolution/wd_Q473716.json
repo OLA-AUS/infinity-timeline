@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q473716",
+  "title": "Hungarian Revolution of 1848",
+  "summary": "European Revolution of 1848",
+  "field": "politics",
+  "date": {
+    "earliest": 1848.202186,
+    "latest": 1848.204918,
+    "best": 1848.203552,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q473716"
+    ]
+  },
+  "end": {
+    "earliest": 1849.756164,
+    "latest": 1849.758904,
+    "best": 1849.757534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q473716"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q473716",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848",
+    "sitelinks": 59,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1326671",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q1326671"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q974166",
+  "title": "Battle of Montenotte",
+  "summary": "1796 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1796.278689,
+    "latest": 1796.281421,
+    "best": 1796.280055,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q974166"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q974166",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Montenotte",
+    "sitelinks": 20,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q699511",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q974166"
+      ]
+    }
+  ]
+}

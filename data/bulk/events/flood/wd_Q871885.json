@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q871885",
+  "title": "2009 European floods",
+  "summary": "June 2009 floods in Europe",
+  "field": "science",
+  "date": {
+    "earliest": 2009,
+    "latest": 2010,
+    "best": 2009.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q871885"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q871885",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2009_European_floods",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q282940",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q282940"
+      ]
+    }
+  ]
+}

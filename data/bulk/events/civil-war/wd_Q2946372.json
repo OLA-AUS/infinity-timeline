@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2946372",
+  "title": "Mali War",
+  "summary": "armed conflicts that started from January 2012",
+  "field": "politics",
+  "date": {
+    "earliest": 2012.040984,
+    "latest": 2012.043716,
+    "best": 2012.04235,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2946372"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2946372",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mali_War",
+    "sitelinks": 47,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q17512479",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2946372"
+      ]
+    }
+  ]
+}

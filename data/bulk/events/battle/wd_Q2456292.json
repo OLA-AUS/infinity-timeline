@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2456292",
+  "title": "Battle of Yamama",
+  "summary": "battle fought in 632",
+  "field": "politics",
+  "date": {
+    "earliest": 632,
+    "latest": 633,
+    "best": 632.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2456292"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2456292",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_al-Yamama",
+    "sitelinks": 28,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1348630",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2456292"
+      ]
+    }
+  ]
+}

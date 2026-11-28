@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q702099",
+  "title": "Battle of Znaim",
+  "summary": "1809 battle during the War of the Fifth Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1809.520548,
+    "latest": 1809.523288,
+    "best": 1809.521918,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q702099"
+    ]
+  },
+  "end": {
+    "earliest": 1809.523288,
+    "latest": 1809.526027,
+    "best": 1809.524658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q702099"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q702099",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Znaim",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q684324",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q702099"
+      ]
+    }
+  ]
+}

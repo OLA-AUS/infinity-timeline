@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q726829",
+  "title": "Battle of Sahart",
+  "summary": "1541 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1541.309589,
+    "latest": 1541.312329,
+    "best": 1541.310959,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q726829"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q726829",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Sahart",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2915203",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q726829"
+      ]
+    }
+  ]
+}

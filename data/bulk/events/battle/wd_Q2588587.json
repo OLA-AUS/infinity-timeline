@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2588587",
+  "title": "Battle of Nisibis",
+  "summary": "battle between Roman and Parthian forces (217)",
+  "field": "politics",
+  "date": {
+    "earliest": 217,
+    "latest": 218,
+    "best": 217.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2588587"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2588587",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Nisibis_(217)",
+    "sitelinks": 21,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3651748",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2588587"
+      ]
+    }
+  ]
+}

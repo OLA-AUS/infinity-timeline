@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q733705",
+  "title": "Battle of La Tremblaye",
+  "summary": "1793 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1793.786301,
+    "latest": 1793.789041,
+    "best": 1793.787671,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q733705"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q733705",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_La_Tremblaye",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8628",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q733705"
+      ]
+    }
+  ]
+}

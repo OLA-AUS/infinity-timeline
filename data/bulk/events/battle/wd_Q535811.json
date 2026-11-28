@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q535811",
+  "title": "Battle of Langensalza",
+  "summary": "1866 battle in the Austro-Prussian war",
+  "field": "politics",
+  "date": {
+    "earliest": 1866.484932,
+    "latest": 1866.487671,
+    "best": 1866.486301,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q535811"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q535811",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Langensalza_(1866)",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q153650",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q535811"
+      ]
+    }
+  ]
+}

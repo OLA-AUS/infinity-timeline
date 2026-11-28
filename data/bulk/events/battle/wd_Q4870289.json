@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4870289",
+  "title": "Battle of Ambur",
+  "summary": "1749 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1749.586301,
+    "latest": 1749.589041,
+    "best": 1749.587671,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4870289"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4870289",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ambur",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q233601",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4870289"
+      ]
+    }
+  ]
+}

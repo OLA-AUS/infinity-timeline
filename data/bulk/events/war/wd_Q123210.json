@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q123210",
+  "title": "Seventh Russo-Turkish War",
+  "summary": "Russian-Turkish conflict from 1787–1792",
+  "field": "politics",
+  "date": {
+    "earliest": 1787.613699,
+    "latest": 1787.616438,
+    "best": 1787.615068,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q123210"
+    ]
+  },
+  "end": {
+    "earliest": 1791.991781,
+    "latest": 1791.994521,
+    "best": 1791.993151,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q123210"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q123210",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Russo-Turkish_War_(1787%E2%80%931792)",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q122442",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q123210"
+      ]
+    }
+  ]
+}

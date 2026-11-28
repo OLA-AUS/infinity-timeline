@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1527665",
+  "title": "War of the Mantuan Succession",
+  "summary": "war in Northern Italy",
+  "field": "politics",
+  "date": {
+    "earliest": 1628,
+    "latest": 1629,
+    "best": 1628.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1527665"
+    ]
+  },
+  "end": {
+    "earliest": 1631,
+    "latest": 1632,
+    "best": 1631.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1527665"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1527665",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/War_of_the_Mantuan_Succession",
+    "sitelinks": 20,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q427840",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q427840"
+      ]
+    }
+  ]
+}

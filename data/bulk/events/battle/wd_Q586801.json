@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q586801",
+  "title": "Battle of Frenchtown",
+  "summary": "1813 battle of the War of 1812",
+  "field": "politics",
+  "date": {
+    "earliest": 1813,
+    "latest": 1813.084932,
+    "best": 1813.042466,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q586801"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q586801",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Frenchtown",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q26013",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q586801"
+      ]
+    }
+  ]
+}

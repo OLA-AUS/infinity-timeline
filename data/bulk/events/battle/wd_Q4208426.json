@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4208426",
+  "title": "Battle of Pasir Panjang",
+  "summary": "1942 final battle in Singapore during World War 2 against the Japanese",
+  "field": "politics",
+  "date": {
+    "earliest": 1942.123288,
+    "latest": 1942.126027,
+    "best": 1942.124658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4208426"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4208426",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Pasir_Panjang",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q296754",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4208426"
+      ]
+    }
+  ]
+}

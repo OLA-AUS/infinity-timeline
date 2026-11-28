@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q204626",
+  "name": "Hitotsubashi University",
+  "kind": "institution",
+  "field": "science",
+  "founded": {
+    "earliest": 1875.580822,
+    "latest": 1949.413699,
+    "best": 1875.623288,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q204626"
+    ]
+  },
+  "description": "national university in Kunitachi, Tokyo, Japan",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q204626",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hitotsubashi_University",
+    "sitelinks": 22,
+    "conflictingValues": [
+      "+1875-08-0",
+      "+1920-04-0",
+      "+1949-05-0"
+    ],
+    "manualEdits": false
+  }
+}

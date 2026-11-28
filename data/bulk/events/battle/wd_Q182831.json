@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q182831",
+  "title": "Battle of Schliengen",
+  "summary": "1796 battle during the War of the First Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1796.811475,
+    "latest": 1796.814208,
+    "best": 1796.812842,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q182831"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q182831",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Schliengen",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q18817",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q182831"
+      ]
+    }
+  ]
+}

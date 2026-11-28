@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q994316",
+  "title": "Battle of Maysalun",
+  "summary": "1920 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1920.560109,
+    "latest": 1920.562842,
+    "best": 1920.561475,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q994316"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q994316",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Maysalun",
+    "sitelinks": 27,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2992403",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q994316"
+      ]
+    }
+  ]
+}

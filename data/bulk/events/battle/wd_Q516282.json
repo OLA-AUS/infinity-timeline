@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q516282",
+  "title": "Battle of Raszyn",
+  "summary": "1809 battle during the War of the Fifth Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1809.29589,
+    "latest": 1809.29863,
+    "best": 1809.29726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q516282"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q516282",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Raszyn_(1809)",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q306150",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q516282"
+      ]
+    }
+  ]
+}

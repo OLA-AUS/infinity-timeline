@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q319467",
+  "title": "Battle of Schwaderloh",
+  "summary": "1499 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1499.273973,
+    "latest": 1499.276712,
+    "best": 1499.275342,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q319467"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q319467",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Schwaderloh",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q165136",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q319467"
+      ]
+    }
+  ]
+}

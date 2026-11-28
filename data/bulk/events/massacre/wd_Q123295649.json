@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q123295649",
+  "title": "Nir Yitzhak massacre",
+  "summary": "7 October 2023 attack by Hamas in Israel",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.764384,
+    "latest": 2023.767123,
+    "best": 2023.765753,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q123295649"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q123295649",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nir_Yitzhak_attack",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q122976243",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q123295649"
+      ]
+    }
+  ]
+}

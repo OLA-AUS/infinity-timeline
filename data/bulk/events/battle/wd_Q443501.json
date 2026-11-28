@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q443501",
+  "title": "Battle of Neuwied",
+  "summary": "1797 battle during the War of the First Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1797.293151,
+    "latest": 1797.29589,
+    "best": 1797.294521,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q443501"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q443501",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Neuwied_(1797)",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q18817",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q443501"
+      ]
+    }
+  ]
+}

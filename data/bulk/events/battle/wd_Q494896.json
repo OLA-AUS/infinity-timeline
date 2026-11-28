@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q494896",
+  "title": "Battle of Dungan's Hill",
+  "summary": "1647 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1647.580822,
+    "latest": 1647.665753,
+    "best": 1647.623288,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q494896"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q494896",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Dungan%27s_Hill",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1672808",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q494896"
+      ]
+    }
+  ]
+}

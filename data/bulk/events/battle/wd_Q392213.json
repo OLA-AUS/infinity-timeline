@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q392213",
+  "title": "Siege of Orléans",
+  "summary": "siege in 1428-29",
+  "field": "politics",
+  "date": {
+    "earliest": 1428.803279,
+    "latest": 1428.806011,
+    "best": 1428.804645,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q392213"
+    ]
+  },
+  "end": {
+    "earliest": 1429.372603,
+    "latest": 1429.375342,
+    "best": 1429.373973,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q392213"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q392213",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Orl%C3%A9ans_(1428%E2%80%931429)",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12551",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q392213"
+      ]
+    },
+    {
+      "to": "wd_Q600016",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q392213"
+      ]
+    }
+  ]
+}

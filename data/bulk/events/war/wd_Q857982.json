@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q857982",
+  "title": "First Matabele War",
+  "summary": "war",
+  "field": "politics",
+  "date": {
+    "earliest": 1893.747945,
+    "latest": 1893.832877,
+    "best": 1893.790411,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q857982"
+    ]
+  },
+  "end": {
+    "earliest": 1894,
+    "latest": 1894.084932,
+    "best": 1894.042466,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q857982"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q857982",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/First_Matabele_War",
+    "sitelinks": 24,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q233657",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q857982"
+      ]
+    }
+  ]
+}

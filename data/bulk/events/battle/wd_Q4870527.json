@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4870527",
+  "title": "Battle of Borowa Góra",
+  "summary": "1939 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1939.668493,
+    "latest": 1939.671233,
+    "best": 1939.669863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4870527"
+    ]
+  },
+  "end": {
+    "earliest": 1939.679452,
+    "latest": 1939.682192,
+    "best": 1939.680822,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4870527"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4870527",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Borowa_G%C3%B3ra",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150812",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4870527"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2237139",
+  "title": "Battle of Wesenberg",
+  "summary": "battle in 1704 during the Great Northern War",
+  "field": "politics",
+  "date": {
+    "earliest": 1704.453552,
+    "latest": 1704.456284,
+    "best": 1704.454918,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2237139"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2237139",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Wesenberg_(1704)",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151616",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2237139"
+      ]
+    }
+  ]
+}

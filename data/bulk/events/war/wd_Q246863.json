@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q246863",
+  "title": "Livonian War",
+  "summary": "war in the Baltic region (1558-1583)",
+  "field": "politics",
+  "date": {
+    "earliest": 1558.057534,
+    "latest": 1558.060274,
+    "best": 1558.058904,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q246863"
+    ]
+  },
+  "end": {
+    "earliest": 1583.39726,
+    "latest": 1583.4,
+    "best": 1583.39863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q246863"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q246863",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Livonian_War",
+    "sitelinks": 58,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q7837159",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q7837159"
+      ]
+    }
+  ]
+}

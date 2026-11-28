@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1392",
+  "title": "Battle of Nieuwpoort",
+  "summary": "battle between the Dutch and the Spanish in the city of Nieuwpoort, now in Belgium",
+  "field": "politics",
+  "date": {
+    "earliest": 1600.5,
+    "latest": 1600.502732,
+    "best": 1600.501366,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1392"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1392",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Nieuwpoort",
+    "sitelinks": 18,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q164432",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1392"
+      ]
+    }
+  ]
+}

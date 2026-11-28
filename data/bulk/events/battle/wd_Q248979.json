@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q248979",
+  "title": "Battle of Modder River",
+  "summary": "1899 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1899.906849,
+    "latest": 1899.909589,
+    "best": 1899.908219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q248979"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q248979",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Modder_River",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q215112",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q248979"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q12717505",
+  "title": "Siege of Pensacola",
+  "summary": "1707 siege, part of Queen Anne's War",
+  "field": "politics",
+  "date": {
+    "earliest": 1707.912329,
+    "latest": 1707.915068,
+    "best": 1707.913699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q12717505"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q12717505",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Pensacola_(1707)",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q869045",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q12717505"
+      ]
+    }
+  ]
+}

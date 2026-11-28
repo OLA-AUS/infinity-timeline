@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q444590",
+  "title": "Battle of Faesulae",
+  "summary": "406 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 406,
+    "latest": 407,
+    "best": 406.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q444590"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q444590",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Faesulae_(406)",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q123774059",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q444590"
+      ]
+    }
+  ]
+}

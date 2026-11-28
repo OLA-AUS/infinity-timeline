@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q691273",
+  "title": "Battle of Toungoo",
+  "summary": "1942 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1942.241096,
+    "latest": 1942.243836,
+    "best": 1942.242466,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q691273"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q691273",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Toungoo",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q10396694",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q691273"
+      ]
+    }
+  ]
+}

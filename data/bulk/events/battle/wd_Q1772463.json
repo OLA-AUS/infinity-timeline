@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1772463",
+  "title": "Battle of Reading",
+  "summary": "1688 English battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1688.937158,
+    "latest": 1688.939891,
+    "best": 1688.938525,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1772463"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1772463",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Reading_(1688)",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q189508",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1772463"
+      ]
+    }
+  ]
+}

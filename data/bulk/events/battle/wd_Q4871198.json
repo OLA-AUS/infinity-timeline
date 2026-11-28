@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4871198",
+  "title": "Battle of Hefei",
+  "summary": "208-209 battle between warlords Cao Cao and Sun Quan",
+  "field": "politics",
+  "date": {
+    "earliest": 208,
+    "latest": 209,
+    "best": 208.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4871198"
+    ]
+  },
+  "end": {
+    "earliest": 209,
+    "latest": 210,
+    "best": 209.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4871198"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4871198",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Hefei_(208)",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q830059",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4871198"
+      ]
+    }
+  ]
+}

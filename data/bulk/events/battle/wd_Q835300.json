@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q835300",
+  "title": "Battle of Chevilly",
+  "summary": "1870 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1870.745205,
+    "latest": 1870.747945,
+    "best": 1870.746575,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q835300"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q835300",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Chevilly",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q46083",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q835300"
+      ]
+    }
+  ]
+}

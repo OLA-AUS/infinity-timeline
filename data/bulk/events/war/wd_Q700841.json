@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q700841",
+  "title": "Ottoman-Safavid War",
+  "summary": "war",
+  "field": "politics",
+  "date": {
+    "earliest": 1532,
+    "latest": 1533,
+    "best": 1532.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q700841"
+    ]
+  },
+  "end": {
+    "earliest": 1555,
+    "latest": 1556,
+    "best": 1555.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q700841"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q700841",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ottoman%E2%80%93Safavid_War_(1532%E2%80%931555)",
+    "sitelinks": 29,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2119319",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q700841"
+      ]
+    }
+  ]
+}

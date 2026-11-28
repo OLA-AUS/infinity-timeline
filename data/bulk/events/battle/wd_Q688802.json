@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q688802",
+  "title": "Battle of Torgau",
+  "summary": "battle of \"Seven Years War\"",
+  "field": "politics",
+  "date": {
+    "earliest": 1760.838798,
+    "latest": 1760.84153,
+    "best": 1760.840164,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q688802"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q688802",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Torgau",
+    "sitelinks": 20,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q37467350",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q688802"
+      ]
+    }
+  ]
+}

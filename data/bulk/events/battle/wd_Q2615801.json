@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2615801",
+  "title": "Battle of Adairsville",
+  "summary": "1864 battle of the American Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": 1864.374317,
+    "latest": 1864.377049,
+    "best": 1864.375683,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2615801"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2615801",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Adairsville",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2615801"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q670005",
+  "title": "Battle of Skalitz",
+  "summary": "1866 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1866.487671,
+    "latest": 1866.490411,
+    "best": 1866.489041,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q670005"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q670005",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Skalitz",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q153650",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q670005"
+      ]
+    }
+  ]
+}

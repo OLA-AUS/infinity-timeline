@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2478491",
+  "title": "Battle of Messana",
+  "summary": "first military conflict between the Roman Republic and Carthage, marking the start of the First Punic War",
+  "field": "politics",
+  "date": {
+    "earliest": -264,
+    "latest": -263,
+    "best": -263.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2478491"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2478491",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Messana",
+    "sitelinks": 21,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6286",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2478491"
+      ]
+    }
+  ]
+}

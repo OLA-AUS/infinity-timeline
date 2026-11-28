@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3636401",
+  "title": "Battle of Clausen",
+  "summary": "battle fought on 20 October 1735 near the town of Klausen",
+  "field": "politics",
+  "date": {
+    "earliest": 1735.8,
+    "latest": 1735.80274,
+    "best": 1735.80137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3636401"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3636401",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Clausen",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q212658",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3636401"
+      ]
+    }
+  ]
+}

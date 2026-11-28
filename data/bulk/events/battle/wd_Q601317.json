@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q601317",
+  "title": "Battle of North Anna",
+  "summary": "1864 battle of the American Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": 1864.398907,
+    "latest": 1864.401639,
+    "best": 1864.400273,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q601317"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q601317",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_North_Anna",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q601317"
+      ]
+    }
+  ]
+}

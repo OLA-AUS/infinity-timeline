@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q542767",
+  "name": "Christian Dior",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1946,
+    "latest": 1959,
+    "best": 1946.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q542767"
+    ]
+  },
+  "description": "French multinational luxury fashion house",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q542767",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Dior",
+    "sitelinks": 56,
+    "conflictingValues": [
+      "+1946-01-0",
+      "+1958-00-0"
+    ],
+    "manualEdits": false
+  }
+}

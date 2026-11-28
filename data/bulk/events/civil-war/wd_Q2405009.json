@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2405009",
+  "title": "Afghan Civil War",
+  "summary": "civil war in Afghanistan between 1989–1992",
+  "field": "politics",
+  "date": {
+    "earliest": 1989.123288,
+    "latest": 1989.126027,
+    "best": 1989.124658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2405009"
+    ]
+  },
+  "end": {
+    "earliest": 1992.319672,
+    "latest": 1992.322404,
+    "best": 1992.321038,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2405009"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2405009",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Afghan_Civil_War_(1989%E2%80%931992)",
+    "sitelinks": 32,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1980081",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q2405009"
+      ]
+    }
+  ]
+}

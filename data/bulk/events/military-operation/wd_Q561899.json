@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q561899",
+  "title": "Operation Polar Star",
+  "summary": "1943 military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 1943.084932,
+    "latest": 1943.161644,
+    "best": 1943.123288,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q561899"
+    ]
+  },
+  "end": {
+    "earliest": 1943.246575,
+    "latest": 1943.328767,
+    "best": 1943.287671,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q561899"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q561899",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Polar_Star",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151860",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q561899"
+      ]
+    }
+  ]
+}

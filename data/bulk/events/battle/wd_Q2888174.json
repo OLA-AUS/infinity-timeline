@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2888174",
+  "title": "Battle of Boksum",
+  "summary": "1586 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1586.043836,
+    "latest": 1586.046575,
+    "best": 1586.045205,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2888174"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2888174",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Boksum",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q164432",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2888174"
+      ]
+    }
+  ]
+}

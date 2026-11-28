@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q1046951",
+  "name": "Target Corporation",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1902.476712,
+    "latest": 1962.331507,
+    "best": 1902.478082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1046951"
+    ]
+  },
+  "description": "American retailer and supermarket chain",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1046951",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Target_Corporation",
+    "sitelinks": 40,
+    "conflictingValues": [
+      "+1902-06-2",
+      "+1962-05-0"
+    ],
+    "manualEdits": false
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q185538",
+  "name": "Constans",
+  "kind": "person",
+  "field": "politics",
+  "founded": {
+    "earliest": 320,
+    "latest": 324,
+    "best": 320.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q185538"
+    ]
+  },
+  "ended": {
+    "earliest": 350.046575,
+    "latest": 350.049315,
+    "best": 350.047945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q185538"
+    ]
+  },
+  "description": "Roman emperor from 337 to 350",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q185538",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Constans",
+    "sitelinks": 58,
+    "conflictingValues": [
+      "+0320-01-0",
+      "+0323-00-0"
+    ],
+    "manualEdits": false
+  }
+}

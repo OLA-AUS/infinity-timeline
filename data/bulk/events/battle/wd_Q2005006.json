@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2005006",
+  "title": "Baltic Sea campaigns",
+  "summary": "1939–45 part of the Eastern Front during WWII",
+  "field": "politics",
+  "date": {
+    "earliest": 1939,
+    "latest": 1940,
+    "best": 1939.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2005006"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2005006",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Baltic_Sea_campaigns_(1939%E2%80%931945)",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q189266",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2005006"
+      ]
+    }
+  ]
+}

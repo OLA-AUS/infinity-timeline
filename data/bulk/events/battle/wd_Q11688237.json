@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q11688237",
+  "title": "Battle of Thacia",
+  "summary": "battle in 545",
+  "field": "politics",
+  "date": {
+    "earliest": 545,
+    "latest": 546,
+    "best": 545.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q11688237"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q11688237",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Thacia",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2890068",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q11688237"
+      ]
+    }
+  ]
+}

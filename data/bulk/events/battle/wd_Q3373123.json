@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3373123",
+  "title": "Battle of Pisagua",
+  "summary": "1879 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1879.835616,
+    "latest": 1879.838356,
+    "best": 1879.836986,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3373123"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3373123",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Pisagua",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q152004",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3373123"
+      ]
+    }
+  ]
+}

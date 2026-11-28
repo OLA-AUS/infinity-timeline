@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q262648",
+  "title": "Battle of Höchstädt",
+  "summary": "1800 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1800.463014,
+    "latest": 1800.465753,
+    "best": 1800.464384,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q262648"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q262648",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_H%C3%B6chst%C3%A4dt_(1800)",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q26749",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q262648"
+      ]
+    }
+  ]
+}

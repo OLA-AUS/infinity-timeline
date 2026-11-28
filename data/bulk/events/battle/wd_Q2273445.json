@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2273445",
+  "title": "Battle of Yalu River",
+  "summary": "battle in 1904",
+  "field": "politics",
+  "date": {
+    "earliest": 1904.327869,
+    "latest": 1904.330601,
+    "best": 1904.329235,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2273445"
+    ]
+  },
+  "end": {
+    "earliest": 1904.330601,
+    "latest": 1904.333333,
+    "best": 1904.331967,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2273445"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2273445",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Yalu_River_(1904)",
+    "sitelinks": 20,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q159950",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2273445"
+      ]
+    }
+  ]
+}

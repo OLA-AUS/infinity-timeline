@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q5452529",
+  "title": "First Battle of Petersburg",
+  "summary": "battle of the American Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": 1864.437158,
+    "latest": 1864.439891,
+    "best": 1864.438525,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q5452529"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q5452529",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/First_Battle_of_Petersburg",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q5452529"
+      ]
+    }
+  ]
+}

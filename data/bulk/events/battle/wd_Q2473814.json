@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2473814",
+  "title": "First Battle of Olmedo",
+  "summary": "1445 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1445.378082,
+    "latest": 1445.380822,
+    "best": 1445.379452,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2473814"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2473814",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/First_Battle_of_Olmedo",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q56318696",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2473814"
+      ]
+    }
+  ]
+}

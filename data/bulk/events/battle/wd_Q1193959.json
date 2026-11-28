@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1193959",
+  "title": "Battle of Toba-Fushimi",
+  "summary": "1868 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1868.081967,
+    "latest": 1868.084699,
+    "best": 1868.083333,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1193959"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1193959",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Toba%E2%80%93Fushimi",
+    "sitelinks": 25,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q309184",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1193959"
+      ]
+    }
+  ]
+}

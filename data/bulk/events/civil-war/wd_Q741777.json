@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q741777",
+  "title": "War of Mutina",
+  "summary": "a civil war between the Roman Senate and Mark Antony",
+  "field": "politics",
+  "date": {
+    "earliest": -43,
+    "latest": -42,
+    "best": -42.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q741777"
+    ]
+  },
+  "end": {
+    "earliest": -42,
+    "latest": -41,
+    "best": -41.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q741777"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q741777",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/War_of_Mutina",
+    "sitelinks": 18,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2583092",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q741777"
+      ]
+    }
+  ]
+}

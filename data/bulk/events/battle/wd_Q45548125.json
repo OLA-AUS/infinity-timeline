@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q45548125",
+  "title": "Battle of Harasta",
+  "summary": "military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.991781,
+    "latest": 2017.994521,
+    "best": 2017.993151,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q45548125"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q45548125",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Harasta_(2017%E2%80%932018)",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q178810",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q45548125"
+      ]
+    }
+  ]
+}

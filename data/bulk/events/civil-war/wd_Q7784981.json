@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q7784981",
+  "title": "Mountain War",
+  "summary": "part of the Lebanese Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": 1983.671233,
+    "latest": 1983.673973,
+    "best": 1983.672603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7784981"
+    ]
+  },
+  "end": {
+    "earliest": 1984.084699,
+    "latest": 1984.163934,
+    "best": 1984.124317,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7784981"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q7784981",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mountain_War_(Lebanon)",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q208484",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q7784981"
+      ]
+    }
+  ]
+}

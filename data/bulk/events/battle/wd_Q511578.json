@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q511578",
+  "title": "Battle of Mount Gaurus",
+  "summary": "battle",
+  "field": "politics",
+  "date": {
+    "earliest": -342,
+    "latest": -341,
+    "best": -341.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q511578"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q511578",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Mount_Gaurus",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3782240",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q511578"
+      ]
+    }
+  ]
+}

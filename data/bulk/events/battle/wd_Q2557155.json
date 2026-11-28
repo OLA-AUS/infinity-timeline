@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2557155",
+  "title": "Battle of Sedgemoor",
+  "summary": "1685 final battle of the Monmouth Rebellion",
+  "field": "politics",
+  "date": {
+    "earliest": 1685.509589,
+    "latest": 1685.512329,
+    "best": 1685.510959,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2557155"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2557155",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Sedgemoor",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1940446",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2557155"
+      ]
+    }
+  ]
+}

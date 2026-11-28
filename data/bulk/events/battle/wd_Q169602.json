@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q169602",
+  "title": "Battle of Jakobstadt",
+  "summary": "1704 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1704.592896,
+    "latest": 1704.595628,
+    "best": 1704.594262,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q169602"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q169602",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Jakobstadt",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151616",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q169602"
+      ]
+    }
+  ]
+}

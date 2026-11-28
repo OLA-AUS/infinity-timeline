@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q48803831",
+  "title": "Battle of Echmiadzin",
+  "summary": "1804 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1804,
+    "latest": 1805,
+    "best": 1804.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q48803831"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q48803831",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Echmiadzin_(1804)",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1139887",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q48803831"
+      ]
+    }
+  ]
+}

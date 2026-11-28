@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1322760",
+  "title": "Naval Battle of Hakodate",
+  "summary": "1869 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1869.336986,
+    "latest": 1869.339726,
+    "best": 1869.338356,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1322760"
+    ]
+  },
+  "end": {
+    "earliest": 1869.353425,
+    "latest": 1869.356164,
+    "best": 1869.354795,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1322760"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1322760",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Naval_Battle_of_Hakodate",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q716562",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1322760"
+      ]
+    }
+  ]
+}

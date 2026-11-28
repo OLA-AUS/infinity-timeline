@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q37643",
+  "title": "Gulf War",
+  "summary": "1990–1991 conflict between Iraq and a 42-country coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1990.583562,
+    "latest": 1990.586301,
+    "best": 1990.584932,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q37643"
+    ]
+  },
+  "end": {
+    "earliest": 1991.158904,
+    "latest": 1991.161644,
+    "best": 1991.160274,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q37643"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q37643",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gulf_War",
+    "sitelinks": 114,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q760002",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q760002"
+      ]
+    }
+  ]
+}

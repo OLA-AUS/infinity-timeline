@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q888904",
+  "title": "Battle of Ajnadayn",
+  "summary": "7th-century battle in the Levant",
+  "field": "politics",
+  "date": {
+    "earliest": 634,
+    "latest": 635,
+    "best": 634.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q888904"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q888904",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ajnadayn",
+    "sitelinks": 29,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q248984",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q888904"
+      ]
+    }
+  ]
+}

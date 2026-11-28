@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q610150",
+  "title": "Siege of Dresden",
+  "summary": "1760 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1760.530055,
+    "latest": 1760.532787,
+    "best": 1760.531421,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q610150"
+    ]
+  },
+  "end": {
+    "earliest": 1760.554645,
+    "latest": 1760.557377,
+    "best": 1760.556011,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q610150"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q610150",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Dresden",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q610150"
+      ]
+    }
+  ]
+}

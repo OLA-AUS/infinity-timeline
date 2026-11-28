@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q215293",
+  "name": "Volvo Cars",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1927.282192,
+    "latest": 2011,
+    "best": 1927.283562,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q215293"
+    ]
+  },
+  "description": "Swedish automobile manufacturer",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q215293",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Volvo_Cars",
+    "sitelinks": 54,
+    "conflictingValues": [
+      "+1927-04-1",
+      "+2010-00-0"
+    ],
+    "manualEdits": false
+  }
+}

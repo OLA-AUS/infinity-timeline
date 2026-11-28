@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q975123",
+  "title": "Battle of Notium",
+  "summary": "naval battle during Peloponnesian War (406 BC)",
+  "field": "politics",
+  "date": {
+    "earliest": -406,
+    "latest": -405,
+    "best": -405.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q975123"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q975123",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Notium",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33745",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q975123"
+      ]
+    }
+  ]
+}

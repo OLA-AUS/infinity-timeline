@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q673265",
+  "title": "Crimean Offensive",
+  "summary": "1944 military offensive",
+  "field": "politics",
+  "date": {
+    "earliest": 1944.26776,
+    "latest": 1944.270492,
+    "best": 1944.269126,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q673265"
+    ]
+  },
+  "end": {
+    "earliest": 1944.360656,
+    "latest": 1944.363388,
+    "best": 1944.362022,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q673265"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q673265",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Crimean_offensive",
+    "sitelinks": 30,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q189266",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q673265"
+      ]
+    }
+  ]
+}

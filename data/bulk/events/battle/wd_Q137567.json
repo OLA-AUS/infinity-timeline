@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q137567",
+  "title": "Battle of Asculum",
+  "summary": "88 BCE battle",
+  "field": "politics",
+  "date": {
+    "earliest": -89,
+    "latest": -88,
+    "best": -88.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q137567"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q137567",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Asculum_(90%E2%80%9389_BC)",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q677316",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q137567"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q338370",
+  "title": "Battle of Grengam",
+  "summary": "1720 A major naval battle in the Great Northern War",
+  "field": "politics",
+  "date": {
+    "earliest": 1720.598361,
+    "latest": 1720.601093,
+    "best": 1720.599727,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q338370"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q338370",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Grengam",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151616",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q338370"
+      ]
+    }
+  ]
+}

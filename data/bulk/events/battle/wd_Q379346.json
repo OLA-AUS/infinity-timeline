@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q379346",
+  "title": "Battle of Tippecanoe",
+  "summary": "1811 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1811.849315,
+    "latest": 1811.852055,
+    "best": 1811.850685,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q379346"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q379346",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tippecanoe",
+    "sitelinks": 21,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q325314",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q379346"
+      ]
+    }
+  ]
+}

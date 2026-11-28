@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1098103",
+  "title": "Battle of Isaszeg",
+  "summary": "1849 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1849.260274,
+    "latest": 1849.263014,
+    "best": 1849.261644,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1098103"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1098103",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Isaszeg_(1849)",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q473716",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1098103"
+      ]
+    }
+  ]
+}

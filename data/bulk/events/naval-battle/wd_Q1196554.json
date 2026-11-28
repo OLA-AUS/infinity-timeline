@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1196554",
+  "title": "Battle of Minorca",
+  "summary": "1756 naval battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1756.382514,
+    "latest": 1756.385246,
+    "best": 1756.38388,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1196554"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1196554",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Minorca_(1756)",
+    "sitelinks": 18,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1196554"
+      ]
+    }
+  ]
+}

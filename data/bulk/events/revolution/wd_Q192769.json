@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q192769",
+  "title": "American Revolution",
+  "summary": "revolution establishing the United States of America",
+  "field": "politics",
+  "date": {
+    "earliest": 1763.219178,
+    "latest": 1763.221918,
+    "best": 1763.220548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q192769"
+    ]
+  },
+  "end": {
+    "earliest": 1783,
+    "latest": 1784,
+    "best": 1783.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q192769"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q192769",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/American_Revolution",
+    "sitelinks": 92,
+    "manualEdits": false
+  }
+}

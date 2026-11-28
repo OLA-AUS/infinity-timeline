@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q111207497",
+  "title": "Battle of Melilla",
+  "summary": "1860 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1860.106557,
+    "latest": 1860.10929,
+    "best": 1860.107923,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q111207497"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q111207497",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Melilla_(1860)",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1540737",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q111207497"
+      ]
+    }
+  ]
+}

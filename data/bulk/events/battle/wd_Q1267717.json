@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1267717",
+  "title": "Battle of Langnes",
+  "summary": "1814 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1814.60274,
+    "latest": 1814.605479,
+    "best": 1814.60411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1267717"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1267717",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Langnes",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1780850",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1267717"
+      ]
+    }
+  ]
+}

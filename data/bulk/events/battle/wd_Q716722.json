@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q716722",
+  "title": "Battle of Pindus",
+  "summary": "1940 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1940.822404,
+    "latest": 1940.825137,
+    "best": 1940.82377,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q716722"
+    ]
+  },
+  "end": {
+    "earliest": 1940.86612,
+    "latest": 1940.868852,
+    "best": 1940.867486,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q716722"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q716722",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Pindus",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q223604",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q716722"
+      ]
+    }
+  ]
+}

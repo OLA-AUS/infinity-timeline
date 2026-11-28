@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q697823",
+  "title": "Fall of Antwerp",
+  "summary": "1584 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1584.497268,
+    "latest": 1584.581967,
+    "best": 1584.539617,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q697823"
+    ]
+  },
+  "end": {
+    "earliest": 1585.624658,
+    "latest": 1585.627397,
+    "best": 1585.626027,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q697823"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q697823",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Fall_of_Antwerp",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q164432",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q697823"
+      ]
+    }
+  ]
+}

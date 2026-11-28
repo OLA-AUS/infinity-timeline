@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q705629",
+  "title": "Battle of Hokuetsu",
+  "summary": "1868 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1868.240437,
+    "latest": 1868.243169,
+    "best": 1868.241803,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q705629"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q705629",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Hokuetsu",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q309184",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q705629"
+      ]
+    }
+  ]
+}

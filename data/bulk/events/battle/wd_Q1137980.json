@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1137980",
+  "title": "Battle of Ravenna",
+  "summary": "1512 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1512.275956,
+    "latest": 1512.278689,
+    "best": 1512.277322,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1137980"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1137980",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ravenna_(1512)",
+    "sitelinks": 21,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q636365",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1137980"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4872691",
+  "title": "Battle of Vitebsk",
+  "summary": "1812 battle during the French invasion of Russia",
+  "field": "politics",
+  "date": {
+    "earliest": 1812.565574,
+    "latest": 1812.568306,
+    "best": 1812.56694,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4872691"
+    ]
+  },
+  "end": {
+    "earliest": 1812.568306,
+    "latest": 1812.571038,
+    "best": 1812.569672,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4872691"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4872691",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Vitebsk_(1812)",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q179250",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4872691"
+      ]
+    }
+  ]
+}

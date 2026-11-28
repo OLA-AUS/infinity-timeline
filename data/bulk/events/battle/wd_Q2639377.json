@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2639377",
+  "title": "Sieges of Kolberg",
+  "summary": "three subsequent sieges in 1759, 1760 and 1761",
+  "field": "politics",
+  "date": {
+    "earliest": 1759,
+    "latest": 1760,
+    "best": 1759.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2639377"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2639377",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Kolberg_(Seven_Years%27_War)",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2639377"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1088879",
+  "title": "Battle of Trebbia",
+  "summary": "1799 battle during the War of the Second Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1799.457534,
+    "latest": 1799.460274,
+    "best": 1799.458904,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1088879"
+    ]
+  },
+  "end": {
+    "earliest": 1799.463014,
+    "latest": 1799.465753,
+    "best": 1799.464384,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1088879"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1088879",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Trebbia_(1799)",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q26749",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1088879"
+      ]
+    }
+  ]
+}

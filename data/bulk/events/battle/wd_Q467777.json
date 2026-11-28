@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q467777",
+  "title": "Battle of Wagram",
+  "summary": "1809 battle during the War of the Fifth Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1809.506849,
+    "latest": 1809.509589,
+    "best": 1809.508219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q467777"
+    ]
+  },
+  "end": {
+    "earliest": 1809.509589,
+    "latest": 1809.512329,
+    "best": 1809.510959,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q467777"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q467777",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Wagram",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q684324",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q467777"
+      ]
+    }
+  ]
+}

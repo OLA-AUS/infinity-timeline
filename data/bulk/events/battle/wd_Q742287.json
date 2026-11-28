@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q742287",
+  "title": "Battle of Killdeer Mountain",
+  "summary": "battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1864.571038,
+    "latest": 1864.57377,
+    "best": 1864.572404,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q742287"
+    ]
+  },
+  "end": {
+    "earliest": 1864.57377,
+    "latest": 1864.576503,
+    "best": 1864.575137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q742287"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q742287",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Killdeer_Mountain",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3778746",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q742287"
+      ]
+    }
+  ]
+}

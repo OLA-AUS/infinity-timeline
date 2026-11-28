@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q661418",
+  "title": "Battle of Amiens",
+  "summary": "1870 battle of the Franco-Prussian War",
+  "field": "politics",
+  "date": {
+    "earliest": 1870.90411,
+    "latest": 1870.906849,
+    "best": 1870.905479,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q661418"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q661418",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Amiens_(1870)",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q46083",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q661418"
+      ]
+    }
+  ]
+}

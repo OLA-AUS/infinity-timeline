@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q709704",
+  "title": "Battle of South Guangxi",
+  "summary": "1939 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1939.871233,
+    "latest": 1939.873973,
+    "best": 1939.872603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q709704"
+    ]
+  },
+  "end": {
+    "earliest": 1940.912568,
+    "latest": 1940.915301,
+    "best": 1940.913934,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q709704"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q709704",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_South_Guangxi",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q170314",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q709704"
+      ]
+    }
+  ]
+}

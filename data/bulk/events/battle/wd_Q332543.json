@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q332543",
+  "title": "Battle of the Pyramids",
+  "summary": "1798 battle during the French invasion of Egypt",
+  "field": "politics",
+  "date": {
+    "earliest": 1798.550685,
+    "latest": 1798.553425,
+    "best": 1798.552055,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q332543"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q332543",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Pyramids",
+    "sitelinks": 45,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q207318",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q332543"
+      ]
+    }
+  ]
+}

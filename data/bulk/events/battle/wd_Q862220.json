@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q862220",
+  "title": "Battle of Saint-Eustache",
+  "summary": "1837 decisive battle in Canadian history",
+  "field": "politics",
+  "date": {
+    "earliest": 1837.950685,
+    "latest": 1837.953425,
+    "best": 1837.952055,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q862220"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q862220",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Saint-Eustache",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2466441",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q862220"
+      ]
+    }
+  ]
+}

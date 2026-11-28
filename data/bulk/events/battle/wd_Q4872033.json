@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4872033",
+  "title": "Battle of Phyle",
+  "summary": "military campaign in 404-403 BCE",
+  "field": "politics",
+  "date": {
+    "earliest": -404,
+    "latest": -403,
+    "best": -403.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4872033"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4872033",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Phyle",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6644963",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4872033"
+      ]
+    }
+  ]
+}

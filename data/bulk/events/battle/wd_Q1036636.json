@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1036636",
+  "title": "Battle of Hwangsanbeol",
+  "summary": "battle between Silla and Baekje in 660",
+  "field": "politics",
+  "date": {
+    "earliest": 660,
+    "latest": 661,
+    "best": 660.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1036636"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1036636",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Hwangsanbeol",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q10922917",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1036636"
+      ]
+    }
+  ]
+}

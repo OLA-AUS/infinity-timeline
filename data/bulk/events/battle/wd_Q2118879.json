@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2118879",
+  "title": "Battle of Haliartus",
+  "summary": "Spartan setback against Thebes in 395 BCE",
+  "field": "politics",
+  "date": {
+    "earliest": -395,
+    "latest": -394,
+    "best": -394.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2118879"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2118879",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Haliartus",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q651008",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2118879"
+      ]
+    }
+  ]
+}

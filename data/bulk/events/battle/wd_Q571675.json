@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q571675",
+  "title": "Battle of Piacenza",
+  "summary": "1746 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1746.454795,
+    "latest": 1746.457534,
+    "best": 1746.456164,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q571675"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q571675",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Piacenza",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q32929",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q571675"
+      ]
+    }
+  ]
+}

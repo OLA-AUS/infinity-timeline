@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4871461",
+  "title": "Battle of Knjaževac",
+  "summary": "1913 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1913.50411,
+    "latest": 1913.506849,
+    "best": 1913.505479,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4871461"
+    ]
+  },
+  "end": {
+    "earliest": 1913.512329,
+    "latest": 1913.515068,
+    "best": 1913.513699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4871461"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4871461",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_for_Knja%C5%BEevac",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q184183",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4871461"
+      ]
+    }
+  ]
+}

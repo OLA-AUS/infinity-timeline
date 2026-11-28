@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3434134",
+  "title": "Battle of Hyrba",
+  "summary": "ancient battle",
+  "field": "politics",
+  "date": {
+    "earliest": -552,
+    "latest": -551,
+    "best": -551.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3434134"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3434134",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Hyrba",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3436196",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3434134"
+      ]
+    }
+  ]
+}

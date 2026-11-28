@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q16683527",
+  "title": "Siege of Moscow",
+  "summary": "1618 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1618.665753,
+    "latest": 1618.747945,
+    "best": 1618.706849,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q16683527"
+    ]
+  },
+  "end": {
+    "earliest": 1618.747945,
+    "latest": 1618.832877,
+    "best": 1618.790411,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q16683527"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q16683527",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Moscow_(1618)",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1044829",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q16683527"
+      ]
+    }
+  ]
+}

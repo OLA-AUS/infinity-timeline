@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1672808",
+  "title": "Irish Confederate Wars",
+  "summary": "war which took place in Ireland between 1641 and 1653",
+  "field": "politics",
+  "date": {
+    "earliest": 1641.747945,
+    "latest": 1641.832877,
+    "best": 1641.790411,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1672808"
+    ]
+  },
+  "end": {
+    "earliest": 1653.246575,
+    "latest": 1653.328767,
+    "best": 1653.287671,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1672808"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1672808",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Irish_Confederate_Wars",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2577772",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1672808"
+      ]
+    }
+  ]
+}

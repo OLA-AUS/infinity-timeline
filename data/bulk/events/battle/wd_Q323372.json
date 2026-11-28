@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q323372",
+  "title": "Battle of Beaugency",
+  "summary": "1870 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1870.934247,
+    "latest": 1870.936986,
+    "best": 1870.935616,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q323372"
+    ]
+  },
+  "end": {
+    "earliest": 1870.939726,
+    "latest": 1870.942466,
+    "best": 1870.941096,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q323372"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q323372",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Beaugency_(1870)",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q46083",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q323372"
+      ]
+    }
+  ]
+}

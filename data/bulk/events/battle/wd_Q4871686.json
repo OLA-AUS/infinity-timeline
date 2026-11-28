@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4871686",
+  "title": "Battle of Marstrand",
+  "summary": "1677 battle between Swedish and Norwegian forces",
+  "field": "politics",
+  "date": {
+    "earliest": 1677.509589,
+    "latest": 1677.512329,
+    "best": 1677.510959,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4871686"
+    ]
+  },
+  "end": {
+    "earliest": 1677.556164,
+    "latest": 1677.558904,
+    "best": 1677.557534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4871686"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4871686",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Marstrand",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q166001",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4871686"
+      ]
+    }
+  ]
+}

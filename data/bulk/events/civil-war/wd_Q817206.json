@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q817206",
+  "title": "Cambodian Civil War",
+  "summary": "civil war in Cambodia between 1967 and 1975",
+  "field": "politics",
+  "date": {
+    "earliest": 1967.189041,
+    "latest": 1967.191781,
+    "best": 1967.190411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q817206"
+    ]
+  },
+  "end": {
+    "earliest": 1975.290411,
+    "latest": 1975.293151,
+    "best": 1975.291781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q817206"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q817206",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Cambodian_Civil_War",
+    "sitelinks": 44,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8740",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q817206"
+      ]
+    }
+  ]
+}

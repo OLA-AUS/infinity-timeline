@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q85745872",
+  "title": "Battle of Mammes",
+  "summary": "534 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 534,
+    "latest": 535,
+    "best": 534.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q85745872"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q85745872",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Mammes",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2890068",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q85745872"
+      ]
+    }
+  ]
+}

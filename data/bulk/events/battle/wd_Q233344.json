@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q233344",
+  "title": "Battle of the Silarius River",
+  "summary": "last battle of the Roman Servile War, 71 BC",
+  "field": "politics",
+  "date": {
+    "earliest": -71,
+    "latest": -70,
+    "best": -70.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q233344"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q233344",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Silarius_River",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q194378",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q233344"
+      ]
+    }
+  ]
+}

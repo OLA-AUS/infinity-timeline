@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q518759",
+  "title": "Battle of Peritheorion",
+  "summary": "1345 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1345.512329,
+    "latest": 1345.515068,
+    "best": 1345.513699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q518759"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q518759",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Peritheorion",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2658255",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q518759"
+      ]
+    }
+  ]
+}

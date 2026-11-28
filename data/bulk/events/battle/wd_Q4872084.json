@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4872084",
+  "title": "Battle of Port Lyautey",
+  "summary": "1942 WWII battle during Operation Torch",
+  "field": "politics",
+  "date": {
+    "earliest": 1942.852055,
+    "latest": 1942.854795,
+    "best": 1942.853425,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4872084"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4872084",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Port_Lyautey",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q194132",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4872084"
+      ]
+    }
+  ]
+}

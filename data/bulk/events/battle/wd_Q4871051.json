@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4871051",
+  "title": "Battle of Fort Loyal",
+  "summary": "1690 battle of King William's War",
+  "field": "politics",
+  "date": {
+    "earliest": 1690,
+    "latest": 1691,
+    "best": 1690.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4871051"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4871051",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Falmouth_(1690)",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1070342",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4871051"
+      ]
+    }
+  ]
+}

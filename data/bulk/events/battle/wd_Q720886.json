@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q720886",
+  "title": "Battle of Gołąb",
+  "summary": "1656 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1656.131148,
+    "latest": 1656.13388,
+    "best": 1656.132514,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q720886"
+    ]
+  },
+  "end": {
+    "earliest": 1656.13388,
+    "latest": 1656.136612,
+    "best": 1656.135246,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q720886"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q720886",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Go%C5%82%C4%85b",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q631163",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q720886"
+      ]
+    },
+    {
+      "to": "wd_Q654006",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q720886"
+      ]
+    }
+  ]
+}

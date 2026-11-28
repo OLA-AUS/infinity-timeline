@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3070000",
+  "title": "Siege of Tunis",
+  "summary": "238 BCE siege in Tunisia",
+  "field": "politics",
+  "date": {
+    "earliest": -237.252055,
+    "latest": -237.167123,
+    "best": -237.209589,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3070000"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3070000",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Tunis_(Mercenary_War)",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1132393",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3070000"
+      ]
+    }
+  ]
+}

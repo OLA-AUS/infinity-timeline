@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q766944",
+  "title": "Battle of Fisher's Hill",
+  "summary": "1864 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1864.666667,
+    "latest": 1864.748634,
+    "best": 1864.70765,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q766944"
+    ]
+  },
+  "end": {
+    "earliest": 1864.748634,
+    "latest": 1864.833333,
+    "best": 1864.790984,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q766944"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q766944",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Fisher%27s_Hill",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q766944"
+      ]
+    }
+  ]
+}

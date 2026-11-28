@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q116385387",
+  "title": "Battle of Moshchun",
+  "summary": "battle during the 2022 Russian invasion of Ukraine",
+  "field": "politics",
+  "date": {
+    "earliest": 2022,
+    "latest": 2023,
+    "best": 2022.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q116385387"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q116385387",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Moshchun",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q110999040",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q116385387"
+      ]
+    },
+    {
+      "to": "wd_Q111015252",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q116385387"
+      ]
+    }
+  ]
+}

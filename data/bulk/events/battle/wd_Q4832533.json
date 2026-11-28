@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4832533",
+  "title": "Battle of Deligrad",
+  "summary": "battle between the Ottomans and rebels from the Serbian state in 1806",
+  "field": "politics",
+  "date": {
+    "earliest": 1806.671233,
+    "latest": 1806.673973,
+    "best": 1806.672603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4832533"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4832533",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Deligrad",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q368689",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4832533"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2890386",
+  "title": "Battle at Wischau",
+  "summary": "1805 battle of Napoleonian Wars",
+  "field": "politics",
+  "date": {
+    "earliest": 1805.906849,
+    "latest": 1805.909589,
+    "best": 1805.908219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2890386"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2890386",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Wischau",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q249232",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2890386"
+      ]
+    }
+  ]
+}

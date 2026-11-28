@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q18920218",
+  "title": "Battle of Burs",
+  "summary": "636 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 636,
+    "latest": 637,
+    "best": 636.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q18920218"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q18920218",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Burs",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q887684",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q18920218"
+      ]
+    }
+  ]
+}

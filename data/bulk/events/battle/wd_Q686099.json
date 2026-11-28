@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q686099",
+  "title": "Battle of Borny-Colombey",
+  "summary": "1870 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1870.616438,
+    "latest": 1870.619178,
+    "best": 1870.617808,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q686099"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q686099",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Borny%E2%80%93Colombey",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q46083",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q686099"
+      ]
+    }
+  ]
+}

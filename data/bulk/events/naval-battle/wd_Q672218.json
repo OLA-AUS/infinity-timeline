@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q672218",
+  "title": "Battle of the Slaak",
+  "summary": "1631 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1631.69863,
+    "latest": 1631.70137,
+    "best": 1631.7,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q672218"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q672218",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Slaak",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q164432",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q672218"
+      ]
+    }
+  ]
+}

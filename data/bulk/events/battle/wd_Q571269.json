@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q571269",
+  "title": "Battle of Vesuvius",
+  "summary": "340 BCE battle",
+  "field": "politics",
+  "date": {
+    "earliest": -340,
+    "latest": -339,
+    "best": -339.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q571269"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q571269",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Vesuvius",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q737907",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q571269"
+      ]
+    }
+  ]
+}

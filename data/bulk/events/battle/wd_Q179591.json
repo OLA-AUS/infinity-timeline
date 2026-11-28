@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q179591",
+  "title": "Battle of Cannae",
+  "summary": "major battle of the Second Punic War (216 BCE)",
+  "field": "politics",
+  "date": {
+    "earliest": -215.415301,
+    "latest": -215.412568,
+    "best": -215.413934,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q179591"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q179591",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Cannae",
+    "sitelinks": 68,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6271",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q179591"
+      ]
+    }
+  ]
+}

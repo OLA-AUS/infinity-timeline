@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2182031",
+  "title": "Battle of Siikajoki",
+  "summary": "battle on 1808-04-18",
+  "field": "politics",
+  "date": {
+    "earliest": 1808.295082,
+    "latest": 1808.297814,
+    "best": 1808.296448,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2182031"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2182031",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Siikajoki",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q736268",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2182031"
+      ]
+    }
+  ]
+}

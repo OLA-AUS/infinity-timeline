@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2436624",
+  "title": "Battle of Imbros",
+  "summary": "1918 World War I naval battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1918.052055,
+    "latest": 1918.054795,
+    "best": 1918.053425,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2436624"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2436624",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Imbros",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q899191",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2436624"
+      ]
+    }
+  ]
+}

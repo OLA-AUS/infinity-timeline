@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3850100",
+  "title": "First Silesian Uprising",
+  "summary": "Polish uprising in Upper Silesia in August 1919",
+  "field": "politics",
+  "date": {
+    "earliest": 1919.621918,
+    "latest": 1919.624658,
+    "best": 1919.623288,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3850100"
+    ]
+  },
+  "end": {
+    "earliest": 1919.643836,
+    "latest": 1919.646575,
+    "best": 1919.645205,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3850100"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3850100",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/I_Silesian_Uprising",
+    "sitelinks": 4,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q703893",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3850100"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q748219",
+  "title": "Battle of Brandy Station",
+  "summary": "1863 American Civil War battle in the Gettysburg Campaign",
+  "field": "politics",
+  "date": {
+    "earliest": 1863.435616,
+    "latest": 1863.438356,
+    "best": 1863.436986,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q748219"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q748219",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Brandy_Station",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q748219"
+      ]
+    }
+  ]
+}

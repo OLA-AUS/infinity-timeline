@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2745283",
+  "title": "Battle of Arras",
+  "summary": "1654 clash between the French and the Spanish",
+  "field": "politics",
+  "date": {
+    "earliest": 1654.641096,
+    "latest": 1654.643836,
+    "best": 1654.642466,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2745283"
+    ]
+  },
+  "end": {
+    "earliest": 1654.646575,
+    "latest": 1654.649315,
+    "best": 1654.647945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2745283"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2745283",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Arras_(1654)",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q617333",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2745283"
+      ]
+    }
+  ]
+}

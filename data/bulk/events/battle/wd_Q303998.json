@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q303998",
+  "title": "Battle of Tourcoing",
+  "summary": "1794 battle of the Flanders Campaign during the War of the First Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1794.375342,
+    "latest": 1794.378082,
+    "best": 1794.376712,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q303998"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q303998",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tourcoing",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q18817",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q303998"
+      ]
+    }
+  ]
+}

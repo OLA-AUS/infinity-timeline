@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2234632",
+  "title": "Battle of Rymnik",
+  "summary": "battle in 1789, during the Russo-Turkish war",
+  "field": "politics",
+  "date": {
+    "earliest": 1789.723288,
+    "latest": 1789.726027,
+    "best": 1789.724658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2234632"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2234632",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Rymnik",
+    "sitelinks": 24,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q123210",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2234632"
+      ]
+    },
+    {
+      "to": "wd_Q6542740",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2234632"
+      ]
+    }
+  ]
+}

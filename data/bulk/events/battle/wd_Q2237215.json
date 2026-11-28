@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2237215",
+  "title": "Battle of Rathenow",
+  "summary": "1675 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1675.452055,
+    "latest": 1675.454795,
+    "best": 1675.453425,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2237215"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2237215",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Rathenow",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q166001",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2237215"
+      ]
+    }
+  ]
+}

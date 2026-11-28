@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q695314",
+  "title": "Battle of Soor",
+  "summary": "1745 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1745.745205,
+    "latest": 1745.747945,
+    "best": 1745.746575,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q695314"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q695314",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Soor",
+    "sitelinks": 19,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q32929",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q695314"
+      ]
+    }
+  ]
+}

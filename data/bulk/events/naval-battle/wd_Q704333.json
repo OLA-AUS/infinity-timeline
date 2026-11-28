@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q704333",
+  "title": "Battle of Macau",
+  "summary": "1622 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1622.471233,
+    "latest": 1622.473973,
+    "best": 1622.472603,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q704333"
+    ]
+  },
+  "end": {
+    "earliest": 1622.476712,
+    "latest": 1622.479452,
+    "best": 1622.478082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q704333"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q704333",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Macau",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q164432",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q704333"
+      ]
+    }
+  ]
+}

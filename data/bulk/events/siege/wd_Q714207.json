@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q714207",
+  "title": "Siege of Lille",
+  "summary": "1940 Military battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1940.404372,
+    "latest": 1940.407104,
+    "best": 1940.405738,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q714207"
+    ]
+  },
+  "end": {
+    "earliest": 1940.412568,
+    "latest": 1940.415301,
+    "best": 1940.413934,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q714207"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q714207",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Lille_(1940)",
+    "sitelinks": 19,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151340",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q714207"
+      ]
+    }
+  ]
+}

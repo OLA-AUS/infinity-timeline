@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4872539",
+  "title": "Battle of Thermopylae",
+  "summary": "322 BCE battle",
+  "field": "politics",
+  "date": {
+    "earliest": -323,
+    "latest": -322,
+    "best": -322.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4872539"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4872539",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Thermopylae_(323_BC)",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q28365",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4872539"
+      ]
+    }
+  ]
+}

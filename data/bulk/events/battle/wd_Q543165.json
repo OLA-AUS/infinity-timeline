@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q543165",
+  "title": "Battle of Fort Sumter",
+  "summary": "bombardment of Fort Sumter, immediate cause and first battle of the American Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": 1861.276712,
+    "latest": 1861.279452,
+    "best": 1861.278082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q543165"
+    ]
+  },
+  "end": {
+    "earliest": 1861.282192,
+    "latest": 1861.284932,
+    "best": 1861.283562,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q543165"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q543165",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Fort_Sumter",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q8676"
+      ]
+    },
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q543165"
+      ]
+    }
+  ]
+}

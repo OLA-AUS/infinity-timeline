@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2888872",
+  "title": "Battle of Jiangling",
+  "summary": "battle between Sun Quan and Liu Bei against Cao Cao (208-209)",
+  "field": "politics",
+  "date": {
+    "earliest": 208,
+    "latest": 209,
+    "best": 208.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2888872"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2888872",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Jiangling_(208)",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q830059",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2888872"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1349891",
+  "title": "Battle of Gaixia",
+  "summary": "battle",
+  "field": "politics",
+  "date": {
+    "earliest": -202,
+    "latest": -201,
+    "best": -201.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1349891"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1349891",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Gaixia",
+    "sitelinks": 19,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1151705",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1349891"
+      ]
+    }
+  ]
+}

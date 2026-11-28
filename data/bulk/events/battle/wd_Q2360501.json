@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2360501",
+  "title": "Battle of Fombio",
+  "summary": "1796 battle of the War of the First Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1796.346995,
+    "latest": 1796.349727,
+    "best": 1796.348361,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2360501"
+    ]
+  },
+  "end": {
+    "earliest": 1796.352459,
+    "latest": 1796.355191,
+    "best": 1796.353825,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2360501"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2360501",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Fombio",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q699511",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2360501"
+      ]
+    }
+  ]
+}

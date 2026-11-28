@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q193800",
+  "name": "Juvenal",
+  "kind": "person",
+  "field": "culture",
+  "founded": {
+    "earliest": 55,
+    "latest": 56,
+    "best": 55.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q193800"
+    ]
+  },
+  "ended": {
+    "earliest": 128,
+    "latest": 300,
+    "best": 250,
+    "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q193800"
+    ]
+  },
+  "description": "early 2nd century Roman poet",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q193800",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Juvenal",
+    "sitelinks": 100,
+    "manualEdits": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1366089",
+  "title": "Battle of Fort Henry",
+  "summary": "1862 battle of the American Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": 1862.09863,
+    "latest": 1862.10137,
+    "best": 1862.1,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1366089"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1366089",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Fort_Henry",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1366089"
+      ]
+    }
+  ]
+}

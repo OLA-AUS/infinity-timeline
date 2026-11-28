@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1860316",
+  "title": "Battle of Dogger Bank",
+  "summary": "naval battle that took place on 5 August 1781",
+  "field": "politics",
+  "date": {
+    "earliest": 1781.591781,
+    "latest": 1781.594521,
+    "best": 1781.593151,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1860316"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1860316",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Dogger_Bank_(1781)",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q576292",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1860316"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q285406",
+  "title": "World's Columbian Exposition",
+  "summary": "1893 World's Fair held in Chicago, Illinois",
+  "field": "culture",
+  "date": {
+    "earliest": 1893.328767,
+    "latest": 1893.331507,
+    "best": 1893.330137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q285406"
+    ]
+  },
+  "end": {
+    "earliest": 1893.827397,
+    "latest": 1893.830137,
+    "best": 1893.828767,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q285406"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q285406",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/World%27s_Columbian_Exposition",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2405188",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q285406"
+      ]
+    }
+  ]
+}

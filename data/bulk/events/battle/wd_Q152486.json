@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q152486",
+  "title": "Battle of Poltava",
+  "summary": "decisive battle in the Great Northern War between Tsardom Russia and the Swedish Empire in 1709",
+  "field": "politics",
+  "date": {
+    "earliest": 1709.484932,
+    "latest": 1709.517808,
+    "best": 1709.486301,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q152486"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q152486",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Poltava",
+    "sitelinks": 62,
+    "conflictingValues": [
+      "+1709-06-2",
+      "+1709-07-0"
+    ],
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q151616",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q152486"
+      ]
+    }
+  ]
+}

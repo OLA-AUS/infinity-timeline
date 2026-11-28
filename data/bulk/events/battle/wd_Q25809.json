@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q25809",
+  "title": "Battle of Krasnoi",
+  "summary": "1812 battle during the French invasion of Russia",
+  "field": "politics",
+  "date": {
+    "earliest": 1812.871585,
+    "latest": 1812.874317,
+    "best": 1812.872951,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q25809"
+    ]
+  },
+  "end": {
+    "earliest": 1812.879781,
+    "latest": 1812.882514,
+    "best": 1812.881148,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q25809"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q25809",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Krasnoi",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q179250",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q25809"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q26749",
+  "title": "War of the Second Coalition",
+  "summary": "1798–1802 set of battles between the French Republic and the neighbouring monarchies",
+  "field": "politics",
+  "date": {
+    "earliest": 1798.487671,
+    "latest": 1798.490411,
+    "best": 1798.489041,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q26749"
+    ]
+  },
+  "end": {
+    "earliest": 1802.227397,
+    "latest": 1802.230137,
+    "best": 1802.228767,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q26749"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q26749",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/War_of_the_Second_Coalition",
+    "sitelinks": 46,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1963011",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q1963011"
+      ]
+    }
+  ]
+}

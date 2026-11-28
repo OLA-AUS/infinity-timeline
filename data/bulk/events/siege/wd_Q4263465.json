@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4263465",
+  "title": "Siege of Verona",
+  "summary": "541 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 541,
+    "latest": 542,
+    "best": 541.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4263465"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4263465",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Verona",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q477973",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4263465"
+      ]
+    }
+  ]
+}

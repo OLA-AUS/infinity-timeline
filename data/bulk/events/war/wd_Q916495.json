@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q916495",
+  "title": "Second Anglo-Dutch War",
+  "summary": "second conflict between England and the Dutch Republic (1665-1667)",
+  "field": "politics",
+  "date": {
+    "earliest": 1665.169863,
+    "latest": 1665.172603,
+    "best": 1665.171233,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q916495"
+    ]
+  },
+  "end": {
+    "earliest": 1667.578082,
+    "latest": 1667.580822,
+    "best": 1667.579452,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q916495"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q916495",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Second_Anglo-Dutch_War",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1431007",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q916495"
+      ]
+    }
+  ]
+}

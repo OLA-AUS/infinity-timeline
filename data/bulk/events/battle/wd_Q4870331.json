@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4870331",
+  "title": "Battle of Arelate",
+  "summary": "458 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 458,
+    "latest": 459,
+    "best": 458.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4870331"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4870331",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Arelate",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q121010008",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4870331"
+      ]
+    }
+  ]
+}

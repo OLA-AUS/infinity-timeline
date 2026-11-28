@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q49000401",
+  "title": "Battle of Dibaltum",
+  "summary": "377 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 377,
+    "latest": 378,
+    "best": 377.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q49000401"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q49000401",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Dibaltum",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1366196",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q49000401"
+      ]
+    }
+  ]
+}

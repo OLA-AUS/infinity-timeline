@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q371409",
+  "title": "Battle of Stångebro",
+  "summary": "1598 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1598.731507,
+    "latest": 1598.761644,
+    "best": 1598.732877,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q371409"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q371409",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_St%C3%A5ngebro",
+    "sitelinks": 13,
+    "conflictingValues": [
+      "+1598-09-2",
+      "+1598-10-0"
+    ],
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q924600",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q371409"
+      ]
+    }
+  ]
+}

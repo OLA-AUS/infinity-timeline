@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q212900",
+  "name": "Lehman Brothers",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1850,
+    "latest": 1851,
+    "best": 1850.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q212900"
+    ]
+  },
+  "ended": {
+    "earliest": 2008,
+    "latest": 2009,
+    "best": 2008.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q212900"
+    ]
+  },
+  "description": "defunct American financial services firm",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q212900",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lehman_Brothers",
+    "sitelinks": 50,
+    "manualEdits": false
+  }
+}

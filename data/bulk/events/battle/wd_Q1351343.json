@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1351343",
+  "title": "Battle of Cetate",
+  "summary": "1853 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1853.99726,
+    "latest": 1854,
+    "best": 1853.99863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1351343"
+    ]
+  },
+  "end": {
+    "earliest": 1854.013699,
+    "latest": 1854.016438,
+    "best": 1854.015068,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1351343"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1351343",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Cetate",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q254106",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1351343"
+      ]
+    }
+  ]
+}

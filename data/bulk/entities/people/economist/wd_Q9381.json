@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q9381",
+  "name": "Adam Smith",
+  "kind": "person",
+  "field": "economics",
+  "founded": {
+    "earliest": 1723.413699,
+    "latest": 1723.49589,
+    "best": 1723.454795,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q9381"
+    ]
+  },
+  "ended": {
+    "earliest": 1790.539726,
+    "latest": 1790.542466,
+    "best": 1790.541096,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q9381"
+    ]
+  },
+  "description": "Scottish moral philosopher and political economist (1723–1790)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q9381",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Adam_Smith",
+    "sitelinks": 227,
+    "manualEdits": false
+  }
+}

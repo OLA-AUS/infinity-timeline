@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1616748",
+  "title": "Battle of Peteroa",
+  "summary": "1556 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1556,
+    "latest": 1557,
+    "best": 1556.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1616748"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1616748",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Peteroa",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q431806",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1616748"
+      ]
+    }
+  ]
+}

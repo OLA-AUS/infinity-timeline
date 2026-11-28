@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q850778",
+  "title": "Siege of Buda",
+  "summary": "conflict",
+  "field": "politics",
+  "date": {
+    "earliest": 1849.336986,
+    "latest": 1849.339726,
+    "best": 1849.338356,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q850778"
+    ]
+  },
+  "end": {
+    "earliest": 1849.383562,
+    "latest": 1849.386301,
+    "best": 1849.384932,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q850778"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q850778",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Buda_(1849)",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q473716",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q850778"
+      ]
+    }
+  ]
+}

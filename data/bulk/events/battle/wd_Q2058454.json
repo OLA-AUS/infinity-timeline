@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2058454",
+  "title": "First Battle of Newbury",
+  "summary": "battle near Newbury, Berkshire in September 1643",
+  "field": "politics",
+  "date": {
+    "earliest": 1643.717808,
+    "latest": 1643.720548,
+    "best": 1643.719178,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2058454"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2058454",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/First_Battle_of_Newbury",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3142505",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2058454"
+      ]
+    }
+  ]
+}

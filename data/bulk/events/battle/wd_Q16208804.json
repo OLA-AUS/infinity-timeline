@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q16208804",
+  "title": "Battle of Port-en-Bessin",
+  "summary": "1944 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1944.434426,
+    "latest": 1944.437158,
+    "best": 1944.435792,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q16208804"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q16208804",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Port-en-Bessin",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q16470",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q16208804"
+      ]
+    }
+  ]
+}

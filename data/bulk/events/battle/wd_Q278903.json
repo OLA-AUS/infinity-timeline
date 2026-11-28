@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q278903",
+  "title": "Battle of Lechaeum",
+  "summary": "390 BCE battle",
+  "field": "politics",
+  "date": {
+    "earliest": -391,
+    "latest": -390,
+    "best": -390.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q278903"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q278903",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Lechaeum",
+    "sitelinks": 18,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q651008",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q278903"
+      ]
+    }
+  ]
+}

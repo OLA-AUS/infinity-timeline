@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q885253",
+  "title": "Battle of Bloody Brook",
+  "summary": "1675 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1675.712329,
+    "latest": 1675.715068,
+    "best": 1675.713699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q885253"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q885253",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bloody_Brook",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q862257",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q885253"
+      ]
+    }
+  ]
+}

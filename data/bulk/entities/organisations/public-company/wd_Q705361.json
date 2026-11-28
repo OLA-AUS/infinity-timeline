@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q705361",
+  "name": "Fresenius SE & Co. KGaA",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1912,
+    "latest": 1982,
+    "best": 1912.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q705361"
+    ]
+  },
+  "description": "German health care company",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q705361",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Fresenius_(company)",
+    "sitelinks": 26,
+    "conflictingValues": [
+      "+1912-00-0",
+      "+1981-01-0"
+    ],
+    "manualEdits": false
+  }
+}

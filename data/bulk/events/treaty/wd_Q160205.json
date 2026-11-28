@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q160205",
+  "title": "Treaty of Meerssen",
+  "summary": "treaty",
+  "field": "politics",
+  "date": {
+    "earliest": 870.6,
+    "latest": 870.60274,
+    "best": 870.60137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q160205"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q160205",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Treaty_of_Meerssen",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q708468",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q160205"
+      ]
+    }
+  ]
+}

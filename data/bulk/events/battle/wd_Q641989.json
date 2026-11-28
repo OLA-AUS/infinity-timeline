@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q641989",
+  "title": "Battle of Nyborg",
+  "summary": "1659 Swedish-Danish battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1659.868493,
+    "latest": 1659.871233,
+    "best": 1659.869863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q641989"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q641989",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Nyborg",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q654006",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q641989"
+      ]
+    }
+  ]
+}

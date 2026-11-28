@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q25303232",
+  "title": "Siege of Zadar",
+  "summary": "998 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 998,
+    "latest": 999,
+    "best": 998.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q25303232"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q25303232",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Zadar_(998)",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q933498",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q25303232"
+      ]
+    }
+  ]
+}

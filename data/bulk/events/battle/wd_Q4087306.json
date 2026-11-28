@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4087306",
+  "title": "Battle of Zvornik",
+  "summary": "1943 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1943.50411,
+    "latest": 1943.506849,
+    "best": 1943.505479,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4087306"
+    ]
+  },
+  "end": {
+    "earliest": 1943.506849,
+    "latest": 1943.509589,
+    "best": 1943.508219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4087306"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4087306",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Zvornik",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q626006",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4087306"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4870730",
+  "title": "Battle of Chinkiang",
+  "summary": "1842 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1842.550685,
+    "latest": 1842.553425,
+    "best": 1842.552055,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4870730"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4870730",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Chinkiang",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q191282",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4870730"
+      ]
+    }
+  ]
+}

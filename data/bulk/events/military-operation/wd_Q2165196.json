@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2165196",
+  "title": "Operation Atlantic",
+  "summary": "military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 1944.543716,
+    "latest": 1944.546448,
+    "best": 1944.545082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2165196"
+    ]
+  },
+  "end": {
+    "earliest": 1944.551913,
+    "latest": 1944.554645,
+    "best": 1944.553279,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2165196"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2165196",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Atlantic",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q696823",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2165196"
+      ]
+    }
+  ]
+}

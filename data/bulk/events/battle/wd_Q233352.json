@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q233352",
+  "title": "Battle of Chaeronea",
+  "summary": "battle in 86 BCE",
+  "field": "politics",
+  "date": {
+    "earliest": -86,
+    "latest": -85,
+    "best": -85.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q233352"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q233352",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Chaeronea_(86_BC)",
+    "sitelinks": 23,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1647768",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q233352"
+      ]
+    }
+  ]
+}

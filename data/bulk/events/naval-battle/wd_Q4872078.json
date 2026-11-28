@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4872078",
+  "title": "Battle of Ponza",
+  "summary": "1300 naval battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1300.449315,
+    "latest": 1300.452055,
+    "best": 1300.450685,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4872078"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4872078",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ponza_(1300)",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2599340",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4872078"
+      ]
+    }
+  ]
+}

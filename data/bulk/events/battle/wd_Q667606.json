@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q667606",
+  "title": "Battle of Laupen",
+  "summary": "battle in 1339 between Bern and Freibur",
+  "field": "politics",
+  "date": {
+    "earliest": 1339.468493,
+    "latest": 1339.471233,
+    "best": 1339.469863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q667606"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q667606",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Laupen",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q692606",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q667606"
+      ]
+    }
+  ]
+}

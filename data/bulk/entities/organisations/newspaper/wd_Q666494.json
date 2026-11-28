@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q666494",
+  "name": "Evening Standard",
+  "kind": "publication",
+  "field": "culture",
+  "founded": {
+    "earliest": 1827,
+    "latest": 1905,
+    "best": 1827.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q666494"
+    ]
+  },
+  "description": "daily tabloid newspaper in London",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q666494",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Standard_(London_newspaper)",
+    "sitelinks": 30,
+    "conflictingValues": [
+      "+1827-00-0",
+      "+1904-00-0"
+    ],
+    "manualEdits": false
+  }
+}

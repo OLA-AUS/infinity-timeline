@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1720307",
+  "title": "Battle of the Hellespont",
+  "summary": "321 BCE battle",
+  "field": "politics",
+  "date": {
+    "earliest": -321,
+    "latest": -320,
+    "best": -320.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1720307"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1720307",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Hellespont_(321_BC)",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2910041",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1720307"
+      ]
+    }
+  ]
+}

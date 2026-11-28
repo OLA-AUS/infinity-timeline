@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q747679",
+  "title": "Battle of Artemisium",
+  "summary": "480 BCE naval battle",
+  "field": "politics",
+  "date": {
+    "earliest": -480,
+    "latest": -479,
+    "best": -479.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q747679"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q747679",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Artemisium",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1122337",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q747679"
+      ]
+    }
+  ]
+}

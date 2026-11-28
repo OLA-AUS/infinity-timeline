@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2143007",
+  "title": "Siege of Hulst",
+  "summary": "1596 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1596.497268,
+    "latest": 1596.581967,
+    "best": 1596.539617,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2143007"
+    ]
+  },
+  "end": {
+    "earliest": 1596.628415,
+    "latest": 1596.631148,
+    "best": 1596.629781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2143007"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2143007",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Hulst_(1596)",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q164432",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2143007"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1207310",
+  "title": "Battle of Orsha",
+  "summary": "1514 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1514.684932,
+    "latest": 1514.687671,
+    "best": 1514.686301,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1207310"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1207310",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Orsha",
+    "sitelinks": 27,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2634927",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1207310"
+      ]
+    }
+  ]
+}

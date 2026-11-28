@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q1231063",
+  "name": "University of Juba",
+  "kind": "institution",
+  "field": "science",
+  "founded": {
+    "earliest": 1975,
+    "latest": 1978,
+    "best": 1975.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1231063"
+    ]
+  },
+  "description": "public university in South Sudan",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1231063",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/University_of_Juba",
+    "sitelinks": 31,
+    "conflictingValues": [
+      "+1975-00-0",
+      "+1977-00-0"
+    ],
+    "manualEdits": false
+  }
+}

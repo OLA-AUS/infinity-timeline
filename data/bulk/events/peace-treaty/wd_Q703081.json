@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q703081",
+  "title": "Peace of Passau",
+  "summary": "peace treaty",
+  "field": "politics",
+  "date": {
+    "earliest": 1552.584699,
+    "latest": 1552.587432,
+    "best": 1552.586066,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q703081"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q703081",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Peace_of_Passau",
+    "sitelinks": 21,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q154577",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q154577"
+      ]
+    }
+  ]
+}

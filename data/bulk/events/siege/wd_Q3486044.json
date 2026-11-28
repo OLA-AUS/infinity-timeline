@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3486044",
+  "title": "Siege of Tournai",
+  "summary": "1667 siege during the War of Devolution",
+  "field": "politics",
+  "date": {
+    "earliest": 1667.468493,
+    "latest": 1667.471233,
+    "best": 1667.469863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3486044"
+    ]
+  },
+  "end": {
+    "earliest": 1667.482192,
+    "latest": 1667.484932,
+    "best": 1667.483562,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3486044"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3486044",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Tournai_(1667)",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q25857",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3486044"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1117601",
+  "title": "Greater Poland Uprising of 1794",
+  "summary": "armed uprising of the Polish population",
+  "field": "politics",
+  "date": {
+    "earliest": 1794.915068,
+    "latest": 1795,
+    "best": 1794.957534,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1117601"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1117601",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Greater_Poland_Uprising_(1794)",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q849176",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1117601"
+      ]
+    }
+  ]
+}

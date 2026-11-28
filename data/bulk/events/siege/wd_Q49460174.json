@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q49460174",
+  "title": "Siege of Kalmar",
+  "summary": "1611 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1611.334247,
+    "latest": 1611.336986,
+    "best": 1611.335616,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q49460174"
+    ]
+  },
+  "end": {
+    "earliest": 1611.586301,
+    "latest": 1611.589041,
+    "best": 1611.587671,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q49460174"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q49460174",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Kalmar",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q631795",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q49460174"
+      ]
+    }
+  ]
+}

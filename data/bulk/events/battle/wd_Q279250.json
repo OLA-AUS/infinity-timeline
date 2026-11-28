@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q279250",
+  "title": "Battle of Baçente",
+  "summary": "1542 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1542.087671,
+    "latest": 1542.090411,
+    "best": 1542.089041,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q279250"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q279250",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ba%C3%A7ente",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2915203",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q279250"
+      ]
+    }
+  ]
+}

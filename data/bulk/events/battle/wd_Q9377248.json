@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q9377248",
+  "title": "Battle of Oroscopa",
+  "summary": "battle between Carthaginians and Numidians in 151 BCE",
+  "field": "politics",
+  "date": {
+    "earliest": -151,
+    "latest": -150,
+    "best": -150.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q9377248"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q9377248",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Oroscopa",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6334",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q9377248"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q602744",
+  "title": "Falaise Pocket",
+  "summary": "1944 engagement of the Battle of Normandy in the Second World War",
+  "field": "politics",
+  "date": {
+    "earliest": 1944.612022,
+    "latest": 1944.614754,
+    "best": 1944.613388,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q602744"
+    ]
+  },
+  "end": {
+    "earliest": 1944.636612,
+    "latest": 1944.639344,
+    "best": 1944.637978,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q602744"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q602744",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Falaise_pocket",
+    "sitelinks": 31,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q696835",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q602744"
+      ]
+    },
+    {
+      "to": "wd_Q8641370",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q602744"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q681800",
+  "title": "Peace of Münster",
+  "summary": "Peace treaty between the Dutch Republic and Spain signed on 30 January 1648, ratified on 15 May 1648",
+  "field": "politics",
+  "date": {
+    "earliest": 1648.163934,
+    "latest": 1648.166667,
+    "best": 1648.165301,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q681800"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q681800",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Peace_of_M%C3%BCnster",
+    "sitelinks": 30,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q150995",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q681800"
+      ]
+    }
+  ]
+}

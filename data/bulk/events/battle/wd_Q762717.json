@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q762717",
+  "title": "Battle of Pollentia",
+  "summary": "battle",
+  "field": "politics",
+  "date": {
+    "earliest": 402.260274,
+    "latest": 402.263014,
+    "best": 402.261644,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q762717"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q762717",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Pollentia",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3625654",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q762717"
+      ]
+    }
+  ]
+}

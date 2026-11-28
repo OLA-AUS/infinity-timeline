@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4335259",
+  "title": "Operation Grand Slam",
+  "summary": "1965 Pakistani military operation at Indian Administered Kashmir during the 2nd Indo-Pakistani war",
+  "field": "politics",
+  "date": {
+    "earliest": 1965.665753,
+    "latest": 1965.668493,
+    "best": 1965.667123,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4335259"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4335259",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Grand_Slam",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q233583",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q233583"
+      ]
+    },
+    {
+      "to": "wd_Q233583",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q4335259"
+      ]
+    }
+  ]
+}

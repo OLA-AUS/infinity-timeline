@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q111366886",
+  "title": "Battle of Hostomel",
+  "summary": "battle in Hostomel, Ukraine",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.150685,
+    "latest": 2022.153425,
+    "best": 2022.152055,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q111366886"
+    ]
+  },
+  "end": {
+    "earliest": 2022.246575,
+    "latest": 2022.249315,
+    "best": 2022.247945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q111366886"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q111366886",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Hostomel",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q110999040",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q111366886"
+      ]
+    }
+  ]
+}

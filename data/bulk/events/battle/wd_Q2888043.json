@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2888043",
+  "title": "Battle of Uji",
+  "summary": "1221 battle in Japan",
+  "field": "politics",
+  "date": {
+    "earliest": 1221.328767,
+    "latest": 1221.413699,
+    "best": 1221.371233,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2888043"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2888043",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Uji_(1221)",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1372308",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2888043"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q172916",
+  "name": "John XXI",
+  "kind": "person",
+  "field": "politics",
+  "founded": {
+    "earliest": 1210,
+    "latest": 1216,
+    "best": 1210.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q172916"
+    ]
+  },
+  "ended": {
+    "earliest": 1277.380822,
+    "latest": 1277.383562,
+    "best": 1277.382192,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q172916"
+    ]
+  },
+  "description": "pope (1276-1277)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q172916",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pope_John_XXI",
+    "sitelinks": 71,
+    "conflictingValues": [
+      "+1210-01-0",
+      "+1215-00-0"
+    ],
+    "manualEdits": false
+  }
+}

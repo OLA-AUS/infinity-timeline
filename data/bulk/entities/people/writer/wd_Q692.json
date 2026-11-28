@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q692",
+  "name": "William Shakespeare",
+  "kind": "person",
+  "field": "culture",
+  "founded": {
+    "earliest": 1564.248634,
+    "latest": 1564.330601,
+    "best": 1564.289617,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q692"
+    ]
+  },
+  "ended": {
+    "earliest": 1616.308743,
+    "latest": 1616.311475,
+    "best": 1616.310109,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q692"
+    ]
+  },
+  "description": "English playwright and poet (1564–1616)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q692",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/William_Shakespeare",
+    "sitelinks": 336,
+    "manualEdits": false
+  }
+}

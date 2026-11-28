@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q7112857",
+  "title": "Outpost Snipe",
+  "summary": "World War II location in the Second Battle of El Alamein",
+  "field": "politics",
+  "date": {
+    "earliest": 1942.816438,
+    "latest": 1942.819178,
+    "best": 1942.817808,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7112857"
+    ]
+  },
+  "end": {
+    "earliest": 1942.819178,
+    "latest": 1942.821918,
+    "best": 1942.820548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7112857"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q7112857",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Defence_of_Outpost_Snipe",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q153376",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q7112857"
+      ]
+    }
+  ]
+}

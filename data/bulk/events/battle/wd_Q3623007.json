@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3623007",
+  "title": "Battle of Al-Safra",
+  "summary": "1812 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1812,
+    "latest": 1813,
+    "best": 1812.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3623007"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3623007",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Al-Safra",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1809288",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3623007"
+      ]
+    }
+  ]
+}

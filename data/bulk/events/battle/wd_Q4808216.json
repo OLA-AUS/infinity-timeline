@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4808216",
+  "title": "Battle of Oltu",
+  "summary": "1920 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1920,
+    "latest": 1921,
+    "best": 1920.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4808216"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4808216",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Oltu",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q957586",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4808216"
+      ]
+    }
+  ]
+}

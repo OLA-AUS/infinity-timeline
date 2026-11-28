@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q384413",
+  "title": "Battle of Bilin River",
+  "summary": "1942 conflict",
+  "field": "politics",
+  "date": {
+    "earliest": 1942.131507,
+    "latest": 1942.134247,
+    "best": 1942.132877,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q384413"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q384413",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bilin_River",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q685181",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q384413"
+      ]
+    }
+  ]
+}

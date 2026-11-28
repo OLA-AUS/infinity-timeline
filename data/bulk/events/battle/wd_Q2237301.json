@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2237301",
+  "title": "Battle of Altenkirchen",
+  "summary": "1796 battle of the War of the First Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1796.423497,
+    "latest": 1796.42623,
+    "best": 1796.424863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2237301"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2237301",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Altenkirchen",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q18817",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2237301"
+      ]
+    }
+  ]
+}

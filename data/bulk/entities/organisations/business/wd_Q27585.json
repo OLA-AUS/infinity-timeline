@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q27585",
+  "name": "AOL",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1983,
+    "latest": 1986,
+    "best": 1983.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q27585"
+    ]
+  },
+  "description": "American web portal and online service provider",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q27585",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/AOL",
+    "sitelinks": 52,
+    "conflictingValues": [
+      "+1983-00-0",
+      "+1985-00-0"
+    ],
+    "manualEdits": false
+  }
+}

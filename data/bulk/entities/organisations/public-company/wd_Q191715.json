@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q191715",
+  "name": "WarnerMedia",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1990,
+    "latest": 2017,
+    "best": 1990.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q191715"
+    ]
+  },
+  "ended": {
+    "earliest": 2022.265753,
+    "latest": 2022.268493,
+    "best": 2022.267123,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q191715"
+    ]
+  },
+  "description": "former American multinational media conglomerate",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q191715",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/WarnerMedia",
+    "sitelinks": 59,
+    "conflictingValues": [
+      "+1990-01-0",
+      "+2016-00-0"
+    ],
+    "manualEdits": false
+  }
+}

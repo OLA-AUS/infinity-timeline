@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q770745",
+  "title": "Battle of Fairfield",
+  "summary": "1863 American Civil War battle in the Gettysburg Campaign",
+  "field": "politics",
+  "date": {
+    "earliest": 1863.50137,
+    "latest": 1863.50411,
+    "best": 1863.50274,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q770745"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q770745",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Fairfield",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q770745"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1118003",
+  "title": "Operation Prime Chance",
+  "summary": "1987 military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 1987.580822,
+    "latest": 1987.665753,
+    "best": 1987.623288,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1118003"
+    ]
+  },
+  "end": {
+    "earliest": 1989.413699,
+    "latest": 1989.49589,
+    "best": 1989.454795,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1118003"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1118003",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Prime_Chance",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q82664",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1118003"
+      ]
+    }
+  ]
+}

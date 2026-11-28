@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1723307",
+  "title": "Battle of Metz",
+  "summary": "1944 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1944.737705,
+    "latest": 1944.740437,
+    "best": 1944.739071,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1723307"
+    ]
+  },
+  "end": {
+    "earliest": 1944.948087,
+    "latest": 1944.95082,
+    "best": 1944.949454,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1723307"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1723307",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Metz",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2935372",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1723307"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q131969",
+  "title": "Battle of Thermopylae",
+  "summary": "battle of 480 BCE during Persian invasion of Greece",
+  "field": "politics",
+  "date": {
+    "earliest": -479.502732,
+    "latest": -479.387978,
+    "best": -479.389344,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q131969"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q131969",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Thermopylae",
+    "sitelinks": 83,
+    "conflictingValues": [
+      "-0480-07-0",
+      "-0480-08-1"
+    ],
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1122337",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q131969"
+      ]
+    }
+  ]
+}

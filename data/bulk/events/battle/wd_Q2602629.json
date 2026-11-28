@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2602629",
+  "title": "Battle of Sokolovo",
+  "summary": "1943 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1943.180822,
+    "latest": 1943.183562,
+    "best": 1943.182192,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2602629"
+    ]
+  },
+  "end": {
+    "earliest": 1943.194521,
+    "latest": 1943.19726,
+    "best": 1943.19589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2602629"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2602629",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Sokolovo",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q189266",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2602629"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q156681",
+  "title": "Battle of Sedan",
+  "summary": "1870 battle during the Franco-Prussian War",
+  "field": "politics",
+  "date": {
+    "earliest": 1870.665753,
+    "latest": 1870.668493,
+    "best": 1870.667123,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q156681"
+    ]
+  },
+  "end": {
+    "earliest": 1870.668493,
+    "latest": 1870.671233,
+    "best": 1870.669863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q156681"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q156681",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Sedan",
+    "sitelinks": 49,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q46083",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q156681"
+      ]
+    }
+  ]
+}

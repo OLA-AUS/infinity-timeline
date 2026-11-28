@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q246652",
+  "title": "Battle of Tacuarí",
+  "summary": "1811 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1811.183562,
+    "latest": 1811.186301,
+    "best": 1811.184932,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q246652"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q246652",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tacuar%C3%AD",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q7134668",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q246652"
+      ]
+    }
+  ]
+}

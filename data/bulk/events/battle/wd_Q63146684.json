@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q63146684",
+  "title": "Battles of Bedriacum",
+  "summary": "two Roman battles in 69 AD",
+  "field": "politics",
+  "date": {
+    "earliest": 69.282192,
+    "latest": 69.284932,
+    "best": 69.283562,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q63146684"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q63146684",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bedriacum",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q470596",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q63146684"
+      ]
+    }
+  ]
+}

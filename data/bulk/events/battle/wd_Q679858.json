@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q679858",
+  "title": "Battle of Dahlen",
+  "summary": "1568 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1568.314208,
+    "latest": 1568.31694,
+    "best": 1568.315574,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q679858"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q679858",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Dahlen",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q164432",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q679858"
+      ]
+    }
+  ]
+}

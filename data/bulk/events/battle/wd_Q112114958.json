@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q112114958",
+  "title": "Battle of Bakhmut",
+  "summary": "battle in the Russian invasion of Ukraine in 2022 and 2023",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.60274,
+    "latest": 2022.605479,
+    "best": 2022.60411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q112114958"
+    ]
+  },
+  "end": {
+    "earliest": 2024.016393,
+    "latest": 2024.019126,
+    "best": 2024.01776,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q112114958"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q112114958",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bakhmut",
+    "sitelinks": 41,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q111655119",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q112114958"
+      ]
+    },
+    {
+      "to": "wd_Q15860072",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q112114958"
+      ]
+    }
+  ]
+}

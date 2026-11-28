@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q21234831",
+  "title": "Battle of Sapriportis",
+  "summary": "210 BCE naval battle",
+  "field": "politics",
+  "date": {
+    "earliest": -210,
+    "latest": -209,
+    "best": -209.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q21234831"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q21234831",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Sapriportis",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6271",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q21234831"
+      ]
+    }
+  ]
+}

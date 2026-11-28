@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2568416",
+  "title": "Battle of Thessalonica",
+  "summary": "battle in 380 between the Goths and the Romans",
+  "field": "politics",
+  "date": {
+    "earliest": 380,
+    "latest": 381,
+    "best": 380.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2568416"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2568416",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Thessalonica_(380)",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1366196",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2568416"
+      ]
+    }
+  ]
+}

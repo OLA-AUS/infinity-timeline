@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q954035",
+  "name": "University of Bradford",
+  "kind": "institution",
+  "field": "science",
+  "founded": {
+    "earliest": 1832,
+    "latest": 1967,
+    "best": 1832.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q954035"
+    ]
+  },
+  "description": "University in Bradford, United Kingdom",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q954035",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/University_of_Bradford",
+    "sitelinks": 27,
+    "conflictingValues": [
+      "+1832-00-0",
+      "+1966-00-0"
+    ],
+    "manualEdits": false
+  }
+}

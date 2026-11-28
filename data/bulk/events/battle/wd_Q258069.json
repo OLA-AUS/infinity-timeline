@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q258069",
+  "title": "Battle of Segesvár",
+  "summary": "1849 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1849.578082,
+    "latest": 1849.580822,
+    "best": 1849.579452,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q258069"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q258069",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Segesv%C3%A1r",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q473716",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q258069"
+      ]
+    }
+  ]
+}

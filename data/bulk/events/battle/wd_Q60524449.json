@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q60524449",
+  "title": "Battle of Sucro",
+  "summary": "75 BCE battle of the Sertorian War",
+  "field": "politics",
+  "date": {
+    "earliest": -75,
+    "latest": -74,
+    "best": -74.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q60524449"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q60524449",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Sucro",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3778726",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q60524449"
+      ]
+    }
+  ]
+}

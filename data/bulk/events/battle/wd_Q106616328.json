@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q106616328",
+  "title": "Battle of Wolkowisk",
+  "summary": "1812 battle during Napoleon's invasion of Russia",
+  "field": "politics",
+  "date": {
+    "earliest": 1812.868852,
+    "latest": 1812.871585,
+    "best": 1812.870219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q106616328"
+    ]
+  },
+  "end": {
+    "earliest": 1812.874317,
+    "latest": 1812.877049,
+    "best": 1812.875683,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q106616328"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q106616328",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Wolkowisk",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q179250",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q106616328"
+      ]
+    }
+  ]
+}

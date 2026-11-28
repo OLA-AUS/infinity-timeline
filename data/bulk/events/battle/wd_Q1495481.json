@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1495481",
+  "title": "Battle of Stoke Field",
+  "summary": "1487 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1487.454795,
+    "latest": 1487.457534,
+    "best": 1487.456164,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1495481"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1495481",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Stoke_Field",
+    "sitelinks": 20,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q127751",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1495481"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q451476",
+  "name": "Scotiabank",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1832.243169,
+    "latest": 1997.619178,
+    "best": 1832.244536,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q451476"
+    ]
+  },
+  "description": "Canadian bank based in Toronto",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q451476",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Scotiabank",
+    "sitelinks": 27,
+    "conflictingValues": [
+      "+1832-03-3",
+      "+1997-08-1"
+    ],
+    "manualEdits": false
+  }
+}

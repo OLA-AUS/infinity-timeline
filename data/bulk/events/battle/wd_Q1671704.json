@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1671704",
+  "title": "Battle of Nemea",
+  "summary": "394 BCE land battle during the Corinthian War",
+  "field": "politics",
+  "date": {
+    "earliest": -394,
+    "latest": -393,
+    "best": -393.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1671704"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1671704",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Nemea",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q651008",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1671704"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q592752",
+  "title": "Battle of Honey Springs",
+  "summary": "1863 American Civil War battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1863.539726,
+    "latest": 1863.542466,
+    "best": 1863.541096,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q592752"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q592752",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Honey_Springs",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8676",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q592752"
+      ]
+    }
+  ]
+}

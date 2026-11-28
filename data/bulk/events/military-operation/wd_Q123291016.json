@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q123291016",
+  "title": "Operation 1027",
+  "summary": "2023 rebel military operation in Myanmar",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.819178,
+    "latest": 2023.821918,
+    "best": 2023.820548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q123291016"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q123291016",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_1027",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q110613097",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q123291016"
+      ]
+    }
+  ]
+}

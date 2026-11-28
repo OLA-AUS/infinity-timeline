@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q694983",
+  "title": "Operation Edelweiss",
+  "summary": "1942 military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 1942.556164,
+    "latest": 1942.558904,
+    "best": 1942.557534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q694983"
+    ]
+  },
+  "end": {
+    "earliest": 1942.879452,
+    "latest": 1942.882192,
+    "best": 1942.880822,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q694983"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q694983",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Edelweiss",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q189266",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q694983"
+      ]
+    }
+  ]
+}

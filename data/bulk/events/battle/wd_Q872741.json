@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q872741",
+  "title": "Battle of Seckenheim",
+  "summary": "battle during the Mainz Feud, part of the larger Bavarian War",
+  "field": "politics",
+  "date": {
+    "earliest": 1462.493151,
+    "latest": 1462.49589,
+    "best": 1462.494521,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q872741"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q872741",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Seckenheim",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q607645",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q872741"
+      ]
+    }
+  ]
+}

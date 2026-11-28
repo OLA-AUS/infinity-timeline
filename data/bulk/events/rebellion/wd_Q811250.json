@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q811250",
+  "title": "Tambov Rebellion",
+  "summary": "Russian peasant revolt (1920-1921)",
+  "field": "politics",
+  "date": {
+    "earliest": 1920.631148,
+    "latest": 1920.63388,
+    "best": 1920.632514,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q811250"
+    ]
+  },
+  "end": {
+    "earliest": 1921.413699,
+    "latest": 1921.49589,
+    "best": 1921.454795,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q811250"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q811250",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tambov_Rebellion",
+    "sitelinks": 34,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q79911",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q811250"
+      ]
+    }
+  ]
+}

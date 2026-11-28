@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1033722",
+  "title": "Battle of Łowicz",
+  "summary": "1656 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1656.647541,
+    "latest": 1656.650273,
+    "best": 1656.648907,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1033722"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1033722",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_%C5%81owicz",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q654006",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1033722"
+      ]
+    }
+  ]
+}

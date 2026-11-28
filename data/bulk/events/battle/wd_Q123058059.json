@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q123058059",
+  "title": "Battle of Sufa",
+  "summary": "2023 military engagement in Israel",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.747945,
+    "latest": 2023.832877,
+    "best": 2023.790411,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q123058059"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q123058059",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Sufa",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q122962941",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q123058059"
+      ]
+    }
+  ]
+}

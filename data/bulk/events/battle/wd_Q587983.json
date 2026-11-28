@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q587983",
+  "title": "Battle of Corinth",
+  "summary": "146 BCE battle between the Roman Republic and Corinth and its allies",
+  "field": "politics",
+  "date": {
+    "earliest": -146,
+    "latest": -145,
+    "best": -145.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q587983"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q587983",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Corinth_(146_BC)",
+    "sitelinks": 24,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6861027",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q587983"
+      ]
+    }
+  ]
+}

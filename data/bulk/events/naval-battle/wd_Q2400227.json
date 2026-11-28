@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2400227",
+  "title": "Battle of Gravelines",
+  "summary": "1588 naval battle between the English Fleet and Spanish Armada",
+  "field": "politics",
+  "date": {
+    "earliest": 1588.601093,
+    "latest": 1588.603825,
+    "best": 1588.602459,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2400227"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2400227",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Gravelines_(1588)",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q430726",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2400227"
+      ]
+    }
+  ]
+}

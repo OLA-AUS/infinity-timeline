@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q192473",
+  "title": "Battle of Adrianople",
+  "summary": "378 battle between Roman Empire and Goths",
+  "field": "politics",
+  "date": {
+    "earliest": 378.60274,
+    "latest": 378.605479,
+    "best": 378.60411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q192473"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q192473",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Adrianople",
+    "sitelinks": 52,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1366196",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q192473"
+      ]
+    }
+  ]
+}

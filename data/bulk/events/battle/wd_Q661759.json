@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q661759",
+  "title": "Battle of Sempach",
+  "summary": "1386 battle between old Switzerland confederation and Habsburg",
+  "field": "politics",
+  "date": {
+    "earliest": 1386.517808,
+    "latest": 1386.520548,
+    "best": 1386.519178,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q661759"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q661759",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Sempach",
+    "sitelinks": 20,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q692606",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q661759"
+      ]
+    }
+  ]
+}

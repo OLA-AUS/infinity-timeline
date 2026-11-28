@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q497787",
+  "title": "Battle of Liscarroll",
+  "summary": "1642 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1642.49589,
+    "latest": 1642.580822,
+    "best": 1642.538356,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q497787"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q497787",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Liscarroll",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1672808",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q497787"
+      ]
+    }
+  ]
+}

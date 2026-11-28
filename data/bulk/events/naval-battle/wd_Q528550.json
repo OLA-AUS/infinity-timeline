@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q528550",
+  "title": "Battle of Manila Bay",
+  "summary": "1898 naval battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1898.328767,
+    "latest": 1898.331507,
+    "best": 1898.330137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q528550"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q528550",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Manila_Bay",
+    "sitelinks": 24,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12583",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q528550"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q693388",
+  "title": "Battle of Prostken",
+  "summary": "1656 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1656.76776,
+    "latest": 1656.770492,
+    "best": 1656.769126,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q693388"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q693388",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Prostki",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q654006",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q693388"
+      ]
+    }
+  ]
+}

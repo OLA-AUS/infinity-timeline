@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3411181",
+  "title": "Central African Republic Civil War",
+  "summary": "conflict between the government of the Central African Republic and rebels",
+  "field": "politics",
+  "date": {
+    "earliest": 2012.939891,
+    "latest": 2012.942623,
+    "best": 2012.941257,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3411181"
+    ]
+  },
+  "end": {
+    "earliest": 2013.161644,
+    "latest": 2013.246575,
+    "best": 2013.20411,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3411181"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3411181",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Central_African_Republic_Civil_War",
+    "sitelinks": 28,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q15287550",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q3411181"
+      ]
+    }
+  ]
+}

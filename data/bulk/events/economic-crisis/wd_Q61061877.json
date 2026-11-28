@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q61061877",
+  "title": "Iranian economic crisis",
+  "summary": "economic downturn in Iran from 2024 onwards",
+  "field": "economics",
+  "date": {
+    "earliest": 2024,
+    "latest": 2025,
+    "best": 2024.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q61061877"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q61061877",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Iranian_economic_crisis",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q137612545",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q137612545"
+      ]
+    }
+  ]
+}

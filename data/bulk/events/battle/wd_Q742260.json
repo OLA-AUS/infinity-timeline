@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q742260",
+  "title": "Battle of Winceby",
+  "summary": "1643 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1643.775342,
+    "latest": 1643.778082,
+    "best": 1643.776712,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q742260"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q742260",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Winceby",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3142505",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q742260"
+      ]
+    }
+  ]
+}

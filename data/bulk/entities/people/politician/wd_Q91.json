@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q91",
+  "name": "Abraham Lincoln",
+  "kind": "person",
+  "field": "politics",
+  "founded": {
+    "earliest": 1809.115068,
+    "latest": 1809.117808,
+    "best": 1809.116438,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q91"
+    ]
+  },
+  "ended": {
+    "earliest": 1865.284932,
+    "latest": 1865.287671,
+    "best": 1865.286301,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q91"
+    ]
+  },
+  "description": "president of the United States from 1861 to 1865 (born 1809–1865)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q91",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Abraham_Lincoln",
+    "sitelinks": 297,
+    "manualEdits": false
+  }
+}

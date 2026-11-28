@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q677892",
+  "title": "Battle of Freiberg",
+  "summary": "battle in 1762 in Germany",
+  "field": "politics",
+  "date": {
+    "earliest": 1762.824658,
+    "latest": 1762.827397,
+    "best": 1762.826027,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q677892"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q677892",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Freiberg",
+    "sitelinks": 13,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q33143",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q677892"
+      ]
+    }
+  ]
+}

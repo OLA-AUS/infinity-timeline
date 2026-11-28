@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3042457",
+  "title": "Platine War",
+  "summary": "1851-1852 war between Argentina and Brazil",
+  "field": "politics",
+  "date": {
+    "earliest": 1851.627397,
+    "latest": 1851.630137,
+    "best": 1851.628767,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3042457"
+    ]
+  },
+  "end": {
+    "earliest": 1852.090164,
+    "latest": 1852.092896,
+    "best": 1852.09153,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3042457"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3042457",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Platine_War",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2672972",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3042457"
+      ]
+    },
+    {
+      "to": "wd_Q2697981",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3042457"
+      ]
+    }
+  ]
+}

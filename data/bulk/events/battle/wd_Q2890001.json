@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2890001",
+  "title": "Battle of Sigüenza",
+  "summary": "battle of the Spanish Civil War fought between August 7 and October 15, 1936",
+  "field": "politics",
+  "date": {
+    "earliest": 1936.598361,
+    "latest": 1936.601093,
+    "best": 1936.599727,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2890001"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2890001",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Sig%C3%BCenza",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q10859",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2890001"
+      ]
+    }
+  ]
+}

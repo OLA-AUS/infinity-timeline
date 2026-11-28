@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2284174",
+  "title": "Siege of Padua",
+  "summary": "1509 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1509.70411,
+    "latest": 1509.706849,
+    "best": 1509.705479,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2284174"
+    ]
+  },
+  "end": {
+    "earliest": 1509.745205,
+    "latest": 1509.747945,
+    "best": 1509.746575,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2284174"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2284174",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Padua",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q636365",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2284174"
+      ]
+    }
+  ]
+}

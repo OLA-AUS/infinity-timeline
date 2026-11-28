@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2065680",
+  "title": "Battle of Kushliki",
+  "summary": "1661 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1661.841096,
+    "latest": 1661.843836,
+    "best": 1661.842466,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2065680"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2065680",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Kushliki",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q631991",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2065680"
+      ]
+    }
+  ]
+}

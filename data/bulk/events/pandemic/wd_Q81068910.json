@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q81068910",
+  "title": "COVID-19 pandemic",
+  "summary": "pandemic caused by SARS-CoV-2 (2019–2023)",
+  "field": "medicine",
+  "date": {
+    "earliest": 2019.915068,
+    "latest": 2019.917808,
+    "best": 2019.916438,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q81068910"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q81068910",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+    "sitelinks": 215,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q107487626",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q107487626"
+      ]
+    }
+  ]
+}

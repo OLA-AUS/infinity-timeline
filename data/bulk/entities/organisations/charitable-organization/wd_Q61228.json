@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q61228",
+  "name": "Gresham's School",
+  "kind": "funder",
+  "field": "economics",
+  "founded": {
+    "earliest": 1555,
+    "latest": 1907.00274,
+    "best": 1907.00137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q61228"
+    ]
+  },
+  "description": "school in Norfolk, UK",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q61228",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gresham%27s_School",
+    "sitelinks": 19,
+    "conflictingValues": [
+      "+1555-00-0",
+      "+1907-01-0"
+    ],
+    "manualEdits": false
+  }
+}

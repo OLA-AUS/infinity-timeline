@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2890798",
+  "title": "Battle of the Windmill",
+  "summary": "1838 battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1838.863014,
+    "latest": 1838.865753,
+    "best": 1838.864384,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2890798"
+    ]
+  },
+  "end": {
+    "earliest": 1838.873973,
+    "latest": 1838.876712,
+    "best": 1838.875342,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2890798"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2890798",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_the_Windmill",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q389091",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2890798"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q666434",
+  "title": "Battle of San Germano",
+  "summary": "1815 battle during the Neapolitan War",
+  "field": "politics",
+  "date": {
+    "earliest": 1815.367123,
+    "latest": 1815.369863,
+    "best": 1815.368493,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q666434"
+    ]
+  },
+  "end": {
+    "earliest": 1815.372603,
+    "latest": 1815.375342,
+    "best": 1815.373973,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q666434"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q666434",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_San_Germano",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q298864",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q666434"
+      ]
+    }
+  ]
+}

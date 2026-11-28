@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q170265",
+  "title": "Battle of Bautzen",
+  "summary": "1813 battle during the War of the Sixth Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1813.380822,
+    "latest": 1813.383562,
+    "best": 1813.382192,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q170265"
+    ]
+  },
+  "end": {
+    "earliest": 1813.383562,
+    "latest": 1813.386301,
+    "best": 1813.384932,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q170265"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q170265",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bautzen_(1813)",
+    "sitelinks": 25,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q138107",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q170265"
+      ]
+    }
+  ]
+}

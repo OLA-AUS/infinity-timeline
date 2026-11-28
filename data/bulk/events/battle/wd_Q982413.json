@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q982413",
+  "title": "First Battle of Warsaw",
+  "summary": "1794 battle of the Kościuszko Uprising",
+  "field": "politics",
+  "date": {
+    "earliest": 1794.528767,
+    "latest": 1794.531507,
+    "best": 1794.530137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q982413"
+    ]
+  },
+  "end": {
+    "earliest": 1794.679452,
+    "latest": 1794.682192,
+    "best": 1794.680822,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q982413"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q982413",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Warsaw_(1794)",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q849176",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q982413"
+      ]
+    }
+  ]
+}

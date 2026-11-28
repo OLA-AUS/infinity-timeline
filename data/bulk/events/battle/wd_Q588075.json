@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q588075",
+  "title": "Battle of Maida",
+  "summary": "1806 battle during the War of the Third Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1806.50411,
+    "latest": 1806.506849,
+    "best": 1806.505479,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q588075"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q588075",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Maida",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q249232",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q588075"
+      ]
+    }
+  ]
+}

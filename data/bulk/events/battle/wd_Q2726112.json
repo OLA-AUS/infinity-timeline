@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2726112",
+  "title": "Battle of Bilbao",
+  "summary": "part of the Spanish Civil War (1937)",
+  "field": "politics",
+  "date": {
+    "earliest": 1937.446575,
+    "latest": 1937.449315,
+    "best": 1937.447945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2726112"
+    ]
+  },
+  "end": {
+    "earliest": 1937.463014,
+    "latest": 1937.465753,
+    "best": 1937.464384,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2726112"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2726112",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Bilbao",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q10859",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2726112"
+      ]
+    }
+  ]
+}
