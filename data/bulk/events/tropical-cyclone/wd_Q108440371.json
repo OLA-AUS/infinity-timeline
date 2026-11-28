@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q108440371",
+  "title": "Typhoon Chanthu",
+  "summary": "Western Pacific super typhoon in 2021",
+  "field": "science",
+  "date": {
+    "earliest": 2021.676712,
+    "latest": 2021.679452,
+    "best": 2021.678082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q108440371"
+    ]
+  },
+  "end": {
+    "earliest": 2021.712329,
+    "latest": 2021.715068,
+    "best": 2021.713699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q108440371"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q108440371",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Typhoon_Chanthu_(2021)",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q108661627",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q108440371"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q16208443",
+  "title": "Operation Caravan",
+  "summary": "1942 Allied raids in Libya during WWII",
+  "field": "politics",
+  "date": {
+    "earliest": 1942.665753,
+    "latest": 1942.747945,
+    "best": 1942.706849,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q16208443"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q16208443",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Caravan",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1091132",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q16208443"
+      ]
+    }
+  ]
+}

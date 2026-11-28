@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4337395",
+  "title": "Siege of Lviv",
+  "summary": "1655 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1655.731507,
+    "latest": 1655.734247,
+    "best": 1655.732877,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4337395"
+    ]
+  },
+  "end": {
+    "earliest": 1655.747945,
+    "latest": 1655.832877,
+    "best": 1655.790411,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4337395"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4337395",
+    "retrievedAt": "2026-11-28",
+    "sitelinks": 4,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q631991",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4337395"
+      ]
+    }
+  ]
+}

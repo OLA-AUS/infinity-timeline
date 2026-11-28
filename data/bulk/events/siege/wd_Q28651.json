@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q28651",
+  "title": "Siege of Bitche",
+  "summary": "1870 siege during the Franco-Prussian war",
+  "field": "politics",
+  "date": {
+    "earliest": 1870.6,
+    "latest": 1870.60274,
+    "best": 1870.60137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q28651"
+    ]
+  },
+  "end": {
+    "earliest": 1871.230137,
+    "latest": 1871.232877,
+    "best": 1871.231507,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q28651"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q28651",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Bitche",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q46083",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q28651"
+      ]
+    }
+  ]
+}

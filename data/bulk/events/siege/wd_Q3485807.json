@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3485807",
+  "title": "Siege of Alès",
+  "summary": "1629 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1629.432877,
+    "latest": 1629.435616,
+    "best": 1629.434247,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3485807"
+    ]
+  },
+  "end": {
+    "earliest": 1629.457534,
+    "latest": 1629.460274,
+    "best": 1629.458904,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3485807"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3485807",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Al%C3%A8s",
+    "sitelinks": 4,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1533027",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q1533027"
+      ]
+    },
+    {
+      "to": "wd_Q3454505",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3485807"
+      ]
+    }
+  ]
+}

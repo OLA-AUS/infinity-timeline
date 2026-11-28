@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q48854974",
+  "title": "Siege of Badajoz",
+  "summary": "1169 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1169.246575,
+    "latest": 1169.328767,
+    "best": 1169.287671,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q48854974"
+    ]
+  },
+  "end": {
+    "earliest": 1169.383562,
+    "latest": 1169.386301,
+    "best": 1169.384932,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q48854974"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q48854974",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Badajoz_(1169)",
+    "sitelinks": 4,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q123335056",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q48854974"
+      ]
+    }
+  ]
+}

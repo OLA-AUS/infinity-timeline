@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q98819110",
+  "title": "Typhoon Haishen",
+  "summary": "Pacific typhoon in 2020",
+  "field": "science",
+  "date": {
+    "earliest": 2020.666667,
+    "latest": 2020.669399,
+    "best": 2020.668033,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q98819110"
+    ]
+  },
+  "end": {
+    "earliest": 2020.691257,
+    "latest": 2020.693989,
+    "best": 2020.692623,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q98819110"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q98819110",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Typhoon_Haishen_(2020)",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q99388049",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q98819110"
+      ]
+    }
+  ]
+}

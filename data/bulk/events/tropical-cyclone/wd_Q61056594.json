@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q61056594",
+  "title": "Severe Tropical Storm Usagi",
+  "summary": "Pacific severe tropical storm in 2018",
+  "field": "science",
+  "date": {
+    "earliest": 2018.865753,
+    "latest": 2018.868493,
+    "best": 2018.867123,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q61056594"
+    ]
+  },
+  "end": {
+    "earliest": 2018.90411,
+    "latest": 2018.906849,
+    "best": 2018.905479,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q61056594"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q61056594",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tropical_Storm_Usagi_(2018)",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q61056562",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q61056562"
+      ]
+    }
+  ]
+}

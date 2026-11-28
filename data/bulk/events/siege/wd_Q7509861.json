@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q7509861",
+  "title": "Siege of Basing House",
+  "summary": "1643 siege in the First English Civil War",
+  "field": "politics",
+  "date": {
+    "earliest": 1643.832877,
+    "latest": 1643.915068,
+    "best": 1643.873973,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7509861"
+    ]
+  },
+  "end": {
+    "earliest": 1645.783562,
+    "latest": 1645.786301,
+    "best": 1645.784932,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7509861"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q7509861",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Basing_House",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q80330",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q7509861"
+      ]
+    }
+  ]
+}

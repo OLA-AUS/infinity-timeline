@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q7509985",
+  "title": "Siege of Dunkirk",
+  "summary": "1793 siege of the War of the First Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1793.643836,
+    "latest": 1793.646575,
+    "best": 1793.645205,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7509985"
+    ]
+  },
+  "end": {
+    "earliest": 1793.684932,
+    "latest": 1793.687671,
+    "best": 1793.686301,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7509985"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q7509985",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Dunkirk_(1793)",
+    "sitelinks": 4,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q207318",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q7509985"
+      ]
+    }
+  ]
+}

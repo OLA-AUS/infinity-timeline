@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q16251266",
+  "title": "Battle of Nevis",
+  "summary": "1667 naval battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1667.380822,
+    "latest": 1667.383562,
+    "best": 1667.382192,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q16251266"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q16251266",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Nevis",
+    "sitelinks": 4,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q916495",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q16251266"
+      ]
+    }
+  ]
+}

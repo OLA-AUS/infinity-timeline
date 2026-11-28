@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q28662986",
+  "title": "Battle of Hippo Regius",
+  "summary": "sea battle in 46 BC",
+  "field": "politics",
+  "date": {
+    "earliest": -46,
+    "latest": -45,
+    "best": -45.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q28662986"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q28662986",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Hippo_Regius",
+    "sitelinks": 4,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1238338",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q28662986"
+      ]
+    }
+  ]
+}

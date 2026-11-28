@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q9173074",
+  "title": "Battle of Carteia",
+  "summary": "46 BCE naval battle",
+  "field": "politics",
+  "date": {
+    "earliest": -46,
+    "latest": -45,
+    "best": -45.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q9173074"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q9173074",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Carteia_(46_BC)",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1238338",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q9173074"
+      ]
+    }
+  ]
+}

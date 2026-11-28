@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2588240",
+  "title": "Operation Manta",
+  "summary": "French military intervention in Chad 1983–1984",
+  "field": "politics",
+  "date": {
+    "earliest": 1983,
+    "latest": 1984,
+    "best": 1983.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2588240"
+    ]
+  },
+  "end": {
+    "earliest": 1984,
+    "latest": 1985,
+    "best": 1984.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2588240"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2588240",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Manta",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q611071",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2588240"
+      ]
+    }
+  ]
+}

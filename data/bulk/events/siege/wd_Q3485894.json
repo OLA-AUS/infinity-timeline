@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3485894",
+  "title": "Fall of Ghent",
+  "summary": "1745 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1745.523288,
+    "latest": 1745.526027,
+    "best": 1745.524658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3485894"
+    ]
+  },
+  "end": {
+    "earliest": 1745.534247,
+    "latest": 1745.536986,
+    "best": 1745.535616,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3485894"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3485894",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Fall_of_Ghent",
+    "sitelinks": 4,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q32929",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q3485894"
+      ]
+    }
+  ]
+}

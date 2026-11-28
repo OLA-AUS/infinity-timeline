@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q23038331",
+  "title": "2016 Chicago protest",
+  "summary": "protest against Donald Trump at a scheduled rally",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.191257,
+    "latest": 2016.193989,
+    "best": 2016.192623,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q23038331"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q23038331",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2016_Donald_Trump_Chicago_rally_protest",
+    "sitelinks": 4,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q23058648",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q23038331"
+      ]
+    }
+  ]
+}

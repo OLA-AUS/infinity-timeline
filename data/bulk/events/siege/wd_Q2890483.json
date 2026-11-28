@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2890483",
+  "title": "Siege of Fort Mackinac",
+  "summary": "engagement of the War of 1812",
+  "field": "politics",
+  "date": {
+    "earliest": 1812.540984,
+    "latest": 1812.543716,
+    "best": 1812.54235,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2890483"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2890483",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Fort_Mackinac",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q26013",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2890483"
+      ]
+    }
+  ]
+}

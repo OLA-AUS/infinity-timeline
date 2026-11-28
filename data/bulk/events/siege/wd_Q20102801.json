@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q20102801",
+  "title": "Siege of Arles",
+  "summary": "425 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 425,
+    "latest": 426,
+    "best": 425.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q20102801"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q20102801",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Arles_(425)",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q122459937",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q20102801"
+      ]
+    }
+  ]
+}

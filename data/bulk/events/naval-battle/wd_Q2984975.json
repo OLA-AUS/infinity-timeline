@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2984975",
+  "title": "Capture of USS Chesapeake",
+  "summary": "1813 naval battle between an American ship and a British ship",
+  "field": "politics",
+  "date": {
+    "earliest": 1813.413699,
+    "latest": 1813.416438,
+    "best": 1813.415068,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2984975"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2984975",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Capture_of_USS_Chesapeake",
+    "sitelinks": 4,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q26013",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2984975"
+      ]
+    }
+  ]
+}

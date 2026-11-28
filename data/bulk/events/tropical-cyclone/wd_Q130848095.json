@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q130848095",
+  "title": "Typhoon Yinxing",
+  "summary": "Pacific typhoon in 2024",
+  "field": "science",
+  "date": {
+    "earliest": 2024.838798,
+    "latest": 2024.84153,
+    "best": 2024.840164,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q130848095"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q130848095",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Typhoon_Yinxing",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q131105989",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q130848095"
+      ]
+    }
+  ]
+}

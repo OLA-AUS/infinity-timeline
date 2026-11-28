@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q125704171",
+  "title": "2024 Israeli protests",
+  "summary": "Israeli anti-government protests",
+  "field": "politics",
+  "date": {
+    "earliest": 2024,
+    "latest": 2025,
+    "best": 2024.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q125704171"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q125704171",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Israeli_hostage_deal_protests",
+    "sitelinks": 4,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q123034716",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q125704171"
+      ]
+    }
+  ]
+}

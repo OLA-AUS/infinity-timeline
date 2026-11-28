@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q96405659",
+  "title": "Siege of Zama",
+  "summary": "109 BCE siege",
+  "field": "politics",
+  "date": {
+    "earliest": -109,
+    "latest": -108,
+    "best": -108.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q96405659"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q96405659",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Zama",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q827612",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q96405659"
+      ]
+    }
+  ]
+}

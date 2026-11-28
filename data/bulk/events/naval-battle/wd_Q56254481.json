@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q56254481",
+  "title": "Battle of Lisbon",
+  "summary": "1373 naval battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1373.178082,
+    "latest": 1373.180822,
+    "best": 1373.179452,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q56254481"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q56254481",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Lisbon_(1373)",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12551",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q56254481"
+      ]
+    }
+  ]
+}

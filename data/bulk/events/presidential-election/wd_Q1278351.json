@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1278351",
+  "title": "2000 Croatian presidential election",
+  "summary": "presidential election",
+  "field": "politics",
+  "date": {
+    "earliest": 2000.062842,
+    "latest": 2000.103825,
+    "best": 2000.064208,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1278351"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1278351",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2000_Croatian_presidential_election",
+    "sitelinks": 14,
+    "conflictingValues": [
+      "+2000-01-2",
+      "+2000-02-0"
+    ],
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1262348",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q1262348"
+      ]
+    }
+  ]
+}

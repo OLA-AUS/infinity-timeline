@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q28454711",
+  "title": "2017 Mongolian presidential election",
+  "summary": "",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.482192,
+    "latest": 2017.520548,
+    "best": 2017.483562,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q28454711"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q28454711",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2017_Mongolian_presidential_election",
+    "sitelinks": 16,
+    "conflictingValues": [
+      "+2017-06-2",
+      "+2017-07-0"
+    ],
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q84026051",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q28454711"
+      ]
+    }
+  ]
+}

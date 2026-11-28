@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q26761880",
+  "title": "2016 Uzbek presidential election",
+  "summary": "presidential election",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.923497,
+    "latest": 2016.92623,
+    "best": 2016.924863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q26761880"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q26761880",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2016_Uzbek_presidential_election",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q84027041",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q26761880"
+      ]
+    }
+  ]
+}

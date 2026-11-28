@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q21009429",
+  "title": "Siege of Phalsbourg",
+  "summary": "1870 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1870.605479,
+    "latest": 1870.608219,
+    "best": 1870.606849,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q21009429"
+    ]
+  },
+  "end": {
+    "earliest": 1870.945205,
+    "latest": 1870.947945,
+    "best": 1870.946575,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q21009429"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q21009429",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Phalsbourg",
+    "sitelinks": 4,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q46083",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q21009429"
+      ]
+    }
+  ]
+}

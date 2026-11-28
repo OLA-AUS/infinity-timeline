@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q111207501",
+  "title": "Battle of Silves",
+  "summary": "1182 naval battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1182.413699,
+    "latest": 1182.49589,
+    "best": 1182.454795,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q111207501"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q111207501",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Silves_(1182)",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2993572",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q111207501"
+      ]
+    }
+  ]
+}

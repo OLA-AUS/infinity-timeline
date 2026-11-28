@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q815127",
+  "title": "Siege of Cahir Castle",
+  "summary": "1599 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1599.39726,
+    "latest": 1599.4,
+    "best": 1599.39863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q815127"
+    ]
+  },
+  "end": {
+    "earliest": 1599.405479,
+    "latest": 1599.408219,
+    "best": 1599.406849,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q815127"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q815127",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Cahir_Castle",
+    "sitelinks": 4,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1361354",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q815127"
+      ]
+    }
+  ]
+}

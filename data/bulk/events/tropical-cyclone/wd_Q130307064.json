@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q130307064",
+  "title": "Tropical Storm Pulasan",
+  "summary": "Pacific typhoon in 2024",
+  "field": "science",
+  "date": {
+    "earliest": 2024.702186,
+    "latest": 2024.704918,
+    "best": 2024.703552,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q130307064"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q130307064",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tropical_Storm_Pulasan",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q130324007",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q130307064"
+      ]
+    }
+  ]
+}

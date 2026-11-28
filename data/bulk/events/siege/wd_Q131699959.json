@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q131699959",
+  "title": "Siege of Suchdol",
+  "summary": "1402 siege in Bohemia",
+  "field": "politics",
+  "date": {
+    "earliest": 1402.978082,
+    "latest": 1402.980822,
+    "best": 1402.979452,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q131699959"
+    ]
+  },
+  "end": {
+    "earliest": 1403,
+    "latest": 1403.084932,
+    "best": 1403.042466,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q131699959"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q131699959",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Suchdol",
+    "sitelinks": 4,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12038667",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q131699959"
+      ]
+    }
+  ]
+}

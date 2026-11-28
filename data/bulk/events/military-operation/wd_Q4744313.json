@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4744313",
+  "title": "Operation Perth",
+  "summary": "2006 military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 2006.49589,
+    "latest": 2006.580822,
+    "best": 2006.538356,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4744313"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4744313",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Perth",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q182865",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4744313"
+      ]
+    }
+  ]
+}

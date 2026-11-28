@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q132146591",
+  "title": "War of the Alps",
+  "summary": "war between the Kingdom of Sardinia and the French Republic (1792-1796)",
+  "field": "politics",
+  "date": {
+    "earliest": 1792.721311,
+    "latest": 1792.724044,
+    "best": 1792.722678,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q132146591"
+    ]
+  },
+  "end": {
+    "earliest": 1796.322404,
+    "latest": 1796.325137,
+    "best": 1796.32377,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q132146591"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q132146591",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Alps_Campaign_(1792%E2%80%931796)",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q18817",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q132146591"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q967623",
+  "title": "Operation Prijedor",
+  "summary": "1942 military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 1942.131507,
+    "latest": 1942.134247,
+    "best": 1942.132877,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q967623"
+    ]
+  },
+  "end": {
+    "earliest": 1942.156164,
+    "latest": 1942.158904,
+    "best": 1942.157534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q967623"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q967623",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Prijedor",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q626006",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q967623"
+      ]
+    }
+  ]
+}

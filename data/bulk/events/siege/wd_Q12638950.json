@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q12638950",
+  "title": "Siege of the Pasargadae Hill",
+  "summary": "550 BCE siege",
+  "field": "politics",
+  "date": {
+    "earliest": -550,
+    "latest": -549,
+    "best": -549.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q12638950"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q12638950",
+    "retrievedAt": "2026-11-28",
+    "sitelinks": 4,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3281712",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q3281712"
+      ]
+    },
+    {
+      "to": "wd_Q3436196",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q12638950"
+      ]
+    }
+  ]
+}

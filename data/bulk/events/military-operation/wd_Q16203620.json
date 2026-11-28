@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q16203620",
+  "title": "Operation Beleaguer",
+  "summary": "1945 United States military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 1945,
+    "latest": 1946,
+    "best": 1945.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q16203620"
+    ]
+  },
+  "end": {
+    "earliest": 1949,
+    "latest": 1950,
+    "best": 1949.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q16203620"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q16203620",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Beleaguer",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q179975",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q16203620"
+      ]
+    }
+  ]
+}

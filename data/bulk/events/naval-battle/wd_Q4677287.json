@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4677287",
+  "title": "Fight in the Channel",
+  "summary": "1639 naval battle",
+  "field": "politics",
+  "date": {
+    "earliest": 1639.706849,
+    "latest": 1639.709589,
+    "best": 1639.708219,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4677287"
+    ]
+  },
+  "end": {
+    "earliest": 1639.709589,
+    "latest": 1639.712329,
+    "best": 1639.710959,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4677287"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4677287",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Fight_in_the_Channel",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q164432",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4677287"
+      ]
+    }
+  ]
+}

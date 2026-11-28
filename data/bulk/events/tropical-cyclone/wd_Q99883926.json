@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q99883926",
+  "title": "Hurricane Gamma",
+  "summary": "Atlantic hurricane in 2020",
+  "field": "science",
+  "date": {
+    "earliest": 2020.751366,
+    "latest": 2020.754098,
+    "best": 2020.752732,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q99883926"
+    ]
+  },
+  "end": {
+    "earliest": 2020.762295,
+    "latest": 2020.765027,
+    "best": 2020.763661,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q99883926"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q99883926",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hurricane_Gamma",
+    "sitelinks": 7,
+    "manualEdits": false
+  }
+}
