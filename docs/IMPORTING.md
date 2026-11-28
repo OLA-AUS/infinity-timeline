@@ -24,6 +24,8 @@ An item that fits several lines is filed under the first. Every Wikidata item li
 
 Dates: events use "point in time" or "start time" (whichever is more precise), else "inception"; "end time" is the end. People sit at birth and end at death; organisations at founding and end when dissolved. Deprecated values are ignored, preferred ones win, and "earliest/latest date" qualifiers widen the glowing span. Anything before `minYear` (3500 BCE) is skipped for now: the river doesn't reach deep time yet.
 
+**Calendars.** Wikidata stores many older dates in the Julian calendar. Following Wikipedia's convention, dates before the Gregorian reform (15 October 1582) stay as written (the Battle of Hastings is 14 October 1066), and Julian dates after it are converted to the modern calendar, so later dates all line up (Jacob Bernoulli: 27 December 1654 Julian → 6 January 1655).
+
 ## Running it
 
 On GitHub: **Actions → "Import all history from Wikidata" → Run workflow**, choose what (all / events / organisations / people) and a scale (start with `0.1` for a trial). It takes about 20–40 minutes for the full config and opens a pull request into `data/bulk/`.

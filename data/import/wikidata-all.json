@@ -40,14 +40,16 @@
     { "class": "Q5916", "label": "spaceflight", "field": "technology", "minSitelinks": 8, "limit": 1500 },
     { "class": "Q852190", "label": "shipwreck", "field": "technology", "minSitelinks": 8, "limit": 800 },
     { "class": "Q744913", "label": "aviation accident", "field": "technology", "minSitelinks": 8, "limit": 800 },
-    { "class": "Q159821", "label": "Olympic Games", "field": "culture", "minSitelinks": 5, "limit": 200 },
+    { "class": "Q159821", "label": "Summer Olympic Games", "field": "culture", "minSitelinks": 5, "limit": 100 },
+    { "class": "Q82414", "label": "Winter Olympic Games", "field": "culture", "minSitelinks": 5, "limit": 60 },
+    { "class": "Q19317", "label": "FIFA World Cup", "field": "culture", "minSitelinks": 5, "limit": 40 },
     { "class": "Q172754", "label": "world's fair", "field": "culture", "minSitelinks": 6, "limit": 300 }
   ],
   "organisations": [
     { "class": "Q3918", "label": "university", "field": "science", "kind": "institution", "minSitelinks": 20, "limit": 4000 },
     { "class": "Q31855", "label": "research institute", "field": "science", "kind": "institution", "minSitelinks": 10, "limit": 1500 },
     { "class": "Q5633421", "label": "scientific journal", "field": "science", "kind": "publication", "minSitelinks": 8, "limit": 800 },
-    { "class": "Q1331793", "label": "think tank", "field": "politics", "kind": "institution", "minSitelinks": 6, "limit": 800 },
+    { "class": "Q155271", "label": "think tank", "field": "politics", "kind": "institution", "minSitelinks": 6, "limit": 800 },
     { "class": "Q157031", "label": "foundation", "field": "economics", "kind": "funder", "minSitelinks": 8, "limit": 1500 },
     { "class": "Q708676", "label": "charitable organization", "field": "economics", "kind": "funder", "minSitelinks": 10, "limit": 800 },
     { "class": "Q163740", "label": "nonprofit organization", "field": "culture", "kind": "institution", "minSitelinks": 15, "limit": 1500 },
@@ -55,13 +57,13 @@
     { "class": "Q245065", "label": "intergovernmental organization", "field": "politics", "kind": "government", "minSitelinks": 8, "limit": 400 },
     { "class": "Q327333", "label": "government agency", "field": "politics", "kind": "government", "minSitelinks": 15, "limit": 1000 },
     { "class": "Q7278", "label": "political party", "field": "politics", "kind": "institution", "minSitelinks": 20, "limit": 2500 },
-    { "class": "Q507443", "label": "pharmaceutical company", "field": "medicine", "kind": "company", "minSitelinks": 8, "limit": 500 },
+    { "class": "Q19644607", "label": "pharmaceutical company", "field": "medicine", "kind": "company", "minSitelinks": 8, "limit": 500 },
     { "class": "Q22687", "label": "bank", "field": "economics", "kind": "company", "minSitelinks": 15, "limit": 800 },
     { "class": "Q891723", "label": "public company", "field": "economics", "kind": "company", "minSitelinks": 25, "limit": 2000 },
     { "class": "Q4830453", "label": "business", "field": "economics", "kind": "company", "minSitelinks": 30, "limit": 3000 },
     { "class": "Q11032", "label": "newspaper", "field": "culture", "kind": "publication", "minSitelinks": 15, "limit": 1500 },
     { "class": "Q192283", "label": "news agency", "field": "culture", "kind": "publication", "minSitelinks": 8, "limit": 200 },
-    { "class": "Q2085381", "label": "publishing company", "field": "culture", "kind": "publication", "minSitelinks": 15, "limit": 600 }
+    { "class": "Q2085381", "label": "publishing house", "field": "culture", "kind": "publication", "minSitelinks": 15, "limit": 600 }
   ],
   "people": [
     { "occupation": "Q82955", "label": "politician", "field": "politics", "minSitelinks": 40, "limit": 4000 },

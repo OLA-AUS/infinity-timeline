@@ -2,7 +2,7 @@
 // shape Wikidata's item API (wbgetentities) returns, so nothing here touches the network.
 import { describe, expect, it } from 'vitest';
 import { relationsToLinks } from './wikidata.mjs';
-import { assignItems, chunks, entityToEntity, entityToEvent, labelMatches, parseSelectionRows, relationBindings, scaled, selectionQuery, slug, statements } from './wikidataBulk.mjs';
+import { JULIAN, assignItems, chunks, jdnToGregorian, julianToJdn, toGregorianTime, entityToEntity, entityToEvent, labelMatches, parseSelectionRows, relationBindings, scaled, selectionQuery, slug, statements } from './wikidataBulk.mjs';
 import { checkEntity, checkEvent } from './validate.mjs';
 
 /** A time statement as the item API returns it. */
@@ -151,5 +151,36 @@ describe('links and helpers', () => {
     expect(slug("coup d'état")).toBe('coup-d-etat');
     expect(slug("world's fair")).toBe('world-s-fair');
     expect(chunks([1, 2, 3, 4, 5], 2)).toEqual([[1, 2], [3, 4], [5]]);
+  });
+});
+
+describe('calendars', () => {
+  const julian = (t, p = 11) => ({ rank: 'normal', mainsnak: { snaktype: 'value', datavalue: { value: { time: t, precision: p, calendarmodel: JULIAN } } } });
+
+  it('converts Julian dates after the 1582 reform to the modern calendar', () => {
+    expect(toGregorianTime('+1654-12-27T00:00:00Z', 11, JULIAN)).toBe('+1655-01-06T00:00:00Z'); // Jacob Bernoulli
+    expect(toGregorianTime('+1732-02-11T00:00:00Z', 11, JULIAN)).toBe('+1732-02-22T00:00:00Z'); // George Washington
+    expect(toGregorianTime('+1917-10-25T00:00:00Z', 11, JULIAN)).toBe('+1917-11-07T00:00:00Z'); // October Revolution
+  });
+
+  it('keeps dates before the reform as history books give them', () => {
+    expect(toGregorianTime('+1066-10-14T00:00:00Z', 11, JULIAN)).toBe('+1066-10-14T00:00:00Z'); // Battle of Hastings
+    expect(toGregorianTime('+1582-10-04T00:00:00Z', 11, JULIAN)).toBe('+1582-10-04T00:00:00Z'); // last Julian day in Rome
+  });
+
+  it('leaves Gregorian dates, coarse precision and BCE alone', () => {
+    expect(toGregorianTime('+1700-01-01T00:00:00Z', 11, 'http://www.wikidata.org/entity/Q1985727')).toBe('+1700-01-01T00:00:00Z');
+    expect(toGregorianTime('+1700-00-00T00:00:00Z', 9, JULIAN)).toBe('+1700-00-00T00:00:00Z');
+    expect(toGregorianTime('-0044-03-15T00:00:00Z', 11, JULIAN)).toBe('-0044-03-15T00:00:00Z');
+  });
+
+  it('round-trips day numbers at the reform', () => {
+    expect(jdnToGregorian(julianToJdn(1582, 10, 5))).toEqual({ y: 1582, m: 10, d: 15 }); // the day after 4 Oct (Julian) was 15 Oct (Gregorian)
+  });
+
+  it('is used for people and their qualifiers', () => {
+    const e = entity('Q6527', 'Jacob Bernoulli', { P569: [julian('+1654-12-27T00:00:00Z')] });
+    const en = entityToEntity(e, { ...opts, kind: 'person', field: 'science' });
+    expect(Math.floor(en.founded.best)).toBe(1655);
   });
 });
