@@ -28,8 +28,8 @@ A 3D community-edited timeline of human history. Every claim shows who made it, 
 - Camera during expand/collapse is applied in a layout effect in the same React update that moves the meshes (see `pending` in River.tsx) — moving it in useFrame first causes one-frame jitter. `SearchBar.tsx` — the search dock along the bottom (closed = one bar; open = hot lists + help before typing, results + field filters once you type; "/" opens it); `ClaimMap.tsx` — mind map; `DateExplain.tsx`; `SourcePanel.tsx` — provenance; `OpinionChart.tsx`; `AISnapshots.tsx`; `SpacesPanel.tsx` — My spaces drawer; `PersonalEventPanel.tsx` — stories, world links, date proposals for a personal event (in the claim map side panel)
 - Topic rivers: `TopicRiver.tsx` (3D, shown instead of the main river while a claim map is open), `TopicStrip.tsx` (glide strip + relevance slider), `EventLinks.tsx` (link list + votes). State (anchor, topicPos, trail) lives in App.tsx.
 - Every 3D position goes through the current `TimeScale` (`place()` in RiverSpans.tsx) — never call `yearToS` directly in the scene.
-- `scripts/` — `import-wikidata-ww2.mjs` (+ `lib/wikidata.mjs`), `validate-data.mjs` (+ `lib/validate.mjs`), `make-date.mjs`
-- `.github/workflows/` — `ci.yml` (PRs), `import-wikidata.yml` (monthly re-import PR), `deploy.yml` (optional GitHub Pages, manual only)
+- `scripts/` — `import-wikidata-ww2.mjs` (+ `lib/wikidata.mjs`), `import-wikidata-all.mjs` (+ `lib/wikidataBulk.mjs`; config `data/import/wikidata-all.json`; writes `data/bulk/`, NOT loaded by the site until per-period streaming exists — see `docs/IMPORTING.md`), `validate-data.mjs` (+ `lib/validate.mjs`), `make-date.mjs`
+- `.github/workflows/` — `ci.yml` (PRs), `import-wikidata.yml` (monthly re-import PR), `import-wikidata-all.yml` (manual all-history import PR), `deploy.yml` (optional GitHub Pages, manual only)
 - Hosting: Render static site built from `main` (`npm ci && npm run build`, publish `dist`). Keep `base` at `/` for Render.
 
 ## Screen layout (keep the river's room)
@@ -37,7 +37,7 @@ A 3D community-edited timeline of human history. Every claim shows who made it, 
 - Claim map on phones: opens zoomed out to fit every bubble; details live in a bottom sheet that starts tucked away and slides up over the strip when a bubble (or the centre) is tapped.
 
 ## Commands
-`npm run dev` · `npm test` · `npm run build` · `npm run check` (validate + test + build) · `npm run validate:data` · `npm run import:ww2` · `npm run date -- 1944-06-06`
+`npm run dev` · `npm test` · `npm run build` · `npm run check` (validate + test + build) · `npm run validate:data` · `npm run import:ww2` · `npm run import:all -- --scale 0.1 --dry-run` · `npm run date -- 1944-06-06`
 On Windows Git Bash, set `MSYS_NO_PATHCONV=1` when passing `BASE_PATH=/repo/` to a build, or the path gets mangled.
 
 ## Next tasks (Phase 1)
@@ -45,4 +45,4 @@ On Windows Git Bash, set `MSYS_NO_PATHCONV=1` when passing `BASE_PATH=/repo/` to
 2. Voting with separate agree / well-sourced signals.
 3. Edit history UI and "view as of date".
 4. OpenAlex importer (Wikidata WW2 importer done); topics/claims as data files so date disputes can be opened by PR.
-5. Level-of-detail *streaming* (load data per expanded period) once data outgrows one bundle; the scale bar, expandable periods, fan-out rings, importance and search are done.
+5. **Next:** level-of-detail *streaming* — build `data/bulk/` into per-period files fetched as you travel/expand (top items always loaded; entities need LOD too), plus a lazy search index. Required before bulk data shows on the river; the scale bar, expandable periods, fan-out rings, importance and search are done.

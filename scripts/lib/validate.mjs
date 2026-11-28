@@ -12,7 +12,7 @@ export const SOURCE_TYPES = ['meta_analysis', 'rct', 'peer_reviewed', 'book', 'p
 
 const EVENT_KEYS = ['$schema', 'id', 'title', 'summary', 'field', 'date', 'end', 'topicIds', 'links', 'provenance'];
 const LINK_KEYS = ['to', 'type', 'note', 'sources'];
-const ENTITY_KEYS = ['$schema', 'id', 'name', 'kind', 'field', 'founded', 'description'];
+const ENTITY_KEYS = ['$schema', 'id', 'name', 'kind', 'field', 'founded', 'ended', 'description', 'provenance'];
 const SOURCE_KEYS = ['$schema', 'id', 'title', 'type', 'publishedAt', 'authorIds', 'institutionId', 'funderIds', 'conflictOfInterest', 'retracted', 'url'];
 const PROVENANCE_KEYS = ['importedFrom', 'qid', 'retrievedAt', 'wikipedia', 'sitelinks', 'manualEdits', 'conflictingValues'];
 
@@ -55,6 +55,18 @@ export function checkFuzzyDate(d, where) {
   return errs;
 }
 
+/** Where an imported record came from (events and entities share the same shape). */
+function checkProvenance(p) {
+  const errs = [];
+  if (p === undefined) return errs;
+  if (!['wikidata', 'manual'].includes(p.importedFrom)) errs.push('provenance.importedFrom must be "wikidata" or "manual"');
+  if (p.importedFrom === 'wikidata' && !/^Q\d+$/.test(p.qid ?? '')) errs.push('provenance.qid must look like Q12345');
+  if (p.manualEdits !== undefined && typeof p.manualEdits !== 'boolean') errs.push('provenance.manualEdits must be true or false');
+  if (p.sitelinks !== undefined && !(Number.isInteger(p.sitelinks) && p.sitelinks >= 0)) errs.push('provenance.sitelinks must be a whole number');
+  errs.push(...unknownKeys(p, PROVENANCE_KEYS, 'provenance'));
+  return errs;
+}
+
 export function checkEvent(ev, fileBase) {
   const errs = [];
   if (!isStr(ev.id) || !ID.test(ev.id)) errs.push('id must be letters, digits and underscores, starting with a letter');
@@ -82,13 +94,7 @@ export function checkEvent(ev, fileBase) {
       });
   }
   const p = ev.provenance;
-  if (p !== undefined) {
-    if (!['wikidata', 'manual'].includes(p.importedFrom)) errs.push('provenance.importedFrom must be "wikidata" or "manual"');
-    if (p.importedFrom === 'wikidata' && !/^Q\d+$/.test(p.qid ?? '')) errs.push('provenance.qid must look like Q12345');
-    if (p.manualEdits !== undefined && typeof p.manualEdits !== 'boolean') errs.push('provenance.manualEdits must be true or false');
-    if (p.sitelinks !== undefined && !(Number.isInteger(p.sitelinks) && p.sitelinks >= 0)) errs.push('provenance.sitelinks must be a whole number');
-    errs.push(...unknownKeys(p, PROVENANCE_KEYS, 'provenance'));
-  }
+  errs.push(...checkProvenance(p));
   // The file name must match the id (or the Wikidata id for imports) so files are easy to find.
   const expected = [ev.id, p?.qid].filter(Boolean);
   if (fileBase && !expected.includes(fileBase)) errs.push(`file name should be ${expected.map((e) => e + '.json').join(' or ')}`);
@@ -105,6 +111,11 @@ export function checkEntity(en, fileBase) {
   if (!FIELDS.includes(en.field)) errs.push(`field must be one of ${FIELDS.join(', ')}`);
   if (typeof en.description !== 'string') errs.push('description must be text');
   errs.push(...checkFuzzyDate(en.founded, 'founded'));
+  if (en.ended !== undefined) {
+    errs.push(...checkFuzzyDate(en.ended, 'ended'));
+    if (isNum(en.ended?.best) && isNum(en.founded?.best) && en.ended.best < en.founded.best) errs.push('ended.best is before founded.best');
+  }
+  errs.push(...checkProvenance(en.provenance));
   if (fileBase && fileBase !== en.id) errs.push(`file name should be ${en.id}.json`);
   errs.push(...unknownKeys(en, ENTITY_KEYS, 'entity'));
   errs.push(...personalIdErrors(en));
@@ -158,7 +169,7 @@ export function checkReferences(files) {
       }
     }
     if (f.kind === 'entity') {
-      for (const id of d.founded?.sources ?? []) if (!sourceOk(id)) errs.push({ path: f.path, message: `source "${id}" not found` });
+      for (const id of [...(d.founded?.sources ?? []), ...(d.ended?.sources ?? [])]) if (!sourceOk(id)) errs.push({ path: f.path, message: `source "${id}" not found` });
     }
     if (f.kind === 'source') {
       for (const id of [...(d.authorIds ?? []), ...(d.funderIds ?? []), ...(d.institutionId ? [d.institutionId] : [])]) {

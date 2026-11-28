@@ -10,7 +10,8 @@
     "validate:data": "node scripts/validate-data.mjs",
     "import:ww2": "node scripts/import-wikidata-ww2.mjs",
     "check": "npm run validate:data && npm test && npm run build",
-    "date": "node scripts/make-date.mjs"
+    "date": "node scripts/make-date.mjs",
+    "import:all": "node scripts/import-wikidata-all.mjs"
   },
   "license": "AGPL-3.0-or-later",
   "dependencies": {
