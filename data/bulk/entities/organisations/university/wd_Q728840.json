@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q728840",
+  "name": "University of Pardubice",
+  "kind": "institution",
+  "field": "science",
+  "founded": {
+    "earliest": 1950,
+    "latest": 1972.002732,
+    "best": 1972.001366,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q728840"
+    ]
+  },
+  "description": "university in the Czech Republic",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q728840",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/University_of_Pardubice",
+    "sitelinks": 14,
+    "conflictingValues": [
+      "+1950-00-0",
+      "+1972-01-0"
+    ],
+    "manualEdits": false
+  }
+}

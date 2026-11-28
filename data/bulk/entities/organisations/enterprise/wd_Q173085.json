@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q173085",
+  "name": "De Tomaso",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1959,
+    "latest": 2020,
+    "best": 1959.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q173085"
+    ]
+  },
+  "ended": {
+    "earliest": 2012,
+    "latest": 2013,
+    "best": 2012.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q173085"
+    ]
+  },
+  "description": "Italian car-manufacturing company",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q173085",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/De_Tomaso",
+    "sitelinks": 31,
+    "conflictingValues": [
+      "+1959-01-0",
+      "+2019-00-0"
+    ],
+    "manualEdits": false
+  }
+}

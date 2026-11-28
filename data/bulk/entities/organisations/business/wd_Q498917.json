@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q498917",
+  "name": "Tata Daewoo",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 2002,
+    "latest": 2005,
+    "best": 2002.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q498917"
+    ]
+  },
+  "description": "automotive company",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q498917",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tata_Daewoo",
+    "sitelinks": 27,
+    "conflictingValues": [
+      "+2002-00-0",
+      "+2004-01-0"
+    ],
+    "manualEdits": false
+  }
+}

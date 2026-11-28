@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q263064",
+  "name": "University of California, Santa Barbara",
+  "kind": "institution",
+  "field": "science",
+  "founded": {
+    "earliest": 1891,
+    "latest": 1910,
+    "best": 1891.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q263064"
+    ]
+  },
+  "description": "public university near Goleta, California, United States and part of the University of California system",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q263064",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/University_of_California,_Santa_Barbara",
+    "sitelinks": 52,
+    "conflictingValues": [
+      "+1891-00-0",
+      "+1909-00-0"
+    ],
+    "manualEdits": false
+  }
+}

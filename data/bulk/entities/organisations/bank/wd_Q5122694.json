@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q5122694",
+  "name": "Citizens Financial Group",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1828,
+    "latest": 1955,
+    "best": 1828.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q5122694"
+    ]
+  },
+  "description": "American bank headquartered in Providence, Rhode Island",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q5122694",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Citizens_Financial_Group",
+    "sitelinks": 12,
+    "conflictingValues": [
+      "+1828-00-0",
+      "+1871-00-0",
+      "+1954-00-0"
+    ],
+    "manualEdits": false
+  }
+}

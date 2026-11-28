@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q1337797",
+  "name": "Office Depot",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1986,
+    "latest": 1988,
+    "best": 1986.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1337797"
+    ]
+  },
+  "description": "multinational stationery retail chain",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1337797",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Office_Depot",
+    "sitelinks": 22,
+    "conflictingValues": [
+      "+1986-01-0",
+      "+1987-01-0"
+    ],
+    "manualEdits": false
+  }
+}

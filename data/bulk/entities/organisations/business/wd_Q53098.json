@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q53098",
+  "name": "Adler",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1880,
+    "latest": 1908,
+    "best": 1880.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q53098"
+    ]
+  },
+  "ended": {
+    "earliest": 1992,
+    "latest": 1993,
+    "best": 1992.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q53098"
+    ]
+  },
+  "description": "1900-1957 automobile and motorcycle manufacturer in Germany",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q53098",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Adler_(cars_and_motorcycle)",
+    "sitelinks": 24,
+    "conflictingValues": [
+      "+1880-00-0",
+      "+1895-00-0",
+      "+1907-00-0"
+    ],
+    "manualEdits": false
+  }
+}

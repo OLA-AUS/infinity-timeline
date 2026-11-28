@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q3915401",
+  "name": "Egerton University",
+  "kind": "institution",
+  "field": "science",
+  "founded": {
+    "earliest": 1939,
+    "latest": 1988,
+    "best": 1939.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3915401"
+    ]
+  },
+  "description": "public university in Kenya",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3915401",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Egerton_University",
+    "sitelinks": 13,
+    "conflictingValues": [
+      "+1939-01-0",
+      "+1987-01-0"
+    ],
+    "manualEdits": false
+  }
+}

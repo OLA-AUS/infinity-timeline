@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q705042",
+  "name": "Villeroy & Boch",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1748,
+    "latest": 1837,
+    "best": 1748.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q705042"
+    ]
+  },
+  "description": "German manufacturer of ceramics",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q705042",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Villeroy_%26_Boch",
+    "sitelinks": 24,
+    "conflictingValues": [
+      "+1748-01-0",
+      "+1836-00-0"
+    ],
+    "manualEdits": false
+  }
+}

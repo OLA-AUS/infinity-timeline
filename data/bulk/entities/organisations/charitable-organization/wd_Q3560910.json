@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q3560910",
+  "name": "Highgate School",
+  "kind": "funder",
+  "field": "economics",
+  "founded": {
+    "earliest": 1565,
+    "latest": 1918.00274,
+    "best": 1918.00137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3560910"
+    ]
+  },
+  "description": "school in Haringey, UK",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3560910",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Highgate_School",
+    "sitelinks": 9,
+    "conflictingValues": [
+      "+1565-00-0",
+      "+1918-01-0"
+    ],
+    "manualEdits": false
+  }
+}

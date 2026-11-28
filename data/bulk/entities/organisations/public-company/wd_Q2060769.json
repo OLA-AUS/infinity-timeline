@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q2060769",
+  "name": "Beijing Yanjing Brewery",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1980,
+    "latest": 1998,
+    "best": 1980.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2060769"
+    ]
+  },
+  "description": "brewery in Shunyi, Beijing",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2060769",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Beijing_Yanjing_Brewery",
+    "sitelinks": 15,
+    "conflictingValues": [
+      "+1980-01-0",
+      "+1997-00-0"
+    ],
+    "manualEdits": false
+  }
+}

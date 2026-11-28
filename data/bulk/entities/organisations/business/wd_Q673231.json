@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q673231",
+  "name": "Ineos",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1998,
+    "latest": 2012,
+    "best": 1998.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q673231"
+    ]
+  },
+  "description": "privately owned multinational chemicals company",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q673231",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ineos",
+    "sitelinks": 26,
+    "conflictingValues": [
+      "+1998-00-0",
+      "+2011-00-0"
+    ],
+    "manualEdits": false
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q795473",
+  "name": "Ahold",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1887,
+    "latest": 2017,
+    "best": 1887.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q795473"
+    ]
+  },
+  "ended": {
+    "earliest": 2016,
+    "latest": 2017,
+    "best": 2016.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q795473"
+    ]
+  },
+  "description": "company",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q795473",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ahold",
+    "sitelinks": 23,
+    "conflictingValues": [
+      "+1887-00-0",
+      "+2016-00-0"
+    ],
+    "manualEdits": false
+  }
+}

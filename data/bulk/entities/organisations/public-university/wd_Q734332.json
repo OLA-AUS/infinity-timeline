@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q734332",
+  "name": "University of New Caledonia",
+  "kind": "institution",
+  "field": "science",
+  "founded": {
+    "earliest": 1987,
+    "latest": 2000,
+    "best": 1987.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q734332"
+    ]
+  },
+  "description": "university",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q734332",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/University_of_New_Caledonia",
+    "sitelinks": 11,
+    "conflictingValues": [
+      "+1987-00-0",
+      "+1999-00-0"
+    ],
+    "manualEdits": false
+  }
+}

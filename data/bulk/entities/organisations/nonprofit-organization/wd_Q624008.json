@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q624008",
+  "name": "National Building Museum",
+  "kind": "institution",
+  "field": "culture",
+  "founded": {
+    "earliest": 1887,
+    "latest": 1981,
+    "best": 1887.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q624008"
+    ]
+  },
+  "description": "museum in Washington, D.C.",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q624008",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/National_Building_Museum",
+    "sitelinks": 13,
+    "conflictingValues": [
+      "+1887-00-0",
+      "+1980-00-0"
+    ],
+    "manualEdits": false
+  }
+}

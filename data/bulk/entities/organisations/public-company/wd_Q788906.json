@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q788906",
+  "name": "Rex Airlines",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 2002,
+    "latest": 2003,
+    "best": 2002.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q788906"
+    ]
+  },
+  "description": "regional airline based in New South Wales, Australia",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q788906",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rex_Airlines",
+    "sitelinks": 20,
+    "manualEdits": false
+  }
+}

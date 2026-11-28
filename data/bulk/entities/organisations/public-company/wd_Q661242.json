@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q661242",
+  "name": "SkyEurope Airlines",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 2001,
+    "latest": 2002,
+    "best": 2001.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q661242"
+    ]
+  },
+  "ended": {
+    "earliest": 2009.665753,
+    "latest": 2009.668493,
+    "best": 2009.667123,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q661242"
+    ]
+  },
+  "description": "Austrian-Slovak low-cost airline headquartered in Bratislava (2001-2009)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q661242",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/SkyEurope",
+    "sitelinks": 21,
+    "manualEdits": false
+  }
+}

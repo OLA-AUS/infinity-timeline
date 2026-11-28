@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q1957240",
+  "name": "Moravian Library",
+  "kind": "publication",
+  "field": "culture",
+  "founded": {
+    "earliest": 1806,
+    "latest": 1809,
+    "best": 1806.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1957240"
+    ]
+  },
+  "description": "the second biggest library in the Czech Republic",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1957240",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Moravian_Library",
+    "sitelinks": 9,
+    "conflictingValues": [
+      "+1806-00-0",
+      "+1808-00-0"
+    ],
+    "manualEdits": false
+  }
+}

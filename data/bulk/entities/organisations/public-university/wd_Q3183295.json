@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q3183295",
+  "name": "University of Derby",
+  "kind": "institution",
+  "field": "science",
+  "founded": {
+    "earliest": 1851,
+    "latest": 1993,
+    "best": 1851.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3183295"
+    ]
+  },
+  "description": "university in Derby, United Kingdom",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3183295",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/University_of_Derby",
+    "sitelinks": 19,
+    "conflictingValues": [
+      "+1851-00-0",
+      "+1992-00-0"
+    ],
+    "manualEdits": false
+  }
+}

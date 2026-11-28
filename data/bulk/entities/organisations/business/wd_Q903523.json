@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q903523",
+  "name": "Janssen Pharmaceutica",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1934.808219,
+    "latest": 1954,
+    "best": 1934.809589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q903523"
+    ]
+  },
+  "description": "Subsidiary of Johnson & Johnson",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q903523",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Janssen_Pharmaceuticals",
+    "sitelinks": 25,
+    "conflictingValues": [
+      "+1934-10-2",
+      "+1953-01-0"
+    ],
+    "manualEdits": false
+  }
+}

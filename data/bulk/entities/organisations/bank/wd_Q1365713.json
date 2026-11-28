@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q1365713",
+  "name": "Stockholms Banco",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1656.912568,
+    "latest": 1656.915301,
+    "best": 1656.913934,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1365713"
+    ]
+  },
+  "ended": {
+    "earliest": 1667,
+    "latest": 1668,
+    "best": 1667.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1365713"
+    ]
+  },
+  "description": "bank",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1365713",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Stockholms_Banco",
+    "sitelinks": 11,
+    "manualEdits": false
+  }
+}

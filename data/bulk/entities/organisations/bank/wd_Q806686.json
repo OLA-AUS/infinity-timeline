@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q806686",
+  "name": "Bank of New York",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 1784.437158,
+    "latest": 1784.439891,
+    "best": 1784.438525,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q806686"
+    ]
+  },
+  "ended": {
+    "earliest": 1989,
+    "latest": 1990,
+    "best": 1989.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q806686"
+    ]
+  },
+  "description": "former US bank",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q806686",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bank_of_New_York",
+    "sitelinks": 8,
+    "manualEdits": false
+  }
+}

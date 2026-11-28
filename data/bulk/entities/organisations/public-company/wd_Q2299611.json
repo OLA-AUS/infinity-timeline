@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q2299611",
+  "name": "Yelp",
+  "kind": "company",
+  "field": "economics",
+  "founded": {
+    "earliest": 2004,
+    "latest": 2005,
+    "best": 2004.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2299611"
+    ]
+  },
+  "description": "American company directory service and online review forum",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2299611",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Yelp",
+    "sitelinks": 24,
+    "manualEdits": false
+  }
+}

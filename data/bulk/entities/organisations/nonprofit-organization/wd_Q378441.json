@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q378441",
+  "name": "EURid",
+  "kind": "institution",
+  "field": "culture",
+  "founded": {
+    "earliest": 2003.265753,
+    "latest": 2003.487671,
+    "best": 2003.267123,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q378441"
+    ]
+  },
+  "description": "domain name registry for the .eu top level domain",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q378441",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/EURid",
+    "sitelinks": 12,
+    "conflictingValues": [
+      "+2003-04-0",
+      "+2003-06-2"
+    ],
+    "manualEdits": false
+  }
+}
