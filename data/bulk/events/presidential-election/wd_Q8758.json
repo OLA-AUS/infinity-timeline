@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q8758",
+  "title": "2006 Venezuelan presidential election",
+  "summary": "presidential election of Venezuela",
+  "field": "politics",
+  "date": {
+    "earliest": 2006.920548,
+    "latest": 2006.923288,
+    "best": 2006.921918,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q8758"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q8758",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2006_Venezuelan_presidential_election",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q8754",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q8754"
+      ]
+    }
+  ]
+}

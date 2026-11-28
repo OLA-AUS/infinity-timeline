@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q97523166",
+  "title": "Battle of Tabarka",
+  "summary": "battle",
+  "field": "politics",
+  "date": {
+    "earliest": 700,
+    "latest": 710,
+    "best": 705,
+    "precision": "decade",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q97523166"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q97523166",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_El_Jem",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q925960",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q97523166"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q7096941",
+  "title": "Operation Crescent Wind",
+  "summary": "2001 military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 2001.764384,
+    "latest": 2001.767123,
+    "best": 2001.765753,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7096941"
+    ]
+  },
+  "end": {
+    "earliest": 2001.915068,
+    "latest": 2002,
+    "best": 2001.957534,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7096941"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q7096941",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_Crescent_Wind",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q182865",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q7096941"
+      ]
+    }
+  ]
+}

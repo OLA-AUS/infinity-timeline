@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q12288864",
+  "title": "Niš operation",
+  "summary": "1944 military operation",
+  "field": "politics",
+  "date": {
+    "earliest": 1944,
+    "latest": 1945,
+    "best": 1944.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q12288864"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q12288864",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ni%C5%A1_operation",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q626006",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q12288864"
+      ]
+    }
+  ]
+}

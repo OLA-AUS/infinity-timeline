@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q5708031",
+  "title": "Siege of Atella",
+  "summary": "1496 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1496.415301,
+    "latest": 1496.497268,
+    "best": 1496.456284,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q5708031"
+    ]
+  },
+  "end": {
+    "earliest": 1496.497268,
+    "latest": 1496.581967,
+    "best": 1496.539617,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q5708031"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q5708031",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Atella",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1355145",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q5708031"
+      ]
+    }
+  ]
+}

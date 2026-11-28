@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q126454315",
+  "title": "Siege of Lindholmen",
+  "summary": "siege between the Hanseatic League and Denmark",
+  "field": "politics",
+  "date": {
+    "earliest": 1368,
+    "latest": 1369,
+    "best": 1368.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q126454315"
+    ]
+  },
+  "end": {
+    "earliest": 1369.643836,
+    "latest": 1369.646575,
+    "best": 1369.645205,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q126454315"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q126454315",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Lindholmen",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q317210",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q126454315"
+      ]
+    }
+  ]
+}

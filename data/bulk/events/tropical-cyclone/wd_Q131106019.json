@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q131106019",
+  "title": "Typhoon Man-yi",
+  "summary": "Pacific typhoon in 2024",
+  "field": "science",
+  "date": {
+    "earliest": 2024.855191,
+    "latest": 2024.857923,
+    "best": 2024.856557,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q131106019"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q131106019",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Typhoon_Man-yi",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q131150264",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q131106019"
+      ]
+    }
+  ]
+}

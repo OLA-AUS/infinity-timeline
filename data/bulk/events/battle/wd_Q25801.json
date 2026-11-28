@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q25801",
+  "title": "Battle of Našice",
+  "summary": "battle of World War II",
+  "field": "politics",
+  "date": {
+    "earliest": 1944.877049,
+    "latest": 1944.879781,
+    "best": 1944.878415,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q25801"
+    ]
+  },
+  "end": {
+    "earliest": 1944.896175,
+    "latest": 1944.898907,
+    "best": 1944.897541,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q25801"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q25801",
+    "retrievedAt": "2026-11-28",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q626006",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q25801"
+      ]
+    }
+  ]
+}

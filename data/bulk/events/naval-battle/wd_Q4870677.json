@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4870677",
+  "title": "Battle of Castlehaven",
+  "summary": "1601 battle between English and Irish forces in County Cork",
+  "field": "politics",
+  "date": {
+    "earliest": 1601.928767,
+    "latest": 1601.931507,
+    "best": 1601.930137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4870677"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4870677",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Castlehaven",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1361354",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4870677"
+      ]
+    }
+  ]
+}

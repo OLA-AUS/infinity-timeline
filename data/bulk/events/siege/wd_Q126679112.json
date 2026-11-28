@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q126679112",
+  "title": "Siege of Helsingborg",
+  "summary": "siege in Helsingborg between Swedish, Hanseatic and Danish forces",
+  "field": "politics",
+  "date": {
+    "earliest": 1368,
+    "latest": 1369,
+    "best": 1368.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q126679112"
+    ]
+  },
+  "end": {
+    "earliest": 1369.665753,
+    "latest": 1369.747945,
+    "best": 1369.706849,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q126679112"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q126679112",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Helsingborg_(1368%E2%80%931369)",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q317210",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q126679112"
+      ]
+    }
+  ]
+}

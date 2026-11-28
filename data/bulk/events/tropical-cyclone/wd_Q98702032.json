@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q98702032",
+  "title": "Typhoon Maysak",
+  "summary": "Pacific typhoon in 2020",
+  "field": "science",
+  "date": {
+    "earliest": 2020.655738,
+    "latest": 2020.65847,
+    "best": 2020.657104,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q98702032"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q98702032",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Typhoon_Maysak_(2020)",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q98819110",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q98819110"
+      ]
+    }
+  ]
+}

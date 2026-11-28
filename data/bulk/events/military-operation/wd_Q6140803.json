@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q6140803",
+  "title": "Northern Expedition",
+  "summary": "1853-1855 military campaign of the Taiping Heavenly Kingdom",
+  "field": "politics",
+  "date": {
+    "earliest": 1853.347945,
+    "latest": 1853.350685,
+    "best": 1853.349315,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q6140803"
+    ]
+  },
+  "end": {
+    "earliest": 1855,
+    "latest": 1856,
+    "best": 1855.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q6140803"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q6140803",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Northern_Expedition_(Taiping_Rebellion)",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q192408",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q6140803"
+      ]
+    }
+  ]
+}

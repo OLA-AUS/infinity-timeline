@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q28128361",
+  "title": "2017 Kyrgyz presidential election",
+  "summary": "elections",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.786301,
+    "latest": 2017.789041,
+    "best": 2017.787671,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q28128361"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q28128361",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2017_Kyrgyz_presidential_election",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q84026024",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q28128361"
+      ]
+    }
+  ]
+}

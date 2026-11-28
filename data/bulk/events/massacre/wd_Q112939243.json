@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q112939243",
+  "title": "Black Thursday",
+  "summary": "1975 massacre",
+  "field": "politics",
+  "date": {
+    "earliest": 1975.408219,
+    "latest": 1975.410959,
+    "best": 1975.409589,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q112939243"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q112939243",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Black_Thursday_(Lebanon)",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q208484",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q112939243"
+      ]
+    }
+  ]
+}

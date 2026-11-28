@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q26928861",
+  "title": "Siege of Nijmegen",
+  "summary": "1794 siege of the War of the First Coalition",
+  "field": "politics",
+  "date": {
+    "earliest": 1794.747945,
+    "latest": 1794.832877,
+    "best": 1794.790411,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q26928861"
+    ]
+  },
+  "end": {
+    "earliest": 1794.852055,
+    "latest": 1794.854795,
+    "best": 1794.853425,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q26928861"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q26928861",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Nijmegen_(1794)",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q18817",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q26928861"
+      ]
+    }
+  ]
+}

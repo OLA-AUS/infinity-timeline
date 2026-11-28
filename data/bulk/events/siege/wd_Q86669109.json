@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q86669109",
+  "title": "Siege of Tunis",
+  "summary": "1694 siege in Tunisia",
+  "field": "politics",
+  "date": {
+    "earliest": 1694.580822,
+    "latest": 1694.665753,
+    "best": 1694.623288,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q86669109"
+    ]
+  },
+  "end": {
+    "earliest": 1694.863014,
+    "latest": 1694.865753,
+    "best": 1694.864384,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q86669109"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q86669109",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Tunis_(1694)",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q86669104",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q86669109"
+      ]
+    }
+  ]
+}

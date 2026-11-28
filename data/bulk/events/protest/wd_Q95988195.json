@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q95988195",
+  "title": "George Floyd protests in Chicago",
+  "summary": "civil unrest in Chicago following the death of George Floyd",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.401639,
+    "latest": 2020.404372,
+    "best": 2020.403005,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q95988195"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q95988195",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/George_Floyd_protests_in_Chicago",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q95965839",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q95988195"
+      ]
+    }
+  ]
+}

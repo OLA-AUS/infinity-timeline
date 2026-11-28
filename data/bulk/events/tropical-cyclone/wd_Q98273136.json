@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q98273136",
+  "title": "Severe Tropical Storm Mekkhala",
+  "summary": "2020 typhoon",
+  "field": "science",
+  "date": {
+    "earliest": 2020.603825,
+    "latest": 2020.606557,
+    "best": 2020.605191,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q98273136"
+    ]
+  },
+  "end": {
+    "earliest": 2020.612022,
+    "latest": 2020.614754,
+    "best": 2020.613388,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q98273136"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q98273136",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tropical_Storm_Mekkhala_(2020)",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q98455775",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q98273136"
+      ]
+    }
+  ]
+}

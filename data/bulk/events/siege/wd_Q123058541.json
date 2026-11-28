@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q123058541",
+  "title": "Siege of Timbuktu",
+  "summary": "2023 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.6,
+    "latest": 2023.60274,
+    "best": 2023.60137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q123058541"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q123058541",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Timbuktu",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2946372",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q123058541"
+      ]
+    }
+  ]
+}

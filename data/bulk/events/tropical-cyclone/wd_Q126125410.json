@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q126125410",
+  "title": "Typhoon Ewiniar",
+  "summary": "Pacific typhoon in 2024",
+  "field": "science",
+  "date": {
+    "earliest": 2024.39071,
+    "latest": 2024.393443,
+    "best": 2024.392077,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q126125410"
+    ]
+  },
+  "end": {
+    "earliest": 2024.412568,
+    "latest": 2024.415301,
+    "best": 2024.413934,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q126125410"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q126125410",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Typhoon_Ewiniar_(2024)",
+    "sitelinks": 9,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q126204755",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q126125410"
+      ]
+    }
+  ]
+}

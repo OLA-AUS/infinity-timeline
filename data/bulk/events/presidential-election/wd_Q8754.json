@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q8754",
+  "title": "2012 Venezuelan presidential election",
+  "summary": "presidential election of Venezuela",
+  "field": "politics",
+  "date": {
+    "earliest": 2012.765027,
+    "latest": 2012.76776,
+    "best": 2012.766393,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q8754"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q8754",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2012_Venezuelan_presidential_election",
+    "sitelinks": 20,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q6415351",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q8754"
+      ]
+    }
+  ]
+}

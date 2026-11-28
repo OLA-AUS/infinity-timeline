@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2907168",
+  "title": "Operation Ha-Har",
+  "summary": "1948 Israeli assault on village cluster",
+  "field": "politics",
+  "date": {
+    "earliest": 1948,
+    "latest": 1949,
+    "best": 1948.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2907168"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2907168",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Operation_HaHar",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q49092",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2907168"
+      ]
+    }
+  ]
+}

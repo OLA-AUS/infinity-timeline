@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q104376654",
+  "title": "Tropical Storm Krovanh",
+  "summary": "Pacific typhoon in 2020",
+  "field": "science",
+  "date": {
+    "earliest": 2020.967213,
+    "latest": 2020.969945,
+    "best": 2020.968579,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q104376654"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q104376654",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tropical_Storm_Krovanh_(2020)",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q105553881",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q105553881"
+      ]
+    }
+  ]
+}

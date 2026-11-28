@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q100269056",
+  "title": "Tropical Storm Linfa",
+  "summary": "Pacific tropical storm in 2020",
+  "field": "science",
+  "date": {
+    "earliest": 2020.775956,
+    "latest": 2020.778689,
+    "best": 2020.777322,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q100269056"
+    ]
+  },
+  "end": {
+    "earliest": 2020.778689,
+    "latest": 2020.781421,
+    "best": 2020.780055,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q100269056"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q100269056",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tropical_Storm_Linfa",
+    "sitelinks": 7,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q100291961",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q100269056"
+      ]
+    }
+  ]
+}

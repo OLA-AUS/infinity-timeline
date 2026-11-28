@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q107560132",
+  "title": "Typhoon In-fa",
+  "summary": "Pacific typhoon in 2021",
+  "field": "science",
+  "date": {
+    "earliest": 2021.536986,
+    "latest": 2021.539726,
+    "best": 2021.538356,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q107560132"
+    ]
+  },
+  "end": {
+    "earliest": 2021.578082,
+    "latest": 2021.580822,
+    "best": 2021.579452,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q107560132"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q107560132",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Typhoon_In-fa",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q107570422",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q107560132"
+      ]
+    },
+    {
+      "to": "wd_Q107596384",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q107560132"
+      ]
+    }
+  ]
+}

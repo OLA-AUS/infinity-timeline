@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q7510041",
+  "title": "Siege of Gandesa",
+  "summary": "1938 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1938.578082,
+    "latest": 1938.580822,
+    "best": 1938.579452,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7510041"
+    ]
+  },
+  "end": {
+    "earliest": 1938.832877,
+    "latest": 1938.915068,
+    "best": 1938.873973,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7510041"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q7510041",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Gandesa_(1938)",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q10859",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q7510041"
+      ]
+    }
+  ]
+}

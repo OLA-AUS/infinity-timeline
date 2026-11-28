@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q101437849",
+  "title": "Typhoon Vamco",
+  "summary": "Pacific typhoon in 2020",
+  "field": "science",
+  "date": {
+    "earliest": 2020.852459,
+    "latest": 2020.855191,
+    "best": 2020.853825,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q101437849"
+    ]
+  },
+  "end": {
+    "earliest": 2020.874317,
+    "latest": 2020.877049,
+    "best": 2020.875683,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q101437849"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q101437849",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Typhoon_Vamco",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q104376654",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q101437849"
+      ]
+    }
+  ]
+}

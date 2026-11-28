@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q15178350",
+  "title": "Siege of Fort Wayne",
+  "summary": "battle of the War of 1812",
+  "field": "politics",
+  "date": {
+    "earliest": 1812.677596,
+    "latest": 1812.680328,
+    "best": 1812.678962,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q15178350"
+    ]
+  },
+  "end": {
+    "earliest": 1812.696721,
+    "latest": 1812.699454,
+    "best": 1812.698087,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q15178350"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q15178350",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Fort_Wayne",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q26013",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q15178350"
+      ]
+    }
+  ]
+}

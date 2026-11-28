@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q120666877",
+  "title": "Severe Tropical Storm Talim",
+  "summary": "Pacific typhoon in 2023",
+  "field": "science",
+  "date": {
+    "earliest": 2023.531507,
+    "latest": 2023.534247,
+    "best": 2023.532877,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q120666877"
+    ]
+  },
+  "end": {
+    "earliest": 2023.545205,
+    "latest": 2023.547945,
+    "best": 2023.546575,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q120666877"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q120666877",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tropical_Storm_Talim_(2023)",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q120768807",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q120768807"
+      ]
+    }
+  ]
+}

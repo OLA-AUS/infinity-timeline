@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q97999616",
+  "title": "Tropical Storm Sinlaku",
+  "summary": "Pacific typhoon in 2020",
+  "field": "science",
+  "date": {
+    "earliest": 2020.581967,
+    "latest": 2020.584699,
+    "best": 2020.583333,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q97999616"
+    ]
+  },
+  "end": {
+    "earliest": 2020.587432,
+    "latest": 2020.590164,
+    "best": 2020.588798,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q97999616"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q97999616",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tropical_Storm_Sinlaku_(2020)",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q98034229",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q97999616"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4886225",
+  "title": "Siege of Alcira",
+  "summary": "1521 siege",
+  "field": "politics",
+  "date": {
+    "earliest": 1521,
+    "latest": 1522,
+    "best": 1521.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4886225"
+    ]
+  },
+  "end": {
+    "earliest": 1522.936986,
+    "latest": 1522.939726,
+    "best": 1522.938356,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4886225"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4886225",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Alzira",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q3098752",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4886225"
+      ]
+    }
+  ]
+}

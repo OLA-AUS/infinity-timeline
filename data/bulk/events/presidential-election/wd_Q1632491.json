@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1632491",
+  "title": "2012 Senegalese presidential election",
+  "summary": "election",
+  "field": "politics",
+  "date": {
+    "earliest": 2012.153005,
+    "latest": 2012.23224,
+    "best": 2012.154372,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1632491"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1632491",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2012_Senegalese_presidential_election",
+    "sitelinks": 10,
+    "conflictingValues": [
+      "+2012-02-2",
+      "+2012-03-2"
+    ],
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q56312658",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q1632491"
+      ]
+    }
+  ]
+}

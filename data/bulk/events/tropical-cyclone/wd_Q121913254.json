@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q121913254",
+  "title": "Typhoon Haikui",
+  "summary": "Pacific typhoon in 2023",
+  "field": "science",
+  "date": {
+    "earliest": 2023.652055,
+    "latest": 2023.654795,
+    "best": 2023.653425,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q121913254"
+    ]
+  },
+  "end": {
+    "earliest": 2023.676712,
+    "latest": 2023.679452,
+    "best": 2023.678082,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q121913254"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q121913254",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Typhoon_Haikui_(2023)",
+    "sitelinks": 6,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q122363367",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q121913254"
+      ]
+    }
+  ]
+}

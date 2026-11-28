@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q136379329",
+  "title": "Typhoon Bualoi",
+  "summary": "2025 typhoon",
+  "field": "science",
+  "date": {
+    "earliest": 2025.723288,
+    "latest": 2025.726027,
+    "best": 2025.724658,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136379329"
+    ]
+  },
+  "end": {
+    "earliest": 2025.745205,
+    "latest": 2025.747945,
+    "best": 2025.746575,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q136379329"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q136379329",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Typhoon_Bualoi",
+    "sitelinks": 8,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q136434555",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q136379329"
+      ]
+    }
+  ]
+}

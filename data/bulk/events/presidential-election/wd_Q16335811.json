@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q16335811",
+  "title": "2014 Syrian presidential election",
+  "summary": "election",
+  "field": "politics",
+  "date": {
+    "earliest": 2014.419178,
+    "latest": 2014.421918,
+    "best": 2014.420548,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q16335811"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q16335811",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2014_Syrian_presidential_election",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q84026411",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q84026411"
+      ]
+    }
+  ]
+}

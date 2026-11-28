@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q28053637",
+  "title": "2017 Somali presidential election",
+  "summary": "elections",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.10411,
+    "latest": 2017.106849,
+    "best": 2017.105479,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q28053637"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q28053637",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/2017_Somali_presidential_election",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q104234940",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q28053637"
+      ]
+    }
+  ]
+}

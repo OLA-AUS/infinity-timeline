@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q4818005",
+  "title": "Attack on Springfield",
+  "summary": "in 1675, Springfield, Massachusetts, was burned to the ground during King Philip's War",
+  "field": "politics",
+  "date": {
+    "earliest": 1675.580822,
+    "latest": 1675.665753,
+    "best": 1675.623288,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4818005"
+    ]
+  },
+  "end": {
+    "earliest": 1676,
+    "latest": 1677,
+    "best": 1676.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q4818005"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q4818005",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Springfield",
+    "sitelinks": 3,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q862257",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q4818005"
+      ]
+    }
+  ]
+}

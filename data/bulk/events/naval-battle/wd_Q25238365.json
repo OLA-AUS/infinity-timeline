@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q25238365",
+  "title": "Battle of Ephesus",
+  "summary": "between the Rhodian and Ptolemaic fleets",
+  "field": "politics",
+  "date": {
+    "earliest": -258,
+    "latest": -257,
+    "best": -257.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q25238365"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q25238365",
+    "retrievedAt": "2026-11-28",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ephesus_(ca._258_BC)",
+    "sitelinks": 4,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q34103",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q25238365"
+      ]
+    }
+  ]
+}
