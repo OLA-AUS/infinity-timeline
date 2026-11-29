@@ -16,3 +16,26 @@ Imported together: 46 events, 35 sources, 3 debates (7 claims), 16 groups, 4 lin
 - **Sales figures:** these are company-reported sell-in (units shipped), not sales to players.
 - **Weak sources:** several console dates rest on low-weight sources (course slides, a retailer blog, an esports site). They're marked low weight in the source notes.
 - **Gaps:** the 16-bit era, Sega, Wii/Wii U/Switch dates, PC and online firsts, and many landmark releases are open. See openQuestions.
+
+# 3a v2 (29 Nov 2026): merged with v1
+
+Merged with `npm run merge:bundle` into `bundle-3a-gaming-firsts-consoles.merged.json`.
+
+**Restored from v1:**
+- 12 v1 sources that v2 listed without a URL keep their checked v1 records.
+- The 4 sources v2 replaced (SLU slides, TalkEsport, PSNShop, Make Tech Easier) stay, alongside the stronger primary sources.
+- Galaxy Game keeps September–November 1971.
+- The Brown Box keeps 1967–1969, as the Smithsonian says.
+
+**What v2 adds:**
+- Firsts: Bertie the Brain, Nimrod, OXO, Pong, Maze War and MUD1.
+- Consoles: Mega Drive, Saturn, Dreamcast, SNES, N64, GameCube, Wii and Steam Deck.
+- Launch days from Sony, Nintendo and Microsoft releases.
+- OXO and Nimrod as claims in the "first video game" debate.
+
+**Still open:**
+- 14 consoles and handhelds have no launch day.
+- No primary source yet for home Pong or Atari 2600 units.
+- PLATO and online firsts.
+- Saturn and Dreamcast rest on a hobby blog.
+- Wikidata IDs: only the Odyssey's is given.

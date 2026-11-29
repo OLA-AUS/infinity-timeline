@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_mega_drive_launch",
+  "title": "Sega Mega Drive (Genesis) launch",
+  "summary": "Sega released its 16-bit Mega Drive in Japan; it came to North America as the Genesis in 1989. No sourced lifetime figure was found.",
+  "field": "technology",
+  "date": {
+    "earliest": 1988.825137,
+    "latest": 1988.827869,
+    "best": 1988.826503,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_sega_megadrive"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "dateNote": "Sega's own hardware history page gives the release date as 29 Oct 1988 (search extract only).",
+  "tags": [
+    "gaming",
+    "console"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

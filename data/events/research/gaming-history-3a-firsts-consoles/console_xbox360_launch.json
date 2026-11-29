@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "console_xbox360_launch",
-  "title": "Xbox 360 launched",
-  "summary": "Microsoft launched the Xbox 360 in North America.",
+  "title": "Xbox 360 launch",
+  "summary": "Microsoft launched the Xbox 360 in North America; Europe and Japan followed in December 2005.",
   "field": "technology",
   "date": {
     "earliest": 2005.890411,
@@ -11,6 +11,7 @@
     "precision": "day",
     "method": "documented",
     "sources": [
+      "src_ms_xbox360_2005",
       "src_talkesport_xbox25"
     ]
   },
@@ -18,7 +19,7 @@
   "place": "North America",
   "tags": [
     "gaming",
-    "consoles"
+    "console"
   ],
   "provenance": {
     "importedFrom": "research",

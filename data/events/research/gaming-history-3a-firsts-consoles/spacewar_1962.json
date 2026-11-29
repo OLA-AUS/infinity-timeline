@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "spacewar_1962",
-  "title": "Spacewar! created",
-  "summary": "The two-player space combat computer game Spacewar! was written.",
+  "title": "Spacewar!",
+  "summary": "Programmers at MIT wrote a two-player space combat game for the PDP-1, and copies spread to other computer centres.",
   "field": "technology",
   "date": {
     "earliest": 1962,
@@ -11,13 +11,22 @@
     "precision": "year",
     "method": "documented",
     "sources": [
-      "src_strong_dyson_ajp"
+      "src_strong_dyson_ajp",
+      "src_strong_timeline"
     ]
   },
   "topicIds": [
     "first_video_game"
   ],
   "links": [
+    {
+      "to": "computer_space_1971",
+      "type": "led_to",
+      "note": "Computer Space adapted the Spacewar! concept for coin operation.",
+      "sources": [
+        "src_strong_timeline"
+      ]
+    },
     {
       "to": "galaxy_game_1971",
       "type": "led_to",
@@ -27,9 +36,11 @@
       ]
     }
   ],
+  "place": "Cambridge, Massachusetts, United States",
+  "dateNote": "From v1.",
   "tags": [
     "gaming",
-    "firsts"
+    "first"
   ],
   "provenance": {
     "importedFrom": "research",

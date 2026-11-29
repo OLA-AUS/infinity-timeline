@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_snes_launch",
+  "title": "Super Famicom (SNES) launch",
+  "summary": "Nintendo released the Super Famicom in Japan. Nintendo reports 49.10 million units life-to-date (company-reported shipments, sell-in).",
+  "field": "technology",
+  "date": {
+    "earliest": 1990.887671,
+    "latest": 1990.890411,
+    "best": 1990.889041,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cch_nintendo",
+      "src_nintendo_ir_hw"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "tags": [
+    "gaming",
+    "console"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "nimrod_1951",
+  "title": "Ferranti Nimrod plays Nim at the Festival of Britain",
+  "summary": "Ferranti built a special-purpose computer that played Nim against visitors at the Festival of Britain Exhibition of Science.",
+  "field": "technology",
+  "date": {
+    "earliest": 1951.339726,
+    "latest": 1951.342466,
+    "best": 1951.341096,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_hoi_nimrod",
+      "src_tna_nimrod"
+    ]
+  },
+  "topicIds": [
+    "first_video_game"
+  ],
+  "place": "London, United Kingdom",
+  "dateNote": "The exhibition's opening day.",
+  "tags": [
+    "gaming",
+    "first"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

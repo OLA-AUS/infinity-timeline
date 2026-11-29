@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_dreamcast_launch",
+  "title": "Sega Dreamcast launch",
+  "summary": "Sega released the Dreamcast, its last home console, in Japan. No sourced lifetime figure was found.",
+  "field": "technology",
+  "date": {
+    "earliest": 1998.90411,
+    "latest": 1998.906849,
+    "best": 1998.905479,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_rgm_sega"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "dateNote": "Hobby blog only.",
+  "tags": [
+    "gaming",
+    "console"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

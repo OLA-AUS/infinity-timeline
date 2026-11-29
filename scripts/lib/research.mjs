@@ -285,3 +285,87 @@ export function convertBundles(bundles, { sameEvents = [] } = {}) {
   }
   return { files, problems };
 }
+
+// ---- Merging a revised bundle with the earlier version ---------------------------------------
+
+/**
+ * A research chat's revised bundle (v2) often drops what it couldn't re-open, and lists earlier
+ * sources with no URL ("keep the v1 URL"). Nothing that was checked when the earlier version was
+ * imported should be lost, so this merges the two, with the newer one as the base:
+ *   • items only in the older version come back;
+ *   • a source the newer version lists without a URL keeps the older record;
+ *   • an event in both keeps the newer fields plus the older sources and Wikidata id, and the
+ *     older date when the newer one is only a vaguer version of it (otherwise the older date is
+ *     noted in dateNote);
+ *   • a claim in both keeps the older evidence too; topics, groups and links are combined.
+ * Returns { bundle, notes } — notes say what was restored or kept, for the review file.
+ */
+export function mergeBundleVersions(older, newer) {
+  const by = (xs = []) => new Map(xs.map((x) => [x.id, x]));
+  const out = JSON.parse(JSON.stringify(newer));
+  const notes = [];
+  const restore = (key) => {
+    const have = by(out[key]);
+    const back = (older[key] ?? []).filter((x) => !have.has(x.id));
+    if (back.length) notes.push(`restored ${back.length} ${key} from the earlier version: ${back.map((x) => x.id).join(', ')}`);
+    out[key] = [...(out[key] ?? []), ...back];
+  };
+
+  // Sources: a URL-less copy in the newer version means "unchanged, keep the earlier record".
+  const oldSources = by(older.sources);
+  const keptSources = [];
+  out.sources = (out.sources ?? []).map((s) => {
+    const o = oldSources.get(s.id);
+    if (o && !s.url && o.url) {
+      keptSources.push(s.id);
+      return o;
+    }
+    return s;
+  });
+  if (keptSources.length) notes.push(`kept the earlier record (with its URL) for ${keptSources.length} source(s): ${keptSources.join(', ')}`);
+  restore('sources');
+
+  // Events.
+  const oldEvents = by(older.events);
+  const show = (d) => (d.earliest === d.latest ? d.earliest : `${d.earliest} to ${d.latest}`);
+  for (const e of out.events ?? []) {
+    const o = oldEvents.get(e.id);
+    if (!o) continue;
+    e.sources = [...new Set([...(e.sources ?? []), ...(o.sources ?? [])])];
+    if (!e.wikidata && o.wikidata) e.wikidata = o.wikidata;
+    const a = toFuzzyDate(o.date, []);
+    const b = toFuzzyDate(e.date, []);
+    if (!a || !b || (a.earliest === b.earliest && a.latest === b.latest)) continue;
+    const vaguer = b.earliest <= a.earliest && b.latest >= a.latest;
+    if (vaguer) {
+      e.date = o.date;
+      if (o.dateNote) e.dateNote = o.dateNote;
+      notes.push(`${e.id}: kept the earlier, more precise date (${show(o.date)})`);
+    } else {
+      e.dateNote = `${e.dateNote ? `${e.dateNote} ` : ''}The earlier version gave ${show(o.date)}.`;
+    }
+  }
+  restore('events');
+
+  // Claims: keep the earlier evidence too.
+  const oldClaims = by(older.claims);
+  for (const c of out.claims ?? []) {
+    const o = oldClaims.get(c.id);
+    if (!o) continue;
+    const seen = new Set((c.evidence ?? []).map((x) => `${x.sourceId}|${x.note}`));
+    c.evidence = [...(c.evidence ?? []), ...(o.evidence ?? []).filter((x) => !seen.has(`${x.sourceId}|${x.note}`))];
+  }
+  restore('claims');
+
+  // Topics and groups: combine their events; links: combine.
+  for (const key of ['topics', 'groups']) {
+    const old = by(older[key]);
+    for (const x of out[key] ?? []) if (old.has(x.id)) x.eventIds = [...new Set([...(x.eventIds ?? []), ...(old.get(x.id).eventIds ?? [])])];
+    restore(key);
+  }
+  const linkKey = (l) => `${l.from}|${l.type}|${l.to}`;
+  const seenLinks = new Set((out.links ?? []).map(linkKey));
+  out.links = [...(out.links ?? []), ...(older.links ?? []).filter((l) => !seenLinks.has(linkKey(l)))];
+  out.openQuestions = [...(out.openQuestions ?? []), `Merged with the earlier version on import: ${notes.join('; ') || 'nothing needed restoring'}.`];
+  return { bundle: out, notes };
+}

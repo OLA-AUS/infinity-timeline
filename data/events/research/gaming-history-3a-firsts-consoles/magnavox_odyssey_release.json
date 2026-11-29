@@ -1,14 +1,14 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "magnavox_odyssey_release",
-  "title": "Magnavox Odyssey goes on sale",
-  "summary": "Magnavox released the Odyssey home console, based on Baer's Brown Box, months before Atari's Pong. The Smithsonian catalogue reports approximately 350,000 units sold and says it was not considered a commercial success.",
+  "title": "Magnavox Odyssey released",
+  "summary": "Magnavox released the first commercial home video game console, based on Baer's prototypes.",
   "field": "technology",
   "date": {
-    "earliest": 1972,
-    "latest": 1973,
-    "best": 1972.5,
-    "precision": "year",
+    "earliest": 1972.666667,
+    "latest": 1972.748634,
+    "best": 1972.70765,
+    "precision": "month",
     "method": "documented",
     "sources": [
       "src_si_odyssey_object",
@@ -18,16 +18,26 @@
   "topicIds": [
     "first_video_game"
   ],
+  "links": [
+    {
+      "to": "pong_arcade_1972",
+      "type": "led_to",
+      "note": "Magnavox claimed Bushnell saw its ping-pong game at a 1972 show; Atari settled.",
+      "sources": [
+        "src_chm_pong"
+      ]
+    }
+  ],
   "place": "United States",
-  "dateNote": "Month not confirmed.",
+  "dateNote": "From v1; no primary source for the day. The earlier version gave 1972.",
   "tags": [
     "gaming",
-    "consoles",
-    "firsts"
+    "console"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "gaming-history-3a-firsts-consoles",
-    "researchedAt": "2026-11-29"
+    "researchedAt": "2026-11-29",
+    "qid": "Q744987"
   }
 }

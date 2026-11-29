@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "console_ps2_launch",
-  "title": "PlayStation 2 launched",
-  "summary": "Sony launched the PS2 in Japan; Sony reports more than 160M shipped.",
+  "title": "PlayStation 2 launch",
+  "summary": "Sony released the PlayStation 2 in Japan. SIE reports more than 160 million units as of 31 Mar 2012 (company-reported shipments, sell-in).",
   "field": "technology",
   "date": {
     "earliest": 2000.172131,
@@ -17,9 +17,10 @@
   },
   "topicIds": [],
   "place": "Japan",
+  "dateNote": "Day from v1; no Sony primary source reopened.",
   "tags": [
     "gaming",
-    "consoles"
+    "console"
   ],
   "provenance": {
     "importedFrom": "research",

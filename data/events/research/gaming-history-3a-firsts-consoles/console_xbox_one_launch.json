@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "console_xbox_one_launch",
-  "title": "Xbox One launched",
-  "summary": "Microsoft launched the Xbox One in 13 markets.",
+  "title": "Xbox One launch",
+  "summary": "Microsoft launched the Xbox One on the same day in 13 markets; it does not report lifetime units.",
   "field": "technology",
   "date": {
     "earliest": 2013.890411,
@@ -11,14 +11,16 @@
     "precision": "day",
     "method": "documented",
     "sources": [
+      "src_ms_xbox_one_2013",
+      "src_variety_xbox_2018",
       "src_talkesport_xbox25"
     ]
   },
   "topicIds": [],
-  "place": "North America and Europe",
+  "place": "13 markets incl. United States and United Kingdom",
   "tags": [
     "gaming",
-    "consoles"
+    "console"
   ],
   "provenance": {
     "importedFrom": "research",

@@ -1,25 +1,28 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "console_switch2_launch",
-  "title": "Nintendo Switch 2 launched",
-  "summary": "Nintendo reports 17.37M Switch 2 units sold in the nine months to December 2025 and 26.35M by 30 September 2026.",
+  "title": "Nintendo Switch 2 launch",
+  "summary": "Nintendo released the Switch 2 and reported over 3.5 million units sold worldwide in its first four days. Nintendo reports 26.35 million units life-to-date as of 30 Sep 2026 (company-reported shipments, sell-in).",
   "field": "technology",
   "date": {
-    "earliest": 2025.246575,
-    "latest": 2026,
-    "best": 2025.623288,
-    "precision": "month",
+    "earliest": 2025.424658,
+    "latest": 2025.427397,
+    "best": 2025.426027,
+    "precision": "day",
     "method": "documented",
     "sources": [
-      "src_nintendo_ir_feb2026",
-      "src_nintendo_ir_hw"
+      "src_nintendo_switch2_pr",
+      "src_nintendo_switch2_4day",
+      "src_nintendo_ir_hw",
+      "src_nintendo_ir_feb2026"
     ]
   },
   "topicIds": [],
-  "dateNote": "Bounded by IR data; exact day in openQuestions.",
+  "place": "Japan and most other markets",
+  "dateNote": "The earlier version gave 2025-04 to 2025-12.",
   "tags": [
     "gaming",
-    "consoles"
+    "console"
   ],
   "provenance": {
     "importedFrom": "research",

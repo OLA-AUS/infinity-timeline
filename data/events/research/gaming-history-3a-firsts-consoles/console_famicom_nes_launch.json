@@ -1,26 +1,27 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "console_famicom_nes_launch",
-  "title": "Nintendo Famicom / NES launched",
-  "summary": "Nintendo launched the Famicom in Japan and the NES in the US two years later; Nintendo reports 61.91M sold.",
+  "title": "Family Computer (Famicom/NES) launch",
+  "summary": "Nintendo released the Famicom in Japan; it was later sold abroad as the NES. Nintendo reports 61.91 million units life-to-date as of 30 Sep 2026 (company-reported shipments, sell-in).",
   "field": "technology",
   "date": {
-    "earliest": 1983,
-    "latest": 1984,
-    "best": 1983.5,
-    "precision": "year",
+    "earliest": 1983.534247,
+    "latest": 1983.536986,
+    "best": 1983.535616,
+    "precision": "day",
     "method": "documented",
     "sources": [
-      "src_strong_timeline",
-      "src_nintendo_ir_hw"
+      "src_nintendo_switch2_4day",
+      "src_nintendo_ir_hw",
+      "src_strong_timeline"
     ]
   },
   "topicIds": [],
   "place": "Japan",
-  "dateNote": "US launch 1985 per The Strong.",
+  "dateNote": "Year from a Nintendo release. The day comes from Nintendo IR historical data seen only in a mirror extract; verify. The earlier version gave 1983.",
   "tags": [
     "gaming",
-    "consoles"
+    "console"
   ],
   "provenance": {
     "importedFrom": "research",

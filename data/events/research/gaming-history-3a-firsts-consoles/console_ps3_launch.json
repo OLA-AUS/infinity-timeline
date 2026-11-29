@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "console_ps3_launch",
-  "title": "PlayStation 3 launched",
-  "summary": "Sony launched the PS3 in Japan; Sony reports more than 87.4M shipped.",
+  "title": "PlayStation 3 launch",
+  "summary": "Sony released the PlayStation 3 in Japan. SIE reports more than 87.4 million units as of 31 Mar 2017 (company-reported shipments, sell-in).",
   "field": "technology",
   "date": {
     "earliest": 2006.860274,
@@ -11,15 +11,18 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_psnshop_generations",
-      "src_sie_business_data"
+      "src_sie_ps3_2013",
+      "src_gamespot_ps_evolution",
+      "src_sie_business_data",
+      "src_psnshop_generations"
     ]
   },
   "topicIds": [],
   "place": "Japan",
+  "dateNote": "SIE confirms November 2006; the day comes from v1 and secondary sources.",
   "tags": [
     "gaming",
-    "consoles"
+    "console"
   ],
   "provenance": {
     "importedFrom": "research",

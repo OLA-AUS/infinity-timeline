@@ -2,7 +2,7 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "brown_box_prototype",
   "title": "Ralph Baer's Brown Box prototype",
-  "summary": "Baer built the Brown Box, a multiplayer, multiprogram TV game prototype later licensed to Magnavox.",
+  "summary": "Ralph Baer's team at Sanders Associates built a prototype for playing games on a home television, later licensed to Magnavox.",
   "field": "technology",
   "date": {
     "earliest": 1967,
@@ -11,6 +11,7 @@
     "precision": "year",
     "method": "documented",
     "sources": [
+      "src_si_baer_workshop",
       "src_si_baer_group"
     ]
   },
@@ -21,18 +22,17 @@
     {
       "to": "magnavox_odyssey_release",
       "type": "led_to",
-      "note": "Magnavox licensed the Brown Box.",
+      "note": "Baer's prototype was licensed to Magnavox.",
       "sources": [
-        "src_si_baer_group"
+        "src_si_baer_workshop"
       ]
     }
   ],
-  "place": "United States",
-  "dateNote": "Smithsonian object group page: created between 1967 and 1969 by Ralph Baer, Bill Harrison and Bill Rusch at Sanders Associates.",
+  "place": "Nashua, New Hampshire, United States",
+  "dateNote": "Smithsonian object group page (opened 29 Nov 2026): built between 1967 and 1969 by Ralph Baer, Bill Harrison and Bill Rusch at Sanders Associates. v2 gave 1967-68.",
   "tags": [
     "gaming",
-    "consoles",
-    "firsts"
+    "first"
   ],
   "provenance": {
     "importedFrom": "research",
