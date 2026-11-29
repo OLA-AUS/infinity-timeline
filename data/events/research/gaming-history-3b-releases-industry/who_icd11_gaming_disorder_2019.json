@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "who_icd11_gaming_disorder_2019",
+  "title": "WHO adds gaming disorder to ICD-11",
+  "summary": "Gaming disorder enters ICD-11, endorsed by the 72nd World Health Assembly. It is defined by impaired control, priority over other activities and continuation despite harm.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2019,
+    "latest": 2020,
+    "best": 2019.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_who_addictive_behaviour",
+      "src_who_qa_gaming_disorder"
+    ]
+  },
+  "topicIds": [
+    "gaming_disorder_real"
+  ],
+  "place": "Geneva, Switzerland",
+  "dateNote": "Adopted at WHA72 in May 2019; Kotaku and Clin Psychol Eur (PMC9881115) report it came into effect on 1 Jan 2022.",
+  "tags": [
+    "health"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

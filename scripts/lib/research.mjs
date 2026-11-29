@@ -328,10 +328,17 @@ export function mergeBundleVersions(older, newer) {
   // Events.
   const oldEvents = by(older.events);
   const show = (d) => (d.earliest === d.latest ? d.earliest : `${d.earliest} to ${d.latest}`);
+  const carried = [];
   for (const e of out.events ?? []) {
     const o = oldEvents.get(e.id);
     if (!o) continue;
     e.sources = [...new Set([...(e.sources ?? []), ...(o.sources ?? [])])];
+    // "Carried over from v1": the newer run didn't recheck it, so the earlier text and date stand.
+    if (/^\s*carried over from v\d+\.?\s*$/i.test(e.dateNote ?? '')) {
+      for (const k of ['title', 'summary', 'date', 'end', 'dateNote', 'place']) if (k in o) e[k] = o[k];
+      carried.push(e.id);
+      continue;
+    }
     if (!e.wikidata && o.wikidata) e.wikidata = o.wikidata;
     const a = toFuzzyDate(o.date, []);
     const b = toFuzzyDate(e.date, []);
@@ -345,6 +352,7 @@ export function mergeBundleVersions(older, newer) {
       e.dateNote = `${e.dateNote ? `${e.dateNote} ` : ''}The earlier version gave ${show(o.date)}.`;
     }
   }
+  if (carried.length) notes.push(`kept the earlier text and date for ${carried.length} event(s) marked "carried over": ${carried.join(', ')}`);
   restore('events');
 
   // Claims: keep the earlier evidence too.
@@ -356,7 +364,7 @@ export function mergeBundleVersions(older, newer) {
     // in the newer run, so the earlier, checked evidence stands in for it. If the earlier
     // version never had that item, it was never checked at all and is left out.
     const oldFrom = new Set((o.evidence ?? []).map((x) => x.sourceId));
-    const placeholder = (x) => /\bv\d+ locator\b/i.test(x.locator ?? '');
+    const placeholder = (x) => /\bv\d+ locator\b|^\s*v\d+\s*$/i.test(x.locator ?? '');
     const kept = (c.evidence ?? []).filter((x) => !placeholder(x));
     const unchecked = (c.evidence ?? []).filter((x) => placeholder(x) && !oldFrom.has(x.sourceId));
     if (kept.length < (c.evidence ?? []).length) notes.push(`${c.id}: used the earlier evidence for ${(c.evidence ?? []).length - kept.length} item(s) that only pointed back to it`);

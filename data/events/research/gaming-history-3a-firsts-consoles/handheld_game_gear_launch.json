@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "handheld_game_gear_launch",
+  "title": "Sega Game Gear launches in Japan",
+  "summary": "Sega released its first handheld, a colour-LCD cartridge system, in Japan at 19,800 yen. Sega states 600,000 sold in the first month and over 10 million worldwide.",
+  "field": "technology",
+  "date": {
+    "earliest": 1990.747945,
+    "latest": 1990.832877,
+    "best": 1990.790411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_sega_gamegear_column"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "dateNote": "Sega gives month only.",
+  "tags": [
+    "handheld",
+    "sega",
+    "generation-4"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

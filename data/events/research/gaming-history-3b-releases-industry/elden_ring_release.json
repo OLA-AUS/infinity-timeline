@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "elden_ring_release",
+  "title": "Elden Ring released",
+  "summary": "FromSoftware and Bandai Namco release Elden Ring worldwide.",
+  "field": "culture",
+  "date": {
+    "earliest": 2022.150685,
+    "latest": 2022.153425,
+    "best": 2022.152055,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_fromsoftware_eldenring_2022"
+    ]
+  },
+  "topicIds": [],
+  "place": "Worldwide",
+  "dateNote": "Developer release.",
+  "tags": [
+    "rpg"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

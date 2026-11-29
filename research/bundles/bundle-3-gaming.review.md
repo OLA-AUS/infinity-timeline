@@ -39,3 +39,15 @@ Merged with `npm run merge:bundle` into `bundle-3a-gaming-firsts-consoles.merged
 - PLATO and online firsts.
 - Saturn and Dreamcast rest on a hobby blog.
 - Wikidata IDs: only the Odyssey's is given.
+
+## Run 1b delta (3a) and 3b v2 (29 Nov 2026)
+
+**3a Run 1b** merged on top of the earlier merge (`bundle-3a-gaming-firsts-consoles.merged.json`): 11 new launches (Mark III/Master System, PC Engine, Wii U, Switch, Game & Watch, Game Gear, GBA, DS, PSP, 3DS, Vita), primary sources added for Saturn, Dreamcast, PS2 and Wii (earlier sources kept), groups combined with the stored ones, 6 URLs fixed to plain ASCII. 15 Wikidata candidates from the run's open questions are set on their events; CI's check:qids confirms each exists and matches the event's name.
+- Weaker: PC Engine (one secondary article); GBA/DS/3DS days (IR PDF seen only as a mirror snippet); Wii day (NOA release, reprinted on a fan site).
+- Still to do (Run 1c): Neo Geo, 3DO, Lynx, Home Pong, Atari 2600 units, Game & Watch day, online and home-computer firsts.
+
+**3b v2** merged with v1: 39 events, 49 sources, 4 debates (12 claims). New: 8 releases, 8 ratings/regulation events (ESRB, PEGI, UKGC 2017, Dutch and Belgian loot-box rulings, Australia R18+ 2013 and 2024 rules, WHO ICD-11), debates on the 1983 crash and gaming disorder. Half-Life corrected to Nov 1998.
+- The 20 events marked "Carried over from v1." keep v1's text and date (the merge tool now does this automatically).
+- One evidence item said to be from v1 (src_ferguson_2015 under claim_ferguson_minimal) wasn't in v1's claim, so it was left out.
+- Snippet-only sources to check by hand: Doom (Shacknews), Fortnite FAQ, PUBG (A.V. Club), Pokémon GO, Elden Ring, Mario Kart 8 Deluxe, Half-Life (Valve wiki), PEGI.
+- Not yet in: Mortal Kombat, Myst, Super Mario 64, GoldenEye 007, Pokémon Red/Green (JP), Among Us. The 1983-crash debate has only one claimant so far.

@@ -1,11 +1,18 @@
 {
   "$schema": "../schema/group.schema.json",
   "id": "handheld_consoles",
-  "title": "Handheld consoles",
-  "description": "Handheld system launches.",
+  "title": "Handheld game systems",
+  "description": "Launches of handheld and portable game systems.",
   "eventIds": [
     "handheld_microvision_1979",
+    "handheld_game_and_watch_launch",
     "console_game_boy_launch",
+    "handheld_game_gear_launch",
+    "handheld_gba_launch",
+    "handheld_ds_launch",
+    "handheld_psp_launch",
+    "handheld_3ds_launch",
+    "handheld_vita_launch",
     "handheld_steam_deck_launch"
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pubg_release",
+  "title": "PUBG leaves Early Access (1.0)",
+  "summary": "PlayerUnknown's Battlegrounds launches version 1.0 on PC. Krafton reported over 75 million PC and console copies sold as of March 2021.",
+  "field": "culture",
+  "date": {
+    "earliest": 2017.967123,
+    "latest": 2017.972603,
+    "best": 2017.969863,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_avclub_pubg_2017",
+      "src_bloomberg_krafton_2021"
+    ]
+  },
+  "topicIds": [],
+  "place": "Worldwide",
+  "dateNote": "20 Dec PST is 21 Dec UTC.",
+  "tags": [
+    "battle-royale",
+    "sales"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

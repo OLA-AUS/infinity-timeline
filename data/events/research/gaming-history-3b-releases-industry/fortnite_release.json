@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "fortnite_release",
+  "title": "Fortnite Battle Royale released free",
+  "summary": "Epic releases the free Battle Royale mode of Fortnite on PC, PS4 and Xbox One.",
+  "field": "culture",
+  "date": {
+    "earliest": 2017.734247,
+    "latest": 2017.736986,
+    "best": 2017.735616,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_epic_fortnite_br_2017"
+    ]
+  },
+  "topicIds": [],
+  "place": "Worldwide",
+  "dateNote": "Early access (Jul 2017) not verified.",
+  "tags": [
+    "battle-royale"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

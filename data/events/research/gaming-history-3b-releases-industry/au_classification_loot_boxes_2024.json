@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_classification_loot_boxes_2024",
+  "title": "Australia's loot-box and simulated-gambling ratings",
+  "summary": "New Australian rules give games with paid chance-based purchases a minimum M rating and games with simulated gambling a legally restricted R 18+.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.724044,
+    "latest": 2024.726776,
+    "best": 2024.72541,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_classification_au_2024"
+    ]
+  },
+  "topicIds": [
+    "loot_boxes_gambling"
+  ],
+  "place": "Australia",
+  "dateNote": "Applies to newly classified games.",
+  "tags": [
+    "loot-boxes",
+    "law"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

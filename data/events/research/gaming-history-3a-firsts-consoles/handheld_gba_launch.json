@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "handheld_gba_launch",
+  "title": "Game Boy Advance launches in Japan",
+  "summary": "Nintendo launched the Game Boy Advance in Japan. Nintendo reports 81.51M lifetime units (company-reported shipments, sell-in).",
+  "field": "technology",
+  "date": {
+    "earliest": 2001.216438,
+    "latest": 2001.219178,
+    "best": 2001.217808,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nintendo_ir_hw",
+      "src_nintendo_ir_sales_1603"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "dateNote": "Day from Nintendo IR sales-by-region PDF (e2503) seen only via mirror snippet.",
+  "tags": [
+    "handheld",
+    "nintendo",
+    "generation-6"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

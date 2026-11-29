@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "handheld_3ds_launch",
+  "title": "Nintendo 3DS launches in Japan",
+  "summary": "Nintendo launched the autostereoscopic 3DS in Japan. Nintendo reports 75.94M lifetime units (company-reported shipments, sell-in).",
+  "field": "technology",
+  "date": {
+    "earliest": 2011.153425,
+    "latest": 2011.156164,
+    "best": 2011.154795,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nintendo_ir_hw",
+      "src_nintendo_ir_sales_1603"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "dateNote": "Day from Nintendo IR sales-by-region PDF (e2503) seen only via mirror snippet.",
+  "tags": [
+    "handheld",
+    "nintendo",
+    "generation-8"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

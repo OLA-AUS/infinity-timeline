@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "console_saturn_launch",
-  "title": "Sega Saturn launch",
-  "summary": "Sega released the CD-based Saturn in Japan. No sourced lifetime figure was found.",
+  "title": "Sega Saturn launches in Japan",
+  "summary": "Sega released the 32-bit Saturn in Japan at 44,800 yen.",
   "field": "technology",
   "date": {
     "earliest": 1994.890411,
@@ -11,15 +11,17 @@
     "precision": "day",
     "method": "documented",
     "sources": [
+      "src_sega_saturn_jp",
       "src_rgm_sega"
     ]
   },
   "topicIds": [],
   "place": "Japan",
-  "dateNote": "Hobby blog only.",
+  "dateNote": "Day from Sega's own hardware history page; replaces hobby-blog source.",
   "tags": [
-    "gaming",
-    "console"
+    "console",
+    "sega",
+    "generation-5"
   ],
   "provenance": {
     "importedFrom": "research",

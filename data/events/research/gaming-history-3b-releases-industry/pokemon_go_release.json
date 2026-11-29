@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pokemon_go_release",
+  "title": "Pokemon GO released",
+  "summary": "Niantic and The Pokemon Company launch Pokemon GO, starting with the US, Australia and New Zealand.",
+  "field": "culture",
+  "date": {
+    "earliest": 2016.508197,
+    "latest": 2016.513661,
+    "best": 2016.510929,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_tpci_pokemongo_2016"
+    ]
+  },
+  "topicIds": [],
+  "place": "Australia, New Zealand, United States",
+  "dateNote": "Release date differs by time zone.",
+  "tags": [
+    "mobile"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

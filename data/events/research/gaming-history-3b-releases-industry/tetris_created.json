@@ -2,7 +2,7 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "tetris_created",
   "title": "Tetris created",
-  "summary": "Alexey Pajitnov created Tetris; five years later Nintendo bundled it with every Game Boy.",
+  "summary": "Alexey Pajitnov creates Tetris in 1984. Its rights holder reports more than 520 million units sold across all versions (company-reported).",
   "field": "culture",
   "date": {
     "earliest": 1984,
@@ -11,14 +11,16 @@
     "precision": "year",
     "method": "documented",
     "sources": [
+      "src_tetris_2026_pr",
       "src_strong_timeline"
     ]
   },
   "topicIds": [],
-  "place": "Soviet Union",
-  "dateNote": "Year from The Strong timeline placement.",
+  "place": "Moscow, USSR",
+  "dateNote": "Rights holder states 1984.",
   "tags": [
-    "gaming"
+    "puzzle",
+    "sales"
   ],
   "provenance": {
     "importedFrom": "research",

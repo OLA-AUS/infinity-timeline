@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_senate_video_game_hearings_1993",
+  "title": "US Senate hearing on video game violence",
+  "summary": "A joint hearing of the Senate Subcommittee on Regulation and Government Information (Lieberman) and the Subcommittee on Juvenile Justice (Kohl) shows footage of Mortal Kombat and Night Trap.",
+  "field": "politics",
+  "date": {
+    "earliest": 1993.936986,
+    "latest": 1993.939726,
+    "best": 1993.938356,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cspan_1993",
+      "src_filfre_ratings_game"
+    ]
+  },
+  "topicIds": [
+    "violent_games_aggression"
+  ],
+  "links": [
+    {
+      "to": "esrb_founded_1994",
+      "type": "led_to",
+      "note": "Hearings pressed the industry to adopt ratings.",
+      "sources": [
+        "src_filfre_ratings_game",
+        "src_esrb_history"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "First hearing per C-SPAN; 4 Mar 1994 follow-up not verified.",
+  "tags": [
+    "regulation",
+    "violence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

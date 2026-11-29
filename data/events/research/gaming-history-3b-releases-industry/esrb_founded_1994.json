@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "esrb_founded_1994",
+  "title": "ESRB founded",
+  "summary": "The industry's Interactive Digital Software Association (now ESA) founds the Entertainment Software Rating Board, which announces 5 rating categories and 17 content descriptors.",
+  "field": "politics",
+  "date": {
+    "earliest": 1994,
+    "latest": 1995,
+    "best": 1994.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_esrb_history"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "ESRB gives the year only.",
+  "tags": [
+    "ratings"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29",
+    "qid": "Q191458"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "doom_release",
+  "title": "Doom released",
+  "summary": "id Software releases the first shareware episode of Doom online.",
+  "field": "culture",
+  "date": {
+    "earliest": 1993.939726,
+    "latest": 1993.942466,
+    "best": 1993.941096,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_shacknews_doom"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Retrospective source only.",
+  "tags": [
+    "fps"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

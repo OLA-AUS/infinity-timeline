@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "console_dreamcast_launch",
-  "title": "Sega Dreamcast launch",
-  "summary": "Sega released the Dreamcast, its last home console, in Japan. No sourced lifetime figure was found.",
+  "title": "Sega Dreamcast launches in Japan",
+  "summary": "Sega released the Dreamcast in Japan at 29,800 yen with networking built in as standard.",
   "field": "technology",
   "date": {
     "earliest": 1998.90411,
@@ -11,15 +11,17 @@
     "precision": "day",
     "method": "documented",
     "sources": [
+      "src_sega_dreamcast_jp",
       "src_rgm_sega"
     ]
   },
   "topicIds": [],
   "place": "Japan",
-  "dateNote": "Hobby blog only.",
+  "dateNote": "Day from Sega's own hardware history page; replaces hobby-blog source.",
   "tags": [
-    "gaming",
-    "console"
+    "console",
+    "sega",
+    "generation-6"
   ],
   "provenance": {
     "importedFrom": "research",

@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_switch_launch",
+  "title": "Nintendo Switch launches worldwide",
+  "summary": "Nintendo launched the Switch simultaneously in Japan, North America, major European countries, Australia and Hong Kong. Nintendo reports 157.20M lifetime units as of 30 Sep 2026 (company-reported shipments, sell-in).",
+  "field": "technology",
+  "date": {
+    "earliest": 2017.167123,
+    "latest": 2017.169863,
+    "best": 2017.168493,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nintendo_switch_2017",
+      "src_nintendo_ir_hw"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan, North America, Europe, Australia, Hong Kong",
+  "dateNote": "Day from Nintendo's 13 Jan 2017 news release.",
+  "tags": [
+    "console",
+    "hybrid",
+    "nintendo",
+    "generation-8"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29",
+    "qid": "Q19610114"
+  }
+}

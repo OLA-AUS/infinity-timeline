@@ -1,0 +1,86 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "gaming_disorder_real",
+  "title": "Is gaming disorder a real condition?",
+  "question": "Is gaming disorder a valid, distinct clinical condition?",
+  "summary": "WHO and some clinicians back the diagnosis. 26 co-authors led by Espen Aarseth argued that including it prematurely would stigmatise the millions of children who play video games.",
+  "eventIds": [
+    "who_icd11_gaming_disorder_2019"
+  ],
+  "claims": [
+    {
+      "id": "claim_who_gd_real",
+      "text": "Gaming disorder is a clinically meaningful condition warranting an ICD-11 diagnosis.",
+      "claimant": {
+        "id": "claimant_world_health_organization",
+        "name": "World Health Organization",
+        "kind": "institution",
+        "description": "UN health agency",
+        "source": "src_who_qa_gaming_disorder"
+      },
+      "madeAt": "2019",
+      "steelman": "Treatment programmes already serve people with these symptoms, and a diagnostic code enables care and data collection.",
+      "falsifiableBy": "Studies finding the symptoms are fully explained by other disorders.",
+      "evidence": [
+        {
+          "id": "claim_who_gd_real_ev1",
+          "sourceId": "src_who_qa_gaming_disorder",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Based on 'reviews of available evidence'. (Why included)"
+        },
+        {
+          "id": "claim_who_gd_real_ev2",
+          "sourceId": "src_jba_2017_issue",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Kiraly and Demetrovics: more advantages than disadvantages. (Issue 6(3))"
+        },
+        {
+          "id": "claim_who_gd_real_ev3",
+          "sourceId": "src_aarseth_2017",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Says the empirical basis has fundamental issues. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_aarseth_premature",
+      "text": "Formalising gaming disorder is premature and risks moral panic and harm to healthy gamers.",
+      "claimant": {
+        "id": "claimant_espen_aarseth_et_al",
+        "name": "Espen Aarseth et al.",
+        "kind": "person",
+        "description": "Game-studies and psychology scholars",
+        "source": "src_aarseth_2017"
+      },
+      "madeAt": "2017",
+      "steelman": "Weak measurement and overlap with other conditions may pathologise a normal hobby.",
+      "falsifiableBy": "Clinical interviews showing a distinct, stable syndrome.",
+      "evidence": [
+        {
+          "id": "claim_aarseth_premature_ev1",
+          "sourceId": "src_aarseth_2017",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'the ICD-11 proposal for Gaming Disorder should be removed'. (Abstract)"
+        },
+        {
+          "id": "claim_aarseth_premature_ev2",
+          "sourceId": "src_jba_2017_issue",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Higuchi et al.: clinical perspective in favor. (Issue 6(3))"
+        },
+        {
+          "id": "claim_aarseth_premature_ev3",
+          "sourceId": "src_who_addictive_behaviour",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Cites symptomatology, epidemiology and neurobiology. (Main text)"
+        }
+      ]
+    }
+  ]
+}
