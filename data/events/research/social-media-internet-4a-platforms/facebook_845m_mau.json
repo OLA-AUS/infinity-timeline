@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "facebook_845m_mau",
+  "title": "Facebook reports 845 million monthly users",
+  "summary": "Facebook's IPO filing reported 845 million MAUs and 483 million average DAUs in December 2011 (company-reported).",
+  "field": "technology",
+  "date": {
+    "earliest": 2011.915068,
+    "latest": 2012,
+    "best": 2011.957534,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_fb_s1_2012"
+    ]
+  },
+  "topicIds": [],
+  "place": "Worldwide",
+  "dateNote": "S-1 filed 1 Feb 2012.",
+  "tags": [
+    "user_numbers"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4a-platforms",
+    "researchedAt": "2026-11-29"
+  }
+}

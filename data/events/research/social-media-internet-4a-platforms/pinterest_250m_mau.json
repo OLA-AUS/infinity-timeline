@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pinterest_250m_mau",
+  "title": "Pinterest reports 250 million+ monthly users",
+  "summary": "Pinterest's IPO filing reported more than 250 million MAUs (company-reported).",
+  "field": "technology",
+  "date": {
+    "earliest": 2019.219178,
+    "latest": 2019.221918,
+    "best": 2019.220548,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pinterest_s1_2019"
+    ]
+  },
+  "topicIds": [],
+  "place": "Worldwide",
+  "dateNote": "Filing date.",
+  "tags": [
+    "user_numbers"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4a-platforms",
+    "researchedAt": "2026-11-29"
+  }
+}

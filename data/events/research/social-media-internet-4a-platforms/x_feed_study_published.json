@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "x_feed_study_published",
+  "title": "Nature study finds X's feed shifted attitudes",
+  "summary": "A field experiment with 4,965 US X users found seven weeks on X's algorithmic feed in 2023 moved policy priorities and follows in a conservative direction without significantly affecting polarisation; switching to chronological had no effect.",
+  "field": "science",
+  "date": {
+    "earliest": 2026.131507,
+    "latest": 2026.134247,
+    "best": 2026.132877,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nature_x_2026"
+    ]
+  },
+  "topicIds": [
+    "feeds_and_polarisation"
+  ],
+  "place": "United States",
+  "dateNote": "Published 18 Feb 2026 per nature.com listing.",
+  "tags": [
+    "algorithmic_feeds"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4a-platforms",
+    "researchedAt": "2026-11-29"
+  }
+}

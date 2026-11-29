@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "teens_smartphone_95pct",
+  "title": "95% of US teens have a smartphone",
+  "summary": "The National Academies cited survey data that 95 percent of US teens have a smartphone and almost all go online daily.",
+  "field": "technology",
+  "date": {
+    "earliest": 2023.915068,
+    "latest": 2024.248634,
+    "best": 2024.081851,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_nasem_2024"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Report Dec 2023; NCBI edition 25 Mar 2024; the 95% figure matches Pew Research Center, Teens, Social Media and Technology 2022 (teens 13-17 surveyed 14 Apr-4 May 2022).",
+  "tags": [
+    "smartphones"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4a-platforms",
+    "researchedAt": "2026-11-29"
+  }
+}

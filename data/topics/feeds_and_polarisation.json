@@ -1,0 +1,89 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "feeds_and_polarisation",
+  "title": "Do algorithmic feeds increase polarisation?",
+  "question": "Does algorithmic ranking of feeds change political attitudes or polarisation?",
+  "summary": "A 2023 Meta–academic experiment found chronological feeds did not change polarisation over three months; critics noted Meta altered its feed during the study, and a 2026 experiment on X by Gauthier, Hodler, Widmer and Zhuravskaya found its algorithm shifted policy attitudes towards more conservative opinions without significantly affecting polarisation or partisanship.",
+  "eventIds": [
+    "meta_feed_experiments_published",
+    "x_feed_study_published"
+  ],
+  "claims": [
+    {
+      "id": "claim_guess_no_polarisation",
+      "text": "The chronological feed did not significantly alter levels of issue polarization, affective polarization, political knowledge, or other key attitudes.",
+      "claimant": {
+        "id": "claimant_andrew_m_guess",
+        "name": "Andrew M. Guess",
+        "kind": "person",
+        "description": "Princeton political scientist; lead author of the 2023 Science study.",
+        "source": "src_guess_science_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "Over three months in 2020, removing algorithmic ranking changed what users saw but not their measured political attitudes.",
+      "falsifiableBy": "Experiments showing feed ranking changes attitudes over similar or longer periods.",
+      "evidence": [
+        {
+          "id": "claim_guess_no_polarisation_ev1",
+          "sourceId": "src_guess_science_2023",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Randomized experiment; attitudes unchanged over 3 months. (Abstract)"
+        },
+        {
+          "id": "claim_guess_no_polarisation_ev2",
+          "sourceId": "src_bagchi_2024",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Control feed changed via Meta's post-election emergency measures. (eLetter)"
+        },
+        {
+          "id": "claim_guess_no_polarisation_ev3",
+          "sourceId": "src_eurekalert_eletter_2024",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Authors reply that generalisability, not validity, was affected. (Release)"
+        },
+        {
+          "id": "claim_guess_no_polarisation_ev4",
+          "sourceId": "src_nature_x_2026",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "X algorithmic feed shifted policy priorities by 0.11 s.d. (Results)"
+        }
+      ]
+    },
+    {
+      "id": "claim_x_algorithm_shift",
+      "parentClaimId": "claim_guess_no_polarisation",
+      "stance": "refines",
+      "text": "Exposure to X's algorithmic feed shifted political attitudes and account-following in a more conservative direction compared with a chronological feed.",
+      "claimant": {
+        "id": "claimant_gauthier_hodler_widmer_and_zhuravskaya_authors_of_the_politi",
+        "name": "Gauthier, Hodler, Widmer and Zhuravskaya (authors of 'The political effects of X's feed algorithm')",
+        "kind": "publication",
+        "description": "Peer-reviewed study in Nature 652:416-423, published 18 Feb 2026.",
+        "source": "src_nature_x_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "Platform-specific algorithms can have persistent attitudinal effects even when partisanship is unchanged.",
+      "falsifiableBy": "Replications on X or other platforms finding no effect.",
+      "evidence": [
+        {
+          "id": "claim_x_algorithm_shift_ev1",
+          "sourceId": "src_nature_x_2026",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Switching to chronological had no effect; switching on algorithm did. (Results)"
+        },
+        {
+          "id": "claim_x_algorithm_shift_ev2",
+          "sourceId": "src_guess_science_2023",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "No attitude change on Facebook/Instagram in 2020. (Abstract)"
+        }
+      ]
+    }
+  ]
+}

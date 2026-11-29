@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_under16_rule_starts",
+  "title": "Australia's under-16 social media rule takes effect",
+  "summary": "Age-restricted platforms must take reasonable steps to stop Australians under 16 holding accounts, with corporate penalties up to 150,000 penalty units.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.939726,
+    "latest": 2025.942466,
+    "best": 2025.941096,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_au_smma_factsheet",
+      "src_esafety_notice_2025"
+    ]
+  },
+  "topicIds": [],
+  "place": "Australia",
+  "dateNote": "12-month deferred start after Royal Assent; penalty 'currently equivalent to $49.5 million'.",
+  "tags": [
+    "age_limits"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}

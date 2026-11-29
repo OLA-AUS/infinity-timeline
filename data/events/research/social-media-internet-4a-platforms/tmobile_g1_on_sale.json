@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "tmobile_g1_on_sale",
+  "title": "T-Mobile G1, first Android phone, goes on sale",
+  "summary": "The HTC-built G1, announced 23 Sep 2008 as the first Android phone, reached US stores at $179 on contract.",
+  "field": "technology",
+  "date": {
+    "earliest": 2008.800546,
+    "latest": 2008.808743,
+    "best": 2008.804645,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_techcrunch_g1_2008"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "T-Mobile release gives 22 Oct; some references give 20 Oct in 3G markets.",
+  "tags": [
+    "smartphones",
+    "android"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4a-platforms",
+    "researchedAt": "2026-11-29"
+  }
+}

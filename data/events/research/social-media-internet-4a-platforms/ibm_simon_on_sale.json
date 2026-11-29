@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ibm_simon_on_sale",
+  "title": "IBM Simon goes on sale",
+  "summary": "BellSouth Cellular began selling the IBM-designed Simon, a touchscreen phone-PDA often called the first smartphone.",
+  "field": "technology",
+  "date": {
+    "earliest": 1994.621918,
+    "latest": 1994.624658,
+    "best": 1994.623288,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_time_simon_2014",
+      "src_chm_simon"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "CHM gives 1993 for public introduction.",
+  "tags": [
+    "smartphones"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4a-platforms",
+    "researchedAt": "2026-11-29"
+  }
+}

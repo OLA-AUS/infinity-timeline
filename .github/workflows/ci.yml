@@ -26,6 +26,8 @@ jobs:
       # automatic checks is a warning to open it by hand.
       - name: Check source links (sources changed in this pull request)
         run: npm run check:sources -- --changed origin/${{ github.base_ref }}
+      - name: Check Wikidata ids (researched events changed in this pull request)
+        run: npm run check:qids -- --changed origin/${{ github.base_ref }}
       - name: Run tests
         run: npm test
       - name: Build (same settings as the live site)

@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "tiktok_eo_framework",
+  "title": "Executive order on TikTok joint venture",
+  "summary": "President Trump signed an executive order on 25 Sep 2025 under which the TikTok US joint venture was later established.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.731507,
+    "latest": 2025.734247,
+    "best": 2025.732877,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_fox_tiktok_2026"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "tiktok_jv_closes",
+      "type": "led_to",
+      "note": "JV established under the order.",
+      "sources": [
+        "src_fox_tiktok_2026"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "Date as cited by TikTok.",
+  "tags": [
+    "tiktok"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}

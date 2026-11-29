@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "tiktok_jv_closes",
+  "title": "TikTok US joint venture deal closes",
+  "summary": "The divestiture of TikTok's US entity to an American-controlled joint venture closed, with Adam Presser as CEO.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.057534,
+    "latest": 2026.060274,
+    "best": 2026.058904,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_axios_tiktok_2026",
+      "src_fox_tiktok_2026"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Day before the ban order was due.",
+  "tags": [
+    "tiktok"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}

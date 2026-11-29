@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "kgm_bellwether_verdict",
+  "title": "K.G.M. verdict: Meta and YouTube found liable",
+  "summary": "A Los Angeles jury awarded $6 million in compensatory and punitive damages, 70% to Meta and 30% to YouTube; Meta appealed.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.227397,
+    "latest": 2026.230137,
+    "best": 2026.228767,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_meta_10q_q1_2026",
+      "src_meta_10q_q3_2026",
+      "src_nbc_kgm_2026"
+    ]
+  },
+  "topicIds": [
+    "teen_mental_health_social_media"
+  ],
+  "place": "Los Angeles, United States",
+  "tags": [
+    "addiction_litigation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}

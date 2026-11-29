@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "twitter_200m_mau",
+  "title": "Twitter reports 215 million+ monthly users",
+  "summary": "Twitter's IPO filing reported more than 215 million monthly active users, averaging 218.3 million in the quarter to 30 June 2013, and 500 million Tweets a day (company-reported).",
+  "field": "technology",
+  "date": {
+    "earliest": 2013.753425,
+    "latest": 2013.756164,
+    "best": 2013.754795,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_twitter_s1_2013"
+    ]
+  },
+  "topicIds": [],
+  "place": "Worldwide",
+  "dateNote": "Filing date.",
+  "tags": [
+    "user_numbers"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4a-platforms",
+    "researchedAt": "2026-11-29"
+  }
+}

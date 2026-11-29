@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "google_search_liability",
+  "title": "Court finds Google unlawfully maintained search monopoly",
+  "summary": "Judge Amit Mehta found Google unlawfully maintained monopolies in general search and search text ads, mainly through exclusive distribution deals.",
+  "field": "economics",
+  "date": {
+    "earliest": 2024.592896,
+    "latest": 2024.595628,
+    "best": 2024.594262,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_hugheshubbard_2025",
+      "src_cl_stay_2026"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "google_search_remedies",
+      "type": "led_to",
+      "note": "Remedies phase followed liability ruling.",
+      "sources": [
+        "src_hugheshubbard_2025"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "DOJ remedies filing cites the 'August 5, 2024 Memorandum Opinion' (No. 20-cv-3010).",
+  "tags": [
+    "antitrust"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}

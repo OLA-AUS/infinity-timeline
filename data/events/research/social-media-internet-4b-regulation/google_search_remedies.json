@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "google_search_remedies",
+  "title": "Google search remedies decision",
+  "summary": "The court barred exclusive distribution deals for Search, Chrome, Assistant and Gemini and ordered data sharing and syndication, but rejected a Chrome divestiture.",
+  "field": "economics",
+  "date": {
+    "earliest": 2025.668493,
+    "latest": 2025.671233,
+    "best": 2025.669863,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cl_remedies_2025",
+      "src_hugheshubbard_2025"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "google_appeal_filed",
+      "type": "led_to",
+      "note": "Appeal targets final judgment.",
+      "sources": [
+        "src_cl_stay_2026"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "Final judgment reported as 5 Dec 2025.",
+  "tags": [
+    "antitrust"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}
