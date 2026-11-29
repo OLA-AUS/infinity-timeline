@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_ps5_launch",
+  "title": "PlayStation 5 launched",
+  "summary": "Sony launched the PS5; Sony reports more than 100M shipped as of 10 November 2026.",
+  "field": "technology",
+  "date": {
+    "earliest": 2020.833333,
+    "latest": 2020.915301,
+    "best": 2020.874317,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_maketecheasier_ps5",
+      "src_sie_business_data"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Day not in opened sources.",
+  "tags": [
+    "gaming",
+    "consoles"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

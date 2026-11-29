@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gta_v_release",
+  "title": "Grand Theft Auto V released",
+  "summary": "Rockstar released GTA V. Take-Two reports over 225M units sold-in as of 31 March 2026.",
+  "field": "culture",
+  "date": {
+    "earliest": 2013,
+    "latest": 2014,
+    "best": 2013.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_taketwo_10k_2026"
+    ]
+  },
+  "topicIds": [],
+  "tags": [
+    "gaming"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

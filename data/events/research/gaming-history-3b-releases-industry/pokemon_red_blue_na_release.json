@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pokemon_red_blue_na_release",
+  "title": "Pokemon Red and Blue reach North America",
+  "summary": "The first Pokemon games were released in North America.",
+  "field": "culture",
+  "date": {
+    "earliest": 1999,
+    "latest": 2000,
+    "best": 1999.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_strong_4min"
+    ]
+  },
+  "topicIds": [],
+  "place": "North America",
+  "dateNote": "Japanese Red/Green release not sourced.",
+  "tags": [
+    "gaming",
+    "handhelds"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

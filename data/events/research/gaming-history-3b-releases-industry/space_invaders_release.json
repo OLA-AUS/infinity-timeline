@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "space_invaders_release",
+  "title": "Space Invaders released",
+  "summary": "Taito's Space Invaders arcade game was released.",
+  "field": "culture",
+  "date": {
+    "earliest": 1978,
+    "latest": 1979,
+    "best": 1978.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_strong_4min"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "tags": [
+    "gaming",
+    "arcade"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

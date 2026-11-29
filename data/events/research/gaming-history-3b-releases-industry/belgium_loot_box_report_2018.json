@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "belgium_loot_box_report_2018",
+  "title": "Belgian Gaming Commission rules on loot boxes",
+  "summary": "Belgium's regulator found paid loot boxes in Overwatch, FIFA 18 and CS:GO to be illegal gambling.",
+  "field": "politics",
+  "date": {
+    "earliest": 2018.246575,
+    "latest": 2018.328767,
+    "best": 2018.287671,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_nature_hb_2018",
+      "src_pcgamer_belgium_2018"
+    ]
+  },
+  "topicIds": [
+    "loot_boxes_gambling"
+  ],
+  "place": "Belgium",
+  "dateNote": "Reported 25 April 2018 by PC Gamer.",
+  "tags": [
+    "gaming",
+    "loot_boxes"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "brown_v_ema_2011",
+  "title": "Brown v. Entertainment Merchants Association decided",
+  "summary": "The US Supreme Court ruled 7-2 that California's ban on selling violent games to minors violated the First Amendment.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.484932,
+    "latest": 2011.487671,
+    "best": 2011.486301,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_brown_ema_lii"
+    ]
+  },
+  "topicIds": [
+    "violent_games_aggression"
+  ],
+  "place": "United States",
+  "tags": [
+    "gaming",
+    "law"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

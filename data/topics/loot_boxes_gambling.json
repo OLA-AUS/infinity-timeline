@@ -1,0 +1,86 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "loot_boxes_gambling",
+  "title": "Are loot boxes gambling?",
+  "question": "Do paid randomised rewards meet the legal or psychological definition of gambling?",
+  "summary": "Belgian and Dutch regulators found some paid loot boxes to be gambling under national law. Industry bodies and publishers say they are not.",
+  "eventIds": [
+    "belgium_loot_box_report_2018"
+  ],
+  "claims": [
+    {
+      "id": "claim_belgium_gambling",
+      "text": "Paid loot boxes in Overwatch, FIFA 18 and Counter-Strike: Global Offensive constitute gambling under Belgian law and must be removed.",
+      "claimant": {
+        "id": "claimant_belgian_gaming_commission",
+        "name": "Belgian Gaming Commission",
+        "kind": "institution",
+        "description": "Belgian federal gambling regulator",
+        "source": "src_nature_hb_2018"
+      },
+      "madeAt": 2018,
+      "steelman": "The boxes combine a money wager, a chance outcome and a win or loss, which are the legal elements of gambling.",
+      "falsifiableBy": "A court ruling that the items have no value or that outcomes depend on skill.",
+      "evidence": [
+        {
+          "id": "claim_belgium_gambling_ev1",
+          "sourceId": "src_nature_hb_2018",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Reports Drummond and Sauer conclude several loot boxes fit the definition of gambling. (para. 3)"
+        },
+        {
+          "id": "claim_belgium_gambling_ev2",
+          "sourceId": "src_pcgamer_belgium_2018",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "The Netherlands regulator reached a similar conclusion a week earlier. (body)"
+        },
+        {
+          "id": "claim_belgium_gambling_ev3",
+          "sourceId": "src_pcgamer_belgium_2018",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "EA reasserted that its loot boxes do not constitute gambling. (body)"
+        }
+      ]
+    },
+    {
+      "id": "claim_esrb_not_gambling",
+      "text": "ESRB does not consider loot boxes to be gambling.",
+      "claimant": {
+        "id": "claimant_entertainment_software_rating_board",
+        "name": "Entertainment Software Rating Board",
+        "kind": "institution",
+        "description": "US industry self-regulatory ratings body",
+        "source": "src_nbc_lootbox_ftc"
+      },
+      "madeAt": 2018,
+      "steelman": "Players always receive content, and there is no evidence that loot boxes push children toward gambling.",
+      "falsifiableBy": "Longitudinal evidence that loot box spending causes later problem gambling.",
+      "evidence": [
+        {
+          "id": "claim_esrb_not_gambling_ev1",
+          "sourceId": "src_nature_hb_2018",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "ESRB's Patricia Vance said they were 'unable to find any evidence' of impact on children. (para. 4)"
+        },
+        {
+          "id": "claim_esrb_not_gambling_ev2",
+          "sourceId": "src_nature_hb_2018",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Some games let winners cash out items via third-party sites. (para. 3)"
+        },
+        {
+          "id": "claim_esrb_not_gambling_ev3",
+          "sourceId": "src_nbc_lootbox_ftc",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "UK Gambling Commission's Young People and Gambling 2018 survey of 2,865 11-16-year-olds: 31% had opened loot boxes. (body)"
+        }
+      ]
+    }
+  ]
+}

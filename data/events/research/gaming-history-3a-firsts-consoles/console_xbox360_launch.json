@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_xbox360_launch",
+  "title": "Xbox 360 launched",
+  "summary": "Microsoft launched the Xbox 360 in North America.",
+  "field": "technology",
+  "date": {
+    "earliest": 2005.890411,
+    "latest": 2005.893151,
+    "best": 2005.891781,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_talkesport_xbox25"
+    ]
+  },
+  "topicIds": [],
+  "place": "North America",
+  "tags": [
+    "gaming",
+    "consoles"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

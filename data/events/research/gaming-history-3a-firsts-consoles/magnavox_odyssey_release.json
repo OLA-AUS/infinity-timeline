@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "magnavox_odyssey_release",
+  "title": "Magnavox Odyssey goes on sale",
+  "summary": "Magnavox released the Odyssey home console, based on Baer's Brown Box, months before Atari's Pong. The Smithsonian catalogue reports approximately 350,000 units sold and says it was not considered a commercial success.",
+  "field": "technology",
+  "date": {
+    "earliest": 1972,
+    "latest": 1973,
+    "best": 1972.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_si_odyssey_object",
+      "src_si_odyssey_dashboard"
+    ]
+  },
+  "topicIds": [
+    "first_video_game"
+  ],
+  "place": "United States",
+  "dateNote": "Month not confirmed.",
+  "tags": [
+    "gaming",
+    "consoles",
+    "firsts"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

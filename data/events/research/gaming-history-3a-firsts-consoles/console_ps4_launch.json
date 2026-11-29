@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_ps4_launch",
+  "title": "PlayStation 4 launched",
+  "summary": "Sony launched the PS4 in North America; Sony reports more than 117M shipped.",
+  "field": "technology",
+  "date": {
+    "earliest": 2013.871233,
+    "latest": 2013.873973,
+    "best": 2013.872603,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_psnshop_generations",
+      "src_sie_business_data"
+    ]
+  },
+  "topicIds": [],
+  "place": "North America",
+  "tags": [
+    "gaming",
+    "consoles"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

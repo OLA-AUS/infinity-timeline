@@ -1,0 +1,81 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "violent_games_aggression",
+  "title": "Do violent video games cause aggression?",
+  "question": "Does violent game play increase aggression or violence, and by how much?",
+  "summary": "Meta-analyses report small associations with aggression, and researchers disagree about what they mean. The APA separates aggression from violence. The US Supreme Court found California's evidence insufficient for a sales ban.",
+  "eventIds": [
+    "apa_resolution_2015",
+    "apa_resolution_2020_revision",
+    "brown_v_ema_2011"
+  ],
+  "claims": [
+    {
+      "id": "claim_apa_association",
+      "text": "Research has demonstrated an association between violent video game use and increased aggressive behavior, affect and cognitions; attributing violence to violent video gaming is not scientifically sound.",
+      "claimant": {
+        "id": "claimant_american_psychological_association",
+        "name": "American Psychological Association",
+        "kind": "institution",
+        "description": "US professional association of psychologists",
+        "source": "src_apa_resolution_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Violent game exposure is a reliable small risk factor for aggression, which is distinct from lethal violence.",
+      "falsifiableBy": "Preregistered studies showing no association after controlling confounds and publication bias.",
+      "evidence": [
+        {
+          "id": "claim_apa_association_ev1",
+          "sourceId": "src_apa_resolution_2020",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Meta-analytic effect sizes reported as 0.19, 0.15, 0.08 and 0.16. (p. 1)"
+        },
+        {
+          "id": "claim_apa_association_ev2",
+          "sourceId": "src_ferguson_2015",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Across 101 studies, finds influence on aggression (r = .06) and other outcomes 'minimal'. (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_ferguson_minimal",
+      "text": "Video games, whether violent or nonviolent, have minimal deleterious influence on children's well-being.",
+      "claimant": {
+        "id": "claimant_christopher_j_ferguson",
+        "name": "Christopher J. Ferguson",
+        "kind": "person",
+        "description": "Psychologist; author of the 2015 meta-analysis",
+        "source": "src_ferguson_2015"
+      },
+      "madeAt": 2015,
+      "steelman": "Controlled effect sizes linking violent games to child aggression are near zero in practice.",
+      "falsifiableBy": "Controlled longitudinal data showing practically meaningful aggression increases.",
+      "evidence": [
+        {
+          "id": "claim_ferguson_minimal_ev1",
+          "sourceId": "src_markey_2015",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Says the data show violent games have almost no effect on children's aggression. (abstract)"
+        },
+        {
+          "id": "claim_ferguson_minimal_ev2",
+          "sourceId": "src_aps_commentary_2015",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Cites 'a variety of methodological weaknesses in his meta-analysis'. (abstract)"
+        },
+        {
+          "id": "claim_ferguson_minimal_ev3",
+          "sourceId": "src_apa_resolution_2020",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "All quantitative reviews found a direct association with aggressive outcomes. (p. 2)"
+        }
+      ]
+    }
+  ]
+}

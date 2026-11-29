@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_intellivision_launch",
+  "title": "Mattel Intellivision released",
+  "summary": "Mattel released the Intellivision console.",
+  "field": "technology",
+  "date": {
+    "earliest": 1979,
+    "latest": 1981,
+    "best": 1980,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_strong_early_home",
+      "src_slu_lecture"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "The Strong: 1979; SLU notes: 1980.",
+  "tags": [
+    "gaming",
+    "consoles"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

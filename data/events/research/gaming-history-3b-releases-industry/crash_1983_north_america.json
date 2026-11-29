@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "crash_1983_north_america",
+  "title": "North American video game crash",
+  "summary": "The US home video game market collapsed. Coleco and Magnavox left the business, and Mattel closed its Intellivision division in 1984.",
+  "field": "economics",
+  "date": {
+    "earliest": 1983,
+    "latest": 1984,
+    "best": 1983.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_slu_lecture",
+      "src_strong_timeline"
+    ]
+  },
+  "end": {
+    "earliest": 1985,
+    "latest": 1986,
+    "best": 1985.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_slu_lecture",
+      "src_strong_timeline"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "End taken as the 1985 US NES launch, which The Strong says revived an ailing industry.",
+  "tags": [
+    "gaming",
+    "industry"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

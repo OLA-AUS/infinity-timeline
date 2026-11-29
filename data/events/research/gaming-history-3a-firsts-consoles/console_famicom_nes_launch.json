@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_famicom_nes_launch",
+  "title": "Nintendo Famicom / NES launched",
+  "summary": "Nintendo launched the Famicom in Japan and the NES in the US two years later; Nintendo reports 61.91M sold.",
+  "field": "technology",
+  "date": {
+    "earliest": 1983,
+    "latest": 1984,
+    "best": 1983.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_strong_timeline",
+      "src_nintendo_ir_hw"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "dateNote": "US launch 1985 per The Strong.",
+  "tags": [
+    "gaming",
+    "consoles"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

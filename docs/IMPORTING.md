@@ -80,6 +80,8 @@ What each part of a bundle becomes:
 | `topics` (claims, claimants, evidence) | `data/topics/<id>.json`; each claimant becomes an undated entity so its funding and sources can be shown |
 | `groups` | `data/groups/<id>.json`; searching for a group offers "🌊 <group>" to open it as its own river |
 
+Bundles that aren't clean JSON are repaired automatically and the repairs are listed. This covers citation links pasted into the JSON, look-alike characters in links, and a .md file with ```json blocks. Save the repaired copy in `research/bundles/`.
+
 Rules:
 - Every source must be opened and checked before merging. CI runs `check:sources` on the sources a pull request changes: a 404 or unknown host fails; 401/403/429 only warns (some sites block robots), so check those by hand.
 - Advocacy organisations appear as claimants, never as the only evidence for a contested fact (see rule 2a in `docs/research-prompt.md`).

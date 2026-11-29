@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_game_boy_launch",
+  "title": "Nintendo Game Boy released",
+  "summary": "Nintendo released the Game Boy; Nintendo reports 118.69M sold.",
+  "field": "technology",
+  "date": {
+    "earliest": 1989,
+    "latest": 1990,
+    "best": 1989.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_strong_timeline",
+      "src_nintendo_ir_hw"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "tags": [
+    "gaming",
+    "handhelds"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

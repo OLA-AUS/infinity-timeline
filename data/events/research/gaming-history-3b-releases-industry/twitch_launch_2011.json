@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "twitch_launch_2011",
+  "title": "Twitch launched",
+  "summary": "The live game-streaming site Twitch launched.",
+  "field": "technology",
+  "date": {
+    "earliest": 2011,
+    "latest": 2012,
+    "best": 2011.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_kotaku_twitch_2014"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "amazon_acquires_twitch",
+      "type": "led_to",
+      "note": "Amazon bought the three-year-old service.",
+      "sources": [
+        "src_kotaku_twitch_2014"
+      ]
+    }
+  ],
+  "place": "San Francisco, United States",
+  "dateNote": "From Bezos (Aug 2014): 'Twitch is only three years old'.",
+  "tags": [
+    "gaming",
+    "streaming"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

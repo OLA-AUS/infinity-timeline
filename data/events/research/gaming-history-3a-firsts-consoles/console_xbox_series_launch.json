@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_xbox_series_launch",
+  "title": "Xbox Series X and Series S launched",
+  "summary": "Microsoft launched two models worldwide on the same day.",
+  "field": "technology",
+  "date": {
+    "earliest": 2020.857923,
+    "latest": 2020.860656,
+    "best": 2020.85929,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_xbox_wire_2020"
+    ]
+  },
+  "topicIds": [],
+  "place": "Worldwide",
+  "tags": [
+    "gaming",
+    "consoles"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

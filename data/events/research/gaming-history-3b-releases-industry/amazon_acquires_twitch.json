@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "amazon_acquires_twitch",
+  "title": "Amazon agrees to buy Twitch",
+  "summary": "Amazon announced it would buy Twitch for about $970M in cash. Twitch had 55M unique visitors in July 2014.",
+  "field": "economics",
+  "date": {
+    "earliest": 2014.646575,
+    "latest": 2014.649315,
+    "best": 2014.647945,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_kotaku_twitch_2014"
+    ]
+  },
+  "topicIds": [],
+  "place": "Seattle, United States",
+  "dateNote": "Announcement date.",
+  "tags": [
+    "gaming",
+    "streaming"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}
