@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "haganah_founded_1920",
+  "title": "Haganah founded",
+  "summary": "An Ahdut ha-Avodah conference at Kinneret sets up a Jewish defence organisation after the April riots.",
+  "field": "politics",
+  "date": {
+    "earliest": 1920.415301,
+    "latest": 1920.497268,
+    "best": 1920.456284,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ej_haganah"
+    ]
+  },
+  "topicIds": [],
+  "place": "Kinneret",
+  "dateNote": "The Q-id is the item for the organisation, not the founding event.",
+  "tags": [
+    "yishuv_armed_groups"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29",
+    "qid": "Q252054"
+  }
+}

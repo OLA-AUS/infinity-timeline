@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "arab_israeli_war_1948",
-  "title": "Arab states enter the war",
-  "summary": "Armies of neighbouring Arab states entered Palestine after the end of the Mandate, turning the civil war into an interstate war.",
+  "title": "Arab states' invasion and conventional war ('War of Independence' in official Israeli usage)",
+  "summary": "Arab armies enter Palestine; conventional fighting continues into early 1949.",
   "field": "politics",
   "date": {
     "earliest": 1948.368852,
@@ -11,16 +11,18 @@
     "precision": "day",
     "method": "documented",
     "sources": [
+      "src_morris_2007_new_historiography",
       "src_childers_1961"
     ]
   },
   "end": {
-    "earliest": 1949.547945,
+    "earliest": 1949,
     "latest": 1949.550685,
-    "best": 1949.549315,
+    "best": 1949.275342,
     "precision": "day",
     "method": "documented",
     "sources": [
+      "src_morris_2007_new_historiography",
       "src_childers_1961"
     ]
   },
@@ -34,10 +36,10 @@
       ]
     }
   ],
-  "place": "Mandatory Palestine",
-  "dateNote": "Childers states that 300,000 Arabs 'had already fled before that date'. Called the War of Independence in Israeli usage and al-Nakba in Palestinian usage; end is the last armistice.",
+  "place": "Palestine",
+  "dateNote": "End runs from January 1949 (end of the conventional fighting, per Morris) to 20 July 1949 (the last armistice, with Syria, per Avalon and the UN).",
   "tags": [
-    "founding_of_israel"
+    "war_1948"
   ],
   "provenance": {
     "importedFrom": "research",

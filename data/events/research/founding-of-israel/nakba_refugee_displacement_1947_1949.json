@@ -1,16 +1,18 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "nakba_refugee_displacement_1947_1949",
-  "title": "Palestinian refugee exodus / al-Nakba",
-  "summary": "Most Palestinian Arabs in the territory that became Israel left or were expelled during the 1947–49 war; their number and the causes are disputed (see topics).",
+  "title": "Palestinian exodus and displacement (the Nakba, 'catastrophe', in Palestinian usage)",
+  "summary": "Hundreds of thousands of Palestinian Arabs flee or are expelled; the numbers and causes are disputed.",
   "field": "politics",
   "date": {
-    "earliest": 1947.915068,
-    "latest": 1948.330601,
-    "best": 1948.122835,
+    "earliest": 1947.832877,
+    "latest": 1947.915068,
+    "best": 1947.873973,
     "precision": "month",
     "method": "documented",
     "sources": [
+      "src_morris_2004_revisited",
+      "src_badil_survey_2008_09",
       "src_khalidi_2005",
       "src_pappe_2006",
       "src_childers_1961",
@@ -19,11 +21,13 @@
   },
   "end": {
     "earliest": 1949,
-    "latest": 1950,
-    "best": 1949.5,
+    "latest": 1951,
+    "best": 1950,
     "precision": "year",
     "method": "documented",
     "sources": [
+      "src_morris_2004_revisited",
+      "src_badil_survey_2008_09",
       "src_khalidi_2005",
       "src_pappe_2006",
       "src_childers_1961",
@@ -35,13 +39,14 @@
     "refugee_numbers_1948"
   ],
   "place": "Mandatory Palestine",
-  "dateNote": "Start and end are approximate; Palestinians call this al-Nakba ('the catastrophe').",
+  "dateNote": "Morris: Nov 1947-Oct 1950; BADIL: 1947-1949. v1 gave 1947-12 to 1948-04 (Start and end are approximate; Palestinians call this al-Nakba ('the catastrophe').).",
   "tags": [
-    "founding_of_israel"
+    "refugees"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "founding-of-israel",
-    "researchedAt": "2026-11-29"
+    "researchedAt": "2026-11-29",
+    "qid": "Q13220089"
   }
 }

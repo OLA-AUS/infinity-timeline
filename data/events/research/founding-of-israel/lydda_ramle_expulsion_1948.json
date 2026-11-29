@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "lydda_ramle_expulsion_1948",
+  "title": "Expulsion from Lydda and Ramle (Lod and Ramla)",
+  "summary": "In Operation Dani, Israeli forces expel 50,000-60,000 inhabitants after a written order by Yitzhak Rabin (per Morris).",
+  "field": "politics",
+  "date": {
+    "earliest": 1948.527322,
+    "latest": 1948.532787,
+    "best": 1948.530055,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_morris_2007_new_historiography"
+    ]
+  },
+  "topicIds": [
+    "exodus_causes_1948"
+  ],
+  "links": [
+    {
+      "to": "arab_israeli_war_1948",
+      "type": "part_of",
+      "sources": [
+        "src_morris_2007_new_historiography"
+      ]
+    }
+  ],
+  "place": "Lydda and Ramle",
+  "tags": [
+    "war_1948",
+    "refugees"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29",
+    "qid": "Q774054"
+  }
+}

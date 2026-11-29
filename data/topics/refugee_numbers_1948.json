@@ -1,36 +1,87 @@
 {
   "$schema": "../schema/topic.schema.json",
   "id": "refugee_numbers_1948",
-  "title": "How many Palestinians became refugees in 1947–49?",
-  "question": "What do the main sources give as the number of refugees?",
-  "summary": "Figures differ by source and by definition; each is listed with its source and none is averaged.",
+  "title": "How many Palestinians became refugees?",
+  "question": "How many left or were driven out in 1947-1949, and by whose count?",
+  "summary": "Estimates range from the Israeli official figure of about 520,000 to Arab official figures of 900,000 to one million. Between them, the UNCCP's Technical Committee (A/1367/Rev.1, App. 4) put refugees from Israel-controlled territory at approximately 711,000.",
   "eventIds": [
     "nakba_refugee_displacement_1947_1949"
   ],
   "claims": [
     {
-      "id": "claim_unccp_711000",
-      "text": "The refugees from Israel-controlled territory amount to approximately 711,000.",
+      "id": "claim_morris_600_760k",
+      "text": "An estimated 600,000 to 760,000 Palestinian Arabs left their homes, November 1947 to October 1950.",
       "claimant": {
-        "id": "claimant_un_conciliation_commission_for_palestine",
-        "name": "UN Conciliation Commission for Palestine",
-        "kind": "institution",
-        "description": "UN body created by Resolution 194.",
-        "source": "src_eghbariah_2024"
+        "id": "claimant_benny_morris",
+        "name": "Benny Morris",
+        "kind": "person",
+        "description": "Israeli historian",
+        "source": "src_morris_2004_revisited"
       },
-      "madeAt": 1950,
-      "steelman": "About 711,000 people became refugees from the territory Israel controlled.",
-      "falsifiableBy": "Registration or census data giving a different count on the same definition.",
+      "madeAt": 2004,
+      "steelman": "Reconstructing the population gives a range between the two official figures.",
+      "falsifiableBy": "Village-level reconstructions that fall outside this range.",
+      "evidence": [
+        {
+          "id": "claim_morris_600_760k_ev1",
+          "sourceId": "src_morris_2004_revisited",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'an estimated 600,000 to 760,000 Palestinian Arabs departed their homes' (Introduction, p. 1)"
+        },
+        {
+          "id": "claim_morris_600_760k_ev2",
+          "sourceId": "src_badil_survey_2008_09",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Gives 750,000-900,000. (ch. 1, Table 1.1)"
+        },
+        {
+          "id": "claim_morris_600_760k_ev3",
+          "sourceId": "src_eghbariah_2024",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Quotes Morris (p. 1): 'an estimated 600,000 to 760,000'. (fn. 3)"
+        }
+      ]
+    },
+    {
+      "id": "claim_unccp_711000",
+      "text": "Refugees from Israel-controlled territory amount to approximately 711,000.",
+      "claimant": {
+        "id": "claimant_unccp_technical_committee_on_refugees",
+        "name": "UNCCP Technical Committee on Refugees",
+        "kind": "institution",
+        "description": "UN body reporting to the Conciliation Commission",
+        "source": "src_unccp_1950"
+      },
+      "madeAt": 1949,
+      "steelman": "An estimate by a statistical expert, described as as accurate as circumstances permit.",
+      "falsifiableBy": "Population reconstructions that differ substantially from it.",
       "evidence": [
         {
           "id": "claim_unccp_711000_ev1",
+          "sourceId": "src_unccp_1950",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'approximately 711,000' (seen in the search snippet) (App. 4, p. 23)"
+        },
+        {
+          "id": "claim_unccp_711000_ev2",
+          "sourceId": "src_morris_2004_revisited",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Morris's range of 600,000-760,000 includes this figure. (Introduction, p. 1)"
+        },
+        {
+          "id": "claim_unccp_711000_ev3",
           "sourceId": "src_eghbariah_2024",
           "direction": "for",
           "relevance": 0.7,
           "note": "Quotes A/1367/Rev.1: 'approximately 711,000.' (fn. 3)"
         },
         {
-          "id": "claim_unccp_711000_ev2",
+          "id": "claim_unccp_711000_ev4",
           "sourceId": "src_eghbariah_2024",
           "direction": "against",
           "relevance": 0.4,
@@ -39,27 +90,91 @@
       ]
     },
     {
-      "id": "claim_morris_600_760k",
-      "parentClaimId": "claim_unccp_711000",
-      "stance": "refines",
-      "text": "An estimated 600,000 to 760,000 Palestinian Arabs departed their homes.",
+      "id": "claim_israel_official_520k",
+      "text": "About 520,000 Arabs became refugees.",
       "claimant": {
-        "id": "claimant_benny_morris",
-        "name": "Benny Morris",
-        "kind": "person",
-        "description": "Israeli historian. Quoted second-hand here (via Rabea Eghbariah); his own book was not opened in this research run.",
-        "source": "src_eghbariah_2024"
+        "id": "claimant_israeli_government_spokesmen",
+        "name": "Israeli government spokesmen",
+        "kind": "government",
+        "description": "Israeli public usage from 1949, per Morris",
+        "source": "src_morris_2004_revisited"
       },
-      "madeAt": 2004,
-      "steelman": "The true figure lies in a range that depends on sources and definitions.",
-      "falsifiableBy": "Reconstructed village-level population and registration data.",
+      "madeAt": 1949,
+      "steelman": "Excluding locally needy people and double counts gives about 520,000.",
+      "falsifiableBy": "Mandate data showing larger pre-war Arab populations in Israeli-held areas.",
       "evidence": [
         {
-          "id": "claim_morris_600_760k_ev1",
-          "sourceId": "src_eghbariah_2024",
+          "id": "claim_israel_official_520k_ev1",
+          "sourceId": "src_morris_2004_revisited",
           "direction": "for",
+          "relevance": 0.5,
+          "note": "Israeli spokesmen 'usually referred to about 520,000'. (Appendix 1, p. 602)"
+        },
+        {
+          "id": "claim_israel_official_520k_ev2",
+          "sourceId": "src_morris_2004_revisited",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Morris's lower bound is 600,000. (Introduction, p. 1)"
+        }
+      ]
+    },
+    {
+      "id": "claim_arab_official_900k_1m",
+      "text": "900,000 to one million Palestinians became refugees.",
+      "claimant": {
+        "id": "claimant_arab_government_officials",
+        "name": "Arab government officials",
+        "kind": "government",
+        "description": "Arab officials from 1949, per Morris",
+        "source": "src_morris_2004_revisited"
+      },
+      "madeAt": 1949,
+      "steelman": "Relief rolls in 1949-50 registered close to a million people.",
+      "falsifiableBy": "Audits showing non-refugees or duplicates on the rolls.",
+      "evidence": [
+        {
+          "id": "claim_arab_official_900k_1m_ev1",
+          "sourceId": "src_morris_2004_revisited",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'Arab officials spoke of a total of 900,000 or one million.' (Appendix 1, p. 602)"
+        },
+        {
+          "id": "claim_arab_official_900k_1m_ev2",
+          "sourceId": "src_morris_2004_revisited",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Morris's upper estimate is 760,000. (Introduction, p. 1)"
+        }
+      ]
+    },
+    {
+      "id": "claim_badil_750_900k",
+      "text": "750,000 to 900,000 Palestinians were displaced in the Nakba, 1947-1949.",
+      "claimant": {
+        "id": "claimant_badil_resource_center",
+        "name": "BADIL Resource Center",
+        "kind": "institution",
+        "description": "Refugee-rights advocacy organisation",
+        "source": "src_badil_survey_2008_09"
+      },
+      "steelman": "Counting internally displaced people and departures before May 1948 raises the total.",
+      "falsifiableBy": "Reconstructions totalling below 750,000.",
+      "evidence": [
+        {
+          "id": "claim_badil_750_900k_ev1",
+          "sourceId": "src_badil_survey_2008_09",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'Nakba: 1947-1949 750,000 - 900,000' (ch. 1, Table 1.1)"
+        },
+        {
+          "id": "claim_badil_750_900k_ev2",
+          "sourceId": "src_morris_2004_revisited",
+          "direction": "against",
           "relevance": 0.6,
-          "note": "Quotes Morris (p. 1): 'an estimated 600,000 to 760,000'. (fn. 3)"
+          "note": "Gives 600,000-760,000. (Introduction, p. 1)"
         }
       ]
     },

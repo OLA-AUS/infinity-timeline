@@ -1,13 +1,50 @@
 {
   "$schema": "../schema/topic.schema.json",
   "id": "plan_dalet_intent",
-  "title": "What was Plan Dalet for?",
-  "question": "Was Plan D a military plan to secure territory, or a plan to expel the Arab population?",
-  "summary": "Plan D was finalised in March 1948 and applied from April. Khalidi and Pappé read it as a blueprint for conquest and expulsion; other historians, including Morris, see it as a military plan whose effects included expulsions.",
+  "title": "Was Plan Dalet a plan of expulsion?",
+  "question": "Did Plan D or Yishuv policy aim to expel the Arab population, or did military operations produce expulsions without a central plan?",
+  "summary": "Walid Khalidi ('Plan Dalet: Master Plan for the Conquest of Palestine', JPS 18(1), 1988) reads Plan D as a master plan; others read it as a military plan that let commanders clear hostile villages.",
   "eventIds": [
+    "civil_war_mandatory_palestine_1947_1948",
     "plan_dalet_1948"
   ],
   "claims": [
+    {
+      "id": "claim_morris_no_master_plan",
+      "text": "The Yishuv had no master plan to expel the Arabs, and its leaders never adopted one.",
+      "claimant": {
+        "id": "claimant_benny_morris",
+        "name": "Benny Morris",
+        "kind": "person",
+        "description": "Israeli historian",
+        "source": "src_morris_2007_new_historiography"
+      },
+      "steelman": "Plan D let commanders clear hostile villages, and the expulsions were operational decisions.",
+      "falsifiableBy": "A leadership decision ordering general expulsion.",
+      "evidence": [
+        {
+          "id": "claim_morris_no_master_plan_ev1",
+          "sourceId": "src_morris_2007_new_historiography",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'nor did its political and military leaders ever adopt such a plan' (ch. 1, later section)"
+        },
+        {
+          "id": "claim_morris_no_master_plan_ev2",
+          "sourceId": "src_badil_survey_2008_09",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Lists Zionist 'transfer' schemes of 1930-1948. (ch. 1, p. 2)"
+        },
+        {
+          "id": "claim_morris_no_master_plan_ev3",
+          "sourceId": "src_morris_2007_new_historiography",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Lydda expulsion was 'explicitly ordered from on high'. (p. 13)"
+        }
+      ]
+    },
     {
       "id": "claim_khalidi_plan_dalet_master_plan",
       "text": "Plan Dalet was a master plan for the conquest of Palestine.",

@@ -1,33 +1,36 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "civil_war_mandatory_palestine_1947_1948",
-  "title": "Civil war in Mandatory Palestine",
-  "summary": "Fighting between Jewish and Arab forces followed the partition vote and lasted until the end of the Mandate.",
+  "title": "Civil war phase of the 1947-1949 war",
+  "summary": "Jewish and Palestinian Arab forces fight until the Mandate ends.",
   "field": "politics",
   "date": {
-    "earliest": 1947.912329,
-    "latest": 1948,
-    "best": 1947.956164,
-    "precision": "day",
+    "earliest": 1947.832877,
+    "latest": 1947.915068,
+    "best": 1947.873973,
+    "precision": "month",
     "method": "documented",
     "sources": [
+      "src_morris_2007_new_historiography",
       "src_khalidi_1988_plan_dalet",
       "src_childers_1961"
     ]
   },
   "end": {
-    "earliest": 1948.368852,
-    "latest": 1948.371585,
-    "best": 1948.370219,
-    "precision": "day",
+    "earliest": 1948.330601,
+    "latest": 1948.415301,
+    "best": 1948.372951,
+    "precision": "month",
     "method": "documented",
     "sources": [
+      "src_morris_2007_new_historiography",
       "src_khalidi_1988_plan_dalet",
       "src_childers_1961"
     ]
   },
   "topicIds": [
-    "exodus_causes_1948"
+    "exodus_causes_1948",
+    "plan_dalet_intent"
   ],
   "links": [
     {
@@ -39,9 +42,9 @@
     }
   ],
   "place": "Mandatory Palestine",
-  "dateNote": "Start given as a range because no opened source gives a single date. Called part of the War of Independence in Israeli usage and part of al-Nakba in Palestinian usage.",
+  "dateNote": "Morris: November 1947 to mid-May 1948. v1 gave 1947-11-30 to 1947-12-31 (Start given as a range because no opened source gives a single date. Called part of the War of Independence in Israeli usage and part of al-Nakba in Palestinian usage.).",
   "tags": [
-    "founding_of_israel"
+    "war_1948"
   ],
   "provenance": {
     "importedFrom": "research",

@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "lausanne_protocol_1949",
-  "title": "Lausanne Protocol",
-  "summary": "Israel and the Arab states each signed a protocol with the UN Conciliation Commission at the Lausanne Conference.",
+  "title": "Lausanne Protocol signed",
+  "summary": "Both sides separately sign a protocol that uses the 1947 partition map as a basis for discussion.",
   "field": "politics",
   "date": {
     "earliest": 1949.358904,
@@ -11,14 +11,23 @@
     "precision": "day",
     "method": "documented",
     "sources": [
+      "src_unccp_1950",
       "src_un_backgrounder_1976"
     ]
   },
   "topicIds": [],
-  "place": "Lausanne, Switzerland",
-  "dateNote": "The conference's opening date (27 April 1949) is not confirmed in opened sources.",
+  "links": [
+    {
+      "to": "lausanne_conference_opening_1949",
+      "type": "part_of",
+      "sources": [
+        "src_unccp_1950"
+      ]
+    }
+  ],
+  "place": "Lausanne",
   "tags": [
-    "founding_of_israel"
+    "un"
   ],
   "provenance": {
     "importedFrom": "research",

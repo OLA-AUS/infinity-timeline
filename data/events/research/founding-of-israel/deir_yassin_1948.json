@@ -1,21 +1,24 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "deir_yassin_1948",
-  "title": "Deir Yassin killings",
-  "summary": "Villagers of Deir Yassin near Jerusalem were killed in an attack by Jewish forces in April 1948, known in Palestinian and most historical usage as the Deir Yassin massacre and in some Israeli accounts as the battle of Deir Yassin.",
+  "title": "Deir Yassin killings (a massacre in Palestinian and most scholarly usage; a 'capture' per the JVL)",
+  "summary": "Irgun and Lehi forces attack the village; the death toll and the nature of the deaths are disputed.",
   "field": "politics",
   "date": {
-    "earliest": 1948.248634,
-    "latest": 1948.278689,
-    "best": 1948.263661,
+    "earliest": 1948.270492,
+    "latest": 1948.273224,
+    "best": 1948.271858,
     "precision": "day",
     "method": "documented",
     "sources": [
+      "src_jvl_deir_yassin",
+      "src_jpost_tauber_review",
       "src_khalidi_2005"
     ]
   },
   "topicIds": [
-    "exodus_causes_1948"
+    "exodus_causes_1948",
+    "deir_yassin_casualties"
   ],
   "links": [
     {
@@ -27,13 +30,14 @@
     }
   ],
   "place": "Deir Yassin, near Jerusalem",
-  "dateNote": "Khalidi cites a document of 11 April written 'just after the massacre' (p. 46); the commonly given date of 9 April 1948 and casualty figures are not confirmed in opened sources.",
+  "dateNote": "v1 gave 1948-04-01 to 1948-04-11 (Khalidi cites a document of 11 April written 'just after the massacre' (p. 46); the commonly given date of 9 April 1948 and casualty figures are not confirmed in opened sources.).",
   "tags": [
-    "founding_of_israel"
+    "war_1948"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "founding-of-israel",
-    "researchedAt": "2026-11-29"
+    "researchedAt": "2026-11-29",
+    "qid": "Q1126268"
   }
 }
