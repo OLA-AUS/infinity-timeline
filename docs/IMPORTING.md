@@ -83,5 +83,6 @@ What each part of a bundle becomes:
 Rules:
 - Every source must be opened and checked before merging. CI runs `check:sources` on the sources a pull request changes: a 404 or unknown host fails; 401/403/429 only warns (some sites block robots), so check those by hand.
 - Advocacy organisations appear as claimants, never as the only evidence for a contested fact (see rule 2a in `docs/research-prompt.md`).
+- The same event recorded twice (a researched entry and a dataset row) is paired in `research/same-events.json`: both files stay, the duplicate gets `sameAs`, and only the kept event is shown and counted. The validator stops groups, topics and links from pointing at a duplicate.
 - A topic with no `eventIds` is left out (the importer lists it) until it has an event or group to sit on.
 - Re-running the importer replaces the files it wrote before; hand edits need `provenance.manualEdits: true`.

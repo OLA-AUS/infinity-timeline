@@ -23,7 +23,10 @@ if (!inputs.length) {
   process.exit(1);
 }
 const bundles = inputs.map((f) => JSON.parse(fs.readFileSync(path.resolve(ROOT, f), 'utf8')));
-const { files, problems } = convertBundles(bundles);
+// The same event recorded twice (e.g. a researched entry and a dataset row): see research/same-events.json.
+const sameFile = path.join(ROOT, 'research/same-events.json');
+const sameEvents = fs.existsSync(sameFile) ? JSON.parse(fs.readFileSync(sameFile, 'utf8')).pairs ?? [] : [];
+const { files, problems } = convertBundles(bundles, { sameEvents });
 const counts = {};
 let written = 0;
 for (const [rel, obj] of files) {

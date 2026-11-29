@@ -116,7 +116,10 @@ export function topicsFromFiles(files: TopicFile[]): Pick<Dataset, 'topics' | 'c
 export const linkId = (from: string, type: string, to: string) => `${from}>${type}>${to}`;
 
 export function loadRepoData(): RepoData {
+  // An event marked "sameAs" another is a second record of it (its sources are already cited by
+  // the event it points at), so it stays in data/ but isn't put on the river or counted.
   const events: TimelineEvent[] = Object.entries(eventFiles)
+    .filter(([, file]) => !file.sameAs)
     .map(([key, file]) => {
       const { $schema: _schema, ...ev } = file;
       return { ...ev, topicIds: ev.topicIds ?? [], provenance: { importedFrom: 'manual' as const, ...ev.provenance, file: repoPath(key) } };

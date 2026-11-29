@@ -11,7 +11,7 @@ export const ENTITY_KINDS = ['person', 'institution', 'company', 'government', '
 export const LINK_TYPES = ['caused', 'led_to', 'part_of', 'response_to'];
 export const SOURCE_TYPES = ['meta_analysis', 'rct', 'peer_reviewed', 'book', 'preprint', 'journalism', 'op_ed', 'social_post', 'primary_document', 'reference_work'];
 
-const EVENT_KEYS = ['$schema', 'id', 'title', 'summary', 'field', 'date', 'end', 'topicIds', 'links', 'provenance', 'place', 'dateNote', 'tags'];
+const EVENT_KEYS = ['$schema', 'id', 'title', 'summary', 'field', 'date', 'end', 'topicIds', 'links', 'provenance', 'place', 'dateNote', 'tags', 'sameAs'];
 const LINK_KEYS = ['to', 'type', 'note', 'sources', 'review'];
 const ENTITY_KEYS = ['$schema', 'id', 'name', 'kind', 'field', 'founded', 'ended', 'description', 'provenance'];
 const SOURCE_KEYS = ['$schema', 'id', 'title', 'type', 'publishedAt', 'authorIds', 'institutionId', 'funderIds', 'conflictOfInterest', 'retracted', 'url', 'authorNames', 'publisher', 'funderNames', 'doi', 'isbn', 'notes'];
@@ -232,7 +232,22 @@ export function checkReferences(files) {
       for (const id of [...(d.founded?.sources ?? []), ...(d.ended?.sources ?? [])]) if (!sourceOk(id)) errs.push({ path: f.path, message: `source "${id}" not found` });
     }
     if (f.kind === 'topic' || f.kind === 'group') {
-      for (const id of d.eventIds ?? []) if (!events.has(id)) errs.push({ path: f.path, message: `event "${id}" not found in data/events/` });
+      for (const id of d.eventIds ?? []) {
+        if (!events.has(id)) errs.push({ path: f.path, message: `event "${id}" not found in data/events/` });
+        else if (eventById.get(id)?.sameAs) errs.push({ path: f.path, message: `event "${id}" is the same as "${eventById.get(id).sameAs}"; list that one instead, so it isn't counted twice` });
+      }
+    }
+    // "sameAs": the same event recorded twice. It must point at a real event that is itself kept.
+    if (f.kind === 'event' && d.sameAs !== undefined) {
+      const main = eventById.get(d.sameAs);
+      if (typeof d.sameAs !== 'string' || d.sameAs === d.id) errs.push({ path: f.path, message: '"sameAs" must be the id of another event' });
+      else if (!main) errs.push({ path: f.path, message: `sameAs "${d.sameAs}", which isn't in data/events/` });
+      else if (main.sameAs) errs.push({ path: f.path, message: `sameAs "${d.sameAs}", which is itself the same as "${main.sameAs}"; point at that one` });
+    }
+    if (f.kind === 'event') {
+      for (const l of Array.isArray(d.links) ? d.links : []) {
+        if (l?.to && eventById.get(l.to)?.sameAs) errs.push({ path: f.path, message: `links to "${l.to}", which is the same as "${eventById.get(l.to).sameAs}"; link to that one` });
+      }
     }
     if (f.kind === 'topic') {
       for (const c of d.claims ?? []) {

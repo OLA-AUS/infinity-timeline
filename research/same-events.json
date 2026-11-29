@@ -1,0 +1,15 @@
+{
+  "about": "The same event recorded twice across research bundles. Both files are kept (the dataset stays whole); the duplicate is marked sameAs the event kept, which cites both and is counted once. Read by scripts/import-research.mjs.",
+  "pairs": [
+    {
+      "duplicate": "ajk_expulsion_cologne_1424",
+      "sameAs": "expulsion_cologne_1424",
+      "note": "the Anderson–Johnson–Koyama dataset row for Cologne, coded 1424."
+    },
+    {
+      "duplicate": "ajk_expulsion_prague_1745",
+      "sameAs": "expulsion_prague_1745",
+      "note": "the Anderson–Johnson–Koyama dataset row for Prague, coded 1745 (the year of the deadline, 31 January 1745; the decree was December 1744)."
+    }
+  ]
+}
