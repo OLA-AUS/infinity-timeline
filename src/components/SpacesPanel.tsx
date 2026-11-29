@@ -10,6 +10,9 @@ import { formatDate } from '../lib/dates';
 import { parseDateText } from '../lib/dateInput';
 import { importGedcom } from '../lib/gedcom';
 import { FAMILY_KIND_COLOR } from '../lib/time';
+import { attachmentsOf, packSpace, unpackSpace, ZIP_SUFFIX } from '../lib/attachments';
+import { readSpaceFiles, restoreSpaceFiles, storeFile } from '../lib/attachmentFiles';
+import { PersonAvatar, ResourcesHub } from './ResourcesHub';
 import {
   FAMILY_EVENT_KINDS,
   type FamilyEventKind,
@@ -43,7 +46,7 @@ export const PERSONAL_SOURCE_TYPES: { type: SourceType; label: string }[] = [
 interface Props {
   spaces: PersonalSpace[];
   /** Open at a space (and one of its Add forms) rather than the list. */
-  start?: { spaceId: string; add?: 'event' | 'person' | 'source' } | null;
+  start?: { spaceId: string; add?: 'event' | 'person' | 'source' | 'resource' } | null;
   storageError: string | null;
   onAdd: (space: PersonalSpace) => void;
   onUpdate: (id: string, change: (s: PersonalSpace) => PersonalSpace) => void;
@@ -91,7 +94,15 @@ function SpaceList({ spaces, onAdd, onOpen, onUpdate, onGoToLane }: {
     if (!file) return;
     setError(null);
     try {
-      onAdd(importSpace(await file.text(), spaces, now()));
+      if (/\.zip$/i.test(file.name) || file.type.includes('zip')) {
+        // A full backup: the space plus its photos and files.
+        const { json, files } = unpackSpace(new Uint8Array(await file.arrayBuffer()));
+        const space = importSpace(json, spaces, now());
+        onAdd(space);
+        await restoreSpaceFiles(space, files);
+      } else {
+        onAdd(importSpace(await file.text(), spaces, now()));
+      }
     } catch (e) {
       setError((e as Error).message);
     }
@@ -139,7 +150,8 @@ function SpaceList({ spaces, onAdd, onOpen, onUpdate, onGoToLane }: {
 
       <div className="space-form">
         <h4>Import a space from a file</h4>
-        <input type="file" accept=".json,application/json" onChange={(e) => { void readFile(e.target.files?.[0]); e.target.value = ''; }} aria-label="Space file to import" />
+        <p className="muted small">A backup (.zip, with photos and files) or a space file (.json).</p>
+        <input type="file" accept=".zip,application/zip,.json,application/json" onChange={(e) => { void readFile(e.target.files?.[0]); e.target.value = ''; }} aria-label="Space backup or file to import" />
         {error && <p className="form-error">{error}</p>}
       </div>
     </>
@@ -165,16 +177,18 @@ export function DateField({ label, value, onChange, required = false }: { label:
   );
 }
 
+/** A fold-out section. `open` only sets how it starts, so adding things never snaps it shut. */
 function Section({ title, children, open = false, refEl }: { title: string; children: ReactNode; open?: boolean; refEl?: (el: HTMLDetailsElement | null) => void }) {
+  const startOpen = useRef(open);
   return (
-    <details className="space-section" open={open} ref={refEl}>
+    <details className="space-section" ref={(el) => { if (el && startOpen.current) { el.open = true; startOpen.current = false; } refEl?.(el); }}>
       <summary>{title}</summary>
       {children}
     </details>
   );
 }
 
-type AddWhat = 'event' | 'person' | 'source';
+type AddWhat = 'event' | 'person' | 'source' | 'resource';
 
 function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, onGoToLane }: {
   space: PersonalSpace;
@@ -201,13 +215,42 @@ function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, on
   };
   useEffect(() => { if (start) showAdd(start); }, [start]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const download = () => {
-    const blob = new Blob([exportSpace(space, now())], { type: 'application/json' });
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = exportFileName(space);
-    a.click();
-    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  // Back up: one .zip with the space and every photo and file (a complete offline copy), or the
+  // plain .json file when there are no files.
+  const download = async () => {
+    const save = (blob: Blob, name: string) => {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = name;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    };
+    if (!(space.attachments ?? []).length) {
+      save(new Blob([exportSpace(space, now())], { type: 'application/json' }), exportFileName(space));
+      return;
+    }
+    setMessage('Packing photos and files…');
+    try {
+      const { zip, missing } = packSpace(space, await readSpaceFiles(space), now());
+      save(new Blob([zip as Uint8Array<ArrayBuffer>], { type: 'application/zip' }), exportFileName(space).replace(/\.json$/, '').replace(/\.infinity-space$/, '') + ZIP_SUFFIX);
+      setMessage(missing.length ? `Backed up. Not on this device, so not included: ${missing.join(', ')}.` : 'Backed up, with every photo and file.');
+    } catch (e) {
+      setMessage(`Couldn’t make the backup: ${(e as Error).message}`);
+    }
+  };
+  // A person's photo, straight from their row (or the Add person form).
+  const setPhoto = async (personId: string, file: File | undefined) => {
+    if (!file) return;
+    try {
+      const a = await storeFile(space.id, file, { personIds: [personId] });
+      onUpdate((s) => {
+        const next = upsert(s, 'attachment', a, now(), `Added photo “${a.title}”`);
+        const p = next.people.find((x) => x.id === personId);
+        return p ? upsert(next, 'person', { ...p, photoId: a.id }, now(), `Set ${p.name}’s photo`) : next;
+      });
+    } catch (e) {
+      setMessage((e as Error).message);
+    }
   };
 
   const gedcom = async (file: File | undefined) => {
@@ -236,11 +279,12 @@ function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, on
       <div className="row wrap">
         <label className="toggle"><input type="checkbox" checked={!space.hidden} onChange={(e) => onUpdate((s) => updateSpace(s, { hidden: !e.target.checked }, now()))} /> Show lane</label>
         {!space.hidden && <button onClick={onGoToLane}>Open river</button>}
-        <button onClick={download}>Export file</button>
+        <button onClick={() => void download()} title="One file with everything, photos included">Back up</button>
       </div>
       <div className="quick-add" role="group" aria-label="Add to this space">
         <button className="primary" onClick={() => showAdd('event')}>＋ Event</button>
         <button className="primary" onClick={() => showAdd('person')}>＋ Person</button>
+        <button className="primary" onClick={() => showAdd('resource')}>＋ Photo / file</button>
         <button onClick={() => showAdd('source')}>＋ Source</button>
       </div>
       {message && <p className="form-note">{message}</p>}
@@ -258,15 +302,21 @@ function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, on
       </Section>
 
       <Section title={`People (${people.length})`} open={space.kind === 'family' && people.length === 0} refEl={(el) => { sections.current.person = el; }}>
-        <AddPerson people={space.people.filter((p) => !p.archived)} onAdd={(p) => onUpdate((s) => upsert(s, 'person', p, now()))} />
+        <AddPerson people={space.people.filter((p) => !p.archived)} onAdd={(p, photo) => { onUpdate((s) => upsert(s, 'person', p, now())); if (photo) void setPhoto(p.id, photo); }} />
         <ul className="item-list">
           {people.map((p) => (
             <li key={p.id}>
+              <PersonAvatar space={space} personId={p.id} />
               <span>{p.name} {p.born && <small>b. {formatDate(p.born)}</small>} {p.died && <small>d. {formatDate(p.died)}</small>} {p.living && <small className="living">living · private</small>}</span>
+              <label className="btn" title={`Choose ${p.name}’s photo`}>📷<input type="file" accept="image/*" hidden onChange={(e) => { void setPhoto(p.id, e.target.files?.[0]); e.target.value = ''; }} /></label>
               <button onClick={() => onUpdate((s) => archive(s, 'person', p.id, now()))} aria-label={`Remove ${p.name}`}>Remove</button>
             </li>
           ))}
         </ul>
+      </Section>
+
+      <Section title={`Photos & files (${attachmentsOf(space).length})`} refEl={(el) => { sections.current.resource = el; }}>
+        <ResourcesHub space={space} onUpdate={onUpdate} />
       </Section>
 
       <Section title={`Sources (${sources.length})`} refEl={(el) => { sections.current.source = el; }}>
@@ -355,7 +405,8 @@ function AddEvent({ space, onUpdate, onAdded }: { space: PersonalSpace; onUpdate
 
 const KIND_LABEL: Record<FamilyEventKind, string> = { birth: 'Birth', marriage: 'Marriage', divorce: 'Divorce / separation', death: 'Death', arrival: 'Arrival', other: 'Other' };
 
-function AddPerson({ people, onAdd }: { people: { id: string; name: string }[]; onAdd: (p: { id: string; name: string; born?: FuzzyDate; died?: FuzzyDate; living?: boolean; parentIds?: string[] }) => void }) {
+function AddPerson({ people, onAdd }: { people: { id: string; name: string }[]; onAdd: (p: { id: string; name: string; born?: FuzzyDate; died?: FuzzyDate; living?: boolean; parentIds?: string[] }, photo?: File) => void }) {
+  const [photo, setPhotoFile] = useState<File | undefined>();
   const [name, setName] = useState('');
   const [parents, setParents] = useState<string[]>([]);
   const [born, setBorn] = useState('');
@@ -368,14 +419,16 @@ function AddPerson({ people, onAdd }: { people: { id: string; name: string }[]; 
     <form className="space-form" onSubmit={(e) => {
       e.preventDefault();
       if (!ok) return;
-      onAdd({ id: newId('person'), name: name.trim(), ...(b ? { born: b } : {}), ...(d ? { died: d } : {}), living: living && !d, ...(parents.length ? { parentIds: parents } : {}) });
-      setName(''); setBorn(''); setDied(''); setLiving(false); setParents([]);
+      onAdd({ id: newId('person'), name: name.trim(), ...(b ? { born: b } : {}), ...(d ? { died: d } : {}), living: living && !d, ...(parents.length ? { parentIds: parents } : {}) }, photo);
+      setName(''); setBorn(''); setDied(''); setLiving(false); setParents([]); setPhotoFile(undefined);
+      (e.target as HTMLFormElement).reset();
     }}>
       <h4>Add a person</h4>
       <label className="field"><span>Name</span><input value={name} onChange={(e) => setName(e.target.value)} placeholder="Uncle Ray" required /></label>
       <DateField label="Born" value={born} onChange={setBorn} />
       <DateField label="Died" value={died} onChange={setDied} />
       <label className="toggle"><input type="checkbox" checked={living} onChange={(e) => setLiving(e.target.checked)} disabled={!!d} /> Still living (always kept private)</label>
+      <label className="field"><span>Photo (optional, shown beside their bubble)</span><input type="file" accept="image/*" onChange={(e) => setPhotoFile(e.target.files?.[0])} /></label>
       {people.length > 0 && (
         <fieldset className="field">
           <legend>Parents (their lifeline branches off these)</legend>

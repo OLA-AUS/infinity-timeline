@@ -80,7 +80,7 @@ export default function App() {
   const laneTags = useMemo<SpaceTag[]>(() => personal.spaces.filter((s) => !s.hidden).map((s, lane) => ({ id: s.id, name: s.name, color: s.color, lane })), [personal.spaces]);
   const [spacesOpen, setSpacesOpen] = useState(false);
   // Where the My rivers drawer opens: a space and one of its Add forms (null = the list).
-  const [spacesStart, setSpacesStart] = useState<{ spaceId: string; add?: 'event' | 'person' | 'source' } | null>(null);
+  const [spacesStart, setSpacesStart] = useState<{ spaceId: string; add?: 'event' | 'person' | 'source' | 'resource' } | null>(null);
   const [suggestOpen, setSuggestOpen] = useState(false);
   const openSpaces = (start: typeof spacesStart = null) => { setSuggestOpen(false); setSpacesStart(start); setSpacesOpen(true); };
   // A space chosen from its chip (shown as the full river, its people as lifelines; the world and
@@ -97,6 +97,13 @@ export default function App() {
     return laneLayout(laneTags, focusSpace.id, slots, family.width);
   }, [laneTags, focusSpace, family]);
   const sideFocus = laneFocus ? 0 : null;
+  // Opening a space as the full river travels to its own time (the middle of its dates), so a
+  // family that lived in the 1800s isn't off-screen while the camera sits in 1900.
+  useEffect(() => {
+    if (!focusSpace) return;
+    const years = [...focusSpace.people.filter((p) => !p.archived && p.born).map((p) => p.born!.best), ...focusSpace.events.filter((e) => !e.archived).map((e) => e.date.best)].sort((a, b) => a - b);
+    if (years.length) setTargetS(sFor(scale, years[Math.floor(years.length / 2)]));
+  }, [focusSpace?.id]); // eslint-disable-line react-hooks/exhaustive-deps
   const [view, setView] = useState<ViewRequest>({ change: { stack: FULL_RIVER, anchor: { camera: true } }, seq: 0 });
   const stack = view.change.stack;
   const window_ = currentWindow(stack);
@@ -445,6 +452,9 @@ export default function App() {
             {focusSpace && <button className="lane-chip" onClick={() => setLaneFocus('world')}>↩ World</button>}
             {focusSpace && (
               <button className="lane-chip add" onClick={() => openSpaces({ spaceId: focusSpace.id, add: 'event' })}>＋ Add to {focusSpace.name}</button>
+            )}
+            {focusSpace && (
+              <button className="lane-chip add" onClick={() => openSpaces({ spaceId: focusSpace.id, add: 'resource' })}>📎 {focusSpace.name} resources</button>
             )}
             {laneTags.map((l) => (
               <button key={l.id} className={`lane-chip ${laneFocus === l.id ? 'on' : ''}`} onClick={() => setLaneFocus(laneFocus === l.id ? 'world' : l.id)} title={`${l.name} — only on this device`}>

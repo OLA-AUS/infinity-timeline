@@ -69,6 +69,24 @@ All of these are defined in `src/lib/personal.ts`:
 - **Living people:** anyone with no death record, born within the last 100 years (or with no birth date), is marked `living`.
 - **Family links:** `CHIL` gives each child their parents (`parentIds`), `DIV` becomes a `divorce` event, `IMMI` an `arrival` and `EMIG` an emigration.
 
+### Photos and files
+
+**What can be attached:** each space has **Photos & files**, its resource hub: portraits, certificates, letters, a whole scanned book.
+
+- Each item has a title, a description, an optional date, and the people and events it's about.
+- Tagged items also show in that event's side panel.
+- A photo can be a person's picture, shown as a round photo beside their marker on the river.
+- While a space is focused, "📎 <space> resources" in the legend opens the hub.
+
+**Where files are kept** (`src/lib/attachments.ts`, pure and tested; `attachmentFiles.ts`, `images.ts`, `useFileUrl.ts`):
+
+- Only the details live in the space and its history. The files live in a separate IndexedDB store (`files`, keyed `<space id>/<attachment id>`), with a 320px JPEG thumbnail made on the device for photos.
+- Nothing is uploaded.
+- The site asks the browser to keep its storage (`navigator.storage.persist`), so a phone low on space doesn't clear it.
+- Removing a file archives it: it's kept in history and in backups.
+
+**Back up:** packs the space and every file into one `.zip` (`space.json` + `files/<id>/<name>`), a complete offline copy. "Import a space from a file" takes the `.zip` or the plain `.json`. A space with no files still exports as `.json`.
+
 ### Family lifelines and the focus view
 
 **Event kinds:** a personal event can be a `birth`, `marriage`, `divorce`, `death`, `arrival` or `other` (`PersonalEvent.kind`). Each kind has its own marker colour (`FAMILY_KIND_COLOR` in `src/lib/time.ts`). A divorce or separation is its own kind, so a partner leaving is never shown as a death.
@@ -87,6 +105,7 @@ All of these are defined in `src/lib/personal.ts`:
 - Other spaces shrink to single lines on whichever side they were on. For example, focusing Friends in [World] [Family] [Friends] [Work] gives World · Family | Friends | Work.
 - Tap a single line's name to switch to it. "↩ World" (in the legend, or on the world line) goes back to the main river.
 - While a space is focused, the legend shows the marker colours, and search picks inside that space keep the focus.
+- Opening a space travels to its own time (the middle of its dates).
 
 ## The next phase
 
