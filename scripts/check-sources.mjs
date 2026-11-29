@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Checks that every source link in data/sources/ still opens: a broken link (404, 410, no such
-// site) fails; a site that blocks automatic checks (401, 403, 429…) is only a warning, because
-// a person can still open it. Researched sources must exist before they go on the site.
+// site) fails; a site that blocks automatic checks (401, 403, 429…), times out or has an expired
+// or bad certificate is only a warning, because the page may well be there and a person can
+// still open it. Researched sources must exist before they go on the site.
 //
 //   npm run check:sources                         every source with a url
 //   npm run check:sources -- --changed origin/main only sources changed since that commit
@@ -22,6 +23,8 @@ if (i > 0) {
 }
 const inCI = !!process.env.GITHUB_ACTIONS;
 const BLOCKED = new Set([401, 403, 405, 406, 418, 429, 451, 503, 999]);
+// Network trouble that doesn't show the page is missing: slow sites and certificate problems.
+const UNSURE = /^(TimeoutError|AbortError|ETIMEDOUT|ECONNRESET|UND_ERR_CONNECT_TIMEOUT|UND_ERR_SOCKET|CERT_|UNABLE_TO_VERIFY|DEPTH_ZERO|SELF_SIGNED|ERR_TLS)/;
 
 async function check(url) {
   const opts = { redirect: 'follow', signal: AbortSignal.timeout(25000), headers: { 'User-Agent': 'InfinityTimeline-source-check/1.0 (+https://github.com/OLA-AUS/infinity-timeline)', Accept: 'text/html,application/pdf,*/*' } };
@@ -42,9 +45,11 @@ for (const rel of files) {
   const status = await check(s.url);
   if (typeof status === 'number' && status < 400) {
     console.log(`✓ ${s.id} (${status})`);
-  } else if (typeof status === 'number' && BLOCKED.has(status)) {
+  } else if ((typeof status === 'number' && BLOCKED.has(status)) || UNSURE.test(String(status))) {
     warned++;
-    const msg = `${s.url} answered ${status}: the site may block automatic checks. Open it by hand to confirm it exists.`;
+    const msg = typeof status === 'number'
+      ? `${s.url} answered ${status}: the site may block automatic checks. Open it by hand to confirm it exists.`
+      : `${s.url} couldn't be checked (${status}): the site was slow or its certificate is out of date. Open it by hand to confirm it exists.`;
     console.log(inCI ? `::warning file=${rel}::${msg}` : `⚠ ${s.id}: ${msg}`);
   } else {
     broken++;
