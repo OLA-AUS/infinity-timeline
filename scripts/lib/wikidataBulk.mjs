@@ -53,6 +53,15 @@ export function excludedByDescription(line, description) {
   return new RegExp(`\\b(?:${words.map(esc).join('|')})\\b`, 'i').test(description);
 }
 
+/**
+ * Is an item ruled out by its English name? `excludeTitles` lists regular expressions, e.g.
+ * "^NGC \\d" for New General Catalogue objects, which often have no description to go by.
+ */
+export function excludedByTitle(line, title) {
+  const patterns = line.excludeTitles ?? [];
+  return !!title && patterns.some((p) => new RegExp(p, 'i').test(title));
+}
+
 /** The query service's rows → [{ qid, sitelinks }]. */
 export function parseSelectionRows(bindings) {
   return bindings.map((b) => ({ qid: b.item.value.slice(b.item.value.lastIndexOf('/') + 1), sitelinks: Number(b.sitelinks.value) }));

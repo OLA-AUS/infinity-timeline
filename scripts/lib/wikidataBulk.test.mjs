@@ -2,7 +2,7 @@
 // shape Wikidata's item API (wbgetentities) returns, so nothing here touches the network.
 import { describe, expect, it } from 'vitest';
 import { relationsToLinks } from './wikidata.mjs';
-import { JULIAN, assignItems, chunks, excludedByDescription, jdnToGregorian, julianToJdn, toGregorianTime, entityToEntity, entityToEvent, labelMatches, parseSelectionRows, relationBindings, scaled, selectionQuery, slug, statements } from './wikidataBulk.mjs';
+import { JULIAN, assignItems, chunks, excludedByDescription, excludedByTitle, jdnToGregorian, julianToJdn, toGregorianTime, entityToEntity, entityToEvent, labelMatches, parseSelectionRows, relationBindings, scaled, selectionQuery, slug, statements } from './wikidataBulk.mjs';
 import { checkEntity, checkEvent } from './validate.mjs';
 
 /** A time statement as the item API returns it. */
@@ -195,6 +195,13 @@ describe('round 4: states and inventions', () => {
     expect(excludedByDescription(line, 'telecommunications device')).toBe(false);
     expect(excludedByDescription(line, 'Galaxys tab')).toBe(false); // whole words only
     expect(excludedByDescription({}, 'main-belt asteroid')).toBe(false);
+  });
+
+  it('leaves out catalogue objects by name', () => {
+    const line = { excludeTitles: ['^NGC \\d', '^\\(\\d+\\) ', "^\\d{3,} [A-Z][a-zà-ÿ'’-]+$"] };
+    for (const t of ['NGC 1062', '(524522) Zoozve', '4942 Munroe', '1564 Srbija']) expect(excludedByTitle(line, t)).toBe(true);
+    for (const t of ['computer', 'Uranus', '1984', '2001: A Space Odyssey', 'COVID-19']) expect(excludedByTitle(line, t)).toBe(false);
+    expect(excludedByTitle({}, 'NGC 1062')).toBe(false);
   });
 
   it('picks items by a date property, once each', () => {

@@ -40,6 +40,7 @@ import {
   entityToEntity,
   entityToEvent,
   excludedByDescription,
+  excludedByTitle,
   labelMatches,
   lineId,
   parseSelectionRows,
@@ -209,7 +210,7 @@ async function importEvents(alreadyHave) {
   const events = new Map();
   for (const [qid, { line, sitelinks }] of assigned) {
     const e = items.get(qid);
-    if (e && excludedByDescription(line, e.descriptions?.en?.value)) {
+    if (e && (excludedByDescription(line, e.descriptions?.en?.value) || excludedByTitle(line, e.labels?.en?.value))) {
       stats.excluded++;
       continue;
     }
@@ -274,4 +275,4 @@ claim('people', existingQids(path.join(BULK, 'entities/people')));
 if (ONLY === 'all' || ONLY === 'events') await importEvents(alreadyHave);
 if (ONLY === 'all' || ONLY === 'organisations') await importEntities('organisations', 'class', 'organisations', (l) => l.kind);
 if (ONLY === 'all' || ONLY === 'people') await importEntities('people', 'occupation', 'people', () => 'person');
-console.log(`\nDone: ${stats.written} written, ${stats.unchanged} unchanged, ${stats.keptManual} kept (edited by hand), ${stats.skipped} skipped (no English name or usable date), ${stats.excluded} left out by a line's excludeDescriptions.`);
+console.log(`\nDone: ${stats.written} written, ${stats.unchanged} unchanged, ${stats.keptManual} kept (edited by hand), ${stats.skipped} skipped (no English name or usable date), ${stats.excluded} left out by a line's excludeDescriptions or excludeTitles.`);

@@ -28,8 +28,13 @@ export function yearText(y) {
 export function linkDateProblem(from, to, type) {
   if (!ORDERED.has(type) || !from?.date || !to?.date) return null;
   if (!(from.date.earliest > to.date.latest)) return null;
-  const a = `${from.title} (${yearText(from.date.earliest)})`;
-  const b = `${to.title} (${yearText(to.date.earliest)})`;
+  // "Battle of Aden (2015)" already says its year: don't add it twice.
+  const named = (ev) => {
+    const y = yearText(ev.date.earliest);
+    return ev.title.includes(y) ? ev.title : `${ev.title} (${y})`;
+  };
+  const a = named(from);
+  const b = named(to);
   if (to.end && from.date.earliest <= to.end.latest) {
     return `Dates run backwards: ${a} began after ${b} was already under way, so it may be part of it or have fed into it rather than ${type === 'caused' ? 'caused' : 'led to'} it.`;
   }
