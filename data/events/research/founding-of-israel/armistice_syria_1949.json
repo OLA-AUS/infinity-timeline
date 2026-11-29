@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "armistice_syria_1949",
+  "title": "Syria–Israel General Armistice Agreement",
+  "summary": "Syria and Israel signed the last of the four armistice agreements.",
+  "field": "politics",
+  "date": {
+    "earliest": 1949.547945,
+    "latest": 1949.550685,
+    "best": 1949.549315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_avalon_mideast",
+      "src_un_backgrounder_1976"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "armistice_agreements_1949",
+      "type": "part_of",
+      "sources": [
+        "src_avalon_mideast"
+      ]
+    }
+  ],
+  "place": "Mandatory Palestine",
+  "dateNote": "The backgrounder gives only July 1949.",
+  "tags": [
+    "founding_of_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29"
+  }
+}

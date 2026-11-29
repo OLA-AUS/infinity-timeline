@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "plan_dalet_intent",
+  "title": "What was Plan Dalet for?",
+  "question": "Was Plan D a military plan to secure territory, or a plan to expel the Arab population?",
+  "summary": "Plan D was finalised in March 1948 and applied from April. Khalidi and Pappé read it as a blueprint for conquest and expulsion; other historians, including Morris, see it as a military plan whose effects included expulsions.",
+  "eventIds": [
+    "plan_dalet_1948"
+  ],
+  "claims": [
+    {
+      "id": "claim_khalidi_plan_dalet_master_plan",
+      "text": "Plan Dalet was a master plan for the conquest of Palestine.",
+      "claimant": {
+        "id": "claimant_walid_khalidi",
+        "name": "Walid Khalidi",
+        "kind": "person",
+        "description": "Palestinian historian.",
+        "source": "src_khalidi_1988_plan_dalet"
+      },
+      "madeAt": 1961,
+      "steelman": "Plan D's operational orders aimed at conquering Arab areas and entailed removing their population.",
+      "falsifiableBy": "The plan's text and orders showing expulsion only as a conditional military measure, and its application varying by area.",
+      "evidence": [
+        {
+          "id": "claim_khalidi_plan_dalet_master_plan_ev1",
+          "sourceId": "src_khalidi_1988_plan_dalet",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Titled 'Master Plan for the Conquest of Palestine'. (p. 4)"
+        },
+        {
+          "id": "claim_khalidi_plan_dalet_master_plan_ev2",
+          "sourceId": "src_khalidi_1988_plan_dalet",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Offensives entailed 'the expulsion and pauperization of the bulk of the Palestine Arabs'. (p. 8)"
+        },
+        {
+          "id": "claim_khalidi_plan_dalet_master_plan_ev3",
+          "sourceId": "src_pappe_2006",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Military plans 'culminating in Plan Dalet'. (abstract)"
+        },
+        {
+          "id": "claim_khalidi_plan_dalet_master_plan_ev4",
+          "sourceId": "src_khalidi_2005",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Morris, quoted, gives a multi-causal account of departures. (p. 42)"
+        }
+      ]
+    }
+  ]
+}

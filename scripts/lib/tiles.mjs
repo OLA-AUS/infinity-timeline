@@ -10,6 +10,31 @@
 //   • by time inside each tier: tiles of roughly equal size, in date order.
 // The site works out which tiles cover what's on screen (src/lib/bulk.ts) and fetches only those.
 
+/**
+ * Curated events win over their Wikidata copies. `curated` maps a Wikidata Q-id to the id of an
+ * event in data/events that covers the same thing (a WW2 file, or a researched event with
+ * provenance.qid). The bulk copy is left out of the tiles, and bulk links that pointed at it
+ * point at the curated event instead, so nothing shows twice and no link is lost.
+ */
+export function withCurated(items, curated) {
+  const hidden = [];
+  const out = [];
+  for (const item of items) {
+    const qid = item.data.provenance?.qid;
+    if (item.kind === 'event' && qid && curated.has(qid)) {
+      hidden.push(item.data.id);
+      continue;
+    }
+    const links = item.data.links;
+    const moved = links?.some((l) => curated.has(l.to.replace(/^wd_/, '')));
+    out.push(moved ? { ...item, data: { ...item.data, links: links.map((l) => {
+      const to = curated.get(l.to.replace(/^wd_/, ''));
+      return to ? { ...l, to } : l;
+    }) } } : item);
+  }
+  return { items: out, hidden };
+}
+
 /** Default sizes. Tier 0 is split between events and people/organisations so both always show. */
 export const TILE_DEFAULTS = { tier0Events: 1500, tier0Entities: 500, tier1: 15000, tileSize: 500 };
 

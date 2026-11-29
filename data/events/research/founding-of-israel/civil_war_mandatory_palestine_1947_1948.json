@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "civil_war_mandatory_palestine_1947_1948",
+  "title": "Civil war in Mandatory Palestine",
+  "summary": "Fighting between Jewish and Arab forces followed the partition vote and lasted until the end of the Mandate.",
+  "field": "politics",
+  "date": {
+    "earliest": 1947.912329,
+    "latest": 1948,
+    "best": 1947.956164,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_khalidi_1988_plan_dalet",
+      "src_childers_1961"
+    ]
+  },
+  "end": {
+    "earliest": 1948.368852,
+    "latest": 1948.371585,
+    "best": 1948.370219,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_khalidi_1988_plan_dalet",
+      "src_childers_1961"
+    ]
+  },
+  "topicIds": [
+    "exodus_causes_1948"
+  ],
+  "links": [
+    {
+      "to": "war_1947_1949",
+      "type": "part_of",
+      "sources": [
+        "src_childers_1961"
+      ]
+    }
+  ],
+  "place": "Mandatory Palestine",
+  "dateNote": "Start given as a range because no opened source gives a single date. Called part of the War of Independence in Israeli usage and part of al-Nakba in Palestinian usage.",
+  "tags": [
+    "founding_of_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29",
+    "qid": "Q2379101"
+  }
+}

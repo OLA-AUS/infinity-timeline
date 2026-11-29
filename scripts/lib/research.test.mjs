@@ -97,7 +97,8 @@ describe('the same event recorded twice', () => {
     expect(files.get('data/groups/g.json').eventIds).toEqual(['cologne']);
   });
   it('ignores a pair whose events are not both there', () => {
-    const { problems } = convertBundles([bundle], { sameEvents: [{ duplicate: 'nope', sameAs: 'cologne' }] });
+    const { problems } = convertBundles([bundle], { sameEvents: [{ duplicate: 'nope', sameAs: 'cologne' }, { duplicate: 'other', sameAs: 'bundles' }] });
     expect(problems.some((p) => p.includes('nope'))).toBe(true);
+    expect(problems.some((p) => p.includes('other'))).toBe(false); // neither is here: nothing to say
   });
 });

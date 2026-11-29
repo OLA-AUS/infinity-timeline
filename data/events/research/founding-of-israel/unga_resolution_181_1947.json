@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "unga_resolution_181_1947",
+  "title": "UN General Assembly Resolution 181 (Partition Plan)",
+  "summary": "The General Assembly adopted the plan to partition Palestine into Arab and Jewish states with an international regime for Jerusalem.",
+  "field": "politics",
+  "date": {
+    "earliest": 1947.909589,
+    "latest": 1947.912329,
+    "best": 1947.910959,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_avalon_mideast",
+      "src_un_yearbook_1947_48"
+    ]
+  },
+  "topicIds": [
+    "partition_181_legitimacy"
+  ],
+  "place": "New York, United States",
+  "dateNote": "Adopted at the 128th plenary meeting; the 33–13–10 vote was not visible in the opened excerpts.",
+  "tags": [
+    "founding_of_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29"
+  }
+}

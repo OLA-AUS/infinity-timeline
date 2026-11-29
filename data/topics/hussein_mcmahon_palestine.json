@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "hussein_mcmahon_palestine",
+  "title": "Did Britain promise Palestine to the Arabs in 1915?",
+  "question": "Was Palestine excluded from the area McMahon pledged for Arab independence?",
+  "summary": "Britain held that Palestine was excluded; a 1939 Anglo-Arab committee and later historians questioned whether the letters' wording supported that.",
+  "eventIds": [
+    "hussein_mcmahon_correspondence_1915",
+    "balfour_declaration_1917"
+  ],
+  "claims": [
+    {
+      "id": "claim_uk_palestine_excluded",
+      "text": "Palestine was in fact excluded from the area pledged to the Sharif.",
+      "claimant": {
+        "id": "claimant_british_government_as_recorded_by_the_1939_anglo_arab_commit",
+        "name": "British government (as recorded by the 1939 Anglo-Arab committee)",
+        "kind": "government",
+        "description": "UK position on the 1915 correspondence.",
+        "source": "src_un_origins_part1"
+      },
+      "madeAt": 1939,
+      "steelman": "McMahon's reservations covered Palestine, so the Balfour Declaration broke no promise.",
+      "falsifiableBy": "The letters' text and contemporary British papers showing Palestine was included.",
+      "evidence": [
+        {
+          "id": "claim_uk_palestine_excluded_ev1",
+          "sourceId": "src_un_origins_part1",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "British view recorded: 'Palestine was in fact excluded'. (s. I)"
+        },
+        {
+          "id": "claim_uk_palestine_excluded_ev2",
+          "sourceId": "src_un_origins_part1",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "The committee found the language 'not so specific and unmistakable as it was thought to be at the time'. (s. I)"
+        },
+        {
+          "id": "claim_uk_palestine_excluded_ev3",
+          "sourceId": "src_un_origins_part1",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Toynbee: Palestine 'had not been excepted' from the pledged area. (s. I)"
+        }
+      ]
+    }
+  ]
+}

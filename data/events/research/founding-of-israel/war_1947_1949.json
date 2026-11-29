@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "war_1947_1949",
+  "title": "1947–49 Palestine war",
+  "summary": "The war began as a civil war after the partition vote and became an interstate war after 15 May 1948, ending with the 1949 armistices; Israelis call it the War of Independence and Palestinians include it in al-Nakba.",
+  "field": "politics",
+  "date": {
+    "earliest": 1947.912329,
+    "latest": 1948,
+    "best": 1947.956164,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_childers_1961",
+      "src_un_backgrounder_1976",
+      "src_avalon_mideast"
+    ]
+  },
+  "end": {
+    "earliest": 1949.547945,
+    "latest": 1949.550685,
+    "best": 1949.549315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_childers_1961",
+      "src_un_backgrounder_1976",
+      "src_avalon_mideast"
+    ]
+  },
+  "topicIds": [],
+  "place": "Mandatory Palestine",
+  "tags": [
+    "founding_of_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29"
+  }
+}

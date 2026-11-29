@@ -1,0 +1,181 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "exodus_causes_1948",
+  "title": "Why did Palestinian Arabs leave in 1947–49?",
+  "question": "Did Palestinians leave mainly because Arab leaders told them to, because of fear and fighting, or because of expulsion and a plan to remove them?",
+  "summary": "Israeli officials long held that Arab leaders ordered or encouraged the flight. Researchers who checked radio-monitoring records (Childers, Khalidi) found no such general orders; historians since disagree on how far expulsion was planned (Pappé, Khalidi) or arose from the war with local evacuations playing a part (Morris).",
+  "eventIds": [
+    "nakba_refugee_displacement_1947_1949",
+    "plan_dalet_1948",
+    "deir_yassin_1948",
+    "civil_war_mandatory_palestine_1947_1948"
+  ],
+  "claims": [
+    {
+      "id": "claim_eban_arab_orders",
+      "text": "Israel claims that the Arabs left because they were ordered to (as reported by Childers, citing Abba Eban at the UN in 1957).",
+      "claimant": {
+        "id": "claimant_government_of_israel_abba_eban_representative_to_the_un",
+        "name": "Government of Israel (Abba Eban, representative to the UN)",
+        "kind": "government",
+        "description": "Israel's official position as stated at the UN.",
+        "source": "src_childers_1961"
+      },
+      "madeAt": 1957,
+      "steelman": "Arab leaders' calls to evacuate were a major cause of the flight.",
+      "falsifiableBy": "Contemporary broadcast records, Arab League and Arab Higher Committee records showing no general evacuation orders.",
+      "evidence": [
+        {
+          "id": "claim_eban_arab_orders_ev1",
+          "sourceId": "src_childers_1961",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Reports Eban told the Special Political Committee in 1957 that an archbishop had 'fully confirmed' the claim. (p. 8)"
+        },
+        {
+          "id": "claim_eban_arab_orders_ev2",
+          "sourceId": "src_childers_1961",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "'no primary evidence of evacuation orders was ever produced.' (p. 8)"
+        },
+        {
+          "id": "claim_eban_arab_orders_ev3",
+          "sourceId": "src_khalidi_2005",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "BBC monitoring 'fails to reveal a single reference, direct or indirect, to an order'. (p. 46)"
+        },
+        {
+          "id": "claim_eban_arab_orders_ev4",
+          "sourceId": "src_khalidi_2005",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Quotes Morris (pp. 589–90): many left 'as a result of advice and orders from local Arab commanders and officials.' (p. 42)"
+        }
+      ]
+    },
+    {
+      "id": "claim_khalidi_no_orders",
+      "parentClaimId": "claim_eban_arab_orders",
+      "stance": "opposes",
+      "text": "There is no trace of an order to evacuate; Arab bodies urged Palestinians to hold their ground.",
+      "claimant": {
+        "id": "claimant_walid_khalidi",
+        "name": "Walid Khalidi",
+        "kind": "person",
+        "description": "Palestinian historian; co-founder of the Institute for Palestine Studies.",
+        "source": "src_khalidi_2005"
+      },
+      "madeAt": 1959,
+      "steelman": "No general Arab order to leave existed; Arab authorities tried to stop the flight.",
+      "falsifiableBy": "A documented general evacuation order from the Arab Higher Committee or Arab governments.",
+      "evidence": [
+        {
+          "id": "claim_khalidi_no_orders_ev1",
+          "sourceId": "src_khalidi_2005",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "On Arab League records: 'There is no trace of an order.' (p. 44)"
+        },
+        {
+          "id": "claim_khalidi_no_orders_ev2",
+          "sourceId": "src_khalidi_2005",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "An Arab statement 'fervently asks them to be patient and to bear up and hold their ground'. (p. 45)"
+        },
+        {
+          "id": "claim_khalidi_no_orders_ev3",
+          "sourceId": "src_khalidi_2005",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Syria decided 'not to allow the entry into Syria of Palestinian Arabs of military age'. (p. 45)"
+        },
+        {
+          "id": "claim_khalidi_no_orders_ev4",
+          "sourceId": "src_childers_1961",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Found 'no primary evidence of evacuation orders'. (p. 8)"
+        },
+        {
+          "id": "claim_khalidi_no_orders_ev5",
+          "sourceId": "src_khalidi_2005",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Morris documents local evacuations on 'advice and orders from local Arab commanders and officials'. (p. 42)"
+        }
+      ]
+    },
+    {
+      "id": "claim_morris_local_evacuations",
+      "parentClaimId": "claim_eban_arab_orders",
+      "stance": "refines",
+      "text": "Many Palestinians left as a result of advice and orders from local Arab commanders and officials, among other causes.",
+      "claimant": {
+        "id": "claimant_benny_morris",
+        "name": "Benny Morris",
+        "kind": "person",
+        "description": "Israeli historian. Quoted second-hand here (via Walid Khalidi); his own book was not opened in this research run.",
+        "source": "src_khalidi_2005"
+      },
+      "madeAt": 2004,
+      "steelman": "The exodus had several causes; local Arab-initiated evacuations played a significant part alongside fear, fighting and expulsions.",
+      "falsifiableBy": "Village-by-village evidence showing local evacuations were rare or that expulsion dominated everywhere.",
+      "evidence": [
+        {
+          "id": "claim_morris_local_evacuations_ev1",
+          "sourceId": "src_khalidi_2005",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Khalidi quotes Morris's book, pp. 589–90, on local Arab advice and orders. (p. 42)"
+        },
+        {
+          "id": "claim_morris_local_evacuations_ev2",
+          "sourceId": "src_pappe_2006",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Argues for 'a paradigm of ethnic cleansing to replace the paradigm of war'. (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_pappe_ethnic_cleansing",
+      "text": "The 1948 events should be understood as ethnic cleansing, prepared through a series of military plans culminating in Plan Dalet.",
+      "claimant": {
+        "id": "claimant_ilan_pappe",
+        "name": "Ilan Pappé",
+        "kind": "person",
+        "description": "Israeli historian, University of Exeter.",
+        "source": "src_pappe_2006"
+      },
+      "madeAt": 2006,
+      "steelman": "The expulsion of most Palestinians was planned and systematic, not a by-product of war.",
+      "falsifiableBy": "Evidence that expulsions were ad hoc local decisions without central planning.",
+      "evidence": [
+        {
+          "id": "claim_pappe_ethnic_cleansing_ev1",
+          "sourceId": "src_pappe_2006",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'the expulsion of more than 750,000 Palestinians'; 'a series of military plans culminating in Plan Dalet'. (abstract)"
+        },
+        {
+          "id": "claim_pappe_ethnic_cleansing_ev2",
+          "sourceId": "src_khalidi_1988_plan_dalet",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Plan D offensives entailed 'the expulsion and pauperization of the bulk of the Palestine Arabs'. (p. 8)"
+        },
+        {
+          "id": "claim_pappe_ethnic_cleansing_ev3",
+          "sourceId": "src_khalidi_2005",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Morris, quoted, attributes part of the exodus to local Arab advice and orders. (p. 42)"
+        }
+      ]
+    }
+  ]
+}

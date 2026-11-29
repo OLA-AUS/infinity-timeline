@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "partition_181_legitimacy",
+  "title": "Was the 1947 partition plan legitimate and binding?",
+  "question": "Did the General Assembly have authority to partition Palestine, and was the plan consistent with self-determination?",
+  "summary": "The Jewish Agency accepted the partition solution subject to conditions; the Arab Higher Committee demanded an Arab state in the whole of Palestine. Legal scholars debate the Assembly's competence and the plan's consistency with self-determination.",
+  "eventIds": [
+    "unga_resolution_181_1947",
+    "unscop_1947"
+  ],
+  "claims": [
+    {
+      "id": "claim_jewish_agency_accepts_partition",
+      "text": "The Jewish Agency was prepared to recommend acceptance of the partition solution, subject to further discussion.",
+      "claimant": {
+        "id": "claimant_jewish_agency_for_palestine",
+        "name": "Jewish Agency for Palestine",
+        "kind": "institution",
+        "description": "Representative body of the Jewish community in Mandatory Palestine.",
+        "source": "src_un_yearbook_1947_48"
+      },
+      "madeAt": 1947,
+      "steelman": "Partition was an acceptable compromise that realised Jewish self-determination.",
+      "falsifiableBy": "Evidence that the Agency rejected the plan or accepted it only tactically.",
+      "evidence": [
+        {
+          "id": "claim_jewish_agency_accepts_partition_ev1",
+          "sourceId": "src_un_yearbook_1947_48",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Agency 'prepared to recommend the acceptance of the partition solution, subject to further discussion'. (s. 9.c(3))"
+        },
+        {
+          "id": "claim_jewish_agency_accepts_partition_ev2",
+          "sourceId": "src_imseis_2021",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "The Agency 'pragmatically, if grudgingly, accepted Resolution 181(II)'. (p. 14)"
+        }
+      ]
+    },
+    {
+      "id": "claim_ahc_whole_palestine",
+      "parentClaimId": "claim_jewish_agency_accepts_partition",
+      "stance": "opposes",
+      "text": "That an Arab State in the whole of Palestine be established on democratic lines.",
+      "claimant": {
+        "id": "claimant_arab_higher_committee",
+        "name": "Arab Higher Committee",
+        "kind": "institution",
+        "description": "Palestinian Arab leadership body.",
+        "source": "src_un_yearbook_1947_48"
+      },
+      "madeAt": 1947,
+      "steelman": "Partition denied the Arab majority self-determination over the whole country.",
+      "falsifiableBy": "Legal analysis showing partition consistent with self-determination for both peoples.",
+      "evidence": [
+        {
+          "id": "claim_ahc_whole_palestine_ev1",
+          "sourceId": "src_un_yearbook_1947_48",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "AHC sought an Arab state 'in the whole of Palestine'. (s. 9.c(2))"
+        },
+        {
+          "id": "claim_ahc_whole_palestine_ev2",
+          "sourceId": "src_imseis_2021",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Says the resolution 'was driven by distinctly European political goals'. (p. 5)"
+        },
+        {
+          "id": "claim_ahc_whole_palestine_ev3",
+          "sourceId": "src_un_yearbook_1947_48",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "UNSCOP Recommendation XII: a solution for Palestine is not 'a solution of the Jewish problem in general' (context). (s. 9.b)"
+        },
+        {
+          "id": "claim_ahc_whole_palestine_ev4",
+          "sourceId": "src_imseis_2021",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Imseis finds the resolution 'neither procedurally ultra vires the General Assembly'. (p. 5)"
+        }
+      ]
+    },
+    {
+      "id": "claim_imseis_subalternity",
+      "parentClaimId": "claim_jewish_agency_accepts_partition",
+      "stance": "opposes",
+      "text": "Resolution 181 was not procedurally ultra vires, but was driven by distinctly European political goals that subordinated Palestinian self-determination.",
+      "claimant": {
+        "id": "claimant_ardi_imseis",
+        "name": "Ardi Imseis",
+        "kind": "person",
+        "description": "International law scholar.",
+        "source": "src_imseis_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "The Assembly acted within procedure but the plan's substance disregarded the majority's self-determination.",
+      "falsifiableBy": "Records showing the plan reflected the inhabitants' wishes or a neutral legal standard.",
+      "evidence": [
+        {
+          "id": "claim_imseis_subalternity_ev1",
+          "sourceId": "src_imseis_2021",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'neither procedurally ultra vires the General Assembly'; 'driven by distinctly European political goals'. (p. 5)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "armistice_jordan_1949",
+  "title": "Jordan–Israel General Armistice Agreement",
+  "summary": "Transjordan (Jordan) and Israel signed a general armistice agreement.",
+  "field": "politics",
+  "date": {
+    "earliest": 1949.161644,
+    "latest": 1949.254795,
+    "best": 1949.208219,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_avalon_mideast",
+      "src_un_backgrounder_1976"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "armistice_agreements_1949",
+      "type": "part_of",
+      "sources": [
+        "src_avalon_mideast"
+      ]
+    }
+  ],
+  "place": "Rhodes, Greece",
+  "dateNote": "Avalon dates it 3 April 1949; the UN backgrounder says 1 March 1949.",
+  "tags": [
+    "founding_of_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29"
+  }
+}

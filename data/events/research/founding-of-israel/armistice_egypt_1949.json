@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "armistice_egypt_1949",
+  "title": "Egypt–Israel General Armistice Agreement",
+  "summary": "Egypt and Israel signed a general armistice at Rhodes after a cease-fire agreement of 25 January 1949.",
+  "field": "politics",
+  "date": {
+    "earliest": 1949.147945,
+    "latest": 1949.150685,
+    "best": 1949.149315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_avalon_mideast",
+      "src_un_backgrounder_1976"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "armistice_agreements_1949",
+      "type": "part_of",
+      "sources": [
+        "src_avalon_mideast"
+      ]
+    }
+  ],
+  "place": "Rhodes, Greece",
+  "tags": [
+    "founding_of_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29"
+  }
+}

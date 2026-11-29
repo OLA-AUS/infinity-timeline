@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "uk_refers_palestine_to_un_1947",
+  "title": "Britain refers Palestine to the United Nations",
+  "summary": "Britain asked the UN Secretary-General to put the question of Palestine before the General Assembly.",
+  "field": "politics",
+  "date": {
+    "earliest": 1947.249315,
+    "latest": 1947.252055,
+    "best": 1947.250685,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_un_yearbook_1947_48",
+      "src_un_origins_part1"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "unscop_1947",
+      "type": "led_to",
+      "note": "The referral led to the special session that created UNSCOP.",
+      "sources": [
+        "src_un_yearbook_1947_48"
+      ]
+    }
+  ],
+  "place": "New York, United States",
+  "dateNote": "The Foreign Secretary announced the intention on 18 February 1947 (UN study); the formal letter is dated 2 April 1947 (Yearbook).",
+  "tags": [
+    "founding_of_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "first_truce_1948",
+  "title": "First truce",
+  "summary": "A truce ordered under Security Council Resolution 50 (29 May 1948) took effect.",
+  "field": "politics",
+  "date": {
+    "earliest": 1948.442623,
+    "latest": 1948.445355,
+    "best": 1948.443989,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_un_backgrounder_1976",
+      "src_avalon_mideast"
+    ]
+  },
+  "end": {
+    "earliest": 1948.519126,
+    "latest": 1948.521858,
+    "best": 1948.520492,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_un_backgrounder_1976",
+      "src_avalon_mideast"
+    ]
+  },
+  "topicIds": [],
+  "place": "Mandatory Palestine",
+  "dateNote": "Due to expire on 9 July 1948 (backgrounder).",
+  "tags": [
+    "founding_of_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29"
+  }
+}

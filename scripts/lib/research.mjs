@@ -111,6 +111,7 @@ export function convertBundles(bundles, { sameEvents = [] } = {}) {
   // Duplicate id → the event kept in its place (only pairs whose two events are both here).
   const canon = new Map();
   for (const p of sameEvents) {
+    if (!eventIds.has(p.duplicate) && !eventIds.has(p.sameAs)) continue; // a pair from other bundles
     if (!eventIds.has(p.duplicate) || !eventIds.has(p.sameAs)) {
       problems.push(`Same event ${p.duplicate} = ${p.sameAs}: one of them isn't in these bundles; ignored.`);
       continue;
