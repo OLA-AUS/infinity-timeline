@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "oculus_quest_launch",
+  "title": "Oculus Quest ships",
+  "summary": "The Oculus Quest, a standalone headset with inside-out tracking, shipped at $399 for 64GB alongside the Rift S. It was sold through oculus.com, Amazon and Best Buy in the US.",
+  "field": "technology",
+  "date": {
+    "earliest": 2019.383562,
+    "latest": 2019.386301,
+    "best": 2019.384932,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_fastco_quest",
+      "src_siliconangle_quest"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "quest_2_launch",
+      "type": "led_to",
+      "note": "Described as the follow-up to the original Quest.",
+      "sources": [
+        "src_androidauth_quest2",
+        "src_techcrunch_quest2"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "Ship date announced 30 Apr 2019. No unit figures were found.",
+  "tags": [
+    "VR headsets",
+    "Oculus",
+    "standalone",
+    "consumer product"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-11-30"
+  }
+}

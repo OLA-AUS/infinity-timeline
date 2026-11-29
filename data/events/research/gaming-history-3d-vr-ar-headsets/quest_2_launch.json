@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "quest_2_launch",
+  "title": "Oculus Quest 2 released",
+  "summary": "The Oculus Quest 2 launched at $299 for 64GB, $100 less than the first Quest. It had a faster Snapdragon XR2 chip and a sharper display.",
+  "field": "technology",
+  "date": {
+    "earliest": 2020.781421,
+    "latest": 2020.784153,
+    "best": 2020.782787,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_androidauth_quest2",
+      "src_techcrunch_quest2"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "quest_3_launch",
+      "type": "led_to",
+      "note": "9to5Google calls Quest 3 the successor to Quest 2.",
+      "sources": [
+        "src_9to5_quest3",
+        "src_meta_quest3_news"
+      ]
+    }
+  ],
+  "dateNote": "Announced 16 Sep 2020. No Meta unit figure was found.",
+  "tags": [
+    "VR headsets",
+    "Oculus",
+    "standalone",
+    "consumer product"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-11-30"
+  }
+}

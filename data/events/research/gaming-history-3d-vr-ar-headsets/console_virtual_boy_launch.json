@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_virtual_boy_launch",
+  "title": "Nintendo Virtual Boy launches in Japan",
+  "summary": "Nintendo released the Virtual Boy, a red-monochrome stereoscopic tabletop console, in Japan and then North America. How-To Geek says it delivered on none of its VR promises.",
+  "field": "technology",
+  "date": {
+    "earliest": 1995.550685,
+    "latest": 1995.553425,
+    "best": 1995.552055,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_howtogeek_vb",
+      "src_infoconsolas_vb"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "dateNote": "Japan at 15,000 yen. North America on 14 Aug 1995 at $179.95 (Infoconsolas also gives 16 Aug). No Nintendo unit figures were found.",
+  "tags": [
+    "early VR",
+    "Nintendo",
+    "console",
+    "consumer product"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-11-30"
+  }
+}

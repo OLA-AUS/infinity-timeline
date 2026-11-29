@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "samsung_galaxy_xr_launch",
+  "title": "Samsung Galaxy XR launches",
+  "summary": "Samsung launched Galaxy XR, the first Android XR headset, at $1,799.99. Its US Newsroom release of 21 Oct 2025 put US availability from that day, and its Global Newsroom gave Korea from 22 Oct. Reports framed it as a cheaper rival to Vision Pro.",
+  "field": "technology",
+  "date": {
+    "earliest": 2025.80274,
+    "latest": 2025.832877,
+    "best": 2025.817808,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_roadtovr_galaxyxr",
+      "src_gsmarena_galaxyxr",
+      "src_arcompare_galaxyxr"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States and South Korea",
+  "dateNote": "On sale 21 Oct 2025 (Road to VR, GSMArena); shipping 31 Oct (ARCompare). No unit figures were found.",
+  "tags": [
+    "AR and mixed-reality headsets",
+    "Samsung",
+    "Android XR",
+    "consumer product"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-11-30"
+  }
+}

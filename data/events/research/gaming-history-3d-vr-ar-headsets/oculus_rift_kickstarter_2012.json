@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "oculus_rift_kickstarter_2012",
+  "title": "Oculus Rift Kickstarter campaign",
+  "summary": "Oculus crowdfunded a Rift developer kit on Kickstarter. 9,522 backers pledged $2,437,429 against a $250,000 goal.",
+  "field": "technology",
+  "date": {
+    "earliest": 2012.581967,
+    "latest": 2012.584699,
+    "best": 2012.583333,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_kickstarter_oculus"
+    ]
+  },
+  "end": {
+    "earliest": 2012.666667,
+    "latest": 2012.669399,
+    "best": 2012.668033,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_kickstarter_oculus"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "oculus_rift_cv1_launch",
+      "type": "led_to",
+      "note": "Oculus's update says the campaign seeded Rift development and gives backers a consumer Rift.",
+      "sources": [
+        "src_kickstarter_oculus_update"
+      ]
+    }
+  ],
+  "place": "Long Beach, California, United States",
+  "dateNote": "Funding period 1 Aug to 1 Sep 2012.",
+  "tags": [
+    "VR headsets",
+    "Oculus",
+    "crowdfunding",
+    "developer kit"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-11-30"
+  }
+}

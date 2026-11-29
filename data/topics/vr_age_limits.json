@@ -1,0 +1,158 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "vr_age_limits",
+  "title": "How young is too young for VR?",
+  "question": "At what age is it safe for children to use VR headsets, and do manufacturers' limits match the research?",
+  "summary": "Manufacturers disagree: Meta allows 10+ with parent-managed accounts (13+ before 2023), Sony says 12+ and Apple 13+. Small studies of children find little effect on vision but some short-term balance changes.",
+  "eventIds": [
+    "meta_parent_managed_accounts_2023",
+    "psvr2_launch",
+    "apple_vision_pro_launch",
+    "quest_3_launch"
+  ],
+  "claims": [
+    {
+      "id": "claim_meta_10_12_safe",
+      "text": "Children aged 10 to 12 can use VR headsets comfortably and safely with parental controls.",
+      "claimant": {
+        "id": "claimant_meta_platforms",
+        "name": "Meta Platforms",
+        "kind": "company",
+        "description": "Maker of Quest headsets; lowered its account minimum age from 13 to 10 in 2023.",
+        "source": "src_tomsguide_meta10"
+      },
+      "madeAt": "2023-06",
+      "steelman": "Parent-managed accounts add approvals, time limits and app controls. Short-term studies of 10-12-year-olds find no harm to vision or thinking.",
+      "falsifiableBy": "Controlled studies showing lasting harm to vision, balance or development from typical supervised use by 10-12-year-olds.",
+      "evidence": [
+        {
+          "id": "claim_meta_10_12_safe_ev1",
+          "sourceId": "src_kelly_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'did not negatively affect children's visual, physical, and cognitive functioning'. Authors affiliated with Exponent. (Abstract)"
+        },
+        {
+          "id": "claim_meta_10_12_safe_ev2",
+          "sourceId": "src_kelly_2025",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'Total sway was higher at the first post-VR measurement on day 4'. (Results, postural sway)"
+        },
+        {
+          "id": "claim_meta_10_12_safe_ev3",
+          "sourceId": "src_meta_parent_accounts",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'beginning to roll out, starting today'. Horizon Worlds stayed 13+. (Update, 21 Sep 2023)"
+        }
+      ]
+    },
+    {
+      "id": "claim_min_age_12_13",
+      "text": "VR headsets should not be used by children under 12.",
+      "claimant": {
+        "id": "claimant_sony_interactive_entertainment",
+        "name": "Sony Interactive Entertainment",
+        "kind": "company",
+        "description": "Maker of PlayStation VR and PS VR2.",
+        "source": "src_sony_psvr2_safety"
+      },
+      "steelman": "Young children's visual and balance systems are still developing, and VR changes how they control balance, so caution is reasonable until long-term data exist.",
+      "falsifiableBy": "Large long-term studies finding no effect on vision, balance or development in children under 12.",
+      "evidence": [
+        {
+          "id": "claim_min_age_12_13_ev1",
+          "sourceId": "src_sony_psvr2_safety",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'PlayStation®VR2 is not for children under age 12.' (PS VR2 safety page)"
+        },
+        {
+          "id": "claim_min_age_12_13_ev2",
+          "sourceId": "src_miehlbradt_2021",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'causes 6- to 8-year-olds to employ an ill-adapted segmental strategy'. (Abstract)"
+        },
+        {
+          "id": "claim_min_age_12_13_ev3",
+          "sourceId": "src_tychsen_2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'Postural stability degraded an average 9% from baseline after 60 minutes' (P=.06). (Abstract, Results)"
+        },
+        {
+          "id": "claim_min_age_12_13_ev4",
+          "sourceId": "src_tychsen_2020",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'Young children tolerate fully immersive 3D virtual reality game play'. (Abstract, Conclusions)"
+        }
+      ]
+    },
+    {
+      "id": "claim_apple_13",
+      "parentClaimId": "claim_min_age_12_13",
+      "stance": "refines",
+      "text": "Apple sets the minimum at 13 for Vision Pro and asks that teenagers be supervised.",
+      "claimant": {
+        "id": "claimant_apple",
+        "name": "Apple",
+        "kind": "company",
+        "description": "Maker of Apple Vision Pro.",
+        "source": "src_apple_avp_safety"
+      },
+      "steelman": "A higher minimum age plus supervision reduces risk for a device used for long sessions with eye tracking.",
+      "falsifiableBy": "Evidence that 10-12-year-olds face no greater risk than teenagers.",
+      "evidence": [
+        {
+          "id": "claim_apple_13_ev1",
+          "sourceId": "src_apple_avp_safety",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'should not be used by children under the age of 13.' (Important safety information, Children)"
+        },
+        {
+          "id": "claim_apple_13_ev2",
+          "sourceId": "src_kelly_2025",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Authors affiliated with industry; see source notes. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_young_children_tolerate",
+      "parentClaimId": "claim_min_age_12_13",
+      "stance": "opposes",
+      "text": "Young children tolerate short immersive VR sessions without significant changes to vision.",
+      "claimant": {
+        "id": "claimant_lawrence_tychsen",
+        "name": "Lawrence Tychsen",
+        "kind": "person",
+        "description": "Paediatric ophthalmology researcher; lead author of a 2020 AJO study.",
+        "source": "src_tychsen_2020"
+      },
+      "madeAt": "2019-08",
+      "steelman": "In 50 children aged 4-10, two 30-minute sessions left eye alignment, refraction and stereoacuity unchanged in nearly all of them.",
+      "falsifiableBy": "Larger replications finding significant changes in binocular vision or lasting balance effects.",
+      "evidence": [
+        {
+          "id": "claim_young_children_tolerate_ev1",
+          "sourceId": "src_tychsen_2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "No significant changes in refraction, eye alignment or stereoacuity. (Abstract)"
+        },
+        {
+          "id": "claim_young_children_tolerate_ev2",
+          "sourceId": "src_miehlbradt_2021",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'the immaturity of postural control at these ages'. (Abstract)"
+        }
+      ]
+    }
+  ]
+}

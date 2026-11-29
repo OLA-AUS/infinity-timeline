@@ -181,3 +181,8 @@ describe('merging a revised bundle with the earlier version', () => {
     expect(notes.join(' ')).toMatch(/left out 1 item.*src_b/);
   });
 });
+  it('skips notes written before a bundle that has no json block', () => {
+    const { bundles, fixes } = repairBundleText('NOTES\n- one\n\n{"bundle":"b","events":[]}');
+    expect(JSON.parse(bundles[0]).bundle).toBe('b');
+    expect(fixes).toContain('skipped the notes before the bundle');
+  });

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "apple_vision_pro_launch",
+  "title": "Apple Vision Pro released in the US",
+  "summary": "Apple released Vision Pro, a mixed-reality headset, in US stores at $3,499 for 256GB. IDC estimates suggest low shipments in 2025.",
+  "field": "technology",
+  "date": {
+    "earliest": 2024.087432,
+    "latest": 2024.090164,
+    "best": 2024.088798,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_engadget_avp",
+      "src_cnbc_avp",
+      "src_register_idc_2025"
+    ]
+  },
+  "topicIds": [
+    "vr_age_limits",
+    "consumer_vr_success"
+  ],
+  "links": [
+    {
+      "to": "samsung_galaxy_xr_launch",
+      "type": "response_to",
+      "note": "Road to VR calls Galaxy XR Samsung's Vision Pro competitor.",
+      "sources": [
+        "src_roadtovr_galaxyxr"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "Pre-orders opened 19 Jan 2024. No Apple unit figure was found. IDC estimates 45,000 shipped in 2025.",
+  "tags": [
+    "AR and mixed-reality headsets",
+    "Apple",
+    "consumer product"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-11-30"
+  }
+}
