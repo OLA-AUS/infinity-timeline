@@ -38,6 +38,7 @@ import {
   chunks,
   entityToEntity,
   entityToEvent,
+  excludedByDescription,
   labelMatches,
   lineId,
   parseSelectionRows,
@@ -139,7 +140,7 @@ function existingQids(dir) {
   return found;
 }
 
-const stats = { written: 0, unchanged: 0, keptManual: 0, skipped: 0 };
+const stats = { written: 0, unchanged: 0, keptManual: 0, skipped: 0, excluded: 0 };
 
 // Each Wikidata item belongs to exactly one group (curated events, bulk events, organisations or
 // people), so ids never clash. `owner` remembers who has each item — from files already on disk
@@ -207,6 +208,10 @@ async function importEvents(alreadyHave) {
   const events = new Map();
   for (const [qid, { line, sitelinks }] of assigned) {
     const e = items.get(qid);
+    if (e && excludedByDescription(line, e.descriptions?.en?.value)) {
+      stats.excluded++;
+      continue;
+    }
     const ev = e && entityToEvent(e, { field: line.field, retrievedAt: today, sitelinks, minYear: CONFIG.minYear, dateProp: line.property });
     if (!ev) {
       stats.skipped++;
@@ -259,4 +264,4 @@ claim('people', existingQids(path.join(BULK, 'entities/people')));
 if (ONLY === 'all' || ONLY === 'events') await importEvents(alreadyHave);
 if (ONLY === 'all' || ONLY === 'organisations') await importEntities('organisations', 'class', 'organisations', (l) => l.kind);
 if (ONLY === 'all' || ONLY === 'people') await importEntities('people', 'occupation', 'people', () => 'person');
-console.log(`\nDone: ${stats.written} written, ${stats.unchanged} unchanged, ${stats.keptManual} kept (edited by hand), ${stats.skipped} skipped (no English name or usable date).`);
+console.log(`\nDone: ${stats.written} written, ${stats.unchanged} unchanged, ${stats.keptManual} kept (edited by hand), ${stats.skipped} skipped (no English name or usable date), ${stats.excluded} left out by a line's excludeDescriptions.`);
