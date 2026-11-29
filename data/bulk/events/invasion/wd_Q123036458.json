@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q123036458",
+  "title": "Israeli invasion of the Gaza Strip",
+  "summary": "Israeli military operation against Hamas since 2023",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.747945,
+    "latest": 2023.832877,
+    "best": 2023.790411,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q123036458"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q123036458",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Israeli_invasion_of_the_Gaza_Strip",
+    "sitelinks": 21,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q122962941",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q123036458"
+      ]
+    },
+    {
+      "to": "wd_Q124302798",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q123036458"
+      ]
+    }
+  ]
+}

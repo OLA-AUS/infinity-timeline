@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q18234383",
+  "title": "Safavid Iran",
+  "summary": "historical empire that existed between 1501 and 1736",
+  "field": "politics",
+  "date": {
+    "earliest": 1501,
+    "latest": 1502,
+    "best": 1501.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q18234383"
+    ]
+  },
+  "end": {
+    "earliest": 1736.18306,
+    "latest": 1736.185792,
+    "best": 1736.184426,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q18234383"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q18234383",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Safavid_Iran",
+    "sitelinks": 62,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q121408251",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q121408251"
+      ]
+    },
+    {
+      "to": "wd_Q63149558",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q18234383"
+      ]
+    },
+    {
+      "to": "wd_Q83311",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q18234383"
+      ]
+    }
+  ]
+}

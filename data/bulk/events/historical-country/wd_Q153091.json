@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q153091",
+  "title": "Duchy of Prussia",
+  "summary": "historical state (1525–1701)",
+  "field": "politics",
+  "date": {
+    "earliest": 1525,
+    "latest": 1526,
+    "best": 1525.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q153091"
+    ]
+  },
+  "end": {
+    "earliest": 1618,
+    "latest": 1619,
+    "best": 1618.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q153091"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q153091",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Duchy_of_Prussia",
+    "sitelinks": 50,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q157367",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q153091"
+      ]
+    },
+    {
+      "to": "wd_Q38872",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q153091"
+      ]
+    }
+  ]
+}

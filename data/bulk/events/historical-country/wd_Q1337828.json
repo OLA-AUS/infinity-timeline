@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1337828",
+  "title": "Emirate of Tbilisi",
+  "summary": "Islamic emirate established by Arabs in 740 AD",
+  "field": "politics",
+  "date": {
+    "earliest": 740,
+    "latest": 741,
+    "best": 740.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1337828"
+    ]
+  },
+  "end": {
+    "earliest": 1122,
+    "latest": 1123,
+    "best": 1122.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1337828"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1337828",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Emirate_of_Tbilisi",
+    "sitelinks": 29,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q154667",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q154667"
+      ]
+    }
+  ]
+}

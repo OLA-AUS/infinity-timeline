@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q48779892",
+  "title": "Kingdom of Naples",
+  "summary": "former country, established in 1806 as Napoleonic client state and dissolved in 1815 by the Congress of Vienna",
+  "field": "politics",
+  "date": {
+    "earliest": 1806.356164,
+    "latest": 1806.358904,
+    "best": 1806.357534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q48779892"
+    ]
+  },
+  "end": {
+    "earliest": 1815.241096,
+    "latest": 1815.243836,
+    "best": 1815.242466,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q48779892"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q48779892",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Naples_(Napoleonic)",
+    "sitelinks": 21,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q180393",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q180393"
+      ],
+      "review": "Dates run backwards: Kingdom of Naples (1806) began after Kingdom of the Two Sicilies (1738) was already under way, so it may be part of it or have fed into it rather than led to it."
+    }
+  ]
+}

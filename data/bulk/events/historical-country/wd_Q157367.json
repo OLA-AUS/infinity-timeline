@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q157367",
+  "title": "Brandenburg-Prussia",
+  "summary": "former country (1618–1701)",
+  "field": "politics",
+  "date": {
+    "earliest": 1618,
+    "latest": 1619,
+    "best": 1618.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q157367"
+    ]
+  },
+  "end": {
+    "earliest": 1701,
+    "latest": 1702,
+    "best": 1701.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q157367"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q157367",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Brandenburg%E2%80%93Prussia",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q27306",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q27306"
+      ]
+    },
+    {
+      "to": "wd_Q38872",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q157367"
+      ]
+    }
+  ]
+}

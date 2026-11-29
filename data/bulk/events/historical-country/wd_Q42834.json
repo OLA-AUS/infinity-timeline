@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q42834",
+  "title": "Western Roman Empire",
+  "summary": "independently administered western provinces of the Roman Empire",
+  "field": "politics",
+  "date": {
+    "earliest": 395.043836,
+    "latest": 395.046575,
+    "best": 395.045205,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q42834"
+    ]
+  },
+  "end": {
+    "earliest": 476,
+    "latest": 477,
+    "best": 476.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q42834"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q42834",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Western_Roman_Empire",
+    "sitelinks": 98,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q146246",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q146246"
+      ]
+    },
+    {
+      "to": "wd_Q2208978",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q2208978"
+      ]
+    },
+    {
+      "to": "wd_Q2277",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q42834"
+      ]
+    }
+  ]
+}

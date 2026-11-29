@@ -1,0 +1,53 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q389688",
+  "title": "Achaemenid Empire",
+  "summary": "Iranian (Persian) empire (550–330 BC)",
+  "field": "politics",
+  "date": {
+    "earliest": -550,
+    "latest": -549,
+    "best": -549.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q389688"
+    ]
+  },
+  "end": {
+    "earliest": -330,
+    "latest": -329,
+    "best": -329.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q389688"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q389688",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+    "sitelinks": 113,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q83311",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q389688"
+      ]
+    },
+    {
+      "to": "wd_Q83958",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q389688"
+      ],
+      "review": "Dates run backwards: Achaemenid Empire (550 BCE) began after Macedonia (808 BCE) was already under way, so it may be part of it or have fed into it rather than led to it."
+    }
+  ]
+}

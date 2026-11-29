@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q330362",
+  "title": "Commonwealth of England",
+  "summary": "historic republic on the British Isles (1649–1660)",
+  "field": "politics",
+  "date": {
+    "earliest": 1649.378082,
+    "latest": 1649.380822,
+    "best": 1649.379452,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q330362"
+    ]
+  },
+  "end": {
+    "earliest": 1660,
+    "latest": 1661,
+    "best": 1660.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q330362"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q330362",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Commonwealth_of_England",
+    "sitelinks": 53,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q179876",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q179876"
+      ],
+      "review": "Dates run backwards: Commonwealth of England (1649) began after Kingdom of England (927) was already under way, so it may be part of it or have fed into it rather than led to it."
+    }
+  ]
+}

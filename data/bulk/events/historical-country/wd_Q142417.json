@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q142417",
+  "title": "Kingdom of Valencia",
+  "summary": "state at the Iberian Peninsula existing between 1238-1707",
+  "field": "politics",
+  "date": {
+    "earliest": 1238,
+    "latest": 1239,
+    "best": 1238.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142417"
+    ]
+  },
+  "end": {
+    "earliest": 1707.490411,
+    "latest": 1707.493151,
+    "best": 1707.491781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q142417"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q142417",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Valencia",
+    "sitelinks": 46,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q204920",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q142417"
+      ]
+    }
+  ]
+}

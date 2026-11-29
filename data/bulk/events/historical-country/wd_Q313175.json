@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q313175",
+  "title": "Duchy of Saxe-Lauenburg",
+  "summary": "German duchy",
+  "field": "politics",
+  "date": {
+    "earliest": 1296,
+    "latest": 1297,
+    "best": 1296.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q313175"
+    ]
+  },
+  "end": {
+    "earliest": 1876,
+    "latest": 1877,
+    "best": 1876.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q313175"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q313175",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Saxe-Lauenburg",
+    "sitelinks": 31,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q27306",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q27306"
+      ]
+    }
+  ]
+}

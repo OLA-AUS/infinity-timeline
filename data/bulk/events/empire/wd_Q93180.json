@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q93180",
+  "title": "Seleucid Empire",
+  "summary": "Hellenistic-era Greek state in Western Asia (312–63 BC)",
+  "field": "politics",
+  "date": {
+    "earliest": -312,
+    "latest": -311,
+    "best": -311.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q93180"
+    ]
+  },
+  "end": {
+    "earliest": -63,
+    "latest": -62,
+    "best": -62.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q93180"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q93180",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Seleucid_Empire",
+    "sitelinks": 95,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1986139",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q93180"
+      ]
+    }
+  ]
+}

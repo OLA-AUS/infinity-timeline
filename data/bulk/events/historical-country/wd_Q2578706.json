@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2578706",
+  "title": "Kingdom of Ceredigion",
+  "summary": "kingdom in Wales",
+  "field": "politics",
+  "date": {
+    "earliest": 500,
+    "latest": 600,
+    "best": 550,
+    "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2578706"
+    ]
+  },
+  "end": {
+    "earliest": 680,
+    "latest": 681,
+    "best": 680.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2578706"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2578706",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Ceredigion",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2456191",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q2456191"
+      ]
+    }
+  ]
+}

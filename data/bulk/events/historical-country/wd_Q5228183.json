@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q5228183",
+  "title": "Kingdom of Vaspurakan",
+  "summary": "medieval Armenian kingdom, 908-1021",
+  "field": "politics",
+  "date": {
+    "earliest": 908,
+    "latest": 909,
+    "best": 908.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q5228183"
+    ]
+  },
+  "end": {
+    "earliest": 1021,
+    "latest": 1022,
+    "best": 1021.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q5228183"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q5228183",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Vaspurakan",
+    "sitelinks": 23,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12544",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q5228183"
+      ],
+      "review": "Dates run backwards: Kingdom of Vaspurakan (908) began after Byzantine Empire (395) was already under way, so it may be part of it or have fed into it rather than led to it."
+    }
+  ]
+}

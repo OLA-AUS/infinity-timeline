@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q11876909",
+  "title": "State of Brazil",
+  "summary": "state of the Portuguese Empire",
+  "field": "politics",
+  "date": {
+    "earliest": 1621.446575,
+    "latest": 1621.449315,
+    "best": 1621.447945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q11876909"
+    ]
+  },
+  "end": {
+    "earliest": 1815,
+    "latest": 1816,
+    "best": 1815.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q11876909"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q11876909",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/State_of_Brazil",
+    "sitelinks": 11,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q903779",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q11876909"
+      ]
+    }
+  ]
+}

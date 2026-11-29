@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q215530",
+  "title": "Kingdom of Ireland",
+  "summary": "kingdom on the island of Ireland between 1542 and 1801",
+  "field": "politics",
+  "date": {
+    "earliest": 1542,
+    "latest": 1543,
+    "best": 1542.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q215530"
+    ]
+  },
+  "end": {
+    "earliest": 1801,
+    "latest": 1801.00274,
+    "best": 1801.00137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q215530"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q215530",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Ireland",
+    "sitelinks": 69,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q174193",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q174193"
+      ]
+    }
+  ]
+}

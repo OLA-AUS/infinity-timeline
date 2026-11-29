@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q187461",
+  "title": "Kingdom of Hereti",
+  "summary": "former country",
+  "field": "politics",
+  "date": {
+    "earliest": 893,
+    "latest": 894,
+    "best": 893.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q187461"
+    ]
+  },
+  "end": {
+    "earliest": 1020,
+    "latest": 1030,
+    "best": 1025,
+    "precision": "decade",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q187461"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q187461",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Hereti",
+    "sitelinks": 20,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q7216494",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q7216494"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q87791",
+  "title": "Frisian Kingdom",
+  "summary": "early medieval chiefdom in Holland",
+  "field": "politics",
+  "date": {
+    "earliest": 500,
+    "latest": 501,
+    "best": 500.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q87791"
+    ]
+  },
+  "end": {
+    "earliest": 734,
+    "latest": 735,
+    "best": 734.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q87791"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q87791",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Frisian_Kingdom",
+    "sitelinks": 28,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q146246",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q146246"
+      ],
+      "review": "Dates run backwards: Frisian Kingdom (500) began after Francia (481) was already under way, so it may be part of it or have fed into it rather than led to it."
+    }
+  ]
+}

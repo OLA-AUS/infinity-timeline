@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q506008",
+  "title": "Kingdom of Deira",
+  "summary": "kingdom in the north of early Anglo-Saxon Britain",
+  "field": "politics",
+  "date": {
+    "earliest": 450,
+    "latest": 451,
+    "best": 450.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q506008"
+    ]
+  },
+  "end": {
+    "earliest": 655,
+    "latest": 656,
+    "best": 655.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q506008"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q506008",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Deira",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q107299",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q107299"
+      ]
+    }
+  ]
+}

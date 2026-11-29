@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q5177890",
+  "title": "County of Luxembourg",
+  "summary": "county in Western Europe during the Middle Ages",
+  "field": "politics",
+  "date": {
+    "earliest": 963,
+    "latest": 964,
+    "best": 963.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q5177890"
+    ]
+  },
+  "end": {
+    "earliest": 1354,
+    "latest": 1355,
+    "best": 1354.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q5177890"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q5177890",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/County_of_Luxembourg",
+    "sitelinks": 20,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2719360",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q2719360"
+      ]
+    }
+  ]
+}

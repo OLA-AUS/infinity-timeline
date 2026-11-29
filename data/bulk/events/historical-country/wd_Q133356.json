@@ -1,0 +1,53 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q133356",
+  "title": "Ukrainian Soviet Socialist Republic",
+  "summary": "sovereign state (1919–1922) and a republic of the Soviet Union (1922–1991); one of the founding members of the UN in 1945",
+  "field": "politics",
+  "date": {
+    "earliest": 1919.186301,
+    "latest": 1919.189041,
+    "best": 1919.187671,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q133356"
+    ]
+  },
+  "end": {
+    "earliest": 1991.643836,
+    "latest": 1991.646575,
+    "best": 1991.645205,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q133356"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q133356",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ukrainian_Soviet_Socialist_Republic",
+    "sitelinks": 95,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q15180",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q15180"
+      ]
+    },
+    {
+      "to": "wd_Q203493",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q133356"
+      ],
+      "review": "Dates run backwards: Ukrainian Soviet Socialist Republic (1919) began after Kingdom of Romania (1881) was already under way, so it may be part of it or have fed into it rather than led to it."
+    }
+  ]
+}

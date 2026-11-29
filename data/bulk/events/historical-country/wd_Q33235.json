@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q33235",
+  "title": "Upper Burgundy",
+  "summary": "former country",
+  "field": "politics",
+  "date": {
+    "earliest": 888,
+    "latest": 889,
+    "best": 888.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q33235"
+    ]
+  },
+  "end": {
+    "earliest": 933,
+    "latest": 934,
+    "best": 933.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q33235"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q33235",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Upper_Burgundy",
+    "sitelinks": 24,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q530670",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q33235"
+      ]
+    }
+  ]
+}

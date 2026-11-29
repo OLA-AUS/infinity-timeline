@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1587244",
+  "title": "Kong Empire",
+  "summary": "former country",
+  "field": "politics",
+  "date": {
+    "earliest": 1710,
+    "latest": 1711,
+    "best": 1710.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1587244"
+    ]
+  },
+  "end": {
+    "earliest": 1898,
+    "latest": 1899,
+    "best": 1898.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1587244"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1587244",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kong_Empire",
+    "sitelinks": 18,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q15824804",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q15824804"
+      ],
+      "review": "Dates run backwards: Kong Empire (1710) began after Kénédougou Kingdom (1650) was already under way, so it may be part of it or have fed into it rather than led to it."
+    }
+  ]
+}

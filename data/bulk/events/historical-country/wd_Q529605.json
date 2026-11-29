@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q529605",
+  "title": "Electorate of Hesse",
+  "summary": "since 1815 sovereign state, member of the German Confederation, annexed by Prussia in 1866, indirect successor of the Kurfüstentum of Hesse, a territory of Holy Roman Empire",
+  "field": "politics",
+  "date": {
+    "earliest": 1814,
+    "latest": 1815,
+    "best": 1814.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q529605"
+    ]
+  },
+  "end": {
+    "earliest": 1866.580822,
+    "latest": 1866.665753,
+    "best": 1866.623288,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q529605"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q529605",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Electorate_of_Hesse",
+    "sitelinks": 31,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q27306",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q27306"
+      ],
+      "review": "Dates run backwards: Electorate of Hesse (1814) began after Kingdom of Prussia (1701) was already under way, so it may be part of it or have fed into it rather than led to it."
+    }
+  ]
+}

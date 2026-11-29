@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1164500",
+  "title": "Kingdom of Murcia",
+  "summary": "historic state",
+  "field": "politics",
+  "date": {
+    "earliest": 1258,
+    "latest": 1259,
+    "best": 1258.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1164500"
+    ]
+  },
+  "end": {
+    "earliest": 1833,
+    "latest": 1834,
+    "best": 1833.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1164500"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1164500",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Murcia",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q217196",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1164500"
+      ]
+    }
+  ]
+}

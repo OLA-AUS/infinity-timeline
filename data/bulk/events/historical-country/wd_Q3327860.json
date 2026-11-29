@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3327860",
+  "title": "Gaelic Ireland",
+  "summary": "Gaelic political and social order that existed in Ireland from the prehistoric era until the early 17th century",
+  "field": "politics",
+  "date": {
+    "earliest": 500,
+    "latest": 600,
+    "best": 550,
+    "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3327860"
+    ]
+  },
+  "end": {
+    "earliest": 1603,
+    "latest": 1604,
+    "best": 1603.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3327860"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3327860",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gaelic_Ireland",
+    "sitelinks": 21,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q215530",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q215530"
+      ]
+    }
+  ]
+}

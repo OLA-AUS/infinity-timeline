@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1139807",
+  "title": "County of Portugal",
+  "summary": "county in Southwestern Europe between 868–1139, predecessor of the Kingdom of Portugal",
+  "field": "politics",
+  "date": {
+    "earliest": 868,
+    "latest": 869,
+    "best": 868.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1139807"
+    ]
+  },
+  "end": {
+    "earliest": 1139.561644,
+    "latest": 1143.761644,
+    "best": 1139.563014,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1139807"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1139807",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/County_of_Portugal",
+    "sitelinks": 36,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q45670",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q45670"
+      ]
+    }
+  ]
+}

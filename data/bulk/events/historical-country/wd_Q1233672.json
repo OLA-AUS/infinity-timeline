@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1233672",
+  "title": "County of Barcelona",
+  "summary": "medieval and modern state of the peninsula of Spain (987-1714)",
+  "field": "politics",
+  "date": {
+    "earliest": 801,
+    "latest": 802,
+    "best": 801.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1233672"
+    ]
+  },
+  "end": {
+    "earliest": 1164,
+    "latest": 1165,
+    "best": 1164.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1233672"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1233672",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/County_of_Barcelona",
+    "sitelinks": 40,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q204920",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q204920"
+      ]
+    },
+    {
+      "to": "wd_Q204920",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q1233672"
+      ]
+    }
+  ]
+}

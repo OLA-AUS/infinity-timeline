@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q623751",
+  "title": "Kingdom of Bernicia",
+  "summary": "Anglo-Saxon kingdom in northern Britain",
+  "field": "politics",
+  "date": {
+    "earliest": 420,
+    "latest": 430,
+    "best": 425,
+    "precision": "decade",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q623751"
+    ]
+  },
+  "end": {
+    "earliest": 634,
+    "latest": 635,
+    "best": 634.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q623751"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q623751",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bernicia",
+    "sitelinks": 43,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q107299",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q107299"
+      ]
+    }
+  ]
+}

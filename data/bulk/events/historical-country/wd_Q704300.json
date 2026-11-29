@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q704300",
+  "title": "Free City of Frankfurt",
+  "summary": "historical city-state, today part of Germany",
+  "field": "politics",
+  "date": {
+    "earliest": 1372,
+    "latest": 1373,
+    "best": 1372.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q704300"
+    ]
+  },
+  "end": {
+    "earliest": 1866.767123,
+    "latest": 1866.769863,
+    "best": 1866.768493,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q704300"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q704300",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Free_City_of_Frankfurt",
+    "sitelinks": 28,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q27306",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q27306"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q7318",
+  "title": "Nazi Germany",
+  "summary": "Germany from 1933 to 1945 while under control of the Nazi Party",
+  "field": "politics",
+  "date": {
+    "earliest": 1933.2,
+    "latest": 1933.20274,
+    "best": 1933.20137,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7318"
+    ]
+  },
+  "end": {
+    "earliest": 1945.389041,
+    "latest": 1945.391781,
+    "best": 1945.390411,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7318"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q7318",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nazi_Germany",
+    "sitelinks": 183,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1206012",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q7318"
+      ]
+    }
+  ]
+}

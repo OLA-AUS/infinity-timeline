@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q80211",
+  "title": "Lithuanian Soviet Socialist Republic",
+  "summary": "independent 1918-1919 republic",
+  "field": "politics",
+  "date": {
+    "earliest": 1918.956164,
+    "latest": 1918.958904,
+    "best": 1918.957534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q80211"
+    ]
+  },
+  "end": {
+    "earliest": 1919.156164,
+    "latest": 1919.158904,
+    "best": 1919.157534,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q80211"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q80211",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lithuanian_Soviet_Republic_(1918%E2%80%931919)",
+    "sitelinks": 25,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q76236",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q76236"
+      ]
+    }
+  ]
+}

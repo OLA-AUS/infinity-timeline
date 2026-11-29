@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q696908",
+  "title": "Kingdom of Poland",
+  "summary": "puppet state proposed in 1916 by Germany and Austria-Hungary",
+  "field": "politics",
+  "date": {
+    "earliest": 1916,
+    "latest": 1917,
+    "best": 1916.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q696908"
+    ]
+  },
+  "end": {
+    "earliest": 1918,
+    "latest": 1919,
+    "best": 1918.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q696908"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q696908",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Poland_(1917%E2%80%931918)",
+    "sitelinks": 43,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q207272",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q207272"
+      ]
+    }
+  ]
+}

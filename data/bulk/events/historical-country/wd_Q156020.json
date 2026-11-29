@@ -1,0 +1,53 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q156020",
+  "title": "State of the Teutonic Order",
+  "summary": "crusader state formed by the Teutonic Order during the 13th century Northern Crusades",
+  "field": "politics",
+  "date": {
+    "earliest": 1230,
+    "latest": 1231,
+    "best": 1230.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q156020"
+    ]
+  },
+  "end": {
+    "earliest": 1525,
+    "latest": 1526,
+    "best": 1525.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q156020"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q156020",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/State_of_the_Teutonic_Order",
+    "sitelinks": 45,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q153091",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q153091"
+      ]
+    },
+    {
+      "to": "wd_Q2458532",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q156020"
+      ],
+      "review": "Dates run backwards: State of the Teutonic Order (1230) began after Terra Mariana (1207) was already under way, so it may be part of it or have fed into it rather than led to it."
+    }
+  ]
+}

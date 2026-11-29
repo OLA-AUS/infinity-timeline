@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q149427",
+  "title": "Samo's realm",
+  "summary": "early Medieval Slavic polity",
+  "field": "politics",
+  "date": {
+    "earliest": 623,
+    "latest": 624,
+    "best": 623.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q149427"
+    ]
+  },
+  "end": {
+    "earliest": 658,
+    "latest": 659,
+    "best": 658.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q149427"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q149427",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Samo%27s_Empire",
+    "sitelinks": 29,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q146246",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q149427"
+      ],
+      "review": "Dates run backwards: Samo's realm (623) began after Francia (481) was already under way, so it may be part of it or have fed into it rather than led to it."
+    },
+    {
+      "to": "wd_Q193152",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q193152"
+      ]
+    },
+    {
+      "to": "wd_Q28411",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q149427"
+      ],
+      "review": "Dates run backwards: Samo's realm (623) began after Avar Khaganate (562) was already under way, so it may be part of it or have fed into it rather than led to it."
+    },
+    {
+      "to": "wd_Q501754",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q149427"
+      ]
+    }
+  ]
+}

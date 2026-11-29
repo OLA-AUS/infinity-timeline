@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q173065",
+  "title": "Kingdom of Naples",
+  "summary": "Italian state (1282–1816)",
+  "field": "politics",
+  "date": {
+    "earliest": 1282.241096,
+    "latest": 1282.243836,
+    "best": 1282.242466,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q173065"
+    ]
+  },
+  "end": {
+    "earliest": 1816.945355,
+    "latest": 1816.948087,
+    "best": 1816.946721,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q173065"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q173065",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Naples",
+    "sitelinks": 79,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q180393",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q173065"
+      ]
+    },
+    {
+      "to": "wd_Q48779892",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q173065"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q217196",
+  "title": "Crown of Castile",
+  "summary": "former country (1230-1715)",
+  "field": "politics",
+  "date": {
+    "earliest": 1230,
+    "latest": 1231,
+    "best": 1230.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q217196"
+    ]
+  },
+  "end": {
+    "earliest": 1715,
+    "latest": 1716,
+    "best": 1715.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q217196"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q217196",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Crown_of_Castile",
+    "sitelinks": 46,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q766543",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q217196"
+      ]
+    }
+  ]
+}

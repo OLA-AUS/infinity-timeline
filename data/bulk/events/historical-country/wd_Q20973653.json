@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q20973653",
+  "title": "Kingdom of Munster",
+  "summary": "kingdom in south Ireland",
+  "field": "politics",
+  "date": {
+    "earliest": -100,
+    "latest": 0,
+    "best": -50,
+    "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q20973653"
+    ]
+  },
+  "end": {
+    "earliest": 1138,
+    "latest": 1139,
+    "best": 1138.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q20973653"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q20973653",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Munster",
+    "sitelinks": 12,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1688151",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q20973653"
+      ]
+    },
+    {
+      "to": "wd_Q199383",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q20973653"
+      ]
+    },
+    {
+      "to": "wd_Q904346",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q20973653"
+      ]
+    }
+  ]
+}
