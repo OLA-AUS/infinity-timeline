@@ -1,0 +1,93 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "topic_f2p_monetisation",
+  "title": "Free-to-play monetisation and loot boxes",
+  "question": "Is free-to-play monetisation exploitative?",
+  "summary": "Sourced debate narrowed to loot boxes: researchers report a link with problem gambling, a regulator calls evidence emerging, and an industry body backs self-regulation.",
+  "eventIds": [
+    "farmville_launch_2009",
+    "fortnite_release"
+  ],
+  "claims": [
+    {
+      "id": "claim_lootbox_gambling_link",
+      "text": "Spending on loot boxes is linked to problem gambling, so these mechanics warrant regulatory attention.",
+      "claimant": {
+        "id": "claimant_david_zendle_and_paul_cairns",
+        "name": "David Zendle and Paul Cairns",
+        "kind": "person",
+        "description": "Academic researchers; authors of a 2018 PLOS ONE survey study.",
+        "source": "src_zendle_cairns_2018"
+      },
+      "madeAt": "2018-11-21",
+      "steelman": "A survey of 7,422 gamers (Zendle and Cairns, PLOS ONE 2018) found loot-box spending linked to problem gambling (eta squared 0.054), more strongly than spending on other in-game items (0.004), consistent with gambling-like design.",
+      "falsifiableBy": "Longitudinal or experimental studies showing no link between loot-box spending and gambling harm.",
+      "evidence": [
+        {
+          "id": "claim_lootbox_gambling_link_ev1",
+          "sourceId": "src_zendle_cairns_2018",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'a very real relationship between loot box spending and problem gambling' (Conclusions)"
+        },
+        {
+          "id": "claim_lootbox_gambling_link_ev2",
+          "sourceId": "s_dcms_lootboxes_2022",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'the evidence base on loot boxes is still emerging' (Government response summary)"
+        }
+      ]
+    },
+    {
+      "id": "claim_dcms_emerging_evidence",
+      "parentClaimId": "claim_lootbox_gambling_link",
+      "stance": "refines",
+      "text": "Loot boxes are associated with harms, but evidence is still emerging, so industry-led protections are preferred to immediate legislation.",
+      "claimant": {
+        "id": "claimant_uk_department_for_digital_culture_media_and_sport",
+        "name": "UK Department for Digital, Culture, Media and Sport",
+        "kind": "government",
+        "description": "UK government department; 2022 call-for-evidence response.",
+        "source": "s_dcms_lootboxes_2022"
+      },
+      "madeAt": "2022-07-17",
+      "steelman": "Acting on correlation alone could cause unintended consequences while research matures.",
+      "falsifiableBy": "Causal evidence of harm, or failure of industry measures to protect children.",
+      "evidence": [
+        {
+          "id": "claim_dcms_emerging_evidence_ev1",
+          "sourceId": "s_dcms_lootboxes_2022",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'the evidence base on loot boxes is still emerging' (Government response summary)"
+        }
+      ]
+    },
+    {
+      "id": "claim_ukie_self_regulation",
+      "parentClaimId": "claim_lootbox_gambling_link",
+      "stance": "opposes",
+      "text": "Industry-agreed loot-box principles are an adequate response, without new gambling legislation.",
+      "claimant": {
+        "id": "claimant_ukie",
+        "name": "Ukie",
+        "kind": "institution",
+        "description": "UK games-industry trade body (industry claimant; commercial stake).",
+        "source": "s_ukie_principles_2023"
+      },
+      "madeAt": "2023",
+      "steelman": "Self-regulation can act faster than legislation and be tailored to how games work.",
+      "falsifiableBy": "Independent audits showing low compliance or continued harm under the principles.",
+      "evidence": [
+        {
+          "id": "claim_ukie_self_regulation_ev1",
+          "sourceId": "s_ukie_principles_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'underlines the industry's commitment to safe and responsible play' (Statement by co-CEO Daniel Wood)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "xbox_cloud_gaming_launch_2020",
+  "title": "Xbox cloud gaming launches in Game Pass Ultimate",
+  "summary": "Microsoft launched cloud gaming (Project xCloud) in beta for Xbox Game Pass Ultimate members on Android phones and tablets in 22 countries. It came at no extra cost to subscribers.",
+  "field": "technology",
+  "date": {
+    "earliest": 2020.704918,
+    "latest": 2020.70765,
+    "best": 2020.706284,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_xboxwire_cloud_2020",
+      "s_xboxwire_cloud_aug2020"
+    ]
+  },
+  "topicIds": [],
+  "place": "22 countries incl. US, UK, South Korea",
+  "dateNote": "Xbox Wire gives 15 Sep 2020; launch was a beta.",
+  "tags": [
+    "game_streaming_and_cloud",
+    "microsoft"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3c-online-mobile-esports",
+    "researchedAt": "2026-11-29"
+  }
+}

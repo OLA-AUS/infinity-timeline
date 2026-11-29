@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "stadia_launch_2019",
+  "title": "Google Stadia launches",
+  "summary": "Google launched its Stadia cloud gaming service across 14 markets. Games streamed from Google data centres to TVs, computers and phones.",
+  "field": "technology",
+  "date": {
+    "earliest": 2019.882192,
+    "latest": 2019.884932,
+    "best": 2019.883562,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_vgc_stadia_2019",
+      "s_9to5_stadia_2019"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "stadia_shutdown_2023",
+      "type": "led_to",
+      "note": "Same service, closed after weak user traction per Google.",
+      "sources": [
+        "s_gematsu_stadia_2022"
+      ]
+    }
+  ],
+  "place": "14 markets incl. US, UK, Canada",
+  "dateNote": "Date announced by Google on 15 Oct 2019.",
+  "tags": [
+    "game_streaming_and_cloud",
+    "google"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3c-online-mobile-esports",
+    "researchedAt": "2026-11-29",
+    "qid": "Q60309635"
+  }
+}

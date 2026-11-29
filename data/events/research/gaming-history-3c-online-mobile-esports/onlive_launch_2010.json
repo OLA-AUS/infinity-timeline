@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "onlive_launch_2010",
+  "title": "OnLive cloud gaming service launches",
+  "summary": "OnLive began activating US accounts for its cloud game-streaming service on PC and Mac, rendering games on remote servers. Its launch library had 23 titles.",
+  "field": "technology",
+  "date": {
+    "earliest": 2010.457534,
+    "latest": 2010.460274,
+    "best": 2010.458904,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_tc_onlive_2010",
+      "s_dell_onlive_2010"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "onlive_shutdown_2015",
+      "type": "led_to",
+      "note": "Same service, closed after Sony bought its assets.",
+      "sources": [
+        "s_engadget_onlive_2015"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "Launch date announced at GDC March 2010 and confirmed at E3 on 15 Jun 2010.",
+  "tags": [
+    "game_streaming_and_cloud"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3c-online-mobile-esports",
+    "researchedAt": "2026-11-29"
+  }
+}

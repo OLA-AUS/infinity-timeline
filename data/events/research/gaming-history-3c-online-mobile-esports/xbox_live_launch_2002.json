@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "xbox_live_launch_2002",
+  "title": "Xbox Live launches in North America",
+  "summary": "Microsoft launched its broadband-only Xbox Live online service in North America on the Xbox console's first anniversary. Microsoft's 7 Jan 2003 release reported more than 250,000 starter kits sold in under 60 days, double its expectations, and cited NPD Group data that the kits outsold Sony's PS2 Network Adapter by 86% in the first month (company-reported retail sales of kits).",
+  "field": "technology",
+  "date": {
+    "earliest": 2002.871233,
+    "latest": 2002.873973,
+    "best": 2002.872603,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_ms_xboxlive_launch_2002",
+      "s_ms_xboxlive_announce_2002",
+      "s_ms_xboxlive_subs_2003"
+    ]
+  },
+  "topicIds": [],
+  "place": "North America",
+  "dateNote": "North American launch; Microsoft gave Japan as 16 Jan 2003 and Europe as 14 Mar 2003.",
+  "tags": [
+    "online_services",
+    "console",
+    "microsoft"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3c-online-mobile-esports",
+    "researchedAt": "2026-11-29",
+    "qid": "Q170073"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mixer_launch_2016",
+  "title": "Beam (later Mixer) streaming service launches",
+  "summary": "The interactive game-streaming service Beam launched in January 2016 and was acquired by Microsoft on 11 August 2016. Microsoft later rebranded it as Mixer.",
+  "field": "technology",
+  "date": {
+    "earliest": 2016.010929,
+    "latest": 2016.013661,
+    "best": 2016.012295,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_tc_beam_2016",
+      "s_msblog_beam_2016"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "mixer_shutdown_2020",
+      "type": "led_to",
+      "note": "Same service: Beam became Mixer and was closed by Microsoft.",
+      "sources": [
+        "s_tc_beam_2016",
+        "s_cnn_mixer_2020"
+      ]
+    }
+  ],
+  "place": "Seattle, Washington, USA",
+  "dateNote": "Launch date from TechCrunch's acquisition report.",
+  "tags": [
+    "game_streaming_and_cloud",
+    "microsoft"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3c-online-mobile-esports",
+    "researchedAt": "2026-11-29"
+  }
+}
