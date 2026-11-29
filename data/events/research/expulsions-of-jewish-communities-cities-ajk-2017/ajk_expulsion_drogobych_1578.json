@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ajk_expulsion_drogobych_1578",
+  "title": "Jews expelled from Drogobych (1578)",
+  "summary": "The Anderson, Johnson & Koyama dataset, coded from the Encyclopaedia Judaica, records an expulsion of the Jewish community of Drogobych in 1578.",
+  "field": "politics",
+  "date": {
+    "earliest": 1578,
+    "latest": 1579,
+    "best": 1578.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ajk_2017_data_s1"
+    ]
+  },
+  "topicIds": [],
+  "place": "Drogobych, Ukraine",
+  "dateNote": "Year as coded in the dataset's yearly panel (one year per event); the dataset does not give decree, deadline or readmission dates.",
+  "tags": [
+    "expulsion",
+    "city",
+    "ajk_2017_dataset",
+    "country_ukraine",
+    "century_16",
+    "geo:49.35,23.5"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities-cities-ajk-2017",
+    "researchedAt": "2026-11-29"
+  }
+}

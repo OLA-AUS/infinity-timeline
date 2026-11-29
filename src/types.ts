@@ -65,6 +65,8 @@ export interface Entity {
   /** Where an imported record came from (same shape as an event's). */
   provenance?: TimelineEvent['provenance'];
   demo?: boolean; // true = fictional placeholder; the UI says so
+  /** No date of its own (e.g. a claimant known only by name): never drawn on the river. */
+  undated?: boolean;
   /** Set only for people in a personal space (src/lib/personal.ts). Never in data/ files. */
   space?: SpaceTag;
 }
@@ -113,7 +115,10 @@ export interface FundingEdge {
 
 /** Where an event came from, when it was loaded from a file in data/ rather than the demo seed. */
 export interface EventProvenance {
-  importedFrom: 'wikidata' | 'manual';
+  importedFrom: 'wikidata' | 'manual' | 'research';
+  /** For researched items: the research bundle it came from (research/bundles/) and when. */
+  bundle?: string;
+  researchedAt?: string;
   qid?: string; // Wikidata item id, e.g. "Q8641370"
   retrievedAt?: string; // ISO date the importer ran
   wikipedia?: string; // English Wikipedia article, if any
@@ -142,6 +147,12 @@ export interface TimelineEvent {
    * The loader turns these into EventLink records in Dataset.links.
    */
   links?: EventLinkSpec[];
+  /** Where it happened, in words ("Ghent, Belgium"). */
+  place?: string;
+  /** Why the date is what it is: which source gives which date, what is unknown. */
+  dateNote?: string;
+  /** Free tags from research, e.g. "expulsion", "geo:51.05,3.73". */
+  tags?: string[];
   /** People involved (entity ids). Events sharing a person are related — e.g. Grandad's life. */
   peopleIds?: string[];
   /** Set only for events in a personal space. They get their own lane and stay on this device. */
@@ -198,6 +209,9 @@ export interface Topic {
   id: string;
   eventId: string;
   title: string;
+  /** The question the topic asks, and neutral background (researched topics). */
+  question?: string;
+  summary?: string;
   claimIds: string[];
   dateOf?: string; // event id whose date this topic disputes
 }
@@ -250,6 +264,14 @@ export interface Source {
   retracted?: boolean;
   url?: string;
   demo?: boolean;
+  /** Authors / funders by name, until they have entity files (researched sources). */
+  authorNames?: string[];
+  funderNames?: string[];
+  publisher?: string;
+  doi?: string;
+  isbn?: string;
+  /** Affiliation, advocacy, documented reliability disputes, "undated page"… */
+  notes?: string;
 }
 
 /** Links a source to a claim: "this source supports / opposes this claim, this much". */
@@ -324,4 +346,14 @@ export interface Dataset {
   links: EventLink[];
   /** Personal stories (only from personal spaces on this device). */
   stories?: Story[];
+  /** Sets of events to open as their own river ("Expulsions of Jewish communities"). */
+  groups?: EventGroup[];
+}
+
+/** A named set of events (data/groups/), found by search and opened as their own river. */
+export interface EventGroup {
+  id: string;
+  title: string;
+  description: string;
+  eventIds: string[];
 }

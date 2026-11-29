@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ajk_expulsion_bielefeld_1554",
+  "title": "Jews expelled from Bielefeld (1554)",
+  "summary": "The Anderson, Johnson & Koyama dataset, coded from the Encyclopaedia Judaica, records an expulsion of the Jewish community of Bielefeld in 1554.",
+  "field": "politics",
+  "date": {
+    "earliest": 1554,
+    "latest": 1555,
+    "best": 1554.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ajk_2017_data_s1"
+    ]
+  },
+  "topicIds": [],
+  "place": "Bielefeld, Germany",
+  "dateNote": "Year as coded in the dataset's yearly panel (one year per event); the dataset does not give decree, deadline or readmission dates.",
+  "tags": [
+    "expulsion",
+    "city",
+    "ajk_2017_dataset",
+    "country_germany",
+    "century_16",
+    "geo:52.0167,8.5167"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities-cities-ajk-2017",
+    "researchedAt": "2026-11-29"
+  }
+}

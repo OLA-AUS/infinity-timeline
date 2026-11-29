@@ -22,6 +22,10 @@ jobs:
       - run: npm ci
       - name: Check the data files
         run: npm run validate:data
+      # Researched sources must exist: a broken link fails the check; a site that blocks
+      # automatic checks is a warning to open it by hand.
+      - name: Check source links (sources changed in this pull request)
+        run: npm run check:sources -- --changed origin/${{ github.base_ref }}
       - name: Run tests
         run: npm test
       - name: Build (same settings as the live site)

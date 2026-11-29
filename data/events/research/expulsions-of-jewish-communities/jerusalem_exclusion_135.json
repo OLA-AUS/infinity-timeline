@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "jerusalem_exclusion_135",
+  "title": "Jews barred from Jerusalem after the Bar Kokhba revolt",
+  "summary": "From the end of the Bar Kokhba revolt until the Muslim capture of the city, Jews were prohibited from entering Jerusalem.",
+  "field": "politics",
+  "date": {
+    "earliest": 135,
+    "latest": 136,
+    "best": 135.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ej_expulsions"
+    ]
+  },
+  "end": {
+    "earliest": 638,
+    "latest": 639,
+    "best": 638.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ej_expulsions"
+    ]
+  },
+  "topicIds": [],
+  "place": "Jerusalem (city)",
+  "dateNote": "EJ describes an entry ban rather than an expulsion decree.",
+  "tags": [
+    "exclusion",
+    "city",
+    "antiquity"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities",
+    "researchedAt": "2026-11-29"
+  }
+}

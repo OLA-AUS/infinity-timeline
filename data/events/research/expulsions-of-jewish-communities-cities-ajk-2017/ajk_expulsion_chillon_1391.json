@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ajk_expulsion_chillon_1391",
+  "title": "Jews expelled from Chillon (1391)",
+  "summary": "The Anderson, Johnson & Koyama dataset, coded from the Encyclopaedia Judaica, records an expulsion of the Jewish community of Chillon in 1391. It also records a pogrom there in the same year.",
+  "field": "politics",
+  "date": {
+    "earliest": 1391,
+    "latest": 1392,
+    "best": 1391.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ajk_2017_data_s1"
+    ]
+  },
+  "topicIds": [],
+  "place": "Chillon, Spain",
+  "dateNote": "Year as coded in the dataset's yearly panel (one year per event); the dataset does not give decree, deadline or readmission dates.",
+  "tags": [
+    "expulsion",
+    "city",
+    "ajk_2017_dataset",
+    "country_spain",
+    "century_14",
+    "geo:38.7969,-4.8669",
+    "pogrom_same_year"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities-cities-ajk-2017",
+    "researchedAt": "2026-11-29"
+  }
+}

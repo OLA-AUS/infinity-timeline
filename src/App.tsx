@@ -37,7 +37,7 @@ import { familyLayout } from './lib/lifelines';
 import { resultsDataset, resultYears, riverLabel, type ResultsRiver } from './lib/resultsRiver';
 import { laneLayout } from './lib/laneLayout';
 import type { SpaceTag } from './types';
-import { FAMILY_KIND_COLOR, FIELD_COLOR } from './lib/time';
+import { FAMILY_KIND_COLOR, FIELD_COLOR, laneX } from './lib/time';
 import { resolveEventDate } from './lib/dateDispute';
 import { formatForWindow, makeScale, SCALE_LEVELS, type ScaleLevel } from './lib/timeScale';
 import {
@@ -127,6 +127,12 @@ export default function App() {
   const data = useMemo(() => withSpaces(withBulk, personal.spaces), [withBulk, personal.spaces]);
   // What the river draws: everything, or only a search's results.
   const riverData = useMemo(() => (resultsRiver ? resultsDataset(data, resultsRiver) : data), [data, resultsRiver]);
+  // A results river is centred sideways on the lanes its results are in (all of a group's
+  // expulsions are in the Politics lane, at the river's edge, half off a phone's screen).
+  const resultsSide = useMemo(() => {
+    if (!resultsRiver || !riverData.events.length) return null;
+    return riverData.events.reduce((s, e) => s + laneX(e), 0) / riverData.events.length;
+  }, [resultsRiver, riverData]);
   const [selected, setSelected] = useState<string | null>(null); // the selected bubble on the main river
   const [path, setPath] = useState<Focus[] | null>(null); // open claim map breadcrumb, or null = river
   const [panel, setPanel] = useState<PanelTarget | null>(null); // open source/entity panel
@@ -456,7 +462,7 @@ export default function App() {
         onStep={stepScale}
         topic={path && river ? { data, river, pos: topicPos, mobile, onPick: goToStop, onBranch: (id) => switchTo(id, 'branch') } : undefined}
         spaces={resultsRiver ? [] : laneTags}
-        sideFocus={sideFocus}
+        sideFocus={resultsRiver ? resultsSide : sideFocus}
         lanes={resultsRiver ? plainLanes : lanes}
         lifelines={family?.lines}
         onPickLane={(key) => setLaneFocus(key)}

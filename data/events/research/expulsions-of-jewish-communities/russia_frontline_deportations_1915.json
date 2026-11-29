@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "russia_frontline_deportations_1915",
+  "title": "Russian army deports Jews from front-line provinces",
+  "summary": "From January 1915 the Russian command deported Jews from whole front-line provinces, the largest in early May 1915 from Kovno and Kurland.",
+  "field": "politics",
+  "date": {
+    "earliest": 1915,
+    "latest": 1915.084932,
+    "best": 1915.042466,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_goldin_2022",
+      "src_ej_expulsions"
+    ]
+  },
+  "end": {
+    "earliest": 1915.328767,
+    "latest": 1915.413699,
+    "best": 1915.371233,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_goldin_2022",
+      "src_ej_expulsions"
+    ]
+  },
+  "topicIds": [],
+  "place": "Kovno and Kurland gubernias and other front-line provinces (region)",
+  "tags": [
+    "deportation",
+    "region",
+    "modern",
+    "wwi"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities",
+    "researchedAt": "2026-11-29"
+  }
+}

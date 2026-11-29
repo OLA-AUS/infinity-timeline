@@ -1072,7 +1072,7 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void }) 
   // thousands from the Wikidata import, only the most-covered few in view do (plus a highlighted
   // one) and the rest are faint markers, so the river stays fast on a phone.
   const { entityNodes, entityDots } = useMemo(() => {
-    const dated = data.entities.filter((en) => !en.space?.undated /* no birth date: nowhere to draw them */ && (!focus || en.space?.id === focus));
+    const dated = data.entities.filter((en) => !en.space?.undated && !en.undated /* no birth date: nowhere to draw them */ && (!focus || en.space?.id === focus));
     const imported = (en: Dataset['entities'][number]) => en.provenance?.importedFrom === 'wikidata';
     const bulk = showImported ? dated.filter(imported) : [];
     const budget = level === 'full' ? ENTITY_BUDGET.full : ENTITY_BUDGET.expanded;

@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "alhambra_decree_1492",
+  "title": "Alhambra Decree expels Jews from the Spanish kingdoms",
+  "summary": "Ferdinand and Isabella ordered all Jews to leave their kingdoms and lordships by the end of July 1492.",
+  "field": "politics",
+  "date": {
+    "earliest": 1492.245902,
+    "latest": 1492.248634,
+    "best": 1492.247268,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_fau_alhambra",
+      "src_je_sicily",
+      "src_ej_expulsions"
+    ]
+  },
+  "end": {
+    "earliest": 1492.579235,
+    "latest": 1492.581967,
+    "best": 1492.580601,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_fau_alhambra",
+      "src_je_sicily",
+      "src_ej_expulsions"
+    ]
+  },
+  "topicIds": [
+    "jews_expelled_109_countries"
+  ],
+  "links": [
+    {
+      "to": "expulsion_sicily_1492",
+      "type": "led_to",
+      "note": "JE states the Sicilian expulsion followed Ferdinand's decree of 31 March 1492.",
+      "sources": [
+        "src_je_sicily"
+      ]
+    }
+  ],
+  "place": "Crowns of Castile and Aragon (kingdoms)",
+  "dateNote": "Decree date per the Jewish Encyclopedia ('dated March 31, 1492'); the deadline 'end of the month of July' is in the decree text.",
+  "tags": [
+    "expulsion",
+    "kingdom",
+    "list_109"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities",
+    "researchedAt": "2026-11-29"
+  }
+}

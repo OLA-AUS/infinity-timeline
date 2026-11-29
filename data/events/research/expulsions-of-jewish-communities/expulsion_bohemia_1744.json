@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "expulsion_bohemia_1744",
+  "title": "Maria Theresa orders Jews out of the kingdom of Bohemia",
+  "summary": "A decree of 18 December 1744, published 22 December, ordered all Jews to leave Bohemia within six months of the end of December.",
+  "field": "politics",
+  "date": {
+    "earliest": 1744.961749,
+    "latest": 1744.964481,
+    "best": 1744.963115,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ghdi_prague_1744",
+      "src_ej_expulsions"
+    ]
+  },
+  "end": {
+    "earliest": 1745.493151,
+    "latest": 1745.49589,
+    "best": 1745.494521,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ghdi_prague_1744",
+      "src_ej_expulsions"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "expulsion_prague_1745",
+      "type": "part_of",
+      "note": "Same decree; Prague deadline 31 Jan 1745, kingdom deadline June 1745.",
+      "sources": [
+        "src_ghdi_prague_1744"
+      ]
+    }
+  ],
+  "place": "Kingdom of Bohemia",
+  "dateNote": "End is the decree's 'next month of June, 1745' deadline; whether the kingdom-wide order was carried out is not stated in the opened source.",
+  "tags": [
+    "expulsion",
+    "kingdom",
+    "list_109"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities",
+    "researchedAt": "2026-11-29"
+  }
+}

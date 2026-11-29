@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "expulsion_france_1394",
+  "title": "Charles VI expels Jews from France",
+  "summary": "A further general expulsion removed Jews from most of the kingdom of France, which EJ says lasted until 1789.",
+  "field": "politics",
+  "date": {
+    "earliest": 1394,
+    "latest": 1395,
+    "best": 1394.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ej_expulsions"
+    ]
+  },
+  "topicIds": [
+    "jews_expelled_109_countries"
+  ],
+  "place": "Kingdom of France",
+  "dateNote": "Day-level date (17 September 1394) appears only in pages not opened in this run.",
+  "tags": [
+    "expulsion",
+    "kingdom",
+    "list_109"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities",
+    "researchedAt": "2026-11-29"
+  }
+}

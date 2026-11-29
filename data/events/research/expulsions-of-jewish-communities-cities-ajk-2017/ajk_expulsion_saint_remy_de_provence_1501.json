@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ajk_expulsion_saint_remy_de_provence_1501",
+  "title": "Jews expelled from Saint-Rémy-de-Provence (1501)",
+  "summary": "The Anderson, Johnson & Koyama dataset, coded from the Encyclopaedia Judaica, records an expulsion of the Jewish community of Saint-Rémy-de-Provence in 1501.",
+  "field": "politics",
+  "date": {
+    "earliest": 1501,
+    "latest": 1502,
+    "best": 1501.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ajk_2017_data_s1"
+    ]
+  },
+  "topicIds": [],
+  "place": "Saint-Rémy-de-Provence, France",
+  "dateNote": "Year as coded in the dataset's yearly panel (one year per event); the dataset does not give decree, deadline or readmission dates. Dataset spelling 'Saint-R_my-de-Provence' has damaged characters; name corrected from the dataset's coordinates.",
+  "tags": [
+    "expulsion",
+    "city",
+    "ajk_2017_dataset",
+    "country_france",
+    "century_16",
+    "geo:43.79,4.8325"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities-cities-ajk-2017",
+    "researchedAt": "2026-11-29"
+  }
+}

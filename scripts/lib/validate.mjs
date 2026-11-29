@@ -11,11 +11,14 @@ export const ENTITY_KINDS = ['person', 'institution', 'company', 'government', '
 export const LINK_TYPES = ['caused', 'led_to', 'part_of', 'response_to'];
 export const SOURCE_TYPES = ['meta_analysis', 'rct', 'peer_reviewed', 'book', 'preprint', 'journalism', 'op_ed', 'social_post', 'primary_document', 'reference_work'];
 
-const EVENT_KEYS = ['$schema', 'id', 'title', 'summary', 'field', 'date', 'end', 'topicIds', 'links', 'provenance'];
+const EVENT_KEYS = ['$schema', 'id', 'title', 'summary', 'field', 'date', 'end', 'topicIds', 'links', 'provenance', 'place', 'dateNote', 'tags'];
 const LINK_KEYS = ['to', 'type', 'note', 'sources', 'review'];
 const ENTITY_KEYS = ['$schema', 'id', 'name', 'kind', 'field', 'founded', 'ended', 'description', 'provenance'];
-const SOURCE_KEYS = ['$schema', 'id', 'title', 'type', 'publishedAt', 'authorIds', 'institutionId', 'funderIds', 'conflictOfInterest', 'retracted', 'url'];
-const PROVENANCE_KEYS = ['importedFrom', 'qid', 'retrievedAt', 'wikipedia', 'sitelinks', 'manualEdits', 'conflictingValues'];
+const SOURCE_KEYS = ['$schema', 'id', 'title', 'type', 'publishedAt', 'authorIds', 'institutionId', 'funderIds', 'conflictOfInterest', 'retracted', 'url', 'authorNames', 'publisher', 'funderNames', 'doi', 'isbn', 'notes'];
+const PROVENANCE_KEYS = ['importedFrom', 'qid', 'retrievedAt', 'wikipedia', 'sitelinks', 'manualEdits', 'conflictingValues', 'bundle', 'researchedAt'];
+const TOPIC_KEYS = ['$schema', 'id', 'title', 'question', 'summary', 'eventIds', 'claims'];
+const CLAIM_KEYS = ['id', 'parentClaimId', 'stance', 'text', 'claimant', 'madeAt', 'steelman', 'falsifiableBy', 'evidence'];
+const GROUP_KEYS = ['$schema', 'id', 'title', 'description', 'eventIds'];
 
 const isStr = (v) => typeof v === 'string' && v.trim().length > 0;
 const isNum = (v) => typeof v === 'number' && Number.isFinite(v);
@@ -60,7 +63,8 @@ export function checkFuzzyDate(d, where) {
 function checkProvenance(p) {
   const errs = [];
   if (p === undefined) return errs;
-  if (!['wikidata', 'manual'].includes(p.importedFrom)) errs.push('provenance.importedFrom must be "wikidata" or "manual"');
+  if (!['wikidata', 'manual', 'research'].includes(p.importedFrom)) errs.push('provenance.importedFrom must be "wikidata", "manual" or "research"');
+  if (p.importedFrom === 'research' && !isStr(p.bundle)) errs.push('provenance.bundle is required for researched items (the bundle it came from)');
   if (p.importedFrom === 'wikidata' && !/^Q\d+$/.test(p.qid ?? '')) errs.push('provenance.qid must look like Q12345');
   if (p.manualEdits !== undefined && typeof p.manualEdits !== 'boolean') errs.push('provenance.manualEdits must be true or false');
   if (p.sitelinks !== undefined && !(Number.isInteger(p.sitelinks) && p.sitelinks >= 0)) errs.push('provenance.sitelinks must be a whole number');
@@ -131,10 +135,56 @@ export function checkSource(s, fileBase) {
   if (!isNum(s.publishedAt)) errs.push('publishedAt must be a year (number)');
   if (!isStrArray(s.authorIds)) errs.push('authorIds must be a list of entity ids (can be empty)');
   if (!isStrArray(s.funderIds)) errs.push('funderIds must be a list of entity ids (empty = funding unknown, which is flagged)');
-  if (s.url !== undefined && !/^https?:\/\//.test(s.url)) errs.push('url must start with http:// or https://');
+  if (s.url !== undefined && !/^https?:\/\/[^\s∶·]+$/.test(s.url)) errs.push('url must start with http:// or https:// and have no spaces or look-alike characters');
+  for (const k of ['authorNames', 'funderNames']) if (s[k] !== undefined && !isStrArray(s[k])) errs.push(`${k} must be a list of names`);
   if (fileBase && fileBase !== s.id) errs.push(`file name should be ${s.id}.json`);
   errs.push(...unknownKeys(s, SOURCE_KEYS, 'source'));
   errs.push(...personalIdErrors(s));
+  return errs;
+}
+
+/**
+ * A topic file: a question about one or more events, with its claims (who said what) and each
+ * claim's evidence (which source supports or opposes it). Claimants are named here; they don't
+ * need an entity file. See docs/research-prompt.md and scripts/lib/research.mjs.
+ */
+export function checkTopic(t, fileBase) {
+  const errs = [];
+  if (!isStr(t.id) || !ID.test(t.id)) errs.push('id must be letters, digits and underscores, starting with a letter');
+  if (!isStr(t.title)) errs.push('title is required');
+  if (!isStrArray(t.eventIds) || !t.eventIds.length) errs.push('eventIds must list at least one event');
+  if (!Array.isArray(t.claims)) errs.push('claims must be a list');
+  const claimIds = new Set((t.claims ?? []).map((c) => c?.id));
+  for (const c of Array.isArray(t.claims) ? t.claims : []) {
+    const where = `claim ${c?.id ?? '?'}`;
+    if (!isStr(c?.id) || !ID.test(c.id)) errs.push(`${where}: id must be letters, digits and underscores`);
+    if (!isStr(c?.text)) errs.push(`${where}: text is required`);
+    if (!isStr(c?.claimant?.name) || !isStr(c?.claimant?.id)) errs.push(`${where}: claimant needs a name and id`);
+    if (c?.claimant?.kind && !ENTITY_KINDS.includes(c.claimant.kind)) errs.push(`${where}: claimant kind must be one of ${ENTITY_KINDS.join(', ')}`);
+    if (c?.stance !== undefined && !['supports', 'opposes', 'refines'].includes(c.stance)) errs.push(`${where}: stance must be supports, opposes or refines`);
+    if (c?.parentClaimId && !claimIds.has(c.parentClaimId)) errs.push(`${where}: parentClaimId "${c.parentClaimId}" isn't a claim in this topic`);
+    for (const e of Array.isArray(c?.evidence) ? c.evidence : []) {
+      if (!isStr(e?.sourceId)) errs.push(`${where}: evidence needs a sourceId`);
+      if (!['for', 'against'].includes(e?.direction)) errs.push(`${where}: evidence direction must be for or against`);
+      if (!isNum(e?.relevance) || e.relevance < 0 || e.relevance > 1) errs.push(`${where}: evidence relevance must be 0–1`);
+    }
+    errs.push(...unknownKeys(c ?? {}, CLAIM_KEYS, where));
+  }
+  if (fileBase && fileBase !== t.id) errs.push(`file name should be ${t.id}.json`);
+  errs.push(...unknownKeys(t, TOPIC_KEYS, 'topic'));
+  errs.push(...personalIdErrors(t));
+  return errs;
+}
+
+/** A group file: a set of events someone would want to open as their own river. */
+export function checkGroup(g, fileBase) {
+  const errs = [];
+  if (!isStr(g.id) || !ID.test(g.id)) errs.push('id must be letters, digits and underscores, starting with a letter');
+  if (!isStr(g.title)) errs.push('title is required');
+  if (!isStrArray(g.eventIds) || !g.eventIds.length) errs.push('eventIds must list at least one event');
+  if (fileBase && fileBase !== g.id) errs.push(`file name should be ${g.id}.json`);
+  errs.push(...unknownKeys(g, GROUP_KEYS, 'group'));
+  errs.push(...personalIdErrors(g));
   return errs;
 }
 
@@ -180,6 +230,15 @@ export function checkReferences(files) {
     }
     if (f.kind === 'entity') {
       for (const id of [...(d.founded?.sources ?? []), ...(d.ended?.sources ?? [])]) if (!sourceOk(id)) errs.push({ path: f.path, message: `source "${id}" not found` });
+    }
+    if (f.kind === 'topic' || f.kind === 'group') {
+      for (const id of d.eventIds ?? []) if (!events.has(id)) errs.push({ path: f.path, message: `event "${id}" not found in data/events/` });
+    }
+    if (f.kind === 'topic') {
+      for (const c of d.claims ?? []) {
+        for (const e of c.evidence ?? []) if (!sourceOk(e.sourceId)) errs.push({ path: f.path, message: `claim ${c.id}: source "${e.sourceId}" not found` });
+        if (c.claimant?.source && !sourceOk(c.claimant.source)) errs.push({ path: f.path, message: `claim ${c.id}: claimant's source "${c.claimant.source}" not found` });
+      }
     }
     if (f.kind === 'source') {
       for (const id of [...(d.authorIds ?? []), ...(d.funderIds ?? []), ...(d.institutionId ? [d.institutionId] : [])]) {

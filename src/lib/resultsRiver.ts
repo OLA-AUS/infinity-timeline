@@ -8,7 +8,8 @@
 // field). Tapping one fetches its tile for the full details.
 //
 // Pure, tested in resultsRiver.test.ts.
-import type { Dataset, Field, TimelineEvent } from '../types';
+import type { Dataset, EventGroup, Field, TimelineEvent } from '../types';
+import { normalise } from './search';
 import type { SearchResult } from './search';
 
 /** Fewer than this and a river of their own isn't worth it: just pick them from the list. */
@@ -73,4 +74,24 @@ export function riverLabel(river: ResultsRiver): string {
   const n = river.results.length;
   const more = river.total > n ? ` (of ${river.total})` : '';
   return `${n.toLocaleString()} result${n === 1 ? '' : 's'}${more} for “${river.query}”${river.fields?.length ? ` · ${river.fields.join(', ')}` : ''}`;
+}
+
+/** Groups (data/groups/) whose title contains every word of the query: "expulsion jews". */
+export function matchingGroups(groups: EventGroup[] | undefined, query: string): EventGroup[] {
+  const words = normalise(query).split(/\s+/).filter((w) => w.length > 1);
+  if (!words.length) return [];
+  return (groups ?? []).filter((g) => {
+    const t = normalise(`${g.title} ${g.id.replace(/_/g, ' ')}`);
+    return words.every((w) => t.includes(w));
+  });
+}
+
+/** A group as a results river: its events that are loaded, oldest first. */
+export function groupRiver(data: Dataset, g: EventGroup): ResultsRiver {
+  const byId = new Map(data.events.map((e) => [e.id, e]));
+  const results: SearchResult[] = g.eventIds
+    .map((id) => byId.get(id))
+    .filter((e): e is TimelineEvent => !!e)
+    .map((e) => ({ kind: 'event' as const, id: e.id, title: e.title, detail: e.place ?? '', field: e.field, date: e.date, score: 1 }));
+  return riverResults(results, g.title);
 }

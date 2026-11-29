@@ -50,9 +50,29 @@ describe('links from data files', () => {
     for (const l of repo.links) {
       expect(l.id).toBe(`${l.from}>${l.type}>${l.to}`);
       expect(ids.has(l.from) && ids.has(l.to)).toBe(true);
-      expect(l.origin).toBe('wikidata');
+      // Links the importer took from Wikidata say so; researched links are community links.
+      const from = all.events.find((e) => e.id === l.from)!;
+      expect(l.origin).toBe(from.provenance?.importedFrom === 'wikidata' ? 'wikidata' : 'community');
       expect(l.wellSourced).toEqual({ up: 0, down: 0 });
     }
+  });
+
+  it('loads researched topics with their claims, evidence and named claimants', () => {
+    for (const t of repo.topics) {
+      expect(all.events.some((e) => e.id === t.eventId && e.topicIds.includes(t.id))).toBe(true);
+      for (const id of t.claimIds) {
+        const c = repo.claims.find((x) => x.id === id)!;
+        expect(c.topicId).toBe(t.id);
+        const who = all.entities.find((e) => e.id === c.claimantId)!;
+        expect(who.undated).toBe(true); // named only: never drawn on the river
+        for (const ev of c.evidenceIds) expect(all.sources.some((s) => s.id === repo.evidence.find((x) => x.id === ev)!.sourceId)).toBe(true);
+      }
+    }
+  });
+
+  it('loads groups whose events are all on the river', () => {
+    const ids = new Set(all.events.map((e) => e.id));
+    for (const g of repo.groups ?? []) for (const id of g.eventIds) expect(ids.has(id), `${g.id}: ${id}`).toBe(true);
   });
 
   it('every link source exists as a Source', () => {

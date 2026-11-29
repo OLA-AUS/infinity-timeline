@@ -31,12 +31,17 @@
         }
       }
     },
+    "place": { "type": "string", "description": "Where it happened, in words (e.g. \"Ghent, Belgium\")." },
+    "dateNote": { "type": "string", "description": "Why the date is what it is: which source gives which date, what is unknown." },
+    "tags": { "type": "array", "items": { "type": "string" }, "description": "Free tags, e.g. \"expulsion\", \"city\", or \"geo:51.05,3.73\" (latitude, longitude)." },
     "provenance": {
       "type": "object",
       "additionalProperties": false,
       "required": ["importedFrom"],
       "properties": {
-        "importedFrom": { "enum": ["wikidata", "manual"] },
+        "importedFrom": { "enum": ["wikidata", "manual", "research"] },
+        "bundle": { "type": "string", "description": "For researched items: the research bundle it came from (research/bundles/)." },
+        "researchedAt": { "type": "string", "description": "For researched items: when the research was done (YYYY-MM-DD)." },
         "qid": { "type": "string", "pattern": "^Q[0-9]+$" },
         "retrievedAt": { "type": "string", "format": "date" },
         "wikipedia": { "type": "string", "format": "uri" },

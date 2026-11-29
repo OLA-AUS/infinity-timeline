@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { seed } from '../data/seed';
-import { MAX_ON_RIVER, resultsDataset, resultYears, riverLabel, riverResults, stubEvent } from './resultsRiver';
+import { groupRiver, matchingGroups, MAX_ON_RIVER, resultsDataset, resultYears, riverLabel, riverResults, stubEvent } from './resultsRiver';
 import type { SearchResult } from './search';
 import type { FuzzyDate } from '../types';
 
@@ -44,5 +44,15 @@ describe('search results as their own river', () => {
     expect(riverLabel(riverResults(results, 'expulsion'))).toBe('3 results (of 5) for “expulsion”');
     const many = Array.from({ length: MAX_ON_RIVER + 5 }, (_, i) => ev(`e${i}`, `E${i}`, 1000 + i));
     expect(riverResults(many, 'e').results).toHaveLength(MAX_ON_RIVER);
+  });
+
+  it('finds groups by the words of their title and opens one as a river, oldest first', () => {
+    const groups = [{ id: 'expulsions_of_jews', title: 'Expulsions of Jewish communities', description: '', eventIds: [seed.events[2].id, seed.events[0].id, 'not_loaded'] }];
+    expect(matchingGroups(groups, 'expulsions jewish')).toHaveLength(1);
+    expect(matchingGroups(groups, 'expulsion')).toHaveLength(1);
+    expect(matchingGroups(groups, 'crusade')).toHaveLength(0);
+    const r = groupRiver({ ...seed, groups }, groups[0]);
+    expect(r.results.map((x) => x.id)).toEqual([seed.events[0], seed.events[2]].sort((a, b) => a.date.best - b.date.best).map((e) => e.id));
+    expect(r.query).toBe('Expulsions of Jewish communities');
   });
 });

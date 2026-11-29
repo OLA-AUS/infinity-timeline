@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "expulsion_tlemcen_10c",
+  "title": "Expulsion of Jews from Tlemcen",
+  "summary": "EJ records an individual expulsion of Jews from Tlemcen in North Africa in the tenth century.",
+  "field": "politics",
+  "date": {
+    "earliest": 900,
+    "latest": 1000,
+    "best": 950,
+    "precision": "century",
+    "method": "documented",
+    "sources": [
+      "src_ej_expulsions"
+    ]
+  },
+  "topicIds": [],
+  "place": "Tlemcen (city)",
+  "dateNote": "EJ gives only the century, citing a geonic responsum (Miller 1888, no. 133).",
+  "tags": [
+    "expulsion",
+    "city",
+    "islamic_lands"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities",
+    "researchedAt": "2026-11-29"
+  }
+}

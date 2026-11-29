@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "egypt_suez_1956",
+  "title": "Egyptian measures against Jews after the Suez/Sinai War",
+  "summary": "After the October 1956 attack, Egypt detained about 1,000 Jews and expelled British and French nationals, many of them Jews, plus about 500 other Jews.",
+  "field": "politics",
+  "date": {
+    "earliest": 1956.825137,
+    "latest": 1956.827869,
+    "best": 1956.826503,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_beinin_1998"
+    ]
+  },
+  "end": {
+    "earliest": 1957,
+    "latest": 1958,
+    "best": 1957.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_beinin_1998"
+    ]
+  },
+  "topicIds": [
+    "jewish_departures_arab_countries"
+  ],
+  "place": "Egypt",
+  "dateNote": "Start is the date of the British-French-Israeli attack as given by Beinin; end year reflects the main departure period.",
+  "tags": [
+    "expulsion",
+    "kingdom",
+    "modern",
+    "list_109"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "jewish_departures_arab_countries",
+  "title": "Departures of Jews from Arab and Muslim-majority countries after 1948",
+  "question": "How do independent sources classify the departures from Iraq (1950–51) and Egypt (1956–57)?",
+  "summary": "Sources describe these departures differently by case. For Iraq, Al-Shawaf's review frames it as an exodus enabled by a denaturalisation law, with Shiblak and Gat disputing the role of the 1950–51 bombings; for Egypt, Beinin documents detentions, expulsions of specific groups and wider departures after 1956.",
+  "eventIds": [
+    "iraq_denaturalisation_1950",
+    "egypt_suez_1956"
+  ],
+  "claims": [
+    {
+      "id": "claim_iraq_exodus_causes",
+      "text": "The 1950–51 bombings in Baghdad were the work of Zionist emissaries and drove the exodus (Shiblak), versus: they were likely by Arab nationalists and did not spur the exodus (Gat).",
+      "claimant": {
+        "id": "claimant_abbas_shiblak_and_moshe_gat_as_summarised_by_rayyan_al_shawa",
+        "name": "Abbas Shiblak and Moshe Gat (as summarised by Rayyan Al-Shawaf)",
+        "kind": "person",
+        "description": "Authors of the two main academic studies of the Iraqi Jewish exodus.",
+        "source": "src_alshawaf_2006"
+      },
+      "madeAt": 2006,
+      "steelman": "Each side argues from archival sources for a different principal cause of mass registration.",
+      "falsifiableBy": "Archival evidence identifying the perpetrators and linking registration timing to the attacks.",
+      "evidence": [
+        {
+          "id": "claim_iraq_exodus_causes_ev1",
+          "sourceId": "src_alshawaf_2006",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Few registered between 9 Mar and 8 Apr 1950; nearly all registered after the first bomb, by the 8 Mar 1951 deadline. (pp. 66–67)"
+        },
+        {
+          "id": "claim_iraq_exodus_causes_ev2",
+          "sourceId": "src_bu_iraq_2022",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Law No. 1 of 1950 let the cabinet cancel nationality of a Jew who 'willingly desires to leave Iraq'. (Part I.C, fn. 43)"
+        }
+      ]
+    },
+    {
+      "id": "claim_egypt_1956_measures",
+      "text": "In response to the October 1956 attack, Egypt detained about 1,000 Jews and expelled British and French citizens, many of them Jews, plus 500 other Jews.",
+      "claimant": {
+        "id": "claimant_joel_beinin",
+        "name": "Joel Beinin",
+        "kind": "person",
+        "description": "Historian of the modern Middle East, Stanford University.",
+        "source": "src_beinin_1998"
+      },
+      "madeAt": 1998,
+      "steelman": "Egypt's 1956 measures combined formal expulsions of some Jews with pressures that led most of the remaining community to leave.",
+      "falsifiableBy": "Egyptian or WJC records showing different numbers or no expulsion orders.",
+      "evidence": [
+        {
+          "id": "claim_egypt_1956_measures_ev1",
+          "sourceId": "src_beinin_1998",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Thirteen thousand French and British citizens expelled, 'among them many Jews'; '500 Jews not holding French or British citizenship were expelled.' (ch. 3)"
+        },
+        {
+          "id": "claim_egypt_1956_measures_ev2",
+          "sourceId": "src_beinin_1998",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Citing Krämer, some 50,000–55,000 Jews remained in Egypt in 1956. (Introduction)"
+        }
+      ]
+    }
+  ]
+}

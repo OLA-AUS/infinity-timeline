@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ajk_expulsion_gora_kalwaria_1670",
+  "title": "Jews expelled from Gora Kalwaria (1670)",
+  "summary": "The Anderson, Johnson & Koyama dataset, coded from the Encyclopaedia Judaica, records an expulsion of the Jewish community of Gora Kalwaria in 1670.",
+  "field": "politics",
+  "date": {
+    "earliest": 1670,
+    "latest": 1671,
+    "best": 1670.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ajk_2017_data_s1"
+    ]
+  },
+  "topicIds": [],
+  "place": "Gora Kalwaria, Poland",
+  "dateNote": "Year as coded in the dataset's yearly panel (one year per event); the dataset does not give decree, deadline or readmission dates. The dataset records no Jewish community present in this city-year, so the authors excluded it from their regression sample; treat with caution.",
+  "tags": [
+    "expulsion",
+    "city",
+    "ajk_2017_dataset",
+    "country_poland",
+    "century_17",
+    "geo:51.9833,21.2333"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities-cities-ajk-2017",
+    "researchedAt": "2026-11-29"
+  }
+}

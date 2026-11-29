@@ -16,7 +16,7 @@ import { search, type SearchResult } from '../lib/search';
 import { trending } from '../lib/trending';
 import { formatYear } from '../lib/dates';
 import { mergeResults, searchBulk, type SearchRow } from '../lib/bulk';
-import { MAX_ON_RIVER, MIN_FOR_RIVER, riverResults, type ResultsRiver } from '../lib/resultsRiver';
+import { groupRiver, matchingGroups, MAX_ON_RIVER, MIN_FOR_RIVER, riverResults, type ResultsRiver } from '../lib/resultsRiver';
 
 interface Props {
   data: Dataset;
@@ -74,6 +74,11 @@ export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help
   // Only re-searched when you type or change filters, not when the river moves.
   const bulkResults = useMemo(() => (bulkRows && query.trim() ? searchBulk(bulkRows, query, { fields, limit: MAX_ON_RIVER }) : []), [bulkRows, query, fields]);
   const results = useMemo(() => mergeResults(loadedResults, bulkResults), [loadedResults, bulkResults]);
+  // Curated sets (data/groups/) whose title matches: offered first, each as its own river.
+  // Biggest first; only the top few unless asked, so the ordinary results stay in view.
+  const groups = useMemo(() => (query.trim() ? matchingGroups(data.groups, query).sort((a, b) => b.eventIds.length - a.eventIds.length) : []), [data.groups, query]);
+  const [allGroups, setAllGroups] = useState(false);
+  useEffect(() => setAllGroups(false), [query]);
   const asRiver = useMemo(
     () => (query.trim() ? riverResults(mergeResults(loadedResults, bulkResults, MAX_ON_RIVER), query.trim(), fields.length ? fields : undefined) : null),
     [loadedResults, bulkResults, query, fields],
@@ -151,6 +156,14 @@ export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help
 
           {typing ? (
             <ul className="search-results" id="search-results" role="listbox">
+              {onShowRiver && (allGroups ? groups : groups.slice(0, 3)).map((g) => (
+                <li key={g.id} className="as-river-row" role="presentation"><button className="as-river group" onClick={() => { onShowRiver(groupRiver(data, g)); close(); }}>
+                  🌊 {g.title} <small>{g.eventIds.length.toLocaleString()} event{g.eventIds.length === 1 ? '' : 's'} · a researched set, oldest first</small>
+                </button></li>
+              ))}
+              {onShowRiver && !allGroups && groups.length > 3 && (
+                <li className="as-river-row" role="presentation"><button className="linkish more-sets" onClick={() => setAllGroups(true)}>Show {groups.length - 3} more sets ({groups.slice(3, 6).map((g) => g.title.replace(/^City expulsions in present-day /, '')).join(', ')}{groups.length > 6 ? '…' : ''})</button></li>
+              )}
               {onShowRiver && asRiver && asRiver.results.length >= MIN_FOR_RIVER && (
                 <li className="as-river-row" role="presentation"><button className="as-river" onClick={() => { onShowRiver(asRiver); close(); }}>
                 🌊 Show all {asRiver.results.length.toLocaleString()} on their own river <small>oldest first · {formatYear(asRiver.results[0].date.best)} → {formatYear(asRiver.results[asRiver.results.length - 1].date.best)}</small>

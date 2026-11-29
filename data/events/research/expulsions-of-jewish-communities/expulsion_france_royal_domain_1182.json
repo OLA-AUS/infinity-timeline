@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "expulsion_france_royal_domain_1182",
+  "title": "Philip Augustus removes Jews from the French royal domain",
+  "summary": "Jews were removed from the French royal domain and readmitted in 1198.",
+  "field": "politics",
+  "date": {
+    "earliest": 1182,
+    "latest": 1183,
+    "best": 1182.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ajk_2017",
+      "src_jewlicious_2026"
+    ]
+  },
+  "end": {
+    "earliest": 1198,
+    "latest": 1199,
+    "best": 1198.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ajk_2017",
+      "src_jewlicious_2026"
+    ]
+  },
+  "topicIds": [],
+  "place": "Royal domain of France (region)",
+  "dateNote": "The 1198 readmission is stated by Anderson, Johnson & Koyama; the 1182 year appears in the Jewlicious annotation but not in the opened independent text.",
+  "tags": [
+    "expulsion",
+    "region",
+    "list_109"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities",
+    "researchedAt": "2026-11-29"
+  }
+}

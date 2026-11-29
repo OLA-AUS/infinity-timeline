@@ -1,0 +1,292 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "jews_expelled_109_countries",
+  "title": "\"Jews have been expelled from 109 countries\"",
+  "question": "Is the figure of 109 accurate, where does it come from, and what does it count?",
+  "summary": "The ADL lists 109 and 110 as white-supremacist numeric codes and says the figure probably comes from a '109 locations' list on an Australian antisemitic website; GnasherJew and Jewlicious identify that site as the Bible Believers church in Sydney. Jewlicious reproduces the list as 108 dated entries, which it classifies as 44 cities/towns/dioceses, 18 sub-state regions, 27 mislabelled or non-expulsions and 19 sovereign-state entries (12 distinct states). Independent sources confirm several entries as real expulsions, but scholarly counts depend on the unit: Anderson, Johnson & Koyama record 821 expulsions in European cities between 1100 and 1800. ADL, Unpacked/Israel Hayom, GnasherJew and Jewlicious describe the figure as used today to argue that Jews are to blame for persecution and, via '110', to call for further expulsions.",
+  "eventIds": [
+    "expulsion_england_1290",
+    "expulsion_france_1306",
+    "expulsion_france_1394",
+    "alhambra_decree_1492",
+    "expulsion_portugal_1496"
+  ],
+  "claims": [
+    {
+      "id": "claim_109_figure",
+      "text": "Jews have been expelled from 109 countries (originally a list titled '109 Locations').",
+      "claimant": {
+        "id": "claimant_bible_believers_church_sydney_website_operators_as_identifie",
+        "name": "Bible Believers church, Sydney (website operators, as identified by GnasherJew and Jewlicious)",
+        "kind": "institution",
+        "description": "Australian church whose website GnasherJew describes as Holocaust-denying; not opened or linked here per safety constraint.",
+        "source": "src_jewlicious_2026"
+      },
+      "steelman": "Jews were expelled from a very large number of polities and towns in European history, and a list of over 100 dated locations can be compiled.",
+      "falsifiableBy": "An entry-by-entry check showing how many entries are distinct sovereign states with documented expulsion decrees, and whether entries are repeats, sub-state units or non-expulsions.",
+      "evidence": [
+        {
+          "id": "claim_109_figure_ev1",
+          "sourceId": "src_jewlicious_2026",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Counts 108 entries; 19 sovereign-state entries collapsing to 12 states. Claimant classification, not independent. (annotated table, entries 1–108)"
+        },
+        {
+          "id": "claim_109_figure_ev2",
+          "sourceId": "src_ej_expulsions",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Confirms many expulsions, including general expulsions from England, France, Spain and Portugal, and frequent local ones in Germany and Italy. (para. 1)"
+        },
+        {
+          "id": "claim_109_figure_ev3",
+          "sourceId": "src_ej_expulsions",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Distinguishes 'general expulsions' of whole countries from regional and town expulsions, often followed by readmission. (para. 1)"
+        },
+        {
+          "id": "claim_109_figure_ev4",
+          "sourceId": "src_ajk_2017",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Records '821 expulsions and 545 pogroms' across European cities 1100–1800; totals depend on counting cities, not countries. (s. 3.1, p. 8)"
+        }
+      ]
+    },
+    {
+      "id": "claim_adl_origin",
+      "parentClaimId": "claim_109_figure",
+      "stance": "opposes",
+      "text": "The figure of 109 is the most commonly cited and probably originates with a list of '109 locations' on a longstanding Australian antisemitic website; 110 urges a next expulsion.",
+      "claimant": {
+        "id": "claimant_anti_defamation_league",
+        "name": "Anti-Defamation League",
+        "kind": "institution",
+        "description": "US Jewish civil-rights and anti-antisemitism advocacy organisation.",
+        "source": "src_adl_109110"
+      },
+      "steelman": "The number circulates mainly as a white-supremacist code derived from one website's list, not from historical scholarship.",
+      "falsifiableBy": "Earlier dated uses of '109' independent of that website, or a scholarly source giving 109.",
+      "evidence": [
+        {
+          "id": "claim_adl_origin_ev1",
+          "sourceId": "src_adl_109110",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'probably originates with a list of \"109 locations\" appearing on a longstanding Australian antisemitic website.' (entry text)"
+        },
+        {
+          "id": "claim_adl_origin_ev2",
+          "sourceId": "src_gnasherjew_2024",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Names the Bible Believers' Church in Sydney; cites the ADL, so not independent. (para. 1)"
+        },
+        {
+          "id": "claim_adl_origin_ev3",
+          "sourceId": "src_jewlicious_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Reports the page is titled '109 Locations' and has 108 entries; also cites the ADL. (paras. 5–8)"
+        }
+      ]
+    },
+    {
+      "id": "claim_unpacked_trope",
+      "parentClaimId": "claim_109_figure",
+      "stance": "opposes",
+      "text": "The 109 claim traces to a hate website in Australia and counts regions or cities as countries while conflating expulsions with other persecution.",
+      "claimant": {
+        "id": "claimant_unpacked_and_israel_hayom_staff",
+        "name": "Unpacked and Israel Hayom staff",
+        "kind": "publication",
+        "description": "Jewish educational media brand and Israeli daily newspaper.",
+        "source": "src_israelhayom_unpacked_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "The figure inflates the count by mixing units and event types.",
+      "falsifiableBy": "A list check showing most entries are distinct sovereign expulsions.",
+      "evidence": [
+        {
+          "id": "claim_unpacked_trope_ev1",
+          "sourceId": "src_israelhayom_unpacked_2024",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Says the trope counts 'individual regions or cities as separate countries'; no list reproduced. ('The origins of the 109 trope')"
+        },
+        {
+          "id": "claim_unpacked_trope_ev2",
+          "sourceId": "src_jewlicious_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "62 of 108 entries classified as cities, towns, dioceses or sub-state regions. (annotated table)"
+        }
+      ]
+    },
+    {
+      "id": "claim_list_confirmed_entries",
+      "parentClaimId": "claim_109_figure",
+      "stance": "refines",
+      "text": "Nineteen entries are sovereign-state expulsions, which reduce to twelve distinct states.",
+      "claimant": {
+        "id": "claimant_jewlicious",
+        "name": "Jewlicious",
+        "kind": "publication",
+        "description": "Jewish community blog; anonymous author.",
+        "source": "src_jewlicious_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "A minority of entries are genuine state-level expulsions.",
+      "falsifiableBy": "Independent reference works failing to record these expulsions.",
+      "evidence": [
+        {
+          "id": "claim_list_confirmed_entries_ev1",
+          "sourceId": "src_tna_1290",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Entry 13 (England 1290, kingdom): writs of 18 July 1290; departure by 1 November 1290. (Source 3)"
+        },
+        {
+          "id": "claim_list_confirmed_entries_ev2",
+          "sourceId": "src_ej_expulsions",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Entries 14 and 25 (France 1306, 1394), 44 (Spain), 48 (Portugal), 46 (Lithuania 1495): all named as expulsions. (para. 1)"
+        },
+        {
+          "id": "claim_list_confirmed_entries_ev3",
+          "sourceId": "src_je_sicily",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Entry 45 ('Italy' 1492) is the kingdom of Sicily: 'the decree of banishment, dated March 31, 1492, reached Sicily'. ('Decree of Expulsion')"
+        },
+        {
+          "id": "claim_list_confirmed_entries_ev4",
+          "sourceId": "src_ajk_2017",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Entry 57 (Naples 1541): Spanish-ruled Italy 'expelled their Jewish communities in 1541' (citing Pascali). Entry 30 (Cologne 1424, city): fn. 18. (p. 3)"
+        },
+        {
+          "id": "claim_list_confirmed_entries_ev5",
+          "sourceId": "src_ghdi_prague_1744",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Entry 87 (Prague, Bohemia 1744): city deadline 31 Jan 1745, kingdom deadline June 1745. (decree text)"
+        },
+        {
+          "id": "claim_list_confirmed_entries_ev6",
+          "sourceId": "src_waugh_jah_2013",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Entry 102 (General Grant 1862, military region), which Jewlicious calls mislabelled: issued 17 Dec 1862, banning 'Jews as a class'. (p. 533)"
+        },
+        {
+          "id": "claim_list_confirmed_entries_ev7",
+          "sourceId": "src_ej_expulsions",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Entry 105 (Moscow 1891, city): cited by EJ as an expulsion under the Pale of Settlement regime. (para. 1)"
+        }
+      ]
+    },
+    {
+      "id": "claim_list_non_expulsions",
+      "parentClaimId": "claim_109_figure",
+      "stance": "refines",
+      "text": "Twenty-seven entries are mislabelled or not expulsions at all, including massacres, internal relocations and the Holocaust.",
+      "claimant": {
+        "id": "claimant_jewlicious",
+        "name": "Jewlicious",
+        "kind": "publication",
+        "description": "Jewish community blog; anonymous author.",
+        "source": "src_jewlicious_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "Several entries describe violence or residence rules rather than removal from a polity.",
+      "falsifiableBy": "Independent records of formal expulsion decrees for these entries.",
+      "evidence": [
+        {
+          "id": "claim_list_non_expulsions_ev1",
+          "sourceId": "src_ej_expulsions",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Entries 93, 96, 97, 101 (Russia 1772–1843): EJ describes the Pale of Settlement and expulsions from 'out of bounds' towns and villages, i.e. internal residence restrictions. (para. 1)"
+        },
+        {
+          "id": "claim_list_non_expulsions_ev2",
+          "sourceId": "src_ej_expulsions",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Entry 107 (Nazi areas 1938–45): EJ refers Nazi expulsion to its Holocaust entry rather than treating it as one expulsion. (final line)"
+        }
+      ]
+    },
+    {
+      "id": "claim_list_unsupported",
+      "parentClaimId": "claim_109_figure",
+      "stance": "refines",
+      "text": "Some entries have no record of any expulsion (e.g. Carthage 250; Germany 1182; France 1453; Netherlands 1582; Hungary 1582).",
+      "claimant": {
+        "id": "claimant_jewlicious",
+        "name": "Jewlicious",
+        "kind": "publication",
+        "description": "Jewish community blog; anonymous author.",
+        "source": "src_jewlicious_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "These entries cannot be matched to any documented event.",
+      "falsifiableBy": "A scholarly or primary source recording an expulsion at that place and date.",
+      "evidence": [
+        {
+          "id": "claim_list_unsupported_ev1",
+          "sourceId": "src_ej_expulsions",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "EJ's overview lists none of these five; absence in an overview is weak evidence, so they are recorded as unsupported, not refuted. (whole entry)"
+        },
+        {
+          "id": "claim_list_unsupported_ev2",
+          "sourceId": "src_ej_expulsions",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "EJ says French expulsions of 1306 and 1394 kept Jews out until 1789, consistent with no separate 1453 kingdom-wide expulsion. (para. 1)"
+        }
+      ]
+    },
+    {
+      "id": "claim_fake_snopes_1366",
+      "parentClaimId": "claim_109_figure",
+      "stance": "refines",
+      "text": "A screenshot attributed to Snopes claiming Jews were expelled 1,366 times is fabricated.",
+      "claimant": {
+        "id": "claimant_check_your_fact",
+        "name": "Check Your Fact",
+        "kind": "publication",
+        "description": "Fact-checking outlet affiliated with the Daily Caller; IFCN signatory.",
+        "source": "src_checkyourfact_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "The 1,366 variant is a forged attribution, not a Snopes finding.",
+      "falsifiableBy": "A real Snopes article with that content.",
+      "evidence": [
+        {
+          "id": "claim_fake_snopes_1366_ev1",
+          "sourceId": "src_checkyourfact_2023",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Rates the screenshot false; no such Snopes article exists. (headline and verdict)"
+        },
+        {
+          "id": "claim_fake_snopes_1366_ev2",
+          "sourceId": "src_ajk_2017",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "The figure 1,366 matches AJK's total of city persecutions (expulsions plus pogroms), not expulsions alone or countries. (abstract)"
+        }
+      ]
+    }
+  ]
+}

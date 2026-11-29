@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ajk_expulsion_setubal_1497",
+  "title": "Jews expelled from Setubal (1497)",
+  "summary": "The Anderson, Johnson & Koyama dataset, coded from the Encyclopaedia Judaica, records an expulsion of the Jewish community of Setubal in 1497.",
+  "field": "politics",
+  "date": {
+    "earliest": 1497,
+    "latest": 1498,
+    "best": 1497.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ajk_2017_data_s1"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "expulsion_portugal_1496",
+      "type": "part_of",
+      "note": "Dataset authors treat this as part of the Portuguese national expulsion, which the authors mark with the period flag nat1497.",
+      "sources": [
+        "src_ajk_2017_data_s1",
+        "src_ajk_2017"
+      ]
+    }
+  ],
+  "place": "Setubal, Portugal",
+  "dateNote": "Year as coded in the dataset's yearly panel (one year per event); the dataset does not give decree, deadline or readmission dates. The authors' variable nat1497 marks the 1496 five-year period as the Portuguese national expulsion (for all cities, not this city specifically); linked because this is a Portuguese city expelled in that period.",
+  "tags": [
+    "expulsion",
+    "city",
+    "ajk_2017_dataset",
+    "country_portugal",
+    "century_15",
+    "geo:38.5333,-8.8833",
+    "national_expulsion"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities-cities-ajk-2017",
+    "researchedAt": "2026-11-29"
+  }
+}

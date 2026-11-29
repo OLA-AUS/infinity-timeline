@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "expulsion_england_1290",
+  "title": "Edward I expels the Jews of England",
+  "summary": "Writs of 18 July 1290 ordered all Jews to leave England by 1 November 1290; Jews were absent from England until after 1650.",
+  "field": "politics",
+  "date": {
+    "earliest": 1290.542466,
+    "latest": 1290.545205,
+    "best": 1290.543836,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_tna_1290",
+      "src_ej_expulsions"
+    ]
+  },
+  "end": {
+    "earliest": 1290.832877,
+    "latest": 1290.835616,
+    "best": 1290.834247,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_tna_1290",
+      "src_ej_expulsions"
+    ]
+  },
+  "topicIds": [
+    "jews_expelled_109_countries"
+  ],
+  "place": "Kingdom of England",
+  "dateNote": "Start is the date of the writs to sheriffs; end is the departure deadline (All Saints' Day). EJ gives readmission only as 'after 1650'.",
+  "tags": [
+    "expulsion",
+    "kingdom",
+    "list_109"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities",
+    "researchedAt": "2026-11-29"
+  }
+}

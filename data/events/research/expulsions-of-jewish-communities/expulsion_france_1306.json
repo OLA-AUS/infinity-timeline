@@ -1,0 +1,55 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "expulsion_france_1306",
+  "title": "Philip IV expels Jews from France",
+  "summary": "Philip IV expelled the Jews from the kingdom of France; they were allowed to resettle in 1315.",
+  "field": "politics",
+  "date": {
+    "earliest": 1306,
+    "latest": 1307,
+    "best": 1306.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ej_expulsions",
+      "src_ajk_2017"
+    ]
+  },
+  "end": {
+    "earliest": 1315,
+    "latest": 1316,
+    "best": 1315.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ej_expulsions",
+      "src_ajk_2017"
+    ]
+  },
+  "topicIds": [
+    "jews_expelled_109_countries"
+  ],
+  "links": [
+    {
+      "to": "expulsion_france_1394",
+      "type": "led_to",
+      "note": "Readmission in 1315 preceded the later general expulsion; EJ treats them as successive French expulsions.",
+      "sources": [
+        "src_ej_expulsions",
+        "src_ajk_2017"
+      ]
+    }
+  ],
+  "place": "Kingdom of France",
+  "dateNote": "Day-level date (22 July 1306) appears only in pages not opened in this run.",
+  "tags": [
+    "expulsion",
+    "kingdom",
+    "list_109"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities",
+    "researchedAt": "2026-11-29"
+  }
+}
