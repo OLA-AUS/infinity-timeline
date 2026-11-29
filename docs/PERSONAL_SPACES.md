@@ -1,6 +1,6 @@
 # Personal spaces
 
-Personal spaces (Family, Friends, Work or your own) are private timelines that run beside the main river. You might put Grandad enlisting next to the start of WW2, or your first job next to the dot-com crash. This document covers what version 1 does today and what the next phase will need.
+Personal spaces (Family, Diary, Friends, Work or your own) are private timelines that run beside the main river. You might put Grandad enlisting next to the start of WW2, or your first job next to the dot-com crash. This document covers what version 1 does today and what the next phase will need.
 
 ## Version 1: on this device only
 
@@ -182,3 +182,23 @@ Text is small. Version 1 stores none of it on a server, and encrypted sync of te
 - **Never:** ads, selling data, or training on personal spaces. The server can't read them anyway.
 - **Media is end-to-end encrypted** like everything else. Thumbnails are made on the device.
 - **What it pays for:** the surplus funds the public timeline's hosting and moderation. Like all funding of this project, it will be disclosed (see `docs/GOVERNANCE.md`).
+
+
+## Presets and diaries
+
+New rivers start from a preset (`src/lib/spacePresets.ts`): **Family tree**, **Diary**, **Friends**, **Work** or **Your own**. The preset sets the space's `kind`, which decides how the river draws it when opened full width and which "＋" buttons come first.
+
+- **Family tree:** people as lifelines (`src/lib/lifelines.ts`), photos beside people, GEDCOM import.
+- **Diary:** one line down the middle with every entry on it (`laneLayout(…, singleLine)`). An entry is an ordinary personal event: the day (today unless changed), an optional title (otherwise its first words), the text as its notes, and any photos or files attached to it. No people, sources or GEDCOM sections, to keep it simple.
+
+### Diaries that open later
+
+A diary can say how many years after it was written each entry may open to the public: never (the default), 25, 50, 75 or 100 years (`PersonalSpace.release.years`, up to 500 in a file). Each entry opens on its own date (`opensIn`): an entry written in 2026 with 50 years opens in 2077, so older entries open first. The idea is a diary that becomes history once its writer, and the people in it, have died.
+
+**Today this is only recorded.** A diary is a personal space, so it never leaves the device, and nothing can open by itself. The choice is kept in the diary's history and in every backup so it can be honoured later. Making it real needs, at least:
+
+1. **Somewhere to keep it** (Phase 1 backend): the diary uploaded only with the writer's say-so.
+2. **Sealing:** entries stored so nobody, including the site's operators, can read them before their date. For example, each entry encrypted with a key released only on its opening date, or held by an independent archive.
+3. **Surviving the writer:** an account, a backup or a named "keeper" that outlasts them, plus a way to change or withdraw the choice while alive.
+4. **Other people's privacy:** entries name people who may still be alive when the date comes, or who were minors. Before anything opens, check the people in it (living people and minors stay private by default); the writer may also mark entries "never".
+5. **Where it goes:** an opened diary is a primary source, not world data. It would show as its own river and could be cited as a source, never changed by pull request.

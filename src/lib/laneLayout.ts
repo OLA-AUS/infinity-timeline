@@ -45,8 +45,10 @@ export interface LaneLayout {
  * @param focusSlots for the focused space: each item's sideways slot (in threads) from
  *                   familyLayout(), keyed by the item's id on the river.
  * @param focusWidth how many threads wide the focused space is.
+ * @param singleLine the focused space is one line down the middle (a diary), drawn here, rather
+ *                   than lifelines drawn by the river.
  */
-export function laneLayout(spaces: SpaceTag[], focus: string | null, focusSlots?: Map<string, number>, focusWidth = 0): LaneLayout {
+export function laneLayout(spaces: SpaceTag[], focus: string | null, focusSlots?: Map<string, number>, focusWidth = 0, singleLine = false): LaneLayout {
   const focused = focus ? spaces.find((s) => s.id === focus) : undefined;
   if (!focused) {
     const edge = spaces.length ? personalLaneOffset(spaces.length - 1) + PERSONAL_LANE_GAP / 2 : 0;
@@ -80,7 +82,10 @@ export function laneLayout(spaces: SpaceTag[], focus: string | null, focusSlots?
   return {
     focus: focused.id,
     xOf,
-    lines: [...left, ...right].map((l) => ({ ...l, offset: offsets.get(l.key)!, width: 2.6, opacity: 0.85 })),
+    lines: [
+      ...[...left, ...right].map((l) => ({ ...l, offset: offsets.get(l.key)!, width: 2.6, opacity: 0.85 })),
+      ...(singleLine ? [{ key: focused.id, color: focused.color, offset: 0, width: 3, opacity: 0.95 }] : []),
+    ],
     water: { left: -half, right: half },
     sideWater: null,
     extent,

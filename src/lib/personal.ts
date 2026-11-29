@@ -1,4 +1,4 @@
-// Personal spaces (Family / Friends / Work / your own): private timelines that sit beside the
+// Personal spaces (Family / Diary / Friends / Work / your own): private timelines that sit beside the
 // main river. This file is the pure logic — what a space holds, how edits are recorded, how a
 // space becomes ordinary events/people/sources for the river, and how files are checked on
 // import. Storage (IndexedDB) is in personalStore.ts; GEDCOM import in gedcom.ts.
@@ -17,12 +17,12 @@ import type { Claim, Dataset, Entity, EventLink, Evidence, FuzzyDate, LinkType, 
 import { LINK_TYPES } from '../types';
 import { formatDate } from './dates';
 
-export type SpaceKind = 'family' | 'friends' | 'work' | 'custom';
-export const SPACE_KINDS: SpaceKind[] = ['family', 'friends', 'work', 'custom'];
-export const SPACE_KIND_LABEL: Record<SpaceKind, string> = { family: 'Family', friends: 'Friends', work: 'Work', custom: 'Custom' };
+export type SpaceKind = 'family' | 'diary' | 'friends' | 'work' | 'custom';
+export const SPACE_KINDS: SpaceKind[] = ['family', 'diary', 'friends', 'work', 'custom'];
+export const SPACE_KIND_LABEL: Record<SpaceKind, string> = { family: 'Family', diary: 'Diary', friends: 'Friends', work: 'Work', custom: 'Custom' };
 
 /** Lane colours. Chosen to stand apart from the six field colours of the main river. */
-export const SPACE_COLORS: Record<SpaceKind, string> = { family: '#ffcf99', friends: '#8ef0e4', work: '#c9b8ff', custom: '#e8f59a' };
+export const SPACE_COLORS: Record<SpaceKind, string> = { family: '#ffcf99', diary: '#f3e2c4', friends: '#8ef0e4', work: '#c9b8ff', custom: '#e8f59a' };
 const EXTRA_COLORS = ['#ffb3c7', '#b8e1ff', '#d4f7b0', '#ffe3a3'];
 
 /** Votes, as on public claims: "well sourced" moves strength/status, "agree" is opinion only. */
@@ -188,6 +188,12 @@ export interface PersonalSpace {
   proposals: DateProposal[];
   /** Photos and files. Missing in spaces saved before attachments existed. */
   attachments?: PersonalAttachment[];
+  /**
+   * Diary: how many years after it was written each entry may open to the public (absent or 0 =
+   * never). Only a wish, kept with the diary and its backups: nothing ever leaves the device yet
+   * (see docs/PERSONAL_SPACES.md, "Diaries that open later").
+   */
+  release?: { years: number };
   log: SpaceLogEntry[];
 }
 
@@ -270,9 +276,11 @@ export function archive(space: PersonalSpace, kind: ItemKind, id: string, now: s
 }
 
 /** Rename, recolour or show/hide a space. */
-export function updateSpace(space: PersonalSpace, patch: Partial<Pick<PersonalSpace, 'name' | 'color' | 'hidden'>>, now: string): PersonalSpace {
-  const what = patch.hidden !== undefined ? (patch.hidden ? 'Hid the lane' : 'Showed the lane') : 'Edited the space';
-  const before = { name: space.name, color: space.color, hidden: space.hidden };
+export function updateSpace(space: PersonalSpace, patch: Partial<Pick<PersonalSpace, 'name' | 'color' | 'hidden' | 'release'>>, now: string): PersonalSpace {
+  const what = patch.hidden !== undefined ? (patch.hidden ? 'Hid the lane' : 'Showed the lane')
+    : patch.release !== undefined ? (patch.release.years > 0 ? `Entries may open to the public ${patch.release.years} years after they were written` : 'Entries stay private')
+    : 'Edited the space';
+  const before = { name: space.name, color: space.color, hidden: space.hidden, ...(space.release ? { release: space.release } : {}) };
   return { ...space, ...patch, updatedAt: now, log: [...space.log, { at: now, kind: 'space', itemId: space.id, summary: what, before }] };
 }
 
@@ -482,7 +490,8 @@ export function spaceErrors(s: unknown): string[] {
   const errs: string[] = [];
   if (!isStr(s.id) || !s.id || s.id.includes(':')) errs.push('The space has no valid id.');
   if (!isStr(s.name)) errs.push('The space has no name.');
-  if (!SPACE_KINDS.includes(s.kind as SpaceKind)) errs.push('The space kind must be family, friends, work or custom.');
+  if (!SPACE_KINDS.includes(s.kind as SpaceKind)) errs.push('The space kind must be family, diary, friends, work or custom.');
+  if (s.release !== undefined && !(isObj(s.release) && isNum(s.release.years) && Number.isInteger(s.release.years) && s.release.years >= 0 && s.release.years <= 500)) errs.push('“release” must say a whole number of years between 0 and 500.');
   for (const key of ['people', 'events', 'sources', 'stories', 'links', 'proposals', 'log'] as const) {
     if (!Array.isArray(s[key])) errs.push(`“${key}” must be a list.`);
   }
