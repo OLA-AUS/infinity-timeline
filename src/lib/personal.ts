@@ -30,6 +30,7 @@ export interface Votes { up: number; down: number }
 
 export type FamilyEventKind = 'birth' | 'marriage' | 'divorce' | 'death' | 'arrival' | 'other';
 export const FAMILY_EVENT_KINDS: FamilyEventKind[] = ['birth', 'marriage', 'divorce', 'death', 'arrival', 'other'];
+export const ATTACHMENT_KINDS = ['photo', 'document', 'audio', 'video', 'other'] as const;
 
 export interface PersonalPerson {
   id: string;
@@ -42,6 +43,31 @@ export interface PersonalPerson {
   gedcomId?: string; // the @I12@ it came from, so a re-import can find it
   /** Their mother and/or father in this space, so their lifeline branches off their parents' at birth. */
   parentIds?: string[];
+  /** The attachment used as their picture beside their bubble (a photo in `attachments`). */
+  photoId?: string;
+  archived?: boolean;
+}
+
+/**
+ * A photo or file kept with a space: a portrait, a scanned letter, a whole book. Only these
+ * details live in the space (and its history); the file itself is stored separately on the
+ * device (personalStore.ts, keyed by space + attachment id), so the space stays small.
+ */
+export type AttachmentKind = 'photo' | 'document' | 'audio' | 'video' | 'other';
+export interface PersonalAttachment {
+  id: string;
+  kind: AttachmentKind;
+  title: string;
+  description?: string;
+  fileName: string;
+  mime: string;
+  size: number; // bytes
+  /** When the photo was taken or the document written, if known. */
+  date?: FuzzyDate;
+  /** Who and what it's about: it shows with those people and events. */
+  personIds: string[];
+  eventIds: string[];
+  addedAt: string;
   archived?: boolean;
 }
 
@@ -117,22 +143,24 @@ export interface DateProposal {
   archived?: boolean;
 }
 
-export type ItemKind = 'person' | 'event' | 'source' | 'story' | 'link' | 'proposal';
+export type ItemKind = 'person' | 'event' | 'source' | 'story' | 'link' | 'proposal' | 'attachment';
 export interface ItemOf {
   person: PersonalPerson;
   event: PersonalEvent;
   source: PersonalSource;
   story: PersonalStory;
   link: PersonalLink;
+  attachment: PersonalAttachment;
   proposal: DateProposal;
 }
-const LIST: { [K in ItemKind]: 'people' | 'events' | 'sources' | 'stories' | 'links' | 'proposals' } = {
+const LIST: { [K in ItemKind]: 'people' | 'events' | 'sources' | 'stories' | 'links' | 'proposals' | 'attachments' } = {
   person: 'people',
   event: 'events',
   source: 'sources',
   story: 'stories',
   link: 'links',
   proposal: 'proposals',
+  attachment: 'attachments',
 };
 
 /** One entry in a space's append-only history. `before` is the previous version, if any. */
@@ -158,6 +186,8 @@ export interface PersonalSpace {
   stories: PersonalStory[];
   links: PersonalLink[];
   proposals: DateProposal[];
+  /** Photos and files. Missing in spaces saved before attachments existed. */
+  attachments?: PersonalAttachment[];
   log: SpaceLogEntry[];
 }
 
@@ -201,6 +231,7 @@ export function createSpace(name: string, kind: SpaceKind, now: string, taken: s
     stories: [],
     links: [],
     proposals: [],
+    attachments: [],
     log: [{ at: now, kind: 'space', itemId: id, summary: `Created the ${name.trim() || SPACE_KIND_LABEL[kind]} space` }],
   };
 }
@@ -208,7 +239,7 @@ export function createSpace(name: string, kind: SpaceKind, now: string, taken: s
 /** Add an item, or replace the one with the same id. The old version is kept in the log. */
 export function upsert<K extends ItemKind>(space: PersonalSpace, kind: K, item: ItemOf[K], now: string, summary?: string): PersonalSpace {
   const key = LIST[kind];
-  const list = space[key] as unknown as ItemOf[K][];
+  const list = (space[key] ?? []) as unknown as ItemOf[K][];
   const before = list.find((x) => x.id === item.id);
   const next = before ? list.map((x) => (x.id === item.id ? item : x)) : [...list, item];
   const label = (item as { title?: string; name?: string }).title ?? (item as { name?: string }).name ?? kind;
@@ -225,7 +256,7 @@ export function addMany(space: PersonalSpace, items: Partial<{ [K in ItemKind]: 
   const next: PersonalSpace = { ...space, updatedAt: now, log: [...space.log, { at: now, kind: 'space', itemId: space.id, summary }] };
   for (const kind of Object.keys(items) as ItemKind[]) {
     const key = LIST[kind];
-    (next[key] as unknown[]) = [...(space[key] as unknown[]), ...(items[kind] as unknown[])];
+    (next[key] as unknown[]) = [...((space[key] ?? []) as unknown[]), ...(items[kind] as unknown[])];
   }
   return next;
 }
@@ -233,7 +264,7 @@ export function addMany(space: PersonalSpace, items: Partial<{ [K in ItemKind]: 
 /** "Remove": the item is archived (hidden everywhere) but kept, with a log entry. */
 export function archive(space: PersonalSpace, kind: ItemKind, id: string, now: string): PersonalSpace {
   const key = LIST[kind];
-  const before = (space[key] as { id: string; archived?: boolean }[]).find((x) => x.id === id);
+  const before = ((space[key] ?? []) as { id: string; archived?: boolean }[]).find((x) => x.id === id);
   if (!before || before.archived) return space;
   return upsert(space, kind, { ...before, archived: true } as ItemOf[typeof kind], now, `Removed ${kind} “${(before as { title?: string; name?: string }).title ?? (before as { name?: string }).name ?? id}” (kept in history)`);
 }
@@ -258,6 +289,9 @@ export function spaceToDataset(space: PersonalSpace, lane: number): Pick<Dataset
   const tag: SpaceTag = { id: space.id, name: space.name, color: space.color, lane };
   const people = live(space.people);
   const personIds = new Set(people.map((p) => p.id));
+  // A person's chosen photo, if it's still there (same rule as photoOf in attachments.ts).
+  const photos = new Set((space.attachments ?? []).filter((a) => !a.archived && a.kind === 'photo').map((a) => a.id));
+  const photoKey = (p: PersonalPerson) => (p.photoId && photos.has(p.photoId) ? `${space.id}/${p.photoId}` : undefined);
   const sources = live(space.sources);
   const sourceIds = new Set(sources.map((s) => s.id));
   const events = live(space.events);
@@ -271,7 +305,7 @@ export function spaceToDataset(space: PersonalSpace, lane: number): Pick<Dataset
     field: 'culture',
     founded: p.born ?? { earliest: 0, latest: 0, best: 0, precision: 'year', method: 'community', sources: [] },
     description: p.note ?? `In your ${space.name} space${p.died ? ` · died ${formatDate(p.died)}` : ''}`,
-    space: p.born ? tag : { ...tag, undated: true },
+    space: { ...tag, ...(p.born ? {} : { undated: true }), ...(photoKey(p) ? { photo: photoKey(p) } : {}) },
   }));
 
   const outSources: Source[] = sources.map((s) => ({
@@ -486,6 +520,14 @@ export function spaceErrors(s: unknown): string[] {
     if (!isObj(x) || !isStr(x.from) || !isStr(x.to) || !LINK_TYPES.includes(x.type as LinkType)) { errs.push('A link is missing its ends or type.'); continue; }
     checkId(x, 'link');
     if (isStr(x.to) && x.toWorld && isPersonal(x.to)) errs.push('A link to a world event points at a personal id.');
+  }
+  if (s.attachments !== undefined && !Array.isArray(s.attachments)) errs.push('“attachments” must be a list.');
+  for (const x of (Array.isArray(s.attachments) ? s.attachments : []) as unknown[]) {
+    if (!isObj(x) || !isStr(x.title) || !isStr(x.fileName) || !isStr(x.mime) || !isNum(x.size)) { errs.push('A photo or file is missing its name, type or size.'); continue; }
+    checkId(x, 'photo or file');
+    if (!ATTACHMENT_KINDS.includes(x.kind as AttachmentKind)) errs.push(`${x.title}: unknown kind of file.`);
+    if (!Array.isArray(x.personIds) || !Array.isArray(x.eventIds)) errs.push(`${x.title}: personIds and eventIds must be lists.`);
+    if (x.date !== undefined) errs.push(...dateErrors(x.date, x.title));
   }
   for (const x of s.proposals as unknown[]) {
     if (!isObj(x) || !isStr(x.eventId) || !isStr(x.claimantId) || !Array.isArray(x.evidence)) { errs.push('A date proposal is incomplete.'); continue; }

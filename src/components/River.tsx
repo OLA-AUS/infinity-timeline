@@ -40,6 +40,7 @@ import { FIELDS } from '../types';
 import { colorOf, laneX, riverX } from '../lib/time';
 import { type LaneLayout, type LaneLine, THREAD_SPACING } from '../lib/laneLayout';
 import type { Lifeline } from '../lib/lifelines';
+import { useFileUrl } from '../lib/useFileUrl';
 import { formatShort, formatYear } from '../lib/dates';
 import { resolveEventDate, type ResolvedDate } from '../lib/dateDispute';
 import { importanceMap, LOD_THRESHOLD } from '../lib/importance';
@@ -539,8 +540,15 @@ function EntityNode({ en, scale, onOpen, highlighted, mobile, outside: out }: {
 }) {
   const xOf = useLaneX();
   const [hover, setHover] = useState(false);
+  const photo = useFileUrl(en.space?.photo);
   return (
     <group position={place(scale, en.founded.best, xOf(en), -0.1)}>
+      {/* A person's photo from their family space: a round picture beside their marker. */}
+      {photo && !out && (
+        <Html position={[-0.75, 0.35, 0]} center distanceFactor={14} zIndexRange={[4, 0]} style={{ pointerEvents: 'none' }}>
+          <img className="person-photo" src={photo} alt="" style={{ borderColor: en.space?.color }} />
+        </Html>
+      )}
       <mesh scale={highlighted ? 2.2 : hover ? 1.5 : 1}>
         <octahedronGeometry args={[0.22]} />
         <meshStandardMaterial color={en.space?.color ?? '#ffffff'} emissive={highlighted ? '#ffe066' : en.space?.color ?? '#8899aa'} emissiveIntensity={highlighted ? 2 : 0.6} transparent opacity={out ? 0.2 : 1} />
