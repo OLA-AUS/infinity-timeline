@@ -32,6 +32,12 @@ describe('links whose dates run backwards', () => {
     expect(linkDateProblem(fuzzy, barbarossa, 'caused')).toBeNull();
   });
 
+  it("doesn't repeat a year the title already has", () => {
+    const aden = ev('a', 'Battle of Aden (2015)', 2015.6);
+    const war = ev('b', 'Yemeni Civil War', 2014.7);
+    expect(linkDateProblem(aden, war, 'caused')).toMatch(/^Dates run backwards: Battle of Aden \(2015\) is dated after Yemeni Civil War \(2014\)/);
+  });
+
   it('writes BCE years', () => {
     expect(yearText(1583.5)).toBe('1583');
     expect(yearText(-43.2)).toBe('44 BCE');
