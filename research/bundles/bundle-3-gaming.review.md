@@ -7,6 +7,8 @@ Imported together: 46 events, 35 sources, 3 debates (7 claims), 16 groups, 4 lin
 - **Odyssey Wikidata ID:** Q1474264 was dropped. Its Wikidata page couldn't be found, so it couldn't be confirmed.
 - **Belgian loot-box penalties:** the event's sentence on penalties cited Engadget, which isn't among the opened sources, so it was taken out.
 - **Empty group:** "Console generation 4" has no events yet, so it's left out.
+- **Brown Box:** dates widened to 1967–1969, as the Smithsonian page says.
+- **Sources:** all 35 exist. 24 passed the automatic check; the other 11 (sites that block robots, a slow CBC page, an expired certificate) were opened or found by hand.
 - **Duplicates:** none of these events were already on the river from Wikidata, so nothing shows twice.
 
 ## Worth knowing
