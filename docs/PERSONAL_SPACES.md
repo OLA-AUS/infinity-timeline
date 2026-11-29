@@ -184,12 +184,19 @@ Text is small. Version 1 stores none of it on a server, and encrypted sync of te
 - **What it pays for:** the surplus funds the public timeline's hosting and moderation. Like all funding of this project, it will be disclosed (see `docs/GOVERNANCE.md`).
 
 
-## Presets and diaries
+## Presets
 
-New rivers start from a preset (`src/lib/spacePresets.ts`): **Family tree**, **Diary**, **Friends**, **Work** or **Your own**. The preset sets the space's `kind`, which decides how the river draws it when opened full width and which "＋" buttons come first.
+New rivers start from a dropdown (`src/lib/spacePresets.ts`). Family tree, Diary and Friends come first, then My life story, Time capsule, Memorial, Travel log, House or place, Club or organisation, Research notebook, Work and Your own. Picking one shows what it's for, what it includes and how it's drawn; "＋ Add river" makes it.
 
-- **Family tree:** people as lifelines (`src/lib/lifelines.ts`), photos beside people, GEDCOM import.
-- **Diary:** one line down the middle with every entry on it (`laneLayout(…, singleLine)`). An entry is an ordinary personal event: the day (today unless changed), an optional title (otherwise its first words), the text as its notes, and any photos or files attached to it. No people, sources or GEDCOM sections, to keep it simple.
+Each preset is settings, not separate code. It decides:
+- **The layout when opened full width:** one line down the middle (diary, life story, time capsule, memorial, travel log) or people as threads (lifelines for a family).
+- **How things are added:** quick entries (day + text + photos/files; title optional) or full events (kinds, people, sources).
+- **What the drawer shows:** a people section and its name ("Members", "Owners and residents"), sources, GEDCOM import (family only), "open to the public later" (diary, life story).
+- **Extras:**
+  - **Travel log:** a place on each trip.
+  - **Time capsule:** each letter has who it's for and the day it opens. Until then the river shows only "Sealed letter for Mia" and "Sealed until 18 Mar 2040", never its title or words. It's still on the writer's device, so the drawer can open it ("Read it anyway"), and the writer gives the person the backup when the day comes.
+
+All entries are ordinary personal events, so they cluster, link to world events, and back up like everything else.
 
 ### Diaries that open later
 
