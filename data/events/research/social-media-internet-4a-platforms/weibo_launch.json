@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "weibo_launch",
+  "title": "Sina launches Weibo",
+  "summary": "Sina launched Weibo as a microblogging service in China.",
+  "field": "technology",
+  "date": {
+    "earliest": 2009.580822,
+    "latest": 2009.665753,
+    "best": 2009.623288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_weibo_f1_2014"
+    ]
+  },
+  "topicIds": [],
+  "place": "China",
+  "tags": [
+    "social_network"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4a-platforms",
+    "researchedAt": "2026-11-29",
+    "qid": "Q16683"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "snapchat_launch",
+  "title": "Snapchat launches as Picaboo",
+  "summary": "Snapchat began as Picaboo, an iOS picture-messaging app, renamed Snapchat the same year.",
+  "field": "technology",
+  "date": {
+    "earliest": 2011,
+    "latest": 2012,
+    "best": 2011.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_snap_s1_2017"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "tags": [
+    "social_network"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4a-platforms",
+    "researchedAt": "2026-11-29",
+    "qid": "Q1068473"
+  }
+}

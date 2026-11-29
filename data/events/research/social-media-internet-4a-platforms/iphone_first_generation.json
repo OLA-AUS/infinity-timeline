@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "iphone_first_generation",
+  "title": "Apple announces the first iPhone",
+  "summary": "Apple unveiled its first iPhone, initially without third-party apps.",
+  "field": "technology",
+  "date": {
+    "earliest": 2007,
+    "latest": 2008,
+    "best": 2007.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_digitaltrends_appstore_2018"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "9 Jan and 29 Jun 2007 dates not confirmed here.",
+  "tags": [
+    "smartphones"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4a-platforms",
+    "researchedAt": "2026-11-29"
+  }
+}

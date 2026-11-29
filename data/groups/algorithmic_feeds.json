@@ -1,0 +1,10 @@
+{
+  "$schema": "../schema/group.schema.json",
+  "id": "algorithmic_feeds",
+  "title": "Algorithmic feeds",
+  "description": "Feed-ranking changes and experiments on their effects.",
+  "eventIds": [
+    "meta_feed_experiments_published",
+    "x_feed_study_published"
+  ]
+}

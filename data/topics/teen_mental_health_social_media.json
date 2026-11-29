@@ -1,0 +1,88 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "teen_mental_health_social_media",
+  "title": "Does social media harm teen mental health?",
+  "question": "Did smartphones and social media cause the post-2012 rise in adolescent mental illness?",
+  "summary": "Youth mental-health indicators worsened in the 2010s as smartphones spread. Jonathan Haidt argues social media is a major cause; Candice Odgers, Amy Orben and Andrew Przybylski say evidence shows small associations, not causation; a National Academies committee found no population-level causal link.",
+  "eventIds": [
+    "kgm_bellwether_verdict"
+  ],
+  "claims": [
+    {
+      "id": "claim_haidt_causal",
+      "text": "Social media really is a cause of the epidemic of teenage mental illness.",
+      "claimant": {
+        "id": "claimant_jonathan_haidt",
+        "name": "Jonathan Haidt",
+        "kind": "person",
+        "description": "Social psychologist, NYU; author of The Anxious Generation (2024).",
+        "source": "src_haidt_afterbabel_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Heavy social media use is a substantial causal contributor to the post-2012 rise in adolescent anxiety and depression, alongside other factors.",
+      "falsifiableBy": "Well-powered experiments or natural experiments showing no meaningful effect of reducing adolescent social media use.",
+      "evidence": [
+        {
+          "id": "claim_haidt_causal_ev1",
+          "sourceId": "src_nasem_2024",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Mental health declined as smartphones gained popularity (correlation only). (Summary)"
+        },
+        {
+          "id": "claim_haidt_causal_ev2",
+          "sourceId": "src_odgers_nature_2024",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Odgers: the rewiring claim 'is not supported by science'. (Nature 628:29-30)"
+        },
+        {
+          "id": "claim_haidt_causal_ev3",
+          "sourceId": "src_orben_2019",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Technology use explains 'at most 0.4% of the variation in well-being'. (Abstract)"
+        },
+        {
+          "id": "claim_haidt_causal_ev4",
+          "sourceId": "src_nasem_2024",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Review 'did not support the conclusion that social media causes changes in adolescent health at the population level'. (Summary)"
+        }
+      ]
+    },
+    {
+      "id": "claim_odgers_no_evidence",
+      "parentClaimId": "claim_haidt_causal",
+      "stance": "opposes",
+      "text": "There is no evidence that using these platforms is rewiring children's brains or driving an epidemic of mental illness.",
+      "claimant": {
+        "id": "claimant_candice_l_odgers",
+        "name": "Candice L. Odgers",
+        "kind": "person",
+        "description": "Psychologist, University of California, Irvine.",
+        "source": "src_odgers_nature_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Current evidence is mostly correlational with small effects and cannot attribute the population-level rise to social media.",
+      "falsifiableBy": "Causal studies showing large population-level effects of social media.",
+      "evidence": [
+        {
+          "id": "claim_odgers_no_evidence_ev1",
+          "sourceId": "src_orben_2019",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Small negative association, n=355,358. (Abstract)"
+        },
+        {
+          "id": "claim_odgers_no_evidence_ev2",
+          "sourceId": "src_haidt_afterbabel_2024",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Haidt says Odgers is wrong that he has no causal evidence. (Section 1)"
+        }
+      ]
+    }
+  ]
+}

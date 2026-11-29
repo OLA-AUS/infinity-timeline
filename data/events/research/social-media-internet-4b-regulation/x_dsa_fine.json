@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "x_dsa_fine",
+  "title": "First DSA fine: X fined €120 million",
+  "summary": "The Commission fined X €120 million for breaching DSA transparency obligations, its first DSA non-compliance decision.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.926027,
+    "latest": 2025.928767,
+    "best": 2025.927397,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ec_x_dsa_2025"
+    ]
+  },
+  "topicIds": [],
+  "place": "European Union",
+  "dateNote": "Commission release IP/25/2934 dated 'Brussels, 5 December 2025'; breaches concerned the blue checkmark, the ad repository and researchers' data access.",
+  "tags": [
+    "enforcement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}

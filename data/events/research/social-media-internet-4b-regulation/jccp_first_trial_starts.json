@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "jccp_first_trial_starts",
+  "title": "First social media addiction bellwether trial begins",
+  "summary": "Trial in the first personal-injury bellwether began in JCCP 5255, Los Angeles County Superior Court.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.071233,
+    "latest": 2026.073973,
+    "best": 2026.072603,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_meta_10q_q3_2026"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "kgm_bellwether_verdict",
+      "type": "led_to",
+      "note": "First trial produced the verdict.",
+      "sources": [
+        "src_meta_10q_q3_2026"
+      ]
+    }
+  ],
+  "place": "Los Angeles, United States",
+  "tags": [
+    "addiction_litigation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gdpr_adopted",
+  "title": "EU adopts the GDPR",
+  "summary": "The EU adopted Regulation 2016/679 on personal data protection, in force from 24 May 2016.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.319672,
+    "latest": 2016.322404,
+    "best": 2016.321038,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_eurlex_gdpr"
+    ]
+  },
+  "topicIds": [],
+  "place": "European Union",
+  "dateNote": "Application from 25 May 2018 (Art. 99) not in excerpt opened.",
+  "tags": [
+    "privacy"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29",
+    "qid": "Q1172506"
+  }
+}

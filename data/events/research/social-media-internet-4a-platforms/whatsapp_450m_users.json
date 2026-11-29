@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "whatsapp_450m_users",
+  "title": "WhatsApp reaches 450 million monthly users",
+  "summary": "Announcing the acquisition, Facebook said WhatsApp had over 450 million monthly users and over 1 million new registrations a day (company-reported).",
+  "field": "technology",
+  "date": {
+    "earliest": 2014.134247,
+    "latest": 2014.136986,
+    "best": 2014.135616,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_fb_whatsapp_2014"
+    ]
+  },
+  "topicIds": [],
+  "place": "Worldwide",
+  "tags": [
+    "user_numbers"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4a-platforms",
+    "researchedAt": "2026-11-29"
+  }
+}

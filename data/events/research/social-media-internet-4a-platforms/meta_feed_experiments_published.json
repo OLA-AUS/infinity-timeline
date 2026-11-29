@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "meta_feed_experiments_published",
+  "title": "Meta–academic feed experiment published",
+  "summary": "Science published a randomized experiment moving consenting Facebook and Instagram users to chronological feeds during the 2020 US election.",
+  "field": "science",
+  "date": {
+    "earliest": 2023.567123,
+    "latest": 2023.572603,
+    "best": 2023.569863,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_guess_science_2023"
+    ]
+  },
+  "topicIds": [
+    "feeds_and_polarisation"
+  ],
+  "links": [
+    {
+      "to": "x_feed_study_published",
+      "type": "led_to",
+      "note": "The 2026 study cites Guess et al. 2023.",
+      "sources": [
+        "src_nature_x_2026"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "Online 27 Jul; issue 28 Jul 2023.",
+  "tags": [
+    "algorithmic_feeds"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4a-platforms",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "app_store_opens",
+  "title": "Apple App Store opens",
+  "summary": "Apple opened its App Store with over 500 native iPhone apps, a day before the iPhone 3G went on sale.",
+  "field": "technology",
+  "date": {
+    "earliest": 2008.521858,
+    "latest": 2008.52459,
+    "best": 2008.523224,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_apple_3g_2008"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "tmobile_g1_on_sale",
+      "type": "led_to",
+      "note": "G1 launched with Android Market as a rival app store.",
+      "sources": [
+        "src_techcrunch_g1_2008"
+      ]
+    }
+  ],
+  "place": "Worldwide",
+  "tags": [
+    "smartphones",
+    "apps"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4a-platforms",
+    "researchedAt": "2026-11-29",
+    "qid": "Q368215"
+  }
+}
