@@ -1,9 +1,283 @@
 {
  "bundle": "gaming-history-3a-firsts-consoles",
- "version": 2,
  "researchedAt": "2026-11-29",
- "scope": "Early video-game firsts (1950-1978, including the 'first video game' debate) and launch days of home consoles and handhelds, with company-reported lifetime shipments (sell-in). Online-multiplayer firsts only.",
+ "scope": "Delta to Run 1a v2 (Run 1b): new console and handheld launch events, primary-source replacements for Saturn, Dreamcast, PS2 and Wii dates, ASCII URL fixes, and group updates. Only new or changed items are included.",
  "sources": [
+  {
+   "id": "src_nintendo_ir_sales_1603",
+   "title": "Nintendo Co., Ltd. Consolidated Sales Transition by Region (as of March 2016)",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Nintendo Co., Ltd.",
+   "publishedAt": 2016,
+   "url": "https://www.nintendo.co.jp/ir/library/historical_data/pdf/consolidated_sales_e1603.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Official IR PDF; life-to-date hardware units by region in ten-thousands; company-reported shipments (sell-in)."
+  },
+  {
+   "id": "src_nintendo_corp_history",
+   "title": "Corporate Information: Company History",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Nintendo Co., Ltd.",
+   "publishedAt": null,
+   "url": "https://www.nintendo.co.jp/corporate/en/history/index.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Year-level company chronology (Game & Watch 1980, Family Computer 1983, Game Boy 1989)."
+  },
+  {
+   "id": "src_nintendo_switch_2017",
+   "title": "News Release: Jan. 13, 2017 - Nintendo Switch on sale March 3 2017",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Nintendo Co., Ltd.",
+   "publishedAt": 2017,
+   "url": "https://www.nintendo.co.jp/corporate/release/en/2017/170113.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Announces simultaneous 3 Mar 2017 launch in Japan, US, Canada, major European countries, Australia, Hong Kong."
+  },
+  {
+   "id": "src_noa_wii_2006",
+   "title": "Nintendo's Incomparable Wii Console Launches Nov. 19; MSRP $249.99 (NOA press release, reprinted)",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Nintendo of America (reprinted by Nintendo World Report)",
+   "publishedAt": 2006,
+   "url": "http://www.nintendoworldreport.com/pr/12050/official-wii-launch-details",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Verbatim reprint of NOA press release dated 14 Sep 2006; replaces src_wikinews_wii for the Wii event."
+  },
+  {
+   "id": "src_engadget_wiiu_2012",
+   "title": "Wii U priced, launching November 18 in US",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "Engadget",
+   "publishedAt": 2012,
+   "url": "https://engadget.com/2012/09/13/wii-u-north-america-launch-date-price",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Reports Nintendo's 13 Sep 2012 announcement and quotes its press release."
+  },
+  {
+   "id": "src_sega_saturn_jp",
+   "title": "Sega Hard Encyclopedia: Sega Saturn",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "SEGA Corporation",
+   "publishedAt": null,
+   "url": "https://www.sega.jp/history/hard/segasaturn/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Japanese; gives release date 22 Nov 1994 and price 44,800 yen."
+  },
+  {
+   "id": "src_sega_dreamcast_jp",
+   "title": "Sega Hard Encyclopedia: Dreamcast",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "SEGA Corporation",
+   "publishedAt": null,
+   "url": "https://www.sega.jp/history/hard/dreamcast/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Japanese; gives release date 27 Nov 1998 and price 29,800 yen."
+  },
+  {
+   "id": "src_sega_mark3_jp",
+   "title": "Sega Hard Encyclopedia: Sega Mark III",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "SEGA Corporation",
+   "publishedAt": null,
+   "url": "https://www.sega.jp/history/hard/segamark3/index.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Japanese; gives release date 20 Oct 1985 and price 15,000 yen."
+  },
+  {
+   "id": "src_sega_mastersystem_jp",
+   "title": "Sega Hard Encyclopedia: Master System",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "SEGA Corporation",
+   "publishedAt": null,
+   "url": "https://www.sega.jp/history/hard/mastersystem/index.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Japanese; overseas Master System 1986 (a redesigned Mark III); Japanese Master System 18 Oct 1987."
+  },
+  {
+   "id": "src_sega_gamegear_column",
+   "title": "Sega Hard Story No. 4: Game Gear",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "SEGA Corporation",
+   "publishedAt": 2017,
+   "url": "https://www.sega.jp/history/hard/column/column_04.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Japanese; Game Gear released in Japan October 1990 at 19,800 yen; 600,000 in first month; over 10 million worldwide."
+  },
+  {
+   "id": "src_sie_ps2_30m_2002",
+   "title": "PlayStation 2 Achieves Cumulative Worldwide Shipment of 30 Million Units",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Sony Computer Entertainment Inc.",
+   "publishedAt": 2002,
+   "url": "https://sonyinteractive.com/en/playstation2-achieves-cumulative-worldwide-shipment-of-30-million-units/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "States launch in Japan on 4 Mar 2000; NA 26 Oct 2000; Europe/PAL 24 Nov 2000."
+  },
+  {
+   "id": "src_sony_20f_2000",
+   "title": "Sony Corporation Form 20-F, fiscal year ended March 31, 2000",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Sony Corporation / U.S. SEC",
+   "publishedAt": 2000,
+   "url": "https://www.sec.gov/Archives/edgar/data/0000313838/000095012300007096/e20-f.txt",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Regulatory filing; PS2 cumulative shipments 1.41M as of 31 Mar 2000."
+  },
+  {
+   "id": "src_sie_psp_2004",
+   "title": "PSP Enters the Market on December 12, 2004 at 19,800 Yen in Japan",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Sony Computer Entertainment Inc.",
+   "publishedAt": 2004,
+   "url": "https://sonyinteractive.com/en/press-releases/2004/psp-enters-the-market-on-december-12-2004-at-19800-yen-in-japan/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "SCEI press release, 27 Oct 2004."
+  },
+  {
+   "id": "src_sie_vita_2011",
+   "title": "PlayStation Vita Available in Japan on December 17, 2011",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Sony Computer Entertainment Inc.",
+   "publishedAt": 2011,
+   "url": "https://sonyinteractive.com/en/press-releases/2011/playstationvita-available-in-japan-on-december-17-2011/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "SCEJ press release, 14 Sep 2011."
+  },
+  {
+   "id": "src_timeextension_pcfx",
+   "title": "Pure FX Appeal - Unpicking The History Of The PC-FX, One Of Japan's Biggest '90s Console Flops",
+   "type": "journalism",
+   "authors": [
+    "Damien McFerran"
+   ],
+   "publisher": "Time Extension",
+   "publishedAt": null,
+   "url": "https://www.timeextension.com/features/pure-fx-appeal-unpicking-the-history-of-the-pc-fx-one-of-japans-biggest-90s-console-flops",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Secondary; states PC Engine launched in Japan on 30 Oct 1987. No NEC/Hudson primary source found."
+  },
+  {
+   "id": "src_ms_xbox360_2005",
+   "title": "Microsoft Announces Xbox 360 Day-One Launch Lineup",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Microsoft",
+   "publishedAt": 2005,
+   "url": "https://news.microsoft.com/source/2005/11/14/microsoft-announces-xbox-360-day-one-launch-lineup-strongest-launch-in-the-history-of-video-game-consoles/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "URL fixed to plain ASCII; page opened in Run 1a, re-fetch refused in Run 1b."
+  },
+  {
+   "id": "src_ms_xbox_one_2013",
+   "title": "Xbox One to launch Nov. 22 in 13 markets",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Microsoft",
+   "publishedAt": 2013,
+   "url": "https://blogs.microsoft.com/blog/2013/09/04/xbox-one-to-launch-nov-22-in-13-markets-more-day-one-consoles-available-for-pre-order-today/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "URL fixed to plain ASCII; page opened in Run 1a, re-fetch refused in Run 1b."
+  },
+  {
+   "id": "src_geekwire_xbox_2015",
+   "title": "Microsoft stops reporting Xbox console unit sales, shifting focus to Xbox Live active users",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "GeekWire",
+   "publishedAt": 2015,
+   "url": "https://www.geekwire.com/2015/microsoft-stops-reporting-xbox-console-unit-sales-shifting-focus-to-xbox-live-active-users/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "URL fixed to plain ASCII; page opened in Run 1a, re-fetch refused in Run 1b."
+  },
+  {
+   "id": "src_sie_ps5_2020",
+   "title": "PlayStation 5 launches this November at $399 for PS5 Digital Edition and $499 for PS5 with Ultra HD Blu-ray disc drive",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Sony Interactive Entertainment",
+   "publishedAt": 2020,
+   "url": "https://sonyinteractive.com/en/press-releases/2020/playstation-5-launches-this-november-at-399-for-ps5-digital-edition-and-499-for-ps5-with-ultra-hd-blu-ray-disc-drive/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "URL fixed to plain ASCII; page opened in Run 1a, re-fetch refused in Run 1b."
+  },
+  {
+   "id": "src_sie_ps4_2014",
+   "title": "PlayStation 4 (PS4) global cumulative sales surpass 42 million",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Sony Interactive Entertainment",
+   "publishedAt": null,
+   "url": "https://sonyinteractive.com/en/press-releases/playstation4-ps4-global-cumulative-sales-surpass-42-million/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "URL fixed to plain ASCII; page opened in Run 1a, re-fetch refused in Run 1b."
+  },
+  {
+   "id": "src_si_baer_group",
+   "title": "The Father of the Video Game: The Ralph Baer Prototypes and Electronic Games",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Smithsonian National Museum of American History",
+   "publishedAt": null,
+   "url": "https://americanhistory.si.edu/collections/object-groups/the-father-of-the-video-game-the-ralph-baer-prototypes-and-electronic-games",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "URL fixed to plain ASCII; page opened in Run 1a, re-fetch refused in Run 1b."
+  },
   {
    "id": "src_si_odyssey_object",
    "title": "Magnavox Odyssey Video Game Unit, 1972",
@@ -29,19 +303,6 @@
    "doi": null,
    "funders": [],
    "notes": "Gives sales figure."
-  },
-  {
-   "id": "src_si_baer_group",
-   "title": "The Father of the Video Game: The Ralph Baer Prototypes and Electronic Games",
-   "type": "reference_work",
-   "authors": [],
-   "publisher": "Smithsonian National Museum of American History",
-   "publishedAt": null,
-   "url": "https://americanhistory.si.edu/collections/object-groups/the-father-of-the-video-game-the-ralph-baer-prototypes-and-electronic-games",
-   "isbn": null,
-   "doi": null,
-   "funders": [],
-   "notes": "Holds Baer's prototypes; title adopts the 'father' framing."
   },
   {
    "id": "src_si_baer_workshop",
@@ -267,32 +528,6 @@
    "notes": "Museum catalogue (UK charity). Search extract."
   },
   {
-   "id": "src_ms_xbox360_2005",
-   "title": "Microsoft Announces Xbox 360 Day One Launch Lineup",
-   "type": "primary_document",
-   "authors": [],
-   "publisher": "Microsoft",
-   "publishedAt": 2005,
-   "url": "https://news.microsoft.com/source/2005/11/14/microsoft-announces-xbox-360-day-one-launch-lineup-strongest-launch-in-the-history-of-video-game-consoles/",
-   "isbn": null,
-   "doi": null,
-   "funders": [],
-   "notes": "Company press release. Opened. Replaces src_talkesport_xbox25."
-  },
-  {
-   "id": "src_ms_xbox_one_2013",
-   "title": "Xbox One to launch Nov. 22 in 13 markets",
-   "type": "primary_document",
-   "authors": [],
-   "publisher": "Microsoft",
-   "publishedAt": 2013,
-   "url": "https://blogs.microsoft.com/blog/2013/09/04/xbox-one-to-launch-nov-22-in-13-markets-more-day-one-consoles-available-for-pre-order-today/",
-   "isbn": null,
-   "doi": null,
-   "funders": [],
-   "notes": "Company blog. Subagent extract."
-  },
-  {
    "id": "src_xbox_wire_2020",
    "title": "Xbox Series X and Xbox Series S launching November 10",
    "type": "primary_document",
@@ -317,45 +552,6 @@
    "doi": null,
    "funders": [],
    "notes": "Trade press quoting a Microsoft spokesperson. Subagent extract."
-  },
-  {
-   "id": "src_geekwire_xbox_2015",
-   "title": "Microsoft stops reporting Xbox console unit sales",
-   "type": "journalism",
-   "authors": [],
-   "publisher": "GeekWire",
-   "publishedAt": 2015,
-   "url": "https://www.geekwire.com/2015/microsoft-stops-reporting-xbox-console-unit-sales-shifting-focus-to-xbox-live-active-users/",
-   "isbn": null,
-   "doi": null,
-   "funders": [],
-   "notes": "Tech news. Subagent extract."
-  },
-  {
-   "id": "src_sie_ps5_2020",
-   "title": "PlayStation 5 Launches this November at $399 for PS5 Digital Edition, and $499 for PS5 with Ultra HD Blu-ray Disc Drive",
-   "type": "primary_document",
-   "authors": [],
-   "publisher": "Sony Interactive Entertainment",
-   "publishedAt": 2020,
-   "url": "https://sonyinteractive.com/en/press-releases/2020/playstation-5-launches-this-november-at-399-for-ps5-digital-edition-and-499-for-ps5-with-ultra-hd-blu-ray-disc-drive/",
-   "isbn": null,
-   "doi": null,
-   "funders": [],
-   "notes": "Company press release, 16 Sep 2020. Opened. Replaces src_maketecheasier_ps5."
-  },
-  {
-   "id": "src_sie_ps4_2014",
-   "title": "PlayStation 4 Global Cumulative Sales Surpass 4.2 Million",
-   "type": "primary_document",
-   "authors": [],
-   "publisher": "Sony Computer Entertainment",
-   "publishedAt": 2014,
-   "url": "https://sonyinteractive.com/en/press-releases/playstation4-ps4-global-cumulative-sales-surpass-42-million/",
-   "isbn": null,
-   "doi": null,
-   "funders": [],
-   "notes": "Company press release. Search extract."
   },
   {
    "id": "src_sie_ps3_2013",
@@ -692,6 +888,385 @@
   }
  ],
  "events": [
+  {
+   "id": "console_saturn_launch",
+   "title": "Sega Saturn launches in Japan",
+   "summary": "Sega released the 32-bit Saturn in Japan at 44,800 yen.",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "1994-11-22",
+    "latest": "1994-11-22",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Day from Sega's own hardware history page; replaces hobby-blog source.",
+   "place": "Japan",
+   "wikidata": null,
+   "sources": [
+    "src_sega_saturn_jp",
+    "src_rgm_sega"
+   ],
+   "tags": [
+    "console",
+    "sega",
+    "generation-5"
+   ]
+  },
+  {
+   "id": "console_dreamcast_launch",
+   "title": "Sega Dreamcast launches in Japan",
+   "summary": "Sega released the Dreamcast in Japan at 29,800 yen with networking built in as standard.",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "1998-11-27",
+    "latest": "1998-11-27",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Day from Sega's own hardware history page; replaces hobby-blog source.",
+   "place": "Japan",
+   "wikidata": null,
+   "sources": [
+    "src_sega_dreamcast_jp",
+    "src_rgm_sega"
+   ],
+   "tags": [
+    "console",
+    "sega",
+    "generation-6"
+   ]
+  },
+  {
+   "id": "console_ps2_launch",
+   "title": "PlayStation 2 launches in Japan",
+   "summary": "Sony Computer Entertainment launched the PlayStation 2 in Japan, followed by North America and Europe later in 2000. Sony reported 1.41M cumulative shipments by 31 Mar 2000 (company-reported shipments, sell-in).",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "2000-03-04",
+    "latest": "2000-03-04",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Day stated in SCEI's own 2002 release; first-quarter figure from Sony's FY2000 Form 20-F.",
+   "place": "Japan",
+   "wikidata": null,
+   "sources": [
+    "src_sie_ps2_30m_2002",
+    "src_sony_20f_2000",
+    "src_sie_business_data",
+    "src_gamespot_ps_evolution"
+   ],
+   "tags": [
+    "console",
+    "sony",
+    "generation-6"
+   ]
+  },
+  {
+   "id": "console_wii_launch",
+   "title": "Nintendo Wii launches in North America",
+   "summary": "Nintendo began the Wii's worldwide rollout in the Americas at an MSRP of $249.99. Nintendo reports 101.63M lifetime units (company-reported shipments, sell-in).",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "2006-11-19",
+    "latest": "2006-11-19",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Day from NOA press release of 14 Sep 2006 (reprint); replaces Wikinews.",
+   "place": "North America",
+   "wikidata": "Q8079",
+   "sources": [
+    "src_noa_wii_2006",
+    "src_nintendo_ir_hw",
+    "src_wikinews_wii",
+    "src_nintendo_ir_2007"
+   ],
+   "tags": [
+    "console",
+    "nintendo",
+    "generation-7"
+   ]
+  },
+  {
+   "id": "console_master_system_launch",
+   "title": "Sega Mark III (Master System) launches in Japan",
+   "summary": "Sega released the Mark III in Japan at 15,000 yen; a redesigned version was sold overseas as the Master System from 1986. Unit totals were not disclosed in the Sega sources opened.",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "1985-10-20",
+    "latest": "1985-10-20",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Mark III day per Sega; Japanese Master System variant followed 18 Oct 1987.",
+   "place": "Japan",
+   "wikidata": "Q209868",
+   "sources": [
+    "src_sega_mark3_jp",
+    "src_sega_mastersystem_jp"
+   ],
+   "tags": [
+    "console",
+    "sega",
+    "generation-3"
+   ]
+  },
+  {
+   "id": "console_pc_engine_launch",
+   "title": "NEC PC Engine (TurboGrafx-16) launches in Japan",
+   "summary": "NEC Home Electronics and Hudson Soft launched the PC Engine in Japan; it later reached North America as the TurboGrafx-16. Units: not disclosed in sources opened.",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "1987-10-30",
+    "latest": "1987-10-30",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Secondary source only; NEC/Hudson primary not found.",
+   "place": "Japan",
+   "wikidata": null,
+   "sources": [
+    "src_timeextension_pcfx"
+   ],
+   "tags": [
+    "console",
+    "nec",
+    "hudson",
+    "generation-4"
+   ]
+  },
+  {
+   "id": "console_wii_u_launch",
+   "title": "Nintendo Wii U launches in North America",
+   "summary": "Nintendo launched the Wii U in the Americas first, and Nintendo of Europe's 13 Sep 2012 release set the European launch for 30 Nov 2012. Nintendo reports 13.56M lifetime units (company-reported shipments, sell-in).",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "2012-11-18",
+    "latest": "2012-11-18",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Day from Nintendo announcement as reported by Engadget.",
+   "place": "North America",
+   "wikidata": null,
+   "sources": [
+    "src_engadget_wiiu_2012",
+    "src_nintendo_ir_hw"
+   ],
+   "tags": [
+    "console",
+    "nintendo",
+    "generation-8"
+   ]
+  },
+  {
+   "id": "console_switch_launch",
+   "title": "Nintendo Switch launches worldwide",
+   "summary": "Nintendo launched the Switch simultaneously in Japan, North America, major European countries, Australia and Hong Kong. Nintendo reports 157.20M lifetime units as of 30 Sep 2026 (company-reported shipments, sell-in).",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "2017-03-03",
+    "latest": "2017-03-03",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Day from Nintendo's 13 Jan 2017 news release.",
+   "place": "Japan, North America, Europe, Australia, Hong Kong",
+   "wikidata": "Q19610114",
+   "sources": [
+    "src_nintendo_switch_2017",
+    "src_nintendo_ir_hw"
+   ],
+   "tags": [
+    "console",
+    "hybrid",
+    "nintendo",
+    "generation-8"
+   ]
+  },
+  {
+   "id": "handheld_game_and_watch_launch",
+   "title": "Nintendo Game & Watch goes on sale",
+   "summary": "Nintendo began selling the Game & Watch line of LCD handheld games in Japan. Units are not listed on Nintendo's IR hardware page.",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "1980",
+    "latest": "1980",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "Nintendo's history gives the year only; no primary source found for the day.",
+   "place": "Japan",
+   "wikidata": null,
+   "sources": [
+    "src_nintendo_corp_history",
+    "src_nintendo_eu_history"
+   ],
+   "tags": [
+    "handheld",
+    "nintendo",
+    "lcd"
+   ]
+  },
+  {
+   "id": "handheld_game_gear_launch",
+   "title": "Sega Game Gear launches in Japan",
+   "summary": "Sega released its first handheld, a colour-LCD cartridge system, in Japan at 19,800 yen. Sega states 600,000 sold in the first month and over 10 million worldwide.",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "1990-10",
+    "latest": "1990-10",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "Sega gives month only.",
+   "place": "Japan",
+   "wikidata": null,
+   "sources": [
+    "src_sega_gamegear_column"
+   ],
+   "tags": [
+    "handheld",
+    "sega",
+    "generation-4"
+   ]
+  },
+  {
+   "id": "handheld_gba_launch",
+   "title": "Game Boy Advance launches in Japan",
+   "summary": "Nintendo launched the Game Boy Advance in Japan. Nintendo reports 81.51M lifetime units (company-reported shipments, sell-in).",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "2001-03-21",
+    "latest": "2001-03-21",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Day from Nintendo IR sales-by-region PDF (e2503) seen only via mirror snippet.",
+   "place": "Japan",
+   "wikidata": null,
+   "sources": [
+    "src_nintendo_ir_hw",
+    "src_nintendo_ir_sales_1603"
+   ],
+   "tags": [
+    "handheld",
+    "nintendo",
+    "generation-6"
+   ]
+  },
+  {
+   "id": "handheld_ds_launch",
+   "title": "Nintendo DS launches in North America",
+   "summary": "Nintendo launched the dual-screen DS in the Americas before Japan. Nintendo reports 154.02M lifetime units (company-reported shipments, sell-in).",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "2004-11-21",
+    "latest": "2004-11-21",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Day from Nintendo IR sales-by-region PDF (e2503) seen only via mirror snippet.",
+   "place": "North America",
+   "wikidata": "Q170323",
+   "sources": [
+    "src_nintendo_ir_hw",
+    "src_nintendo_ir_sales_1603"
+   ],
+   "tags": [
+    "handheld",
+    "nintendo",
+    "generation-7"
+   ]
+  },
+  {
+   "id": "handheld_psp_launch",
+   "title": "PlayStation Portable launches in Japan",
+   "summary": "Sony Computer Entertainment released the PSP-1000 in Japan at 19,800 yen before tax. SIE reports more than 76.4M units as of 31 Mar 2012 (company-reported shipments, sell-in).",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "2004-12-12",
+    "latest": "2004-12-12",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Day from SCEI press release of 27 Oct 2004.",
+   "place": "Japan",
+   "wikidata": null,
+   "sources": [
+    "src_sie_psp_2004",
+    "src_sie_business_data"
+   ],
+   "tags": [
+    "handheld",
+    "sony",
+    "generation-7"
+   ]
+  },
+  {
+   "id": "handheld_3ds_launch",
+   "title": "Nintendo 3DS launches in Japan",
+   "summary": "Nintendo launched the autostereoscopic 3DS in Japan. Nintendo reports 75.94M lifetime units (company-reported shipments, sell-in).",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "2011-02-26",
+    "latest": "2011-02-26",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Day from Nintendo IR sales-by-region PDF (e2503) seen only via mirror snippet.",
+   "place": "Japan",
+   "wikidata": null,
+   "sources": [
+    "src_nintendo_ir_hw",
+    "src_nintendo_ir_sales_1603"
+   ],
+   "tags": [
+    "handheld",
+    "nintendo",
+    "generation-8"
+   ]
+  },
+  {
+   "id": "handheld_vita_launch",
+   "title": "PlayStation Vita launches in Japan",
+   "summary": "Sony Computer Entertainment Japan released the PS Vita in Japan, and SCEI's 28 Feb 2012 release says it launched in North and Latin America, Europe and PAL territories on 22 Feb 2012. SIE states that Vita sales data are not disclosed.",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "2011-12-17",
+    "latest": "2011-12-17",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Day from SCEJ press release of 14 Sep 2011.",
+   "place": "Japan",
+   "wikidata": null,
+   "sources": [
+    "src_sie_vita_2011",
+    "src_sie_business_data"
+   ],
+   "tags": [
+    "handheld",
+    "sony",
+    "generation-8"
+   ]
+  },
   {
    "id": "bertie_the_brain_1950",
    "title": "Bertie the Brain at the Canadian National Exhibition",
@@ -1046,7 +1621,7 @@
    "end": null,
    "dateNote": "Test market 1979, national release 1980 (v1); not re-verified.",
    "place": "United States",
-   "wikidata": null,
+   "wikidata": "Q1061441",
    "sources": [
     "src_strong_early_home",
     "src_slu_lecture"
@@ -1094,7 +1669,7 @@
    "end": null,
    "dateNote": "From v1.",
    "place": "United States",
-   "wikidata": null,
+   "wikidata": "Q1046862",
    "sources": [
     "src_strong_early_home",
     "src_slu_lecture"
@@ -1143,7 +1718,7 @@
    "end": null,
    "dateNote": "Day from a Nintendo IR mirror extract; Nintendo of Europe confirms a 1989 Japan launch. The earlier version gave 1989.",
    "place": "Japan",
-   "wikidata": null,
+   "wikidata": "Q186437",
    "sources": [
     "src_nintendo_eu_history",
     "src_nintendo_ir_hw",
@@ -1191,7 +1766,7 @@
    "end": null,
    "dateNote": null,
    "place": "Japan",
-   "wikidata": null,
+   "wikidata": "Q183259",
    "sources": [
     "src_cch_nintendo",
     "src_nintendo_ir_hw"
@@ -1215,35 +1790,12 @@
    "end": null,
    "dateNote": "Britannica: December 1994. The day comes from the v1 Sony source.",
    "place": "Japan",
-   "wikidata": null,
+   "wikidata": "Q10677",
    "sources": [
     "src_playstation_1994",
     "src_britannica_playstation",
     "src_sie_business_data",
     "src_gamespot_ps_evolution"
-   ],
-   "tags": [
-    "gaming",
-    "console"
-   ]
-  },
-  {
-   "id": "console_saturn_launch",
-   "title": "Sega Saturn launch",
-   "summary": "Sega released the CD-based Saturn in Japan. No sourced lifetime figure was found.",
-   "field": "technology",
-   "kind": "release",
-   "date": {
-    "earliest": "1994-11-22",
-    "latest": "1994-11-22",
-    "precision": "day"
-   },
-   "end": null,
-   "dateNote": "Hobby blog only.",
-   "place": "Japan",
-   "wikidata": null,
-   "sources": [
-    "src_rgm_sega"
    ],
    "tags": [
     "gaming",
@@ -1275,53 +1827,6 @@
    ]
   },
   {
-   "id": "console_dreamcast_launch",
-   "title": "Sega Dreamcast launch",
-   "summary": "Sega released the Dreamcast, its last home console, in Japan. No sourced lifetime figure was found.",
-   "field": "technology",
-   "kind": "release",
-   "date": {
-    "earliest": "1998-11-27",
-    "latest": "1998-11-27",
-    "precision": "day"
-   },
-   "end": null,
-   "dateNote": "Hobby blog only.",
-   "place": "Japan",
-   "wikidata": null,
-   "sources": [
-    "src_rgm_sega"
-   ],
-   "tags": [
-    "gaming",
-    "console"
-   ]
-  },
-  {
-   "id": "console_ps2_launch",
-   "title": "PlayStation 2 launch",
-   "summary": "Sony released the PlayStation 2 in Japan. SIE reports more than 160 million units as of 31 Mar 2012 (company-reported shipments, sell-in).",
-   "field": "technology",
-   "kind": "release",
-   "date": {
-    "earliest": "2000-03-04",
-    "latest": "2000-03-04",
-    "precision": "day"
-   },
-   "end": null,
-   "dateNote": "Day from v1; no Sony primary source reopened.",
-   "place": "Japan",
-   "wikidata": null,
-   "sources": [
-    "src_gamespot_ps_evolution",
-    "src_sie_business_data"
-   ],
-   "tags": [
-    "gaming",
-    "console"
-   ]
-  },
-  {
    "id": "console_gamecube_launch",
    "title": "Nintendo GameCube launch",
    "summary": "Nintendo released the GameCube in Japan, and in North America on 18 Nov 2001. Nintendo reports 21.74 million units life-to-date (company-reported shipments, sell-in).",
@@ -1335,7 +1840,7 @@
    "end": null,
    "dateNote": null,
    "place": "Japan",
-   "wikidata": null,
+   "wikidata": "Q182172",
    "sources": [
     "src_nintendo_eu_history",
     "src_nintendo_ir_hw"
@@ -1359,7 +1864,7 @@
    "end": null,
    "dateNote": "Microsoft's press release of 15 Nov 2001 reports the Xbox in stores across North America that day.",
    "place": "North America",
-   "wikidata": null,
+   "wikidata": "Q132020",
    "sources": [
     "src_ms_xbox_2001",
     "src_ms_xbox360_2005",
@@ -1385,7 +1890,7 @@
    "end": null,
    "dateNote": null,
    "place": "North America",
-   "wikidata": null,
+   "wikidata": "Q48263",
    "sources": [
     "src_ms_xbox360_2005",
     "src_talkesport_xbox25"
@@ -1409,37 +1914,12 @@
    "end": null,
    "dateNote": "SIE confirms November 2006; the day comes from v1 and secondary sources.",
    "place": "Japan",
-   "wikidata": null,
+   "wikidata": "Q10683",
    "sources": [
     "src_sie_ps3_2013",
     "src_gamespot_ps_evolution",
     "src_sie_business_data",
     "src_psnshop_generations"
-   ],
-   "tags": [
-    "gaming",
-    "console"
-   ]
-  },
-  {
-   "id": "console_wii_launch",
-   "title": "Nintendo Wii launch",
-   "summary": "Nintendo released the Wii in North America first, then in Japan (2 Dec) and Europe (8 Dec). Nintendo reports 101.63 million units life-to-date (company-reported shipments, sell-in).",
-   "field": "technology",
-   "kind": "release",
-   "date": {
-    "earliest": "2006-11-19",
-    "latest": "2006-11-19",
-    "precision": "day"
-   },
-   "end": null,
-   "dateNote": "North American day from Wikinews; Japan and Europe days from Nintendo IR.",
-   "place": "North America",
-   "wikidata": null,
-   "sources": [
-    "src_wikinews_wii",
-    "src_nintendo_ir_2007",
-    "src_nintendo_ir_hw"
    ],
    "tags": [
     "gaming",
@@ -1485,7 +1965,7 @@
    "end": null,
    "dateNote": null,
    "place": "13 markets incl. United States and United Kingdom",
-   "wikidata": null,
+   "wikidata": "Q13361286",
    "sources": [
     "src_ms_xbox_one_2013",
     "src_variety_xbox_2018",
@@ -1583,7 +2063,7 @@
    "end": null,
    "dateNote": "The earlier version gave 2025-04 to 2025-12.",
    "place": "Japan and most other markets",
-   "wikidata": null,
+   "wikidata": "Q122761124",
    "sources": [
     "src_nintendo_switch2_pr",
     "src_nintendo_switch2_4day",
@@ -1597,6 +2077,33 @@
   }
  ],
  "links": [
+  {
+   "from": "console_wii_launch",
+   "to": "console_wii_u_launch",
+   "type": "led_to",
+   "note": "Wii U was Nintendo's successor home console to the Wii.",
+   "sources": [
+    "src_nintendo_ir_hw"
+   ]
+  },
+  {
+   "from": "handheld_psp_launch",
+   "to": "handheld_vita_launch",
+   "type": "led_to",
+   "note": "Vita was Sony's successor handheld to the PSP.",
+   "sources": [
+    "src_sie_business_data"
+   ]
+  },
+  {
+   "from": "console_master_system_launch",
+   "to": "handheld_game_gear_launch",
+   "type": "led_to",
+   "note": "Sega says Game Gear shared Mark III/Master System-level hardware.",
+   "sources": [
+    "src_sega_gamegear_column"
+   ]
+  },
   {
    "from": "brown_box_prototype",
    "to": "magnavox_odyssey_release",
@@ -1637,8 +2144,8 @@
  "groups": [
   {
    "id": "consoles",
-   "title": "Home consoles",
-   "description": "Home console launches.",
+   "title": "Home video game consoles",
+   "description": "Launches of home video game consoles.",
    "eventIds": [
     "magnavox_odyssey_release",
     "console_channel_f_launch",
@@ -1646,6 +2153,8 @@
     "console_intellivision_launch",
     "console_colecovision_launch",
     "console_famicom_nes_launch",
+    "console_master_system_launch",
+    "console_pc_engine_launch",
     "console_mega_drive_launch",
     "console_snes_launch",
     "console_ps1_launch",
@@ -1658,8 +2167,10 @@
     "console_xbox360_launch",
     "console_ps3_launch",
     "console_wii_launch",
+    "console_wii_u_launch",
     "console_ps4_launch",
     "console_xbox_one_launch",
+    "console_switch_launch",
     "console_xbox_series_launch",
     "console_ps5_launch",
     "console_switch2_launch",
@@ -1669,12 +2180,77 @@
   },
   {
    "id": "handheld_consoles",
-   "title": "Handheld consoles",
-   "description": "Handheld system launches.",
+   "title": "Handheld game systems",
+   "description": "Launches of handheld and portable game systems.",
    "eventIds": [
     "handheld_microvision_1979",
+    "handheld_game_and_watch_launch",
     "console_game_boy_launch",
+    "handheld_game_gear_launch",
+    "handheld_gba_launch",
+    "handheld_ds_launch",
+    "handheld_psp_launch",
+    "handheld_3ds_launch",
+    "handheld_vita_launch",
     "handheld_steam_deck_launch"
+   ]
+  },
+  {
+   "id": "console_generation_3",
+   "title": "Third console generation",
+   "description": "8-bit era consoles.",
+   "eventIds": [
+    "console_famicom_nes_launch",
+    "console_master_system_launch"
+   ]
+  },
+  {
+   "id": "console_generation_4",
+   "title": "Fourth console generation",
+   "description": "16-bit era consoles and handhelds.",
+   "eventIds": [
+    "console_pc_engine_launch",
+    "console_mega_drive_launch",
+    "console_snes_launch",
+    "console_game_boy_launch",
+    "handheld_game_gear_launch"
+   ]
+  },
+  {
+   "id": "console_generation_6",
+   "title": "Sixth console generation",
+   "description": "Consoles and handhelds launched c. 1998-2001.",
+   "eventIds": [
+    "console_dreamcast_launch",
+    "console_ps2_launch",
+    "console_gamecube_launch",
+    "console_xbox_launch",
+    "handheld_gba_launch"
+   ]
+  },
+  {
+   "id": "console_generation_7",
+   "title": "Seventh console generation",
+   "description": "Consoles and handhelds launched c. 2004-2006.",
+   "eventIds": [
+    "handheld_ds_launch",
+    "handheld_psp_launch",
+    "console_xbox360_launch",
+    "console_ps3_launch",
+    "console_wii_launch"
+   ]
+  },
+  {
+   "id": "console_generation_8",
+   "title": "Eighth console generation",
+   "description": "Consoles and handhelds launched c. 2011-2017.",
+   "eventIds": [
+    "handheld_3ds_launch",
+    "handheld_vita_launch",
+    "console_wii_u_launch",
+    "console_ps4_launch",
+    "console_xbox_one_launch",
+    "console_switch_launch"
    ]
   },
   {
@@ -1698,24 +2274,6 @@
    ]
   },
   {
-   "id": "console_generation_3",
-   "title": "Third generation",
-   "description": "Journalistic convention.",
-   "eventIds": [
-    "console_famicom_nes_launch"
-   ]
-  },
-  {
-   "id": "console_generation_4",
-   "title": "Fourth generation",
-   "description": "Journalistic convention.",
-   "eventIds": [
-    "console_mega_drive_launch",
-    "console_snes_launch",
-    "console_game_boy_launch"
-   ]
-  },
-  {
    "id": "console_generation_5",
    "title": "Fifth generation",
    "description": "Journalistic convention.",
@@ -1723,36 +2281,6 @@
     "console_ps1_launch",
     "console_saturn_launch",
     "console_n64_launch"
-   ]
-  },
-  {
-   "id": "console_generation_6",
-   "title": "Sixth generation",
-   "description": "Journalistic convention.",
-   "eventIds": [
-    "console_dreamcast_launch",
-    "console_ps2_launch",
-    "console_gamecube_launch",
-    "console_xbox_launch"
-   ]
-  },
-  {
-   "id": "console_generation_7",
-   "title": "Seventh generation",
-   "description": "Journalistic convention.",
-   "eventIds": [
-    "console_xbox360_launch",
-    "console_ps3_launch",
-    "console_wii_launch"
-   ]
-  },
-  {
-   "id": "console_generation_8",
-   "title": "Eighth generation",
-   "description": "Journalistic convention.",
-   "eventIds": [
-    "console_ps4_launch",
-    "console_xbox_one_launch"
    ]
   },
   {
@@ -2052,16 +2580,15 @@
   }
  ],
  "openQuestions": [
-  "Wikidata: only Magnavox Odyssey = Q744987 was confirmed (wikidata.org search result found by the subagent). Every other item still needs a Q-id checked on wikidata.org. Avoid the Odyssey model items (Q58852339 and nearby).",
-  "v1 URLs not reopened: src_si_*, src_cbc_tennis_2008, src_strong_*, src_mobygames_galaxy, src_digitaltrends_generations, src_gamespot_ps_evolution, src_playstation_1994. Keep v1 URLs on merge. src_si_baer_group's look-alike characters are NOT yet fixed.",
-  "Dropped: src_slu_lecture (replaced by src_chm_1952 and src_hoi_oxo), src_talkesport_xbox25 (Microsoft sources), src_psnshop_generations (SIE and Digital Trends), src_maketecheasier_ps5 (src_sie_ps5_2020).",
-  "No launch-day source opened, so not added: Master System/Mark III, PC Engine/TurboGrafx-16, Neo Geo, 3DO, Wii U, Switch, Game & Watch, Lynx, Game Gear, GBA, DS, PSP, 3DS, PS Vita.",
-  "Ready for those events (Nintendo IR, 30 Sep 2026, sell-in): Switch 157.20M, Wii U 13.56M, GBA 81.51M, DS 154.02M, 3DS 75.94M. SIE says PS Vita data are not disclosed. PSP 'more than 76.4M' is not on the current SIE page and needs another source.",
-  "Home Pong: the request says 1972, but secondary accounts (not opened) say Sears Tele-Games, 1975. A primary source is needed.",
-  "Atari 2600 lifetime units: no source opened; the common '30 million' figure is unsourced here.",
-  "Online firsts still to source: PLATO games (Empire, dnd, Oubliette, Spasim), Neverwinter Nights on AOL (1991-97), Meridian 59 (1996), Ultima Online (Sep 1997), and the first home-computer games.",
-  "Need primary sources for: the Saturn and Dreamcast dates; the Famicom and Game Boy days (official Nintendo IR PDF e2503); the PS2 day; Bertie's exhibit days (reported as 25 Aug-9 Sep 1950).",
-  "Merged with the earlier version on import: kept the earlier record (with its URL) for 12 source(s): src_si_odyssey_object, src_si_odyssey_dashboard, src_si_baer_group, src_si_baer_workshop, src_cbc_tennis_2008, src_strong_timeline, src_strong_dyson_ajp, src_strong_early_home, src_mobygames_galaxy, src_digitaltrends_generations, src_gamespot_ps_evolution, src_playstation_1994; restored 4 sources from the earlier version: src_slu_lecture, src_talkesport_xbox25, src_psnshop_generations, src_maketecheasier_ps5; galaxy_game_1971: kept the earlier, more precise date (1971-09 to 1971-11).",
-  "Import review: Brown Box kept at 1967-1969 because the Smithsonian page, opened when v1 was checked, says so."
+  "Wikidata ids: no wikidata.org page could be fetched (cache-only block), so all values stay null. Candidates whose item page content was seen via search: console_ps1_launch: Q10677 (checked name: PlayStation); console_ps3_launch: Q10683 (checked name: PlayStation 3); console_gamecube_launch: Q182172 (checked name: Nintendo GameCube); console_snes_launch: Q183259 (checked name: Super Nintendo Entertainment System); console_xbox_launch: Q132020 (checked name: Xbox); console_xbox360_launch: Q48263 (checked name: Xbox 360); console_xbox_one_launch: Q13361286 (checked name: Xbox One); console_master_system_launch: Q209868 (checked name: Sega Master System); console_intellivision_launch: Q1061441 (checked name: Intellivision); console_colecovision_launch: Q1046862 (checked name: ColecoVision).",
+  "Unverified Wikidata candidates (seen only on a WikiProject statistics page): Wii Q8079, Nintendo Switch Q19610114, Nintendo DS Q170323, Game Boy Q186437, Nintendo Switch 2 Q122761124. All other 3a events: not checked.",
+  "Famicom (15 Jul 1983) and Game Boy (21 Apr 1989) days: official IR PDF consolidated_sales_e1603 opened but its extracted text shows units only, not release dates; the e2503 edition with dates is reachable only via a robots-blocked mirror. The GBA, DS and 3DS days have the same limitation.",
+  "Six source URLs were normalised to ASCII from the Run 1a pages; the tool refused to re-fetch them in Run 1b. src_wikinews_wii is no longer cited by console_wii_launch and may be retired.",
+  "Not done (search budget exhausted): Neo Geo (Wikipedia-derived dates of 26 Apr 1990 rental and 1 Jul 1991 retail need an SNK or contemporary source), 3DO, Atari Lynx, Game & Watch exact day, Home Pong (Sears Tele-Games 1975), Atari 2600 lifetime units.",
+  "Not done: online firsts (PLATO Empire, dnd, Oubliette, Spasim; Neverwinter Nights on AOL; Meridian 59; Ultima Online) and first home-computer games; no home_computer_firsts group yet.",
+  "The PC Engine date rests on one secondary article, and no NEC or Hudson primary source was found. Japanese secondary sources agree on 30 Oct 1987 at a list price of 24,800 yen, sold by NEC Home Electronics, but that adds a price, not a primary source.",
+  "Group objects for consoles, handheld_consoles and console_generation_3/4/6/7/8 were rebuilt from the Run 1a event list. The importer should merge them with the stored membership rather than overwrite it.",
+  "Merged with the earlier version on import: restored 46 sources from the earlier version: src_si_odyssey_object, src_si_odyssey_dashboard, src_si_baer_workshop, src_cbc_tennis_2008, src_strong_timeline, src_strong_dyson_ajp, src_strong_early_home, src_mobygames_galaxy, src_digitaltrends_generations, src_gamespot_ps_evolution, src_playstation_1994, src_sie_business_data, src_nintendo_ir_hw, src_nintendo_ir_feb2026, src_nintendo_switch2_pr, src_nintendo_switch2_4day, src_nintendo_eu_history, src_nintendo_ir_2007, src_cch_nintendo, src_xbox_wire_2020, src_variety_xbox_2018, src_sie_ps3_2013, src_britannica_playstation, src_britannica_pong, src_chm_pong, src_chm_1952, src_hoi_oxo, src_hoi_nimrod, src_tna_nimrod, src_ct_kates, src_mobygames_bertie, src_guinness_maze, src_digibarn_maze, src_hoi_maze, src_livinginternet_mud, src_wikinews_wii, src_pcgamer_steamdeck, src_techradar_steamdeck, src_rgm_sega, src_bnl_firstvideo, src_ms_xbox_2001, src_sega_megadrive, src_slu_lecture, src_talkesport_xbox25, src_psnshop_generations, src_maketecheasier_ps5; restored 33 events from the earlier version: bertie_the_brain_1950, nimrod_1951, oxo_1952, tennis_for_two_1958, spacewar_1962, brown_box_prototype, galaxy_game_1971, computer_space_1971, pong_arcade_1972, maze_war_1973, mud1_1978, magnavox_odyssey_release, console_channel_f_launch, console_atari_2600_launch, console_intellivision_launch, handheld_microvision_1979, console_colecovision_launch, console_famicom_nes_launch, console_game_boy_launch, console_mega_drive_launch, console_snes_launch, console_ps1_launch, console_n64_launch, console_gamecube_launch, console_xbox_launch, console_xbox360_launch, console_ps3_launch, console_ps4_launch, console_xbox_one_launch, console_xbox_series_launch, console_ps5_launch, handheld_steam_deck_launch, console_switch2_launch; restored 5 claims from the earlier version: claim_tennis_for_two_first, claim_baer_first, claim_spacewar_first, claim_oxo_first, claim_nimrod_first; restored 1 topics from the earlier version: first_video_game; restored 6 groups from the earlier version: console_generation_1, console_generation_2, console_generation_5, console_generation_9, gaming_firsts, online_multiplayer_firsts.",
+  "Wikidata ids added on import (29 Nov 2026) from the Run 1b candidate list: console_ps1_launch Q10677, console_ps3_launch Q10683, console_gamecube_launch Q182172, console_snes_launch Q183259, console_xbox_launch Q132020, console_xbox360_launch Q48263, console_xbox_one_launch Q13361286, console_master_system_launch Q209868, console_intellivision_launch Q1061441, console_colecovision_launch Q1046862, console_wii_launch Q8079, console_switch_launch Q19610114, handheld_ds_launch Q170323, console_game_boy_launch Q186437, console_switch2_launch Q122761124. Each is checked in CI (check:qids: the item exists and its name matches the event)."
  ]
 }

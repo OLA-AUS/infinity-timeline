@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_pc_engine_launch",
+  "title": "NEC PC Engine (TurboGrafx-16) launches in Japan",
+  "summary": "NEC Home Electronics and Hudson Soft launched the PC Engine in Japan; it later reached North America as the TurboGrafx-16. Units: not disclosed in sources opened.",
+  "field": "technology",
+  "date": {
+    "earliest": 1987.827397,
+    "latest": 1987.830137,
+    "best": 1987.828767,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_timeextension_pcfx"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "dateNote": "Secondary source only; NEC/Hudson primary not found.",
+  "tags": [
+    "console",
+    "nec",
+    "hudson",
+    "generation-4"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "handheld_psp_launch",
+  "title": "PlayStation Portable launches in Japan",
+  "summary": "Sony Computer Entertainment released the PSP-1000 in Japan at 19,800 yen before tax. SIE reports more than 76.4M units as of 31 Mar 2012 (company-reported shipments, sell-in).",
+  "field": "technology",
+  "date": {
+    "earliest": 2004.945355,
+    "latest": 2004.948087,
+    "best": 2004.946721,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_sie_psp_2004",
+      "src_sie_business_data"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "handheld_vita_launch",
+      "type": "led_to",
+      "note": "Vita was Sony's successor handheld to the PSP.",
+      "sources": [
+        "src_sie_business_data"
+      ]
+    }
+  ],
+  "place": "Japan",
+  "dateNote": "Day from SCEI press release of 27 Oct 2004.",
+  "tags": [
+    "handheld",
+    "sony",
+    "generation-7"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

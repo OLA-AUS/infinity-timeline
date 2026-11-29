@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "console_wii_launch",
-  "title": "Nintendo Wii launch",
-  "summary": "Nintendo released the Wii in North America first, then in Japan (2 Dec) and Europe (8 Dec). Nintendo reports 101.63 million units life-to-date (company-reported shipments, sell-in).",
+  "title": "Nintendo Wii launches in North America",
+  "summary": "Nintendo began the Wii's worldwide rollout in the Americas at an MSRP of $249.99. Nintendo reports 101.63M lifetime units (company-reported shipments, sell-in).",
   "field": "technology",
   "date": {
     "earliest": 2006.882192,
@@ -11,21 +11,34 @@
     "precision": "day",
     "method": "documented",
     "sources": [
+      "src_noa_wii_2006",
+      "src_nintendo_ir_hw",
       "src_wikinews_wii",
-      "src_nintendo_ir_2007",
-      "src_nintendo_ir_hw"
+      "src_nintendo_ir_2007"
     ]
   },
   "topicIds": [],
+  "links": [
+    {
+      "to": "console_wii_u_launch",
+      "type": "led_to",
+      "note": "Wii U was Nintendo's successor home console to the Wii.",
+      "sources": [
+        "src_nintendo_ir_hw"
+      ]
+    }
+  ],
   "place": "North America",
-  "dateNote": "North American day from Wikinews; Japan and Europe days from Nintendo IR.",
+  "dateNote": "Day from NOA press release of 14 Sep 2006 (reprint); replaces Wikinews.",
   "tags": [
-    "gaming",
-    "console"
+    "console",
+    "nintendo",
+    "generation-7"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "gaming-history-3a-firsts-consoles",
-    "researchedAt": "2026-11-29"
+    "researchedAt": "2026-11-29",
+    "qid": "Q8079"
   }
 }

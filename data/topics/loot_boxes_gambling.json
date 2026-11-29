@@ -1,43 +1,60 @@
 {
   "$schema": "../schema/topic.schema.json",
   "id": "loot_boxes_gambling",
-  "title": "Are loot boxes gambling?",
-  "question": "Do paid randomised rewards meet the legal or psychological definition of gambling?",
-  "summary": "Belgian and Dutch regulators found some paid loot boxes to be gambling under national law. Industry bodies and publishers say they are not.",
+  "title": "Loot boxes and gambling",
+  "question": "Are paid loot boxes a form of gambling that should be regulated as such?",
+  "summary": "Regulators split partly over whether prizes can be cashed out. Research links loot-box spending to problem gambling, but the direction of cause is unresolved.",
   "eventIds": [
-    "belgium_loot_box_report_2018"
+    "uk_gc_lootbox_position_2017",
+    "netherlands_loot_box_decision_2018",
+    "belgium_loot_box_report_2018",
+    "au_classification_loot_boxes_2024"
   ],
   "claims": [
     {
       "id": "claim_belgium_gambling",
-      "text": "Paid loot boxes in Overwatch, FIFA 18 and Counter-Strike: Global Offensive constitute gambling under Belgian law and must be removed.",
+      "text": "Paid loot boxes are games of chance that breach gambling law and must be removed.",
       "claimant": {
-        "id": "claimant_belgian_gaming_commission",
-        "name": "Belgian Gaming Commission",
-        "kind": "institution",
-        "description": "Belgian federal gambling regulator",
-        "source": "src_nature_hb_2018"
+        "id": "claimant_koen_geens_belgian_minister_of_justice",
+        "name": "Koen Geens, Belgian Minister of Justice",
+        "kind": "government",
+        "description": "On the Gaming Commission report",
+        "source": "src_pcgamer_belgium_2018"
       },
-      "madeAt": 2018,
-      "steelman": "The boxes combine a money wager, a chance outcome and a win or loss, which are the legal elements of gambling.",
-      "falsifiableBy": "A court ruling that the items have no value or that outcomes depend on skill.",
+      "madeAt": "2018-04-25",
+      "steelman": "Paying real money for a randomised prize meets the legal elements of a game of chance.",
+      "falsifiableBy": "Courts ruling that paid loot boxes fall outside Belgian gambling law.",
       "evidence": [
         {
           "id": "claim_belgium_gambling_ev1",
+          "sourceId": "src_engadget_belgium_2018",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Up to five years and 800,000 euros. (Para 2)"
+        },
+        {
+          "id": "claim_belgium_gambling_ev2",
+          "sourceId": "src_zendle_cairns_2018",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'there may be good reason to regulate loot boxes'. (Abstract)"
+        },
+        {
+          "id": "claim_belgium_gambling_ev3",
           "sourceId": "src_nature_hb_2018",
           "direction": "for",
           "relevance": 0.7,
           "note": "Reports Drummond and Sauer conclude several loot boxes fit the definition of gambling. (para. 3)"
         },
         {
-          "id": "claim_belgium_gambling_ev2",
+          "id": "claim_belgium_gambling_ev4",
           "sourceId": "src_pcgamer_belgium_2018",
           "direction": "for",
           "relevance": 0.5,
           "note": "The Netherlands regulator reached a similar conclusion a week earlier. (body)"
         },
         {
-          "id": "claim_belgium_gambling_ev3",
+          "id": "claim_belgium_gambling_ev5",
           "sourceId": "src_pcgamer_belgium_2018",
           "direction": "against",
           "relevance": 0.5,
@@ -46,39 +63,168 @@
       ]
     },
     {
+      "id": "claim_ksa_transferable",
+      "parentClaimId": "claim_belgium_gambling",
+      "stance": "refines",
+      "text": "Only loot boxes whose prizes can be transferred, and so have market value, are illegal gambling.",
+      "claimant": {
+        "id": "claimant_kansspelautoriteit",
+        "name": "Kansspelautoriteit",
+        "kind": "institution",
+        "description": "Netherlands Gaming Authority",
+        "source": "src_ksa_lootbox_study_2018"
+      },
+      "madeAt": "2018-04",
+      "steelman": "The legal definition of a prize requires market value.",
+      "falsifiableBy": "Dutch courts treating non-transferable loot boxes as games of chance.",
+      "evidence": [
+        {
+          "id": "claim_ksa_transferable_ev1",
+          "sourceId": "src_ksa_lootbox_study_2018",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Four of ten loot boxes contravene the Act. (Section 4.7)"
+        }
+      ]
+    },
+    {
+      "id": "claim_au_gov_harm",
+      "parentClaimId": "claim_belgium_gambling",
+      "stance": "supports",
+      "text": "Gambling-like content in games is linked to real-life problem gambling and harm.",
+      "claimant": {
+        "id": "claimant_australian_government",
+        "name": "Australian Government",
+        "kind": "government",
+        "description": "Australian Classification",
+        "source": "src_classification_au_2024"
+      },
+      "madeAt": "2024",
+      "steelman": "Surveys find that loot-box spending rises with problem-gambling severity.",
+      "falsifiableBy": "Longitudinal studies finding no association.",
+      "evidence": [
+        {
+          "id": "claim_au_gov_harm_ev1",
+          "sourceId": "src_zendle_cairns_2018",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Link eta squared 0.054. (Abstract)"
+        },
+        {
+          "id": "claim_au_gov_harm_ev2",
+          "sourceId": "src_zendle_cairns_2018",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Authors say the direction of cause is unclear. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_xiao_ban_ineffective",
+      "parentClaimId": "claim_belgium_gambling",
+      "stance": "refines",
+      "text": "Belgium's 'ban' was poorly enforced, and paid loot boxes remained widely available.",
+      "claimant": {
+        "id": "claimant_leon_y_xiao",
+        "name": "Leon Y. Xiao",
+        "kind": "person",
+        "description": "Loot-box law researcher",
+        "source": "src_xiao_breaking_ban_2023"
+      },
+      "madeAt": "2023",
+      "steelman": "Applying gambling law without enforcement leaves the market largely unchanged.",
+      "falsifiableBy": "Audit showing most top-grossing Belgian games removed paid loot boxes.",
+      "evidence": [
+        {
+          "id": "claim_xiao_ban_ineffective_ev1",
+          "sourceId": "src_xiao_breaking_ban_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'82.0% continued to generate revenue'. (Abstract)"
+        }
+      ]
+    },
+    {
       "id": "claim_esrb_not_gambling",
-      "text": "ESRB does not consider loot boxes to be gambling.",
+      "text": "Loot boxes are not gambling.",
       "claimant": {
         "id": "claimant_entertainment_software_rating_board",
         "name": "Entertainment Software Rating Board",
         "kind": "institution",
-        "description": "US industry self-regulatory ratings body",
+        "description": "Industry-founded rating body",
+        "qid": "Q191458",
         "source": "src_nbc_lootbox_ftc"
       },
-      "madeAt": 2018,
-      "steelman": "Players always receive content, and there is no evidence that loot boxes push children toward gambling.",
-      "falsifiableBy": "Longitudinal evidence that loot box spending causes later problem gambling.",
+      "madeAt": "2017",
+      "steelman": "Players always receive something, and prizes usually cannot be cashed out.",
+      "falsifiableBy": "Regulators classifying non-cashable loot boxes as gambling.",
       "evidence": [
         {
           "id": "claim_esrb_not_gambling_ev1",
+          "sourceId": "src_ukgc_ypg_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Points to the 2017 paper: prizes restricted to in-game use are not licensable gambling. (Loot boxes section)"
+        },
+        {
+          "id": "claim_esrb_not_gambling_ev2",
+          "sourceId": "src_ksa_lootbox_study_2018",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Some breach Dutch law. (Section 4.7)"
+        },
+        {
+          "id": "claim_esrb_not_gambling_ev3",
           "sourceId": "src_nature_hb_2018",
           "direction": "for",
           "relevance": 0.4,
           "note": "ESRB's Patricia Vance said they were 'unable to find any evidence' of impact on children. (para. 4)"
         },
         {
-          "id": "claim_esrb_not_gambling_ev2",
+          "id": "claim_esrb_not_gambling_ev4",
           "sourceId": "src_nature_hb_2018",
           "direction": "against",
           "relevance": 0.6,
           "note": "Some games let winners cash out items via third-party sites. (para. 3)"
         },
         {
-          "id": "claim_esrb_not_gambling_ev3",
+          "id": "claim_esrb_not_gambling_ev5",
           "sourceId": "src_nbc_lootbox_ftc",
           "direction": "against",
           "relevance": 0.5,
           "note": "UK Gambling Commission's Young People and Gambling 2018 survey of 2,865 11-16-year-olds: 31% had opened loot boxes. (body)"
+        }
+      ]
+    },
+    {
+      "id": "claim_ea_not_gambling",
+      "parentClaimId": "claim_esrb_not_gambling",
+      "stance": "supports",
+      "text": "EA's loot boxes do not constitute gambling.",
+      "claimant": {
+        "id": "claimant_electronic_arts",
+        "name": "Electronic Arts",
+        "kind": "company",
+        "description": "Publisher of FIFA 18",
+        "source": "src_pcgamer_belgium_2018"
+      },
+      "madeAt": "2018-04",
+      "steelman": "Packs are optional, and their contents cannot be officially cashed out.",
+      "falsifiableBy": "A court finding FIFA packs illegal.",
+      "evidence": [
+        {
+          "id": "claim_ea_not_gambling_ev1",
+          "sourceId": "src_pcgamer_belgium_2018",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "EA reasserted its position. (Final para)"
+        },
+        {
+          "id": "claim_ea_not_gambling_ev2",
+          "sourceId": "src_engadget_belgium_2018",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "FIFA 18 named. (Para 1)"
         }
       ]
     }

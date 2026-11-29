@@ -1,38 +1,53 @@
 {
   "$schema": "../schema/topic.schema.json",
   "id": "violent_games_aggression",
-  "title": "Do violent video games cause aggression?",
-  "question": "Does violent game play increase aggression or violence, and by how much?",
-  "summary": "Meta-analyses report small associations with aggression, and researchers disagree about what they mean. The APA separates aggression from violence. The US Supreme Court found California's evidence insufficient for a sales ban.",
+  "title": "Violent games and aggression",
+  "question": "Do violent video games increase aggression?",
+  "summary": "Meta-analyses disagree on whether the effects are meaningful; a reanalysis by outside statisticians finds effects that are small but consistent.",
   "eventIds": [
+    "us_senate_video_game_hearings_1993",
     "apa_resolution_2015",
-    "apa_resolution_2020_revision",
-    "brown_v_ema_2011"
+    "brown_v_ema_2011",
+    "apa_resolution_2020_revision"
   ],
   "claims": [
     {
       "id": "claim_apa_association",
-      "text": "Research has demonstrated an association between violent video game use and increased aggressive behavior, affect and cognitions; attributing violence to violent video gaming is not scientifically sound.",
+      "text": "Violent video game use is associated with increased aggression.",
       "claimant": {
         "id": "claimant_american_psychological_association",
         "name": "American Psychological Association",
         "kind": "institution",
-        "description": "US professional association of psychologists",
+        "description": "US professional body",
         "source": "src_apa_resolution_2020"
       },
-      "madeAt": 2020,
-      "steelman": "Violent game exposure is a reliable small risk factor for aggression, which is distinct from lethal violence.",
-      "falsifiableBy": "Preregistered studies showing no association after controlling confounds and publication bias.",
+      "madeAt": "2020",
+      "steelman": "Experimental, cross-sectional and longitudinal studies point the same way across cultures.",
+      "falsifiableBy": "Preregistered studies with validated measures consistently finding null effects.",
       "evidence": [
         {
           "id": "claim_apa_association_ev1",
+          "sourceId": "src_anderson_2010",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'causal risk factor for increased aggressive behavior'. (Abstract)"
+        },
+        {
+          "id": "claim_apa_association_ev2",
+          "sourceId": "src_ferguson_2020",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'warrants a more cautious interpretation'. (Abstract)"
+        },
+        {
+          "id": "claim_apa_association_ev3",
           "sourceId": "src_apa_resolution_2020",
           "direction": "for",
           "relevance": 0.8,
           "note": "Meta-analytic effect sizes reported as 0.19, 0.15, 0.08 and 0.16. (p. 1)"
         },
         {
-          "id": "claim_apa_association_ev2",
+          "id": "claim_apa_association_ev4",
           "sourceId": "src_ferguson_2015",
           "direction": "against",
           "relevance": 0.7,
@@ -41,35 +56,74 @@
       ]
     },
     {
+      "id": "claim_mathur_common_ground",
+      "parentClaimId": "claim_apa_association",
+      "stance": "refines",
+      "text": "Competing meta-analyses agree that effects exist but are almost always small.",
+      "claimant": {
+        "id": "claimant_maya_b_mathur_and_tyler_j_vanderweele",
+        "name": "Maya B. Mathur and Tyler J. VanderWeele",
+        "kind": "person",
+        "description": "Statisticians, Harvard",
+        "source": "src_mathur_2019"
+      },
+      "madeAt": "2019",
+      "steelman": "Looking at the distribution of effects resolves the apparent conflict.",
+      "falsifiableBy": "Reanalysis showing many effects at or below zero.",
+      "evidence": [
+        {
+          "id": "claim_mathur_common_ground_ev1",
+          "sourceId": "src_mathur_2019",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'these effects are almost always quite small'. (Abstract)"
+        }
+      ]
+    },
+    {
       "id": "claim_ferguson_minimal",
-      "text": "Video games, whether violent or nonviolent, have minimal deleterious influence on children's well-being.",
+      "text": "Violent video games have no meaningful link to aggression once study quality is accounted for.",
       "claimant": {
         "id": "claimant_christopher_j_ferguson",
         "name": "Christopher J. Ferguson",
         "kind": "person",
-        "description": "Psychologist; author of the 2015 meta-analysis",
-        "source": "src_ferguson_2015"
+        "description": "Psychologist, Stetson University",
+        "source": "src_aps_release_2020"
       },
-      "madeAt": 2015,
-      "steelman": "Controlled effect sizes linking violent games to child aggression are near zero in practice.",
-      "falsifiableBy": "Controlled longitudinal data showing practically meaningful aggression increases.",
+      "madeAt": "2020",
+      "steelman": "Well-designed studies with standardised measures rarely find effects.",
+      "falsifiableBy": "High-quality preregistered studies finding reliable non-trivial effects.",
       "evidence": [
         {
           "id": "claim_ferguson_minimal_ev1",
+          "sourceId": "src_ferguson_2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Calls for a more cautious interpretation, especially of experiments. (Abstract)"
+        },
+        {
+          "id": "claim_ferguson_minimal_ev2",
+          "sourceId": "src_mathur_2019",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Finds consistent small effects. (Abstract)"
+        },
+        {
+          "id": "claim_ferguson_minimal_ev3",
           "sourceId": "src_markey_2015",
           "direction": "for",
           "relevance": 0.6,
           "note": "Says the data show violent games have almost no effect on children's aggression. (abstract)"
         },
         {
-          "id": "claim_ferguson_minimal_ev2",
+          "id": "claim_ferguson_minimal_ev4",
           "sourceId": "src_aps_commentary_2015",
           "direction": "against",
           "relevance": 0.7,
           "note": "Cites 'a variety of methodological weaknesses in his meta-analysis'. (abstract)"
         },
         {
-          "id": "claim_ferguson_minimal_ev3",
+          "id": "claim_ferguson_minimal_ev5",
           "sourceId": "src_apa_resolution_2020",
           "direction": "against",
           "relevance": 0.6,

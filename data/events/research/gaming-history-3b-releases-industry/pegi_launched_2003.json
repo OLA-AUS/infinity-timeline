@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pegi_launched_2003",
+  "title": "PEGI age ratings launched",
+  "summary": "The pan-European PEGI age-rating system is founded by the industry association now called Video Games Europe.",
+  "field": "politics",
+  "date": {
+    "earliest": 2003,
+    "latest": 2004,
+    "best": 2003.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_pegi_organisation"
+    ]
+  },
+  "topicIds": [],
+  "place": "Europe",
+  "dateNote": "PEGI gives the year only.",
+  "tags": [
+    "ratings"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

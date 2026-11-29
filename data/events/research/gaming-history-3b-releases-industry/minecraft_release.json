@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "minecraft_release",
+  "title": "Minecraft first public release",
+  "summary": "Minecraft's first public build is released on 17 May 2009, and version 1.0 follows on 18 November 2011 at MINECON 2011 (dates per the fan-run Minecraft Wiki). Mojang reports over 350 million units sold as of April 2025, as listed by Guinness.",
+  "field": "culture",
+  "date": {
+    "earliest": 2009.328767,
+    "latest": 2009.413699,
+    "best": 2009.371233,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_guinness_best_selling"
+    ]
+  },
+  "topicIds": [],
+  "place": "Sweden",
+  "dateNote": "Alpha month per Guinness; days from a fan wiki, not a primary source.",
+  "tags": [
+    "sandbox",
+    "sales"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

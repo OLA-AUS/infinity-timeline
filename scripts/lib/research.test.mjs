@@ -166,6 +166,13 @@ describe('merging a revised bundle with the earlier version', () => {
     expect(e.moved.date.precision).toBe('day');
     expect(e.moved.dateNote).toMatch(/earlier version gave 1922-06 to 1922-07/);
   });
+  it('keeps the earlier text and date for events marked "Carried over from v1."', () => {
+    const o = { events: [ev('e', { earliest: '1999', latest: '1999', precision: 'year' }, ['src_a'], { summary: 'checked', dateNote: 'From the box.' })] };
+    const n = { events: [ev('e', { earliest: '2000', latest: '2000', precision: 'year' }, ['src_b'], { summary: 'rewritten', dateNote: 'Carried over from v1.' })] };
+    const { bundle: m } = mergeBundleVersions(o, n);
+    expect(m.events[0]).toMatchObject({ summary: 'checked', dateNote: 'From the box.', sources: ['src_b', 'src_a'] });
+    expect(m.events[0].date.earliest).toBe('1999');
+  });
   it('uses the earlier evidence for items that only point back to it ("v1 locator"), and drops ones it never had', () => {
     const o = { claims: [{ id: 'c', evidence: [{ sourceId: 'src_a', locator: 'p. 4', note: 'real' }] }] };
     const n = { claims: [{ id: 'c', evidence: [{ sourceId: 'src_a', locator: 'v1 locator', note: 'copy (v1)' }, { sourceId: 'src_b', locator: 'v1 locator', note: 'only here' }] }] };

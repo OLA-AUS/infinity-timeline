@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "handheld_game_and_watch_launch",
+  "title": "Nintendo Game & Watch goes on sale",
+  "summary": "Nintendo began selling the Game & Watch line of LCD handheld games in Japan. Units are not listed on Nintendo's IR hardware page.",
+  "field": "technology",
+  "date": {
+    "earliest": 1980,
+    "latest": 1981,
+    "best": 1980.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_nintendo_corp_history",
+      "src_nintendo_eu_history"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "dateNote": "Nintendo's history gives the year only; no primary source found for the day.",
+  "tags": [
+    "handheld",
+    "nintendo",
+    "lcd"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

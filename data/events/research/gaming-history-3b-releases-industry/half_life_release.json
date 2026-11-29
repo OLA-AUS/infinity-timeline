@@ -2,24 +2,25 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "half_life_release",
   "title": "Half-Life released",
-  "summary": "Valve's first-person shooter Half-Life was released for PC.",
+  "summary": "Valve's first-person shooter, published by Sierra, is released for PC.",
   "field": "culture",
   "date": {
-    "earliest": 1998,
-    "latest": 2000,
-    "best": 1999,
-    "precision": "year",
+    "earliest": 1998.832877,
+    "latest": 1998.915068,
+    "best": 1998.873973,
+    "precision": "month",
     "method": "documented",
     "sources": [
+      "src_valvedev_halflife",
+      "src_strong_timeline",
       "src_strong_4min"
     ]
   },
   "topicIds": [],
   "place": "United States",
-  "dateNote": "The Strong lists 1999; the often-reported late-1998 release is not verified here.",
+  "dateNote": "1998, not 1999; a Valve-hosted wiki gives 19 Nov 1998. The earlier version gave 1998 to 1999.",
   "tags": [
-    "gaming",
-    "pc"
+    "fps"
   ],
   "provenance": {
     "importedFrom": "research",

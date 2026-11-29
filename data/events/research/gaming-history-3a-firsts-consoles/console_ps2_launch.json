@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "console_ps2_launch",
-  "title": "PlayStation 2 launch",
-  "summary": "Sony released the PlayStation 2 in Japan. SIE reports more than 160 million units as of 31 Mar 2012 (company-reported shipments, sell-in).",
+  "title": "PlayStation 2 launches in Japan",
+  "summary": "Sony Computer Entertainment launched the PlayStation 2 in Japan, followed by North America and Europe later in 2000. Sony reported 1.41M cumulative shipments by 31 Mar 2000 (company-reported shipments, sell-in).",
   "field": "technology",
   "date": {
     "earliest": 2000.172131,
@@ -11,16 +11,19 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_gamespot_ps_evolution",
-      "src_sie_business_data"
+      "src_sie_ps2_30m_2002",
+      "src_sony_20f_2000",
+      "src_sie_business_data",
+      "src_gamespot_ps_evolution"
     ]
   },
   "topicIds": [],
   "place": "Japan",
-  "dateNote": "Day from v1; no Sony primary source reopened.",
+  "dateNote": "Day stated in SCEI's own 2002 release; first-quarter figure from Sony's FY2000 Form 20-F.",
   "tags": [
-    "gaming",
-    "console"
+    "console",
+    "sony",
+    "generation-6"
   ],
   "provenance": {
     "importedFrom": "research",

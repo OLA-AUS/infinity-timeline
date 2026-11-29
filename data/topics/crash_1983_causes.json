@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "crash_1983_causes",
+  "title": "Causes of the 1983 crash",
+  "question": "What caused the North American video game crash of 1983?",
+  "summary": "One explanation is an oversupply of low-quality games; competing explanations were not sourced in this run.",
+  "eventIds": [
+    "crash_1983_north_america"
+  ],
+  "claims": [
+    {
+      "id": "claim_crash_oversupply",
+      "text": "The 1983 crash was a supply-driven collapse, resolved by a curation layer at the console gatekeeper.",
+      "claimant": {
+        "id": "claimant_brian_dean_madanamootoo",
+        "name": "Brian Dean Madanamootoo",
+        "kind": "person",
+        "description": "Author of an arXiv preprint",
+        "source": "src_arxiv_madanamootoo_2026"
+      },
+      "madeAt": "2026",
+      "steelman": "A flood of low-quality titles eroded trust until platform holders gated publishing.",
+      "falsifiableBy": "Evidence that demand shifted to home computers before oversupply peaked.",
+      "evidence": [
+        {
+          "id": "claim_crash_oversupply_ev1",
+          "sourceId": "src_arxiv_madanamootoo_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'the closest documented case of supply-driven collapse'. (Abstract)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "handheld_vita_launch",
+  "title": "PlayStation Vita launches in Japan",
+  "summary": "Sony Computer Entertainment Japan released the PS Vita in Japan, and SCEI's 28 Feb 2012 release says it launched in North and Latin America, Europe and PAL territories on 22 Feb 2012. SIE states that Vita sales data are not disclosed.",
+  "field": "technology",
+  "date": {
+    "earliest": 2011.958904,
+    "latest": 2011.961644,
+    "best": 2011.960274,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_sie_vita_2011",
+      "src_sie_business_data"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "dateNote": "Day from SCEJ press release of 14 Sep 2011.",
+  "tags": [
+    "handheld",
+    "sony",
+    "generation-8"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

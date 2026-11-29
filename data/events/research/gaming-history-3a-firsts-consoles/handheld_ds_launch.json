@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "handheld_ds_launch",
+  "title": "Nintendo DS launches in North America",
+  "summary": "Nintendo launched the dual-screen DS in the Americas before Japan. Nintendo reports 154.02M lifetime units (company-reported shipments, sell-in).",
+  "field": "technology",
+  "date": {
+    "earliest": 2004.887978,
+    "latest": 2004.89071,
+    "best": 2004.889344,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nintendo_ir_hw",
+      "src_nintendo_ir_sales_1603"
+    ]
+  },
+  "topicIds": [],
+  "place": "North America",
+  "dateNote": "Day from Nintendo IR sales-by-region PDF (e2503) seen only via mirror snippet.",
+  "tags": [
+    "handheld",
+    "nintendo",
+    "generation-7"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29",
+    "qid": "Q170323"
+  }
+}

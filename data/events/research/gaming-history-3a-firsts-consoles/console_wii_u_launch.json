@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_wii_u_launch",
+  "title": "Nintendo Wii U launches in North America",
+  "summary": "Nintendo launched the Wii U in the Americas first, and Nintendo of Europe's 13 Sep 2012 release set the European launch for 30 Nov 2012. Nintendo reports 13.56M lifetime units (company-reported shipments, sell-in).",
+  "field": "technology",
+  "date": {
+    "earliest": 2012.879781,
+    "latest": 2012.882514,
+    "best": 2012.881148,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_engadget_wiiu_2012",
+      "src_nintendo_ir_hw"
+    ]
+  },
+  "topicIds": [],
+  "place": "North America",
+  "dateNote": "Day from Nintendo announcement as reported by Engadget.",
+  "tags": [
+    "console",
+    "nintendo",
+    "generation-8"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

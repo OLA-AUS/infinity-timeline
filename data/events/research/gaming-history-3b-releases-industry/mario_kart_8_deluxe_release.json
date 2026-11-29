@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mario_kart_8_deluxe_release",
+  "title": "Mario Kart 8 Deluxe released",
+  "summary": "Nintendo releases Mario Kart 8 Deluxe for Switch.",
+  "field": "culture",
+  "date": {
+    "earliest": 2017.320548,
+    "latest": 2017.323288,
+    "best": 2017.321918,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nintendo_mk8d"
+    ]
+  },
+  "topicIds": [],
+  "place": "Worldwide",
+  "dateNote": "Nintendo product page.",
+  "tags": [
+    "nintendo"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

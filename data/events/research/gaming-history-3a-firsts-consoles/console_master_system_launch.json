@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_master_system_launch",
+  "title": "Sega Mark III (Master System) launches in Japan",
+  "summary": "Sega released the Mark III in Japan at 15,000 yen; a redesigned version was sold overseas as the Master System from 1986. Unit totals were not disclosed in the Sega sources opened.",
+  "field": "technology",
+  "date": {
+    "earliest": 1985.8,
+    "latest": 1985.80274,
+    "best": 1985.80137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_sega_mark3_jp",
+      "src_sega_mastersystem_jp"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "handheld_game_gear_launch",
+      "type": "led_to",
+      "note": "Sega says Game Gear shared Mark III/Master System-level hardware.",
+      "sources": [
+        "src_sega_gamegear_column"
+      ]
+    }
+  ],
+  "place": "Japan",
+  "dateNote": "Mark III day per Sega; Japanese Master System variant followed 18 Oct 1987.",
+  "tags": [
+    "console",
+    "sega",
+    "generation-3"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29",
+    "qid": "Q209868"
+  }
+}

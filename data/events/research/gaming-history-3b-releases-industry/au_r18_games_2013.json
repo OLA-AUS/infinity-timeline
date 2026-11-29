@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_r18_games_2013",
+  "title": "Australia introduces R18+ for games",
+  "summary": "Australia's R 18+ category for computer games takes effect, raising the ceiling above MA15+.",
+  "field": "politics",
+  "date": {
+    "earliest": 2013,
+    "latest": 2013.00274,
+    "best": 2013.00137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_parlinfo_cb_2012_13"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "au_classification_loot_boxes_2024",
+      "type": "part_of",
+      "note": "Successive changes to Australian game classification.",
+      "sources": [
+        "src_parlinfo_cb_2012_13",
+        "src_classification_au_2024"
+      ]
+    }
+  ],
+  "place": "Australia",
+  "dateNote": "Classification Board report.",
+  "tags": [
+    "ratings",
+    "law"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

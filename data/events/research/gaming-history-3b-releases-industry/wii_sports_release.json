@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wii_sports_release",
+  "title": "Wii Sports released with the Wii",
+  "summary": "Nintendo launches the Wii in the Americas with Wii Sports packaged with the console.",
+  "field": "culture",
+  "date": {
+    "earliest": 2006.882192,
+    "latest": 2006.884932,
+    "best": 2006.883562,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nwr_wii_2006"
+    ]
+  },
+  "topicIds": [],
+  "place": "Americas",
+  "dateNote": "Console date; game bundled.",
+  "tags": [
+    "nintendo"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}
