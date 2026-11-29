@@ -20,6 +20,7 @@
 // e.g. WIKIDATA_USER_AGENT="my-timeline-fork/1.0 (you@example.org)". See
 // https://meta.wikimedia.org/wiki/User-Agent_policy
 import fs from 'node:fs';
+import { flagLinkDates } from './lib/linkCheck.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
@@ -136,6 +137,9 @@ async function main() {
     out[i] = { ...rest, links, provenance }; // keep "provenance" last in the file
   }
   console.log(`  ${[...linksFrom.values()].flat().length} links between imported events`);
+  // "Caused" / "led to" links whose dates run backwards get a "needs review" note (linkCheck.mjs).
+  const { flagged } = flagLinkDates(new Map(out.map((ev) => [ev.id, ev])));
+  if (flagged) console.log(`  ⚠ ${flagged} links have dates that run backwards: marked "review"`);
 
   // 5. Write files, never clobbering hand edits.
   if (!DRY) fs.mkdirSync(OUT, { recursive: true });

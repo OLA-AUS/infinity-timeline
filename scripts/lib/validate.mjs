@@ -1,3 +1,4 @@
+import { linkDateProblem } from './linkCheck.mjs';
 // Checks for the JSON data files in data/. Used by scripts/validate-data.mjs (and CI on
 // every pull request) so that a typo in a data edit is caught before it reaches the site.
 // Each check returns plain-English messages; an empty list means the file is fine.
@@ -11,7 +12,7 @@ export const LINK_TYPES = ['caused', 'led_to', 'part_of', 'response_to'];
 export const SOURCE_TYPES = ['meta_analysis', 'rct', 'peer_reviewed', 'book', 'preprint', 'journalism', 'op_ed', 'social_post', 'primary_document', 'reference_work'];
 
 const EVENT_KEYS = ['$schema', 'id', 'title', 'summary', 'field', 'date', 'end', 'topicIds', 'links', 'provenance'];
-const LINK_KEYS = ['to', 'type', 'note', 'sources'];
+const LINK_KEYS = ['to', 'type', 'note', 'sources', 'review'];
 const ENTITY_KEYS = ['$schema', 'id', 'name', 'kind', 'field', 'founded', 'ended', 'description', 'provenance'];
 const SOURCE_KEYS = ['$schema', 'id', 'title', 'type', 'publishedAt', 'authorIds', 'institutionId', 'funderIds', 'conflictOfInterest', 'retracted', 'url'];
 const PROVENANCE_KEYS = ['importedFrom', 'qid', 'retrievedAt', 'wikipedia', 'sitelinks', 'manualEdits', 'conflictingValues'];
@@ -150,6 +151,15 @@ export function checkReferences(files) {
     if (!id) continue;
     if (seen.has(id)) errs.push({ path: f.path, message: `id "${id}" is also used by ${seen.get(id)}` });
     else seen.set(id, f.path);
+  }
+  // Every "caused" / "led to" link whose dates run backwards must carry a "review" note.
+  const eventById = new Map(files.filter((f) => f.kind === 'event' && f.data?.id).map((f) => [f.data.id, f.data]));
+  for (const f of files) {
+    if (f.kind !== 'event') continue;
+    for (const l of Array.isArray(f.data?.links) ? f.data.links : []) {
+      const problem = linkDateProblem(f.data, eventById.get(l?.to), l?.type);
+      if (problem && !l.review) errs.push({ path: f.path, message: `${problem} Add a "review" note to this link (npm run flag:links), or fix it.` });
+    }
   }
   const ids = (kind) => new Set(files.filter((f) => f.kind === kind).map((f) => f.data?.id));
   const entities = ids('entity');

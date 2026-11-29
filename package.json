@@ -7,6 +7,7 @@
     "build": "node scripts/build-tiles.mjs && tsc && vite build",
     "preview": "vite preview",
     "test": "vitest run",
+    "flag:links": "node scripts/flag-link-dates.mjs",
     "validate:data": "node scripts/validate-data.mjs",
     "import:ww2": "node scripts/import-wikidata-ww2.mjs",
     "check": "npm run validate:data && npm test && npm run build",

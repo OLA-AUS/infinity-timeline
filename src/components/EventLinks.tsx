@@ -17,6 +17,17 @@ interface Props {
   onVoteLink: (id: string, kind: 'agree' | 'well_sourced', value: 1 | -1) => void;
 }
 
+/** "wikidata:Q524189" → a link to that Wikidata entry, so a reviewer can check what it says. */
+function SourceRef({ id, last }: { id: string; last: boolean }) {
+  const q = /^wikidata:(Q\d+)$/.exec(id)?.[1];
+  return (
+    <>
+      {q ? <a href={`https://www.wikidata.org/wiki/${q}`} target="_blank" rel="noopener">Wikidata {q}</a> : id}
+      {last ? '' : ', '}
+    </>
+  );
+}
+
 export function EventLinks({ data, eventId, onRiver, onSwitchEvent, onVoteLink }: Props) {
   const links = data.links
     .filter((l) => l.from === eventId || l.to === eventId)
@@ -39,13 +50,19 @@ export function EventLinks({ data, eventId, onRiver, onSwitchEvent, onVoteLink }
           const other = outgoing ? l.to : l.from;
           if (!title(other)) return null; // the other end isn't loaded
           return (
-            <li key={l.id}>
+            <li key={l.id} className={l.review ? 'needs-review' : undefined}>
               <div className="link-line">
                 <span className="link-type" style={{ color: LINK_COLOR[l.type] }}>{outgoing ? `${LINK_WORDS[l.type].out} →` : `← ${LINK_WORDS[l.type].in}`}</span>{' '}
                 <a onClick={() => onSwitchEvent(other)}>{title(other)}</a>
                 {l.demo && <span className="demo-flag">demo</span>}
               </div>
               {l.note && <small className="muted">{l.note}</small>}
+              {l.review && (
+                <p className="review-flag small">
+                  ⚠ <b>Needs review.</b> {l.review} It counts for nothing until a person checks it.{' '}
+                  {l.sources.length > 0 && <span className="muted">Source: {l.sources.map((src, i) => <SourceRef key={src} id={src} last={i === l.sources.length - 1} />)}</span>}
+                </p>
+              )}
               <details>
                 <summary>Strength {s.score.toFixed(2)} — explain</summary>
                 <ul className="factors">

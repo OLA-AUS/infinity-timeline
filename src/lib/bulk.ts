@@ -110,6 +110,7 @@ export function tilesToData(files: BulkTileFile[], known: Set<string> = new Set(
         to: l.to,
         type: l.type,
         note: l.note,
+        ...(l.review ? { review: l.review } : {}),
         sources: l.sources ?? [],
         origin: 'wikidata' as const,
         wellSourced: { up: 0, down: 0 },

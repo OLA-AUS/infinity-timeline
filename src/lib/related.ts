@@ -60,6 +60,9 @@ export interface LinkStrength {
 /** How strong a link is, with an Explain breakdown. */
 export function linkStrength(link: EventLink): LinkStrength {
   const factors: Factor[] = [];
+  // A link waiting for review (e.g. its dates run backwards) counts for nothing until checked,
+  // so it never pulls events onto a topic river.
+  if (link.review) return { score: 0, factors: [{ label: `Needs review: ${link.review}`, delta: 0 }] };
   const base = LINK_BASE[link.origin];
   factors.push({ label: DRAWN_BY[link.origin], delta: base });
   const bonus = Math.min(SOURCE_BONUS_MAX, link.sources.length * SOURCE_BONUS);

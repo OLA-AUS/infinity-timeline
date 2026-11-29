@@ -562,3 +562,6 @@ button.lane-name:hover { background: #18203acc; }
 .panel .linkish, .linkish { background: none; min-height: 0; border: 0; padding: 0; color: #8fc3ff; text-decoration: underline; cursor: pointer; font: inherit; }
 .suggest-preview { max-height: 240px; overflow: auto; font-size: 11px; background: #0b1020; padding: 8px; border-radius: 8px; white-space: pre-wrap; word-break: break-word; }
 .form-error li { margin-left: 1em; }
+.link-list li.needs-review { border-left: 3px solid #ff8a5b; padding-left: 8px; }
+.review-flag { color: #ffc2a8; margin: 4px 0; }
+.review-flag a { color: #8fc3ff; }
