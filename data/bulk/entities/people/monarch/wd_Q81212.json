@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q81212",
+  "name": "Pepin the Short",
+  "kind": "person",
+  "field": "politics",
+  "founded": {
+    "earliest": 714,
+    "latest": 716,
+    "best": 714.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q81212"
+    ]
+  },
+  "ended": {
+    "earliest": 768.729508,
+    "latest": 768.73224,
+    "best": 768.730874,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q81212"
+    ]
+  },
+  "description": "King of the Franks from 751 to 768",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q81212",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pepin_the_Short",
+    "sitelinks": 83,
+    "conflictingValues": [
+      "+0714-00-0",
+      "+0715-00-0"
+    ],
+    "manualEdits": false
+  }
+}
