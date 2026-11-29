@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "third_mou",
+  "title": "Third military assistance memorandum signed",
+  "summary": "For FY2019–2028 the memorandum pledged nominal US$33 billion in Foreign Military Financing grants and $5 billion for missile defense, subject to appropriation. It phases out Israel’s permission to spend part of regular FMF on domestic procurement.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.702186,
+    "latest": 2016.704918,
+    "best": 2016.703552,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mou",
+      "src_next"
+    ]
+  },
+  "topicIds": [
+    "why_us_aids_israel",
+    "taxpayer_value"
+  ],
+  "place": "Washington, D.C.",
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

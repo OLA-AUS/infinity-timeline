@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pew_aid_poll",
+  "title": "Pew publishes military-aid question",
+  "summary": "Among US adults surveyed February 13–25, 36% favored military aid to help Israel fight Hamas, 34% opposed, 14% chose neither and 15% were unsure. Support was 50% among Republicans and Republican leaners and 25% among Democrats and Democratic leaners.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.218579,
+    "latest": 2024.221311,
+    "best": 2024.219945,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pew"
+    ]
+  },
+  "topicIds": [],
+  "tags": [
+    "us_public_opinion_on_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

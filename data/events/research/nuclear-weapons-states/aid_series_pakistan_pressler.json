@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_series_pakistan_pressler",
+  "title": "US obligations around the Pakistan milestone, through FY1991",
+  "summary": "The country summary records nominal US obligations of FY1989 $583,040,000, FY1990 $542,357,889 and FY1991 $101,266,220. Pressler restricted specified assistance; it did not zero the entire country ledger.",
+  "field": "economics",
+  "date": {
+    "earliest": 1991.745205,
+    "latest": 1991.747945,
+    "best": 1991.746575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nuclear_green"
+    ]
+  },
+  "topicIds": [
+    "aid_after_nuclear_milestones"
+  ],
+  "place": "Pakistan",
+  "dateNote": "Observation indexed to the end of the last fiscal year shown. Amounts are current-dollar obligations across accounts in the country file, not disbursements or military grants alone.",
+  "tags": [
+    "aid_comparison"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

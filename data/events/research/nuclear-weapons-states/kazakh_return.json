@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "kazakh_return",
+  "title": "Kazakhstan completes transfer of inherited nuclear warheads",
+  "summary": "Kazakhstan transferred the remaining former Soviet nuclear warheads on its territory to Russia.",
+  "field": "politics",
+  "date": {
+    "earliest": 1995.30137,
+    "latest": 1995.312329,
+    "best": 1995.306849,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_kazcr",
+      "src_kazsip"
+    ]
+  },
+  "topicIds": [],
+  "place": "Kazakhstan",
+  "dateNote": "CRS dates removal and announcement to April 21. SIPRI dates the last transfer to April 24. No underlying handover manifest was verified.",
+  "tags": [
+    "states_that_gave_up_nuclear_weapons"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

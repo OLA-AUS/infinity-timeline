@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "trade_agreement_adopted",
+  "title": "US and Israel adopt free trade agreement",
+  "summary": "WIPO dates adoption of the bilateral free trade agreement to April 22. Its entry into force is recorded separately.",
+  "field": "economics",
+  "date": {
+    "earliest": 1985.30411,
+    "latest": 1985.306849,
+    "best": 1985.305479,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wipofta",
+      "src_ftatext"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "trade_agreement",
+      "type": "led_to",
+      "note": "Adoption preceded entry into force.",
+      "sources": [
+        "src_wipofta",
+        "src_ftatext"
+      ]
+    }
+  ],
+  "tags": [
+    "us_israel_diplomatic_milestones"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

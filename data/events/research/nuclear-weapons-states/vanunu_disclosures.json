@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "vanunu_disclosures",
+  "title": "Sunday Times publishes Mordechai Vanunu’s account",
+  "summary": "The newspaper published claims by a former Dimona technician about Israel’s nuclear program. An Israeli minister disputed a related allegation; an official declaration of arsenal size did not accompany the report.",
+  "field": "politics",
+  "date": {
+    "earliest": 1986.758904,
+    "latest": 1986.761644,
+    "best": 1986.760274,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_van",
+      "src_bull"
+    ]
+  },
+  "topicIds": [
+    "nuclear_ambiguity"
+  ],
+  "place": "London",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "bulletin_us",
+  "title": "Nuclear Notebook publishes United States arsenal estimate",
+  "summary": "The authors reported an estimated stockpile of about 3,700 warheads.",
+  "field": "science",
+  "date": {
+    "earliest": 2026.191781,
+    "latest": 2026.194521,
+    "best": 2026.193151,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nbus",
+      "src_nbidx"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Publication date. See the article’s opening estimate.",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

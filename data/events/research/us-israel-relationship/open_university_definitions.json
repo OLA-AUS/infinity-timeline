@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "open_university_definitions",
+  "title": "The Open University announces adoption of IHRA and JDA",
+  "summary": "The Open University said it had adopted both texts as guides after approval by its Senate and Council. The Senate had debated and voted on the recommendation on April 21.",
+  "field": "culture",
+  "date": {
+    "earliest": 2021.416438,
+    "latest": 2021.419178,
+    "best": 2021.417808,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ouadopt",
+      "src_oumin"
+    ]
+  },
+  "topicIds": [
+    "antisemitism_definitions"
+  ],
+  "place": "United Kingdom",
+  "dateNote": "June 2 is the publication date of the university’s policy statement.",
+  "tags": [
+    "adl_history"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

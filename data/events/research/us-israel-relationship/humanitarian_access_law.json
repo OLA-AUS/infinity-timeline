@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "humanitarian_access_law",
+  "title": "Congress enacts humanitarian-assistance access restriction",
+  "summary": "Section 620I bars covered aid when the president learns that the recipient government restricts delivery of US humanitarian assistance. It allows a national-security exception and requires prior notice to specified committees.",
+  "field": "politics",
+  "date": {
+    "earliest": 1996.745902,
+    "latest": 1996.748634,
+    "best": 1996.747268,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_hrlaw"
+    ]
+  },
+  "topicIds": [
+    "ally_comparison"
+  ],
+  "place": "United States",
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

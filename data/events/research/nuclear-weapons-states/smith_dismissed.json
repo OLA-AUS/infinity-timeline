@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "smith_dismissed",
+  "title": "District court dismisses Smith nuclear-aid challenge",
+  "summary": "The court held that Grant Smith lacked standing to obtain the requested relief. It did not decide whether Israel-related aid violated the nuclear-transfer statutes.",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.156164,
+    "latest": 2017.158904,
+    "best": 2017.157534,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_case2"
+    ]
+  },
+  "topicIds": [
+    "nuclear_law_and_aid"
+  ],
+  "place": "Washington, D.C.",
+  "tags": [
+    "aid_law"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

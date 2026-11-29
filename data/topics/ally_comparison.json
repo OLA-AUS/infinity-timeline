@@ -1,0 +1,141 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "ally_comparison",
+  "title": "Treatment of other partners",
+  "question": "Which benefits, restrictions and diplomatic interventions distinguish Israel from other recipients?",
+  "summary": "FY2023 ratios use the same US ledger. Germany and Poland are individual NATO examples, and NATO is also a category for arms-sale review.",
+  "eventIds": [
+    "early_fmf",
+    "mnna_original",
+    "qme_law",
+    "gaza_veto",
+    "us_review_gaza",
+    "economic_comparison_egypt",
+    "aid_ratio_isr",
+    "aid_ratio_egy",
+    "aid_ratio_jor",
+    "aid_ratio_ukr",
+    "aid_ratio_twn",
+    "aid_ratio_kor",
+    "aid_ratio_jpn",
+    "aid_ratio_deu",
+    "aid_ratio_pol",
+    "egypt_account",
+    "ukraine_monitoring",
+    "appropriation_2026",
+    "taiwan_review",
+    "historical_veto_count",
+    "humanitarian_access_law"
+  ],
+  "claims": [
+    {
+      "id": "claim_unique_procurement",
+      "text": "The Obama administration identified Israel’s permission to spend 26.3% of its annual FMF domestically under the previous agreement as unique.",
+      "claimant": {
+        "id": "claimant_obama_white_house",
+        "name": "Obama White House",
+        "kind": "government",
+        "description": "US signatory explaining the 2016 memorandum.",
+        "source": "src_mou"
+      },
+      "madeAt": 2016,
+      "steelman": "An exception covering purchases inside the recipient country and early transfer with interest are concrete advantages, each independently testable.",
+      "falsifiableBy": "Compare all contemporaneous FMF agreements and disbursement records, including waivers, annual exceptions and interest-account terms.",
+      "evidence": [
+        {
+          "id": "claim_unique_procurement_ev1",
+          "sourceId": "src_mou",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "States the old 26.3% allowance and the phaseout. This is a procurement permission, not a measured US-contractor revenue share. (Paragraph on off-shore procurement)"
+        },
+        {
+          "id": "claim_unique_procurement_ev2",
+          "sourceId": "src_aid",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Documents regular early transfer and elimination of offshore procurement in FY2028. (Early Transfer and Interest-Bearing Account; MOU phaseout)"
+        },
+        {
+          "id": "claim_unique_procurement_ev3",
+          "sourceId": "src_mnna",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Egypt, Japan and South Korea share the designated legal category. This narrows broader claims about uniqueness. (Subsection (b))"
+        },
+        {
+          "id": "claim_unique_procurement_ev4",
+          "sourceId": "src_qme",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "QME concerns a specific statutory comparison in the Middle East; it cannot establish equal or unequal treatment across all aid instruments. (Section 201)"
+        },
+        {
+          "id": "claim_unique_procurement_ev5",
+          "sourceId": "src_egyterms",
+          "direction": "against",
+          "relevance": 0.92,
+          "note": "Egypt previously received early FMF deposits and earned interest. This limits the claim of exceptional treatment to particular benefits and periods. (Section on early disbursement and interest-bearing account)"
+        },
+        {
+          "id": "claim_unique_procurement_ev6",
+          "sourceId": "src_armreview",
+          "direction": "against",
+          "relevance": 0.65,
+          "note": "The expedited 15-day review period also applies to NATO, NATO members, Japan and South Korea, among others. The ordinary period is 30 days. (§2776(b)(1))"
+        }
+      ]
+    },
+    {
+      "id": "claim_conditions_enforcement",
+      "text": "The independent NSM-20 task force argued that the available evidence undermined Israel’s assurances on use of US arms and humanitarian access.",
+      "claimant": {
+        "id": "claimant_independent_task_force_on_the_application_of_nsm_20_to_israe",
+        "name": "Independent Task Force on the Application of NSM-20 to Israel",
+        "kind": "institution",
+        "description": "Policy and legal experts evaluating the assurances to the US government.",
+        "source": "src_ford"
+      },
+      "madeAt": 2024,
+      "steelman": "If credible incidents are omitted from review or accountability is delayed, accepting general assurances may permit continued transfers despite evidence relevant under US law.",
+      "falsifiableBy": "Compare incident files, evidence attribution, agency findings, access records and remedial actions to the requirements of each applicable statute.",
+      "evidence": [
+        {
+          "id": "claim_conditions_enforcement_ev1",
+          "sourceId": "src_ford",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Examines the credibility of assurances against reported events. (Conclusions and humanitarian access analysis)"
+        },
+        {
+          "id": "claim_conditions_enforcement_ev2",
+          "sourceId": "src_gao",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Finds that the civilian-harm reporting process excluded outside submissions and had unresolved assessments. (Highlights and recommendations)"
+        },
+        {
+          "id": "claim_conditions_enforcement_ev3",
+          "sourceId": "src_aid",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Documents the executive’s contrary assessment permitting transfers to continue and the limits of the public record. (NSM-20 report and Section 620I)"
+        },
+        {
+          "id": "claim_conditions_enforcement_ev4",
+          "sourceId": "src_leahy",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Credible information about a particular unit and remediation matter for this distinct aid restriction. (Subsections (a), (b) and (d))"
+        },
+        {
+          "id": "claim_conditions_enforcement_ev5",
+          "sourceId": "src_eums",
+          "direction": "against",
+          "relevance": 0.55,
+          "note": "The monitoring statute defines what officials are to check and qualifies some obligations by practicability. Imperfect monitoring does not establish misuse in a particular incident. (§2785(a)(1)–(2))"
+        }
+      ]
+    }
+  ]
+}

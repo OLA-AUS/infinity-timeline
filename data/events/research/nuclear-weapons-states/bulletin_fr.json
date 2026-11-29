@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "bulletin_fr",
+  "title": "Nuclear Notebook publishes French arsenal estimate",
+  "summary": "The authors reported about 290 stockpiled warheads and about 80 additional retired warheads, giving a total inventory of about 370.",
+  "field": "science",
+  "date": {
+    "earliest": 2025.534247,
+    "latest": 2025.536986,
+    "best": 2025.535616,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nbfr",
+      "src_nbidx"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Publication date. See the article’s opening estimate.",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

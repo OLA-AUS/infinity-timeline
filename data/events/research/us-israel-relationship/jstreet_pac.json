@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "jstreet_pac",
+  "title": "JStreetPAC established",
+  "summary": "J Street dates the establishment of its federal PAC to 2008 and describes it as supporting candidates who favor US diplomatic engagement.",
+  "field": "politics",
+  "date": {
+    "earliest": 2008,
+    "latest": 2009,
+    "best": 2008.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_jstart"
+    ]
+  },
+  "topicIds": [],
+  "tags": [
+    "lobbying_and_elections"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

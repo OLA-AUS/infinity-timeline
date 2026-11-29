@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "smith_affirmed",
+  "title": "DC Circuit affirms dismissal",
+  "summary": "The court affirmed for lack of standing, including failure to establish a concrete injury from aid to Israel.",
+  "field": "politics",
+  "date": {
+    "earliest": 2018.180822,
+    "latest": 2018.183562,
+    "best": 2018.182192,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_case"
+    ]
+  },
+  "topicIds": [
+    "nuclear_law_and_aid"
+  ],
+  "links": [
+    {
+      "to": "smith_dismissed",
+      "type": "response_to",
+      "note": "The appeal concerned the district court’s dismissal.",
+      "sources": [
+        "src_case"
+      ]
+    }
+  ],
+  "place": "Washington, D.C.",
+  "tags": [
+    "aid_law"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "second_mou",
+  "title": "Second ten-year military aid memorandum signed",
+  "summary": "The FY2009–2018 framework committed the governments politically to nominal US$30 billion in military assistance.",
+  "field": "politics",
+  "date": {
+    "earliest": 2007.621918,
+    "latest": 2007.624658,
+    "best": 2007.623288,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_aid",
+      "src_next"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "third_mou",
+      "type": "led_to",
+      "note": "The 2016 memorandum succeeded the previous financing framework after FY2018.",
+      "sources": [
+        "src_mou"
+      ]
+    }
+  ],
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

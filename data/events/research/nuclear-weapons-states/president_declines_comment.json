@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "president_declines_comment",
+  "title": "Obama declines to comment on Israel’s nuclear program",
+  "summary": "Asked whether he would call on Israel to declare a program and sign the NPT, Obama declined to comment on Israel’s program and reiterated general support for NPT participation.",
+  "field": "politics",
+  "date": {
+    "earliest": 2010.279452,
+    "latest": 2010.282192,
+    "best": 2010.280822,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_obnuc"
+    ]
+  },
+  "topicIds": [
+    "nuclear_ambiguity"
+  ],
+  "place": "Washington, D.C.",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

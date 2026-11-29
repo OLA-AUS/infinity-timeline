@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gaza_veto",
+  "title": "US vetoes draft Gaza ceasefire resolution",
+  "summary": "The other 14 Council members voted in favour; Reuters counted six US vetoes over the Gaza war through this vote. The UN’s 2025 review identifies two failed drafts under the Palestinian-question agenda item that calendar year.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.712329,
+    "latest": 2025.715068,
+    "best": 2025.713699,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_vnum",
+      "src_vet25"
+    ]
+  },
+  "topicIds": [
+    "ally_comparison"
+  ],
+  "place": "United Nations, New York",
+  "tags": [
+    "us_israel_diplomatic_milestones"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "global_inventory",
+  "title": "Global nuclear inventory estimates",
+  "summary": "SIPRI and FAS each put total inventory at approximately 12,187 and military stockpiles at 9,745. SIPRI reports 4,012 deployed; FAS prose gives 3,912, while its table separately gives approximately 3,912 strategic and 100 nonstrategic deployed.",
+  "field": "science",
+  "date": {
+    "earliest": 2026,
+    "latest": 2026.084932,
+    "best": 2026.042466,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_nuke",
+      "src_sipauthor",
+      "src_fas"
+    ]
+  },
+  "topicIds": [],
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

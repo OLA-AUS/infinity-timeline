@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "iran_verification_limits",
+  "title": "IAEA reports limits on verifying Iran’s program",
+  "summary": "The Director General reported that the Agency lacked access and information needed to verify the status of facilities affected by the June 2025 attacks and their associated nuclear material.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.156164,
+    "latest": 2026.158904,
+    "best": 2026.157534,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_iair2"
+    ]
+  },
+  "topicIds": [],
+  "tags": [
+    "iran_program",
+    "non_proliferation_treaties"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "first_test_india",
+  "title": "India conducts its first nuclear test",
+  "summary": "The dated test chronology records the first nuclear explosion conducted by India.",
+  "field": "science",
+  "date": {
+    "earliest": 1974.375342,
+    "latest": 1974.378082,
+    "best": 1974.376712,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_dates"
+    ]
+  },
+  "topicIds": [],
+  "place": "India",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

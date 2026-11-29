@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_strategy_defs",
+  "title": "US national strategy discusses IHRA and Nexus",
+  "summary": "The Biden administration described US adoption of the IHRA definition and welcomed the Nexus Document as a contribution. Senate testimony later examined the distinction.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.394521,
+    "latest": 2023.39726,
+    "best": 2023.39589,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_usstrategy",
+      "src_condefs"
+    ]
+  },
+  "topicIds": [
+    "antisemitism_definitions"
+  ],
+  "tags": [
+    "adl_history"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

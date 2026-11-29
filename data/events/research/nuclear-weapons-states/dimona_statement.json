@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "dimona_statement",
+  "title": "Ben-Gurion acknowledges reactor to Knesset",
+  "summary": "David Ben-Gurion publicly described the reactor as serving peaceful research.",
+  "field": "politics",
+  "date": {
+    "earliest": 1960.969945,
+    "latest": 1960.972678,
+    "best": 1960.971311,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_dim"
+    ]
+  },
+  "topicIds": [
+    "nuclear_ambiguity"
+  ],
+  "place": "Israel",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

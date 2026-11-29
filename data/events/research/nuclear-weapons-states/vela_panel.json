@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "vela_panel",
+  "title": "US transmits ad hoc panel report to UN",
+  "summary": "The panel judged a non-nuclear explanation more probable while leaving a nuclear event possible.",
+  "field": "science",
+  "date": {
+    "earliest": 1980.551913,
+    "latest": 1980.554645,
+    "best": 1980.553279,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ruina"
+    ]
+  },
+  "topicIds": [
+    "vela_attribution"
+  ],
+  "links": [
+    {
+      "to": "vela_flash",
+      "type": "response_to",
+      "note": "The panel investigated this observation.",
+      "sources": [
+        "src_ruina"
+      ]
+    }
+  ],
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

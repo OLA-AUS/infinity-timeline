@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "udp_primary_2022",
+  "title": "UDP filing records Maryland primary expenditures",
+  "summary": "Page 1 reports nominal US$252,759.15 for television ads opposing Donna Edwards in the MD-04 primary and $402,808.07 for ads supporting Glenn Ivey. The FEC reports $26,118,700.49 of independent expenditures across the committee’s 2022 coverage period, including any non-primary spending.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.493151,
+    "latest": 2022.49589,
+    "best": 2022.494521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_p22",
+      "src_ie22"
+    ]
+  },
+  "topicIds": [],
+  "tags": [
+    "lobbying_and_elections"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

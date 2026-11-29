@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "npt_signature",
+  "title": "NPT opens for signature",
+  "summary": "The treaty opened for signature in London, Moscow and Washington. Article IX(3) defines a nuclear-weapon state for treaty purposes as one that manufactured and exploded a nuclear weapon or other nuclear explosive device before January 1, 1967.",
+  "field": "politics",
+  "date": {
+    "earliest": 1968.497268,
+    "latest": 1968.5,
+    "best": 1968.498634,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_dated",
+      "src_npt"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "npt_force",
+      "type": "led_to",
+      "note": "Entry into force followed signature and the required ratifications.",
+      "sources": [
+        "src_dated"
+      ]
+    }
+  ],
+  "tags": [
+    "non_proliferation_treaties"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29",
+    "qid": "Q186444"
+  }
+}

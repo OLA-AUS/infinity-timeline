@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "dprk_withdrawal",
+  "title": "North Korea announces withdrawal from NPT",
+  "summary": "Pyongyang said withdrawal would take effect the next day, counting notice previously given in 1993. Other interpretations question whether this satisfied Article X.",
+  "field": "politics",
+  "date": {
+    "earliest": 2003.024658,
+    "latest": 2003.027397,
+    "best": 2003.026027,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_npt"
+    ]
+  },
+  "topicIds": [],
+  "place": "North Korea",
+  "tags": [
+    "non_proliferation_treaties"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

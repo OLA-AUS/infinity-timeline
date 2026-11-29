@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aipac_policy",
+  "title": "AIPAC urges Congress to fulfill security commitments",
+  "summary": "AIPAC urged Congress to fund the current memorandum and presented US procurement and defensive cooperation as reasons to sustain assistance.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.320548,
+    "latest": 2026.323288,
+    "best": 2026.321918,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_aipnew"
+    ]
+  },
+  "topicIds": [
+    "aid_future"
+  ],
+  "tags": [
+    "lobbying_and_elections",
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

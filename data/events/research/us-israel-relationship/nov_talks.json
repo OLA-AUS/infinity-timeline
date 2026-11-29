@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "nov_talks",
+  "title": "Officials give differing accounts of aid transition",
+  "summary": "The Times of Israel reported that US and Israeli officials expected assistance to continue during a transition, following Trump’s public remarks suggesting an earlier cutoff. Its sources reported that a successor memorandum had not been agreed as of publication.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.865753,
+    "latest": 2026.868493,
+    "best": 2026.867123,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_late",
+      "src_next"
+    ]
+  },
+  "topicIds": [
+    "aid_future"
+  ],
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

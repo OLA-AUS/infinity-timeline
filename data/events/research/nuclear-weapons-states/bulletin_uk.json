@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "bulletin_uk",
+  "title": "Nuclear Notebook publishes United Kingdom arsenal estimate",
+  "summary": "The authors reported a long-standing stockpile of about 225 warheads which the authors assessed was increasing.",
+  "field": "science",
+  "date": {
+    "earliest": 2024.863388,
+    "latest": 2024.86612,
+    "best": 2024.864754,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nbuk",
+      "src_nbidx"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Publication date. See the article’s opening estimate.",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

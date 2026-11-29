@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "jda_definition",
+  "title": "Scholars launch Jerusalem Declaration",
+  "summary": "The signatories published a definition and guidelines addressing both anti-Jewish discrimination and political speech on Israel and Palestine.",
+  "field": "culture",
+  "date": {
+    "earliest": 2021.227397,
+    "latest": 2021.230137,
+    "best": 2021.228767,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_jd"
+    ]
+  },
+  "topicIds": [
+    "antisemitism_definitions"
+  ],
+  "tags": [
+    "adl_history"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

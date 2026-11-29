@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "first_test_france",
+  "title": "France conducts its first nuclear test",
+  "summary": "The dated test chronology records the first nuclear explosion conducted by France.",
+  "field": "science",
+  "date": {
+    "earliest": 1960.117486,
+    "latest": 1960.120219,
+    "best": 1960.118852,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_dates"
+    ]
+  },
+  "topicIds": [],
+  "place": "Algeria",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

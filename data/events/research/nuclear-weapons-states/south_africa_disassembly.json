@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "south_africa_disassembly",
+  "title": "South African president orders dismantlement",
+  "summary": "The president ordered the destruction of six completed nuclear devices and an incomplete seventh, according to the IAEA verification chronology.",
+  "field": "politics",
+  "date": {
+    "earliest": 1990.153425,
+    "latest": 1990.156164,
+    "best": 1990.154795,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_saver"
+    ]
+  },
+  "topicIds": [],
+  "place": "South Africa",
+  "tags": [
+    "states_that_gave_up_nuclear_weapons"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

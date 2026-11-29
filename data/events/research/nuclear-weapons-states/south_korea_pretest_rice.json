@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "south_korea_pretest_rice",
+  "title": "South Korea ships rice to North Korea before the first nuclear test",
+  "summary": "The US agricultural attaché’s table records shipments of 400,000 metric tons of domestic rice from South Korea to North Korea during calendar 2005. The separately recorded 2007 energy assistance is a different commodity.",
+  "field": "economics",
+  "date": {
+    "earliest": 2005,
+    "latest": 2006,
+    "best": 2005.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_kfood"
+    ]
+  },
+  "topicIds": [
+    "aid_after_nuclear_milestones"
+  ],
+  "place": "Korean Peninsula",
+  "tags": [
+    "aid_comparison"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

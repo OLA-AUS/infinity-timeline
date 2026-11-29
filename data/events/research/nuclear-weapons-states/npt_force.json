@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "npt_force",
+  "title": "NPT enters into force",
+  "summary": "The treaty entered into force; India, Israel, Pakistan and South Sudan are outside the treaty, and the status of North Korea’s announced withdrawal has been disputed.",
+  "field": "politics",
+  "date": {
+    "earliest": 1970.172603,
+    "latest": 1970.175342,
+    "best": 1970.173973,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_dated",
+      "src_npt"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "The nonparty list describes the source’s contemporary status, not the diplomatic map of 1970.",
+  "tags": [
+    "non_proliferation_treaties"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

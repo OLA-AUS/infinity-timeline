@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "first_test_ussr",
+  "title": "Soviet Union conducts its first nuclear test",
+  "summary": "The dated test chronology records the first nuclear explosion conducted by the Soviet Union.",
+  "field": "science",
+  "date": {
+    "earliest": 1949.657534,
+    "latest": 1949.660274,
+    "best": 1949.658904,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_test",
+      "src_dates"
+    ]
+  },
+  "topicIds": [],
+  "place": "Semipalatinsk, Kazakh SSR",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

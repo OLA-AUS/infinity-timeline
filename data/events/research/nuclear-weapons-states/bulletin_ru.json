@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "bulletin_ru",
+  "title": "Nuclear Notebook publishes Russian arsenal estimate",
+  "summary": "The authors reported a stockpile of about 4,400 warheads as of March 2026.",
+  "field": "science",
+  "date": {
+    "earliest": 2026.364384,
+    "latest": 2026.367123,
+    "best": 2026.365753,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nbru",
+      "src_nbidx"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Publication date. See the article’s opening estimate.",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

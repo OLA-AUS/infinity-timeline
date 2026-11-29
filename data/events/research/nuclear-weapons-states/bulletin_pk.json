@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "bulletin_pk",
+  "title": "Nuclear Notebook publishes Pakistan arsenal estimate",
+  "summary": "The authors reported an estimated stockpile of about 170 warheads.",
+  "field": "science",
+  "date": {
+    "earliest": 2025.673973,
+    "latest": 2025.676712,
+    "best": 2025.675342,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nbpk",
+      "src_nbidx"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Publication date. See the article’s opening estimate.",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

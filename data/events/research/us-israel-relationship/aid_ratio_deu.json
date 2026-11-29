@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_ratio_deu",
+  "title": "Germany in the FY2023 US aid ledger",
+  "summary": "The ledger records nominal US$758 in FY2023 country-attributed obligations. Dividing by 83,287,273 residents or by calendar-2023 GDP of US$4,562,207,532,490.28 gives US$0.000009101 per resident and 1.661e-8% of GDP.",
+  "field": "economics",
+  "date": {
+    "earliest": 2023.745205,
+    "latest": 2023.747945,
+    "best": 2023.746575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_green",
+      "src_pop",
+      "src_gdp",
+      "src_defnato"
+    ]
+  },
+  "topicIds": [
+    "ally_comparison"
+  ],
+  "place": "Germany",
+  "dateNote": "US fiscal year ending September 30; ratios use calendar-year denominators. Country-attributed obligations omit region-coded programs, domestic troop and base costs, and assistance booked in other accounts. Population and GDP are published statistical estimates. NATO’s national and common funding measures are documented separately by the alliance.",
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -24,7 +24,12 @@ if (i > 0) {
 const inCI = !!process.env.GITHUB_ACTIONS;
 const BLOCKED = new Set([401, 403, 405, 406, 418, 429, 451, 503, 999]);
 // Network trouble that doesn't show the page is missing: slow sites and certificate problems.
-const UNSURE = /^(TimeoutError|AbortError|ETIMEDOUT|ECONNRESET|UND_ERR_CONNECT_TIMEOUT|UND_ERR_SOCKET|CERT_|UNABLE_TO_VERIFY|DEPTH_ZERO|SELF_SIGNED|ERR_TLS)/;
+const UNSURE = /^(TimeoutError|AbortError|ETIMEDOUT|ECONNRESET|EAI_AGAIN|UND_ERR_CONNECT_TIMEOUT|UND_ERR_SOCKET|CERT_|UNABLE_TO_VERIFY|DEPTH_ZERO|SELF_SIGNED|ERR_TLS)/;
+// Links a person has confirmed by hand when the site won't answer the check (research/link-checks.json).
+const HAND = (() => {
+  const f = path.join(ROOT, 'research/link-checks.json');
+  return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).links ?? {} : {};
+})();
 
 async function check(url) {
   const opts = { redirect: 'follow', signal: AbortSignal.timeout(25000), headers: { 'User-Agent': 'InfinityTimeline-source-check/1.0 (+https://github.com/OLA-AUS/infinity-timeline)', Accept: 'text/html,application/pdf,*/*' } };
@@ -45,6 +50,10 @@ for (const rel of files) {
   const status = await check(s.url);
   if (typeof status === 'number' && status < 400) {
     console.log(`✓ ${s.id} (${status})`);
+  } else if (HAND[s.url]) {
+    warned++;
+    const msg = `${s.url} answered ${status}, but was checked by hand: ${HAND[s.url]}`;
+    console.log(inCI ? `::warning file=${rel}::${msg}` : `⚠ ${s.id}: ${msg}`);
   } else if ((typeof status === 'number' && BLOCKED.has(status)) || UNSURE.test(String(status))) {
     warned++;
     const msg = typeof status === 'number'

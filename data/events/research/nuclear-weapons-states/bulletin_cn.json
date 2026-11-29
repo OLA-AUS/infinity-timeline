@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "bulletin_cn",
+  "title": "Nuclear Notebook publishes Chinese arsenal estimate",
+  "summary": "The authors reported about 620 warheads.",
+  "field": "science",
+  "date": {
+    "earliest": 2026.515068,
+    "latest": 2026.517808,
+    "best": 2026.516438,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nbcn",
+      "src_nbidx"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Publication date. See the article’s opening estimate.",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

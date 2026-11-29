@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ap_spending_poll",
+  "title": "AP-NORC measures perceived military spending",
+  "summary": "Among US adults surveyed September 12–16, 41% said spending on aid to Israel’s military was too much, 39% about right and 13% too little. In February 2024 those figures were 39%, 39% and 19%, and in November 2023 they were 43%, 38% and 15%.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.70765,
+    "latest": 2024.710383,
+    "best": 2024.709016,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ap"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Date is the final field day of the latest wave. Percentages are the published categories, without renormalization.",
+  "tags": [
+    "us_public_opinion_on_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

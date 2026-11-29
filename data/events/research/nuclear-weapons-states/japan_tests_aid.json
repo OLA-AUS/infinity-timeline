@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "japan_tests_aid",
+  "title": "Japan suspends new yen loans after South Asian tests",
+  "summary": "Japan reported suspending new yen loans to India and Pakistan after their tests. Its net ODA disbursements in nominal US$ millions nevertheless rose from 491.80 in 1997 to 504.95 in 1998 for India, and from 92.16 to 491.54 for Pakistan.",
+  "field": "economics",
+  "date": {
+    "earliest": 1998,
+    "latest": 1999,
+    "best": 1998.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_jp",
+      "src_jptable"
+    ]
+  },
+  "topicIds": [
+    "aid_after_nuclear_milestones"
+  ],
+  "dateNote": "Calendar-year disbursements include technical cooperation, grants and net loan flows, including flows on earlier commitments. The statistical appendix ends in the test year.",
+  "tags": [
+    "aid_comparison"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

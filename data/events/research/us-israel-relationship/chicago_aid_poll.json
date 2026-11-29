@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "chicago_aid_poll",
+  "title": "Chicago Council reports divisions within parties",
+  "summary": "In the July 18–30 survey, 60% of liberal Democrats and 26% of moderate Democrats said Israel received too much military aid. Among MAGA and non-MAGA Republicans, 48% and 41% respectively said the amount was right.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.764384,
+    "latest": 2025.767123,
+    "best": 2025.765753,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_chi"
+    ]
+  },
+  "topicIds": [],
+  "tags": [
+    "us_public_opinion_on_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

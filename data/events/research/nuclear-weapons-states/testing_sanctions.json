@@ -1,0 +1,49 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "testing_sanctions",
+  "title": "US imposes post-test sanctions on India and Pakistan",
+  "summary": "After presidential determinations concerning the May tests, the United States imposed sanctions under the Arms Export Control Act. Congressional relief and later presidential waivers altered the scope of the restrictions.",
+  "field": "politics",
+  "date": {
+    "earliest": 1998.328767,
+    "latest": 1998.413699,
+    "best": 1998.371233,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_press",
+      "src_glenn",
+      "src_resmand"
+    ]
+  },
+  "topicIds": [
+    "nuclear_law_and_aid",
+    "aid_after_nuclear_milestones"
+  ],
+  "links": [
+    {
+      "to": "india_test_series",
+      "type": "response_to",
+      "note": "US sanctions followed the Indian tests.",
+      "sources": [
+        "src_press"
+      ]
+    },
+    {
+      "to": "first_test_pakistan",
+      "type": "response_to",
+      "note": "US sanctions also followed the Pakistani tests.",
+      "sources": [
+        "src_press"
+      ]
+    }
+  ],
+  "tags": [
+    "aid_law"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

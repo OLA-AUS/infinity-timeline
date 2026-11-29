@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ihra_definition",
+  "title": "IHRA plenary adopts working definition",
+  "summary": "The IHRA adopted a nonbinding working definition of antisemitism at its Bucharest plenary.",
+  "field": "culture",
+  "date": {
+    "earliest": 2016.398907,
+    "latest": 2016.401639,
+    "best": 2016.400273,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ih",
+      "src_condefs",
+      "src_ihraeu"
+    ]
+  },
+  "topicIds": [
+    "antisemitism_definitions"
+  ],
+  "place": "Bucharest",
+  "tags": [
+    "adl_history"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

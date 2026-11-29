@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_review_gaza",
+  "title": "State Department reviews Israel’s assurances under NSM-20",
+  "summary": "The administration assessed that US-origin weapons likely had been used in some instances inconsistently with humanitarian-law obligations or civilian-harm practices and accepted assurances for continued transfers. An independent task force had reached a different assessment.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.330601,
+    "latest": 2024.415301,
+    "best": 2024.372951,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_aid",
+      "src_ford"
+    ]
+  },
+  "topicIds": [
+    "ally_comparison"
+  ],
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

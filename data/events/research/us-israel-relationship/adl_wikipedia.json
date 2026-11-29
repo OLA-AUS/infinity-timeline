@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "adl_wikipedia",
+  "title": "Wikimedia reports outcome of volunteer source review",
+  "summary": "The Foundation reported that volunteers deemed ADL generally unreliable on Israel–Palestine and generally citable on antisemitism, with exceptions and qualifications for its hate-symbols database. Discussions began April 6; the Foundation did not decide the outcome.",
+  "field": "culture",
+  "date": {
+    "earliest": 2024.483607,
+    "latest": 2024.486339,
+    "best": 2024.484973,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wm",
+      "src_wiki"
+    ]
+  },
+  "topicIds": [
+    "adl_reliability"
+  ],
+  "dateNote": "Date is the Foundation’s clarification. The June 19 CNN story describes an earlier stage.",
+  "tags": [
+    "adl_history"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

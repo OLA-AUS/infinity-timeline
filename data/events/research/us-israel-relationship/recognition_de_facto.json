@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "recognition_de_facto",
+  "title": "Truman recognizes Israel’s provisional government",
+  "summary": "The United States recognized the provisional government as the de facto authority of the new State of Israel.",
+  "field": "politics",
+  "date": {
+    "earliest": 1948.36612,
+    "latest": 1948.368852,
+    "best": 1948.367486,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_rec"
+    ]
+  },
+  "topicIds": [],
+  "place": "Washington, D.C.",
+  "tags": [
+    "us_israel_diplomatic_milestones"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

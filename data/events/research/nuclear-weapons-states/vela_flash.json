@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "vela_flash",
+  "title": "Vela satellite records South Atlantic signal",
+  "summary": "A satellite recorded an optical signal in the far southern Atlantic. US intelligence officials, a White House panel and later researchers differed over its origin.",
+  "field": "science",
+  "date": {
+    "earliest": 1979.723288,
+    "latest": 1979.726027,
+    "best": 1979.724658,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_vela2",
+      "src_ruina",
+      "src_velasci"
+    ]
+  },
+  "topicIds": [
+    "vela_attribution"
+  ],
+  "place": "South Atlantic",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

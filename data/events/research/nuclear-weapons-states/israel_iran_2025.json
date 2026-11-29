@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "israel_iran_2025",
+  "title": "Israel begins strikes in Iran",
+  "summary": "Israel began strikes on Iran, including its nuclear program. The UK Commons Library describes the competing official accounts and uncertainty over effects.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.446575,
+    "latest": 2025.449315,
+    "best": 2025.447945,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_iranuk",
+      "src_iran"
+    ]
+  },
+  "topicIds": [],
+  "place": "Iran",
+  "tags": [
+    "iran_program"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,3833 @@
+{
+ "bundle": "nuclear-weapons-states",
+ "researchedAt": "2026-11-29",
+ "scope": "Public nuclear history, treaty status, arsenal estimates, sanctions, disarmament and disputed interpretations through November 2026. Separate entries distinguish observations, legal determinations, stockpile estimates and changes in assistance.",
+ "sources": [
+  {
+   "id": "src_nuclear_green",
+   "title": "US foreign assistance country summary, historical snapshot (current_amount)",
+   "type": "primary_document",
+   "authors": [
+    "US Department of State",
+    "US Agency for International Development"
+   ],
+   "publisher": "US Department of State and USAID, replication copy",
+   "publishedAt": null,
+   "url": "https://github.com/jacqpark/Aid-Lending-and-TRIPS-RIO/blob/main/us_foreign_aid_country.csv",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "United States federal appropriations"
+   ],
+   "notes": "Country summary CSV opened in the replication repository, git blob aabe88775de249f1cb156914f2b6638a014940c2. Use Transaction Type ID 2, Obligations, and current_amount (nominal USD), not requests or disbursements. The official dataset provenance is independently documented in src_nuclear_dat2. Revisions and coverage of defense accounts can change comparisons."
+  },
+  {
+   "id": "src_nuclear_dat2",
+   "title": "US Foreign Assistance, archived ForeignAssistance.gov data",
+   "type": "reference_work",
+   "authors": [
+    "US Department of State",
+    "US Agency for International Development"
+   ],
+   "publisher": "DataLumos, University of Michigan ICPSR",
+   "publishedAt": null,
+   "url": "https://doi.org/10.3886/E220227V2",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Archive catalogue identifies the original public agencies and dataset. The numerical rows used here are in src_nuclear_green, from a separately hosted snapshot. A specific sponsor for this item was not verified. Link changed on import from https://www.datalumos.org/datalumos/project/220227/version/V2/view (blocked to checks) to a confirmed address for the same record."
+  },
+  {
+   "id": "src_test",
+   "title": "International Day against Nuclear Tests",
+   "type": "reference_work",
+   "authors": [
+    "CTBTO Preparatory Commission"
+   ],
+   "publisher": "CTBTO Preparatory Commission",
+   "publishedAt": null,
+   "url": "https://www.ctbto.org/news-and-events/international-day-against-nuclear-tests",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Institution responsible for the test-ban verification framework. Its retrospective supplies the first US and Soviet dates. A specific sponsor for this item was not verified."
+  },
+  {
+   "id": "src_dates",
+   "title": "The Nuclear Testing Tally",
+   "type": "reference_work",
+   "authors": [
+    "Arms Control Association"
+   ],
+   "publisher": "Arms Control Association",
+   "publishedAt": 2025,
+   "url": "https://www.armscontrol.org/factsheets/nuclear-testing-tally",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Arms-control advocacy organization. October 2025 review, country-by-country chronology; cross-check South Asian dates against src_resmand and initial US/Soviet dates against src_test. A specific sponsor for this item was not verified."
+  },
+  {
+   "id": "src_resmand",
+   "title": "Security Council resolution 1172 (1998)",
+   "type": "primary_document",
+   "authors": [
+    "United Nations Security Council"
+   ],
+   "publisher": "United Nations Security Council",
+   "publishedAt": 1998,
+   "url": "https://mandates.un.org/mandate/S/RES/1172%281998%29",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "United Nations"
+   ],
+   "notes": "Mandate registry entry for the resolution. Identifies each of the four test dates."
+  },
+  {
+   "id": "src_dated",
+   "title": "Treaty on the Non-Proliferation of Nuclear Weapons, UNTS 729",
+   "type": "primary_document",
+   "authors": [
+    "United Nations Treaty Collection"
+   ],
+   "publisher": "United Nations Treaty Collection",
+   "publishedAt": 1968,
+   "url": "https://treaties.un.org/pages/showDetails.aspx?objid=08000002801d56c5",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "United Nations"
+   ],
+   "notes": "Depositary or treaty-registration record. Year is the instrument date; later status information is separately dated."
+  },
+  {
+   "id": "src_ct",
+   "title": "Comprehensive Nuclear-Test-Ban Treaty, depositary status",
+   "type": "primary_document",
+   "authors": [
+    "United Nations Treaty Collection"
+   ],
+   "publisher": "United Nations Treaty Collection",
+   "publishedAt": 1996,
+   "url": "https://treaties-prod.un.org/Pages/ViewDetails.aspx?chapter=26&clang=_en&mtdsg_no=XXVI-4&src=TREATY",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "United Nations"
+   ],
+   "notes": "Depositary or treaty-registration record. Year is the instrument date; later status information is separately dated."
+  },
+  {
+   "id": "src_tban",
+   "title": "Treaty on the Prohibition of Nuclear Weapons, depositary status",
+   "type": "primary_document",
+   "authors": [
+    "United Nations Treaty Collection"
+   ],
+   "publisher": "United Nations Treaty Collection",
+   "publishedAt": 2017,
+   "url": "https://treaties-prod.un.org/Pages/ViewDetails.aspx?chapter=26&clang=_en&mtdsg_no=XXVI-9&src=TREATY",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "United Nations"
+   ],
+   "notes": "Depositary or treaty-registration record. Year is the instrument date; later status information is separately dated."
+  },
+  {
+   "id": "src_budtext",
+   "title": "Memorandum on security assurances in connection with Ukraine’s accession to the NPT",
+   "type": "primary_document",
+   "authors": [
+    "United Nations Treaty Collection"
+   ],
+   "publisher": "United Nations Treaty Collection",
+   "publishedAt": 1994,
+   "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280401fbb",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "United Nations"
+   ],
+   "notes": "Depositary or treaty-registration record. Year is the instrument date; later status information is separately dated."
+  },
+  {
+   "id": "src_npt",
+   "title": "The Nuclear Nonproliferation Treaty (NPT) at a Glance",
+   "type": "reference_work",
+   "authors": [
+    "Arms Control Association"
+   ],
+   "publisher": "Arms Control Association",
+   "publishedAt": null,
+   "url": "https://www.armscontrol.org/factsheets/nuclear-nonproliferation-treaty-npt-glance",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Arms-control advocacy organization. Footnote explains the disputed procedure for DPRK withdrawal. A specific sponsor for this item was not verified."
+  },
+  {
+   "id": "src_bud",
+   "title": "Ukraine, Nuclear Weapons, and Security Assurances at a Glance",
+   "type": "reference_work",
+   "authors": [
+    "Arms Control Association"
+   ],
+   "publisher": "Arms Control Association",
+   "publishedAt": null,
+   "url": "https://www.armscontrol.org/factsheets/ukraine-nuclear-weapons-and-security-assurances-glance",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Chronology distinguishes Soviet warheads stationed on territory, operational arrangements, physical transfer and security assurances. Compare treaty text src_budtext. A specific sponsor for this item was not verified."
+  },
+  {
+   "id": "src_lib",
+   "title": "Chronology of Libya’s Disarmament and Relations with the United States",
+   "type": "reference_work",
+   "authors": [
+    "Arms Control Association"
+   ],
+   "publisher": "Arms Control Association",
+   "publishedAt": null,
+   "url": "https://www.armscontrol.org/factsheets/chronology-libyas-disarmament-and-relations-united-states",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Separates the December 2003 announcement from inspections and removal. Discusses competing accounts of Libya’s motivation. A specific sponsor for this item was not verified."
+  },
+  {
+   "id": "src_saver",
+   "title": "Nuclear verification in South Africa",
+   "type": "primary_document",
+   "authors": [
+    "Adolf von Baeckmann",
+    "Garry Dillon",
+    "Demetrius Perricos"
+   ],
+   "publisher": "IAEA Bulletin",
+   "publishedAt": 1995,
+   "url": "https://www.iaea.org/sites/default/files/publications/magazines/bulletin/bull37-1/37105394248.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "International Atomic Energy Agency"
+   ],
+   "notes": "Account by participants in IAEA safeguards work. Describes what the inspectors could verify and dates of access."
+  },
+  {
+   "id": "src_fundarchive",
+   "title": "Funders and Supporters",
+   "type": "primary_document",
+   "authors": [
+    "National Security Archive"
+   ],
+   "publisher": "National Security Archive",
+   "publishedAt": null,
+   "url": "https://nsarchive.gwu.edu/about/funders-supporters",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Archive institutional roster lists philanthropic supporters. It does not allocate a particular donor to a particular historical record. A specific sponsor for this item was not verified."
+  },
+  {
+   "id": "src_nm",
+   "title": "Israel Crosses the Threshold II: The Nixon Administration Debates the Emergence of the Israeli Nuclear Program",
+   "type": "primary_document",
+   "authors": [
+    "William Burr",
+    "Avner Cohen"
+   ],
+   "publisher": "National Security Archive, George Washington University",
+   "publishedAt": 2014,
+   "url": "https://nsarchive2.gwu.edu/nukevault/ebb485/",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Carnegie Corporation of New York (Archive-level)",
+    "Arca Foundation (Archive-level)"
+   ],
+   "notes": "Edited declassified-document collection. Distinguish each numbered record’s originating agency from the editors’ interpretation. Institutional supporters are documented by src_fundarchive. For opposing Vela interpretations see src_ruina and src_velasci."
+  },
+  {
+   "id": "src_dim",
+   "title": "1960 Intelligence Report Said Israeli Nuclear Site Was for Weapons",
+   "type": "primary_document",
+   "authors": [
+    "William Burr",
+    "Avner Cohen"
+   ],
+   "publisher": "National Security Archive, George Washington University",
+   "publishedAt": 2024,
+   "url": "https://nsarchive.gwu.edu/briefing-book/nuclear-vault/2024-12-17/1960-intelligence-report-said-israeli-nuclear-site-was",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Carnegie Corporation of New York (Archive-level)",
+    "Arca Foundation (Archive-level)"
+   ],
+   "notes": "Edited declassified-document collection. Distinguish each numbered record’s originating agency from the editors’ interpretation. Institutional supporters are documented by src_fundarchive. For opposing Vela interpretations see src_ruina and src_velasci."
+  },
+  {
+   "id": "src_vela",
+   "title": "The Vela Incident: South Atlantic Mystery Flash in September 1979 Raised Questions about Nuclear Test",
+   "type": "primary_document",
+   "authors": [
+    "William Burr",
+    "Avner Cohen"
+   ],
+   "publisher": "National Security Archive, George Washington University",
+   "publishedAt": 2016,
+   "url": "https://nsarchive.gwu.edu/briefing-book/nuclear-vault/2016-12-06/vela-incident-south-atlantic-mystery-flash-september-1979-raised-questions-about-nuclear-test",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Carnegie Corporation of New York (Archive-level)",
+    "Arca Foundation (Archive-level)"
+   ],
+   "notes": "Edited declassified-document collection. Distinguish each numbered record’s originating agency from the editors’ interpretation. Institutional supporters are documented by src_fundarchive. For opposing Vela interpretations see src_ruina and src_velasci."
+  },
+  {
+   "id": "src_vela2",
+   "title": "The Vela Flash: Forty Years Ago",
+   "type": "primary_document",
+   "authors": [
+    "William Burr",
+    "Avner Cohen",
+    "Richard Wolfson"
+   ],
+   "publisher": "National Security Archive, George Washington University",
+   "publishedAt": 2019,
+   "url": "https://nsarchive.gwu.edu/briefing-book/nuclear-vault/2019-09-22/vela-flash-forty-years-ago",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Carnegie Corporation of New York (Archive-level)",
+    "Arca Foundation (Archive-level)"
+   ],
+   "notes": "Edited declassified-document collection. Distinguish each numbered record’s originating agency from the editors’ interpretation. Institutional supporters are documented by src_fundarchive. For opposing Vela interpretations see src_ruina and src_velasci."
+  },
+  {
+   "id": "src_van",
+   "title": "Israeli Nuclear Bombs",
+   "type": "journalism",
+   "authors": [
+    "The Washington Post"
+   ],
+   "publisher": "The Washington Post",
+   "publishedAt": 1986,
+   "url": "https://www.washingtonpost.com/archive/national/1986/10/06/israeli-nuclear-bombs/d6a143d7-bd2c-4baf-a1ca-b22ccfd765bb/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Contemporaneous account of the Sunday Times publication, attributing the disclosures to Vanunu and reporting an Israeli minister’s response. A specific sponsor for this item was not verified. Link not yet confirmed by hand: the Post archive times out for checks, and a web search found the paper covered the story on 6 Oct 1986 but not this page. The event also rests on src_bull."
+  },
+  {
+   "id": "src_legalps",
+   "title": "Israel’s Nuclear Opacity/Exemption: Should the World Continue to Support It? (NPT0048)",
+   "type": "primary_document",
+   "authors": [
+    "Avner Cohen"
+   ],
+   "publisher": "UK Parliament, House of Lords",
+   "publishedAt": 2019,
+   "url": "https://committees.parliament.uk/writtenevidence/100021/pdf/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Written evidence by a Middlebury Institute scholar, received March 5. His policy recommendation is his own, not a finding of Parliament. A specific sponsor for this item was not verified."
+  },
+  {
+   "id": "src_ruina",
+   "title": "Ad Hoc Panel Report on the 22 September Event (A/35/358 annex)",
+   "type": "primary_document",
+   "authors": [
+    "US Ad Hoc Panel on the 22 September Event"
+   ],
+   "publisher": "United Nations General Assembly",
+   "publishedAt": 1980,
+   "url": "https://digitallibrary.un.org/nanna/record/15341/files/A_35_358-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "US government (commissioning body)"
+   ],
+   "notes": "White House-appointed panel chaired by Jack Ruina. Transmitted to the UN by the United States. Its conclusion is disputed in src_velasci."
+  },
+  {
+   "id": "src_velasci",
+   "title": "The 22 September 1979 Vela Incident: Radionuclide and Hydroacoustic Evidence for a Nuclear Explosion",
+   "type": "peer_reviewed",
+   "authors": [
+    "Lars-Erik De Geer",
+    "Christopher M. Wright"
+   ],
+   "publisher": "Science & Global Security",
+   "publishedAt": 2018,
+   "url": "https://www.scienceandglobalsecurity.org/archive/sgs26degeer.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Retrospective scholarly analysis. Compare src_ruina for the panel’s alternative interpretation. This paper’s evidence for event type does not identify a state by itself. A specific sponsor for this item was not verified."
+  },
+  {
+   "id": "src_sg",
+   "title": "International Security Assistance and Arms Export Control Act of 1976, Public Law 94-329",
+   "type": "primary_document",
+   "authors": [
+    "United States Congress"
+   ],
+   "publisher": "US Statutes at Large",
+   "publishedAt": 1976,
+   "url": "https://www.govinfo.gov/content/pkg/STATUTE-90/pdf/STATUTE-90-Pg729.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "United States federal appropriations"
+   ],
+   "notes": "Official record of the issuing public body. Session law as enacted; see src_sym and src_glenn for current codification."
+  },
+  {
+   "id": "src_gl",
+   "title": "International Security Assistance Act of 1977, Public Law 95-92",
+   "type": "primary_document",
+   "authors": [
+    "United States Congress"
+   ],
+   "publisher": "US Statutes at Large",
+   "publishedAt": 1977,
+   "url": "https://www.govinfo.gov/content/pkg/STATUTE-91/pdf/STATUTE-91-Pg614.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "United States federal appropriations"
+   ],
+   "notes": "Official record of the issuing public body. Session law as enacted; see src_sym and src_glenn for current codification."
+  },
+  {
+   "id": "src_sym",
+   "title": "22 USC 2799aa: Nuclear enrichment transfers",
+   "type": "primary_document",
+   "authors": [
+    "United States Congress"
+   ],
+   "publisher": "Cornell Law School, Legal Information Institute",
+   "publishedAt": null,
+   "url": "https://www.law.cornell.edu/uscode/text/22/2799aa",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "University republication of operative US statutory text and source notes. The triggering conduct and waiver route depend on the subsection. A specific sponsor for this item was not verified."
+  },
+  {
+   "id": "src_glenn",
+   "title": "22 USC 2799aa-1: Nuclear reprocessing transfers, illegal exports, device transfers and detonations",
+   "type": "primary_document",
+   "authors": [
+    "United States Congress"
+   ],
+   "publisher": "Cornell Law School, Legal Information Institute",
+   "publishedAt": null,
+   "url": "https://www.law.cornell.edu/uscode/text/22/2799aa-1",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "University republication of operative US statutory text and source notes. The triggering conduct and waiver route depend on the subsection. A specific sponsor for this item was not verified."
+  },
+  {
+   "id": "src_press",
+   "title": "India and Pakistan: Current U.S. Economic Sanctions (RS20995)",
+   "type": "primary_document",
+   "authors": [
+    "Dianne E. Rennack"
+   ],
+   "publisher": "Congressional Research Service",
+   "publishedAt": 2001,
+   "url": "https://www.everycrsreport.com/files/20011012_RS20995_3287f3d545a7475e938f7c0ac1503e1a904ccc1a.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "United States federal appropriations"
+   ],
+   "notes": "US legislative-branch research, archived by EveryCRSReport. Separates Pressler certification, post-test sanctions, congressional relief statutes and executive waivers."
+  },
+  {
+   "id": "src_korea",
+   "title": "Foreign Assistance to North Korea (R40095)",
+   "type": "primary_document",
+   "authors": [
+    "Mark E. Manyin",
+    "Mary Beth Nikitin"
+   ],
+   "publisher": "Congressional Research Service",
+   "publishedAt": 2009,
+   "url": "https://www.everycrsreport.com/files/20090515_R40095_2aa26e027aee8bd22b3fe20be1b7306a1b80af15.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "United States federal appropriations"
+   ],
+   "notes": "US legislative-branch research, archived by EveryCRSReport. Table 1 reports specified programs, not all country-coded obligations. Its totals differ from src_nuclear_green."
+  },
+  {
+   "id": "src_jp",
+   "title": "Japan’s Official Development Assistance in 1998, chapter 2",
+   "type": "primary_document",
+   "authors": [
+    "Ministry of Foreign Affairs of Japan"
+   ],
+   "publisher": "Ministry of Foreign Affairs of Japan",
+   "publishedAt": 1999,
+   "url": "https://www.mofa.go.jp/policy/oda/summary/1999/d_g2_06.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Japanese public funds"
+   ],
+   "notes": "Donor government’s explanation for suspending new yen loan commitments after the tests."
+  },
+  {
+   "id": "src_jptable",
+   "title": "Statistical Appendix: Southwest Asia",
+   "type": "primary_document",
+   "authors": [
+    "Ministry of Foreign Affairs of Japan"
+   ],
+   "publisher": "Ministry of Foreign Affairs of Japan",
+   "publishedAt": 1999,
+   "url": "https://www.mofa.go.jp/policy/oda/summary/1999/ap_sa01.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Japanese public funds"
+   ],
+   "notes": "Donor’s separate country tables distinguish gross and net loan aid, grants, technical cooperation and totals. Dollar disbursements are not yen loan commitments."
+  },
+  {
+   "id": "src_case2",
+   "title": "Smith v. United States, No. 16-cv-1610, memorandum opinion",
+   "type": "primary_document",
+   "authors": [
+    "Tanya S. Chutkan"
+   ],
+   "publisher": "US District Court for the District of Columbia",
+   "publishedAt": 2017,
+   "url": "https://www.courthousenews.com/wp-content/uploads/2017/03/smith-ruling.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "United States federal appropriations"
+   ],
+   "notes": "Official record of the issuing public body. Public judicial record reproduced by Courthouse News. Distinguishes plaintiff’s allegations, jurisdiction and merits."
+  },
+  {
+   "id": "src_case",
+   "title": "Smith v. United States, No. 17-5091, judgment",
+   "type": "primary_document",
+   "authors": [
+    "US Court of Appeals for the DC Circuit"
+   ],
+   "publisher": "US Court of Appeals for the DC Circuit",
+   "publishedAt": 2018,
+   "url": "https://media.cadc.uscourts.gov/judgments/docs/2018/03/17-5091-1721164.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "United States federal appropriations"
+   ],
+   "notes": "Official record of the issuing public body. Affirms the standing disposition. The court did not certify that aid complies with the statute."
+  },
+  {
+   "id": "src_defbrief",
+   "title": "Smith v. United States, No. 17-5091, brief for appellees",
+   "type": "primary_document",
+   "authors": [
+    "US Department of Justice"
+   ],
+   "publisher": "US Department of Justice",
+   "publishedAt": 2017,
+   "url": "https://irmep.org/CFP/S&G/11082017_appellee_response.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "United States federal appropriations"
+   ],
+   "notes": "Official record of the issuing public body. Government litigation position, hosted by a party associated with its opponent. The court’s separate judgment is src_case. Copy hosted by IRmep, the plaintiff's organisation; the brief itself is the Justice Department's (D.C. Cir. No. 17-5091, Document #1703563, filed 8 Nov 2017)."
+  },
+  {
+   "id": "src_jc",
+   "title": "Resolution 2231 (2015) on Iran Nuclear Issue",
+   "type": "primary_document",
+   "authors": [
+    "United Nations Security Council"
+   ],
+   "publisher": "United Nations Security Council",
+   "publishedAt": null,
+   "url": "https://main.un.org/securitycouncil/en/content/2231/background",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "United Nations"
+   ],
+   "notes": "Council’s institutional chronology dates the JCPOA and its endorsement separately. The live page covers subsequent developments as well as the 2015 resolution."
+  },
+  {
+   "id": "src_wd",
+   "title": "National Security Presidential Memorandum on Ceasing US Participation in the JCPOA",
+   "type": "primary_document",
+   "authors": [
+    "Donald J. Trump"
+   ],
+   "publisher": "Trump White House",
+   "publishedAt": 2018,
+   "url": "https://trumpwhitehouse.archives.gov/presidential-actions/ceasing-u-s-participation-jcpoa-taking-additional-action-counter-irans-malign-influence-deny-iran-paths-nuclear-weapon/",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "United States federal appropriations"
+   ],
+   "notes": "Official record of the issuing public body. Official act and administration rationale."
+  },
+  {
+   "id": "src_iranuk",
+   "title": "Iran: Impacts of June 2025 Israel and US strikes and outlook (CBP-10292)",
+   "type": "reference_work",
+   "authors": [
+    "House of Commons Library"
+   ],
+   "publisher": "House of Commons Library",
+   "publishedAt": 2025,
+   "url": "https://researchbriefings.files.parliament.uk/documents/CBP-10292/CBP-10292.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "UK public funds"
+   ],
+   "notes": "UK parliamentary research briefing distinguishes the Israeli and US strike dates from judgments about impact. Link not yet confirmed by hand: the Commons Library blocks checks. The events also rest on other sources."
+  },
+  {
+   "id": "src_irgov",
+   "title": "Iranian foreign minister’s letter circulated as S/2025/405",
+   "type": "primary_document",
+   "authors": [
+    "Seyed Abbas Araghchi"
+   ],
+   "publisher": "United Nations Security Council",
+   "publishedAt": 2025,
+   "url": "https://digitallibrary.un.org/record/4084332/files/S_2025_405-EN.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Iranian government (originator)"
+   ],
+   "notes": "Iranian government’s own account transmitted to the UN, including its stated peaceful purpose and international-law objection; circulation does not signify UN endorsement."
+  },
+  {
+   "id": "src_iran",
+   "title": "U.S. Military Operations Against Iran’s Missile and Nuclear Programs (IN12665)",
+   "type": "primary_document",
+   "authors": [
+    "Congressional Research Service"
+   ],
+   "publisher": "Congressional Research Service",
+   "publishedAt": 2026,
+   "url": "https://www.everycrsreport.com/reports/IN12665.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "United States federal appropriations"
+   ],
+   "notes": "US legislative-branch research, archived by EveryCRSReport. October 20 update. Attributes stated objectives, dissent in Congress and uncertainty about damage to their respective sources."
+  },
+  {
+   "id": "src_fundsip",
+   "title": "SIPRI funding",
+   "type": "primary_document",
+   "authors": [
+    "Stockholm International Peace Research Institute"
+   ],
+   "publisher": "Stockholm International Peace Research Institute",
+   "publishedAt": null,
+   "url": "https://www.sipri.org/about/funding",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Institute funding disclosure identifies governments and foundations; amounts are institution-wide. A specific sponsor for this item was not verified."
+  },
+  {
+   "id": "src_faspay",
+   "title": "Nuclear Information Project",
+   "type": "primary_document",
+   "authors": [
+    "Federation of American Scientists"
+   ],
+   "publisher": "Federation of American Scientists",
+   "publishedAt": null,
+   "url": "https://fas.org/initiative/nuclear-information-project/",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "New-Land Foundation",
+    "Prospect Hill Foundation",
+    "Individual donors"
+   ],
+   "notes": "Project funding statement identifies contributors. It does not assign shares to specific estimates."
+  },
+  {
+   "id": "src_nuke",
+   "title": "SIPRI Yearbook 2026: Summary",
+   "type": "reference_work",
+   "authors": [
+    "Stockholm International Peace Research Institute"
+   ],
+   "publisher": "Stockholm International Peace Research Institute",
+   "publishedAt": 2026,
+   "url": "https://www.sipri.org/sites/default/files/2026-06/yb26_summary_en_1.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Governments and independent foundations (src_fundsip)"
+   ],
+   "notes": "World nuclear forces table, printed p. 11. Approximate inventories, stockpiles and deployed categories are distinguished. See src_fundsip and src_sipauthor."
+  },
+  {
+   "id": "src_sipauthor",
+   "title": "SIPRI Yearbook 2026, chapter 8: World nuclear forces",
+   "type": "reference_work",
+   "authors": [
+    "Hans M. Kristensen",
+    "Matt Korda"
+   ],
+   "publisher": "SIPRI and Oxford University Press",
+   "publishedAt": 2026,
+   "url": "https://www.sipri.org/yearbook/2026/08",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Governments and independent foundations (src_fundsip)"
+   ],
+   "notes": "Coauthors also contribute to FAS. See src_fundsip for institutional funding."
+  },
+  {
+   "id": "src_fas",
+   "title": "Status of World Nuclear Forces",
+   "type": "reference_work",
+   "authors": [
+    "Hans M. Kristensen",
+    "Matt Korda",
+    "Eliana Johns",
+    "Mackenzie Knight-Boyle"
+   ],
+   "publisher": "Federation of American Scientists",
+   "publishedAt": 2026,
+   "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "New-Land Foundation",
+    "Prospect Hill Foundation",
+    "Individual donors"
+   ],
+   "notes": "Project estimates, not an official census. The narrative deployed total and table presentation require care; this bundle uses the explicit inventory and stockpile columns. Funding in src_faspay."
+  },
+  {
+   "id": "src_bull",
+   "title": "Israeli nuclear weapons, 2026",
+   "type": "reference_work",
+   "authors": [
+    "Hans M. Kristensen",
+    "Mackenzie Knight-Boyle"
+   ],
+   "publisher": "Bulletin of the Atomic Scientists",
+   "publishedAt": 2026,
+   "url": "https://thebulletin.org/premium/2026-11/israeli-nuclear-weapons-2026/",
+   "isbn": null,
+   "doi": "10.1080/00963402.2026.2748179",
+   "funders": [
+    "New-Land Foundation and Prospect Hill Foundation (FAS project level)"
+   ],
+   "notes": "Nuclear Notebook written by the FAS Nuclear Information Project, with project support in src_faspay. This is overlapping authorship, not an independent third count."
+  },
+  {
+   "id": "src_transfers",
+   "title": "Chronology of U.S.-Soviet-CIS Nuclear Relations",
+   "type": "reference_work",
+   "authors": [
+    "Arms Control Association"
+   ],
+   "publisher": "Arms Control Today",
+   "publishedAt": 1997,
+   "url": "https://www.armscontrol.org/act/1997-06/arms-control-today/chronology-us-soviet-cis-nuclear-relations",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Period chronology distinguishes actual transfers and subsequent ceremonies. A specific sponsor for this item was not verified."
+  },
+  {
+   "id": "src_den",
+   "title": "Inquiry into the reports concerning a nuclear explosion by South Africa (A/34/674)",
+   "type": "primary_document",
+   "authors": [
+    "UN Secretary-General",
+    "Government of South Africa",
+    "Government of the United States"
+   ],
+   "publisher": "United Nations General Assembly",
+   "publishedAt": 1979,
+   "url": "https://digitallibrary.un.org/record/9852/files/A_34_674-EN.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "United Nations (publication)"
+   ],
+   "notes": "Annex I reproduces South Africa’s response. Its Atomic Energy Board gave a scientific assessment; it was also an interested state."
+  },
+  {
+   "id": "src_obnuc",
+   "title": "Nuclear Security Summit: Presidential Press Conference",
+   "type": "primary_document",
+   "authors": [
+    "Barack Obama"
+   ],
+   "publisher": "Obama White House",
+   "publishedAt": 2010,
+   "url": "https://obamawhitehouse.archives.gov/node/11009",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "United States federal appropriations"
+   ],
+   "notes": "Official record of the issuing public body. Direct answer to question on Israel and NPT accession. A refusal to comment is not a statutory determination."
+  },
+  {
+   "id": "src_kazcr",
+   "title": "Central Asia’s New States: Political Developments and Implications for U.S. Interests (IB93108)",
+   "type": "primary_document",
+   "authors": [
+    "Jim Nichol"
+   ],
+   "publisher": "Congressional Research Service",
+   "publishedAt": 2001,
+   "url": "https://www.everycrsreport.com/files/20010518_IB93108_15211f09092d3e876f5b8450035d66de8a1cfa23.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "United States federal appropriations"
+   ],
+   "notes": "US legislative-branch research, archived by EveryCRSReport. Kazakhstan chronology dates final removal April 21. Compare src_kazsip."
+  },
+  {
+   "id": "src_kazsip",
+   "title": "SIPRI Yearbook 1996",
+   "type": "reference_work",
+   "authors": [
+    "Stockholm International Peace Research Institute"
+   ],
+   "publisher": "Stockholm International Peace Research Institute",
+   "publishedAt": 1996,
+   "url": "https://www.sipri.org/sites/default/files/SIPRI%20Yearbook%201996.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Arms control chronology dates Kazakhstan’s final transfer April 24, differing from src_kazcr. Institution-level financing in src_fundsip. A specific sponsor for this item was not verified."
+  },
+  {
+   "id": "src_uksa",
+   "title": "South Africa: Net bilateral aid, written parliamentary answer",
+   "type": "primary_document",
+   "authors": [
+    "Liam Fox"
+   ],
+   "publisher": "UK Parliament",
+   "publishedAt": 1996,
+   "url": "https://api.parliament.uk/historic-hansard/written-answers/1996/dec/18/south-africa",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "UK public funds"
+   ],
+   "notes": "Ministerial answer in Hansard, net bilateral official development assistance table and footnote. Archive cautions that digitization may introduce transcription errors. Link changed on import from https://hansard.parliament.uk/Commons/1996-12-18/debates/fecaa133-023e-489b-ae44-5ac4f98e66dc/SouthAfrica (blocked to checks) to a confirmed address for the same record."
+  },
+  {
+   "id": "src_oecdhist",
+   "title": "Geographical Distribution of Financial Flows to Aid Recipients 1998",
+   "type": "primary_document",
+   "authors": [
+    "OECD Development Assistance Committee"
+   ],
+   "publisher": "OECD",
+   "publishedAt": 1998,
+   "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/1998/01/geographical-distribution-of-financial-flows-to-aid-recipients-1998_g1gh1595/fin_flows_aid-1998-en-fr.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "OECD institutional resources"
+   ],
+   "notes": "Historical donor-reported DAC tables. The Ukraine table uses the transition-economy official-aid category. Commitments and disbursements occupy different columns."
+  },
+  {
+   "id": "src_jppost",
+   "title": "Japan’s ODA White Paper 2002: Statistical Appendix, Southwest Asia",
+   "type": "primary_document",
+   "authors": [
+    "Ministry of Foreign Affairs of Japan"
+   ],
+   "publisher": "Ministry of Foreign Affairs of Japan",
+   "publishedAt": 2002,
+   "url": "https://www.mofa.go.jp/policy/oda/white/2002/02ap_sa01.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Government of Japan"
+   ],
+   "notes": "Official donor statistics. Use the final net total in the India and Pakistan tables. Earlier years overlap src_jptable."
+  },
+  {
+   "id": "src_kfood",
+   "title": "Korea, Republic of: Grain and Feed Annual (KS6034)",
+   "type": "primary_document",
+   "authors": [
+    "Stan Phillips",
+    "Sunchul Choi"
+   ],
+   "publisher": "US Department of Agriculture, Foreign Agricultural Service",
+   "publishedAt": 2006,
+   "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Grain+and+Feed+Annual_Seoul_Korea+-+Republic+of_03-31-2006.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "United States federal appropriations"
+   ],
+   "notes": "Official record of the issuing public body. Seoul post agricultural reporting. Page 31 tabulates calendar-year domestic-rice shipments by month in metric tons."
+  },
+  {
+   "id": "src_germ70",
+   "title": "German Government Agrees to Grant Israel $38 Million in Economic Aid for 1970",
+   "type": "journalism",
+   "authors": [
+    "Jewish Telegraphic Agency"
+   ],
+   "publisher": "Jewish Telegraphic Agency",
+   "publishedAt": 1970,
+   "url": "https://www.jta.org/archive/german-government-agrees-to-grant-israel-38-million-in-economic-aid-for-1970",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Contemporary wire report specifying the amount in marks, purposes and comparison with earlier years. The signed loan instrument and disbursement ledger were not attached. A specific sponsor for this item was not verified."
+  },
+  {
+   "id": "src_kissdraft",
+   "title": "Memorandum for the President: Israeli Nuclear Program, with July 19 enclosures",
+   "type": "primary_document",
+   "authors": [
+    "Henry Kissinger"
+   ],
+   "publisher": "National Security Archive, George Washington University",
+   "publishedAt": 1969,
+   "url": "https://nsarchive2.gwu.edu/nukevault/ebb485/docs/Doc%2010%207-19-69%20circa.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "US public funds (original government record)"
+   ],
+   "notes": "Scanned, excised national-security memorandum from US government records, document 10 of src_nm. The date is inferred from enclosures. See src_fundarchive for the host’s contributors."
+  },
+  {
+   "id": "src_nbidx",
+   "title": "Nuclear Notebook",
+   "type": "reference_work",
+   "authors": [
+    "Bulletin of the Atomic Scientists"
+   ],
+   "publisher": "Bulletin of the Atomic Scientists",
+   "publishedAt": null,
+   "url": "https://thebulletin.org/nuclear-notebook/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Publisher’s index identifies the latest country articles and the FAS project staff who write them. The publication year varies by country, as do the inventory categories. A specific sponsor for this item was not verified."
+  },
+  {
+   "id": "src_nbus",
+   "title": "United States nuclear weapons, 2026",
+   "type": "reference_work",
+   "authors": [
+    "Hans M. Kristensen",
+    "Matt Korda",
+    "Eliana Johns",
+    "Mackenzie Knight-Boyle"
+   ],
+   "publisher": "Bulletin of the Atomic Scientists",
+   "publishedAt": 2026,
+   "url": "https://thebulletin.org/premium/2026-03/united-states-nuclear-weapons-2026/",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "New-Land Foundation and Prospect Hill Foundation (FAS project level)"
+   ],
+   "notes": "Country article in Nuclear Notebook. See src_nbidx for authorship and src_faspay for FAS project-level support. Estimates are contemporary with the article and overlap with FAS research."
+  },
+  {
+   "id": "src_nbru",
+   "title": "Russian nuclear weapons, 2026",
+   "type": "reference_work",
+   "authors": [
+    "Hans M. Kristensen",
+    "Matt Korda",
+    "Eliana Johns",
+    "Mackenzie Knight-Boyle"
+   ],
+   "publisher": "Bulletin of the Atomic Scientists",
+   "publishedAt": 2026,
+   "url": "https://thebulletin.org/premium/2026-05/russian-nuclear-weapons-2026/",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "New-Land Foundation and Prospect Hill Foundation (FAS project level)"
+   ],
+   "notes": "Country article in Nuclear Notebook. See src_nbidx for authorship and src_faspay for FAS project-level support. Estimates are contemporary with the article and overlap with FAS research."
+  },
+  {
+   "id": "src_nbcn",
+   "title": "Chinese nuclear weapons, 2026",
+   "type": "reference_work",
+   "authors": [
+    "Hans M. Kristensen",
+    "Matt Korda",
+    "Eliana Johns",
+    "Mackenzie Knight-Boyle"
+   ],
+   "publisher": "Bulletin of the Atomic Scientists",
+   "publishedAt": 2026,
+   "url": "https://thebulletin.org/premium/2026-07/chinese-nuclear-weapons-2026/",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "New-Land Foundation and Prospect Hill Foundation (FAS project level)"
+   ],
+   "notes": "Country article in Nuclear Notebook. See src_nbidx for authorship and src_faspay for FAS project-level support. Estimates are contemporary with the article and overlap with FAS research."
+  },
+  {
+   "id": "src_nbkp",
+   "title": "North Korean nuclear weapons, 2024",
+   "type": "reference_work",
+   "authors": [
+    "Hans M. Kristensen",
+    "Matt Korda",
+    "Eliana Johns",
+    "Mackenzie Knight-Boyle"
+   ],
+   "publisher": "Bulletin of the Atomic Scientists",
+   "publishedAt": 2024,
+   "url": "https://thebulletin.org/premium/2024-07/north-korean-nuclear-weapons-2024/",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "New-Land Foundation and Prospect Hill Foundation (FAS project level)"
+   ],
+   "notes": "Country article in Nuclear Notebook. See src_nbidx for authorship and src_faspay for FAS project-level support. Estimates are contemporary with the article and overlap with FAS research."
+  },
+  {
+   "id": "src_nbin",
+   "title": "Indian nuclear weapons, 2026",
+   "type": "reference_work",
+   "authors": [
+    "Hans M. Kristensen",
+    "Matt Korda",
+    "Eliana Johns",
+    "Mackenzie Knight-Boyle"
+   ],
+   "publisher": "Bulletin of the Atomic Scientists",
+   "publishedAt": 2026,
+   "url": "https://thebulletin.org/premium/2026-09/indian-nuclear-weapons-2026/",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "New-Land Foundation and Prospect Hill Foundation (FAS project level)"
+   ],
+   "notes": "Country article in Nuclear Notebook. See src_nbidx for authorship and src_faspay for FAS project-level support. Estimates are contemporary with the article and overlap with FAS research."
+  },
+  {
+   "id": "src_nbpk",
+   "title": "Pakistan nuclear weapons, 2025",
+   "type": "reference_work",
+   "authors": [
+    "Hans M. Kristensen",
+    "Matt Korda",
+    "Eliana Johns",
+    "Mackenzie Knight-Boyle"
+   ],
+   "publisher": "Bulletin of the Atomic Scientists",
+   "publishedAt": 2025,
+   "url": "https://thebulletin.org/premium/2025-09/pakistan-nuclear-weapons-2025/",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "New-Land Foundation and Prospect Hill Foundation (FAS project level)"
+   ],
+   "notes": "Country article in Nuclear Notebook. See src_nbidx for authorship and src_faspay for FAS project-level support. Estimates are contemporary with the article and overlap with FAS research."
+  },
+  {
+   "id": "src_nbfr",
+   "title": "French nuclear weapons, 2025",
+   "type": "reference_work",
+   "authors": [
+    "Hans M. Kristensen",
+    "Matt Korda",
+    "Eliana Johns",
+    "Mackenzie Knight-Boyle"
+   ],
+   "publisher": "Bulletin of the Atomic Scientists",
+   "publishedAt": 2025,
+   "url": "https://thebulletin.org/premium/2025-07/french-nuclear-weapons-2025/",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "New-Land Foundation and Prospect Hill Foundation (FAS project level)"
+   ],
+   "notes": "Country article in Nuclear Notebook. See src_nbidx for authorship and src_faspay for FAS project-level support. Estimates are contemporary with the article and overlap with FAS research."
+  },
+  {
+   "id": "src_nbuk",
+   "title": "United Kingdom nuclear weapons, 2024",
+   "type": "reference_work",
+   "authors": [
+    "Hans M. Kristensen",
+    "Matt Korda",
+    "Eliana Johns",
+    "Mackenzie Knight-Boyle"
+   ],
+   "publisher": "Bulletin of the Atomic Scientists",
+   "publishedAt": 2024,
+   "url": "https://thebulletin.org/premium/2024-11/united-kingdom-nuclear-weapons-2024/",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "New-Land Foundation and Prospect Hill Foundation (FAS project level)"
+   ],
+   "notes": "Country article in Nuclear Notebook. See src_nbidx for authorship and src_faspay for FAS project-level support. Estimates are contemporary with the article and overlap with FAS research."
+  },
+  {
+   "id": "src_iair2",
+   "title": "NPT Safeguards Agreement with the Islamic Republic of Iran (GOV/2026/8)",
+   "type": "primary_document",
+   "authors": [
+    "IAEA Director General"
+   ],
+   "publisher": "International Atomic Energy Agency",
+   "publishedAt": 2026,
+   "url": "https://www.iranwatch.org/sites/default/files/httpswww.iaea_.orgsitesdefaultfilesgov2026-8.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "International Atomic Energy Agency"
+   ],
+   "notes": "Official IAEA Board report in an Iran Watch mirror. Paragraphs 46–50 distinguish outstanding safeguards obligations and access limits from a finding of weapon possession."
+  }
+ ],
+ "events": [
+  {
+   "id": "first_test_us",
+   "title": "United States conducts its first nuclear test",
+   "summary": "The dated test chronology records the first nuclear explosion conducted by the United States.",
+   "field": "science",
+   "kind": "first",
+   "date": {
+    "earliest": "1945-07-16",
+    "latest": "1945-07-16",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "New Mexico, United States",
+   "wikidata": null,
+   "sources": [
+    "src_test",
+    "src_dates"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "first_test_ussr",
+   "title": "Soviet Union conducts its first nuclear test",
+   "summary": "The dated test chronology records the first nuclear explosion conducted by the Soviet Union.",
+   "field": "science",
+   "kind": "first",
+   "date": {
+    "earliest": "1949-08-29",
+    "latest": "1949-08-29",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Semipalatinsk, Kazakh SSR",
+   "wikidata": null,
+   "sources": [
+    "src_test",
+    "src_dates"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "first_test_uk",
+   "title": "United Kingdom conducts its first nuclear test",
+   "summary": "The dated test chronology records the first nuclear explosion conducted by the United Kingdom.",
+   "field": "science",
+   "kind": "first",
+   "date": {
+    "earliest": "1952-10-03",
+    "latest": "1952-10-03",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Western Australia",
+   "wikidata": null,
+   "sources": [
+    "src_dates"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "first_test_france",
+   "title": "France conducts its first nuclear test",
+   "summary": "The dated test chronology records the first nuclear explosion conducted by France.",
+   "field": "science",
+   "kind": "first",
+   "date": {
+    "earliest": "1960-02-13",
+    "latest": "1960-02-13",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Algeria",
+   "wikidata": null,
+   "sources": [
+    "src_dates"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "first_test_china",
+   "title": "China conducts its first nuclear test",
+   "summary": "The dated test chronology records the first nuclear explosion conducted by China.",
+   "field": "science",
+   "kind": "first",
+   "date": {
+    "earliest": "1964-10-16",
+    "latest": "1964-10-16",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Lop Nor, China",
+   "wikidata": null,
+   "sources": [
+    "src_dates"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "first_test_india",
+   "title": "India conducts its first nuclear test",
+   "summary": "The dated test chronology records the first nuclear explosion conducted by India.",
+   "field": "science",
+   "kind": "first",
+   "date": {
+    "earliest": "1974-05-18",
+    "latest": "1974-05-18",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "India",
+   "wikidata": null,
+   "sources": [
+    "src_dates"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "first_test_pakistan",
+   "title": "Pakistan conducts its first nuclear test",
+   "summary": "The dated test chronology records the first nuclear explosion conducted by Pakistan.",
+   "field": "science",
+   "kind": "first",
+   "date": {
+    "earliest": "1998-05-28",
+    "latest": "1998-05-28",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Pakistan",
+   "wikidata": null,
+   "sources": [
+    "src_resmand",
+    "src_dates"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "first_test_dprk",
+   "title": "North Korea conducts its first nuclear test",
+   "summary": "The dated test chronology records the first nuclear explosion conducted by North Korea.",
+   "field": "science",
+   "kind": "first",
+   "date": {
+    "earliest": "2006-10-09",
+    "latest": "2006-10-09",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "North Korea",
+   "wikidata": null,
+   "sources": [
+    "src_dates"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "india_test_series",
+   "title": "India conducts its 1998 tests",
+   "summary": "The UN Security Council identified Indian tests on May 11 and May 13, distinct from its first test in 1974.",
+   "field": "science",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1998-05-11",
+    "latest": "1998-05-11",
+    "precision": "day"
+   },
+   "end": {
+    "earliest": "1998-05-13",
+    "latest": "1998-05-13",
+    "precision": "day"
+   },
+   "dateNote": "Start and end are the two dates identified by the Council.",
+   "place": "India",
+   "wikidata": null,
+   "sources": [
+    "src_resmand",
+    "src_dates"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "pakistan_second_day",
+   "title": "Pakistan conducts further tests",
+   "summary": "The Security Council recorded another Pakistani test date two days after the first.",
+   "field": "science",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1998-05-30",
+    "latest": "1998-05-30",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Pakistan",
+   "wikidata": null,
+   "sources": [
+    "src_resmand",
+    "src_dates"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "dimona_intelligence",
+   "title": "US intelligence documents construction at Dimona",
+   "summary": "A contemporary intelligence assessment interpreted the site as weapons-related. Later US assessments differed over what had been established.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1960-12-01",
+    "latest": "1960-12-31",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Israel",
+   "wikidata": null,
+   "sources": [
+    "src_dim"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "dimona_statement",
+   "title": "Ben-Gurion acknowledges reactor to Knesset",
+   "summary": "David Ben-Gurion publicly described the reactor as serving peaceful research.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1960-12-21",
+    "latest": "1960-12-21",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Israel",
+   "wikidata": null,
+   "sources": [
+    "src_dim"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "nixon_meir",
+   "title": "Nixon and Meir meet privately about Israel’s nuclear posture",
+   "summary": "Declassified records document a policy debate before the meeting and US accommodation afterward. Historians reconstruct an understanding about keeping Israel’s capability unacknowledged; the archive identifies no public record of the agreed words.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1969-09-26",
+    "latest": "1969-09-26",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Washington, D.C.",
+   "wikidata": null,
+   "sources": [
+    "src_nm",
+    "src_legalps"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "vela_flash",
+   "title": "Vela satellite records South Atlantic signal",
+   "summary": "A satellite recorded an optical signal in the far southern Atlantic. US intelligence officials, a White House panel and later researchers differed over its origin.",
+   "field": "science",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1979-09-22",
+    "latest": "1979-09-22",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "South Atlantic",
+   "wikidata": null,
+   "sources": [
+    "src_vela2",
+    "src_ruina",
+    "src_velasci"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "vela_diplomatic_reply",
+   "title": "UN circulates South African and US responses",
+   "summary": "South Africa reported no knowledge of a regional nuclear explosion and transmitted its Atomic Energy Board’s assessment. The UN Secretary-General circulated the reply alongside the US response.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1979-11-12",
+    "latest": "1979-11-12",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_den",
+    "src_ruina"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "vela_panel",
+   "title": "US transmits ad hoc panel report to UN",
+   "summary": "The panel judged a non-nuclear explanation more probable while leaving a nuclear event possible.",
+   "field": "science",
+   "kind": "release",
+   "date": {
+    "earliest": "1980-07-21",
+    "latest": "1980-07-21",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_ruina"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "vanunu_disclosures",
+   "title": "Sunday Times publishes Mordechai Vanunu’s account",
+   "summary": "The newspaper published claims by a former Dimona technician about Israel’s nuclear program. An Israeli minister disputed a related allegation; an official declaration of arsenal size did not accompany the report.",
+   "field": "politics",
+   "kind": "release",
+   "date": {
+    "earliest": "1986-10-05",
+    "latest": "1986-10-05",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "London",
+   "wikidata": null,
+   "sources": [
+    "src_van",
+    "src_bull"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "npt_signature",
+   "title": "NPT opens for signature",
+   "summary": "The treaty opened for signature in London, Moscow and Washington. Article IX(3) defines a nuclear-weapon state for treaty purposes as one that manufactured and exploded a nuclear weapon or other nuclear explosive device before January 1, 1967.",
+   "field": "politics",
+   "kind": "adoption",
+   "date": {
+    "earliest": "1968-07-01",
+    "latest": "1968-07-01",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": null,
+   "wikidata": "Q186444",
+   "sources": [
+    "src_dated",
+    "src_npt"
+   ],
+   "tags": [
+    "non_proliferation_treaties"
+   ]
+  },
+  {
+   "id": "npt_force",
+   "title": "NPT enters into force",
+   "summary": "The treaty entered into force; India, Israel, Pakistan and South Sudan are outside the treaty, and the status of North Korea’s announced withdrawal has been disputed.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1970-03-05",
+    "latest": "1970-03-05",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "The nonparty list describes the source’s contemporary status, not the diplomatic map of 1970.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_dated",
+    "src_npt"
+   ],
+   "tags": [
+    "non_proliferation_treaties"
+   ]
+  },
+  {
+   "id": "dprk_withdrawal",
+   "title": "North Korea announces withdrawal from NPT",
+   "summary": "Pyongyang said withdrawal would take effect the next day, counting notice previously given in 1993. Other interpretations question whether this satisfied Article X.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2003-01-10",
+    "latest": "2003-01-10",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "North Korea",
+   "wikidata": null,
+   "sources": [
+    "src_npt"
+   ],
+   "tags": [
+    "non_proliferation_treaties"
+   ]
+  },
+  {
+   "id": "ctbt_adopt",
+   "title": "General Assembly adopts Comprehensive Nuclear-Test-Ban Treaty",
+   "summary": "The General Assembly adopted the test-ban treaty. Its entry-into-force clause requires ratification by specified Annex 2 states, which remains incomplete.",
+   "field": "politics",
+   "kind": "adoption",
+   "date": {
+    "earliest": "1996-09-10",
+    "latest": "1996-09-10",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "New York",
+   "wikidata": null,
+   "sources": [
+    "src_ct",
+    "src_test"
+   ],
+   "tags": [
+    "non_proliferation_treaties"
+   ]
+  },
+  {
+   "id": "ctbt_signature",
+   "title": "CTBT opens for signature",
+   "summary": "The UN Secretary-General opened the treaty for signature.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1996-09-24",
+    "latest": "1996-09-24",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "New York",
+   "wikidata": null,
+   "sources": [
+    "src_ct"
+   ],
+   "tags": [
+    "non_proliferation_treaties"
+   ]
+  },
+  {
+   "id": "tpnw_adopt",
+   "title": "Conference adopts Treaty on the Prohibition of Nuclear Weapons",
+   "summary": "The negotiating conference adopted the prohibition treaty.",
+   "field": "politics",
+   "kind": "adoption",
+   "date": {
+    "earliest": "2017-07-07",
+    "latest": "2017-07-07",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "New York",
+   "wikidata": "Q28130514",
+   "sources": [
+    "src_tban"
+   ],
+   "tags": [
+    "non_proliferation_treaties"
+   ]
+  },
+  {
+   "id": "tpnw_force",
+   "title": "Nuclear prohibition treaty enters into force",
+   "summary": "The prohibition treaty entered into force for its parties under Article 15.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2021-01-22",
+    "latest": "2021-01-22",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_tban"
+   ],
+   "tags": [
+    "non_proliferation_treaties"
+   ]
+  },
+  {
+   "id": "south_africa_npt",
+   "title": "South Africa accedes to NPT",
+   "summary": "South Africa acceded as a non-nuclear-weapon state after deciding to terminate its weapons program. The IAEA subsequently examined its declaration.",
+   "field": "politics",
+   "kind": "adoption",
+   "date": {
+    "earliest": "1991-07-10",
+    "latest": "1991-07-10",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "South Africa",
+   "wikidata": null,
+   "sources": [
+    "src_saver"
+   ],
+   "tags": [
+    "non_proliferation_treaties",
+    "states_that_gave_up_nuclear_weapons"
+   ]
+  },
+  {
+   "id": "south_africa_ack",
+   "title": "De Klerk discloses former South African arsenal",
+   "summary": "President F. W. de Klerk told Parliament that South Africa had built six completed nuclear devices and had dismantled its program. IAEA inspectors expanded their work to examine the program’s termination.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1993-03-24",
+    "latest": "1993-03-24",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "South Africa",
+   "wikidata": null,
+   "sources": [
+    "src_saver"
+   ],
+   "tags": [
+    "states_that_gave_up_nuclear_weapons"
+   ]
+  },
+  {
+   "id": "lisbon_protocol",
+   "title": "Lisbon Protocol addresses inherited Soviet weapons",
+   "summary": "The protocol brought Belarus, Kazakhstan and Ukraine into the START framework alongside Russia and provided for their accession to the NPT as non-nuclear-weapon states.",
+   "field": "politics",
+   "kind": "adoption",
+   "date": {
+    "earliest": "1992-05-23",
+    "latest": "1992-05-23",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Lisbon",
+   "wikidata": "Q4263317",
+   "sources": [
+    "src_bud"
+   ],
+   "tags": [
+    "non_proliferation_treaties",
+    "states_that_gave_up_nuclear_weapons"
+   ]
+  },
+  {
+   "id": "trilateral_ukraine",
+   "title": "Ukraine, Russia and the US issue Trilateral Statement",
+   "summary": "Ukraine committed to transfer warheads to Russia under arrangements covering compensation, disarmament assistance and security assurances.",
+   "field": "politics",
+   "kind": "adoption",
+   "date": {
+    "earliest": "1994-01-14",
+    "latest": "1994-01-14",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Moscow",
+   "wikidata": null,
+   "sources": [
+    "src_bud"
+   ],
+   "tags": [
+    "states_that_gave_up_nuclear_weapons"
+   ]
+  },
+  {
+   "id": "budapest_assurances",
+   "title": "Budapest security assurances signed",
+   "summary": "Ukraine received assurances from Russia, the UK and the United States in connection with NPT accession. Belarus and Kazakhstan received parallel memoranda.",
+   "field": "politics",
+   "kind": "adoption",
+   "date": {
+    "earliest": "1994-12-05",
+    "latest": "1994-12-05",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Budapest",
+   "wikidata": null,
+   "sources": [
+    "src_budtext",
+    "src_bud"
+   ],
+   "tags": [
+    "non_proliferation_treaties",
+    "states_that_gave_up_nuclear_weapons"
+   ]
+  },
+  {
+   "id": "kazakh_return",
+   "title": "Kazakhstan completes transfer of inherited nuclear warheads",
+   "summary": "Kazakhstan transferred the remaining former Soviet nuclear warheads on its territory to Russia.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1995-04-21",
+    "latest": "1995-04-24",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "CRS dates removal and announcement to April 21. SIPRI dates the last transfer to April 24. No underlying handover manifest was verified.",
+   "place": "Kazakhstan",
+   "wikidata": null,
+   "sources": [
+    "src_kazcr",
+    "src_kazsip"
+   ],
+   "tags": [
+    "states_that_gave_up_nuclear_weapons"
+   ]
+  },
+  {
+   "id": "ukraine_return",
+   "title": "Ukraine announces transfer of last nuclear warhead",
+   "summary": "Ukraine announced completion of its transfer of former Soviet nuclear warheads to Russia.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1996-06-01",
+    "latest": "1996-06-01",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Ukraine",
+   "wikidata": null,
+   "sources": [
+    "src_bud",
+    "src_transfers"
+   ],
+   "tags": [
+    "states_that_gave_up_nuclear_weapons"
+   ]
+  },
+  {
+   "id": "belarus_return",
+   "title": "Belarus returns remaining strategic warheads",
+   "summary": "A contemporary chronology dates return of the last Belarus-based warheads to November 23 and the public ceremony to four days later.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1996-11-23",
+    "latest": "1996-11-23",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Belarus",
+   "wikidata": null,
+   "sources": [
+    "src_transfers"
+   ],
+   "tags": [
+    "states_that_gave_up_nuclear_weapons"
+   ]
+  },
+  {
+   "id": "libya_abandons",
+   "title": "Libya renounces weapons programs and accepts inspections",
+   "summary": "Libya announced that it would give up its weapons-of-mass-destruction programs and permit verification. Its nuclear effort was a development program.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2003-12-19",
+    "latest": "2003-12-19",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Libya",
+   "wikidata": null,
+   "sources": [
+    "src_lib"
+   ],
+   "tags": [
+    "relinquished_program"
+   ]
+  },
+  {
+   "id": "symington_original",
+   "title": "Congress enacts Symington amendment",
+   "summary": "Section 305 added restrictions on specified foreign nuclear transfers and a presidential exception with conditions and congressional review.",
+   "field": "politics",
+   "kind": "law",
+   "date": {
+    "earliest": "1976-06-30",
+    "latest": "1976-06-30",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_sg"
+   ],
+   "tags": [
+    "aid_law"
+   ]
+  },
+  {
+   "id": "glenn_original",
+   "title": "Congress revises nuclear transfer restrictions",
+   "summary": "Section 12 of Public Law 95-92 revised the transfer restrictions, distinguishing reprocessing and enrichment. The terms of current provisions must be read separately from the session law.",
+   "field": "politics",
+   "kind": "law",
+   "date": {
+    "earliest": "1977-08-04",
+    "latest": "1977-08-04",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_gl",
+    "src_sym",
+    "src_glenn"
+   ],
+   "tags": [
+    "aid_law"
+   ]
+  },
+  {
+   "id": "pressler_cutoff",
+   "title": "US cannot certify Pakistan under Pressler amendment",
+   "summary": "President George H. W. Bush did not make the required certification regarding Pakistan’s possession of a nuclear explosive device, restricting assistance under a Pakistan-specific law.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1990-01-01",
+    "latest": "1990-12-31",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_press"
+   ],
+   "tags": [
+    "aid_law"
+   ]
+  },
+  {
+   "id": "revision_nppa",
+   "title": "Nuclear Proliferation Prevention Act enacted",
+   "summary": "Congress added sections 101 and 102 of the Arms Export Control Act, codified separately at 22 USC 2799aa and 2799aa-1. The effective date for the post-1994 triggers follows enactment by 60 days.",
+   "field": "politics",
+   "kind": "law",
+   "date": {
+    "earliest": "1994-04-30",
+    "latest": "1994-04-30",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "§2799aa covers qualifying enrichment transfers on or after August 4, 1977. §2799aa-1(a) separately covers specified reprocessing transfers and illegal exports. Subsection (b) has later triggers and different relief rules. See the evidence locators for the distinctions.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_sym",
+    "src_glenn"
+   ],
+   "tags": [
+    "aid_law"
+   ]
+  },
+  {
+   "id": "testing_sanctions",
+   "title": "US imposes post-test sanctions on India and Pakistan",
+   "summary": "After presidential determinations concerning the May tests, the United States imposed sanctions under the Arms Export Control Act. Congressional relief and later presidential waivers altered the scope of the restrictions.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1998-05-01",
+    "latest": "1998-05-31",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_press",
+    "src_glenn",
+    "src_resmand"
+   ],
+   "tags": [
+    "aid_law"
+   ]
+  },
+  {
+   "id": "waiver_1998",
+   "title": "India-Pakistan Relief Act permits temporary waivers",
+   "summary": "Congress authorized a time-limited waiver for specified sanctions. Earlier agricultural legislation had already narrowed the effects on certain US agricultural export financing.",
+   "field": "politics",
+   "kind": "law",
+   "date": {
+    "earliest": "1998-10-21",
+    "latest": "1998-10-21",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_press"
+   ],
+   "tags": [
+    "aid_law"
+   ]
+  },
+  {
+   "id": "waiver_1999",
+   "title": "Clinton exercises additional waiver authority",
+   "summary": "Clinton waived specified sanctions under authority expanded by Congress two days earlier. The remaining restrictions differed between India and Pakistan.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1999-10-27",
+    "latest": "1999-10-27",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_press",
+    "src_sym"
+   ],
+   "tags": [
+    "aid_law"
+   ]
+  },
+  {
+   "id": "waiver_2001",
+   "title": "Bush waives remaining nuclear-test sanctions under relief law",
+   "summary": "The presidential determination removed remaining restrictions covered by the waiver on India and Pakistan. Other sanction regimes had their own legal bases.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2001-09-22",
+    "latest": "2001-09-22",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_press",
+    "src_glenn"
+   ],
+   "tags": [
+    "aid_law"
+   ]
+  },
+  {
+   "id": "smith_dismissed",
+   "title": "District court dismisses Smith nuclear-aid challenge",
+   "summary": "The court held that Grant Smith lacked standing to obtain the requested relief. It did not decide whether Israel-related aid violated the nuclear-transfer statutes.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2017-02-27",
+    "latest": "2017-02-27",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Washington, D.C.",
+   "wikidata": null,
+   "sources": [
+    "src_case2"
+   ],
+   "tags": [
+    "aid_law"
+   ]
+  },
+  {
+   "id": "smith_affirmed",
+   "title": "DC Circuit affirms dismissal",
+   "summary": "The court affirmed for lack of standing, including failure to establish a concrete injury from aid to Israel.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2018-03-08",
+    "latest": "2018-03-08",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Washington, D.C.",
+   "wikidata": null,
+   "sources": [
+    "src_case"
+   ],
+   "tags": [
+    "aid_law"
+   ]
+  },
+  {
+   "id": "jcpoa_agreed",
+   "title": "Iran and negotiating partners conclude JCPOA",
+   "summary": "Iran reached the agreement with China, France, Germany, Russia, the United Kingdom, the United States and the EU High Representative. It set out reciprocal nuclear commitments and sanctions relief.",
+   "field": "politics",
+   "kind": "adoption",
+   "date": {
+    "earliest": "2015-07-14",
+    "latest": "2015-07-14",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Vienna",
+   "wikidata": null,
+   "sources": [
+    "src_jc"
+   ],
+   "tags": [
+    "non_proliferation_treaties"
+   ]
+  },
+  {
+   "id": "jcpoa_endorsed",
+   "title": "Security Council endorses JCPOA",
+   "summary": "Resolution 2231 endorsed the plan.",
+   "field": "politics",
+   "kind": "adoption",
+   "date": {
+    "earliest": "2015-07-20",
+    "latest": "2015-07-20",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "New York",
+   "wikidata": null,
+   "sources": [
+    "src_jc"
+   ],
+   "tags": [
+    "non_proliferation_treaties"
+   ]
+  },
+  {
+   "id": "us_leaves_jcpoa",
+   "title": "Trump ends US participation in JCPOA",
+   "summary": "Trump directed the United States to cease participation and reimpose sanctions lifted or waived under the arrangement.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2018-05-08",
+    "latest": "2018-05-08",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Washington, D.C.",
+   "wikidata": null,
+   "sources": [
+    "src_wd"
+   ],
+   "tags": [
+    "non_proliferation_treaties"
+   ]
+  },
+  {
+   "id": "israel_iran_2025",
+   "title": "Israel begins strikes in Iran",
+   "summary": "Israel began strikes on Iran, including its nuclear program. The UK Commons Library describes the competing official accounts and uncertainty over effects.",
+   "field": "politics",
+   "kind": "conflict",
+   "date": {
+    "earliest": "2025-06-13",
+    "latest": "2025-06-13",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Iran",
+   "wikidata": null,
+   "sources": [
+    "src_iranuk",
+    "src_iran"
+   ],
+   "tags": [
+    "iran_program"
+   ]
+  },
+  {
+   "id": "us_iran_2025",
+   "title": "United States strikes Iranian nuclear sites",
+   "summary": "The United States struck Iranian nuclear sites; Tehran told the UN the sites were peaceful and the attacks unlawful. Damage assessments and the parties’ legal rationales are separate questions.",
+   "field": "politics",
+   "kind": "conflict",
+   "date": {
+    "earliest": "2025-06-22",
+    "latest": "2025-06-22",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "June 22 local date in Iran.",
+   "place": "Iran",
+   "wikidata": null,
+   "sources": [
+    "src_iranuk",
+    "src_irgov",
+    "src_iran"
+   ],
+   "tags": [
+    "iran_program"
+   ]
+  },
+  {
+   "id": "iran_2026",
+   "title": "United States and Israel begin further military operations against Iran",
+   "summary": "CRS reports that the US and Israel began military operations and that Trump identified preventing an Iranian nuclear weapon as an objective. Members of Congress differed over the rationale and existing evidence about the program.",
+   "field": "politics",
+   "kind": "conflict",
+   "date": {
+    "earliest": "2026-02-28",
+    "latest": "2026-02-28",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Iran",
+   "wikidata": null,
+   "sources": [
+    "src_iran"
+   ],
+   "tags": [
+    "iran_program"
+   ]
+  },
+  {
+   "id": "estimate_rus",
+   "title": "Russia warhead estimate in January 2026",
+   "summary": "SIPRI estimated a total inventory of 5420 warheads, including a military stockpile of 4400. FAS separately published 5420 and 4400 in those same columns, with overlapping researchers.",
+   "field": "science",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2026-01-01",
+    "latest": "2026-01-31",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "Snapshot month, not a date on which weapons were acquired. Total inventory includes retired intact weapons awaiting dismantlement; stockpile is the military inventory.",
+   "place": "Russia",
+   "wikidata": null,
+   "sources": [
+    "src_nuke",
+    "src_fas",
+    "src_sipauthor"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "estimate_usa",
+   "title": "United States warhead estimate in January 2026",
+   "summary": "SIPRI estimated a total inventory of 5042 warheads, including a military stockpile of 3700. FAS separately published 5042 and 3700 in those same columns, with overlapping researchers.",
+   "field": "science",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2026-01-01",
+    "latest": "2026-01-31",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "Snapshot month, not a date on which weapons were acquired. Total inventory includes retired intact weapons awaiting dismantlement; stockpile is the military inventory.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_nuke",
+    "src_fas",
+    "src_sipauthor"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "estimate_chn",
+   "title": "China warhead estimate in January 2026",
+   "summary": "SIPRI estimated a total inventory of 620 warheads, including a military stockpile of 620. FAS separately published 620 and 620 in those same columns, with overlapping researchers.",
+   "field": "science",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2026-01-01",
+    "latest": "2026-01-31",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "Snapshot month, not a date on which weapons were acquired. Total inventory includes retired intact weapons awaiting dismantlement; stockpile is the military inventory.",
+   "place": "China",
+   "wikidata": null,
+   "sources": [
+    "src_nuke",
+    "src_fas",
+    "src_sipauthor"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "estimate_fra",
+   "title": "France warhead estimate in January 2026",
+   "summary": "SIPRI estimated a total inventory of 370 warheads, including a military stockpile of 290. FAS separately published 370 and 290 in those same columns, with overlapping researchers.",
+   "field": "science",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2026-01-01",
+    "latest": "2026-01-31",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "Snapshot month, not a date on which weapons were acquired. Total inventory includes retired intact weapons awaiting dismantlement; stockpile is the military inventory.",
+   "place": "France",
+   "wikidata": null,
+   "sources": [
+    "src_nuke",
+    "src_fas",
+    "src_sipauthor"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "estimate_gbr",
+   "title": "United Kingdom warhead estimate in January 2026",
+   "summary": "SIPRI estimated a total inventory of 225 warheads, including a military stockpile of 225. FAS separately published 225 and 225 in those same columns, with overlapping researchers.",
+   "field": "science",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2026-01-01",
+    "latest": "2026-01-31",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "Snapshot month, not a date on which weapons were acquired. Total inventory includes retired intact weapons awaiting dismantlement; stockpile is the military inventory.",
+   "place": "United Kingdom",
+   "wikidata": null,
+   "sources": [
+    "src_nuke",
+    "src_fas",
+    "src_sipauthor"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "estimate_ind",
+   "title": "India warhead estimate in January 2026",
+   "summary": "SIPRI estimated a total inventory of 190 warheads, including a military stockpile of 190. FAS separately published 190 and 190 in those same columns, with overlapping researchers.",
+   "field": "science",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2026-01-01",
+    "latest": "2026-01-31",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "Snapshot month, not a date on which weapons were acquired. Total inventory includes retired intact weapons awaiting dismantlement; stockpile is the military inventory.",
+   "place": "India",
+   "wikidata": null,
+   "sources": [
+    "src_nuke",
+    "src_fas",
+    "src_sipauthor"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "estimate_pak",
+   "title": "Pakistan warhead estimate in January 2026",
+   "summary": "SIPRI estimated a total inventory of 170 warheads, including a military stockpile of 170. FAS separately published 170 and 170 in those same columns, with overlapping researchers.",
+   "field": "science",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2026-01-01",
+    "latest": "2026-01-31",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "Snapshot month, not a date on which weapons were acquired. Total inventory includes retired intact weapons awaiting dismantlement; stockpile is the military inventory.",
+   "place": "Pakistan",
+   "wikidata": null,
+   "sources": [
+    "src_nuke",
+    "src_fas",
+    "src_sipauthor"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "estimate_isr",
+   "title": "Israel warhead estimate in January 2026",
+   "summary": "SIPRI estimated a total inventory of 90 warheads, including a military stockpile of 90. FAS separately published 90 and 90 in those same columns, with overlapping researchers.",
+   "field": "science",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2026-01-01",
+    "latest": "2026-01-31",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "Snapshot month, not a date on which weapons were acquired. Total inventory includes retired intact weapons awaiting dismantlement; stockpile is the military inventory.",
+   "place": "Israel",
+   "wikidata": null,
+   "sources": [
+    "src_nuke",
+    "src_fas",
+    "src_sipauthor"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "estimate_prk",
+   "title": "North Korea warhead estimate in January 2026",
+   "summary": "SIPRI estimated a total inventory of 60 warheads, including a military stockpile of 60. FAS separately published 60 and 60 in those same columns, with overlapping researchers.",
+   "field": "science",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2026-01-01",
+    "latest": "2026-01-31",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "Snapshot month, not a date on which weapons were acquired. Total inventory includes retired intact weapons awaiting dismantlement; stockpile is the military inventory.",
+   "place": "North Korea",
+   "wikidata": null,
+   "sources": [
+    "src_nuke",
+    "src_fas",
+    "src_sipauthor"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "global_inventory",
+   "title": "Global nuclear inventory estimates",
+   "summary": "SIPRI and FAS each put total inventory at approximately 12,187 and military stockpiles at 9,745. SIPRI reports 4,012 deployed; FAS prose gives 3,912, while its table separately gives approximately 3,912 strategic and 100 nonstrategic deployed.",
+   "field": "science",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2026-01-01",
+    "latest": "2026-01-31",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_nuke",
+    "src_sipauthor",
+    "src_fas"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "bulletin_israel",
+   "title": "Nuclear Notebook publishes Israel estimate",
+   "summary": "Kristensen and Knight-Boyle estimate roughly 90 Israeli warheads in the Bulletin. The authors work on the FAS project and describe substantial uncertainty.",
+   "field": "science",
+   "kind": "release",
+   "date": {
+    "earliest": "2026-11-10",
+    "latest": "2026-11-10",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_bull",
+    "src_fas"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "president_declines_comment",
+   "title": "Obama declines to comment on Israel’s nuclear program",
+   "summary": "Asked whether he would call on Israel to declare a program and sign the NPT, Obama declined to comment on Israel’s program and reiterated general support for NPT participation.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2010-04-13",
+    "latest": "2010-04-13",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Washington, D.C.",
+   "wikidata": null,
+   "sources": [
+    "src_obnuc"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "aid_series_israel",
+   "title": "US obligations around the Israel milestone, through FY1971",
+   "summary": "The country summary records nominal US obligations of FY1968 $76,800,000, FY1969 $121,700,000, FY1970 $71,100,000 and FY1971 $600,800,000. The September 1969 Nixon–Meir meeting occurred in FY1970.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1971-06-30",
+    "latest": "1971-06-30",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Observation indexed to the end of the last fiscal year shown. Amounts are current-dollar obligations across accounts in the country file, not disbursements or military grants alone. Israel has no publicly acknowledged first-test date in these sources.",
+   "place": "Israel",
+   "wikidata": null,
+   "sources": [
+    "src_nuclear_green"
+   ],
+   "tags": [
+    "aid_comparison"
+   ]
+  },
+  {
+   "id": "aid_series_india_first",
+   "title": "US obligations around the India milestone, through FY1975",
+   "summary": "The country summary records nominal US obligations of FY1973 $81,700,000, FY1974 $137,524,000 and FY1975 $249,496,000. The first test was in May 1974, during FY1974.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1975-06-30",
+    "latest": "1975-06-30",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Observation indexed to the end of the last fiscal year shown. Amounts are current-dollar obligations across accounts in the country file, not disbursements or military grants alone.",
+   "place": "India",
+   "wikidata": null,
+   "sources": [
+    "src_nuclear_green"
+   ],
+   "tags": [
+    "aid_comparison"
+   ]
+  },
+  {
+   "id": "aid_series_india_tests",
+   "title": "US obligations around the India milestone, through FY1999",
+   "summary": "The country summary records nominal US obligations of FY1997 $128,026,300, FY1998 $131,763,361 and FY1999 $186,710,563. The 1998 tests fell in FY1998.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1999-09-30",
+    "latest": "1999-09-30",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Observation indexed to the end of the last fiscal year shown. Amounts are current-dollar obligations across accounts in the country file, not disbursements or military grants alone.",
+   "place": "India",
+   "wikidata": null,
+   "sources": [
+    "src_nuclear_green"
+   ],
+   "tags": [
+    "aid_comparison"
+   ]
+  },
+  {
+   "id": "aid_series_pakistan_pressler",
+   "title": "US obligations around the Pakistan milestone, through FY1991",
+   "summary": "The country summary records nominal US obligations of FY1989 $583,040,000, FY1990 $542,357,889 and FY1991 $101,266,220. Pressler restricted specified assistance; it did not zero the entire country ledger.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1991-09-30",
+    "latest": "1991-09-30",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Observation indexed to the end of the last fiscal year shown. Amounts are current-dollar obligations across accounts in the country file, not disbursements or military grants alone.",
+   "place": "Pakistan",
+   "wikidata": null,
+   "sources": [
+    "src_nuclear_green"
+   ],
+   "tags": [
+    "aid_comparison"
+   ]
+  },
+  {
+   "id": "aid_series_pakistan_tests",
+   "title": "US obligations around the Pakistan milestone, through FY1999",
+   "summary": "The country summary records nominal US obligations of FY1997 $43,936,318, FY1998 $28,263,005 and FY1999 $83,718,175. The tests fell in FY1998.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1999-09-30",
+    "latest": "1999-09-30",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Observation indexed to the end of the last fiscal year shown. Amounts are current-dollar obligations across accounts in the country file, not disbursements or military grants alone.",
+   "place": "Pakistan",
+   "wikidata": null,
+   "sources": [
+    "src_nuclear_green"
+   ],
+   "tags": [
+    "aid_comparison"
+   ]
+  },
+  {
+   "id": "aid_series_south_africa",
+   "title": "US obligations around the South Africa milestone, through FY1994",
+   "summary": "The country summary records nominal US obligations of FY1992 $80,005,720, FY1993 $81,433,774 and FY1994 $134,695,975. The March 1993 public disclosure followed dismantlement; South Africa’s political transition also spans this window.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1994-09-30",
+    "latest": "1994-09-30",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Observation indexed to the end of the last fiscal year shown. Amounts are current-dollar obligations across accounts in the country file, not disbursements or military grants alone.",
+   "place": "South Africa",
+   "wikidata": null,
+   "sources": [
+    "src_nuclear_green"
+   ],
+   "tags": [
+    "aid_comparison"
+   ]
+  },
+  {
+   "id": "aid_series_ukraine",
+   "title": "US obligations around the Ukraine milestone, through FY1997",
+   "summary": "The country summary records nominal US obligations of FY1993 $137,711,835, FY1994 $379,708,832, FY1995 $260,784,150, FY1996 $172,620,378 and FY1997 $104,707,894. The December 1994 memorandum fell in FY1995 and the June 1996 final transfer in FY1996.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1997-09-30",
+    "latest": "1997-09-30",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Observation indexed to the end of the last fiscal year shown. Amounts are current-dollar obligations across accounts in the country file, not disbursements or military grants alone.",
+   "place": "Ukraine",
+   "wikidata": null,
+   "sources": [
+    "src_nuclear_green"
+   ],
+   "tags": [
+    "aid_comparison"
+   ]
+  },
+  {
+   "id": "aid_series_dprk",
+   "title": "US obligations around the North Korea milestone, through FY2008",
+   "summary": "The country summary records nominal US obligations of FY2005 $8,201,500, FY2006 $1,215,000, FY2007 $23,883,374 and FY2008 $185,301,517. The October 9, 2006 test fell in FY2007, after FY2006 closed.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2008-09-30",
+    "latest": "2008-09-30",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Observation indexed to the end of the last fiscal year shown. Amounts are current-dollar obligations across accounts in the country file, not disbursements or military grants alone.",
+   "place": "North Korea",
+   "wikidata": null,
+   "sources": [
+    "src_nuclear_green"
+   ],
+   "tags": [
+    "aid_comparison"
+   ]
+  },
+  {
+   "id": "dprk_program_series",
+   "title": "CRS assistance series for North Korea",
+   "summary": "CRS Table 1 reports nominal US$5.70 million in FY2005, zero in FY2006, $45.10 million in FY2007 and $199.70 million in FY2008 across its food, energy and other listed programs. The separate country-obligations ledger gives different amounts.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2008-09-30",
+    "latest": "2008-09-30",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Fiscal-year endpoint; series differ in source agencies, coverage and valuation. No reconciliation of the FY2006 difference was verified.",
+   "place": "North Korea",
+   "wikidata": null,
+   "sources": [
+    "src_korea",
+    "src_nuclear_green"
+   ],
+   "tags": [
+    "aid_comparison"
+   ]
+  },
+  {
+   "id": "japan_tests_aid",
+   "title": "Japan suspends new yen loans after South Asian tests",
+   "summary": "Japan reported suspending new yen loans to India and Pakistan after their tests. Its net ODA disbursements in nominal US$ millions nevertheless rose from 491.80 in 1997 to 504.95 in 1998 for India, and from 92.16 to 491.54 for Pakistan.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1998-01-01",
+    "latest": "1998-12-31",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "Calendar-year disbursements include technical cooperation, grants and net loan flows, including flows on earlier commitments. The statistical appendix ends in the test year.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_jp",
+    "src_jptable"
+   ],
+   "tags": [
+    "aid_comparison"
+   ]
+  },
+  {
+   "id": "six_party_aid",
+   "title": "South Korea supplies energy aid under Six-Party arrangement",
+   "summary": "Following renewed negotiations after the first North Korean test, South Korea provided the initial shipment of 50,000 metric tons of heavy fuel oil under the agreement. CRS records contributions from the United States, China and Russia as well.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2007-01-01",
+    "latest": "2007-12-31",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "North Korea",
+   "wikidata": null,
+   "sources": [
+    "src_korea"
+   ],
+   "tags": [
+    "aid_comparison"
+   ]
+  },
+  {
+   "id": "south_africa_termination",
+   "title": "South Africa decides to terminate weapons program",
+   "summary": "The IAEA verification team’s chronology dates the decision to terminate the nuclear weapons program to November.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1989-11-01",
+    "latest": "1989-11-30",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "South Africa",
+   "wikidata": null,
+   "sources": [
+    "src_saver"
+   ],
+   "tags": [
+    "states_that_gave_up_nuclear_weapons"
+   ]
+  },
+  {
+   "id": "south_africa_disassembly",
+   "title": "South African president orders dismantlement",
+   "summary": "The president ordered the destruction of six completed nuclear devices and an incomplete seventh, according to the IAEA verification chronology.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1990-02-26",
+    "latest": "1990-02-26",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "South Africa",
+   "wikidata": null,
+   "sources": [
+    "src_saver"
+   ],
+   "tags": [
+    "states_that_gave_up_nuclear_weapons"
+   ]
+  },
+  {
+   "id": "uk_aid_south_africa",
+   "title": "UK reports development assistance around South Africa’s disclosure",
+   "summary": "Hansard records net UK bilateral ODA to South Africa of £11.56 million in 1992, £12.92 million in 1993 and £15.61 million in 1994, in nominal pounds. The 1992 value uses the nearest corresponding financial year.",
+   "field": "economics",
+   "kind": "release",
+   "date": {
+    "earliest": "1996-12-18",
+    "latest": "1996-12-18",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "United Kingdom",
+   "wikidata": null,
+   "sources": [
+    "src_uksa"
+   ],
+   "tags": [
+    "aid_comparison"
+   ]
+  },
+  {
+   "id": "german_aid_ukraine",
+   "title": "OECD records German assistance around Ukraine’s disarmament",
+   "summary": "The OECD’s Ukraine table reports Germany’s net official aid disbursements of US$233.4 million in 1993, $138.6 million in 1994, $55.9 million in 1995 and $67.6 million in 1996, in nominal dollars. These are annual flows to a transition economy, distinct from US fiscal-year obligations.",
+   "field": "economics",
+   "kind": "release",
+   "date": {
+    "earliest": "1998-01-01",
+    "latest": "1998-12-31",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "Dates the statistical publication. See Ukraine, table 2, net official aid disbursements, printed p. 255.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_oecdhist"
+   ],
+   "tags": [
+    "aid_comparison"
+   ]
+  },
+  {
+   "id": "japan_disbursements_post_test",
+   "title": "Japanese aid disbursements in the year after the South Asian tests",
+   "summary": "Japan reported net bilateral ODA disbursements in calendar 1999 of US$634.02 million to India and US$169.74 million to Pakistan, in nominal dollars. These totals include grants, technical cooperation and net loan disbursements.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1999-01-01",
+    "latest": "1999-12-31",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_jppost"
+   ],
+   "tags": [
+    "aid_comparison"
+   ]
+  },
+  {
+   "id": "south_korea_pretest_rice",
+   "title": "South Korea ships rice to North Korea before the first nuclear test",
+   "summary": "The US agricultural attaché’s table records shipments of 400,000 metric tons of domestic rice from South Korea to North Korea during calendar 2005. The separately recorded 2007 energy assistance is a different commodity.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2005-01-01",
+    "latest": "2005-12-31",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Korean Peninsula",
+   "wikidata": null,
+   "sources": [
+    "src_kfood"
+   ],
+   "tags": [
+    "aid_comparison"
+   ]
+  },
+  {
+   "id": "german_aid_israel",
+   "title": "Wire service reports West German economic agreement",
+   "summary": "JTA reported a nominal DM140 million economic-aid agreement for Israel, including infrastructure, housing and development-bank lending. It described 1970 as the sixth consecutive year with that amount.",
+   "field": "economics",
+   "kind": "release",
+   "date": {
+    "earliest": "1970-08-14",
+    "latest": "1970-08-14",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Report date. This is a contemporary account of an agreement, without independently verified disbursements.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_germ70"
+   ],
+   "tags": [
+    "aid_comparison"
+   ]
+  },
+  {
+   "id": "bulletin_us",
+   "title": "Nuclear Notebook publishes United States arsenal estimate",
+   "summary": "The authors reported an estimated stockpile of about 3,700 warheads.",
+   "field": "science",
+   "kind": "release",
+   "date": {
+    "earliest": "2026-03-12",
+    "latest": "2026-03-12",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Publication date. See the article’s opening estimate.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_nbus",
+    "src_nbidx"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "bulletin_ru",
+   "title": "Nuclear Notebook publishes Russian arsenal estimate",
+   "summary": "The authors reported a stockpile of about 4,400 warheads as of March 2026.",
+   "field": "science",
+   "kind": "release",
+   "date": {
+    "earliest": "2026-05-14",
+    "latest": "2026-05-14",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Publication date. See the article’s opening estimate.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_nbru",
+    "src_nbidx"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "bulletin_cn",
+   "title": "Nuclear Notebook publishes Chinese arsenal estimate",
+   "summary": "The authors reported about 620 warheads.",
+   "field": "science",
+   "kind": "release",
+   "date": {
+    "earliest": "2026-07-08",
+    "latest": "2026-07-08",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Publication date. See the article’s opening estimate.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_nbcn",
+    "src_nbidx"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "bulletin_kp",
+   "title": "Nuclear Notebook publishes North Korean arsenal estimate",
+   "summary": "The authors reported possibly around 50 assembled warheads.",
+   "field": "science",
+   "kind": "release",
+   "date": {
+    "earliest": "2024-07-15",
+    "latest": "2024-07-15",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Publication date. See the article’s opening estimate.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_nbkp",
+    "src_nbidx"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "bulletin_in",
+   "title": "Nuclear Notebook publishes Indian arsenal estimate",
+   "summary": "The authors reported up to 190 assembled warheads.",
+   "field": "science",
+   "kind": "release",
+   "date": {
+    "earliest": "2026-09-09",
+    "latest": "2026-09-09",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Publication date. See the article’s opening estimate.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_nbin",
+    "src_nbidx"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "bulletin_pk",
+   "title": "Nuclear Notebook publishes Pakistan arsenal estimate",
+   "summary": "The authors reported an estimated stockpile of about 170 warheads.",
+   "field": "science",
+   "kind": "release",
+   "date": {
+    "earliest": "2025-09-04",
+    "latest": "2025-09-04",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Publication date. See the article’s opening estimate.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_nbpk",
+    "src_nbidx"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "bulletin_fr",
+   "title": "Nuclear Notebook publishes French arsenal estimate",
+   "summary": "The authors reported about 290 stockpiled warheads and about 80 additional retired warheads, giving a total inventory of about 370.",
+   "field": "science",
+   "kind": "release",
+   "date": {
+    "earliest": "2025-07-15",
+    "latest": "2025-07-15",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Publication date. See the article’s opening estimate.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_nbfr",
+    "src_nbidx"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "bulletin_uk",
+   "title": "Nuclear Notebook publishes United Kingdom arsenal estimate",
+   "summary": "The authors reported a long-standing stockpile of about 225 warheads which the authors assessed was increasing.",
+   "field": "science",
+   "kind": "release",
+   "date": {
+    "earliest": "2024-11-12",
+    "latest": "2024-11-12",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Publication date. See the article’s opening estimate.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_nbuk",
+    "src_nbidx"
+   ],
+   "tags": [
+    "nuclear_armed_states"
+   ]
+  },
+  {
+   "id": "iran_safeguards_finding",
+   "title": "IAEA Board makes safeguards non-compliance finding",
+   "summary": "The Board found that failures to cooperate over undeclared material and activities constituted non-compliance with Iran’s safeguards agreement. It called on Iran to remedy the failures.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2025-06-12",
+    "latest": "2025-06-12",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_iair2"
+   ],
+   "tags": [
+    "iran_program",
+    "non_proliferation_treaties"
+   ]
+  },
+  {
+   "id": "iran_verification_limits",
+   "title": "IAEA reports limits on verifying Iran’s program",
+   "summary": "The Director General reported that the Agency lacked access and information needed to verify the status of facilities affected by the June 2025 attacks and their associated nuclear material.",
+   "field": "politics",
+   "kind": "release",
+   "date": {
+    "earliest": "2026-02-27",
+    "latest": "2026-02-27",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_iair2"
+   ],
+   "tags": [
+    "iran_program",
+    "non_proliferation_treaties"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "npt_signature",
+   "to": "npt_force",
+   "type": "led_to",
+   "note": "Entry into force followed signature and the required ratifications.",
+   "sources": [
+    "src_dated"
+   ]
+  },
+  {
+   "from": "tpnw_adopt",
+   "to": "tpnw_force",
+   "type": "led_to",
+   "note": "Article 15 determined the entry-into-force procedure.",
+   "sources": [
+    "src_tban"
+   ]
+  },
+  {
+   "from": "ctbt_adopt",
+   "to": "ctbt_signature",
+   "type": "led_to",
+   "note": "The adoption resolution instructed the depositary to open the treaty for signature.",
+   "sources": [
+    "src_ct"
+   ]
+  },
+  {
+   "from": "budapest_assurances",
+   "to": "ukraine_return",
+   "type": "led_to",
+   "note": "The assurances were part of the negotiated transfer and disarmament process.",
+   "sources": [
+    "src_bud"
+   ]
+  },
+  {
+   "from": "testing_sanctions",
+   "to": "india_test_series",
+   "type": "response_to",
+   "note": "US sanctions followed the Indian tests.",
+   "sources": [
+    "src_press"
+   ]
+  },
+  {
+   "from": "testing_sanctions",
+   "to": "first_test_pakistan",
+   "type": "response_to",
+   "note": "US sanctions also followed the Pakistani tests.",
+   "sources": [
+    "src_press"
+   ]
+  },
+  {
+   "from": "vela_panel",
+   "to": "vela_flash",
+   "type": "response_to",
+   "note": "The panel investigated this observation.",
+   "sources": [
+    "src_ruina"
+   ]
+  },
+  {
+   "from": "smith_affirmed",
+   "to": "smith_dismissed",
+   "type": "response_to",
+   "note": "The appeal concerned the district court’s dismissal.",
+   "sources": [
+    "src_case"
+   ]
+  },
+  {
+   "from": "jcpoa_agreed",
+   "to": "jcpoa_endorsed",
+   "type": "led_to",
+   "note": "Resolution 2231 endorsed the agreement days later.",
+   "sources": [
+    "src_jc"
+   ]
+  },
+  {
+   "from": "south_africa_termination",
+   "to": "south_africa_disassembly",
+   "type": "led_to",
+   "note": "The subsequent presidential order implemented the decision to end the program.",
+   "sources": [
+    "src_saver"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "nuclear_armed_states",
+   "title": "Nuclear-armed states",
+   "description": "First tests, documented disclosures, estimates and policy choices concerning states identified by SIPRI as nuclear-armed; membership describes the subject of a record, not treaty recognition.",
+   "eventIds": [
+    "first_test_us",
+    "first_test_ussr",
+    "first_test_uk",
+    "first_test_france",
+    "first_test_china",
+    "first_test_india",
+    "first_test_pakistan",
+    "first_test_dprk",
+    "india_test_series",
+    "pakistan_second_day",
+    "dimona_intelligence",
+    "dimona_statement",
+    "nixon_meir",
+    "vela_flash",
+    "vela_diplomatic_reply",
+    "vela_panel",
+    "vanunu_disclosures",
+    "estimate_rus",
+    "estimate_usa",
+    "estimate_chn",
+    "estimate_fra",
+    "estimate_gbr",
+    "estimate_ind",
+    "estimate_pak",
+    "estimate_isr",
+    "estimate_prk",
+    "global_inventory",
+    "bulletin_israel",
+    "president_declines_comment",
+    "bulletin_us",
+    "bulletin_ru",
+    "bulletin_cn",
+    "bulletin_kp",
+    "bulletin_in",
+    "bulletin_pk",
+    "bulletin_fr",
+    "bulletin_uk"
+   ]
+  },
+  {
+   "id": "non_proliferation_treaties",
+   "title": "Non-proliferation treaties",
+   "description": "Treaty instruments, their implementation, withdrawals and related diplomatic agreements.",
+   "eventIds": [
+    "npt_signature",
+    "npt_force",
+    "dprk_withdrawal",
+    "ctbt_adopt",
+    "ctbt_signature",
+    "tpnw_adopt",
+    "tpnw_force",
+    "south_africa_npt",
+    "lisbon_protocol",
+    "budapest_assurances",
+    "jcpoa_agreed",
+    "jcpoa_endorsed",
+    "us_leaves_jcpoa",
+    "iran_safeguards_finding",
+    "iran_verification_limits"
+   ]
+  },
+  {
+   "id": "states_that_gave_up_nuclear_weapons",
+   "title": "States that gave up nuclear weapons",
+   "description": "South African dismantlement and the removal of inherited Soviet warheads from Belarus, Kazakhstan and Ukraine. Libya is recorded separately as a relinquished program.",
+   "eventIds": [
+    "south_africa_npt",
+    "south_africa_ack",
+    "lisbon_protocol",
+    "trilateral_ukraine",
+    "budapest_assurances",
+    "kazakh_return",
+    "ukraine_return",
+    "belarus_return",
+    "south_africa_termination",
+    "south_africa_disassembly"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "id": "nuclear_ambiguity",
+   "title": "Why maintain nuclear ambiguity?",
+   "question": "Can tacit deterrence coexist with nonproliferation and domestic accountability?",
+   "eventIds": [
+    "dimona_intelligence",
+    "dimona_statement",
+    "nixon_meir",
+    "vanunu_disclosures",
+    "president_declines_comment",
+    "bulletin_israel"
+   ],
+   "summary": "The classified advice and subsequent conduct are better documented than the private exchange itself."
+  },
+  {
+   "id": "nuclear_law_and_aid",
+   "title": "Nuclear opacity and US aid law",
+   "question": "Does public silence preserve aid, and what activates the sanctions statutes?",
+   "eventIds": [
+    "symington_original",
+    "glenn_original",
+    "revision_nppa",
+    "pressler_cutoff",
+    "testing_sanctions",
+    "waiver_1998",
+    "waiver_1999",
+    "waiver_2001",
+    "smith_dismissed",
+    "smith_affirmed"
+   ],
+   "summary": "The statute, a presidential finding, a waiver and a court’s jurisdiction are separate matters."
+  },
+  {
+   "id": "aid_after_nuclear_milestones",
+   "title": "Aid before and after nuclear milestones",
+   "question": "Do nuclear milestones consistently reduce aid, and when can a policy-specific effect be identified?",
+   "eventIds": [
+    "testing_sanctions",
+    "pressler_cutoff",
+    "south_africa_ack",
+    "budapest_assurances",
+    "first_test_dprk",
+    "japan_tests_aid",
+    "dprk_program_series",
+    "aid_series_israel",
+    "aid_series_india_first",
+    "aid_series_india_tests",
+    "aid_series_pakistan_pressler",
+    "aid_series_pakistan_tests",
+    "aid_series_south_africa",
+    "aid_series_ukraine",
+    "aid_series_dprk",
+    "uk_aid_south_africa",
+    "german_aid_ukraine",
+    "japan_disbursements_post_test",
+    "south_korea_pretest_rice",
+    "german_aid_israel"
+   ],
+   "summary": "Account-specific legal restrictions and donor commitments have observable effects. Total annual obligations also respond to wars, diplomacy and political transitions."
+  },
+  {
+   "id": "vela_attribution",
+   "title": "The Vela incident",
+   "question": "Was the September 1979 event nuclear, and what identifies the responsible party?",
+   "eventIds": [
+    "vela_flash",
+    "vela_panel",
+    "vela_diplomatic_reply"
+   ],
+   "summary": "The satellite observation, the physical cause and the identity of a testing government have different evidentiary bases."
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_kissinger_opacity",
+   "topicId": "nuclear_ambiguity",
+   "parentClaimId": null,
+   "stance": null,
+   "text": "Kissinger advised Nixon that continued secrecy could protect US interests even if Israel possessed a nuclear capability.",
+   "claimant": {
+    "name": "Henry Kissinger",
+    "kind": "person",
+    "wikidata": null,
+    "description": "US national security adviser advising the president in 1969.",
+    "source": "src_nm"
+   },
+   "madeAt": 1969,
+   "steelman": "A capability believed to exist can deter, while a public declaration can force responses from neighbors, the United States and treaty partners that private beliefs do not require.",
+   "falsifiableBy": "Compare internal Arab, Israeli and US records before and after episodes of disclosure for altered proliferation decisions attributable specifically to publicity.",
+   "evidence": [
+    {
+     "sourceId": "src_kissdraft",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "Document 10, draft memorandum to Nixon and attached alternatives",
+     "note": "Kissinger explicitly distinguished possession from public knowledge."
+    },
+    {
+     "sourceId": "src_legalps",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "pp. 3–4, rationale attributed to the security establishment",
+     "note": "Explains how ambiguity could reduce political costs while retaining deterrence."
+    },
+    {
+     "sourceId": "src_nm",
+     "direction": "against",
+     "relevance": 0.8,
+     "locator": "Packard memorandum of July 14 and Warnke recommendations",
+     "note": "Senior Pentagon officials regarded possession itself as dangerous and favored applying pressure."
+    }
+   ]
+  },
+  {
+   "id": "claim_cohen_opacity",
+   "topicId": "nuclear_ambiguity",
+   "parentClaimId": "claim_kissinger_opacity",
+   "stance": "opposes",
+   "text": "Cohen argues that maintaining the international exemption for Israeli opacity obstructs arms-control discussion and accountability.",
+   "claimant": {
+    "name": "Avner Cohen",
+    "kind": "person",
+    "wikidata": null,
+    "description": "Professor of nonproliferation studies at the Middlebury Institute.",
+    "source": "src_legalps"
+   },
+   "madeAt": 2019,
+   "steelman": "Tacit knowledge may preserve deterrence even after greater transparency, while permanent official silence prevents meaningful public oversight and regional negotiation.",
+   "falsifiableBy": "Look for substantive regional dialogue and independent domestic oversight under opacity, and credible evidence that limited disclosure would undermine deterrence.",
+   "evidence": [
+    {
+     "sourceId": "src_legalps",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "pp. 4–6, implications and policy recommendations",
+     "note": "Identifies a diplomatic cost of treating the subject as unavailable for discussion."
+    },
+    {
+     "sourceId": "src_obnuc",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "Press Q&A on calling on Israel to declare its program",
+     "note": "An on-record refusal illustrates the diplomatic practice."
+    },
+    {
+     "sourceId": "src_nm",
+     "direction": "against",
+     "relevance": 0.8,
+     "locator": "July 1969 draft on public knowledge",
+     "note": "A decision-maker identified visibility itself as a security cost."
+    }
+   ]
+  },
+  {
+   "id": "claim_smith_aid",
+   "topicId": "nuclear_law_and_aid",
+   "parentClaimId": null,
+   "stance": null,
+   "text": "Smith alleged that successive administrations unlawfully provided aid to Israel despite nuclear activities he said should trigger US sanctions.",
+   "claimant": {
+    "name": "Grant F. Smith",
+    "kind": "person",
+    "wikidata": null,
+    "description": "Public-interest researcher and plaintiff in Smith v. United States.",
+    "source": "src_case2"
+   },
+   "madeAt": 2016,
+   "steelman": "If covered conduct occurred after the applicable date and the legally required findings were made, sanctions attach unless a valid exception or waiver permits aid; official silence could make scrutiny difficult.",
+   "falsifiableBy": "Identify the precise covered act, date, presidential determination, funding account and applicable waiver or exception, then obtain a merits ruling in a case with jurisdiction.",
+   "evidence": [
+    {
+     "sourceId": "src_case2",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "pp. 1–3, allegations and requested relief",
+     "note": "Records the plaintiff’s own pleaded theory."
+    },
+    {
+     "sourceId": "src_glenn",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "Subsection (b)(1)–(2)",
+     "note": "Requires sanctions after a presidential determination of specified conduct, subject to the statute’s exceptions."
+    },
+    {
+     "sourceId": "src_defbrief",
+     "direction": "against",
+     "relevance": 0.8,
+     "locator": "Statement of the Case, § 2799aa-1 discussion",
+     "note": "Government argues that the determination is presidential, can remain nonpublic and the statute creates no private enforcement right."
+    },
+    {
+     "sourceId": "src_sym",
+     "direction": "against",
+     "relevance": 0.8,
+     "locator": "Subsections (a)–(b)",
+     "note": "A separate enrichment-transfer provision requires specified conduct and dates. Possession alone establishes neither transfer nor determination."
+    }
+   ]
+  },
+  {
+   "id": "claim_us_discretion",
+   "topicId": "nuclear_law_and_aid",
+   "parentClaimId": "claim_smith_aid",
+   "stance": "opposes",
+   "text": "The United States argued in Smith that the law leaves whether and how to make a determination to the President and grants no private cause of action.",
+   "claimant": {
+    "name": "United States Department of Justice",
+    "kind": "government",
+    "wikidata": null,
+    "description": "Counsel defending the federal government in the appeal.",
+    "source": "src_defbrief"
+   },
+   "madeAt": 2017,
+   "steelman": "The statutory trigger is a presidential determination concerning enumerated conduct, not a journalist’s report, an arsenal estimate or mere public acknowledgment. The judgment resolved standing.",
+   "falsifiableBy": "A controlling merits judgment imposing a mandatory finding on comparable facts, or declassified evidence of an unwaived qualifying determination, would challenge a broad application of this defense.",
+   "evidence": [
+    {
+     "sourceId": "src_defbrief",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "Statement of the Case and Argument",
+     "note": "Sets out executive discretion and the distinction between executive findings and public statements."
+    },
+    {
+     "sourceId": "src_glenn",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "§2799aa-1(a)(2)–(3), (b)(1), (4)–(6)",
+     "note": "Subsection (a) allows annual certification on nonproliferation or common-defense grounds with a 30-day disapproval window. For (b)(1)(A)–(B), including detonation, the specified waiver requires authorizing legislation and presidential certification."
+    },
+    {
+     "sourceId": "src_case2",
+     "direction": "against",
+     "relevance": 0.8,
+     "locator": "pp. 1–3",
+     "note": "Smith alleged the conduct and continuing provision of aid should require an affirmative determination."
+    },
+    {
+     "sourceId": "src_press",
+     "direction": "against",
+     "relevance": 0.8,
+     "locator": "1998 tests and relief legislation",
+     "note": "Actual determinations triggered concrete sanctions, which required distinct legal routes for relief."
+    },
+    {
+     "sourceId": "src_sym",
+     "direction": "for",
+     "relevance": 0.94,
+     "locator": "§2799aa(a) and (b)(1)–(2), qualifying enrichment transfers",
+     "note": "Relief requires certification of serious harm to vital US interests and reliable non-acquisition assurances. Congress can disapprove within 30 calendar days."
+    }
+   ]
+  },
+  {
+   "id": "claim_japan_suspension",
+   "topicId": "aid_after_nuclear_milestones",
+   "parentClaimId": null,
+   "stance": null,
+   "text": "Japan’s foreign ministry attributed suspension of new yen loans to India and Pakistan to their 1998 nuclear tests.",
+   "claimant": {
+    "name": "Ministry of Foreign Affairs of Japan",
+    "kind": "government",
+    "wikidata": null,
+    "description": "Official donor reporting its own lending decisions.",
+    "source": "src_jp"
+   },
+   "madeAt": 1999,
+   "steelman": "A donor can respond immediately by halting new commitments even while payments under prior loans continue and total annual disbursements rise.",
+   "falsifiableBy": "Inspect pre-approved loan schedules, exchange-of-notes dates, exclusions and post-test decisions; compare actual commitments with the pre-test pipeline.",
+   "evidence": [
+    {
+     "sourceId": "src_jp",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "Chapter 2, yen loans discussion",
+     "note": "The donor explicitly ties the change in new lending to the tests."
+    },
+    {
+     "sourceId": "src_press",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "1998 sanctions and relief sequence",
+     "note": "An independent legislative analysis documents a parallel change by a different donor."
+    },
+    {
+     "sourceId": "src_jptable",
+     "direction": "against",
+     "relevance": 0.8,
+     "locator": "India and Pakistan, Japan’s ODA Disbursements, rows 1997–98",
+     "note": "Net disbursements increased in both countries. This limits extrapolation from new loans to total aid."
+    },
+    {
+     "sourceId": "src_jppost",
+     "direction": "against",
+     "relevance": 0.9,
+     "locator": "Statistical appendix, India and Pakistan, 1999 net total",
+     "note": "Money still disbursed after the tests under a freeze on new loans. Net flows rose for India and fell for Pakistan compared with 1998."
+    }
+   ]
+  },
+  {
+   "id": "claim_dprk_diplomacy",
+   "topicId": "aid_after_nuclear_milestones",
+   "parentClaimId": null,
+   "stance": null,
+   "text": "CRS analysts Manyin and Nikitin linked the resumption of US energy assistance to progress in Six-Party Talks after the first DPRK test.",
+   "claimant": {
+    "name": "Mark E. Manyin and Mary Beth Nikitin",
+    "kind": "group",
+    "wikidata": null,
+    "description": "Congressional Research Service analysts.",
+    "source": "src_korea"
+   },
+   "madeAt": 2009,
+   "steelman": "A nuclear milestone can elicit penalties and subsequently give rise to an agreement offering assistance in return for verifiable actions.",
+   "falsifiableBy": "Reconstruct shipment authorizations, diplomatic conditions and humanitarian allocations quarter by quarter, and compare them with an aid series excluding these programs.",
+   "evidence": [
+    {
+     "sourceId": "src_korea",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "Summary, table 1 and Six-Party Talks section",
+     "note": "Gives the agreement, sequence and actual assistance streams."
+    },
+    {
+     "sourceId": "src_nuclear_green",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "PRK, Obligations, FY2005–08, current_amount",
+     "note": "The wider ledger also rises after the test-year boundary."
+    },
+    {
+     "sourceId": "src_press",
+     "direction": "against",
+     "relevance": 0.8,
+     "locator": "India and Pakistan sanctions",
+     "note": "Different legal and political settings produced sanctions after other tests. This challenges any universal positive relationship."
+    }
+   ]
+  },
+  {
+   "id": "claim_vela_test",
+   "topicId": "vela_attribution",
+   "parentClaimId": null,
+   "stance": null,
+   "text": "De Geer and Wright argue that evidence independent of the original optical signal supports a nuclear explosion.",
+   "claimant": {
+    "name": "Lars-Erik De Geer and Christopher M. Wright",
+    "kind": "group",
+    "wikidata": null,
+    "description": "Authors of a study in Science & Global Security.",
+    "source": "src_velasci"
+   },
+   "madeAt": 2018,
+   "steelman": "Several separately acquired records can jointly support an event explanation even when each individual record has background ambiguity.",
+   "falsifiableBy": "Recover independently authenticated contemporaneous measurements or archives that discriminate between an explosion and a satellite-origin event, with attention to alternative sources and provenance.",
+   "evidence": [
+    {
+     "sourceId": "src_velasci",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "Abstract and conclusions",
+     "note": "Evaluates environmental and geophysical evidence independently of the basic optical observation."
+    },
+    {
+     "sourceId": "src_vela2",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "Document 5 and editors’ account",
+     "note": "Records an early CIA judgment favoring a test. It does not establish the operator."
+    },
+    {
+     "sourceId": "src_ruina",
+     "direction": "against",
+     "relevance": 0.8,
+     "locator": "Summary of findings, points 1–4",
+     "note": "Government-appointed panel judged the non-nuclear explanation more likely, citing anomalies and inadequate corroboration."
+    },
+    {
+     "sourceId": "src_den",
+     "direction": "against",
+     "relevance": 0.8,
+     "locator": "Annex I",
+     "note": "South Africa’s Atomic Energy Board reported that its monitoring did not support a regional atmospheric event."
+    }
+   ]
+  },
+  {
+   "id": "claim_vela_non_nuclear",
+   "topicId": "vela_attribution",
+   "parentClaimId": "claim_vela_test",
+   "stance": "opposes",
+   "text": "The Ruina panel concluded that the Vela signal probably had a non-nuclear origin, while retaining the possibility of an explosion.",
+   "claimant": {
+    "name": "US Ad Hoc Panel on the 22 September Event",
+    "kind": "institution",
+    "wikidata": null,
+    "description": "Scientific panel chaired by Jack Ruina.",
+    "source": "src_ruina"
+   },
+   "madeAt": 1980,
+   "steelman": "The signal differed in relevant respects from known detections and the panel found inadequate independent corroboration in the material then available. An unexplained satellite event remained plausible.",
+   "falsifiableBy": "Independent records tied reliably to that time and place, or an authenticated state test record, could overturn the panel’s probabilistic judgment.",
+   "evidence": [
+    {
+     "sourceId": "src_ruina",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "Summary, findings 1–4",
+     "note": "States its likelihood judgment and residual uncertainty."
+    },
+    {
+     "sourceId": "src_den",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "Annex I, Atomic Energy Board statement",
+     "note": "Records contemporary monitoring and the assessment offered by a potentially interested state."
+    },
+    {
+     "sourceId": "src_velasci",
+     "direction": "against",
+     "relevance": 0.8,
+     "locator": "Abstract and conclusions",
+     "note": "Later reviewers identify additional evidence favoring a nuclear interpretation."
+    },
+    {
+     "sourceId": "src_vela2",
+     "direction": "against",
+     "relevance": 0.8,
+     "locator": "Document 5",
+     "note": "A contemporary intelligence assessment favored a test."
+    }
+   ]
+  },
+  {
+   "id": "claim_vela_israel",
+   "topicId": "vela_attribution",
+   "parentClaimId": "claim_vela_test",
+   "stance": "refines",
+   "text": "Carter privately recorded a growing belief among some scientists that the event was an Israeli test near southern Africa.",
+   "claimant": {
+    "name": "Jimmy Carter",
+    "kind": "person",
+    "wikidata": null,
+    "description": "US president recording an assessment in his diary.",
+    "source": "src_vela"
+   },
+   "madeAt": 1980,
+   "steelman": "A contemporaneous private assessment deserves consideration alongside retrospective histories, but belief about the operator requires evidence beyond a nuclear signature.",
+   "falsifiableBy": "Authenticated national test orders, contemporaneous operational logs, or independently corroborated participant evidence identifying a state would distinguish attribution from speculation.",
+   "evidence": [
+    {
+     "sourceId": "src_vela",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "Discussion of Carter diary entry for February 27, 1980",
+     "note": "Identifies Carter’s exact level of confidence and the suggested operator."
+    },
+    {
+     "sourceId": "src_vela2",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "Introduction, intelligence judgments",
+     "note": "Supports the premise that a test was considered likely by some officials, without identifying who conducted it."
+    },
+    {
+     "sourceId": "src_ruina",
+     "direction": "against",
+     "relevance": 0.8,
+     "locator": "Summary, finding 4",
+     "note": "A non-nuclear event would rule out state test attribution."
+    },
+    {
+     "sourceId": "src_den",
+     "direction": "against",
+     "relevance": 0.8,
+     "locator": "Annex I, South African reply",
+     "note": "South Africa said it had no knowledge of a nuclear explosion in the region; denial is evidence of its stated position."
+    }
+   ]
+  }
+ ],
+ "openQuestions": [
+  "Nuclear ambiguity: a verbatim record of the private September 1969 Nixon–Meir exchange, its complete terms and decision-makers’ separate motives was not established. A written agreement, internal deliberations, and regional decision records could distinguish deterrence, treaty pressure, domestic accountability and anticipated US aid consequences.",
+  "US sanctions: the opened Smith judgments resolve standing, not statutory compliance on the merits. What public executive determination, after the applicable statutory dates and concerning a specific covered act, or later merits ruling, could establish whether any prohibition attached? Differentiate Pressler and the two codified transfer statutes.",
+  "Aid series: harmonized multilateral and donor-by-donor disbursements across every country, milestone and year were not verified. The US ledger is a publicly archived snapshot, and its scope differs from program accounts. West German aid to Israel uses a contemporary wire account pending the original agreements. South Korean rice and oil are measured separately. South Africa’s political transition and Ukraine’s state formation and security agreements are relevant concurrent changes.",
+  "Vela: a physical cause and attribution to a particular government require different evidence. No authenticated participating-state test order, contemporaneous log or definitive public attribution was verified. The South African answer records its official position and the US panel gave a probabilistic conclusion.",
+  "Disarmament dates: CRS and SIPRI differ by three days on Kazakhstan’s last transfer. The underlying handover manifest could distinguish completion, removal and announcement. The Budapest texts recorded assurances, without establishing operational control of the inherited Soviet systems.",
+  "Arsenals: overlapping FAS, Nuclear Notebook and SIPRI contributors prevent treating agreement as three independent measurements. Country articles have different publication dates. Verify new material against the dated stockpile and inventory categories before replacing estimates. The FAS deployed-total ambiguity is recorded separately.",
+  "Iran: monitoring interruptions complicate post-strike verification. The IAEA reports, the states’ legal positions, and congressional accounts do not establish a verified current weapons inventory. Questions of military damage, legal responsibility and nuclear safeguards require different evidence.",
+  "Funding: an empty funders array denotes unverified item-level sponsorship. A government origin, a repository’s host or a project-level supporter does not identify every contributor to an individual work.",
+  "Opened evidence for Why maintain nuclear ambiguity? — across 2 propositions: 3 distinct supporting sources and 1 distinct contrary or qualifying sources. Per proposition (for/against): claim_kissinger_opacity 2/1, claim_cohen_opacity 2/1. Counts measure cited records, including overlapping authors or institutions; they do not measure independence or the weight of evidence.",
+  "Opened evidence for Nuclear opacity and US aid law — across 2 propositions: 4 distinct supporting sources and 4 distinct contrary or qualifying sources. Per proposition (for/against): claim_smith_aid 2/2, claim_us_discretion 3/2. Counts measure cited records, including overlapping authors or institutions; they do not measure independence or the weight of evidence.",
+  "Opened evidence for Aid before and after nuclear milestones — across 2 propositions: 4 distinct supporting sources and 3 distinct contrary or qualifying sources. Per proposition (for/against): claim_japan_suspension 2/2, claim_dprk_diplomacy 2/1. Counts measure cited records, including overlapping authors or institutions; they do not measure independence or the weight of evidence.",
+  "Opened evidence for The Vela incident — across 3 propositions: 5 distinct supporting sources and 4 distinct contrary or qualifying sources. Per proposition (for/against): claim_vela_test 2/2, claim_vela_non_nuclear 2/2, claim_vela_israel 2/2. Counts measure cited records, including overlapping authors or institutions; they do not measure independence or the weight of evidence.",
+  "Import review (29 Nov 2026): Wikidata ids added from items already on the river (npt_signature = Q186444, tpnw_adopt = Q28130514, lisbon_protocol = Q4263317), so those Wikidata copies are left out and their links point here. CI checks each id.",
+  "Link fixes on import (29 Nov 2026): src_defbrief (wrong letter case in the IRmep URL; an unofficial mirror replaced by the publisher's record).",
+  "More link work on import (29 Nov 2026): src_nuclear_dat2, src_van, src_iranuk, src_uksa."
+ ]
+}

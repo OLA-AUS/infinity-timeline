@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "audit_publication",
+  "title": "ADL releases its audit for calendar 2024",
+  "summary": "ADL counted 9,354 US incidents under its rules for assault, vandalism and harassment, including 2,596 protest-related instances involving messaging it classified as antisemitic. These are organization-coded reports.",
+  "field": "culture",
+  "date": {
+    "earliest": 2025.30411,
+    "latest": 2025.306849,
+    "best": 2025.305479,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_audit"
+    ]
+  },
+  "topicIds": [
+    "adl_reliability"
+  ],
+  "tags": [
+    "adl_history"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

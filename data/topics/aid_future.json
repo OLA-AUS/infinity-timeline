@@ -1,0 +1,202 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "aid_future",
+  "title": "Continuation, conditions or phaseout",
+  "question": "Should Washington continue grant aid, change its conditions, or phase it out?",
+  "summary": "Different proposals address offensive weapons, defensive cooperation and financing grants separately.",
+  "eventIds": [
+    "shipment_pause",
+    "senate_block_2024",
+    "senate_sale_vote",
+    "grant_talks",
+    "phaseout",
+    "nov_talks",
+    "formal_mou_talks",
+    "envoy_timetable",
+    "jstreet_policy",
+    "aipac_policy",
+    "pew_aid_level"
+  ],
+  "claims": [
+    {
+      "id": "claim_sanders_condition",
+      "text": "Sanders urged Congress to block specified sales and use US military assistance as leverage to change Israeli conduct.",
+      "claimant": {
+        "id": "claimant_bernie_sanders",
+        "name": "Bernie Sanders",
+        "kind": "person",
+        "description": "Independent US senator from Vermont.",
+        "source": "src_sand"
+      },
+      "madeAt": 2026,
+      "steelman": "Conditions tied to specific items and observable conduct may change recipient decisions while preserving other forms of defense cooperation.",
+      "falsifiableBy": "Track compliance and civilian outcomes against comparable unconditional transfers and account for weapons available from other suppliers.",
+      "evidence": [
+        {
+          "id": "claim_sanders_condition_ev1",
+          "sourceId": "src_sand",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Identifies the sales he sought to block and the behavior he wanted changed. (April 14 announcement)"
+        },
+        {
+          "id": "claim_sanders_condition_ev2",
+          "sourceId": "src_gao",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Documents shortcomings in oversight relevant to the factual premise of conditioning. (Highlights)"
+        },
+        {
+          "id": "claim_sanders_condition_ev3",
+          "sourceId": "src_mod",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The Israeli ministry argues for expanding joint investment to preserve defense capabilities. (New framework rationale)"
+        },
+        {
+          "id": "claim_sanders_condition_ev4",
+          "sourceId": "src_pol",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The discharge motion failed, establishing a political constraint without deciding policy efficacy. (Question and result)"
+        }
+      ]
+    },
+    {
+      "id": "claim_grant_phaseout",
+      "text": "Israel’s Ministry of Defense says the successor framework should move gradually from aid toward a reciprocal partnership with expanded joint investment.",
+      "claimant": {
+        "id": "claimant_israel_ministry_of_defense",
+        "name": "Israel Ministry of Defense",
+        "kind": "government",
+        "description": "Israeli negotiating party.",
+        "source": "src_mod"
+      },
+      "madeAt": 2026,
+      "steelman": "Ending grants need not end intelligence sharing, research or co-production; transition time can accommodate existing procurement contracts.",
+      "falsifiableBy": "Examine any signed text, appropriations, grant schedules and cost sharing through the transition.",
+      "evidence": [
+        {
+          "id": "claim_grant_phaseout_ev1",
+          "sourceId": "src_mod",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Sets out the government’s goal. (Inaugural meeting and framework paragraphs)"
+        },
+        {
+          "id": "claim_grant_phaseout_ev2",
+          "sourceId": "src_next",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Distinguishes grants, defense accounts and long-running commitments. (Financing Sales and Shifting Congressional Oversight)"
+        },
+        {
+          "id": "claim_grant_phaseout_ev3",
+          "sourceId": "src_late",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Illustrates disagreement about the timetable and whether aid would cease soon. (November 13 report, interviews with officials)"
+        },
+        {
+          "id": "claim_grant_phaseout_ev4",
+          "sourceId": "src_mou",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The operative framework anticipates grant funding through FY2028, subject to Congress. (FY2019–2028 commitment)"
+        }
+      ]
+    },
+    {
+      "id": "claim_jstreet_future",
+      "parentClaimId": "claim_grant_phaseout",
+      "stance": "refines",
+      "text": "J Street calls for ending direct subsidies for arms sales over a transition and applying universal US safeguards to the ongoing security relationship.",
+      "claimant": {
+        "id": "claimant_j_street_policy_center",
+        "name": "J Street Policy Center",
+        "kind": "institution",
+        "description": "Policy arm of a US advocacy organization.",
+        "source": "src_jsnew"
+      },
+      "madeAt": 2026,
+      "steelman": "A partner able to finance its own defense can retain access to US systems while bearing the procurement cost; uniform rules could improve political durability.",
+      "falsifiableBy": "Compare affordability and defense readiness under a phased transition, and assess how much procurement would continue with Israeli financing.",
+      "evidence": [
+        {
+          "id": "claim_jstreet_future_ev1",
+          "sourceId": "src_jsnew",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Sets out the phaseout and affordability argument. (Section on direct financial support)"
+        },
+        {
+          "id": "claim_jstreet_future_ev2",
+          "sourceId": "src_mod",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Israel’s negotiating position also envisages transition, though the two parties’ proposals differ. (Reciprocal partnership paragraph)"
+        },
+        {
+          "id": "claim_jstreet_future_ev3",
+          "sourceId": "src_aipnew",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "AIPAC argues continuing support serves mutual security. (Congressional request and security rationale)"
+        },
+        {
+          "id": "claim_jstreet_future_ev4",
+          "sourceId": "src_next",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Open, long-duration procurement cases complicate the transition. (Financing Sales of US Defense Articles)"
+        }
+      ]
+    },
+    {
+      "id": "claim_aipac_future",
+      "parentClaimId": "claim_jstreet_future",
+      "stance": "opposes",
+      "text": "AIPAC calls on Congress to fund security assistance under the 2016 MOU, citing Israeli defense needs and US strategic and economic benefits.",
+      "claimant": {
+        "id": "claimant_american_israel_public_affairs_committee",
+        "name": "American Israel Public Affairs Committee",
+        "kind": "institution",
+        "description": "US lobbying organization.",
+        "source": "src_aipnew"
+      },
+      "madeAt": 2026,
+      "steelman": "Predictable appropriations permit joint procurement and long-term planning while supporting US production.",
+      "falsifiableBy": "Test whether US and Israeli readiness would be materially lower under Israeli-funded procurement or a smaller conditional program, net of US costs.",
+      "evidence": [
+        {
+          "id": "claim_aipac_future_ev1",
+          "sourceId": "src_aipnew",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Documents the funding request. (April 28 policy memo)"
+        },
+        {
+          "id": "claim_aipac_future_ev2",
+          "sourceId": "src_mou",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Provides the actual financing terms underpinning the argument. (Funding and procurement provisions)"
+        },
+        {
+          "id": "claim_aipac_future_ev3",
+          "sourceId": "src_jsnew",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Argues Israel has the financial capacity to replace subsidies. (Section on financial support)"
+        },
+        {
+          "id": "claim_aipac_future_ev4",
+          "sourceId": "src_gao",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Identifies oversight costs and shortcomings relevant to evaluating unconditional assistance. (Highlights)"
+        }
+      ]
+    }
+  ]
+}

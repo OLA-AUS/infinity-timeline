@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "tpnw_adopt",
+  "title": "Conference adopts Treaty on the Prohibition of Nuclear Weapons",
+  "summary": "The negotiating conference adopted the prohibition treaty.",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.512329,
+    "latest": 2017.515068,
+    "best": 2017.513699,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_tban"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "tpnw_force",
+      "type": "led_to",
+      "note": "Article 15 determined the entry-into-force procedure.",
+      "sources": [
+        "src_tban"
+      ]
+    }
+  ],
+  "place": "New York",
+  "tags": [
+    "non_proliferation_treaties"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29",
+    "qid": "Q28130514"
+  }
+}

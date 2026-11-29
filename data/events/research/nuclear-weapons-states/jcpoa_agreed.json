@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "jcpoa_agreed",
+  "title": "Iran and negotiating partners conclude JCPOA",
+  "summary": "Iran reached the agreement with China, France, Germany, Russia, the United Kingdom, the United States and the EU High Representative. It set out reciprocal nuclear commitments and sanctions relief.",
+  "field": "politics",
+  "date": {
+    "earliest": 2015.531507,
+    "latest": 2015.534247,
+    "best": 2015.532877,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_jc"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "jcpoa_endorsed",
+      "type": "led_to",
+      "note": "Resolution 2231 endorsed the agreement days later.",
+      "sources": [
+        "src_jc"
+      ]
+    }
+  ],
+  "place": "Vienna",
+  "tags": [
+    "non_proliferation_treaties"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

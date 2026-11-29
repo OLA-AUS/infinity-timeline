@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "hawk_offer",
+  "title": "US envoy communicates the Hawk missile decision",
+  "summary": "An embassy telegram records that President Kennedy had authorized making Hawk missiles available to Israel. Price and payment terms remained to be negotiated.",
+  "field": "politics",
+  "date": {
+    "earliest": 1962.630137,
+    "latest": 1962.632877,
+    "best": 1962.631507,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_hawk"
+    ]
+  },
+  "topicIds": [
+    "why_us_aids_israel"
+  ],
+  "place": "Tel Aviv",
+  "tags": [
+    "us_israel_diplomatic_milestones"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

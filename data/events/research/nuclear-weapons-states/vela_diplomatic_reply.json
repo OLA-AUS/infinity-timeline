@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "vela_diplomatic_reply",
+  "title": "UN circulates South African and US responses",
+  "summary": "South Africa reported no knowledge of a regional nuclear explosion and transmitted its Atomic Energy Board’s assessment. The UN Secretary-General circulated the reply alongside the US response.",
+  "field": "politics",
+  "date": {
+    "earliest": 1979.863014,
+    "latest": 1979.865753,
+    "best": 1979.864384,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_den",
+      "src_ruina"
+    ]
+  },
+  "topicIds": [
+    "vela_attribution"
+  ],
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

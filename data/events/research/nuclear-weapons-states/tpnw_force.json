@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "tpnw_force",
+  "title": "Nuclear prohibition treaty enters into force",
+  "summary": "The prohibition treaty entered into force for its parties under Article 15.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.057534,
+    "latest": 2021.060274,
+    "best": 2021.058904,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_tban"
+    ]
+  },
+  "topicIds": [],
+  "tags": [
+    "non_proliferation_treaties"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

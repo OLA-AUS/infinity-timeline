@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "fbi_adl",
+  "title": "FBI director announces end to partnership with ADL",
+  "summary": "Kash Patel announced the change following criticism of an extremism glossary entry. ADL responded that it respected the FBI.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.747945,
+    "latest": 2025.750685,
+    "best": 2025.749315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_fbi"
+    ]
+  },
+  "topicIds": [
+    "adl_reliability"
+  ],
+  "tags": [
+    "adl_history"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

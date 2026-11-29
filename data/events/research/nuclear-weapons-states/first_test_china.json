@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "first_test_china",
+  "title": "China conducts its first nuclear test",
+  "summary": "The dated test chronology records the first nuclear explosion conducted by China.",
+  "field": "science",
+  "date": {
+    "earliest": 1964.789617,
+    "latest": 1964.79235,
+    "best": 1964.790984,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_dates"
+    ]
+  },
+  "topicIds": [],
+  "place": "Lop Nor, China",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

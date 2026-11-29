@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gaza_supplemental",
+  "title": "Israel Security Supplemental Appropriations Act enacted",
+  "summary": "Division A of Public Law 118-50 included nominal US$3.5 billion in additional FMF, $4 billion for missile defense and $1.2 billion for Iron Beam. Those lines are separate from ordinary annual aid and from other US expenditures in the act.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.311475,
+    "latest": 2024.314208,
+    "best": 2024.312842,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_supplegal",
+      "src_aid"
+    ]
+  },
+  "topicIds": [],
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

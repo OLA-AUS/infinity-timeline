@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "budapest_assurances",
+  "title": "Budapest security assurances signed",
+  "summary": "Ukraine received assurances from Russia, the UK and the United States in connection with NPT accession. Belarus and Kazakhstan received parallel memoranda.",
+  "field": "politics",
+  "date": {
+    "earliest": 1994.926027,
+    "latest": 1994.928767,
+    "best": 1994.927397,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_budtext",
+      "src_bud"
+    ]
+  },
+  "topicIds": [
+    "aid_after_nuclear_milestones"
+  ],
+  "links": [
+    {
+      "to": "ukraine_return",
+      "type": "led_to",
+      "note": "The assurances were part of the negotiated transfer and disarmament process.",
+      "sources": [
+        "src_bud"
+      ]
+    }
+  ],
+  "place": "Budapest",
+  "tags": [
+    "non_proliferation_treaties",
+    "states_that_gave_up_nuclear_weapons"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "historical_veto_count",
+  "title": "Published count of US vetoes of drafts critical of Israel",
+  "summary": "Al Jazeera identified at least 34 US vetoes of Security Council drafts it classified as critical of Israel by its publication date. Its criterion differs from the UN’s calendar-year count under a named agenda item.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.816438,
+    "latest": 2023.819178,
+    "best": 2023.817808,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_vetoaj",
+      "src_vet25"
+    ]
+  },
+  "topicIds": [
+    "ally_comparison"
+  ],
+  "tags": [
+    "us_israel_diplomatic_milestones"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

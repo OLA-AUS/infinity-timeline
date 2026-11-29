@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "udp_primary_2024",
+  "title": "UDP reports primary spending opposing Jamaal Bowman",
+  "summary": "Two NY-16 primary ad buys on the cited filing total nominal US$84,692.88. The second entry shows $9,297,990.38 in aggregate expenditures for the election as reported on that date.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.431694,
+    "latest": 2024.434426,
+    "best": 2024.43306,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_p24",
+      "src_ie24sum"
+    ]
+  },
+  "topicIds": [
+    "why_us_aids_israel"
+  ],
+  "dateNote": "One reported primary filing. The FEC’s separate all-election 24-month table reports nominal US$37,859,810 for UDP (committee ID C00799031).",
+  "tags": [
+    "lobbying_and_elections"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

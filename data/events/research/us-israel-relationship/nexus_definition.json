@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "nexus_definition",
+  "title": "Nexus Task Force publishes its document",
+  "summary": "The task force set out criteria for assessing when Israel-related speech or conduct exhibits antisemitism.",
+  "field": "culture",
+  "date": {
+    "earliest": 2021.084932,
+    "latest": 2021.161644,
+    "best": 2021.123288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_nexusorig",
+      "src_nx"
+    ]
+  },
+  "topicIds": [
+    "antisemitism_definitions"
+  ],
+  "tags": [
+    "adl_history"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/source.schema.json",
+  "id": "src_green",
+  "title": "US foreign assistance country summary, historical snapshot (current_amount)",
+  "type": "primary_document",
+  "publishedAt": 2026,
+  "authorIds": [],
+  "funderIds": [],
+  "authorNames": [
+    "US Department of State",
+    "US Agency for International Development"
+  ],
+  "publisher": "US Department of State and USAID, replication copy",
+  "funderNames": [
+    "United States federal appropriations"
+  ],
+  "url": "https://github.com/jacqpark/Aid-Lending-and-TRIPS-RIO/blob/main/us_foreign_aid_country.csv",
+  "notes": "Country summary CSV opened in the replication repository, git blob aabe88775de249f1cb156914f2b6638a014940c2. Use Transaction Type ID 2, Obligations, and current_amount (nominal USD), not requests or disbursements. The official dataset provenance is independently documented in src_dat2. Revisions and coverage of defense accounts can change comparisons. Undated page; the year shown is when it was accessed (2026-11-29)."
+}

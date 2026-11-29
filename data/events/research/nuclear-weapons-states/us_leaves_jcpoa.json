@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_leaves_jcpoa",
+  "title": "Trump ends US participation in JCPOA",
+  "summary": "Trump directed the United States to cease participation and reimpose sanctions lifted or waived under the arrangement.",
+  "field": "politics",
+  "date": {
+    "earliest": 2018.347945,
+    "latest": 2018.350685,
+    "best": 2018.349315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wd"
+    ]
+  },
+  "topicIds": [],
+  "place": "Washington, D.C.",
+  "tags": [
+    "non_proliferation_treaties"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

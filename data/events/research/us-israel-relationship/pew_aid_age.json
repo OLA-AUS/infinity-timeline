@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pew_aid_age",
+  "title": "Pew publishes age breakdown on military aid against Hamas",
+  "summary": "Support for military aid to help Israel fight Hamas was 16% at ages 18–29, 27% at 30–49, 45% at 50–64 and 56% at 65 or older. Opposition was 45%, 36%, 29% and 28% respectively in the February 13–25 survey.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.218579,
+    "latest": 2024.221311,
+    "best": 2024.219945,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pew"
+    ]
+  },
+  "topicIds": [],
+  "tags": [
+    "us_public_opinion_on_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

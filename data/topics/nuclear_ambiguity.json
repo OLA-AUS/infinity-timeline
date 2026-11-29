@@ -1,0 +1,93 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "nuclear_ambiguity",
+  "title": "Why maintain nuclear ambiguity?",
+  "question": "Can tacit deterrence coexist with nonproliferation and domestic accountability?",
+  "summary": "The classified advice and subsequent conduct are better documented than the private exchange itself.",
+  "eventIds": [
+    "dimona_intelligence",
+    "dimona_statement",
+    "nixon_meir",
+    "vanunu_disclosures",
+    "president_declines_comment",
+    "bulletin_israel"
+  ],
+  "claims": [
+    {
+      "id": "claim_kissinger_opacity",
+      "text": "Kissinger advised Nixon that continued secrecy could protect US interests even if Israel possessed a nuclear capability.",
+      "claimant": {
+        "id": "claimant_henry_kissinger",
+        "name": "Henry Kissinger",
+        "kind": "person",
+        "description": "US national security adviser advising the president in 1969.",
+        "source": "src_nm"
+      },
+      "madeAt": 1969,
+      "steelman": "A capability believed to exist can deter, while a public declaration can force responses from neighbors, the United States and treaty partners that private beliefs do not require.",
+      "falsifiableBy": "Compare internal Arab, Israeli and US records before and after episodes of disclosure for altered proliferation decisions attributable specifically to publicity.",
+      "evidence": [
+        {
+          "id": "claim_kissinger_opacity_ev1",
+          "sourceId": "src_kissdraft",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Kissinger explicitly distinguished possession from public knowledge. (Document 10, draft memorandum to Nixon and attached alternatives)"
+        },
+        {
+          "id": "claim_kissinger_opacity_ev2",
+          "sourceId": "src_legalps",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Explains how ambiguity could reduce political costs while retaining deterrence. (pp. 3–4, rationale attributed to the security establishment)"
+        },
+        {
+          "id": "claim_kissinger_opacity_ev3",
+          "sourceId": "src_nm",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Senior Pentagon officials regarded possession itself as dangerous and favored applying pressure. (Packard memorandum of July 14 and Warnke recommendations)"
+        }
+      ]
+    },
+    {
+      "id": "claim_cohen_opacity",
+      "parentClaimId": "claim_kissinger_opacity",
+      "stance": "opposes",
+      "text": "Cohen argues that maintaining the international exemption for Israeli opacity obstructs arms-control discussion and accountability.",
+      "claimant": {
+        "id": "claimant_avner_cohen",
+        "name": "Avner Cohen",
+        "kind": "person",
+        "description": "Professor of nonproliferation studies at the Middlebury Institute.",
+        "source": "src_legalps"
+      },
+      "madeAt": 2019,
+      "steelman": "Tacit knowledge may preserve deterrence even after greater transparency, while permanent official silence prevents meaningful public oversight and regional negotiation.",
+      "falsifiableBy": "Look for substantive regional dialogue and independent domestic oversight under opacity, and credible evidence that limited disclosure would undermine deterrence.",
+      "evidence": [
+        {
+          "id": "claim_cohen_opacity_ev1",
+          "sourceId": "src_legalps",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Identifies a diplomatic cost of treating the subject as unavailable for discussion. (pp. 4–6, implications and policy recommendations)"
+        },
+        {
+          "id": "claim_cohen_opacity_ev2",
+          "sourceId": "src_obnuc",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "An on-record refusal illustrates the diplomatic practice. (Press Q&A on calling on Israel to declare its program)"
+        },
+        {
+          "id": "claim_cohen_opacity_ev3",
+          "sourceId": "src_nm",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "A decision-maker identified visibility itself as a security cost. (July 1969 draft on public knowledge)"
+        }
+      ]
+    }
+  ]
+}

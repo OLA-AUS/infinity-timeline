@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ctbt_adopt",
+  "title": "General Assembly adopts Comprehensive Nuclear-Test-Ban Treaty",
+  "summary": "The General Assembly adopted the test-ban treaty. Its entry-into-force clause requires ratification by specified Annex 2 states, which remains incomplete.",
+  "field": "politics",
+  "date": {
+    "earliest": 1996.691257,
+    "latest": 1996.693989,
+    "best": 1996.692623,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ct",
+      "src_test"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "ctbt_signature",
+      "type": "led_to",
+      "note": "The adoption resolution instructed the depositary to open the treaty for signature.",
+      "sources": [
+        "src_ct"
+      ]
+    }
+  ],
+  "place": "New York",
+  "tags": [
+    "non_proliferation_treaties"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

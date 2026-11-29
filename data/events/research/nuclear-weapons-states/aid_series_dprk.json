@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_series_dprk",
+  "title": "US obligations around the North Korea milestone, through FY2008",
+  "summary": "The country summary records nominal US obligations of FY2005 $8,201,500, FY2006 $1,215,000, FY2007 $23,883,374 and FY2008 $185,301,517. The October 9, 2006 test fell in FY2007, after FY2006 closed.",
+  "field": "economics",
+  "date": {
+    "earliest": 2008.745902,
+    "latest": 2008.748634,
+    "best": 2008.747268,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nuclear_green"
+    ]
+  },
+  "topicIds": [
+    "aid_after_nuclear_milestones"
+  ],
+  "place": "North Korea",
+  "dateNote": "Observation indexed to the end of the last fiscal year shown. Amounts are current-dollar obligations across accounts in the country file, not disbursements or military grants alone.",
+  "tags": [
+    "aid_comparison"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}
