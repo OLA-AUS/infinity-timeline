@@ -37,6 +37,15 @@ describe('link strength', () => {
     expect(linkStrength({ ...l, wellSourced: { up: 0, down: 500 } }).score).toBeLessThan(base);
   });
 
+  it('a link waiting for review counts for nothing, says why, and keeps nobody on a topic river', () => {
+    const l = { ...link('l_ww2_bob'), review: 'Dates run backwards: A (1941) is dated after B (1922).' };
+    const s = linkStrength({ ...l, wellSourced: { up: 500, down: 0 } });
+    expect(s.score).toBe(0);
+    expect(s.factors[0].label).toContain('Needs review: Dates run backwards');
+    const graph = buildGraph({ ...all, links: all.links.map((x) => (x.id === l.id ? l : x)) });
+    expect(graph.get(l.from)!.find((e) => e.linkId === l.id)?.strength).toBe(0);
+  });
+
   it('the disputed demo link is weaker than the well-supported one', () => {
     expect(linkStrength(link('l_bob_bengal')).score).toBeLessThan(linkStrength(link('l_ww2_bob')).score);
   });

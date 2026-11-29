@@ -78,6 +78,7 @@ export function loadRepoData(): RepoData {
         to: l.to,
         type: l.type,
         note: l.note,
+        ...(l.review ? { review: l.review } : {}),
         sources: srcs,
         origin: fromWikidata ? ('wikidata' as const) : ('community' as const),
         wellSourced: { up: 0, down: 0 },

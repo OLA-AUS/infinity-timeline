@@ -124,6 +124,16 @@ Read it as *THIS EVENT type OTHER EVENT*. The types are:
 
 `to` is the other event's id: its file name without `.json`, or `wd_Q…` for imports.
 
+**Links that need review.** A `caused` or `led_to` link must go forward in time. When the cause is dated after the effect, the link gets a `"review"` note saying why. The importers do this automatically (`scripts/lib/linkCheck.mjs`), `npm run flag:links` does it for existing files, and `npm run validate:data` refuses an unflagged one.
+
+- **On the site:** it's shown with a warning and its source (e.g. the Wikidata entry it came from), and it counts for nothing in link strength.
+- **To review one:**
+  - Check the source.
+  - Fix the link: flip it, change it to `part_of`, or delete it if it's wrong.
+  - Remove `"review"` and set `"provenance": { …, "manualEdits": true }`, so the next import leaves your decision alone.
+  - Open a pull request.
+- **To list them all:** `npm run flag:links -- --list`.
+
 - **Sources:** a link with sources starts stronger.
 - **Votes:** on the site, "well sourced" votes make it stronger or weaker, while "agree" votes are just opinion.
 - **Strength:** the full rule is in [`docs/TRUST_MODEL.md`](docs/TRUST_MODEL.md) §5b.

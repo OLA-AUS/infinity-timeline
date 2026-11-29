@@ -164,6 +164,8 @@ export interface EventLinkSpec {
   type: LinkType;
   note?: string;
   sources?: string[]; // Source ids (or "wikidata:Q…") backing the link
+  /** Why a person needs to check this link (e.g. its dates run backwards). See scripts/lib/linkCheck.mjs. */
+  review?: string;
 }
 
 /**
@@ -180,6 +182,8 @@ export interface EventLink {
   sources: string[];
   origin: 'curated' | 'wikidata' | 'community' | 'personal'; // who drew it: hand-picked, importer, an editor, or you (a personal space, only on this device)
   claimantId?: string; // entity that proposed the link, if known
+  /** Needs a person to check it (e.g. "caused" but its dates run backwards): shown with a warning, strength 0. */
+  review?: string;
   wellSourced: { up: number; down: number }; // moves strength
   agree: { up: number; down: number }; // public opinion — never moves strength
   demo?: boolean;
