@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_pak_spending",
+  "title": "US appropriations for Pakistan over the post-2001 decade",
+  "summary": "CRS reported about US$15.3 billion in nominal overt assistance appropriated over ten years, including more than $8.3 billion in development and humanitarian aid and nearly $7 billion for security programs. Its tables track US coalition reimbursements separately.",
+  "field": "economics",
+  "date": {
+    "earliest": 2011,
+    "latest": 2012,
+    "best": 2011.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_all_pak"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "End of the period summarized by CRS.",
+  "tags": [
+    "aid_group_pakistan"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

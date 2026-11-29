@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_rank_1985",
+  "title": "Largest US country-attributed obligations in FY1985",
+  "summary": "The top three recipients in this ledger were Israel (US$3,350,050,000), Egypt (US$2,468,406,000), Turkey (US$879,197,000). Figures are nominal US fiscal-period obligations across the accounts in the snapshot.",
+  "field": "economics",
+  "date": {
+    "earliest": 1985.745205,
+    "latest": 1985.747945,
+    "best": 1985.746575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_ledger",
+      "src_all_arch"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_allocation"
+  ],
+  "dateNote": "Accounting period endpoint. Excludes World and regional aggregates, retains historical recipient entities and uses current_amount. The accompanying CSV gives the top five for every complete year and the transition quarter.",
+  "tags": [
+    "aid_group_rankings"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

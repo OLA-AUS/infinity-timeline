@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_oda_uae25",
+  "title": "United Arab Emirates development assistance in 2025",
+  "summary": "The OECD reports preliminary ODA of nominal US$3.4 billion for United Arab Emirates, equivalent to 0.61% of gross national income. This is a development-assistance measure with eligible grants and the grant equivalent of qualifying loans.",
+  "field": "economics",
+  "date": {
+    "earliest": 2025,
+    "latest": 2026,
+    "best": 2025.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_all_uae25",
+      "src_all_dacann"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_gulf"
+  ],
+  "place": "United Arab Emirates",
+  "dateNote": "Calendar-year observation. The Saudi profile reports 2024, while the three other profiles report preliminary 2025.",
+  "tags": [
+    "aid_group_gulf"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

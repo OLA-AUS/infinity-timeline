@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "aid_topic_allocation",
+  "title": "Who gets assistance, and why?",
+  "question": "How much do strategic alignment, economic need and recipient choice explain the distribution of funds?",
+  "summary": "A recipient ranking identifies recorded obligations in a specified period. It cannot identify the aim or benefit of its marginal dollar.",
+  "eventIds": [
+    "aid_marshall_speech",
+    "aid_marshall_act",
+    "aid_rank_1973",
+    "aid_rank_1985",
+    "aid_rank_2005",
+    "aid_rank_2023",
+    "aid_crs23",
+    "aid_cum",
+    "aid_cum_real"
+  ],
+  "claims": [
+    {
+      "id": "aid_claim_strategic_allocation",
+      "text": "Political ties and strategic considerations explain much of the bilateral aid allocation in the authors’ sample, often more than need or policy quality.",
+      "claimant": {
+        "id": "claimant_alberto_alesina_and_david_dollar",
+        "name": "Alberto Alesina and David Dollar",
+        "kind": "institution",
+        "description": "Economists studying patterns across donors and recipients.",
+        "source": "src_all_ales2"
+      },
+      "madeAt": 1998,
+      "steelman": "Colonial ties, diplomatic alignment and crisis preferences can predict a destination even after researchers account for income. Lobbying or national interest need not be the immediate motive of every project.",
+      "falsifiableBy": "Compare plausibly exogenous changes in strategic importance with changes in sector-specific allocations and preexisting need, disaggregated by donor.",
+      "evidence": [
+        {
+          "id": "aid_claim_strategic_allocation_ev1",
+          "sourceId": "src_all_ales2",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The authors find strong political and strategic predictors. (Abstract and allocation regressions)"
+        },
+        {
+          "id": "aid_claim_strategic_allocation_ev2",
+          "sourceId": "src_all_kw",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Council membership is associated with increased US aid, especially in diplomatically consequential years. (Abstract and tables on temporary Security Council seats)"
+        },
+        {
+          "id": "aid_claim_strategic_allocation_ev3",
+          "sourceId": "src_all_neum",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Poorer countries are more likely to clear the initial funding decision among Arab donors, alongside affinity effects. (Abstract, selection and allocation stages)"
+        },
+        {
+          "id": "aid_claim_strategic_allocation_ev4",
+          "sourceId": "src_all_hivjama",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Health-focused spending has observable welfare consequences. This constrains a claim that strategy makes welfare incidental everywhere. (Methods and Table 3)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_marshall_purpose",
+      "parentClaimId": "aid_claim_strategic_allocation",
+      "stance": "refines",
+      "text": "US recovery policy should help restore functioning economies, with Europeans determining their needs and devising a joint program.",
+      "claimant": {
+        "id": "claimant_george_c_marshall",
+        "name": "George C. Marshall",
+        "kind": "person",
+        "description": "US secretary of state addressing Harvard University.",
+        "source": "src_all_mspeech"
+      },
+      "madeAt": 1947,
+      "steelman": "Economic recovery can serve both people facing hardship and the donor’s interest in durable peace, especially when recipients coordinate priorities.",
+      "falsifiableBy": "Use planning records, rejected proposals and subsequent production and trade indicators to test whether recipient priorities drove marginal allocations.",
+      "evidence": [
+        {
+          "id": "aid_claim_marshall_purpose_ev1",
+          "sourceId": "src_all_mspeech",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Marshall publicly placed the initiative for a common plan in Europe. (June 5 address, sections on Europe’s initiative and the economic system)"
+        },
+        {
+          "id": "aid_claim_marshall_purpose_ev2",
+          "sourceId": "src_all_mar",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Congress created a reconstruction program involving participating countries. (Economic Cooperation Act and archival introduction)"
+        },
+        {
+          "id": "aid_claim_marshall_purpose_ev3",
+          "sourceId": "src_all_ales2",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Historical patterns support the concern that donors systematically favor strategically important partners. (Donor-specific regressions)"
+        },
+        {
+          "id": "aid_claim_marshall_purpose_ev4",
+          "sourceId": "src_all_kw",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "US assistance can respond to diplomatic leverage independently of broad economic need. (Results for important diplomatic years)"
+        }
+      ]
+    }
+  ]
+}

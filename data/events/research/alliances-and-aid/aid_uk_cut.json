@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_uk_cut",
+  "title": "UK announces aid reduction to fund higher defense spending",
+  "summary": "Prime Minister Keir Starmer announced a target of spending 0.3% of gross national income on official development assistance in 2027, compared with the previous 0.5% policy. He linked the change to higher defense spending.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.150685,
+    "latest": 2025.153425,
+    "best": 2025.152055,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_ukcut",
+      "src_all_ukpm"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_europe"
+  ],
+  "place": "United Kingdom",
+  "tags": [
+    "aid_group_europe"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

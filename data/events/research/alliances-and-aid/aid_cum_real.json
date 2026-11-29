@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_cum_real",
+  "title": "Largest cumulative US obligations in the inflation-adjusted historical series",
+  "summary": "The five largest totals in the file’s constant dollars were Israel (US$286,839,257,220), Egypt ($167,741,274,473), Afghanistan ($158,460,601,020), South Vietnam ($144,376,320,745) and Iraq ($98,355,363,421). Egypt precedes Afghanistan and South Vietnam enters the top five when earlier obligations are counted at the file’s common price level.",
+  "field": "economics",
+  "date": {
+    "earliest": 2023.745205,
+    "latest": 2023.747945,
+    "best": 2023.746575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_ledger",
+      "src_all_arch"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_allocation"
+  ],
+  "dateNote": "End of FY1946–FY2023 comparison, including the 1976 transition quarter. The constant_amount and current_amount columns coincide for every FY2022 obligation record. We identify that empirical price reference without assuming an undocumented deflator formula.",
+  "tags": [
+    "aid_group_rankings"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

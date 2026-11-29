@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_rank_1973",
+  "title": "Largest US country-attributed obligations in FY1973",
+  "summary": "The top three recipients in this ledger were Vietnam (former South) (US$3,803,334,000), Korea, Republic of (US$556,816,000), Israel (US$409,800,000). Figures are nominal US fiscal-period obligations across the accounts in the snapshot.",
+  "field": "economics",
+  "date": {
+    "earliest": 1973.493151,
+    "latest": 1973.49589,
+    "best": 1973.494521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_ledger",
+      "src_all_arch"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_allocation"
+  ],
+  "dateNote": "Accounting period endpoint. Excludes World and regional aggregates, retains historical recipient entities and uses current_amount. The accompanying CSV gives the top five for every complete year and the transition quarter.",
+  "tags": [
+    "aid_group_rankings"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

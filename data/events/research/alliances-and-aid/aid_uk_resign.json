@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_uk_resign",
+  "title": "UK development minister resigns over aid cut",
+  "summary": "Anneliese Dodds resigned and argued that the funding decision would constrain humanitarian and development work. Starmer defended the choice on national-security grounds.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.158904,
+    "latest": 2025.161644,
+    "best": 2025.160274,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_dodds",
+      "src_all_ukpm"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_europe"
+  ],
+  "links": [
+    {
+      "to": "aid_uk_cut",
+      "type": "response_to",
+      "note": "The minister cited the reduction in explaining her resignation.",
+      "sources": [
+        "src_all_dodds",
+        "src_all_ukpm"
+      ]
+    }
+  ],
+  "place": "United Kingdom",
+  "tags": [
+    "aid_group_europe"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

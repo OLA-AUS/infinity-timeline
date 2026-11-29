@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_ukr_kiel",
+  "title": "Kiel reports on European budget financing and delayed payments",
+  "summary": "Kiel estimated that the EU institutions’ share of Ukrainian external budget support rose from 28% in 2022 to 65% in 2025, when they supplied a nominal €28.8 billion. It reported over €9 billion behind schedule in October 2026 under the financing and reform timetable.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.884932,
+    "latest": 2026.887671,
+    "best": 2026.886301,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_kiel",
+      "src_all_facpage"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_ukraine",
+    "aid_topic_europe"
+  ],
+  "tags": [
+    "aid_group_ukraine",
+    "aid_group_europe"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

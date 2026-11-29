@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "sxsw_panels_2015",
+  "title": "SXSW cancels, then reinstates, gaming-harassment panels",
+  "summary": "SXSW cancelled the panels 'SavePoint' and 'Level Up' on 26 October 2015, citing threats of on-site violence. It reversed the decision on 30 October and added a one-day online harassment summit for March 2016.",
+  "field": "culture",
+  "date": {
+    "earliest": 2015.816438,
+    "latest": 2015.819178,
+    "best": 2015.817808,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_newsweek_sxsw_2015"
+    ]
+  },
+  "end": {
+    "earliest": 2015.827397,
+    "latest": 2015.830137,
+    "best": 2015.828767,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_newsweek_sxsw_2015"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "gamergate_begins_2014",
+      "type": "part_of",
+      "note": "Newsweek calls the SXSW reversal another chapter in Gamergate.",
+      "sources": [
+        "src_newsweek_sxsw_2015"
+      ]
+    }
+  ],
+  "place": "Austin, Texas, United States",
+  "dateNote": "Cancellation blog post 26 October; apology and reinstatement 30 October (per Newsweek).",
+  "tags": [
+    "gamergate",
+    "SXSW",
+    "online harassment"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3e-gamergate",
+    "researchedAt": "2026-11-30"
+  }
+}

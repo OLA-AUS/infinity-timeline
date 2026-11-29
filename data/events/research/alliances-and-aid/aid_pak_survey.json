@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_pak_survey",
+  "title": "Pew reports Pakistani views of US aid",
+  "summary": "Pew reported that roughly four in ten Pakistanis saw negative impacts from US economic and military aid, while roughly one in ten saw positive impacts. Half still supported US financial and humanitarian assistance for areas where extremist groups operated.",
+  "field": "politics",
+  "date": {
+    "earliest": 2012.486339,
+    "latest": 2012.489071,
+    "best": 2012.487705,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_pkpoll"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_pakistan"
+  ],
+  "place": "Pakistan",
+  "dateNote": "Fieldwork March 28–April 13, 2012, face-to-face interviews with 1,206 respondents in a sample covering about 82% of the Pakistani population.",
+  "tags": [
+    "aid_group_pakistan",
+    "aid_group_opinion"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_vance_debate",
+  "title": "Vance and Tillis debate industrial capacity and Ukraine appropriations",
+  "summary": "The senators disagreed over whether domestic procurement financed by the supplemental could relieve pressure on US equipment stocks.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.114754,
+    "latest": 2024.117486,
+    "best": 2024.11612,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_vanc"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_ukraine"
+  ],
+  "place": "Washington, D.C.",
+  "tags": [
+    "aid_group_ukraine",
+    "aid_group_opinion"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

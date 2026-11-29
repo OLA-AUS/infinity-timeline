@@ -1,0 +1,107 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "aid_topic_egypt",
+  "title": "Can aid to Egypt preserve cooperation and enforce conditions?",
+  "question": "Does sustained financing buy stability, and what is lost when an executive waives conditions?",
+  "summary": "Egypt’s treaty obligations, US annual appropriations and the secretary’s waiver authority arise from distinct instruments.",
+  "eventIds": [
+    "egypt_treaty",
+    "treaty_finance",
+    "aid_egy_survey",
+    "aid_egy_protest",
+    "aid_egy26",
+    "aid_egy_waive"
+  ],
+  "claims": [
+    {
+      "id": "aid_claim_egy_stability",
+      "text": "Successive US administrations have justified military financing for Egypt as supporting regional stability, the peace treaty and military cooperation.",
+      "claimant": {
+        "id": "claimant_successive_us_administrations_as_documented_by_jeremy_m_shar",
+        "name": "Successive US administrations, as documented by Jeremy M. Sharp",
+        "kind": "government",
+        "description": "Executive-branch rationale traced in a nonpartisan congressional report.",
+        "source": "src_all_egy"
+      },
+      "madeAt": 2026,
+      "steelman": "Regular financing keeps institutions working together through political changes and can preserve access to a mediator whose cooperation matters during a regional crisis.",
+      "falsifiableBy": "Examine outcomes when the US actually withheld or delayed funds and test whether cooperation changed for reasons beyond Egypt’s own security and commercial interests.",
+      "evidence": [
+        {
+          "id": "aid_claim_egy_stability_ev1",
+          "sourceId": "src_all_egyact",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Congress explicitly linked extraordinary 1979 financing to the peace settlement. (Statement of policy and financing authorizations)"
+        },
+        {
+          "id": "aid_claim_egy_stability_ev2",
+          "sourceId": "src_all_egyre",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The secretary invoked concrete contemporary Egyptian cooperation when releasing funds. (Waiver justification reported October 2)"
+        },
+        {
+          "id": "aid_claim_egy_stability_ev3",
+          "sourceId": "src_all_peace",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Egypt and Israel undertook bilateral obligations independently of any perpetual US grant. (Treaty text and reciprocal obligations)"
+        },
+        {
+          "id": "aid_claim_egy_stability_ev4",
+          "sourceId": "src_all_egpoll",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Popular assessments were often negative despite state-to-state cooperation. (March 2013 economic and military aid questions)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_egy_rights",
+      "parentClaimId": "aid_claim_egy_stability",
+      "stance": "opposes",
+      "text": "Waiving Egypt’s human-rights conditions despite insufficient improvement forfeits US leverage and undermines its stated priorities.",
+      "claimant": {
+        "id": "claimant_chris_murphy",
+        "name": "Chris Murphy",
+        "kind": "person",
+        "description": "US senator who publicly opposed the September 2024 release.",
+        "source": "src_all_murph"
+      },
+      "madeAt": 2024,
+      "steelman": "If leaders expect a waiver when geopolitical cooperation matters, the value of making costly reforms to retain funding falls.",
+      "falsifiableBy": "Compare defined human-rights benchmarks, security cooperation and other available donors across actual holds, partial releases and full waivers.",
+      "evidence": [
+        {
+          "id": "aid_claim_egy_rights_ev1",
+          "sourceId": "src_all_murph",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Explains the leverage argument and the behavior the senator wanted to change. (September 12 statement)"
+        },
+        {
+          "id": "aid_claim_egy_rights_ev2",
+          "sourceId": "src_all_egy",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Documents recurring certification and waiver mechanisms and earlier sums withheld or reprogrammed. (Summary and human-rights conditions)"
+        },
+        {
+          "id": "aid_claim_egy_rights_ev3",
+          "sourceId": "src_all_egyre",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Officials identified a competing regional security benefit. (Secretary’s reasons for later waiver)"
+        },
+        {
+          "id": "aid_claim_egy_rights_ev4",
+          "sourceId": "src_all_egyact",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The relationship has independently documented regional security purposes. (Congressional statement of policy)"
+        }
+      ]
+    }
+  ]
+}

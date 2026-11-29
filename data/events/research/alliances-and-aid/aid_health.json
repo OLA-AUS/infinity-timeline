@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_health",
+  "title": "Researchers publish evaluation of HIV assistance and adult survival",
+  "summary": "The adjusted odds of adult death in the study’s PEPFAR comparison were lower in focus countries, with an odds ratio of 0.84 and a 95% confidence interval of 0.72–0.99. The observational design leaves possible differences between countries unmeasured.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2012.371585,
+    "latest": 2012.374317,
+    "best": 2012.372951,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_hivjama"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_development"
+  ],
+  "tags": [
+    "aid_group_rankings"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

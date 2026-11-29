@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_pence",
+  "title": "Pence alleges Chinese pressure over Hambantota",
+  "summary": "Vice President Mike Pence publicly attributed the Sri Lankan port concession to pressure over unpaid Chinese loans. The issuer’s filing and later case research allow separate examination of the lease and the debts.",
+  "field": "politics",
+  "date": {
+    "earliest": 2018.756164,
+    "latest": 2018.758904,
+    "best": 2018.757534,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_pence",
+      "src_all_hk",
+      "src_all_hamb"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_china"
+  ],
+  "links": [
+    {
+      "to": "aid_port",
+      "type": "response_to",
+      "note": "The US policy speech referred to the earlier concession.",
+      "sources": [
+        "src_all_pence",
+        "src_all_hk"
+      ]
+    }
+  ],
+  "place": "United States",
+  "tags": [
+    "aid_group_china"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

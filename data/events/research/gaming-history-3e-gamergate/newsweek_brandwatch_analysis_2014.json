@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "newsweek_brandwatch_analysis_2014",
+  "title": "Newsweek/Brandwatch analysis of #GamerGate tweets",
+  "summary": "Newsweek had Brandwatch sample 25 percent of #GamerGate tweets from 1 September to 23 October 2014 and count who they were addressed to.",
+  "field": "culture",
+  "date": {
+    "earliest": 2014.813699,
+    "latest": 2014.816438,
+    "best": 2014.815068,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_newsweek_brandwatch_2014"
+    ]
+  },
+  "topicIds": [
+    "topic_gamergate_nature"
+  ],
+  "place": "United States",
+  "dateNote": "Publication date of the Newsweek article.",
+  "tags": [
+    "gamergate",
+    "data analysis",
+    "twitter"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3e-gamergate",
+    "researchedAt": "2026-11-30"
+  }
+}

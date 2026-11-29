@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_ukr_facility",
+  "title": "EU leaders agree original Ukraine Facility envelope",
+  "summary": "The original 2024–2027 framework provided up to a nominal €50 billion, approximately €33 billion in loans and €17 billion in grants. Payments under its Ukraine Plan depend on specified milestones.",
+  "field": "economics",
+  "date": {
+    "earliest": 2024.084699,
+    "latest": 2024.087432,
+    "best": 2024.086066,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_facpage"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_ukraine",
+    "aid_topic_europe"
+  ],
+  "place": "European Union",
+  "dateNote": "Political agreement on the envelope, distinct from each payment.",
+  "tags": [
+    "aid_group_ukraine",
+    "aid_group_europe"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

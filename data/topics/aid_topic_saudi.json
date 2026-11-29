@@ -1,0 +1,180 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "aid_topic_saudi",
+  "title": "What does the US-Saudi security relationship buy?",
+  "question": "Are assurances and arms sales an effective bargain given human consequences, commercial incentives and entanglement risks?",
+  "summary": "Saudi-financed procurement, US guarantees and bilateral commercial agreements impose different costs and obligations.",
+  "eventIds": [
+    "aid_quincy",
+    "aid_saudi_audit",
+    "aid_saudi_compact",
+    "aid_saudi_sda",
+    "aid_saudi_mnna",
+    "aid_yem_pledge",
+    "aid_saab_pact",
+    "aid_faisal"
+  ],
+  "claims": [
+    {
+      "id": "aid_claim_saudi_bargain",
+      "text": "Stronger US security assurances could secure Saudi cooperation on Iran, oil-market stability, Yemen and regional diplomacy.",
+      "claimant": {
+        "id": "claimant_steven_a_cook_and_martin_s_indyk",
+        "name": "Steven A. Cook and Martin S. Indyk",
+        "kind": "institution",
+        "description": "Council on Foreign Relations fellows proposing a strategic compact in 2022.",
+        "source": "src_all_compact"
+      },
+      "madeAt": 2022,
+      "steelman": "An explicit reciprocal bargain can make both sides’ contributions predictable and reduce incentives for destabilizing hedging.",
+      "falsifiableBy": "Compare specific, enforceable Saudi concessions, actual cost-sharing and regional behavior with outcomes attainable under existing commercial ties and arms sales.",
+      "evidence": [
+        {
+          "id": "aid_claim_saudi_bargain_ev1",
+          "sourceId": "src_all_compact",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Names concessions the authors sought from both parties. (Summary of the proposed compact)"
+        },
+        {
+          "id": "aid_claim_saudi_bargain_ev2",
+          "sourceId": "src_all_sauwh",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Signatories subsequently announced an agreement and cost sharing. The announcement establishes intent, not performance. (Deepening defense cooperation and regional security)"
+        },
+        {
+          "id": "aid_claim_saudi_bargain_ev3",
+          "sourceId": "src_all_sauddeb",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Congressional analysis describes risks and alternative arrangements. (Potential Merits and Risks, pp. 15–18)"
+        },
+        {
+          "id": "aid_claim_saudi_bargain_ev4",
+          "sourceId": "src_all_gas",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Monitoring gaps in the Yemen conflict complicate claims of net public value. (What GAO Found)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_saudi_accountability",
+      "parentClaimId": "aid_claim_saudi_bargain",
+      "stance": "refines",
+      "text": "US agencies lacked sufficient information about the civilian consequences of military support to Saudi Arabia and the UAE in Yemen.",
+      "claimant": {
+        "id": "claimant_us_government_accountability_office",
+        "name": "US Government Accountability Office",
+        "kind": "institution",
+        "description": "Congressional performance auditor.",
+        "source": "src_all_gas"
+      },
+      "madeAt": 2022,
+      "steelman": "Without incident-level review and a channel for assessing available evidence, policymakers cannot weigh downstream harms against diplomatic or commercial benefits.",
+      "falsifiableBy": "Independent case-file audits should show timely assessments, credible attribution and corrective action, reviewed separately from any count of civilian deaths.",
+      "evidence": [
+        {
+          "id": "aid_claim_saudi_accountability_ev1",
+          "sourceId": "src_all_gas",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Identifies concrete weaknesses and notes omissions in the public version. (Highlights, What GAO Found and recommendations)"
+        },
+        {
+          "id": "aid_claim_saudi_accountability_ev2",
+          "sourceId": "src_all_sanaa",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Independent Yemeni reporting documents the conflict context in which assessments were needed. (Humanitarian and military developments)"
+        },
+        {
+          "id": "aid_claim_saudi_accountability_ev3",
+          "sourceId": "src_all_sauddeb",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Conditional agreements offer ways to monitor future support. This qualifies extrapolation from Yemen to every later sale. (US-Saudi agreements, policy options and risk mitigation)"
+        },
+        {
+          "id": "aid_claim_saudi_accountability_ev4",
+          "sourceId": "src_all_sauwh",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Establishes additional aims for the relationship beyond evaluating civilian impact. It does not invalidate GAO’s audit. (Defense cooperation commitments)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_saab",
+      "parentClaimId": "aid_claim_saudi_bargain",
+      "stance": "opposes",
+      "text": "A formal US defense treaty with Saudi Arabia would be politically difficult and strategically unwise.",
+      "claimant": {
+        "id": "claimant_bilal_y_saab",
+        "name": "Bilal Y. Saab",
+        "kind": "person",
+        "description": "Defense policy analyst writing for the Middle East Institute.",
+        "source": "src_all_scrit"
+      },
+      "madeAt": 2023,
+      "steelman": "A guarantee creates obligations that may outlast agreement over political aims, while useful cooperation can take place through narrower arrangements.",
+      "falsifiableBy": "A durable ratified treaty that produces identifiable additional gains at a lower cost than narrower commitments would weaken this judgment.",
+      "evidence": [
+        {
+          "id": "aid_claim_saab_ev1",
+          "sourceId": "src_all_sauddeb",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "CRS lays out congressional choices and possible costs of a new commitment. (Considerations for Congress concerning security commitments)"
+        },
+        {
+          "id": "aid_claim_saab_ev2",
+          "sourceId": "src_all_gas",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Civilian-impact monitoring fell short even under existing forms of cooperation. (Fast Facts and What GAO Found)"
+        },
+        {
+          "id": "aid_claim_saab_ev3",
+          "sourceId": "src_all_compact",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Cook and Indyk identify reciprocal commitments that could create sufficient benefits to justify a stronger pledge. (Recommendations on a US-Saudi strategic compact)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_faisal",
+      "parentClaimId": "aid_claim_saudi_bargain",
+      "stance": "refines",
+      "text": "Saudi Arabia sees its defense partnership with the United States growing alongside economic and diplomatic cooperation.",
+      "claimant": {
+        "id": "claimant_faisal_bin_farhan",
+        "name": "Faisal bin Farhan",
+        "kind": "person",
+        "description": "Saudi foreign minister speaking at a public press conference in Riyadh.",
+        "source": "src_all_saudvoice"
+      },
+      "madeAt": 2025,
+      "steelman": "Longstanding cooperation across different sectors creates recurring reasons for both governments to retain the relationship.",
+      "falsifiableBy": "The prediction would be weakened by sustained contraction in bilateral trade, signed defense cooperation and diplomatic coordination.",
+      "evidence": [
+        {
+          "id": "aid_claim_faisal_ev1",
+          "sourceId": "src_all_saunp",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The subsequent formal ally designation is observable evidence of closer institutional relations. (Presidential determination)"
+        },
+        {
+          "id": "aid_claim_faisal_ev2",
+          "sourceId": "src_all_scrit",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Saab identifies domestic political and strategic limits that could constrain deeper ties. (Paragraphs beginning with the proposed defense pact)"
+        }
+      ]
+    }
+  ]
+}

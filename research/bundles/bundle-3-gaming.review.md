@@ -70,3 +70,11 @@ Imported `bundle-3d-vr-ar-headsets.md` (notes before the JSON skipped; the impor
 - Studies: Tychsen 2020 read from its PubMed abstract only; Kelly 2025 authors work for Exponent (consultancy). Funding unchecked for both.
 - Not yet in: Glass, HoloLens 1/2, Ray-Ban Stories/Meta/Display, Orion, Quest 3S, Valve Index, Virtuality, Sega VR, Beat Saber, Half-Life: Alyx, the headset-privacy debate. Wikidata ids all empty.
 - Hand checks (30 Nov): Meta's FY2025 10-K and Facebook's 2014 8-K opened and match; Sutherland's paper, the Mobile World Live IDC report and VentureBeat's Magic Leap article confirmed by search. Not opened: the two Kickstarter pages (the campaign totals match other reports), Fast Company (Oculus's own blog confirms 21 May, $399), ARCompare (Samsung's newsroom gives 21 Oct US / 22 Oct Korea; BGR gives shipping 31 Oct), and IDC's paid-report abstract (IDC's public releases confirm the 2025 decline and forecast rebound).
+
+## 3e: Gamergate, 2014–2017 (30 Nov 2026)
+
+Imported `bundle-3e-gamergate.json` (from `bundle-3e-gamergate.report.md`; 101 escaped footnote markers removed, which the importer now does itself): 11 events, 14 sources, 7 links, 1 group, 1 debate ("What was Gamergate about?") with three top-level claims (harassment campaign, ethics movement, alt-right catalyst) and four child claims.
+- Two sources arrived without links and unopened. The NPR Intel report was found by search and given its URL. The Engadget FBI-file report could not be found; MCV/Develop's report of the same 173-page file (confirmed by search) replaces it.
+- The August 2014 blog post is described in neutral terms only; no private allegations are repeated.
+- Wikidata: Gamergate Q18114445 on `gamergate_begins_2014` (checked in CI).
+- Not yet in: The Escapist's ethics policy, the FBI Vault file itself, Massanari 2017, Mortensen 2018, Chess & Shaw 2015, supporter-side reports of threats (e.g. the May 2015 DC meetup bomb threat), and independent evidence against the alt-right-catalyst claim.

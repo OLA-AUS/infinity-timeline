@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_eu24",
+  "title": "Council adopts annual development aid target conclusions",
+  "summary": "The Council reported preliminary collective EU ODA of €88.7 billion in 2024, equivalent to 0.50% of EU GNI, against €95.5 billion in 2023, in nominal euros. The collective measure excludes institutional flows already attributed to donors.",
+  "field": "economics",
+  "date": {
+    "earliest": 2025.953425,
+    "latest": 2025.956164,
+    "best": 2025.954795,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_eucoll"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_europe"
+  ],
+  "place": "European Union",
+  "tags": [
+    "aid_group_europe"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

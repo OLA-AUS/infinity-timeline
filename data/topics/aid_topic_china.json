@@ -1,0 +1,222 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "aid_topic_china",
+  "title": "What leverage does Chinese lending create?",
+  "question": "Do the contracts, project histories and recipient attitudes support infrastructure, leverage or deliberate debt-trap explanations?",
+  "summary": "Lender protections can coexist with local economic objectives. A claim of intentional asset seizure requires evidence about the original lending decision and the subsequent disposition of the debt.",
+  "eventIds": [
+    "aid_bri_orig",
+    "aid_port",
+    "aid_pence",
+    "aid_wb_corr",
+    "aid_afro_poll",
+    "aid_contract_sample",
+    "aid_bri_reboot",
+    "aid_china_global"
+  ],
+  "claims": [
+    {
+      "id": "aid_claim_china_connect",
+      "text": "China’s government presents the BRI as a cooperative development initiative intended to improve connectivity and deliver mutual benefits.",
+      "claimant": {
+        "id": "claimant_state_council_information_office_of_the_people_s_republic_of",
+        "name": "State Council Information Office of the People’s Republic of China",
+        "kind": "government",
+        "description": "Issuer of the 2023 BRI white paper.",
+        "source": "src_all_cnwhite"
+      },
+      "madeAt": 2023,
+      "steelman": "A transport corridor creates value only when multiple jurisdictions connect. Coordinated financing can make projects feasible that individual states or private lenders would otherwise postpone.",
+      "falsifiableBy": "Compare realized freight times, usage, domestic distribution of gains and debt service with credible alternatives, including similar unfunded corridors.",
+      "evidence": [
+        {
+          "id": "aid_claim_china_connect_ev1",
+          "sourceId": "src_all_cnwhite",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The official document states the rationale. (Foreword and sections on connectivity)"
+        },
+        {
+          "id": "aid_claim_china_connect_ev2",
+          "sourceId": "src_all_chnwb",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Models possible trade and welfare gains under specified conditions. (Overview: development effects and complementary policies)"
+        },
+        {
+          "id": "aid_claim_china_connect_ev3",
+          "sourceId": "src_all_afropoll",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Favorable public perceptions were common in the surveyed countries. (Key findings on influence)"
+        },
+        {
+          "id": "aid_claim_china_connect_ev4",
+          "sourceId": "src_all_contracts",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Some loan terms can shift risk to borrowers and other creditors. (Sections on confidentiality and restructuring)"
+        },
+        {
+          "id": "aid_claim_china_connect_ev5",
+          "sourceId": "src_all_chreport",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "A broad Chinese portfolio also includes commercially oriented finance and high-income recipients, limiting a uniform development explanation. (Global scope and flow-class methodology)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_china_pressure",
+      "parentClaimId": "aid_claim_china_connect",
+      "stance": "opposes",
+      "text": "Pence alleged that Beijing pressured Sri Lanka into ceding control of a port when the country could no longer afford its loans.",
+      "claimant": {
+        "id": "claimant_mike_pence",
+        "name": "Mike Pence",
+        "kind": "person",
+        "description": "US vice president making a public policy speech.",
+        "source": "src_all_pence"
+      },
+      "madeAt": 2018,
+      "steelman": "A creditor involved in a valuable asset can gain bargaining power during a foreign-exchange crisis even without an explicit foreclosure clause. A coercion claim still requires evidence that the pressure actually occurred.",
+      "falsifiableBy": "Produce contemporaneous negotiation records tying creditor threats or cancellation of port debt to the concession, along with the original loan and repayment ledgers.",
+      "evidence": [
+        {
+          "id": "aid_claim_china_pressure_ev1",
+          "sourceId": "src_all_pence",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Direct evidence of the allegation, not proof of coercion. (Passage on Sri Lanka and port debt)"
+        },
+        {
+          "id": "aid_claim_china_pressure_ev2",
+          "sourceId": "src_all_hk",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Confirms a real long-term concession, one necessary element of the allegation. (Concession Agreement and term)"
+        },
+        {
+          "id": "aid_claim_china_pressure_ev3",
+          "sourceId": "src_all_contracts",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Establishes the plausibility of creditor leverage in some contracts. It does not prove its use here. (Comparative creditor protections)"
+        },
+        {
+          "id": "aid_claim_china_pressure_ev4",
+          "sourceId": "src_all_hamb",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Traces a Sri Lankan proposal and finds the original debt remained outstanding. (Sri Lanka chapter, The Hambantota port lease)"
+        },
+        {
+          "id": "aid_claim_china_pressure_ev5",
+          "sourceId": "src_all_slcab",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The cabinet publicly described its own commercial objective and renegotiated terms. (Cabinet decision on concession)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_china_local",
+      "parentClaimId": "aid_claim_china_pressure",
+      "stance": "opposes",
+      "text": "In the Hambantota case, the lease raised foreign exchange for Sri Lanka while leaving the original port debt outstanding, and Sri Lankan politicians helped initiate the transaction.",
+      "claimant": {
+        "id": "claimant_lee_jones_and_shahar_hameiri",
+        "name": "Lee Jones and Shahar Hameiri",
+        "kind": "institution",
+        "description": "Political economists who researched the Sri Lankan case for Chatham House.",
+        "source": "src_all_hamb"
+      },
+      "madeAt": 2020,
+      "steelman": "A domestic political project, a balance-of-payments crisis and an investor seeking a concession can produce a long lease without a planned debt-for-asset seizure.",
+      "falsifiableBy": "Trace payment destinations, balances before and after the lease, legal title, proposals to other investors, and any contemporaneous evidence of threats by creditors.",
+      "evidence": [
+        {
+          "id": "aid_claim_china_local_ev1",
+          "sourceId": "src_all_hamb",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Reconstructs the distinction between the port debt, legal title and concession payments. (Sri Lanka chapter, discussion of financing and the lease)"
+        },
+        {
+          "id": "aid_claim_china_local_ev2",
+          "sourceId": "src_all_slcab",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The recipient government sets out its own role. (Cabinet decision)"
+        },
+        {
+          "id": "aid_claim_china_local_ev3",
+          "sourceId": "src_all_hk",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Specifies the concession structure and interested parties. (Issuer’s disclosure, parties and 99-year term)"
+        },
+        {
+          "id": "aid_claim_china_local_ev4",
+          "sourceId": "src_all_pence",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Senior US official gave a different interpretation of bargaining pressure. (Port passage)"
+        },
+        {
+          "id": "aid_claim_china_local_ev5",
+          "sourceId": "src_all_contracts",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Incomplete public access to loan terms limits confidence about undisclosed leverage, without establishing a hidden seizure. (Confidentiality and creditor protection sections)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_china_contract",
+      "parentClaimId": "aid_claim_china_local",
+      "stance": "refines",
+      "text": "Some Chinese state-lender contracts contain unusually broad confidentiality provisions and mechanisms to protect repayment priority.",
+      "claimant": {
+        "id": "claimant_anna_gelpern_sebastian_horn_scott_morris_bradley_parks_and_c",
+        "name": "Anna Gelpern, Sebastian Horn, Scott Morris, Bradley Parks and Christoph Trebesch",
+        "kind": "institution",
+        "description": "Legal and economic researchers comparing published contracts.",
+        "source": "src_all_contracts"
+      },
+      "madeAt": 2023,
+      "steelman": "The creditor can strengthen its negotiating position through control of revenue accounts, exclusions from collective restructuring and information asymmetry. Those mechanisms operate even without asset seizure.",
+      "falsifiableBy": "Examine a representative contract population, matched creditors and comparable projects, and check enforcement and actual recoveries in restructurings.",
+      "evidence": [
+        {
+          "id": "aid_claim_china_contract_ev1",
+          "sourceId": "src_all_contracts",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "100 contracts underpin the legal comparison. (Abstract and comparative contract analysis)"
+        },
+        {
+          "id": "aid_claim_china_contract_ev2",
+          "sourceId": "src_all_bri",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "A broader project reconstruction identifies credit protection and rescue financing. (Credit risk mitigation and repayment protections)"
+        },
+        {
+          "id": "aid_claim_china_contract_ev3",
+          "sourceId": "src_all_hamb",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Hard bargaining did not produce the frequently alleged cancellation-for-ownership swap in this case. (Hambantota case reconstruction)"
+        },
+        {
+          "id": "aid_claim_china_contract_ev4",
+          "sourceId": "src_all_chndata",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The much wider universe includes borrowers and transaction types the 100-contract sample does not represent. (Scope of version 1.0)"
+        }
+      ]
+    }
+  ]
+}

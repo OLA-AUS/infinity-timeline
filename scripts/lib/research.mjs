@@ -36,6 +36,10 @@ export function repairBundleText(text) {
   return {
     bundles: parts.map((part) => {
       let t = part;
+      // Footnote markers pasted from a Markdown export, e.g. `\[5\]\[11\]`.
+      const notes = t.match(/\\\[\d+\\\]/g) ?? [];
+      if (notes.length) fixes.push(`removed ${notes.length} footnote marker(s)`);
+      t = t.replace(/\\\[\d+\\\]/g, '');
       const links = t.match(/\s*\[[^\][\n{}"]{1,80}\]\(https?:\/\/[^)\s]+\)/g) ?? [];
       if (links.length) fixes.push(`removed ${links.length} pasted citation link(s)`);
       t = t.replace(/\s*\[[^\][\n{}"]{1,80}\]\(https?:\/\/[^)\s]+\)/g, '');

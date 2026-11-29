@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_tai_sales",
+  "title": "US notifies Congress of proposed Taiwan sales",
+  "summary": "CRS identified eight proposed Foreign Military Sales notifications totaling a nominal US$11.1 billion. Beijing objected to the sales.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.958904,
+    "latest": 2025.961644,
+    "best": 2025.960274,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_tai26",
+      "src_all_peking",
+      "src_all_taiwan"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_taiwan"
+  ],
+  "place": "United States",
+  "tags": [
+    "aid_group_taiwan"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

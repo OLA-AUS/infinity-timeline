@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_egy_waive",
+  "title": "Rubio waives withholding on Egypt military financing",
+  "summary": "AP and Ahram Online reported that Secretary of State Marco Rubio waived the restriction on US$320 million in nominal military financing and cited Egyptian cooperation regarding Iran.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.747945,
+    "latest": 2026.750685,
+    "best": 2026.749315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_egyre",
+      "src_all_egy",
+      "src_all_egypl"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_egypt"
+  ],
+  "links": [
+    {
+      "to": "aid_egy26",
+      "type": "part_of",
+      "note": "The decision implements the withholding and waiver process reported for this assistance.",
+      "sources": [
+        "src_all_egy",
+        "src_all_egyre"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "Reported Friday October 2 as a decision on Thursday.",
+  "tags": [
+    "aid_group_egypt"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

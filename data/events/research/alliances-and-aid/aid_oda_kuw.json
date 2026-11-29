@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_oda_kuw",
+  "title": "Kuwait development assistance in 2025",
+  "summary": "The OECD reports preliminary ODA of nominal US$217.6 million for Kuwait, equivalent to 0.11% of gross national income. This is a development-assistance measure with eligible grants and the grant equivalent of qualifying loans.",
+  "field": "economics",
+  "date": {
+    "earliest": 2025,
+    "latest": 2026,
+    "best": 2025.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_all_kuw",
+      "src_all_dacann"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_gulf"
+  ],
+  "place": "Kuwait",
+  "dateNote": "Calendar-year observation. The Saudi profile reports 2024, while the three other profiles report preliminary 2025.",
+  "tags": [
+    "aid_group_gulf"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "aid_topic_taiwan",
+  "title": "Taiwan: clarity or ambiguity about defense?",
+  "question": "Would an explicit US commitment strengthen deterrence or make a dangerous crisis more likely?",
+  "summary": "The law, military capabilities, announced sales and the credibility of promises each bear differently on deterrence.",
+  "eventIds": [
+    "aid_tai_act",
+    "aid_tai_clarity",
+    "aid_tai_grants",
+    "aid_tai_poll",
+    "aid_tai_sales",
+    "aid_tai_lai",
+    "taiwan_review"
+  ],
+  "claims": [
+    {
+      "id": "aid_claim_tai_clarity",
+      "text": "A clearer US commitment, backed by credible capability, would better deter an attack on Taiwan.",
+      "claimant": {
+        "id": "claimant_richard_haass",
+        "name": "Richard Haass",
+        "kind": "person",
+        "description": "US foreign-policy scholar and former official testifying before the House.",
+        "source": "src_all_taihearing"
+      },
+      "madeAt": 2023,
+      "steelman": "A leadership that expects the US to stay out may take risks it would avoid if intervention were more predictable. A public commitment must also be feasible.",
+      "falsifiableBy": "Compare changes in authoritative adversary assessments and crisis behavior after credible signals while controlling for simultaneous changes in forces, domestic politics and cross-strait relations.",
+      "evidence": [
+        {
+          "id": "aid_claim_tai_clarity_ev1",
+          "sourceId": "src_all_taihearing",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Haass gives the commitment and capability argument in his own testimony. (February 28 hearing, Garcia–Haass exchange)"
+        },
+        {
+          "id": "aid_claim_tai_clarity_ev2",
+          "sourceId": "src_all_twpol",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Many Taiwanese respondents said a public commitment would raise their expectation of US intervention. This measures beliefs in Taiwan only. (July 2024 release, presidential assurances item)"
+        },
+        {
+          "id": "aid_claim_tai_clarity_ev3",
+          "sourceId": "src_all_amb",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Distinguishes a credible economic response from an unconditional military promise. (Michael E. O’Hanlon opening statement)"
+        },
+        {
+          "id": "aid_claim_tai_clarity_ev4",
+          "sourceId": "src_all_peking",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Beijing publicly framed a change in support as escalatory. Its statement does not establish what its leaders privately believed. (Foreign Ministry spokesperson’s response to arms announcement)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_tai_dual",
+      "parentClaimId": "aid_claim_tai_clarity",
+      "stance": "opposes",
+      "text": "Washington should distinguish clarity about economic retaliation from an unconditional promise of US military intervention.",
+      "claimant": {
+        "id": "claimant_michael_e_o_hanlon",
+        "name": "Michael E. O’Hanlon",
+        "kind": "person",
+        "description": "Brookings scholar participating in a signed policy debate.",
+        "source": "src_all_amb"
+      },
+      "madeAt": 2024,
+      "steelman": "Both Beijing and Taipei have choices. An unconditional promise can reduce Washington’s flexibility, trigger a crisis or create expectations it cannot fulfil.",
+      "falsifiableBy": "Assess whether economic signals alone changed decision-makers’ expectations of costs and whether military guarantees demonstrably reduced aggression without encouraging unilateral changes.",
+      "evidence": [
+        {
+          "id": "aid_claim_tai_dual_ev1",
+          "sourceId": "src_all_amb",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "O’Hanlon sets out the escalation and credibility tradeoffs. (Case for clarity in economic rather than military warfare)"
+        },
+        {
+          "id": "aid_claim_tai_dual_ev2",
+          "sourceId": "src_all_tra",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The law preserves decision-making discretion while providing for defensive capacity. (Sections 2 and 3)"
+        },
+        {
+          "id": "aid_claim_tai_dual_ev3",
+          "sourceId": "src_all_taihearing",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "An adversary may interpret discretion as lack of willingness. (Haass testimony on clarity)"
+        },
+        {
+          "id": "aid_claim_tai_dual_ev4",
+          "sourceId": "src_all_twpol",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "A significant share of respondents said an explicit promise would affect their expectations. (Presidential assurances item)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_tai_lai",
+      "parentClaimId": "aid_claim_tai_clarity",
+      "stance": "refines",
+      "text": "Strengthening Taiwan’s own defense and cooperation with partners helps preserve peace and the cross-strait status quo.",
+      "claimant": {
+        "id": "claimant_lai_ching_te",
+        "name": "Lai Ching-te",
+        "kind": "person",
+        "description": "Elected president of Taiwan.",
+        "source": "src_all_taiwan"
+      },
+      "madeAt": 2026,
+      "steelman": "Recipient investments and outside support can make coercion more costly while allowing the recipient to retain responsibility for its own defense.",
+      "falsifiableBy": "Track whether pressure or crisis incidence changes following credible improvements in defense after accounting for political announcements and a changing regional balance.",
+      "evidence": [
+        {
+          "id": "aid_claim_tai_lai_ev1",
+          "sourceId": "src_all_taiwan",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Lai identifies self-defense and cooperation as complements. (March 30 address to US senators)"
+        },
+        {
+          "id": "aid_claim_tai_lai_ev2",
+          "sourceId": "src_all_tai26",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The relationship includes Taiwanese financing and capabilities as well as US support. (Foreign military sales, drawdowns and special budget)"
+        },
+        {
+          "id": "aid_claim_tai_lai_ev3",
+          "sourceId": "src_all_peking",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "PRC government publicly argues that sales undermine stability. (Spokesperson’s December 2025 comments)"
+        },
+        {
+          "id": "aid_claim_tai_lai_ev4",
+          "sourceId": "src_all_twpol",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Taiwanese opinion on US credibility was divided despite security cooperation. (Credibility question)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_beijing_tai",
+      "parentClaimId": "aid_claim_tai_lai",
+      "stance": "opposes",
+      "text": "US arms sales to Taiwan interfere with China’s internal affairs and threaten peace and stability across the strait.",
+      "claimant": {
+        "id": "claimant_guo_jiakun",
+        "name": "Guo Jiakun",
+        "kind": "person",
+        "description": "Spokesperson for the PRC foreign ministry.",
+        "source": "src_all_peking"
+      },
+      "madeAt": 2025,
+      "steelman": "Under Beijing’s sovereignty claim, weapons and signals of external intervention could affect the incentives for independence and increase escalation risk.",
+      "falsifiableBy": "Compare coercive incidents and decision records around arms announcements and deliveries, evaluating both escalation and any attacks deterred.",
+      "evidence": [
+        {
+          "id": "aid_claim_beijing_tai_ev1",
+          "sourceId": "src_all_peking",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Documents the official sovereignty and escalation argument. (Answer on announced US sales)"
+        },
+        {
+          "id": "aid_claim_beijing_tai_ev2",
+          "sourceId": "src_all_amb",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Independent analysis identifies a plausible escalation mechanism, without endorsing the sovereignty claim. (Opening arguments and risks of a new military pledge)"
+        },
+        {
+          "id": "aid_claim_beijing_tai_ev3",
+          "sourceId": "src_all_taiwan",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Taipei publicly identifies a different purpose for its defense effort. (Address on cooperation and the status quo)"
+        },
+        {
+          "id": "aid_claim_beijing_tai_ev4",
+          "sourceId": "src_all_tra",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "US law connects defensive capacity with peaceful resolution and opposition to coercion. (Section 2)"
+        }
+      ]
+    }
+  ]
+}

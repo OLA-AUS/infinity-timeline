@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_egy_protest",
+  "title": "Murphy objects to release of conditioned Egypt funding",
+  "summary": "Chris Murphy challenged the decision to release US$225 million in nominal assistance tied to human-rights conditions, arguing Washington had given up leverage.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.696721,
+    "latest": 2024.699454,
+    "best": 2024.698087,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_murph",
+      "src_all_egy"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_egypt"
+  ],
+  "place": "United States",
+  "tags": [
+    "aid_group_egypt"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

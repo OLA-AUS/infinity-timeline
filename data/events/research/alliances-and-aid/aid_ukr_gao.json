@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_ukr_gao",
+  "title": "GAO reports on oversight of budget support to Ukraine",
+  "summary": "GAO described World Bank reimbursement and oversight controls and identified weaknesses in risk prioritization and follow-up. It reported over US$45 billion in nominal direct budget support, including funds outside USAID’s appropriated portfolio.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.728767,
+    "latest": 2025.731507,
+    "best": 2025.730137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_ukrgao"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_ukraine"
+  ],
+  "place": "United States",
+  "tags": [
+    "aid_group_ukraine"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}
