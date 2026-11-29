@@ -5,10 +5,20 @@
   "kind": "person",
   "field": "politics",
   "founded": {
-    "earliest": 300,
-    "latest": 400,
-    "best": 350,
+    "earliest": 201,
+    "latest": 301,
+    "best": 251,
     "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q46814"
+    ]
+  },
+  "ended": {
+    "earliest": 307.665753,
+    "latest": 307.747945,
+    "best": 307.706849,
+    "precision": "month",
     "method": "wikidata",
     "sources": [
       "wikidata:Q46814"
@@ -18,7 +28,7 @@
   "provenance": {
     "importedFrom": "wikidata",
     "qid": "Q46814",
-    "retrievedAt": "2026-11-28",
+    "retrievedAt": "2026-11-29",
     "wikipedia": "https://en.wikipedia.org/wiki/Severus_II",
     "sitelinks": 58,
     "manualEdits": false

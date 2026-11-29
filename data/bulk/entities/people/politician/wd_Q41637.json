@@ -5,10 +5,20 @@
   "kind": "person",
   "field": "politics",
   "founded": {
-    "earliest": 700,
-    "latest": 800,
-    "best": 750,
+    "earliest": 601,
+    "latest": 701,
+    "best": 651,
     "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q41637"
+    ]
+  },
+  "ended": {
+    "earliest": 706.123288,
+    "latest": 706.126027,
+    "best": 706.124658,
+    "precision": "day",
     "method": "wikidata",
     "sources": [
       "wikidata:Q41637"
@@ -18,7 +28,7 @@
   "provenance": {
     "importedFrom": "wikidata",
     "qid": "Q41637",
-    "retrievedAt": "2026-11-28",
+    "retrievedAt": "2026-11-29",
     "wikipedia": "https://en.wikipedia.org/wiki/Tiberius_III",
     "sitelinks": 54,
     "manualEdits": false

@@ -5,10 +5,20 @@
   "kind": "person",
   "field": "culture",
   "founded": {
-    "earliest": 300,
-    "latest": 400,
-    "best": 350,
+    "earliest": 201,
+    "latest": 301,
+    "best": 251,
     "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q321639"
+    ]
+  },
+  "ended": {
+    "earliest": 341,
+    "latest": 343,
+    "best": 341.5,
+    "precision": "year",
     "method": "wikidata",
     "sources": [
       "wikidata:Q321639"
@@ -18,7 +28,7 @@
   "provenance": {
     "importedFrom": "wikidata",
     "qid": "Q321639",
-    "retrievedAt": "2026-11-28",
+    "retrievedAt": "2026-11-29",
     "wikipedia": "https://en.wikipedia.org/wiki/Eusebius_of_Nicomedia",
     "sitelinks": 39,
     "manualEdits": false

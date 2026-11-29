@@ -5,10 +5,20 @@
   "kind": "person",
   "field": "politics",
   "founded": {
-    "earliest": 1100,
-    "latest": 1200,
-    "best": 1150,
+    "earliest": 1001,
+    "latest": 1101,
+    "best": 1051,
     "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q334882"
+    ]
+  },
+  "ended": {
+    "earliest": 1088,
+    "latest": 1089,
+    "best": 1088.5,
+    "precision": "year",
     "method": "wikidata",
     "sources": [
       "wikidata:Q334882"
@@ -18,7 +28,7 @@
   "provenance": {
     "importedFrom": "wikidata",
     "qid": "Q334882",
-    "retrievedAt": "2026-11-28",
+    "retrievedAt": "2026-11-29",
     "wikipedia": "https://en.wikipedia.org/wiki/Abu_Bakr_ibn_Umar",
     "sitelinks": 22,
     "manualEdits": false

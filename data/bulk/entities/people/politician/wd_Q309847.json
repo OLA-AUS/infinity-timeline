@@ -5,10 +5,20 @@
   "kind": "person",
   "field": "politics",
   "founded": {
-    "earliest": 400,
-    "latest": 500,
-    "best": 450,
+    "earliest": 301,
+    "latest": 401,
+    "best": 351,
     "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q309847"
+    ]
+  },
+  "ended": {
+    "earliest": 425.328767,
+    "latest": 425.413699,
+    "best": 425.371233,
+    "precision": "month",
     "method": "wikidata",
     "sources": [
       "wikidata:Q309847"
@@ -18,7 +28,7 @@
   "provenance": {
     "importedFrom": "wikidata",
     "qid": "Q309847",
-    "retrievedAt": "2026-11-28",
+    "retrievedAt": "2026-11-29",
     "wikipedia": "https://en.wikipedia.org/wiki/Joannes",
     "sitelinks": 44,
     "manualEdits": false

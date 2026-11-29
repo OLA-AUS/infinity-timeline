@@ -5,10 +5,20 @@
   "kind": "person",
   "field": "politics",
   "founded": {
-    "earliest": 300,
-    "latest": 400,
-    "best": 350,
+    "earliest": 201,
+    "latest": 301,
+    "best": 251,
     "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q151967"
+    ]
+  },
+  "ended": {
+    "earliest": 316,
+    "latest": 317,
+    "best": 316.5,
+    "precision": "year",
     "method": "wikidata",
     "sources": [
       "wikidata:Q151967"
@@ -18,7 +28,7 @@
   "provenance": {
     "importedFrom": "wikidata",
     "qid": "Q151967",
-    "retrievedAt": "2026-11-28",
+    "retrievedAt": "2026-11-29",
     "wikipedia": "https://en.wikipedia.org/wiki/Saint_Blaise",
     "sitelinks": 59,
     "manualEdits": false

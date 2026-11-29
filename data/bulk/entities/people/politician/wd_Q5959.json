@@ -5,9 +5,19 @@
   "kind": "person",
   "field": "politics",
   "founded": {
-    "earliest": 100,
-    "latest": 200,
-    "best": 150,
+    "earliest": 1,
+    "latest": 101,
+    "best": 51,
+    "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q5959"
+    ]
+  },
+  "ended": {
+    "earliest": 1,
+    "latest": 101,
+    "best": 51,
     "precision": "century",
     "method": "wikidata",
     "sources": [
@@ -18,7 +28,7 @@
   "provenance": {
     "importedFrom": "wikidata",
     "qid": "Q5959",
-    "retrievedAt": "2026-11-28",
+    "retrievedAt": "2026-11-29",
     "wikipedia": "https://en.wikipedia.org/wiki/Quintus_Curtius_Rufus",
     "sitelinks": 72,
     "manualEdits": false

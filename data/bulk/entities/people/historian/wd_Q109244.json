@@ -5,10 +5,20 @@
   "kind": "person",
   "field": "culture",
   "founded": {
-    "earliest": 1100,
-    "latest": 1200,
-    "best": 1150,
+    "earliest": 1001,
+    "latest": 1101,
+    "best": 1051,
     "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q109244"
+    ]
+  },
+  "ended": {
+    "earliest": 1080,
+    "latest": 1090,
+    "best": 1085.5,
+    "precision": "year",
     "method": "wikidata",
     "sources": [
       "wikidata:Q109244"
@@ -18,7 +28,7 @@
   "provenance": {
     "importedFrom": "wikidata",
     "qid": "Q109244",
-    "retrievedAt": "2026-11-28",
+    "retrievedAt": "2026-11-29",
     "wikipedia": "https://en.wikipedia.org/wiki/Adam_of_Bremen",
     "sitelinks": 55,
     "manualEdits": false
