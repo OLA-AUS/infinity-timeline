@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "plan_dalet_1948",
+  "title": "Plan Dalet (Plan D)",
+  "summary": "Haganah operational plan finalised in March 1948; its brigade objectives were put into practice from 1 April 1948. Its intent is disputed (see topic).",
+  "field": "politics",
+  "date": {
+    "earliest": 1948.188525,
+    "latest": 1948.191257,
+    "best": 1948.189891,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_khalidi_1988_plan_dalet"
+    ]
+  },
+  "topicIds": [
+    "exodus_causes_1948",
+    "plan_dalet_intent"
+  ],
+  "links": [
+    {
+      "to": "civil_war_mandatory_palestine_1947_1948",
+      "type": "part_of",
+      "sources": [
+        "src_khalidi_1988_plan_dalet"
+      ]
+    }
+  ],
+  "place": "Mandatory Palestine",
+  "dateNote": "Khalidi gives 10 March 1948 as the date the plan was finalised (p. 24) and 1 April 1948 for its brigade objectives (p. 7); Plan C applied from 1 December 1947.",
+  "tags": [
+    "founding_of_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29"
+  }
+}

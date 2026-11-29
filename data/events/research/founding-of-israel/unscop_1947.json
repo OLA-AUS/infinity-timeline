@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "unscop_1947",
+  "title": "UN Special Committee on Palestine (UNSCOP)",
+  "summary": "The General Assembly set up UNSCOP, which met in New York, Jerusalem, Beirut and Geneva and signed its report on 31 August 1947.",
+  "field": "politics",
+  "date": {
+    "earliest": 1947.367123,
+    "latest": 1947.369863,
+    "best": 1947.368493,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_un_yearbook_1947_48",
+      "src_un_backgrounder_1976"
+    ]
+  },
+  "end": {
+    "earliest": 1947.663014,
+    "latest": 1947.665753,
+    "best": 1947.664384,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_un_yearbook_1947_48",
+      "src_un_backgrounder_1976"
+    ]
+  },
+  "topicIds": [
+    "partition_181_legitimacy"
+  ],
+  "links": [
+    {
+      "to": "unga_resolution_181_1947",
+      "type": "led_to",
+      "note": "Resolution 181 adopted the UNSCOP majority's partition plan with changes.",
+      "sources": [
+        "src_un_yearbook_1947_48"
+      ]
+    }
+  ],
+  "place": "New York, Jerusalem, Beirut, Geneva",
+  "dateNote": "The backgrounder says the committee met from 27 May to 3 September 1947; the Yearbook gives 31 August for the report's signature. The Arab Higher Committee abstained from collaborating with UNSCOP.",
+  "tags": [
+    "founding_of_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "arab_revolt_1936_1939",
+  "title": "Arab revolt in Palestine",
+  "summary": "Clashes in April 1936 grew into a general strike and revolt against British rule and Jewish immigration; the strike ended in October 1936 and the revolt about three and a half years after it began.",
+  "field": "politics",
+  "date": {
+    "earliest": 1936.248634,
+    "latest": 1936.330601,
+    "best": 1936.289617,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_un_origins_part1"
+    ]
+  },
+  "end": {
+    "earliest": 1939,
+    "latest": 1940,
+    "best": 1939.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_un_origins_part1"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "peel_commission_1937",
+      "type": "led_to",
+      "note": "The Royal Commission inquired into the 'disturbances'.",
+      "sources": [
+        "src_un_origins_part1"
+      ]
+    }
+  ],
+  "place": "Mandatory Palestine",
+  "dateNote": "End year derived from the UN study's 'three and a half years'.",
+  "tags": [
+    "founding_of_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29",
+    "qid": "Q46057"
+  }
+}

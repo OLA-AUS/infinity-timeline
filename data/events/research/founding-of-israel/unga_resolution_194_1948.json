@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "unga_resolution_194_1948",
+  "title": "UN General Assembly Resolution 194",
+  "summary": "The General Assembly created the UN Conciliation Commission for Palestine and addressed the return of and compensation for refugees, by 35 votes to 15 with 8 abstentions.",
+  "field": "politics",
+  "date": {
+    "earliest": 1948.942623,
+    "latest": 1948.945355,
+    "best": 1948.943989,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_avalon_mideast",
+      "src_un_backgrounder_1976"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "lausanne_protocol_1949",
+      "type": "led_to",
+      "note": "Resolution 194 created the Conciliation Commission that convened at Lausanne.",
+      "sources": [
+        "src_un_backgrounder_1976"
+      ]
+    }
+  ],
+  "place": "New York, United States",
+  "tags": [
+    "founding_of_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29"
+  }
+}

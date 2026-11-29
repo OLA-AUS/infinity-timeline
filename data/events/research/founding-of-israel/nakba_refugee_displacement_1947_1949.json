@@ -1,0 +1,47 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "nakba_refugee_displacement_1947_1949",
+  "title": "Palestinian refugee exodus / al-Nakba",
+  "summary": "Most Palestinian Arabs in the territory that became Israel left or were expelled during the 1947–49 war; their number and the causes are disputed (see topics).",
+  "field": "politics",
+  "date": {
+    "earliest": 1947.915068,
+    "latest": 1948.330601,
+    "best": 1948.122835,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_khalidi_2005",
+      "src_pappe_2006",
+      "src_childers_1961",
+      "src_eghbariah_2024"
+    ]
+  },
+  "end": {
+    "earliest": 1949,
+    "latest": 1950,
+    "best": 1949.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_khalidi_2005",
+      "src_pappe_2006",
+      "src_childers_1961",
+      "src_eghbariah_2024"
+    ]
+  },
+  "topicIds": [
+    "exodus_causes_1948",
+    "refugee_numbers_1948"
+  ],
+  "place": "Mandatory Palestine",
+  "dateNote": "Start and end are approximate; Palestinians call this al-Nakba ('the catastrophe').",
+  "tags": [
+    "founding_of_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29"
+  }
+}

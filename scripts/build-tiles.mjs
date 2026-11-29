@@ -12,7 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildTiles } from './lib/tiles.mjs';
+import { buildTiles, withCurated } from './lib/tiles.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const BULK = path.join(ROOT, 'data/bulk');
@@ -26,10 +26,20 @@ function walk(dir) {
   });
 }
 
-const items = [
+const bulkItems = [
   ...walk(path.join(BULK, 'events')).map((f) => ({ kind: 'event', data: JSON.parse(fs.readFileSync(f, 'utf8')) })),
   ...walk(path.join(BULK, 'entities')).map((f) => ({ kind: 'entity', data: JSON.parse(fs.readFileSync(f, 'utf8')) })),
 ];
+
+// Events already in data/events (WW2 files, researched events) with a Wikidata Q-id: their bulk
+// copies are left out and links to them go to the curated event (see withCurated).
+const curated = new Map();
+for (const f of walk(path.join(ROOT, 'data/events'))) {
+  const ev = JSON.parse(fs.readFileSync(f, 'utf8'));
+  if (ev.provenance?.qid && !ev.sameAs) curated.set(ev.provenance.qid, ev.id);
+}
+const { items, hidden } = withCurated(bulkItems, curated);
+if (hidden.length) console.log(`Left out ${hidden.length} Wikidata event(s) already in data/events: ${hidden.slice(0, 8).join(', ')}${hidden.length > 8 ? ' …' : ''}`);
 
 const { manifest, files, searchRows } = buildTiles(items);
 fs.rmSync(OUT, { recursive: true, force: true });

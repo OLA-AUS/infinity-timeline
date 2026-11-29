@@ -135,6 +135,11 @@ function existingQids(dir) {
       else {
         const m = /^(?:wd_)?(Q\d+)\.json$/.exec(f.name); // the WW2 files are "Q….json", bulk files "wd_Q….json"
         if (m) found.set(m[1], p);
+        else if (f.name.endsWith('.json') && /[\\/]research[\\/]/.test(p)) {
+          // Researched events name the Wikidata item they cover in provenance.qid.
+          const qid = JSON.parse(fs.readFileSync(p, 'utf8')).provenance?.qid;
+          if (qid) found.set(qid, p);
+        }
       }
     }
   };

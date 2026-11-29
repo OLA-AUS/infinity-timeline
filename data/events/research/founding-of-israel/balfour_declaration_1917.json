@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "balfour_declaration_1917",
+  "title": "Balfour Declaration",
+  "summary": "The British government declared support for a national home for the Jewish people in Palestine.",
+  "field": "politics",
+  "date": {
+    "earliest": 1917.835616,
+    "latest": 1917.838356,
+    "best": 1917.836986,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_avalon_mideast",
+      "src_un_origins_part1"
+    ]
+  },
+  "topicIds": [
+    "hussein_mcmahon_palestine"
+  ],
+  "links": [
+    {
+      "to": "british_mandate_palestine",
+      "type": "led_to",
+      "note": "The Mandate incorporated the Declaration's commitment.",
+      "sources": [
+        "src_un_origins_part1"
+      ]
+    }
+  ],
+  "place": "London, United Kingdom",
+  "tags": [
+    "founding_of_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29"
+  }
+}

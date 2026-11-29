@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildTiles, compact } from './tiles.mjs';
+import { buildTiles, compact, withCurated } from './tiles.mjs';
 
 const date = (best) => ({ earliest: best - 0.5, latest: best + 0.5, best, precision: 'year', method: 'wikidata', sources: [] });
 const ev = (n, year, sitelinks) => ({ kind: 'event', data: { $schema: 'x', id: `wd_Q${n}`, title: `E${n}`, summary: '', field: 'politics', date: date(year), topicIds: [], provenance: { importedFrom: 'wikidata', qid: `Q${n}`, sitelinks, manualEdits: false } } });
@@ -60,5 +60,20 @@ describe('tiles', () => {
     const empty = buildTiles([]);
     expect(empty.manifest.tiles).toEqual([]);
     expect(empty.searchRows).toEqual([]);
+  });
+});
+
+describe('curated events win over their Wikidata copies', () => {
+  it('leaves out the copy and points links at the curated event', () => {
+    const items = [
+      { kind: 'event', data: { id: 'wd_Q46057', title: 'Arab revolt', date: { best: 1936 }, provenance: { qid: 'Q46057' } } },
+      { kind: 'event', data: { id: 'wd_Q1985449', title: 'Tiberias', date: { best: 1938 }, provenance: { qid: 'Q1985449' }, links: [{ to: 'wd_Q46057', type: 'part_of', sources: [] }, { to: 'wd_Q1', type: 'led_to', sources: [] }] } },
+      { kind: 'entity', data: { id: 'wd_Q46057x', name: 'x', founded: { best: 1 }, provenance: { qid: 'Q46057' } } },
+    ];
+    const { items: out, hidden } = withCurated(items, new Map([['Q46057', 'arab_revolt_1936_1939']]));
+    expect(hidden).toEqual(['wd_Q46057']);
+    expect(out.map((i) => i.data.id)).toEqual(['wd_Q1985449', 'wd_Q46057x']);
+    expect(out[0].data.links.map((l) => l.to)).toEqual(['arab_revolt_1936_1939', 'wd_Q1']);
+    expect(items[1].data.links[0].to).toBe('wd_Q46057'); // the input isn't changed
   });
 });

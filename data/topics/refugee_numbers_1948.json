@@ -1,0 +1,117 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "refugee_numbers_1948",
+  "title": "How many Palestinians became refugees in 1947–49?",
+  "question": "What do the main sources give as the number of refugees?",
+  "summary": "Figures differ by source and by definition; each is listed with its source and none is averaged.",
+  "eventIds": [
+    "nakba_refugee_displacement_1947_1949"
+  ],
+  "claims": [
+    {
+      "id": "claim_unccp_711000",
+      "text": "The refugees from Israel-controlled territory amount to approximately 711,000.",
+      "claimant": {
+        "id": "claimant_un_conciliation_commission_for_palestine",
+        "name": "UN Conciliation Commission for Palestine",
+        "kind": "institution",
+        "description": "UN body created by Resolution 194.",
+        "source": "src_eghbariah_2024"
+      },
+      "madeAt": 1950,
+      "steelman": "About 711,000 people became refugees from the territory Israel controlled.",
+      "falsifiableBy": "Registration or census data giving a different count on the same definition.",
+      "evidence": [
+        {
+          "id": "claim_unccp_711000_ev1",
+          "sourceId": "src_eghbariah_2024",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Quotes A/1367/Rev.1: 'approximately 711,000.' (fn. 3)"
+        },
+        {
+          "id": "claim_unccp_711000_ev2",
+          "sourceId": "src_eghbariah_2024",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Quotes Morris: 'an estimated 600,000 to 760,000 Palestinian Arabs departed their homes'. (fn. 3)"
+        }
+      ]
+    },
+    {
+      "id": "claim_morris_600_760k",
+      "parentClaimId": "claim_unccp_711000",
+      "stance": "refines",
+      "text": "An estimated 600,000 to 760,000 Palestinian Arabs departed their homes.",
+      "claimant": {
+        "id": "claimant_benny_morris",
+        "name": "Benny Morris",
+        "kind": "person",
+        "description": "Israeli historian. Quoted second-hand here (via Rabea Eghbariah); his own book was not opened in this research run.",
+        "source": "src_eghbariah_2024"
+      },
+      "madeAt": 2004,
+      "steelman": "The true figure lies in a range that depends on sources and definitions.",
+      "falsifiableBy": "Reconstructed village-level population and registration data.",
+      "evidence": [
+        {
+          "id": "claim_morris_600_760k_ev1",
+          "sourceId": "src_eghbariah_2024",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Quotes Morris (p. 1): 'an estimated 600,000 to 760,000'. (fn. 3)"
+        }
+      ]
+    },
+    {
+      "id": "claim_pappe_750k",
+      "parentClaimId": "claim_unccp_711000",
+      "stance": "refines",
+      "text": "More than 750,000 Palestinians were expelled.",
+      "claimant": {
+        "id": "claimant_ilan_pappe",
+        "name": "Ilan Pappé",
+        "kind": "person",
+        "description": "Israeli historian.",
+        "source": "src_pappe_2006"
+      },
+      "madeAt": 2006,
+      "steelman": "Over three-quarters of a million Palestinians were displaced.",
+      "falsifiableBy": "Population reconstructions showing a lower total.",
+      "evidence": [
+        {
+          "id": "claim_pappe_750k_ev1",
+          "sourceId": "src_pappe_2006",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'the expulsion of more than 750,000 Palestinians'. (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_childers_650k",
+      "parentClaimId": "claim_unccp_711000",
+      "stance": "refines",
+      "text": "Refugee numbers increased from 650,000 to 1,145,000 by 1961.",
+      "claimant": {
+        "id": "claimant_erskine_childers",
+        "name": "Erskine Childers",
+        "kind": "person",
+        "description": "Writer, later UN official.",
+        "source": "src_childers_1961"
+      },
+      "madeAt": 1961,
+      "steelman": "About 650,000 people fled in 1948; registered refugees grew to over a million by 1961.",
+      "falsifiableBy": "UN registration records for 1949–61.",
+      "evidence": [
+        {
+          "id": "claim_childers_650k_ev1",
+          "sourceId": "src_childers_1961",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'their numbers have increased from 650,000 to 1,145,000'. (p. 8)"
+        }
+      ]
+    }
+  ]
+}

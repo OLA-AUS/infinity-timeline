@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "arab_israeli_war_1948",
+  "title": "Arab states enter the war",
+  "summary": "Armies of neighbouring Arab states entered Palestine after the end of the Mandate, turning the civil war into an interstate war.",
+  "field": "politics",
+  "date": {
+    "earliest": 1948.368852,
+    "latest": 1948.371585,
+    "best": 1948.370219,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_childers_1961"
+    ]
+  },
+  "end": {
+    "earliest": 1949.547945,
+    "latest": 1949.550685,
+    "best": 1949.549315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_childers_1961"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "war_1947_1949",
+      "type": "part_of",
+      "sources": [
+        "src_childers_1961"
+      ]
+    }
+  ],
+  "place": "Mandatory Palestine",
+  "dateNote": "Childers states that 300,000 Arabs 'had already fled before that date'. Called the War of Independence in Israeli usage and al-Nakba in Palestinian usage; end is the last armistice.",
+  "tags": [
+    "founding_of_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29",
+    "qid": "Q49092"
+  }
+}

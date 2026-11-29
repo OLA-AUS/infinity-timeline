@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "riots_1929",
+  "title": "1929 disturbances",
+  "summary": "Violence broke out in August 1929, sparked by a dispute over the Western (Wailing) Wall in Jerusalem.",
+  "field": "politics",
+  "date": {
+    "earliest": 1929.580822,
+    "latest": 1929.665753,
+    "best": 1929.623288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_un_origins_part1"
+    ]
+  },
+  "topicIds": [],
+  "place": "Mandatory Palestine",
+  "dateNote": "Hebron and Safed casualties not sourced here.",
+  "tags": [
+    "founding_of_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29"
+  }
+}

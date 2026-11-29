@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "king_david_hotel_bombing_1946",
+  "title": "King David Hotel bombing",
+  "summary": "An explosion wrecked a wing of the King David Hotel in Jerusalem, which housed British offices.",
+  "field": "politics",
+  "date": {
+    "earliest": 1946.553425,
+    "latest": 1946.556164,
+    "best": 1946.554795,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_un_origins_part1"
+    ]
+  },
+  "topicIds": [],
+  "place": "Jerusalem",
+  "dateNote": "Perpetrators and death toll not confirmed in opened sources.",
+  "tags": [
+    "founding_of_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29",
+    "qid": "Q1814446"
+  }
+}

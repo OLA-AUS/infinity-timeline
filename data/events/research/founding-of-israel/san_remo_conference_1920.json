@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "san_remo_conference_1920",
+  "title": "San Remo Conference allocates the Palestine mandate",
+  "summary": "The Allied Supreme Council decided the disposition of Palestine, assigning the mandate to Britain.",
+  "field": "politics",
+  "date": {
+    "earliest": 1920.314208,
+    "latest": 1920.31694,
+    "best": 1920.315574,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_un_origins_part1"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "british_mandate_palestine",
+      "type": "led_to",
+      "note": "San Remo assigned the mandate that the League approved in 1922.",
+      "sources": [
+        "src_un_origins_part1"
+      ]
+    }
+  ],
+  "place": "Sanremo, Italy",
+  "tags": [
+    "founding_of_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29"
+  }
+}

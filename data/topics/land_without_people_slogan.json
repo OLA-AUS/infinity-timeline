@@ -1,0 +1,80 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "land_without_people_slogan",
+  "title": "Was \"a land without a people for a people without a land\" a Zionist slogan?",
+  "question": "Who coined and used the phrase, and how widely did Zionists use it?",
+  "summary": "The phrase is often presented as a Zionist slogan; others trace it to nineteenth-century Christian writers and say Zionist use was limited.",
+  "eventIds": [
+    "first_zionist_congress_1897"
+  ],
+  "claims": [
+    {
+      "id": "claim_un_study_slogan",
+      "text": "A land without people for a people without land (presented as a Zionist slogan).",
+      "claimant": {
+        "id": "claimant_un_study_the_origins_and_evolution_of_the_palestine_problem",
+        "name": "UN study 'The Origins and Evolution of the Palestine Problem'",
+        "kind": "institution",
+        "description": "UN study prepared for the CEIRPP.",
+        "source": "src_un_origins_part1"
+      },
+      "steelman": "The slogan reflected a Zionist view that discounted Palestine's Arab population.",
+      "falsifiableBy": "Evidence on who coined the phrase and how often Zionist leaders used it.",
+      "evidence": [
+        {
+          "id": "claim_un_study_slogan_ev1",
+          "sourceId": "src_un_origins_part1",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Quotes the slogan as part of the background of the Jewish national home concept. (s. II)"
+        },
+        {
+          "id": "claim_un_study_slogan_ev2",
+          "sourceId": "src_muir_2008",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'the phrase was coined and propagated by nineteenth-century Christian writers.' ('Origins of the Phrase')"
+        },
+        {
+          "id": "claim_un_study_slogan_ev3",
+          "sourceId": "src_muir_2008",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Says it never appeared 'in Herzl's books, letters, or diary' (citing Garfinkle). ('A Zionist Slogan?')"
+        }
+      ]
+    },
+    {
+      "id": "claim_muir_christian_origin",
+      "parentClaimId": "claim_un_study_slogan",
+      "stance": "opposes",
+      "text": "The phrase was coined and propagated by nineteenth-century Christian writers.",
+      "claimant": {
+        "id": "claimant_diana_muir",
+        "name": "Diana Muir",
+        "kind": "person",
+        "description": "Historian and writer.",
+        "source": "src_muir_2008"
+      },
+      "madeAt": 2008,
+      "steelman": "Zionists used the phrase only occasionally; it originated with Christian restorationists.",
+      "falsifiableBy": "Earlier or widespread Zionist uses of the phrase.",
+      "evidence": [
+        {
+          "id": "claim_muir_christian_origin_ev1",
+          "sourceId": "src_muir_2008",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Cites Zangwill's 1901 use: 'Palestine is a country without a people'. ('Origins of the Phrase')"
+        },
+        {
+          "id": "claim_muir_christian_origin_ev2",
+          "sourceId": "src_un_origins_part1",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Presents the phrase as part of the Zionist background. (s. II)"
+        }
+      ]
+    }
+  ]
+}
