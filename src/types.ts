@@ -83,6 +83,8 @@ export interface SpaceTag {
   undated?: boolean;
   /** For family moments: birth, marriage, divorce, death, arrival… (sets the marker's colour). */
   familyKind?: 'birth' | 'marriage' | 'divorce' | 'death' | 'arrival' | 'other';
+  /** A person's photo, kept on this device: its file key ("<space id>/<attachment id>"). */
+  photo?: string;
 }
 
 export type PenaltyType = 'criminal_fraud' | 'civil_settlement' | 'regulatory_fine' | 'warning' | 'retraction';
