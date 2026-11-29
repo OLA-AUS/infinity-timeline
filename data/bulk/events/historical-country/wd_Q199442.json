@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q199442",
+  "title": "Kingdom of Aragon",
+  "summary": "medieval and early modern state in the Iberian Peninsula (1035-1707)",
+  "field": "politics",
+  "date": {
+    "earliest": 1035,
+    "latest": 1036,
+    "best": 1035.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q199442"
+    ]
+  },
+  "end": {
+    "earliest": 1707.490411,
+    "latest": 1707.493151,
+    "best": 1707.491781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q199442"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q199442",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Aragon",
+    "sitelinks": 71,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q204920",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q204920"
+      ]
+    },
+    {
+      "to": "wd_Q204920",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q199442"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1297894",
+  "title": "County of Ribagorza",
+  "summary": "medieval county",
+  "field": "politics",
+  "date": {
+    "earliest": 900,
+    "latest": 1000,
+    "best": 950,
+    "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1297894"
+    ]
+  },
+  "end": {
+    "earliest": 1598,
+    "latest": 1599,
+    "best": 1598.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1297894"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1297894",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/County_of_Ribagorza",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q199442",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q199442"
+      ]
+    }
+  ]
+}

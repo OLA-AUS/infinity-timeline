@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q13053166",
+  "title": "Red Army invasion of Armenia",
+  "summary": "political event",
+  "field": "politics",
+  "date": {
+    "earliest": 1920.729508,
+    "latest": 1920.73224,
+    "best": 1920.730874,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q13053166"
+    ]
+  },
+  "end": {
+    "earliest": 1920.909836,
+    "latest": 1920.912568,
+    "best": 1920.911202,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q13053166"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q13053166",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Soviet_invasion_of_Armenia",
+    "sitelinks": 16,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2015687",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q13053166"
+      ]
+    },
+    {
+      "to": "wd_Q79911",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q13053166"
+      ]
+    }
+  ]
+}

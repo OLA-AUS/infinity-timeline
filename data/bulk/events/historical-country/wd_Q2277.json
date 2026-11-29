@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2277",
+  "title": "Roman Empire",
+  "summary": "period of Ancient Rome following the Republic",
+  "field": "politics",
+  "date": {
+    "earliest": -27,
+    "latest": -26.915068,
+    "best": -26.957534,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2277"
+    ]
+  },
+  "end": {
+    "earliest": 395,
+    "latest": 396,
+    "best": 395.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2277"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2277",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Roman_Empire",
+    "sitelinks": 209,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1747689",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2277"
+      ]
+    }
+  ]
+}

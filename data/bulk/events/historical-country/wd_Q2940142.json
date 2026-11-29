@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q2940142",
+  "title": "Kingdom of Toledo",
+  "summary": "549-711 second period of the Visigothic Kingdom with capital in Toledo",
+  "field": "politics",
+  "date": {
+    "earliest": 549,
+    "latest": 550,
+    "best": 549.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2940142"
+    ]
+  },
+  "end": {
+    "earliest": 711,
+    "latest": 712,
+    "best": 711.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q2940142"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q2940142",
+    "retrievedAt": "2026-11-29",
+    "sitelinks": 10,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q126936",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q2940142"
+      ]
+    },
+    {
+      "to": "wd_Q8575586",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q8575586"
+      ]
+    }
+  ]
+}

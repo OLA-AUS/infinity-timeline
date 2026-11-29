@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1235737",
+  "title": "County of Aragon",
+  "summary": "countship (802-1035)",
+  "field": "politics",
+  "date": {
+    "earliest": 802,
+    "latest": 803,
+    "best": 802.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1235737"
+    ]
+  },
+  "end": {
+    "earliest": 1035,
+    "latest": 1036,
+    "best": 1035.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1235737"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1235737",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/County_of_Aragon",
+    "sitelinks": 22,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q199442",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q199442"
+      ]
+    }
+  ]
+}

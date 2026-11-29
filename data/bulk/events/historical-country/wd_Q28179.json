@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q28179",
+  "title": "Joseon",
+  "summary": "Korean dynasty / kingdom (1392–1897)",
+  "field": "politics",
+  "date": {
+    "earliest": 1392.592896,
+    "latest": 1392.595628,
+    "best": 1392.594262,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q28179"
+    ]
+  },
+  "end": {
+    "earliest": 1897.778082,
+    "latest": 1897.780822,
+    "best": 1897.779452,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q28179"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q28179",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Joseon",
+    "sitelinks": 83,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q28233",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q28179"
+      ]
+    }
+  ]
+}

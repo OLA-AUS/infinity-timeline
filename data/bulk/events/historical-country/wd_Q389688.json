@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q389688",
+  "title": "Achaemenid Empire",
+  "summary": "Iranian (Persian) empire (550–330 BC)",
+  "field": "politics",
+  "date": {
+    "earliest": -550,
+    "latest": -549,
+    "best": -549.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q389688"
+    ]
+  },
+  "end": {
+    "earliest": -330,
+    "latest": -329,
+    "best": -329.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q389688"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q389688",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+    "sitelinks": 113,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q83311",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q389688"
+      ]
+    },
+    {
+      "to": "wd_Q83958",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q389688"
+      ]
+    }
+  ]
+}

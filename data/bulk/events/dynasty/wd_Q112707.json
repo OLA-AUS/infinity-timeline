@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q112707",
+  "title": "House of Romanov",
+  "summary": "imperial dynasty of Russia from 1613 to 1762",
+  "field": "politics",
+  "date": {
+    "earliest": 1613,
+    "latest": 1614,
+    "best": 1613.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q112707"
+    ]
+  },
+  "end": {
+    "earliest": 1762,
+    "latest": 1763,
+    "best": 1762.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q112707"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q112707",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/House_of_Romanov",
+    "sitelinks": 75,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q870568",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q112707"
+      ]
+    }
+  ]
+}

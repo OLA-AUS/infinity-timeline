@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q693980",
+  "title": "Duchy of Swabia",
+  "summary": "duchy of Holy Roman Empire (909-1268)",
+  "field": "politics",
+  "date": {
+    "earliest": 900,
+    "latest": 1000,
+    "best": 950,
+    "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q693980"
+    ]
+  },
+  "end": {
+    "earliest": 1313,
+    "latest": 1314,
+    "best": 1313.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q693980"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q693980",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Duchy_of_Swabia",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q2991474",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q693980"
+      ]
+    },
+    {
+      "to": "wd_Q3456410",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q693980"
+      ]
+    },
+    {
+      "to": "wd_Q435583",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q693980"
+      ]
+    }
+  ]
+}

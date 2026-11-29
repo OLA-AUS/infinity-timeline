@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q326029",
+  "title": "Duchy of Brunswick",
+  "summary": "historical German state (1815–1918)",
+  "field": "politics",
+  "date": {
+    "earliest": 1815,
+    "latest": 1816,
+    "best": 1815.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q326029"
+    ]
+  },
+  "end": {
+    "earliest": 1918,
+    "latest": 1919,
+    "best": 1918.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q326029"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q326029",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Duchy_of_Brunswick",
+    "sitelinks": 39,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1206012",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q326029"
+      ]
+    }
+  ]
+}

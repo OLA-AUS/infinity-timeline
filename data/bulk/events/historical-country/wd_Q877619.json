@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q877619",
+  "title": "French Consulate",
+  "summary": "former government of France",
+  "field": "politics",
+  "date": {
+    "earliest": 1799.854795,
+    "latest": 1799.857534,
+    "best": 1799.856164,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q877619"
+    ]
+  },
+  "end": {
+    "earliest": 1804.377049,
+    "latest": 1804.379781,
+    "best": 1804.378415,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q877619"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q877619",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/French_Consulate",
+    "sitelinks": 50,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q71084",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q71084"
+      ]
+    }
+  ]
+}

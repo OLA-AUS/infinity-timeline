@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q3624335",
+  "title": "Duchy of Austria",
+  "summary": "a medieval principality of the Holy Roman Empire, established in 1156 by the Privilegium Minus",
+  "field": "politics",
+  "date": {
+    "earliest": 1156,
+    "latest": 1157,
+    "best": 1156.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3624335"
+    ]
+  },
+  "end": {
+    "earliest": 1453,
+    "latest": 1454,
+    "best": 1453.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3624335"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q3624335",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Duchy_of_Austria",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q699964",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q699964"
+      ]
+    }
+  ]
+}

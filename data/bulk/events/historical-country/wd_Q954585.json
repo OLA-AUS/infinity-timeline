@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q954585",
+  "title": "Kingdom of Brycheiniog",
+  "summary": "small kingdom in mid Wales",
+  "field": "politics",
+  "date": {
+    "earliest": 450,
+    "latest": 460,
+    "best": 455,
+    "precision": "decade",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q954585"
+    ]
+  },
+  "end": {
+    "earliest": 1040,
+    "latest": 1050,
+    "best": 1045,
+    "precision": "decade",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q954585"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q954585",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Brycheiniog",
+    "sitelinks": 14,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q837136",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q837136"
+      ]
+    }
+  ]
+}

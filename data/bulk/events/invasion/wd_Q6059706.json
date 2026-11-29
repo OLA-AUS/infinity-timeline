@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q6059706",
+  "title": "Invasion of Trinidad",
+  "summary": "1797 invasion",
+  "field": "politics",
+  "date": {
+    "earliest": 1797.139726,
+    "latest": 1797.142466,
+    "best": 1797.141096,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q6059706"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q6059706",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Capture_of_Trinidad",
+    "sitelinks": 4,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q4065191",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q6059706"
+      ]
+    }
+  ]
+}

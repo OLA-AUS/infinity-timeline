@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1115291",
+  "title": "Thonburi Kingdom",
+  "summary": "former country",
+  "field": "politics",
+  "date": {
+    "earliest": 1768,
+    "latest": 1769,
+    "best": 1768.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1115291"
+    ]
+  },
+  "end": {
+    "earliest": 1782,
+    "latest": 1783,
+    "best": 1782.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1115291"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1115291",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Thonburi_Kingdom",
+    "sitelinks": 31,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1155700",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q1115291"
+      ]
+    }
+  ]
+}

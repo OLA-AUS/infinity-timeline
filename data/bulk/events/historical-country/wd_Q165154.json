@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q165154",
+  "title": "Kingdom of Sardinia",
+  "summary": "state in Southern Europe from 1324 to 1861",
+  "field": "politics",
+  "date": {
+    "earliest": 1324,
+    "latest": 1721,
+    "best": 1324.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q165154"
+    ]
+  },
+  "end": {
+    "earliest": 1861,
+    "latest": 1862,
+    "best": 1861.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q165154"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q165154",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Sardinia",
+    "sitelinks": 78,
+    "conflictingValues": [
+      "+1324-00-0",
+      "+1713-00-0",
+      "+1720-00-0"
+    ],
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q172579",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q172579"
+      ]
+    }
+  ]
+}

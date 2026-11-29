@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q58389",
+  "title": "House of Bourbon",
+  "summary": "European royal house of French origin",
+  "field": "politics",
+  "date": {
+    "earliest": 1272,
+    "latest": 1273,
+    "best": 1272.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q58389"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q58389",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/House_of_Bourbon",
+    "sitelinks": 79,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q895180",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q58389"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q101978",
+  "title": "House of Tudor",
+  "summary": "Welsh royal house",
+  "field": "politics",
+  "date": {
+    "earliest": 1485.638356,
+    "latest": 1485.641096,
+    "best": 1485.639726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q101978"
+    ]
+  },
+  "end": {
+    "earliest": 1603.224658,
+    "latest": 1603.227397,
+    "best": 1603.226027,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q101978"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q101978",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/House_of_Tudor",
+    "sitelinks": 72,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q215530",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q101978"
+      ]
+    }
+  ]
+}

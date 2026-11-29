@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q152855",
+  "title": "Kingdom of Tungning",
+  "summary": "former country",
+  "field": "politics",
+  "date": {
+    "earliest": 1661,
+    "latest": 1662,
+    "best": 1661.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q152855"
+    ]
+  },
+  "end": {
+    "earliest": 1683,
+    "latest": 1684,
+    "best": 1683.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q152855"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q152855",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kingdom_of_Tungning",
+    "sitelinks": 42,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q391189",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q391189"
+      ]
+    }
+  ]
+}

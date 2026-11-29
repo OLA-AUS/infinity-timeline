@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q200464",
+  "title": "Portuguese Empire",
+  "summary": "global empire centered in Portugal (1415–1999)",
+  "field": "politics",
+  "date": {
+    "earliest": 1415.635616,
+    "latest": 1415.638356,
+    "best": 1415.636986,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q200464"
+    ]
+  },
+  "end": {
+    "earliest": 1999.967123,
+    "latest": 1999.969863,
+    "best": 1999.968493,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q200464"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q200464",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Portuguese_Empire",
+    "sitelinks": 92,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q377350",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q200464"
+      ]
+    }
+  ]
+}

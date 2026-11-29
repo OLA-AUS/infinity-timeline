@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q468902",
+  "title": "Middle Francia",
+  "summary": "former country",
+  "field": "politics",
+  "date": {
+    "earliest": 843,
+    "latest": 844,
+    "best": 843.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q468902"
+    ]
+  },
+  "end": {
+    "earliest": 855,
+    "latest": 856,
+    "best": 855.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q468902"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q468902",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Middle_Francia",
+    "sitelinks": 44,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q12548",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q12548"
+      ]
+    }
+  ]
+}

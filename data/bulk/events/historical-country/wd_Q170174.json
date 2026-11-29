@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q170174",
+  "title": "Papal States",
+  "summary": "territories mostly in the Appenine Peninsula under the sovereign direct rule of the pope between 756–1870",
+  "field": "politics",
+  "date": {
+    "earliest": 754,
+    "latest": 755,
+    "best": 754.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q170174"
+    ]
+  },
+  "end": {
+    "earliest": 1870.717808,
+    "latest": 1870.720548,
+    "best": 1870.719178,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q170174"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q170174",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Papal_States",
+    "sitelinks": 91,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q172579",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q172579"
+      ]
+    },
+    {
+      "to": "wd_Q2393278",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q2393278"
+      ]
+    }
+  ]
+}

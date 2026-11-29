@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q186096",
+  "title": "Tsardom of Russia",
+  "summary": "Russian state from 1547 to 1721",
+  "field": "politics",
+  "date": {
+    "earliest": 1547,
+    "latest": 1548,
+    "best": 1547.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q186096"
+    ]
+  },
+  "end": {
+    "earliest": 1721.835616,
+    "latest": 1721.838356,
+    "best": 1721.836986,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q186096"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q186096",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tsardom_of_Russia",
+    "sitelinks": 80,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q34266",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q34266"
+      ]
+    }
+  ]
+}

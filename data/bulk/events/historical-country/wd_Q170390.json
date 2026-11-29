@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q170390",
+  "title": "County of Oldenburg",
+  "summary": "countship",
+  "field": "politics",
+  "date": {
+    "earliest": 1091,
+    "latest": 1092,
+    "best": 1091.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q170390"
+    ]
+  },
+  "end": {
+    "earliest": 1774,
+    "latest": 1775,
+    "best": 1774.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q170390"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q170390",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/County_of_Oldenburg",
+    "sitelinks": 15,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q697084",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q697084"
+      ]
+    }
+  ]
+}

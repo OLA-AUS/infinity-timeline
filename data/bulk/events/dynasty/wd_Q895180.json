@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q895180",
+  "title": "Spanish House of Bourbon",
+  "summary": "Royal House of the Spanish Royal Family",
+  "field": "politics",
+  "date": {
+    "earliest": 1701,
+    "latest": 1702,
+    "best": 1701.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q895180"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q895180",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/House_of_Bourbon-Anjou",
+    "sitelinks": 25,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q58389",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q895180"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q824489",
+  "title": "Estado Novo",
+  "summary": "1933–1974 authoritarian regime in Portugal",
+  "field": "politics",
+  "date": {
+    "earliest": 1933.210959,
+    "latest": 1933.213699,
+    "best": 1933.212329,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q824489"
+    ]
+  },
+  "end": {
+    "earliest": 1974.312329,
+    "latest": 1974.315068,
+    "best": 1974.313699,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q824489"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q824489",
+    "retrievedAt": "2026-11-29",
+    "wikipedia": "https://en.wikipedia.org/wiki/Estado_Novo_(Portugal)",
+    "sitelinks": 38,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q193245",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q193245"
+      ]
+    }
+  ]
+}
