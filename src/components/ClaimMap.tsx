@@ -30,6 +30,7 @@ import { usePanZoom, type View } from '../lib/usePanZoom';
 import { directLinks, LINK_WORDS, type Edge, type TopicRiver as TopicRiverModel } from '../lib/related';
 import { colorOf } from '../lib/time';
 import { ClaimDetail } from './ClaimDetail';
+import { WikiAbout } from './WikiAbout';
 import { EventLinks } from './EventLinks';
 import { TopicStrip } from './TopicStrip';
 import { DateExplain } from './DateExplain';
@@ -410,6 +411,7 @@ export function ClaimMap({ data, path, setPath, onClose, onOpenSource, onOpenEnt
             <div className="hint">
               <h3>{center.label}</h3>
               {focusEvent && <p className="muted">{focusEvent.summary}</p>}
+              {focusEvent && <WikiAbout provenance={focusEvent.provenance} />}
               {focusEvent?.space && personal && <PersonalEventPanel data={data} event={focusEvent} personal={personal} onOpenStory={(id) => push({ kind: 'story', id })} />}
               {focusEvent && topic && (
                 <EventLinks
