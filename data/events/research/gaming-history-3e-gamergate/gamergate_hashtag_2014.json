@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gamergate_hashtag_2014",
+  "title": "#GamerGate hashtag adopted",
+  "summary": "Actor Adam Baldwin posted links to videos critical of the developer with the tag #GamerGate, which replaced the earlier 'Quinnspiracy' label.",
+  "field": "culture",
+  "date": {
+    "earliest": 2014.652055,
+    "latest": 2014.654795,
+    "best": 2014.653425,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_britannica_gamergate",
+      "src_reason_young_2014",
+      "src_time_dockterman_2014"
+    ]
+  },
+  "topicIds": [
+    "topic_gamergate_nature"
+  ],
+  "place": "Twitter",
+  "dateNote": "Day from Britannica; Reason says 'late August' and TIME 'August'.",
+  "tags": [
+    "gamergate",
+    "hashtag",
+    "twitter"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3e-gamergate",
+    "researchedAt": "2026-11-30"
+  }
+}

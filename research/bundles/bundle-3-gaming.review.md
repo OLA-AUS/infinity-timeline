@@ -61,3 +61,11 @@ Imported `bundle-3c-gaming-online-mobile-esports.json` (from the pasted report, 
 - Not yet in: League of Legends' 2009 launch. Worlds 2024 peak differs between sources (6,941,610 vs 6,856,769); the stored event keeps its figure.
 - Importer note: importing an older bundle again rewrites shared source and event files with its older copy. Re-imports here were limited to the files this bundle changes.
 - Hand checks (30 Nov): the six subagent-located sources passed the link check and web search confirmed what each is cited for. Both GameSpot pages confirmed by fetch. The Washington Post YouTube Gaming page is still unconfirmed (the event also cites TNW).
+
+## 3e: Gamergate, 2014–2017 (30 Nov 2026)
+
+Imported `bundle-3e-gamergate.json` (from `bundle-3e-gamergate.report.md`; 101 escaped footnote markers removed, which the importer now does itself): 11 events, 14 sources, 7 links, 1 group, 1 debate ("What was Gamergate about?") with three top-level claims (harassment campaign, ethics movement, alt-right catalyst) and four child claims.
+- Two sources arrived without links and unopened. The NPR Intel report was found by search and given its URL. The Engadget FBI-file report could not be found; MCV/Develop's report of the same 173-page file (confirmed by search) replaces it.
+- The August 2014 blog post is described in neutral terms only; no private allegations are repeated.
+- Wikidata: Gamergate Q18114445 on `gamergate_begins_2014` (checked in CI).
+- Not yet in: The Escapist's ethics policy, the FBI Vault file itself, Massanari 2017, Mortensen 2018, Chess & Shaw 2015, supporter-side reports of threats (e.g. the May 2015 DC meetup bomb threat), and independent evidence against the alt-right-catalyst claim.
