@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_bri_reboot",
+  "title": "AidData releases reconstruction of financing for lower- and middle-income economies",
+  "summary": "For 2000–2021 AidData identified 20,985 Chinese official-sector grant- and loan-financed projects in 165 lower- and middle-income countries totaling US$1.34 trillion in constant 2021 dollars. The period and portfolio include activities outside the BRI.",
+  "field": "economics",
+  "date": {
+    "earliest": 2023,
+    "latest": 2024,
+    "best": 2023.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_all_bri"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_china"
+  ],
+  "tags": [
+    "aid_group_china"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

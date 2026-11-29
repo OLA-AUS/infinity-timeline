@@ -1,0 +1,144 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "aid_topic_development",
+  "title": "Does aid improve welfare or weaken accountability?",
+  "question": "How should targeted survival outcomes, economic growth and the accountability of recipient governments be weighed?",
+  "summary": "Macroeconomic estimates, health outcomes and institutional accountability concern different effects, measured at different levels.",
+  "eventIds": [
+    "aid_health",
+    "aid_marshall_act",
+    "aid_pak_renew",
+    "aid_ukr_audit"
+  ],
+  "claims": [
+    {
+      "id": "aid_claim_moyo",
+      "text": "Regular government-to-government aid can perpetuate dependency and weaken the relationship between African governments and the citizens to whom they should answer.",
+      "claimant": {
+        "id": "claimant_dambisa_moyo",
+        "name": "Dambisa Moyo",
+        "kind": "person",
+        "description": "Zambian economist and author of Dead Aid.",
+        "source": "src_all_moyo"
+      },
+      "madeAt": 2009,
+      "steelman": "When governments can finance themselves externally for long periods, citizens’ ability to demand accountability through domestic revenue and public budgeting may weaken. Moyo limits her argument to systemic aid.",
+      "falsifiableBy": "Compare domestic revenue, accountability and public-service outcomes after externally driven changes in recurrent transfers, distinguishing humanitarian aid and allowing for shocks and state capacity.",
+      "evidence": [
+        {
+          "id": "aid_claim_moyo_ev1",
+          "sourceId": "src_all_moyo",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Distinguishes recurrent transfers from emergency and charitable assistance. (Discussion of systemic aid and alternatives)"
+        },
+        {
+          "id": "aid_claim_moyo_ev2",
+          "sourceId": "src_all_gulfi",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Recurring external rescues can extend fiscal room without resolving the problems that produced the crisis. (Executive summary and Egypt case study)"
+        },
+        {
+          "id": "aid_claim_moyo_ev3",
+          "sourceId": "src_all_growth",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Finds positive average growth effects across studies. It does not directly measure political accountability. (Abstract and meta-analysis)"
+        },
+        {
+          "id": "aid_claim_moyo_ev4",
+          "sourceId": "src_all_ukrgao",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Donors can design budget support with expenditure checks and reform requirements, although gaps remain. (Findings on reimbursements and internal controls)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_growth_positive",
+      "parentClaimId": "aid_claim_moyo",
+      "stance": "refines",
+      "text": "The aid–growth research synthesized by Mekasha and Tarp yields a positive average effect that their analysis does not attribute to publication selection.",
+      "claimant": {
+        "id": "claimant_tseday_jemaneh_mekasha_and_finn_tarp",
+        "name": "Tseday Jemaneh Mekasha and Finn Tarp",
+        "kind": "institution",
+        "description": "Economists synthesizing the aid–growth literature.",
+        "source": "src_all_growth"
+      },
+      "madeAt": 2013,
+      "steelman": "Study design, time horizons and heterogeneity can hide aggregate gains. Testing for selection is more informative than treating every published coefficient equally.",
+      "falsifiableBy": "Replicate with preregistered selection rules, alternative models, study-level dependence corrections and better identified new studies.",
+      "evidence": [
+        {
+          "id": "aid_claim_growth_positive_ev1",
+          "sourceId": "src_all_growth",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The authors obtain a positive pooled finding after their selection tests. (Abstract and DOI-linked analysis)"
+        },
+        {
+          "id": "aid_claim_growth_positive_ev2",
+          "sourceId": "src_all_hivjama",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "A distinct program evaluation finds an improvement in an adult survival measure, illustrating one channel for welfare benefits. (Table 3)"
+        },
+        {
+          "id": "aid_claim_growth_positive_ev3",
+          "sourceId": "src_all_raj",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Alternative cross-country estimators find little robust macroeconomic relationship. (Abstract, identification and sensitivity tests)"
+        },
+        {
+          "id": "aid_claim_growth_positive_ev4",
+          "sourceId": "src_all_moyo",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Offers a plausible mechanism for adverse effects in a subset of aid flows. (Discussion of incentives)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_macro_skeptic",
+      "parentClaimId": "aid_claim_growth_positive",
+      "stance": "opposes",
+      "text": "Cross-country evidence does not establish a robust general effect of aid on growth, positive or negative, in the specifications tested.",
+      "claimant": {
+        "id": "claimant_raghuram_g_rajan_and_arvind_subramanian",
+        "name": "Raghuram G. Rajan and Arvind Subramanian",
+        "kind": "institution",
+        "description": "Economists examining aid endogeneity in an IMF working paper.",
+        "source": "src_all_raj"
+      },
+      "madeAt": 2005,
+      "steelman": "Aid may follow crises or good prospects, making correlations confounded in either direction. Particular programs can work even if their national average effect is hard to identify.",
+      "falsifiableBy": "Demonstrate persistent causal growth effects with credible instruments, stable results across specifications, and plausible mechanisms.",
+      "evidence": [
+        {
+          "id": "aid_claim_macro_skeptic_ev1",
+          "sourceId": "src_all_raj",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The estimated macroeconomic relationship is fragile across tests. (Abstract and conclusions)"
+        },
+        {
+          "id": "aid_claim_macro_skeptic_ev2",
+          "sourceId": "src_all_ales2",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Aid selection is correlated with factors that can also influence economic performance. (Allocation findings)"
+        },
+        {
+          "id": "aid_claim_macro_skeptic_ev3",
+          "sourceId": "src_all_growth",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The authors reach a statistically positive average after reanalyzing the literature. (Meta-analysis results)"
+        }
+      ]
+    }
+  ]
+}

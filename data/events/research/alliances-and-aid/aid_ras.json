@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_ras",
+  "title": "Egypt announces Ras El-Hekma investment agreement",
+  "summary": "The IMF described a nominal US$35 billion package comprising $24 billion in new financing for development rights and conversion of about $11 billion in existing UAE dollar deposits for investment. Counting $35 billion as new foreign-aid cash would include old deposits and misclassify investment.",
+  "field": "economics",
+  "date": {
+    "earliest": 2024.084699,
+    "latest": 2024.163934,
+    "best": 2024.124317,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_all_imf"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_gulf"
+  ],
+  "place": "Egypt",
+  "dateNote": "IMF dates the announcement to late February.",
+  "tags": [
+    "aid_group_gulf",
+    "aid_group_egypt"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

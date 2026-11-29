@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_eu_rev",
+  "title": "Eurostat records a later collective aid figure",
+  "summary": "Eurostat’s April data extract places collective EU ODA for 2024 at €89.5 billion in nominal euros and 0.50% of GNI. The earlier Council estimate was €88.7 billion.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.246575,
+    "latest": 2026.328767,
+    "best": 2026.287671,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_all_eufinal",
+      "src_all_eucoll"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_europe"
+  ],
+  "place": "European Union",
+  "dateNote": "Data extraction month given by Eurostat. The releases do not provide a full revision bridge.",
+  "tags": [
+    "aid_group_europe"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

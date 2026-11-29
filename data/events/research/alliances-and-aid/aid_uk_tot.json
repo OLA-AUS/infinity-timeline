@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_uk_tot",
+  "title": "UK publishes final 2025 ODA figures",
+  "summary": "Final nominal UK ODA was £13.095 billion in 2025, or 0.44% of GNI, including £2.403 billion of eligible in-donor refugee costs. The leading country-specific bilateral recipients were Ukraine (£271 million), Yemen (£149 million) and Afghanistan (£145 million).",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.665753,
+    "latest": 2026.747945,
+    "best": 2026.706849,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_all_ukoda"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_europe"
+  ],
+  "place": "United Kingdom",
+  "dateNote": "Release month on the report cover. Uses corrected final statistics for calendar 2025.",
+  "tags": [
+    "aid_group_europe"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

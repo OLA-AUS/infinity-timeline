@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "aid_topic_europe",
+  "title": "European aid: development goals, fiscal tradeoffs and credibility",
+  "question": "How do defence priorities, domestic costs and payment conditions change the resources that reach partners?",
+  "summary": "UK and EU totals have different institutional boundaries. Loan terms and the timing of payments also change their value for a recipient.",
+  "eventIds": [
+    "aid_uk_cut",
+    "aid_uk_resign",
+    "aid_uk_tot",
+    "aid_eu24",
+    "aid_eu_rev",
+    "aid_eu25",
+    "aid_eu_frag",
+    "aid_ukr_facility",
+    "aid_ukr_kiel",
+    "aid_eu_geog"
+  ],
+  "claims": [
+    {
+      "id": "aid_claim_starmer",
+      "text": "The UK government should shift resources from aid to defense in response to a more dangerous security environment.",
+      "claimant": {
+        "id": "claimant_keir_starmer",
+        "name": "Keir Starmer",
+        "kind": "person",
+        "description": "UK prime minister explaining the February 2025 decision.",
+        "source": "src_all_ukpm"
+      },
+      "madeAt": 2025,
+      "steelman": "A government with a fixed near-term fiscal envelope may consider greater defense readiness the most pressing protection for citizens and European allies.",
+      "falsifiableBy": "Examine whether the transfer produced additional readiness on schedule, compare alternative revenue and spending options, and evaluate forgone development and security outcomes.",
+      "evidence": [
+        {
+          "id": "aid_claim_starmer_ev1",
+          "sourceId": "src_all_ukpm",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Explains the prime minister’s prioritization while recognizing development needs. (Letter to Anneliese Dodds, February 28)"
+        },
+        {
+          "id": "aid_claim_starmer_ev2",
+          "sourceId": "src_all_ukcut",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Parliamentary analysis identifies the spending mechanism and the proposed trajectory. (February 25 announcement and spending targets)"
+        },
+        {
+          "id": "aid_claim_starmer_ev3",
+          "sourceId": "src_all_dodds",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The responsible minister disputed the scale, alternatives considered and impact on other commitments. (Resignation letter)"
+        },
+        {
+          "id": "aid_claim_starmer_ev4",
+          "sourceId": "src_all_ukoda",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Documents the reduced aid envelope and continuing domestic claims on it. It cannot yet value the defense benefit. (Main points, final 2025 spend)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_dodds",
+      "parentClaimId": "aid_claim_starmer",
+      "stance": "opposes",
+      "text": "The depth of the UK aid cut would undermine humanitarian work and international commitments, and the government should have considered other ways to finance defense.",
+      "claimant": {
+        "id": "claimant_anneliese_dodds",
+        "name": "Anneliese Dodds",
+        "kind": "person",
+        "description": "UK international development minister at the time of her resignation.",
+        "source": "src_all_dodds"
+      },
+      "madeAt": 2025,
+      "steelman": "Cuts from a budget already paying multilateral commitments and domestic refugee costs can fall disproportionately on flexible programs used in crises.",
+      "falsifiableBy": "Track net country-program disbursements, humanitarian coverage gaps and multilateral commitments against a feasible counterfactual budget, allowing for other donors’ responses.",
+      "evidence": [
+        {
+          "id": "aid_claim_dodds_ev1",
+          "sourceId": "src_all_dodds",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Identifies the commitments the minister believed endangered and her objection to the process. (Full resignation letter)"
+        },
+        {
+          "id": "aid_claim_dodds_ev2",
+          "sourceId": "src_all_ukoda",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Identifies spending that competes for the same envelope. (Main points: in-donor refugee costs and leading bilateral recipients)"
+        },
+        {
+          "id": "aid_claim_dodds_ev3",
+          "sourceId": "src_all_oecd",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Many other donors were cutting simultaneously, limiting scope for immediate substitution. (Preliminary 2025 results)"
+        },
+        {
+          "id": "aid_claim_dodds_ev4",
+          "sourceId": "src_all_ukpm",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The prime minister set out an immediate national-security priority. (Prime minister’s response)"
+        },
+        {
+          "id": "aid_claim_dodds_ev5",
+          "sourceId": "src_all_ukcut",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The figures establish a planned policy tradeoff. They do not by themselves establish how much any particular program would lose. (Discussion of targets and fiscal context)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_eu_fragility",
+      "text": "Addressing fragility is both a development objective and a European strategic priority because conflict and instability have cross-border consequences.",
+      "claimant": {
+        "id": "claimant_council_of_the_european_union",
+        "name": "Council of the European Union",
+        "kind": "institution",
+        "description": "Council representing EU member governments.",
+        "source": "src_all_eu"
+      },
+      "madeAt": 2026,
+      "steelman": "Security, displacement, poverty and institutional weakness can reinforce one another. Coordinated engagement may benefit affected communities and European countries at the same time.",
+      "falsifiableBy": "Compare implementation and outcomes for similarly fragile partners with and without coordinated financing, measuring local welfare as well as European policy goals.",
+      "evidence": [
+        {
+          "id": "aid_claim_eu_fragility_ev1",
+          "sourceId": "src_all_eu",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The Council states the development and security rationale together. (Paragraphs 1–3)"
+        },
+        {
+          "id": "aid_claim_eu_fragility_ev2",
+          "sourceId": "src_all_facpage",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Demonstrates how economic support and governance conditions can be combined. (Ukraine Plan and technical assistance pillars)"
+        },
+        {
+          "id": "aid_claim_eu_fragility_ev3",
+          "sourceId": "src_all_kiel",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Conditions can delay payments precisely when a recipient needs liquidity. (Budget-support timetable, November 2026)"
+        },
+        {
+          "id": "aid_claim_eu_fragility_ev4",
+          "sourceId": "src_all_ales2",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Donor interests can bias country selection even when development objectives are formally recognized. (Recipient selection results)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_ukr_audit",
+  "title": "Inspector general reports gaps in budget-support oversight",
+  "summary": "The audit examined a portfolio in which USAID obligated about US$30.7 billion in nominal direct budget support in FY2022–FY2024. Late or missing contractor work weakened assurance for the PEACE fund.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.167123,
+    "latest": 2026.169863,
+    "best": 2026.168493,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_ukroig",
+      "src_all_ukrgao"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_development",
+    "aid_topic_ukraine"
+  ],
+  "place": "United States",
+  "tags": [
+    "aid_group_ukraine"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

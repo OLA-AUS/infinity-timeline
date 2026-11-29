@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_saab_pact",
+  "title": "Bilal Saab argues against a formal US-Saudi defense treaty",
+  "summary": "Saab argued that a treaty would be difficult to sustain politically and unwise for the United States.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.413699,
+    "latest": 2023.416438,
+    "best": 2023.415068,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_scrit"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_saudi"
+  ],
+  "tags": [
+    "aid_group_saudi",
+    "aid_group_opinion"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_ukr_kiis",
+  "title": "KIIS asks Ukrainians how they perceive US and European policy",
+  "summary": "Among 1,017 adults surveyed October 16–29 in government-controlled Ukraine, 69% chose the description that Europe was seriously helping towards a fair peace. For the US, 61% chose the description that it was tired and pushing Ukraine to make concessions, and 30% chose the supportive alternative.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.824658,
+    "latest": 2026.827397,
+    "best": 2026.826027,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_kiis"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_ukraine"
+  ],
+  "place": "Ukraine",
+  "dateNote": "Last interview date. Excludes residents of occupied territory and people abroad. The paired statements measure perceptions.",
+  "tags": [
+    "aid_group_ukraine",
+    "aid_group_opinion"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

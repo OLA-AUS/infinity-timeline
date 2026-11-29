@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/source.schema.json",
+  "id": "src_all_ledger",
+  "title": "US Foreign Assistance country summary, immutable CSV blob",
+  "type": "primary_document",
+  "publishedAt": 2026,
+  "authorIds": [],
+  "funderIds": [],
+  "authorNames": [
+    "US Department of State",
+    "US Agency for International Development"
+  ],
+  "publisher": "US Department of State and USAID, mirrored in an academic replication repository",
+  "funderNames": [
+    "US federal appropriations"
+  ],
+  "url": "https://api.github.com/repos/jacqpark/Aid-Lending-and-TRIPS-RIO/git/blobs/aabe88775de249f1cb156914f2b6638a014940c2",
+  "notes": "Full 2,326,202-character CSV opened by its GitHub blob identifier. The URL returns an encoded copy of the actual file; its government definitions and archive provenance are documented in src_all_arch. The mirror is an earlier vintage with incomplete FY2024. Filter transaction type 2; current_amount gives nominal dollars and constant_amount gives the file’s inflation-adjusted series. The two coincide for all FY2022 obligation rows. Use recipient names to preserve historical polities with missing ISO codes. Checked on import (30 Nov 2026): the blob (2,326,202 characters) was read from the public repository and every row of research/bundles/bundle-10-us-aid-rankings.csv, and both cumulative top-five lists, were recomputed from it with no differences. Undated page; the year shown is when it was accessed (2026-11-29)."
+}

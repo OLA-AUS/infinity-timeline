@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_ukr_invasion",
+  "title": "Russia begins full-scale invasion of Ukraine",
+  "summary": "The invasion triggered a larger US and European assistance response encompassing military support, humanitarian relief and financing of government services.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.147945,
+    "latest": 2022.150685,
+    "best": 2022.149315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_ukhist",
+      "src_all_ukrgao",
+      "src_all_facpage"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_ukraine"
+  ],
+  "place": "Ukraine",
+  "tags": [
+    "aid_group_ukraine"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

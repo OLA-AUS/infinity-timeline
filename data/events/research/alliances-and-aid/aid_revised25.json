@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_revised25",
+  "title": "USAFacts reports later FY2025 Ukraine disbursement figure",
+  "summary": "USAFacts reported US$6.75 billion in nominal FY2025 disbursements to Ukraine, still the largest recipient. Pew’s earlier July extract reported US$6,697,398,275.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.739726,
+    "latest": 2026.742466,
+    "best": 2026.741096,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_recent",
+      "src_all_pewart"
+    ]
+  },
+  "topicIds": [],
+  "tags": [
+    "aid_group_rankings",
+    "aid_group_ukraine"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

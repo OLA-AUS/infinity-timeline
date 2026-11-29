@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_eu25",
+  "title": "OECD reports aid from EU institutions in 2025",
+  "summary": "The OECD gives preliminary institutional ODA at a nominal US$26.1 billion, down 12.1% in real terms from 2024. This series covers EU institutions only.",
+  "field": "economics",
+  "date": {
+    "earliest": 2025,
+    "latest": 2026,
+    "best": 2025.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_all_euinst",
+      "src_all_eucoll"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_europe"
+  ],
+  "place": "European Union",
+  "dateNote": "Observation year.",
+  "tags": [
+    "aid_group_europe"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

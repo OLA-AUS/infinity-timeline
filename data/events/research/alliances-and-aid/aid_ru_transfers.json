@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_ru_transfers",
+  "title": "SIPRI publishes five-year estimates for major arms deliveries",
+  "summary": "Russian export volume fell 64% between 2016–2020 and 2021–2025, with its world share falling from 21% to 6.8%. India received 48% of Russian exports in 2021–2025, while China and Belarus each received 13%, in SIPRI trend-indicator units.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.161644,
+    "latest": 2026.246575,
+    "best": 2026.20411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_all_rus",
+      "src_all_sipmeth"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_russia"
+  ],
+  "dateNote": "The denominator for 48% is Russian exports, not Indian imports. TIV measures delivered volume, including sales and gifts.",
+  "tags": [
+    "aid_group_russia"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

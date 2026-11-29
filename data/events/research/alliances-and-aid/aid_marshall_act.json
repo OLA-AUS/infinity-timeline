@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_marshall_act",
+  "title": "Congress enacts the European Recovery Act",
+  "summary": "The act authorized recovery assistance for participating European countries and established an administrative framework.",
+  "field": "politics",
+  "date": {
+    "earliest": 1948.254098,
+    "latest": 1948.256831,
+    "best": 1948.255464,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_mar"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_allocation",
+    "aid_topic_development"
+  ],
+  "place": "United States",
+  "tags": [
+    "aid_group_rankings"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

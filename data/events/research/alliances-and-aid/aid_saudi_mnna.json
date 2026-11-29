@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_saudi_mnna",
+  "title": "President designates Saudi Arabia a major non-NATO ally",
+  "summary": "The presidential determination designated Saudi Arabia for the purposes of the Foreign Assistance Act and Arms Export Control Act.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.032877,
+    "latest": 2026.035616,
+    "best": 2026.034247,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_saunp"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_saudi"
+  ],
+  "place": "United States",
+  "dateNote": "Determination date. Federal Register publication followed January 23.",
+  "tags": [
+    "aid_group_saudi"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

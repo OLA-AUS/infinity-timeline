@@ -1,0 +1,197 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "aid_topic_ukraine",
+  "title": "Ukraine: security investment, conditional financing and oversight",
+  "question": "What benefits can outside support deliver, and what evidence can establish its cost and use?",
+  "summary": "Ukraine’s budget, donor appropriations and the broader military response are measured separately. Public confidence in a donor can change independently of its outlays.",
+  "eventIds": [
+    "budapest_assurances",
+    "aid_ukr_invasion",
+    "aid_ukr_address",
+    "aid_ukr_paul",
+    "aid_ukr_facility",
+    "aid_ukr_gao",
+    "aid_ukr_audit",
+    "aid_ukr_kiis",
+    "aid_ukr_oar",
+    "aid_ukr_kiel",
+    "aid_vance_debate"
+  ],
+  "claims": [
+    {
+      "id": "aid_claim_ukr_investment",
+      "text": "Supporting Ukraine is an investment in international security because helping a country resist invasion protects interests shared by other states.",
+      "claimant": {
+        "id": "claimant_volodymyr_zelenskyy",
+        "name": "Volodymyr Zelenskyy",
+        "kind": "person",
+        "description": "President of Ukraine addressing the US Congress.",
+        "source": "src_all_zel"
+      },
+      "madeAt": 2022,
+      "steelman": "Financing Ukrainian state functions and defense can impose costs on territorial conquest and reduce the likelihood that other countries will face a similar war.",
+      "falsifiableBy": "Estimate marginal effects on Ukraine’s survival, regional deterrence, escalation risk and donor opportunity costs under credible alternative levels of support.",
+      "evidence": [
+        {
+          "id": "aid_claim_ukr_investment_ev1",
+          "sourceId": "src_all_zel",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Identifies the president’s security rationale. (December 21 congressional address as reported)"
+        },
+        {
+          "id": "aid_claim_ukr_investment_ev2",
+          "sourceId": "src_all_ukrgao",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Explains how external support kept government functions operating during the war. (Background and PEACE reimbursements)"
+        },
+        {
+          "id": "aid_claim_ukr_investment_ev3",
+          "sourceId": "src_all_ukhist",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Documents an escalation in assistance after the invasion. (Overview since 2014)"
+        },
+        {
+          "id": "aid_claim_ukr_investment_ev4",
+          "sourceId": "src_all_ukroig",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Oversight gaps qualify assumptions that every funded dollar achieved its intended purpose. (What We Found)"
+        },
+        {
+          "id": "aid_claim_ukr_investment_ev5",
+          "sourceId": "src_all_kiis",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Divergent perceptions of donors show that material contributions do not guarantee strategic credibility. (Graphs 1–2 and sampling limits)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_ukr_scrutiny",
+      "parentClaimId": "aid_claim_ukr_investment",
+      "stance": "refines",
+      "text": "Ukraine spending warrants a dedicated inspector-general mandate to detect waste and assure US taxpayers.",
+      "claimant": {
+        "id": "claimant_rand_paul",
+        "name": "Rand Paul",
+        "kind": "person",
+        "description": "US senator introducing a proposed oversight law.",
+        "source": "src_all_paul"
+      },
+      "madeAt": 2023,
+      "steelman": "Spending crosses agencies and borders. Without consolidated authority, gaps between equipment, budget support and oversight accounts can escape scrutiny.",
+      "falsifiableBy": "Show whether a dedicated mandate detects additional issues and improves recoveries or controls after accounting for existing audits, delay costs and conflict conditions.",
+      "evidence": [
+        {
+          "id": "aid_claim_ukr_scrutiny_ev1",
+          "sourceId": "src_all_paul",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Explains the institutional remedy Paul proposed. (July 26 legislative statement)"
+        },
+        {
+          "id": "aid_claim_ukr_scrutiny_ev2",
+          "sourceId": "src_all_ukroig",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Delayed or missing deliverables reduced the assurance USAID obtained. (What We Found)"
+        },
+        {
+          "id": "aid_claim_ukr_scrutiny_ev3",
+          "sourceId": "src_all_ukrgao",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Multiple oversight layers already existed and identified weaknesses. (World Bank oversight and contractors’ work)"
+        },
+        {
+          "id": "aid_claim_ukr_scrutiny_ev4",
+          "sourceId": "src_all_uklastpage",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "A statutory oversight architecture subsequently operated across agencies. This bears on the need for further new offices. (Special IG mandate and quarterly report)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_ukr_eu",
+      "parentClaimId": "aid_claim_ukr_investment",
+      "stance": "refines",
+      "text": "The EU has become the essential lender for Ukraine’s civilian state, but payment delays can leave it short of cash despite large commitments.",
+      "claimant": {
+        "id": "claimant_christoph_trebesch_and_the_kiel_ukraine_support_tracker_team",
+        "name": "Christoph Trebesch and the Kiel Ukraine Support Tracker team",
+        "kind": "institution",
+        "description": "Researchers tracking external support to Ukraine.",
+        "source": "src_all_kiel"
+      },
+      "madeAt": 2026,
+      "steelman": "Budget planning depends on when money reaches the treasury. A large multiyear promise cannot pay a salary due before the next installment.",
+      "falsifiableBy": "Reconcile EU authorizations, milestone-completion dates, treasury receipts, bridge financing and arrears monthly, distinguishing delays from canceled funding.",
+      "evidence": [
+        {
+          "id": "aid_claim_ukr_eu_ev1",
+          "sourceId": "src_all_kiel",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Tracks the shift in donor shares and reports payments behind schedule. (November 20 budget-support update)"
+        },
+        {
+          "id": "aid_claim_ukr_eu_ev2",
+          "sourceId": "src_all_facpage",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Shows that regular payments are linked to reform milestones. (Pillar I and Ukraine Plan)"
+        },
+        {
+          "id": "aid_claim_ukr_eu_ev3",
+          "sourceId": "src_all_ukrgao",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Conditions and verification can address genuine control deficiencies. (Budget-support oversight findings)"
+        },
+        {
+          "id": "aid_claim_ukr_eu_ev4",
+          "sourceId": "src_all_kiis",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Most respondents in the October sample still regarded Europe as seriously helping towards a fair peace, limiting predictions of immediate political damage. (Graph 1)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_vance",
+      "parentClaimId": "aid_claim_ukr_investment",
+      "stance": "opposes",
+      "text": "US industry could not replenish equipment as quickly as support to Ukraine was consuming it, even if much of the supplemental was spent in the United States.",
+      "claimant": {
+        "id": "claimant_j_d_vance",
+        "name": "J. D. Vance",
+        "kind": "person",
+        "description": "US senator from Ohio speaking in the February 2024 Senate appropriations debate.",
+        "source": "src_all_vanc"
+      },
+      "madeAt": 2024,
+      "steelman": "Where production takes time, domestic procurement spending can support jobs while still imposing a near-term opportunity cost on other US commitments.",
+      "falsifiableBy": "Dated aggregate inventory, delivery and replacement series showing that the relevant shortages never developed, or closed at the projected transfer rate, would weaken the claim.",
+      "evidence": [
+        {
+          "id": "aid_claim_vance_ev1",
+          "sourceId": "src_all_vanc",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Vance identified the timing of replenishment as the constraint and accepted that US firms received part of the spending. (Congressional Record, February 12, exchange between Senators Vance and Tillis, PDF pp. 16–17)"
+        },
+        {
+          "id": "aid_claim_vance_ev2",
+          "sourceId": "src_all_uklastpage",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The wider program funded US requirements as well as transfers, allowing replenishment; the report does not settle the item-by-item timing claim. (Quarterly report, appropriations and security assistance)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_egy_survey",
+  "title": "Pew publishes Egyptian attitudes toward US aid",
+  "summary": "In a March 2013 survey, 55% of Egyptians rated the impact of US economic aid as mostly negative, 24% positive and 18% without impact. For US military aid, 58% rated the impact negatively and 28% saw no effect.",
+  "field": "politics",
+  "date": {
+    "earliest": 2013.635616,
+    "latest": 2013.638356,
+    "best": 2013.636986,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_egpoll"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_egypt"
+  ],
+  "place": "Egypt",
+  "tags": [
+    "aid_group_egypt",
+    "aid_group_opinion"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

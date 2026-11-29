@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_rank_2010",
+  "title": "Largest US country-attributed obligations in FY2010",
+  "summary": "The top three recipients in this ledger were Afghanistan (US$10,873,598,845), Israel (US$2,837,582,682), Pakistan (US$2,681,066,585). Figures are nominal US fiscal-period obligations across the accounts in the snapshot.",
+  "field": "economics",
+  "date": {
+    "earliest": 2010.745205,
+    "latest": 2010.747945,
+    "best": 2010.746575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_ledger",
+      "src_all_arch"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Accounting period endpoint. Excludes World and regional aggregates, retains historical recipient entities and uses current_amount. The accompanying CSV gives the top five for every complete year and the transition quarter.",
+  "tags": [
+    "aid_group_rankings"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_bri_orig",
+  "title": "China proposes land and maritime connections",
+  "summary": "Xi Jinping proposed a Silk Road Economic Belt in September and a Maritime Silk Road in October. These initiatives became the Belt and Road Initiative.",
+  "field": "economics",
+  "date": {
+    "earliest": 2013,
+    "latest": 2014,
+    "best": 2013.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_all_cnwhite",
+      "src_all_chnwb"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_china"
+  ],
+  "dateNote": "A pair of announcements in separate months. Dataset coverage of Chinese official finance starts before either announcement.",
+  "tags": [
+    "aid_group_china"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

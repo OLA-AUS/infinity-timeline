@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_china_global",
+  "title": "AidData expands accounting to high-income countries",
+  "summary": "AidData’s new series covers 33,580 projects and activities across 217 countries and territories in 2000–2023, with nearly US$2.2 trillion in grants and loan commitments at constant 2023 prices. Its wider geographic and temporal coverage precludes interpreting the difference from the 2023 report as new BRI lending.",
+  "field": "economics",
+  "date": {
+    "earliest": 2025.832877,
+    "latest": 2025.915068,
+    "best": 2025.873973,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_all_chndata",
+      "src_all_chreport",
+      "src_all_bri"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_china"
+  ],
+  "tags": [
+    "aid_group_china"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

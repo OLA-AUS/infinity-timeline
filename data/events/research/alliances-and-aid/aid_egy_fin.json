@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_egy_fin",
+  "title": "Congress authorizes US financing associated with the peace treaty",
+  "summary": "Public Law 96-35 authorized guarantees on up to US$1.5 billion of loan principal for Egypt and up to $2.2 billion for Israel, in nominal dollars. It separately authorized up to $300 million in economic assistance to Egypt and up to $800 million for replacement air bases in Israel.",
+  "field": "economics",
+  "date": {
+    "earliest": 1979.547945,
+    "latest": 1979.550685,
+    "best": 1979.549315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_egyact"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "tags": [
+    "aid_group_egypt"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  },
+  "sameAs": "treaty_finance"
+}

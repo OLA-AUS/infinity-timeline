@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_pak_renew",
+  "title": "US assistance to Pakistan expands after September 11",
+  "summary": "Congress renewed large assistance packages for Pakistan as the United States pursued cooperation in Afghanistan. Appropriations for economic and security programs and reimbursements for coalition support were tracked separately.",
+  "field": "politics",
+  "date": {
+    "earliest": 2001,
+    "latest": 2002,
+    "best": 2001.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_all_pak",
+      "src_all_presslaw"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_development",
+    "aid_topic_pakistan"
+  ],
+  "place": "United States",
+  "tags": [
+    "aid_group_pakistan"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

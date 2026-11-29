@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "aid_topic_pakistan",
+  "title": "Pakistan: civilian partnership or conditional security bargain?",
+  "question": "Can multiyear civilian aid build trust when security conditions and suspensions dominate public interpretation?",
+  "summary": "Pakistan’s government, military leadership and public have expressed different views. Some US accounts reimburse services or expenses.",
+  "eventIds": [
+    "aid_pak_initial",
+    "pressler_cutoff",
+    "aid_pak_renew",
+    "aid_pak_senate",
+    "aid_pak_debate",
+    "aid_pak_act",
+    "aid_pak_survey",
+    "aid_pak_suspend"
+  ],
+  "claims": [
+    {
+      "id": "aid_claim_pak_partnership",
+      "text": "Longer-term civilian assistance can move US-Pakistan relations beyond episodic security transactions and build a partnership with Pakistan’s people.",
+      "claimant": {
+        "id": "claimant_john_kerry_and_richard_lugar",
+        "name": "John Kerry and Richard Lugar",
+        "kind": "institution",
+        "description": "US senators sponsoring the civilian assistance legislation.",
+        "source": "src_all_kerry"
+      },
+      "madeAt": 2009,
+      "steelman": "Predictable assistance for civilian institutions can survive short security crises and show citizens benefits beyond military cooperation.",
+      "falsifiableBy": "Compare actual multiyear civilian disbursements, recipient-selected programs and public attitudes against security suspensions, unmet appropriations and comparable areas without programs.",
+      "evidence": [
+        {
+          "id": "aid_claim_pak_partnership_ev1",
+          "sourceId": "src_all_kerry",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Expressly distinguishes the long-term civilian relationship from crisis management. (Sponsors’ objectives)"
+        },
+        {
+          "id": "aid_claim_pak_partnership_ev2",
+          "sourceId": "src_all_pklaw",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Statutory authorization gives the idea an institutional form. (Title I, sections 101–102)"
+        },
+        {
+          "id": "aid_claim_pak_partnership_ev3",
+          "sourceId": "src_all_pkpoll",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Positive public assessments of the impact of aid were limited. (2012 survey findings and methods)"
+        },
+        {
+          "id": "aid_claim_pak_partnership_ev4",
+          "sourceId": "src_all_pksusp",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Subsequent suspension demonstrates the continuing prominence of security bargaining. (US Government Cuts Aid to Pakistan)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_pak_sovereignty",
+      "parentClaimId": "aid_claim_pak_partnership",
+      "stance": "refines",
+      "text": "Pakistan’s corps commanders said parts of the 2009 US aid legislation raised concerns for national security and called for parliamentary consideration.",
+      "claimant": {
+        "id": "claimant_pakistan_army_corps_commanders",
+        "name": "Pakistan Army corps commanders",
+        "kind": "institution",
+        "description": "Commanders meeting under the Chief of Army Staff, as reported by Dawn.",
+        "source": "src_all_pkarmy"
+      },
+      "madeAt": 2009,
+      "steelman": "Conditions and certification by a foreign government can affect domestic civil-military relations even when formal ownership of decisions stays with Pakistan.",
+      "falsifiableBy": "Trace compliance decisions, implementing directives and Pakistan’s own parliamentary record to determine what changed because of enforceable legal provisions.",
+      "evidence": [
+        {
+          "id": "aid_claim_pak_sovereignty_ev1",
+          "sourceId": "src_all_pkarmy",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Documents the commanders’ expressed concern. (Public statement and account of differing civilian and military positions)"
+        },
+        {
+          "id": "aid_claim_pak_sovereignty_ev2",
+          "sourceId": "src_all_pklaw",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Specific security-related conditions created actual leverage over covered US funds. (Title II, section 203)"
+        },
+        {
+          "id": "aid_claim_pak_sovereignty_ev3",
+          "sourceId": "src_all_kerry",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The sponsors gave a different objective focused on civilian welfare. (Description of civilian assistance)"
+        },
+        {
+          "id": "aid_claim_pak_sovereignty_ev4",
+          "sourceId": "src_all_pak",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "US programs and conditions covered distinct accounts, limiting the claim that Washington directed Pakistan’s entire security policy. (Assistance conditions and civilian aid sections)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_ukr_paul",
+  "title": "Rand Paul introduces proposal for enhanced Ukraine-aid oversight",
+  "summary": "Senator Paul proposed expanding the mandate of the special inspector general for Afghanistan to scrutinize Ukraine-related spending.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.564384,
+    "latest": 2023.567123,
+    "best": 2023.565753,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_paul"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_ukraine"
+  ],
+  "place": "United States",
+  "tags": [
+    "aid_group_ukraine"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

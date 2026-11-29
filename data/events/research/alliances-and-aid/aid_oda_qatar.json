@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_oda_qatar",
+  "title": "Qatar development assistance in 2025",
+  "summary": "The OECD reports preliminary ODA of nominal US$911.2 million for Qatar, equivalent to 0.43% of gross national income. This is a development-assistance measure with eligible grants and the grant equivalent of qualifying loans.",
+  "field": "economics",
+  "date": {
+    "earliest": 2025,
+    "latest": 2026,
+    "best": 2025.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_all_qatar",
+      "src_all_dacann"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_gulf"
+  ],
+  "place": "Qatar",
+  "dateNote": "Calendar-year observation. The Saudi profile reports 2024, while the three other profiles report preliminary 2025.",
+  "tags": [
+    "aid_group_gulf"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

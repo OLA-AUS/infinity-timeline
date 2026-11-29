@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_tai_poll",
+  "title": "Taiwanese researchers publish American Portrait survey",
+  "summary": "In May 23–28 telephone interviews with 1,236 Taiwanese adults, 41.2% agreed the United States was credible and 50.0% disagreed. On a different item, 62.9% said a public presidential commitment would increase their belief in the likelihood of US intervention.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.543716,
+    "latest": 2024.546448,
+    "best": 2024.545082,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_twpol"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_taiwan"
+  ],
+  "place": "Taiwan",
+  "tags": [
+    "aid_group_taiwan",
+    "aid_group_opinion"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

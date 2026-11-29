@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_cum",
+  "title": "Largest cumulative US country-attributed obligations in the historical snapshot",
+  "summary": "Across FY1946–FY2023, including the 1976 transition quarter, the five largest nominal totals were Israel (US$148,745,025,306), Afghanistan (US$123,884,080,548), Egypt (US$87,816,367,906), Iraq (US$72,595,839,665), Ukraine (US$37,401,525,111).",
+  "field": "economics",
+  "date": {
+    "earliest": 2023.745205,
+    "latest": 2023.747945,
+    "best": 2023.746575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_ledger",
+      "src_all_arch"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_allocation"
+  ],
+  "dateNote": "End of observation window. No FY2024 rows are included in this particular snapshot calculation.",
+  "tags": [
+    "aid_group_rankings"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_saudi_audit",
+  "title": "GAO reports on US-administered support to the Saudi-led coalition",
+  "summary": "GAO identified at least US$54.6 billion in nominal military support administered for Saudi Arabia and the UAE during FY2015–FY2021, mostly articles and services the countries purchased. GAO found gaps in how US agencies evaluated civilian impacts in Yemen.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.452055,
+    "latest": 2022.454795,
+    "best": 2022.453425,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_gas"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_saudi"
+  ],
+  "place": "United States",
+  "dateNote": "GAO publication and public release date.",
+  "tags": [
+    "aid_group_saudi",
+    "aid_group_gulf"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}
