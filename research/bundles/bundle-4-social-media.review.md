@@ -6,7 +6,7 @@ Imported together: 39 events, 46 sources, 2 debates (6 claims), 5 groups, 6 link
 - **JSON:** 131 pasted citation links removed and 7 links with look-alike characters fixed, automatically by the importer.
 - **Feeds debate:** "Do algorithmic feeds increase polarisation?" had no events, so it now sits on the two feed-experiment events (Meta–academic 2023, X 2026).
 - **Odgers link:** Odgers's Nature review now links to the publisher via its DOI, not the university-hosted copy the research run read.
-- **Wikidata IDs:** the five IDs (App Store, Weibo, Snapchat, Telegram, GDPR) couldn't be checked from here. A new CI step (`npm run check:qids`) looks each one up on Wikidata and flags any whose name doesn't match the event.
+- **Wikidata IDs:** a new CI step (`npm run check:qids`) looks each one up on Wikidata. It found two wrong ones: Weibo's (Q16683 is Cardona, a town in Catalonia) and Snapchat's (Q1068473 is "educational technology"), so both were removed. App Store, Telegram and GDPR check out.
 - **Duplicates:** none of these events were already on the river from Wikidata.
 
 ## Worth knowing

@@ -28,18 +28,19 @@ let warned = 0;
 for (let n = 0; n < events.length; n += 50) {
   const batch = events.slice(n, n + 50);
   const ids = batch.map((x) => x.ev.provenance.qid).join('|');
-  const url = `https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${ids}&props=labels|descriptions|aliases&languages=en&format=json`;
+  const url = `https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${ids}&props=labels|descriptions|aliases&languages=en|mul&format=json`;
   const res = await fetch(url, { headers: { 'User-Agent': 'InfinityTimeline-qid-check/1.0 (+https://github.com/OLA-AUS/infinity-timeline)' } });
   const data = await res.json();
   for (const { file, ev } of batch) {
     const item = data.entities?.[ev.provenance.qid];
-    const label = item?.labels?.en?.value;
+    // Wikidata keeps names that are the same in every language (brands, apps) under "mul".
+    const label = item?.labels?.en?.value ?? item?.labels?.mul?.value;
     const desc = item?.descriptions?.en?.value ?? '';
     if (!item || item.missing !== undefined) {
       failed++;
       const msg = `${ev.provenance.qid} (named by "${ev.title}") doesn't exist on Wikidata. Fix or remove it.`;
       console.log(inCI ? `::error file=${file}::${msg}` : `✗ ${msg}`);
-    } else if (!qidMatches(ev.title, label ?? '', (item.aliases?.en ?? []).map((a) => a.value))) {
+    } else if (!qidMatches(ev.title, label ?? '', [...(item.aliases?.en ?? []), ...(item.aliases?.mul ?? [])].map((a) => a.value))) {
       warned++;
       const msg = `${ev.provenance.qid} is "${label}" (${desc}), which doesn't look like "${ev.title}". Check it by hand.`;
       console.log(inCI ? `::warning file=${file}::${msg}` : `⚠ ${msg}`);
