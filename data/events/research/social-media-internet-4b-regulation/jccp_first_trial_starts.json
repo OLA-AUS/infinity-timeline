@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "jccp_first_trial_starts",
-  "title": "First social media addiction bellwether trial begins",
-  "summary": "Trial in the first personal-injury bellwether began in JCCP 5255, Los Angeles County Superior Court.",
+  "title": "First social media addiction trial begins (JCCP 5255)",
+  "summary": "The first personal-injury bellwether trial against Meta and YouTube began in Los Angeles County Superior Court.",
   "field": "politics",
   "date": {
     "earliest": 2026.071233,
@@ -11,7 +11,8 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_meta_10q_q3_2026"
+      "src_meta_10q_q3_2026",
+      "src_nbc_kgm_2026"
     ]
   },
   "topicIds": [],
@@ -19,7 +20,7 @@
     {
       "to": "kgm_bellwether_verdict",
       "type": "led_to",
-      "note": "First trial produced the verdict.",
+      "note": "The first bellwether trial ended in the K.G.M. verdict.",
       "sources": [
         "src_meta_10q_q3_2026"
       ]
@@ -27,7 +28,8 @@
   ],
   "place": "Los Angeles, United States",
   "tags": [
-    "addiction_litigation"
+    "youth safety",
+    "jccp"
   ],
   "provenance": {
     "importedFrom": "research",

@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "dsa_adopted",
-  "title": "EU adopts the Digital Services Act",
-  "summary": "The EU adopted Regulation 2022/2065 on a single market for digital services.",
+  "title": "Digital Services Act adopted",
+  "summary": "The EU adopted the Digital Services Act on content moderation and systemic-risk duties for online platforms.",
   "field": "politics",
   "date": {
     "earliest": 2022.79726,
@@ -16,9 +16,11 @@
   },
   "topicIds": [],
   "place": "European Union",
-  "dateNote": "Published 27 Oct 2022.",
+  "dateNote": "Date in the regulation's title; v1 source.",
   "tags": [
-    "content_moderation"
+    "dsa",
+    "content moderation",
+    "eu"
   ],
   "provenance": {
     "importedFrom": "research",

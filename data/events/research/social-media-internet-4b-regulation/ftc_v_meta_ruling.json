@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "ftc_v_meta_ruling",
-  "title": "Court rules against FTC in Meta monopoly case",
-  "summary": "Chief Judge James Boasberg held the FTC had not shown Meta currently holds monopoly power, so no Instagram or WhatsApp divestiture was ordered.",
+  "title": "Court rules for Meta in FTC antitrust case",
+  "summary": "The District of Columbia federal court entered judgment for Meta on the FTC's claims over the Instagram and WhatsApp acquisitions.",
   "field": "economics",
   "date": {
     "earliest": 2025.879452,
@@ -11,15 +11,27 @@
     "precision": "day",
     "method": "documented",
     "sources": [
+      "src_meta_10q_q3_2026",
       "src_cnbc_ftc_meta_2025",
       "src_sullcrom_2025"
     ]
   },
   "topicIds": [],
-  "place": "Washington, D.C., United States",
-  "dateNote": "Trial ended May 2025.",
+  "links": [
+    {
+      "to": "ftc_meta_appeal",
+      "type": "led_to",
+      "note": "The FTC appealed the judgment for Meta.",
+      "sources": [
+        "src_meta_10q_q3_2026"
+      ]
+    }
+  ],
+  "place": "United States",
   "tags": [
-    "antitrust"
+    "antitrust",
+    "ftc",
+    "meta"
   ],
   "provenance": {
     "importedFrom": "research",

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "nm_privacy_penalty",
+  "title": "New Mexico court imposes $25bn penalty on Meta",
+  "summary": "Judge Francis Mathew imposed a $25 billion civil penalty with 15% post-judgment interest and reserved ruling on injunctive relief.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.80274,
+    "latest": 2026.805479,
+    "best": 2026.80411,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_meta_10q_q3_2026",
+      "src_ij_nm_25bn_2026"
+    ]
+  },
+  "topicIds": [],
+  "place": "New Mexico, United States",
+  "dateNote": "Meta says it intends to appeal.",
+  "tags": [
+    "privacy",
+    "new mexico"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}

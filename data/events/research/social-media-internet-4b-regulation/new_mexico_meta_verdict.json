@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "new_mexico_meta_verdict",
-  "title": "Jury orders Meta to pay $375 million civil penalty",
-  "summary": "A jury ordered Meta to pay a $375 million civil penalty in a state case NBC links to New Mexico.",
+  "title": "New Mexico youth-safety jury verdict against Meta",
+  "summary": "A Santa Fe jury found Meta violated New Mexico law in the AG's child-safety case and set a $375 million civil penalty.",
   "field": "politics",
   "date": {
     "earliest": 2026.224658,
@@ -12,13 +12,28 @@
     "method": "documented",
     "sources": [
       "src_meta_10q_q1_2026",
+      "src_meta_10q_q3_2026",
       "src_nbc_kgm_2026"
     ]
   },
-  "topicIds": [],
+  "topicIds": [
+    "teen_mental_health_social_media"
+  ],
+  "links": [
+    {
+      "to": "nm_public_nuisance_judgment",
+      "type": "led_to",
+      "note": "Jury phase followed by public-nuisance bench trial in the same case.",
+      "sources": [
+        "src_meta_10q_q3_2026"
+      ]
+    }
+  ],
   "place": "New Mexico, United States",
+  "dateNote": "First phase of the youth-safety case (trial began 2 Feb 2026). It is separate from the privacy case that produced the 25 Sep 2026 verdict and the $25bn penalty.",
   "tags": [
-    "addiction_litigation"
+    "youth safety",
+    "new mexico"
   ],
   "provenance": {
     "importedFrom": "research",

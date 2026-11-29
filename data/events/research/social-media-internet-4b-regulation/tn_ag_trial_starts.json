@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "tn_ag_trial_starts",
+  "title": "Tennessee AG's trial against Meta opens",
+  "summary": "Opening statements began in Nashville in Tennessee's state-court case alleging Instagram was designed to harm young users.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.567123,
+    "latest": 2026.569863,
+    "best": 2026.568493,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wsmv_tn_trial_2026"
+    ]
+  },
+  "topicIds": [],
+  "place": "Nashville, United States",
+  "dateNote": "Outcome not established from opened sources; Tennessee is not among the AGs excluded from Meta's August agreement.",
+  "tags": [
+    "youth safety",
+    "tennessee"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}

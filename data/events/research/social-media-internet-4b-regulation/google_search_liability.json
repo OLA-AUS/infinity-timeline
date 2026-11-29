@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "google_search_liability",
-  "title": "Court finds Google unlawfully maintained search monopoly",
-  "summary": "Judge Amit Mehta found Google unlawfully maintained monopolies in general search and search text ads, mainly through exclusive distribution deals.",
+  "title": "Court finds Google liable for search monopoly",
+  "summary": "A federal court found Google unlawfully maintained monopolies in general search services and search text advertising.",
   "field": "economics",
   "date": {
     "earliest": 2024.592896,
@@ -11,6 +11,7 @@
     "precision": "day",
     "method": "documented",
     "sources": [
+      "src_cl_remedies_2025",
       "src_hugheshubbard_2025",
       "src_cl_stay_2026"
     ]
@@ -26,10 +27,11 @@
       ]
     }
   ],
-  "place": "Washington, D.C., United States",
-  "dateNote": "DOJ remedies filing cites the 'August 5, 2024 Memorandum Opinion' (No. 20-cv-3010).",
+  "place": "United States",
+  "dateNote": "v1 date and source retained.",
   "tags": [
-    "antitrust"
+    "antitrust",
+    "google"
   ],
   "provenance": {
     "importedFrom": "research",

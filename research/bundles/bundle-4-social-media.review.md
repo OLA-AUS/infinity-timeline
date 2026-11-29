@@ -28,3 +28,16 @@ Meta's Q3 2026 10-Q also reports large later outcomes, none of them in this bund
 - A multistate attorneys-general agreement (August 2026, up to about $18.59bn).
 
 They'd need adding with the 10-Q and an independent source.
+
+## Bundle 4b v2 (29 Nov 2026)
+
+Merged with v1 (`npm run merge:bundle`) into `bundle-4b-social-media-regulation.merged.json`; nothing from v1 was dropped.
+
+- **New Mexico:** two separate cases. Youth-safety: $375m jury penalty (24 Mar 2026, v1 stands) then a $567m abatement order (6 Aug 2026, later stayed). Privacy: jury verdict 25 Sep 2026, $25bn penalty 21 Oct 2026 (independent source: Insurance Journal / Bloomberg).
+- **Multistate AG agreement:** August 2026, up to about $18.59bn per Meta's 10-Q; press figures lower ($16.7bn–$18bn), noted in the date note.
+- **US v. Google:** final judgment 5 Dec 2025, appeal 16 Jan 2026, partial stay denied 7 May 2026, all from the court's own order.
+- **Sources without URLs:** 20 v1 records restored by id. v1's TikTok, eSafety and X dates kept (v2 gave only the month or year).
+- **Debate claims:** v2's evidence said "v1 locator" without re-checking. The checked v1 evidence is used instead; 4 v2 items that v1 never had were left out (the merge tool now does this automatically).
+- **Party-only dates:** many 2026 litigation dates rest only on Meta's 10-Q (Meta is a party). Each is flagged in its date note; they need independent confirmation.
+- **Not yet in:** Section 230, COPPA, PAFACA, KOSA (congress.gov blocked), Cambridge Analytica, UK OSA duty dates, Australian High Court challenges. Wikidata ids all empty in v2 (v1's ids kept).
+- The research report says 44 events; the JSON has 40.

@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "google_appeal_filed",
-  "title": "Google appeals search ruling; government cross-appeals",
-  "summary": "Google filed a notice of appeal to the D.C. Circuit; plaintiffs cross-appealed on 3 Feb 2026.",
+  "title": "Google appeals search judgment",
+  "summary": "Google filed a notice of appeal to the D.C. Circuit, and plaintiffs cross-appealed on 3 Feb 2026.",
   "field": "economics",
   "date": {
     "earliest": 2026.041096,
@@ -11,14 +11,27 @@
     "precision": "day",
     "method": "documented",
     "sources": [
+      "src_dcd_google_stay_2026",
       "src_cl_stay_2026"
     ]
   },
   "topicIds": [],
-  "place": "Washington, D.C., United States",
-  "dateNote": "Some secondary sites give 22 Jan; the court gives 16 Jan.",
+  "links": [
+    {
+      "to": "google_stay_ruling_2026",
+      "type": "led_to",
+      "note": "Google sought a partial stay pending appeal, which was denied.",
+      "sources": [
+        "src_dcd_google_stay_2026"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "Court order cites ECF No. 1472 for 16 Jan; a secondary site's 22 Jan is not supported.",
   "tags": [
-    "antitrust"
+    "antitrust",
+    "google",
+    "appeal"
   ],
   "provenance": {
     "importedFrom": "research",

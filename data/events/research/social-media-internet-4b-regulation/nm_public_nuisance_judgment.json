@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "nm_public_nuisance_judgment",
+  "title": "New Mexico court finds Meta's platforms a public nuisance",
+  "summary": "After a May 2026 bench trial, the court ordered $567 million in abatement over five years plus injunctive relief; the judgment was later stayed.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.594521,
+    "latest": 2026.59726,
+    "best": 2026.59589,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_meta_10q_q3_2026"
+    ]
+  },
+  "topicIds": [],
+  "place": "New Mexico, United States",
+  "dateNote": "Second phase of the youth-safety case (Judge Bryan Biedscheid per the Santa Fe New Mexican, 7 Aug 2026, not opened); Meta moved to vacate on 8 Sep 2026 and the court stayed the judgment.",
+  "tags": [
+    "youth safety",
+    "new mexico"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}

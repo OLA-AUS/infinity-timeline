@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "multistate_ag_agreement",
+  "title": "Meta agreement with 52 attorneys general",
+  "summary": "Meta agreed with 52 AGs to resolve teen mental-health litigation for payments of up to about $18.59 billion plus product changes for under-18 users.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.580822,
+    "latest": 2026.665753,
+    "best": 2026.623288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_meta_10q_q3_2026"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "10-Q: ~$12.7bn over 10 years, $75m costs, ~$5.3bn contingent on peers (YouTube, TikTok); excludes Florida, New Mexico, USVI; includes ~$500m privacy claims. CNBC (26 Aug 2026, not opened) reported $16.7bn, with some AGs citing $17.1bn; Texas settled separately for $1bn.",
+  "tags": [
+    "youth safety",
+    "attorneys general",
+    "settlement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}

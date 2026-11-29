@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "gdpr_adopted",
-  "title": "EU adopts the GDPR",
-  "summary": "The EU adopted Regulation 2016/679 on personal data protection, in force from 24 May 2016.",
+  "title": "GDPR adopted",
+  "summary": "The EU adopted the General Data Protection Regulation, replacing the 1995 data protection directive.",
   "field": "politics",
   "date": {
     "earliest": 2016.319672,
@@ -15,10 +15,22 @@
     ]
   },
   "topicIds": [],
+  "links": [
+    {
+      "to": "gdpr_applies",
+      "type": "led_to",
+      "note": "The regulation applied two years after entry into force.",
+      "sources": [
+        "src_eurlex_gdpr"
+      ]
+    }
+  ],
   "place": "European Union",
-  "dateNote": "Application from 25 May 2018 (Art. 99) not in excerpt opened.",
+  "dateNote": "Date of the act; in force 24 May 2016.",
   "tags": [
-    "privacy"
+    "gdpr",
+    "privacy",
+    "eu"
   ],
   "provenance": {
     "importedFrom": "research",

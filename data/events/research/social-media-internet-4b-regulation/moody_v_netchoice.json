@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "moody_v_netchoice",
+  "title": "Moody v. NetChoice decided",
+  "summary": "The Supreme Court vacated lower-court rulings on Florida and Texas platform content-moderation laws and remanded for full facial First Amendment analysis.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.497268,
+    "latest": 2024.5,
+    "best": 2024.498634,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_scotus_moody_2024"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "tags": [
+    "first amendment",
+    "content moderation",
+    "supreme court"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}

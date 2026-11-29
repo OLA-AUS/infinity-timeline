@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "nm_privacy_verdict",
+  "title": "New Mexico privacy jury verdict against Meta",
+  "summary": "A Santa Fe jury found Meta liable for more than 43 million violations of the Unfair Practices Act over statements on privacy and content moderation.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.731507,
+    "latest": 2026.734247,
+    "best": 2026.732877,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_meta_10q_q3_2026",
+      "src_ij_nm_25bn_2026"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "nm_privacy_penalty",
+      "type": "led_to",
+      "note": "The penalty was set after the jury found violations.",
+      "sources": [
+        "src_meta_10q_q3_2026",
+        "src_ij_nm_25bn_2026"
+      ]
+    }
+  ],
+  "place": "New Mexico, United States",
+  "dateNote": "Separate case from the youth-safety verdict of 24 Mar 2026; brought after Cambridge Analytica.",
+  "tags": [
+    "privacy",
+    "new mexico"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}

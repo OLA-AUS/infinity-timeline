@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gonzalez_v_google",
+  "title": "Gonzalez v. Google decided",
+  "summary": "The Supreme Court vacated and remanded the case in light of Twitter v. Taamneh without ruling on Section 230.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.375342,
+    "latest": 2023.378082,
+    "best": 2023.376712,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_justia_gonzalez_2023"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Per curiam, same day as Taamneh.",
+  "tags": [
+    "section 230",
+    "supreme court",
+    "youtube"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}

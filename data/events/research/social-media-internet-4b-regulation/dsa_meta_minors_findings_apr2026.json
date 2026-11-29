@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "dsa_meta_minors_findings_apr2026",
+  "title": "Commission preliminary findings on Meta and minors (I)",
+  "summary": "The Commission preliminarily found that under-13 users are present on Facebook and Instagram, questioning Meta's DSA risk compliance.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.323288,
+    "latest": 2026.326027,
+    "best": 2026.324658,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_meta_10q_q3_2026"
+    ]
+  },
+  "topicIds": [],
+  "place": "European Union",
+  "dateNote": "Reported in Meta's 10-Q; Commission release not opened.",
+  "tags": [
+    "dsa",
+    "minors",
+    "meta"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}
