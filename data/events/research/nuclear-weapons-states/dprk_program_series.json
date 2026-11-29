@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "dprk_program_series",
+  "title": "CRS assistance series for North Korea",
+  "summary": "CRS Table 1 reports nominal US$5.70 million in FY2005, zero in FY2006, $45.10 million in FY2007 and $199.70 million in FY2008 across its food, energy and other listed programs. The separate country-obligations ledger gives different amounts.",
+  "field": "economics",
+  "date": {
+    "earliest": 2008.745902,
+    "latest": 2008.748634,
+    "best": 2008.747268,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_korea",
+      "src_nuclear_green"
+    ]
+  },
+  "topicIds": [
+    "aid_after_nuclear_milestones"
+  ],
+  "place": "North Korea",
+  "dateNote": "Fiscal-year endpoint; series differ in source agencies, coverage and valuation. No reconciliation of the FY2006 difference was verified.",
+  "tags": [
+    "aid_comparison"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

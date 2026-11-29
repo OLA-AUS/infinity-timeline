@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "first_test_us",
+  "title": "United States conducts its first nuclear test",
+  "summary": "The dated test chronology records the first nuclear explosion conducted by the United States.",
+  "field": "science",
+  "date": {
+    "earliest": 1945.536986,
+    "latest": 1945.539726,
+    "best": 1945.538356,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_test",
+      "src_dates"
+    ]
+  },
+  "topicIds": [],
+  "place": "New Mexico, United States",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

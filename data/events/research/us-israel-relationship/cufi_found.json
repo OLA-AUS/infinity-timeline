@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cufi_found",
+  "title": "Christians United for Israel founded",
+  "summary": "John Hagee convened Christian leaders to organize US Christian advocacy for Israel.",
+  "field": "politics",
+  "date": {
+    "earliest": 2006.084932,
+    "latest": 2006.161644,
+    "best": 2006.123288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cufi"
+    ]
+  },
+  "topicIds": [
+    "why_us_aids_israel"
+  ],
+  "tags": [
+    "lobbying_and_elections"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

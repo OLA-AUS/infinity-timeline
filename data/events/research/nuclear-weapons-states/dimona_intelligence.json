@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "dimona_intelligence",
+  "title": "US intelligence documents construction at Dimona",
+  "summary": "A contemporary intelligence assessment interpreted the site as weapons-related. Later US assessments differed over what had been established.",
+  "field": "politics",
+  "date": {
+    "earliest": 1960.915301,
+    "latest": 1961,
+    "best": 1960.95765,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_dim"
+    ]
+  },
+  "topicIds": [
+    "nuclear_ambiguity"
+  ],
+  "place": "Israel",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

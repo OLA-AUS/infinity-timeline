@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "lieberman_reply",
+  "title": "Lieberman evaluates the lobbying hypothesis",
+  "summary": "Robert C. Lieberman questioned the causal evidence for direct effects on official decisions and found the argument about shaping public debate more plausible.",
+  "field": "politics",
+  "date": {
+    "earliest": 2009.367123,
+    "latest": 2009.369863,
+    "best": 2009.368493,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_crit"
+    ]
+  },
+  "topicIds": [
+    "why_us_aids_israel"
+  ],
+  "links": [
+    {
+      "to": "lobby_paper",
+      "type": "response_to",
+      "note": "Lieberman assesses the causal thesis as elaborated in the subsequent book.",
+      "sources": [
+        "src_mw",
+        "src_crit"
+      ]
+    }
+  ],
+  "tags": [
+    "lobbying_and_elections"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

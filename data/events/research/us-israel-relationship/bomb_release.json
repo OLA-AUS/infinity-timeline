@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "bomb_release",
+  "title": "Trump administration releases heavier bombs",
+  "summary": "The new administration lifted the hold on the shipment of 2,000-pound bombs.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025,
+    "latest": 2025.084932,
+    "best": 2025.042466,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_aid"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "shipment_pause",
+      "type": "response_to",
+      "note": "The new administration lifted the outstanding hold.",
+      "sources": [
+        "src_aid"
+      ]
+    }
+  ],
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

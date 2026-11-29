@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "jcpoa_endorsed",
+  "title": "Security Council endorses JCPOA",
+  "summary": "Resolution 2231 endorsed the plan.",
+  "field": "politics",
+  "date": {
+    "earliest": 2015.547945,
+    "latest": 2015.550685,
+    "best": 2015.549315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_jc"
+    ]
+  },
+  "topicIds": [],
+  "place": "New York",
+  "tags": [
+    "non_proliferation_treaties"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

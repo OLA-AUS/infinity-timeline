@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "glenn_original",
+  "title": "Congress revises nuclear transfer restrictions",
+  "summary": "Section 12 of Public Law 95-92 revised the transfer restrictions, distinguishing reprocessing and enrichment. The terms of current provisions must be read separately from the session law.",
+  "field": "politics",
+  "date": {
+    "earliest": 1977.589041,
+    "latest": 1977.591781,
+    "best": 1977.590411,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gl",
+      "src_sym",
+      "src_glenn"
+    ]
+  },
+  "topicIds": [
+    "nuclear_law_and_aid"
+  ],
+  "place": "United States",
+  "tags": [
+    "aid_law"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

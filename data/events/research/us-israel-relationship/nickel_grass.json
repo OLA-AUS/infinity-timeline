@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "nickel_grass",
+  "title": "First US military airlift aircraft arrives during October war",
+  "summary": "A US Air Force transport delivered supplies to Israel during Operation Nickel Grass.",
+  "field": "politics",
+  "date": {
+    "earliest": 1973.783562,
+    "latest": 1973.786301,
+    "best": 1973.784932,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_air"
+    ]
+  },
+  "topicIds": [],
+  "place": "Israel",
+  "tags": [
+    "us_aid_to_israel",
+    "us_israel_diplomatic_milestones"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

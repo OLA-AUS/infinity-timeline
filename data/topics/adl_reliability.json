@@ -1,0 +1,198 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "adl_reliability",
+  "title": "ADL and source reliability",
+  "question": "For which factual or statistical questions is the ADL a reliable source?",
+  "summary": "Observation of an incident, its classification and inference about national prevalence are separate evidentiary steps.",
+  "eventIds": [
+    "audit_change",
+    "audit_publication",
+    "adl_wikipedia",
+    "fbi_adl",
+    "exchange_draft",
+    "adl_staff_change",
+    "audit_2025_results"
+  ],
+  "claims": [
+    {
+      "id": "claim_adl_method",
+      "text": "ADL says its audit distinguishes ordinary policy criticism from antisemitism, and that some Israel-related expressions warrant inclusion because of their anti-Jewish implications.",
+      "claimant": {
+        "id": "claimant_anti_defamation_league",
+        "name": "Anti-Defamation League",
+        "kind": "institution",
+        "description": "Nonprofit advocacy organization maintaining the audit.",
+        "source": "src_audit"
+      },
+      "madeAt": 2025,
+      "steelman": "A purpose broader than prosecutable hate crimes can capture harassment that police statistics miss; disclosed criteria and deduplication make the classifications reviewable.",
+      "falsifiableBy": "Blind-code a representative sample with several independent coders, publish disagreements and compare time trends under both the old and new rules.",
+      "evidence": [
+        {
+          "id": "claim_adl_method_ev1",
+          "sourceId": "src_audit",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Lists sources, deduplication, exclusions and post-October 7 inclusion rules. (Methodology, PDF pp. 34–35)"
+        },
+        {
+          "id": "claim_adl_method_ev2",
+          "sourceId": "src_wm",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Volunteer editors allowed general use on antisemitism with qualifications. This is an editorial assessment, not a validation sample. (June 26 clarification)"
+        },
+        {
+          "id": "claim_adl_method_ev3",
+          "sourceId": "src_jd",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Its political-speech distinctions supply a substantive competing coding rule. (Guidelines 12–15)"
+        },
+        {
+          "id": "claim_adl_method_ev4",
+          "sourceId": "src_wiki",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Reports volunteer concerns that advocacy affects conflict-related judgments. (ADL response and editors’ reasoning)"
+        }
+      ]
+    },
+    {
+      "id": "claim_adl_dispute",
+      "text": "ADL objected that Wikipedia editors failed to address its documented rebuttals and that limiting citation could diminish access to information about antisemitism.",
+      "claimant": {
+        "id": "claimant_anti_defamation_league",
+        "name": "Anti-Defamation League",
+        "kind": "institution",
+        "description": "Organization responding publicly to the June 2024 review.",
+        "source": "src_wiki"
+      },
+      "madeAt": 2024,
+      "steelman": "An advocacy role alone is insufficient evidence that a particular report is inaccurate; errors should be tied to individual claims and sources.",
+      "falsifiableBy": "Evaluate a representative sample of disputed factual claims against independent records and inspect whether editorial decisions addressed documented corrections.",
+      "evidence": [
+        {
+          "id": "claim_adl_dispute_ev1",
+          "sourceId": "src_wiki",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Records the organization’s rebuttal and the minority argument. (ADL spokesperson’s response and minority editors)"
+        },
+        {
+          "id": "claim_adl_dispute_ev2",
+          "sourceId": "src_wm",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Documents a narrower, topic-specific review, including continued use of ADL information on antisemitism. (Volunteer review outcome and exceptions)"
+        }
+      ]
+    },
+    {
+      "id": "claim_adl_police",
+      "text": "Jewish Voice for Peace’s Deadly Exchange campaign argues that police exchanges reinforce harmful policing practices in the United States.",
+      "claimant": {
+        "id": "claimant_jewish_voice_for_peace",
+        "name": "Jewish Voice for Peace",
+        "kind": "institution",
+        "description": "Advocacy organization that initiated the campaign in 2017.",
+        "source": "src_police"
+      },
+      "madeAt": 2017,
+      "steelman": "Leadership training can influence organizational practices even without direct instruction in a specific tactic.",
+      "falsifiableBy": "Compare participating and matched nonparticipating departments before and after training, using curricula, adoption records and independent outcome measures.",
+      "evidence": [
+        {
+          "id": "claim_adl_police_ev1",
+          "sourceId": "src_memo",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Shows senior staff considered potential adverse consequences. It documents concern, not causation. (Draft recommendation)"
+        },
+        {
+          "id": "claim_adl_police_ev2",
+          "sourceId": "src_police",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The program administrator reported a different final judgment and disputed causation. (Selim’s final recommendation and on-record reply)"
+        }
+      ]
+    },
+    {
+      "id": "claim_patel",
+      "text": "Patel characterized the ADL partnership as inappropriate because he viewed the organization as politically partisan.",
+      "claimant": {
+        "id": "claimant_kash_patel",
+        "name": "Kash Patel",
+        "kind": "person",
+        "description": "FBI director announcing an institutional decision.",
+        "source": "src_fbi"
+      },
+      "madeAt": 2025,
+      "steelman": "Political classification by a partner can undermine trust in training or intelligence products if criteria are applied inconsistently.",
+      "falsifiableBy": "Apply the same published criteria to comparable cases across political affiliations and examine contemporaneous FBI evaluations of its training.",
+      "evidence": [
+        {
+          "id": "claim_patel_ev1",
+          "sourceId": "src_fbi",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Documents the stated rationale and the specific context in which it arose. (October 1 announcement and glossary controversy)"
+        },
+        {
+          "id": "claim_patel_ev2",
+          "sourceId": "src_wm",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "An independently organized editorial process allowed qualified citation on antisemitism and hate symbols. This does not evaluate the FBI’s particular partnership. (Outcome by topic)"
+        }
+      ]
+    },
+    {
+      "id": "claim_adl_recoding",
+      "parentClaimId": "claim_adl_method",
+      "stance": "opposes",
+      "text": "Burley and ben Avraham argue that the ADL’s 2023 audit counted political speech they would exclude and sometimes supplied too little information to reproduce a decision.",
+      "claimant": {
+        "id": "claimant_shane_burley_and_jonah_ben_avraham",
+        "name": "Shane Burley and Jonah ben Avraham",
+        "kind": "institution",
+        "description": "Journalists reviewing incident descriptions for Jewish Currents.",
+        "source": "src_adlreprint"
+      },
+      "madeAt": 2024,
+      "steelman": "A headline increase can partly reflect a broader case definition or more sources of reports; repeatable comparisons need stable criteria and enough incident-level detail.",
+      "falsifiableBy": "Publish a de-identified sample with source context, have independent raters apply old and new protocols, and report agreement and the change in the time series.",
+      "evidence": [
+        {
+          "id": "claim_adl_recoding_ev1",
+          "sourceId": "src_adlreprint",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Identifies disagreement with ADL coding and reports cases lacking sufficient detail. (Findings and account of reassessment)"
+        },
+        {
+          "id": "claim_adl_recoding_ev2",
+          "sourceId": "src_wax",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Explains why apparently empirical disagreements can depend on different conceptual tests. (Abstract and discussion of disagreement)"
+        },
+        {
+          "id": "claim_adl_recoding_ev3",
+          "sourceId": "src_audit",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "ADL defends a broader substantive rule and excludes ordinary criticism; disagreement with that rule does not demonstrate that each contested incident was miscoded. (Methodology and exclusions)"
+        },
+        {
+          "id": "claim_adl_recoding_ev4",
+          "sourceId": "src_wm",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The separate editorial review retained qualified use on antisemitism. (Community conclusions)"
+        }
+      ]
+    }
+  ]
+}

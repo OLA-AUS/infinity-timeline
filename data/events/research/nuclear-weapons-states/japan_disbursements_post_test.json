@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "japan_disbursements_post_test",
+  "title": "Japanese aid disbursements in the year after the South Asian tests",
+  "summary": "Japan reported net bilateral ODA disbursements in calendar 1999 of US$634.02 million to India and US$169.74 million to Pakistan, in nominal dollars. These totals include grants, technical cooperation and net loan disbursements.",
+  "field": "economics",
+  "date": {
+    "earliest": 1999,
+    "latest": 2000,
+    "best": 1999.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_jppost"
+    ]
+  },
+  "topicIds": [
+    "aid_after_nuclear_milestones"
+  ],
+  "tags": [
+    "aid_comparison"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

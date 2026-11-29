@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "camp_accords",
+  "title": "Egypt and Israel sign Camp David frameworks",
+  "summary": "Anwar Sadat and Menachem Begin agreed to frameworks for regional peace and for a bilateral treaty, with Jimmy Carter as witness.",
+  "field": "politics",
+  "date": {
+    "earliest": 1978.709589,
+    "latest": 1978.712329,
+    "best": 1978.710959,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_camptext",
+      "src_camp"
+    ]
+  },
+  "topicIds": [
+    "why_us_aids_israel"
+  ],
+  "links": [
+    {
+      "to": "egypt_treaty",
+      "type": "led_to",
+      "note": "The framework set out negotiations toward this treaty.",
+      "sources": [
+        "src_camp",
+        "src_camptext"
+      ]
+    }
+  ],
+  "place": "Washington, D.C.",
+  "tags": [
+    "us_israel_diplomatic_milestones"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29",
+    "qid": "Q309204"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "first_test_dprk",
+  "title": "North Korea conducts its first nuclear test",
+  "summary": "The dated test chronology records the first nuclear explosion conducted by North Korea.",
+  "field": "science",
+  "date": {
+    "earliest": 2006.769863,
+    "latest": 2006.772603,
+    "best": 2006.771233,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_dates"
+    ]
+  },
+  "topicIds": [
+    "aid_after_nuclear_milestones"
+  ],
+  "place": "North Korea",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

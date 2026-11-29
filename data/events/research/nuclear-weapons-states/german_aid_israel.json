@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "german_aid_israel",
+  "title": "Wire service reports West German economic agreement",
+  "summary": "JTA reported a nominal DM140 million economic-aid agreement for Israel, including infrastructure, housing and development-bank lending. It described 1970 as the sixth consecutive year with that amount.",
+  "field": "economics",
+  "date": {
+    "earliest": 1970.616438,
+    "latest": 1970.619178,
+    "best": 1970.617808,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_germ70"
+    ]
+  },
+  "topicIds": [
+    "aid_after_nuclear_milestones"
+  ],
+  "dateNote": "Report date. This is a contemporary account of an agreement, without independently verified disbursements.",
+  "tags": [
+    "aid_comparison"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

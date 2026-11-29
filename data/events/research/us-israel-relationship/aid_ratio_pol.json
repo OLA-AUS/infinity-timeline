@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_ratio_pol",
+  "title": "Poland in the FY2023 US aid ledger",
+  "summary": "The ledger records nominal US$60,916,637 in FY2023 country-attributed obligations. Dividing by 36,687,353 residents or by calendar-2023 GDP of US$812,451,193,396.143 gives US$1.660 per resident and 0.007498% of GDP.",
+  "field": "economics",
+  "date": {
+    "earliest": 2023.745205,
+    "latest": 2023.747945,
+    "best": 2023.746575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_green",
+      "src_pop",
+      "src_gdp",
+      "src_defnato"
+    ]
+  },
+  "topicIds": [
+    "ally_comparison"
+  ],
+  "place": "Poland",
+  "dateNote": "US fiscal year ending September 30; ratios use calendar-year denominators. Country-attributed obligations omit region-coded programs, domestic troop and base costs, and assistance booked in other accounts. Population and GDP are published statistical estimates. NATO’s national and common funding measures are documented separately by the alliance.",
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "senate_sale_vote",
+  "title": "Senate rejects discharge of arms-sale disapproval resolution",
+  "summary": "The Senate rejected the motion to discharge S.J.Res.138 by 36 yeas to 63 nays. Sanders had sought votes on two separate sales.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.284932,
+    "latest": 2026.287671,
+    "best": 2026.286301,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pol",
+      "src_sand"
+    ]
+  },
+  "topicIds": [
+    "aid_future"
+  ],
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

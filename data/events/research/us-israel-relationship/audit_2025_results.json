@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "audit_2025_results",
+  "title": "ADL reports lower total for calendar 2025",
+  "summary": "ADL recorded 6,274 incidents for 2025, compared with 9,354 for 2024 under its audit rules.",
+  "field": "culture",
+  "date": {
+    "earliest": 2026.342466,
+    "latest": 2026.345205,
+    "best": 2026.343836,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ad25b",
+      "src_audit"
+    ]
+  },
+  "topicIds": [
+    "adl_reliability"
+  ],
+  "dateNote": "Publication date. The counts refer to January–December 2025.",
+  "tags": [
+    "adl_history"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_ratio_twn",
+  "title": "Taiwan in the FY2023 US aid ledger",
+  "summary": "The ledger records nominal US$135,308,540 in FY2023 country-attributed obligations. Dividing by 23,420,000 residents or by calendar-2023 GDP of US$755,300,000,000 gives US$5.777 per resident and 0.01791% of GDP.",
+  "field": "economics",
+  "date": {
+    "earliest": 2023.745205,
+    "latest": 2023.747945,
+    "best": 2023.746575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_green",
+      "src_twfact"
+    ]
+  },
+  "topicIds": [
+    "ally_comparison"
+  ],
+  "place": "Taiwan",
+  "dateNote": "US fiscal year ending September 30; ratios use calendar-year denominators. Country-attributed obligations omit region-coded programs, domestic troop and base costs, and assistance booked in other accounts. Taiwan denominators are rounded in the national publication.",
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

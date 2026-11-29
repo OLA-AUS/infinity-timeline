@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "phaseout",
+  "title": "CRS documents Netanyahu’s proposal to phase out aid",
+  "summary": "CRS reported that Netanyahu favored ending military grant aid over time and that joint investment was under discussion. It distinguished grant financing from cooperative programs and future appropriations.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.421918,
+    "latest": 2026.424658,
+    "best": 2026.423288,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_next"
+    ]
+  },
+  "topicIds": [
+    "taxpayer_value",
+    "aid_future"
+  ],
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

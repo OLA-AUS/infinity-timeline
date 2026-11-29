@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "uk_definition",
+  "title": "UK government adopts IHRA definition",
+  "summary": "The government publicly announced its adoption of the IHRA definition.",
+  "field": "culture",
+  "date": {
+    "earliest": 2016.945355,
+    "latest": 2016.948087,
+    "best": 2016.946721,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ih"
+    ]
+  },
+  "topicIds": [
+    "antisemitism_definitions"
+  ],
+  "place": "United Kingdom",
+  "tags": [
+    "adl_history"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

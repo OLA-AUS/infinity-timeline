@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "south_africa_termination",
+  "title": "South Africa decides to terminate weapons program",
+  "summary": "The IAEA verification team’s chronology dates the decision to terminate the nuclear weapons program to November.",
+  "field": "politics",
+  "date": {
+    "earliest": 1989.832877,
+    "latest": 1989.915068,
+    "best": 1989.873973,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_saver"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "south_africa_disassembly",
+      "type": "led_to",
+      "note": "The subsequent presidential order implemented the decision to end the program.",
+      "sources": [
+        "src_saver"
+      ]
+    }
+  ],
+  "place": "South Africa",
+  "tags": [
+    "states_that_gave_up_nuclear_weapons"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

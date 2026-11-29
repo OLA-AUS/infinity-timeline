@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "bulletin_in",
+  "title": "Nuclear Notebook publishes Indian arsenal estimate",
+  "summary": "The authors reported up to 190 assembled warheads.",
+  "field": "science",
+  "date": {
+    "earliest": 2026.687671,
+    "latest": 2026.690411,
+    "best": 2026.689041,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nbin",
+      "src_nbidx"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Publication date. See the article’s opening estimate.",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

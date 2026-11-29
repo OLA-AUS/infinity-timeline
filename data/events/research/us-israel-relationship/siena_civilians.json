@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "siena_civilians",
+  "title": "Times/Siena releases civilian-casualties item",
+  "summary": "The national release reported that 62% said Israel was doing too little to avoid civilian casualties. The question concerned military conduct.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.745205,
+    "latest": 2025.747945,
+    "best": 2025.746575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_siena"
+    ]
+  },
+  "topicIds": [],
+  "tags": [
+    "us_public_opinion_on_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

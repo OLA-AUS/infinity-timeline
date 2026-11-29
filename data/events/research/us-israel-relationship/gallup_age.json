@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gallup_age",
+  "title": "Gallup publishes sympathy by age",
+  "summary": "Percentages sympathizing more with Palestinians and Israelis, respectively, were 53% and 23% at ages 18–34, 46% and 28% at ages 35–54, and 31% and 49% at ages 55 and older.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.156164,
+    "latest": 2026.158904,
+    "best": 2026.157534,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gall",
+      "src_galltop"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Release date. Interviews ran February 2–16, 2026.",
+  "tags": [
+    "us_public_opinion_on_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

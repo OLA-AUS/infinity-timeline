@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "grant_talks",
+  "title": "Israeli official describes plans for successor agreement",
+  "summary": "Reporting attributed interest in a new ten-year security agreement to a senior Israeli defense official.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.071233,
+    "latest": 2026.073973,
+    "best": 2026.072603,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_next25"
+    ]
+  },
+  "topicIds": [
+    "aid_future"
+  ],
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

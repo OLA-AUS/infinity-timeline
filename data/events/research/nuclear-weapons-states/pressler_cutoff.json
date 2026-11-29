@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pressler_cutoff",
+  "title": "US cannot certify Pakistan under Pressler amendment",
+  "summary": "President George H. W. Bush did not make the required certification regarding Pakistan’s possession of a nuclear explosive device, restricting assistance under a Pakistan-specific law.",
+  "field": "politics",
+  "date": {
+    "earliest": 1990,
+    "latest": 1991,
+    "best": 1990.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_press"
+    ]
+  },
+  "topicIds": [
+    "nuclear_law_and_aid",
+    "aid_after_nuclear_milestones"
+  ],
+  "place": "United States",
+  "tags": [
+    "aid_law"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

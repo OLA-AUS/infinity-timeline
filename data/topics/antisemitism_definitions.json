@@ -1,0 +1,132 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "antisemitism_definitions",
+  "title": "Antisemitism, Israel and Zionism",
+  "question": "When does Israel-related advocacy or criticism become antisemitic under the competing definitions?",
+  "summary": "All three frameworks address hostility toward Jews, and each supplies a different test for certain Israel-related statements.",
+  "eventIds": [
+    "ihra_definition",
+    "uk_definition",
+    "nexus_definition",
+    "jda_definition",
+    "us_strategy_defs",
+    "open_university_definitions"
+  ],
+  "claims": [
+    {
+      "id": "claim_ihra_context",
+      "text": "IHRA’s examples allow denial of Jewish self-determination or an anti-Jewish double standard directed at Israel to be antisemitic, taking context into account.",
+      "claimant": {
+        "id": "claimant_international_holocaust_remembrance_alliance",
+        "name": "International Holocaust Remembrance Alliance",
+        "kind": "institution",
+        "description": "Intergovernmental organization that adopted the working definition.",
+        "source": "src_ihtext"
+      },
+      "madeAt": 2016,
+      "steelman": "Anti-Jewish hostility may be expressed through a nominally political target; looking at stereotypes, context and comparable treatment helps detect it.",
+      "falsifiableBy": "This is a normative boundary. Blind case comparisons can test whether its examples reliably identify anti-Jewish targeting while preserving ordinary criticism.",
+      "evidence": [
+        {
+          "id": "claim_ihra_context_ev1",
+          "sourceId": "src_ihtext",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Includes both the examples and an explicit qualification for comparable criticism of other countries. (Council motion reproducing definition and examples)"
+        },
+        {
+          "id": "claim_ihra_context_ev2",
+          "sourceId": "src_nx",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Also identifies collective blame and differential treatment specifically because a state is Jewish. (Examples 3, 4 and 7–9)"
+        },
+        {
+          "id": "claim_ihra_context_ev3",
+          "sourceId": "src_jd",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The signatories argue that constitutional alternatives and disproportionate political attention alone do not establish antisemitism. (Preamble and guidelines 12–15)"
+        }
+      ]
+    },
+    {
+      "id": "claim_jda_context",
+      "parentClaimId": "claim_ihra_context",
+      "stance": "refines",
+      "text": "The JDA signatories say opposition to Zionism as a form of nationalism or support for alternative equal-rights constitutional arrangements is not in itself antisemitic.",
+      "claimant": {
+        "id": "claimant_jerusalem_declaration_signatories",
+        "name": "Jerusalem Declaration signatories",
+        "kind": "institution",
+        "description": "Scholars issuing an alternative framework.",
+        "source": "src_jd"
+      },
+      "madeAt": 2021,
+      "steelman": "A claim about how a state should be organized can be judged separately from hostility toward its Jewish inhabitants or attacks on their equal rights.",
+      "falsifiableBy": "Evaluate common vignettes with explicit variations in equal rights, intent, anti-Jewish stereotypes and collective blame; agreement tests usability, not a moral definition’s truth.",
+      "evidence": [
+        {
+          "id": "claim_jda_context_ev1",
+          "sourceId": "src_jd",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Protects Jewish collective existence on terms of equality and allows disagreement about political arrangements. (Guidelines 6–15)"
+        },
+        {
+          "id": "claim_jda_context_ev2",
+          "sourceId": "src_nx",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Likewise rejects a categorical equation between political opposition and anti-Jewish hostility. (What is not antisemitic, items 1–4)"
+        },
+        {
+          "id": "claim_jda_context_ev3",
+          "sourceId": "src_ihtext",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Sets a different threshold in some cases, especially when opposition targets Jewish self-determination as such. (IHRA examples concerning self-determination and double standards)"
+        }
+      ]
+    },
+    {
+      "id": "claim_nexus_context",
+      "parentClaimId": "claim_ihra_context",
+      "stance": "refines",
+      "text": "Nexus says disproportionate attention to Israel is insufficient on its own, while targeting Jews collectively or denying self-determination because they are Jews is antisemitic.",
+      "claimant": {
+        "id": "claimant_nexus_task_force",
+        "name": "Nexus Task Force",
+        "kind": "institution",
+        "description": "Authors of the Nexus Document.",
+        "source": "src_nx"
+      },
+      "madeAt": 2021,
+      "steelman": "The relevant question is whether political conduct employs a rule specific to Jews or targets them as Jews; intensity alone has other explanations.",
+      "falsifiableBy": "Test whether coders can identify the specific anti-Jewish basis in blinded examples and distinguish otherwise identical political statements.",
+      "evidence": [
+        {
+          "id": "claim_nexus_context_ev1",
+          "sourceId": "src_nx",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Lists collective blame, discriminatory standards and examples of political speech. (What is and is not antisemitic)"
+        },
+        {
+          "id": "claim_nexus_context_ev2",
+          "sourceId": "src_jd",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Provides overlapping treatments of collective blame and political criticism. (Guidelines 6–15)"
+        },
+        {
+          "id": "claim_nexus_context_ev3",
+          "sourceId": "src_ihtext",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Invites attention to comparative treatment that may be probative even before motivation is explicit. (Double standards and self-determination examples)"
+        }
+      ]
+    }
+  ]
+}

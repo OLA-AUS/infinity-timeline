@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "bulletin_israel",
+  "title": "Nuclear Notebook publishes Israel estimate",
+  "summary": "Kristensen and Knight-Boyle estimate roughly 90 Israeli warheads in the Bulletin. The authors work on the FAS project and describe substantial uncertainty.",
+  "field": "science",
+  "date": {
+    "earliest": 2026.857534,
+    "latest": 2026.860274,
+    "best": 2026.858904,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_bull",
+      "src_fas"
+    ]
+  },
+  "topicIds": [
+    "nuclear_ambiguity"
+  ],
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

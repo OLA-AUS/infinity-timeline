@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "iron_dome_coproduction",
+  "title": "US and Israel agree on Iron Dome co-production",
+  "summary": "The agreement enabled US manufacture of components and US Missile Defense Agency access to technology. CRS reports a US workshare of 30% in 2023 testimony, a measure specific to Iron Dome.",
+  "field": "technology",
+  "date": {
+    "earliest": 2014.161644,
+    "latest": 2014.246575,
+    "best": 2014.20411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_aid"
+    ]
+  },
+  "topicIds": [
+    "taxpayer_value"
+  ],
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

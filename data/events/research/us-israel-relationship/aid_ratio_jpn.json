@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_ratio_jpn",
+  "title": "Japan in the FY2023 US aid ledger",
+  "summary": "The ledger records nominal US$1,679,269 in FY2023 country-attributed obligations. Dividing by 124,516,650 residents or by calendar-2023 GDP of US$4,384,854,269,961.93 gives US$0.01349 per resident and 0.00003830% of GDP.",
+  "field": "economics",
+  "date": {
+    "earliest": 2023.745205,
+    "latest": 2023.747945,
+    "best": 2023.746575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_green",
+      "src_pop",
+      "src_gdp"
+    ]
+  },
+  "topicIds": [
+    "ally_comparison"
+  ],
+  "place": "Japan",
+  "dateNote": "US fiscal year ending September 30; ratios use calendar-year denominators. Country-attributed obligations omit region-coded programs, domestic troop and base costs, and assistance booked in other accounts. Population and GDP are published statistical estimates.",
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

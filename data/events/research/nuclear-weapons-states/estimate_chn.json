@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "estimate_chn",
+  "title": "China warhead estimate in January 2026",
+  "summary": "SIPRI estimated a total inventory of 620 warheads, including a military stockpile of 620. FAS separately published 620 and 620 in those same columns, with overlapping researchers.",
+  "field": "science",
+  "date": {
+    "earliest": 2026,
+    "latest": 2026.084932,
+    "best": 2026.042466,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_nuke",
+      "src_fas",
+      "src_sipauthor"
+    ]
+  },
+  "topicIds": [],
+  "place": "China",
+  "dateNote": "Snapshot month, not a date on which weapons were acquired. Total inventory includes retired intact weapons awaiting dismantlement; stockpile is the military inventory.",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

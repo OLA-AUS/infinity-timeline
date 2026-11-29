@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "guarantee_delay",
+  "title": "Bush asks Congress to delay loan guarantees",
+  "summary": "Bush publicly defended a requested 120-day delay on a nominal $10 billion guarantee proposal for immigrant resettlement, citing pending peace diplomacy.",
+  "field": "politics",
+  "date": {
+    "earliest": 1991.69589,
+    "latest": 1991.69863,
+    "best": 1991.69726,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_loan"
+    ]
+  },
+  "topicIds": [],
+  "tags": [
+    "us_aid_to_israel",
+    "us_israel_diplomatic_milestones"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

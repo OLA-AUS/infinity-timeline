@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ukraine_monitoring",
+  "title": "GAO evaluates wartime end-use monitoring in Ukraine",
+  "summary": "GAO found that the Pentagon changed monitoring to operate during the war and had yet to assess sufficiently how the revised approach addressed equipment loss or misuse.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024,
+    "latest": 2025,
+    "best": 2024.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ukiga"
+    ]
+  },
+  "topicIds": [
+    "ally_comparison"
+  ],
+  "place": "Ukraine",
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

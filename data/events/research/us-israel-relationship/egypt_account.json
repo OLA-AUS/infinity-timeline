@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "egypt_account",
+  "title": "Automatic early disbursement ends for Egypt",
+  "summary": "CRS reports that Egypt received early transfer of FMF to an interest-bearing account in FY2001–2011. FY2012 certification provisions ended automatic early disbursement while allowing interest on previously deposited funds.",
+  "field": "economics",
+  "date": {
+    "earliest": 2011.747945,
+    "latest": 2012.748634,
+    "best": 2012.24829,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_egyterms"
+    ]
+  },
+  "topicIds": [
+    "ally_comparison"
+  ],
+  "place": "Egypt",
+  "dateNote": "Fiscal-year observation.",
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

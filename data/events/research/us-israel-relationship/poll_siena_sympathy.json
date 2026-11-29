@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "poll_siena_sympathy",
+  "title": "NYT/Siena reports sympathy and combined aid preferences",
+  "summary": "Reporting on the September 22–27 registered-voter poll gives 35% siding with Palestinians and 34% with Israel; 51% opposed and 39% favored combined economic and military support. Among 18–29-year-olds 61% sided with Palestinians; Democrats favored Palestinians over Israel 54% to 13%, and Republicans favored Israel over Palestinians 64% to 9%.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.745205,
+    "latest": 2025.747945,
+    "best": 2025.746575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_sienac",
+      "src_siena"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "The one-point overall difference is smaller than the reported margin of error. Subgroups and aid item come from the secondary report.",
+  "tags": [
+    "us_public_opinion_on_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

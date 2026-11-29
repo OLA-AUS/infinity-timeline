@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "first_test_pakistan",
+  "title": "Pakistan conducts its first nuclear test",
+  "summary": "The dated test chronology records the first nuclear explosion conducted by Pakistan.",
+  "field": "science",
+  "date": {
+    "earliest": 1998.40274,
+    "latest": 1998.405479,
+    "best": 1998.40411,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_resmand",
+      "src_dates"
+    ]
+  },
+  "topicIds": [],
+  "place": "Pakistan",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

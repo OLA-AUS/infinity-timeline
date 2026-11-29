@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gallup_sympathy",
+  "title": "Gallup publishes 2026 sympathy measure",
+  "summary": "In Gallup’s 2026 poll, 41% sympathized more with Palestinians and 36% with Israelis, a difference within sampling error; in 2025 the respective figures were 33% and 46%. In 2026 the respective figures were 65% and 17% among Democrats, 41% and 30% among independents, and 13% and 70% among Republicans.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.156164,
+    "latest": 2026.158904,
+    "best": 2026.157534,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gall",
+      "src_galltop"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Release date. Interviews ran February 2–16, 2026.",
+  "tags": [
+    "us_public_opinion_on_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

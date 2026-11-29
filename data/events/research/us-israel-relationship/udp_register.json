@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "udp_register",
+  "title": "United Democracy Project registers with the FEC",
+  "summary": "The FEC lists UDP as an independent-expenditure-only committee; FactCheck.org identifies it as AIPAC’s affiliated super PAC.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.005479,
+    "latest": 2022.008219,
+    "best": 2022.006849,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_udp",
+      "src_aipfin"
+    ]
+  },
+  "topicIds": [],
+  "tags": [
+    "lobbying_and_elections"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

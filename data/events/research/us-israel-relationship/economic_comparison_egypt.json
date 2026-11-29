@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "economic_comparison_egypt",
+  "title": "CRS reports implementation of Egypt aid conditions",
+  "summary": "CRS reports a nominal US$750 million in Egypt FMF withheld or reprogrammed for FY2020–2023 under annual appropriations provisions. This is an implementation measure separate from Israel’s unit-level Leahy process.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.150685,
+    "latest": 2026.153425,
+    "best": 2026.152055,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_oecd",
+      "src_aid"
+    ]
+  },
+  "topicIds": [
+    "ally_comparison"
+  ],
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

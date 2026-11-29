@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "audit_change",
+  "title": "ADL expands criteria for certain Israel-related incidents",
+  "summary": "ADL dates a change in classification to the period beginning with the Hamas attack: its audit includes some expressions opposing Zionism and some endorsements of violence while excluding general policy criticism.",
+  "field": "culture",
+  "date": {
+    "earliest": 2023.764384,
+    "latest": 2023.767123,
+    "best": 2023.765753,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_audit"
+    ]
+  },
+  "topicIds": [
+    "adl_reliability"
+  ],
+  "dateNote": "ADL gives this date as the boundary for coding incidents, not necessarily the day a protocol was authorized.",
+  "tags": [
+    "adl_history"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

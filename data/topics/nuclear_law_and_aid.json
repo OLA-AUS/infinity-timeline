@@ -1,0 +1,118 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "nuclear_law_and_aid",
+  "title": "Nuclear opacity and US aid law",
+  "question": "Does public silence preserve aid, and what activates the sanctions statutes?",
+  "summary": "The statute, a presidential finding, a waiver and a court’s jurisdiction are separate matters.",
+  "eventIds": [
+    "symington_original",
+    "glenn_original",
+    "revision_nppa",
+    "pressler_cutoff",
+    "testing_sanctions",
+    "waiver_1998",
+    "waiver_1999",
+    "waiver_2001",
+    "smith_dismissed",
+    "smith_affirmed"
+  ],
+  "claims": [
+    {
+      "id": "claim_smith_aid",
+      "text": "Smith alleged that successive administrations unlawfully provided aid to Israel despite nuclear activities he said should trigger US sanctions.",
+      "claimant": {
+        "id": "claimant_grant_f_smith",
+        "name": "Grant F. Smith",
+        "kind": "person",
+        "description": "Public-interest researcher and plaintiff in Smith v. United States.",
+        "source": "src_case2"
+      },
+      "madeAt": 2016,
+      "steelman": "If covered conduct occurred after the applicable date and the legally required findings were made, sanctions attach unless a valid exception or waiver permits aid; official silence could make scrutiny difficult.",
+      "falsifiableBy": "Identify the precise covered act, date, presidential determination, funding account and applicable waiver or exception, then obtain a merits ruling in a case with jurisdiction.",
+      "evidence": [
+        {
+          "id": "claim_smith_aid_ev1",
+          "sourceId": "src_case2",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Records the plaintiff’s own pleaded theory. (pp. 1–3, allegations and requested relief)"
+        },
+        {
+          "id": "claim_smith_aid_ev2",
+          "sourceId": "src_glenn",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Requires sanctions after a presidential determination of specified conduct, subject to the statute’s exceptions. (Subsection (b)(1)–(2))"
+        },
+        {
+          "id": "claim_smith_aid_ev3",
+          "sourceId": "src_defbrief",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Government argues that the determination is presidential, can remain nonpublic and the statute creates no private enforcement right. (Statement of the Case, § 2799aa-1 discussion)"
+        },
+        {
+          "id": "claim_smith_aid_ev4",
+          "sourceId": "src_sym",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "A separate enrichment-transfer provision requires specified conduct and dates. Possession alone establishes neither transfer nor determination. (Subsections (a)–(b))"
+        }
+      ]
+    },
+    {
+      "id": "claim_us_discretion",
+      "parentClaimId": "claim_smith_aid",
+      "stance": "opposes",
+      "text": "The United States argued in Smith that the law leaves whether and how to make a determination to the President and grants no private cause of action.",
+      "claimant": {
+        "id": "claimant_united_states_department_of_justice",
+        "name": "United States Department of Justice",
+        "kind": "government",
+        "description": "Counsel defending the federal government in the appeal.",
+        "source": "src_defbrief"
+      },
+      "madeAt": 2017,
+      "steelman": "The statutory trigger is a presidential determination concerning enumerated conduct, not a journalist’s report, an arsenal estimate or mere public acknowledgment. The judgment resolved standing.",
+      "falsifiableBy": "A controlling merits judgment imposing a mandatory finding on comparable facts, or declassified evidence of an unwaived qualifying determination, would challenge a broad application of this defense.",
+      "evidence": [
+        {
+          "id": "claim_us_discretion_ev1",
+          "sourceId": "src_defbrief",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Sets out executive discretion and the distinction between executive findings and public statements. (Statement of the Case and Argument)"
+        },
+        {
+          "id": "claim_us_discretion_ev2",
+          "sourceId": "src_glenn",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Subsection (a) allows annual certification on nonproliferation or common-defense grounds with a 30-day disapproval window. For (b)(1)(A)–(B), including detonation, the specified waiver requires authorizing legislation and presidential certification. (§2799aa-1(a)(2)–(3), (b)(1), (4)–(6))"
+        },
+        {
+          "id": "claim_us_discretion_ev3",
+          "sourceId": "src_case2",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Smith alleged the conduct and continuing provision of aid should require an affirmative determination. (pp. 1–3)"
+        },
+        {
+          "id": "claim_us_discretion_ev4",
+          "sourceId": "src_press",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Actual determinations triggered concrete sanctions, which required distinct legal routes for relief. (1998 tests and relief legislation)"
+        },
+        {
+          "id": "claim_us_discretion_ev5",
+          "sourceId": "src_sym",
+          "direction": "for",
+          "relevance": 0.94,
+          "note": "Relief requires certification of serious harm to vital US interests and reliable non-acquisition assurances. Congress can disapprove within 30 calendar days. (§2799aa(a) and (b)(1)–(2), qualifying enrichment transfers)"
+        }
+      ]
+    }
+  ]
+}

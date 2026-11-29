@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "india_test_series",
+  "title": "India conducts its 1998 tests",
+  "summary": "The UN Security Council identified Indian tests on May 11 and May 13, distinct from its first test in 1974.",
+  "field": "science",
+  "date": {
+    "earliest": 1998.356164,
+    "latest": 1998.358904,
+    "best": 1998.357534,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_resmand",
+      "src_dates"
+    ]
+  },
+  "end": {
+    "earliest": 1998.361644,
+    "latest": 1998.364384,
+    "best": 1998.363014,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_resmand",
+      "src_dates"
+    ]
+  },
+  "topicIds": [],
+  "place": "India",
+  "dateNote": "Start and end are the two dates identified by the Council.",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

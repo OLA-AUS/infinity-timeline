@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "first_mou",
+  "title": "Clinton administration’s first ten-year aid framework",
+  "summary": "The FY1999–2008 framework pledged at least nominal US$26.7 billion in military and economic aid, including $21.3 billion military, with economic aid phased down.",
+  "field": "politics",
+  "date": {
+    "earliest": 1999,
+    "latest": 2000,
+    "best": 1999.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_aid",
+      "src_next"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "CRS dates the series to 1999 and cites a July 19 joint statement. The fiscal coverage began before that statement; the statement date is not used as a signing date.",
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

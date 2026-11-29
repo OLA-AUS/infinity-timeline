@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "shipment_pause",
+  "title": "Biden administration pauses a bomb shipment",
+  "summary": "The administration paused one shipment of 500- and 2,000-pound bombs amid concerns about use in Rafah. It later released the smaller bombs while retaining the hold on the larger ones through the end of Biden’s term.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.330601,
+    "latest": 2024.415301,
+    "best": 2024.372951,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_aid"
+    ]
+  },
+  "topicIds": [
+    "aid_future"
+  ],
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

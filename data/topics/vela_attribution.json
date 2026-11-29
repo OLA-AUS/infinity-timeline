@@ -1,0 +1,150 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "vela_attribution",
+  "title": "The Vela incident",
+  "question": "Was the September 1979 event nuclear, and what identifies the responsible party?",
+  "summary": "The satellite observation, the physical cause and the identity of a testing government have different evidentiary bases.",
+  "eventIds": [
+    "vela_flash",
+    "vela_panel",
+    "vela_diplomatic_reply"
+  ],
+  "claims": [
+    {
+      "id": "claim_vela_test",
+      "text": "De Geer and Wright argue that evidence independent of the original optical signal supports a nuclear explosion.",
+      "claimant": {
+        "id": "claimant_lars_erik_de_geer_and_christopher_m_wright",
+        "name": "Lars-Erik De Geer and Christopher M. Wright",
+        "kind": "institution",
+        "description": "Authors of a study in Science & Global Security.",
+        "source": "src_velasci"
+      },
+      "madeAt": 2018,
+      "steelman": "Several separately acquired records can jointly support an event explanation even when each individual record has background ambiguity.",
+      "falsifiableBy": "Recover independently authenticated contemporaneous measurements or archives that discriminate between an explosion and a satellite-origin event, with attention to alternative sources and provenance.",
+      "evidence": [
+        {
+          "id": "claim_vela_test_ev1",
+          "sourceId": "src_velasci",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Evaluates environmental and geophysical evidence independently of the basic optical observation. (Abstract and conclusions)"
+        },
+        {
+          "id": "claim_vela_test_ev2",
+          "sourceId": "src_vela2",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Records an early CIA judgment favoring a test. It does not establish the operator. (Document 5 and editors’ account)"
+        },
+        {
+          "id": "claim_vela_test_ev3",
+          "sourceId": "src_ruina",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Government-appointed panel judged the non-nuclear explanation more likely, citing anomalies and inadequate corroboration. (Summary of findings, points 1–4)"
+        },
+        {
+          "id": "claim_vela_test_ev4",
+          "sourceId": "src_den",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "South Africa’s Atomic Energy Board reported that its monitoring did not support a regional atmospheric event. (Annex I)"
+        }
+      ]
+    },
+    {
+      "id": "claim_vela_non_nuclear",
+      "parentClaimId": "claim_vela_test",
+      "stance": "opposes",
+      "text": "The Ruina panel concluded that the Vela signal probably had a non-nuclear origin, while retaining the possibility of an explosion.",
+      "claimant": {
+        "id": "claimant_us_ad_hoc_panel_on_the_22_september_event",
+        "name": "US Ad Hoc Panel on the 22 September Event",
+        "kind": "institution",
+        "description": "Scientific panel chaired by Jack Ruina.",
+        "source": "src_ruina"
+      },
+      "madeAt": 1980,
+      "steelman": "The signal differed in relevant respects from known detections and the panel found inadequate independent corroboration in the material then available. An unexplained satellite event remained plausible.",
+      "falsifiableBy": "Independent records tied reliably to that time and place, or an authenticated state test record, could overturn the panel’s probabilistic judgment.",
+      "evidence": [
+        {
+          "id": "claim_vela_non_nuclear_ev1",
+          "sourceId": "src_ruina",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "States its likelihood judgment and residual uncertainty. (Summary, findings 1–4)"
+        },
+        {
+          "id": "claim_vela_non_nuclear_ev2",
+          "sourceId": "src_den",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Records contemporary monitoring and the assessment offered by a potentially interested state. (Annex I, Atomic Energy Board statement)"
+        },
+        {
+          "id": "claim_vela_non_nuclear_ev3",
+          "sourceId": "src_velasci",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Later reviewers identify additional evidence favoring a nuclear interpretation. (Abstract and conclusions)"
+        },
+        {
+          "id": "claim_vela_non_nuclear_ev4",
+          "sourceId": "src_vela2",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "A contemporary intelligence assessment favored a test. (Document 5)"
+        }
+      ]
+    },
+    {
+      "id": "claim_vela_israel",
+      "parentClaimId": "claim_vela_test",
+      "stance": "refines",
+      "text": "Carter privately recorded a growing belief among some scientists that the event was an Israeli test near southern Africa.",
+      "claimant": {
+        "id": "claimant_jimmy_carter",
+        "name": "Jimmy Carter",
+        "kind": "person",
+        "description": "US president recording an assessment in his diary.",
+        "source": "src_vela"
+      },
+      "madeAt": 1980,
+      "steelman": "A contemporaneous private assessment deserves consideration alongside retrospective histories, but belief about the operator requires evidence beyond a nuclear signature.",
+      "falsifiableBy": "Authenticated national test orders, contemporaneous operational logs, or independently corroborated participant evidence identifying a state would distinguish attribution from speculation.",
+      "evidence": [
+        {
+          "id": "claim_vela_israel_ev1",
+          "sourceId": "src_vela",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Identifies Carter’s exact level of confidence and the suggested operator. (Discussion of Carter diary entry for February 27, 1980)"
+        },
+        {
+          "id": "claim_vela_israel_ev2",
+          "sourceId": "src_vela2",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Supports the premise that a test was considered likely by some officials, without identifying who conducted it. (Introduction, intelligence judgments)"
+        },
+        {
+          "id": "claim_vela_israel_ev3",
+          "sourceId": "src_ruina",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "A non-nuclear event would rule out state test attribution. (Summary, finding 4)"
+        },
+        {
+          "id": "claim_vela_israel_ev4",
+          "sourceId": "src_den",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "South Africa said it had no knowledge of a nuclear explosion in the region; denial is evidence of its stated position. (Annex I, South African reply)"
+        }
+      ]
+    }
+  ]
+}

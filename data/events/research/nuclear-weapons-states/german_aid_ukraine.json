@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "german_aid_ukraine",
+  "title": "OECD records German assistance around Ukraine’s disarmament",
+  "summary": "The OECD’s Ukraine table reports Germany’s net official aid disbursements of US$233.4 million in 1993, $138.6 million in 1994, $55.9 million in 1995 and $67.6 million in 1996, in nominal dollars. These are annual flows to a transition economy, distinct from US fiscal-year obligations.",
+  "field": "economics",
+  "date": {
+    "earliest": 1998,
+    "latest": 1999,
+    "best": 1998.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_oecdhist"
+    ]
+  },
+  "topicIds": [
+    "aid_after_nuclear_milestones"
+  ],
+  "dateNote": "Dates the statistical publication. See Ukraine, table 2, net official aid disbursements, printed p. 255.",
+  "tags": [
+    "aid_comparison"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

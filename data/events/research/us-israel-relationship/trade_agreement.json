@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "trade_agreement",
+  "title": "US–Israel free trade agreement enters into force",
+  "summary": "The bilateral agreement became the first US free trade agreement to enter into force.",
+  "field": "economics",
+  "date": {
+    "earliest": 1985.630137,
+    "latest": 1985.668493,
+    "best": 1985.649315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_fta",
+      "src_commercefta",
+      "src_ftatext",
+      "src_wipofta"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "The USTR treaty cover and WIPO record August 19. The US Commerce implementation guidance says the agreement took effect September 1. The interval preserves both dates.",
+  "tags": [
+    "us_israel_diplomatic_milestones"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

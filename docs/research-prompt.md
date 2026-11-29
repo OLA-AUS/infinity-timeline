@@ -147,4 +147,6 @@ Reply with **one JSON object** per bundle, in a single code block, exactly in th
    - **Claims:** include topics where people make competing claims about these movements, with each side's sources.
 7. **Other cultural shift moments** you find the sources treat as turning points: e.g. television's arrival, the birth control pill, the Walkman/iPod, the first website, the first text message, the first selfie, the first viral video, and the first livestreamed event.
 
+8. **The US–Israel relationship** (aid, MOUs, lobbying, the ADL, public opinion) and 9. **Nuclear-weapons states** (declared and undeclared arsenals, US non-proliferation law and aid). Imported 29 Nov 2026; 10. **Other alliances and aid** is still to do.
+
 Start with Bundle 1 unless told otherwise. Aim for completeness within the bundle. If it's too big for one reply, split it (e.g. "Bundle 3a: firsts and consoles") and say what's left.

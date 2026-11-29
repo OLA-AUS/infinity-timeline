@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "bulletin_kp",
+  "title": "Nuclear Notebook publishes North Korean arsenal estimate",
+  "summary": "The authors reported possibly around 50 assembled warheads.",
+  "field": "science",
+  "date": {
+    "earliest": 2024.535519,
+    "latest": 2024.538251,
+    "best": 2024.536885,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nbkp",
+      "src_nbidx"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Publication date. See the article’s opening estimate.",
+  "tags": [
+    "nuclear_armed_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

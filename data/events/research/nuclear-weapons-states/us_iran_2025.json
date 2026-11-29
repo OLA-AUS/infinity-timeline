@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iran_2025",
+  "title": "United States strikes Iranian nuclear sites",
+  "summary": "The United States struck Iranian nuclear sites; Tehran told the UN the sites were peaceful and the attacks unlawful. Damage assessments and the parties’ legal rationales are separate questions.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.471233,
+    "latest": 2025.473973,
+    "best": 2025.472603,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_iranuk",
+      "src_irgov",
+      "src_iran"
+    ]
+  },
+  "topicIds": [],
+  "place": "Iran",
+  "dateNote": "June 22 local date in Iran.",
+  "tags": [
+    "iran_program"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

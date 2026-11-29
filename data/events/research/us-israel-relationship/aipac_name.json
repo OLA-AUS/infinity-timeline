@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aipac_name",
+  "title": "Predecessor committee takes the AIPAC name",
+  "summary": "The American Zionist Committee for Public Affairs became the American Israel Public Affairs Committee.",
+  "field": "politics",
+  "date": {
+    "earliest": 1959,
+    "latest": 1960,
+    "best": 1959.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_aip"
+    ]
+  },
+  "topicIds": [],
+  "tags": [
+    "lobbying_and_elections"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

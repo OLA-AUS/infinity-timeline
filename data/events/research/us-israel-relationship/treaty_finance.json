@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "treaty_finance",
+  "title": "Congress authorizes financing for both treaty partners",
+  "summary": "In nominal US dollars, Public Law 96-35 authorized loan guarantees covering up to $2.2 billion of principal for Israel and $1.5 billion for Egypt. It separately authorized up to $800 million for replacement air bases in Israel and $300 million in economic support for Egypt.",
+  "field": "politics",
+  "date": {
+    "earliest": 1979.547945,
+    "latest": 1979.550685,
+    "best": 1979.549315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_s79"
+    ]
+  },
+  "topicIds": [
+    "why_us_aids_israel"
+  ],
+  "place": "Washington, D.C.",
+  "tags": [
+    "us_aid_to_israel",
+    "us_israel_diplomatic_milestones"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

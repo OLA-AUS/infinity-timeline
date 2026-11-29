@@ -1,0 +1,190 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "why_us_aids_israel",
+  "title": "Why does the United States aid Israel?",
+  "question": "How much do strategy, organized domestic politics and shared values explain?",
+  "summary": "The explanations can operate together. Their relative causal importance is disputed.",
+  "eventIds": [
+    "hawk_offer",
+    "camp_accords",
+    "treaty_finance",
+    "lobby_paper",
+    "lieberman_reply",
+    "third_mou",
+    "udp_primary_2024",
+    "cufi_found"
+  ],
+  "claims": [
+    {
+      "id": "claim_lobby_dominant",
+      "text": "Mearsheimer and Walt attribute the unusual scale and persistence of US support principally to domestic political activity by a coalition advocating close ties with Israel.",
+      "claimant": {
+        "id": "claimant_john_j_mearsheimer_and_stephen_m_walt",
+        "name": "John J. Mearsheimer and Stephen M. Walt",
+        "kind": "institution",
+        "description": "Political scientists at Chicago and Harvard.",
+        "source": "src_mw"
+      },
+      "madeAt": 2006,
+      "steelman": "Organized donors, activists and advocates can raise the cost of dissent even without winning every vote; agenda control would leave fewer observable confrontations.",
+      "falsifiableBy": "Compare similar decisions with different strategic stakes and independently measured lobbying pressure, including failed interventions and earlier presidential preferences.",
+      "evidence": [
+        {
+          "id": "claim_lobby_dominant_ev1",
+          "sourceId": "src_mw",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The authors lay out their mechanism and distinguish organized activity from the US population as a whole. (Working paper pp. 1–3 and sections on Congress)"
+        },
+        {
+          "id": "claim_lobby_dominant_ev2",
+          "sourceId": "src_p24",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Direct evidence that an aligned committee paid to oppose a candidate. The filing alone cannot show that spending determined the outcome. (Schedule E p. 1, NY-16)"
+        },
+        {
+          "id": "claim_lobby_dominant_ev3",
+          "sourceId": "src_crit",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Lieberman finds direct causal evidence weak and the claim about boundaries of debate more plausible. (Abstract, causal logic and congressional influence)"
+        },
+        {
+          "id": "claim_lobby_dominant_ev4",
+          "sourceId": "src_loan",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Bush publicly sought a delay despite organized opposition, illustrating executive autonomy. (Opening statement on the requested delay)"
+        }
+      ]
+    },
+    {
+      "id": "claim_lobby_critique",
+      "parentClaimId": "claim_lobby_dominant",
+      "stance": "opposes",
+      "text": "Lieberman argues that the evidence does not establish lobbying as the primary cause of US policy, although influence on permissible debate is plausible.",
+      "claimant": {
+        "id": "claimant_robert_c_lieberman",
+        "name": "Robert C. Lieberman",
+        "kind": "person",
+        "description": "Political scientist at Columbia at publication.",
+        "source": "src_crit"
+      },
+      "madeAt": 2009,
+      "steelman": "When a government and lobby agree beforehand, a favorable outcome cannot identify who changed whose mind.",
+      "falsifiableBy": "Contemporaneous decision records showing policymakers repeatedly reversing decisions solely following independently measured pressure would weaken the critique.",
+      "evidence": [
+        {
+          "id": "claim_lobby_critique_ev1",
+          "sourceId": "src_crit",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Tests causal logic, quality of evidence and fit with research on domestic institutions. (Abstract)"
+        },
+        {
+          "id": "claim_lobby_critique_ev2",
+          "sourceId": "src_s79",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Congress financed both sides of a US-mediated peace settlement, consistent with a diplomatic purpose. (Sections 2–5)"
+        },
+        {
+          "id": "claim_lobby_critique_ev3",
+          "sourceId": "src_mw",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Authors present intervention and agenda-setting cases that a purely strategic account would need to explain. (Congress and executive-branch discussion)"
+        }
+      ]
+    },
+    {
+      "id": "claim_shared_values",
+      "text": "Netanyahu describes the relationship as grounded in common values, reinforced by common interests and broad American political support.",
+      "claimant": {
+        "id": "claimant_benjamin_netanyahu",
+        "name": "Benjamin Netanyahu",
+        "kind": "person",
+        "description": "Israeli prime minister speaking alongside the US president.",
+        "source": "src_obama"
+      },
+      "madeAt": 2016,
+      "steelman": "Shared political commitments could sustain support when an immediate military benefit is hard to identify; intelligence cooperation can reinforce that attachment.",
+      "falsifiableBy": "Compare public and elite support across similarly situated partners, including periods of institutional disagreement and strategic divergence.",
+      "evidence": [
+        {
+          "id": "claim_shared_values_ev1",
+          "sourceId": "src_obama",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "He explicitly identifies values, security and intelligence cooperation. (Netanyahu opening remarks)"
+        },
+        {
+          "id": "claim_shared_values_ev2",
+          "sourceId": "src_cufi",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Durbin documents a distinct religious constituency whose beliefs motivate advocacy. (Origins and Development)"
+        },
+        {
+          "id": "claim_shared_values_ev3",
+          "sourceId": "src_gall",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The public coalition is highly uneven in 2026, limiting any inference of a uniform values consensus. (Party and age breakdowns)"
+        },
+        {
+          "id": "claim_shared_values_ev4",
+          "sourceId": "src_mw",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The authors dispute the explanatory sufficiency of values and strategy. (Moral justification and strategic asset sections)"
+        }
+      ]
+    },
+    {
+      "id": "claim_strategic_case",
+      "text": "Blackwill and Slocombe argue that Israeli intelligence, counterterrorism expertise and defense cooperation yield concrete US strategic benefits.",
+      "claimant": {
+        "id": "claimant_robert_d_blackwill_and_walter_b_slocombe",
+        "name": "Robert D. Blackwill and Walter B. Slocombe",
+        "kind": "institution",
+        "description": "Former US officials writing for the Washington Institute.",
+        "source": "src_strat"
+      },
+      "madeAt": 2011,
+      "steelman": "Information acquired by a local partner and technology acquired through joint programs may cost less or be unavailable through unilateral US operations.",
+      "falsifiableBy": "Compare declassified outcomes and the cost of alternative partnerships against measurable benefits, including cases in which Israeli and US objectives diverged.",
+      "evidence": [
+        {
+          "id": "claim_strategic_case_ev1",
+          "sourceId": "src_strat",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Explicitly identifies intelligence sharing and defense cooperation. (Summary, paragraph on contributions)"
+        },
+        {
+          "id": "claim_strategic_case_ev2",
+          "sourceId": "src_aid",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Documents an actual US use case for joint development. (Iron Dome and US Marines testing components)"
+        },
+        {
+          "id": "claim_strategic_case_ev3",
+          "sourceId": "src_mw",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Mearsheimer and Walt question whether cooperation offsets regional costs. (Strategic asset or liability discussion)"
+        },
+        {
+          "id": "claim_strategic_case_ev4",
+          "sourceId": "src_next",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Even a valuable security relationship need not require the same level of US grant financing. (Israel’s Proposal to Phase Out US Military Aid)"
+        }
+      ]
+    }
+  ]
+}

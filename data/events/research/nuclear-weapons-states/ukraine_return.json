@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ukraine_return",
+  "title": "Ukraine announces transfer of last nuclear warhead",
+  "summary": "Ukraine announced completion of its transfer of former Soviet nuclear warheads to Russia.",
+  "field": "politics",
+  "date": {
+    "earliest": 1996.415301,
+    "latest": 1996.418033,
+    "best": 1996.416667,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_bud",
+      "src_transfers"
+    ]
+  },
+  "topicIds": [],
+  "place": "Ukraine",
+  "tags": [
+    "states_that_gave_up_nuclear_weapons"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

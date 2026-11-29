@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "adl_staff_change",
+  "title": "ADL technology center director announces departure",
+  "summary": "Yaël Eisenstat publicly announced her departure from the ADL and a move to work on election integrity.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024,
+    "latest": 2024.084699,
+    "best": 2024.04235,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_adlstaff"
+    ]
+  },
+  "topicIds": [
+    "adl_reliability"
+  ],
+  "tags": [
+    "adl_history"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

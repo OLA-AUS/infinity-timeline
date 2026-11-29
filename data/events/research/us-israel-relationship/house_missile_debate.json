@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "house_missile_debate",
+  "title": "House debates Greene amendment on missile-defense funding",
+  "summary": "Marjorie Taylor Greene proposed striking nominal US$500 million for cooperative missile defense. Ken Calvert opposed the amendment, citing protection and US co-production.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.539726,
+    "latest": 2025.542466,
+    "best": 2025.541096,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_greene"
+    ]
+  },
+  "topicIds": [
+    "taxpayer_value"
+  ],
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

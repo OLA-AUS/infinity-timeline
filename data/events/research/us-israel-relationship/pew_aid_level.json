@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pew_aid_level",
+  "title": "Pew measures how Americans assess the amount of military aid",
+  "summary": "In interviews September 22–28, 33% said the US provided too much military aid to Israel, including 53% of Democrats and Democratic leaners and 10% of Republicans and Republican leaners. By age the figures were 42% at 18–29, 39% at 30–49, 26% at 50–64 and 24% at 65 or older.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.753425,
+    "latest": 2025.756164,
+    "best": 2025.754795,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pew25p"
+    ]
+  },
+  "topicIds": [
+    "aid_future"
+  ],
+  "tags": [
+    "us_public_opinion_on_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

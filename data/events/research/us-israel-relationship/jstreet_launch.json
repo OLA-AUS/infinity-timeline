@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "jstreet_launch",
+  "title": "J Street launches as a US advocacy organization",
+  "summary": "Contemporaneous reporting describes its launch as an alternative voice in US advocacy on Israel. Its associated federal PAC dates its origins to the same year.",
+  "field": "politics",
+  "date": {
+    "earliest": 2008.248634,
+    "latest": 2008.330601,
+    "best": 2008.289617,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_jslaunch",
+      "src_jstart"
+    ]
+  },
+  "topicIds": [],
+  "tags": [
+    "lobbying_and_elections"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aipac_predecessor",
+  "title": "American Zionist Committee for Public Affairs established",
+  "summary": "The organization later called AIPAC emerged from earlier advocacy for US support of Israel.",
+  "field": "politics",
+  "date": {
+    "earliest": 1954,
+    "latest": 1955,
+    "best": 1954.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_aip"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "aipac_name",
+      "type": "led_to",
+      "note": "Same committee under a new name.",
+      "sources": [
+        "src_aip"
+      ]
+    }
+  ],
+  "tags": [
+    "lobbying_and_elections"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

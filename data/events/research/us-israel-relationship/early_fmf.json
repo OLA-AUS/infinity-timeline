@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "early_fmf",
+  "title": "Congress requires early transfer of regular FMF for Israel",
+  "summary": "Beginning with FY1991, Congress provided for early transfer of Israel’s regular FMF to an interest-bearing account. For FY2024, appropriations required disbursement within 30 days of enactment.",
+  "field": "politics",
+  "date": {
+    "earliest": 1990,
+    "latest": 1991,
+    "best": 1990.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_aid"
+    ]
+  },
+  "topicIds": [
+    "ally_comparison"
+  ],
+  "dateNote": "Indexed to calendar year of the FY1991 appropriation; recurring annual provisions have their own terms.",
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

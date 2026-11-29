@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_series_israel",
+  "title": "US obligations around the Israel milestone, through FY1971",
+  "summary": "The country summary records nominal US obligations of FY1968 $76,800,000, FY1969 $121,700,000, FY1970 $71,100,000 and FY1971 $600,800,000. The September 1969 Nixon–Meir meeting occurred in FY1970.",
+  "field": "economics",
+  "date": {
+    "earliest": 1971.493151,
+    "latest": 1971.49589,
+    "best": 1971.494521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nuclear_green"
+    ]
+  },
+  "topicIds": [
+    "aid_after_nuclear_milestones"
+  ],
+  "place": "Israel",
+  "dateNote": "Observation indexed to the end of the last fiscal year shown. Amounts are current-dollar obligations across accounts in the country file, not disbursements or military grants alone. Israel has no publicly acknowledged first-test date in these sources.",
+  "tags": [
+    "aid_comparison"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

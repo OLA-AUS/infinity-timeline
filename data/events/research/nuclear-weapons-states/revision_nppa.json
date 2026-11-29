@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "revision_nppa",
+  "title": "Nuclear Proliferation Prevention Act enacted",
+  "summary": "Congress added sections 101 and 102 of the Arms Export Control Act, codified separately at 22 USC 2799aa and 2799aa-1. The effective date for the post-1994 triggers follows enactment by 60 days.",
+  "field": "politics",
+  "date": {
+    "earliest": 1994.326027,
+    "latest": 1994.328767,
+    "best": 1994.327397,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_sym",
+      "src_glenn"
+    ]
+  },
+  "topicIds": [
+    "nuclear_law_and_aid"
+  ],
+  "place": "United States",
+  "dateNote": "§2799aa covers qualifying enrichment transfers on or after August 4, 1977. §2799aa-1(a) separately covers specified reprocessing transfers and illegal exports. Subsection (b) has later triggers and different relief rules. See the evidence locators for the distinctions.",
+  "tags": [
+    "aid_law"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

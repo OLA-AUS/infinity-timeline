@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ap_party_priority",
+  "title": "AP-NORC measures priority assigned to military aid",
+  "summary": "During September 12–16, 42% of Republicans, 17% of independents and 23% of Democrats described military aid to help Israel fight Hamas as an extremely or very important US foreign-policy goal.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.70765,
+    "latest": 2024.710383,
+    "best": 2024.709016,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ap"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Last interview date. See the party chart on printed survey page 11.",
+  "tags": [
+    "us_public_opinion_on_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

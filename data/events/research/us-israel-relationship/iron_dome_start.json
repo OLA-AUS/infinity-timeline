@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "iron_dome_start",
+  "title": "US begins funding Iron Dome",
+  "summary": "US funding for Israel’s Iron Dome began in FY2011.",
+  "field": "technology",
+  "date": {
+    "earliest": 2010.747945,
+    "latest": 2011.747945,
+    "best": 2011.247945,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_aid"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "iron_dome_coproduction",
+      "type": "led_to",
+      "note": "CRS links US funding to subsequent co-production negotiations.",
+      "sources": [
+        "src_aid"
+      ]
+    }
+  ],
+  "dateNote": "FY2011 spans October 2010 through September 2011; the event is indexed below using fiscal-year boundaries.",
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

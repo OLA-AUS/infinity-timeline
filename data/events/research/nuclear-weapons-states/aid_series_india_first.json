@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_series_india_first",
+  "title": "US obligations around the India milestone, through FY1975",
+  "summary": "The country summary records nominal US obligations of FY1973 $81,700,000, FY1974 $137,524,000 and FY1975 $249,496,000. The first test was in May 1974, during FY1974.",
+  "field": "economics",
+  "date": {
+    "earliest": 1975.493151,
+    "latest": 1975.49589,
+    "best": 1975.494521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nuclear_green"
+    ]
+  },
+  "topicIds": [
+    "aid_after_nuclear_milestones"
+  ],
+  "place": "India",
+  "dateNote": "Observation indexed to the end of the last fiscal year shown. Amounts are current-dollar obligations across accounts in the country file, not disbursements or military grants alone.",
+  "tags": [
+    "aid_comparison"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "nuclear-weapons-states",
+    "researchedAt": "2026-11-29"
+  }
+}

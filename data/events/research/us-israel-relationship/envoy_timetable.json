@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "envoy_timetable",
+  "title": "US ambassador questions year-end cutoff timetable",
+  "summary": "Mike Huckabee said the timing remained uncertain following Trump’s statement that assistance would cease at year-end.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.89589,
+    "latest": 2026.89863,
+    "best": 2026.89726,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_fy2026"
+    ]
+  },
+  "topicIds": [
+    "aid_future"
+  ],
+  "tags": [
+    "us_aid_to_israel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-11-29"
+  }
+}

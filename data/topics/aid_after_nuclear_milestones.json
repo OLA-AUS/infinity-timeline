@@ -1,0 +1,112 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "aid_after_nuclear_milestones",
+  "title": "Aid before and after nuclear milestones",
+  "question": "Do nuclear milestones consistently reduce aid, and when can a policy-specific effect be identified?",
+  "summary": "Account-specific legal restrictions and donor commitments have observable effects. Total annual obligations also respond to wars, diplomacy and political transitions.",
+  "eventIds": [
+    "testing_sanctions",
+    "pressler_cutoff",
+    "south_africa_ack",
+    "budapest_assurances",
+    "first_test_dprk",
+    "japan_tests_aid",
+    "dprk_program_series",
+    "aid_series_israel",
+    "aid_series_india_first",
+    "aid_series_india_tests",
+    "aid_series_pakistan_pressler",
+    "aid_series_pakistan_tests",
+    "aid_series_south_africa",
+    "aid_series_ukraine",
+    "aid_series_dprk",
+    "uk_aid_south_africa",
+    "german_aid_ukraine",
+    "japan_disbursements_post_test",
+    "south_korea_pretest_rice",
+    "german_aid_israel"
+  ],
+  "claims": [
+    {
+      "id": "claim_japan_suspension",
+      "text": "Japan’s foreign ministry attributed suspension of new yen loans to India and Pakistan to their 1998 nuclear tests.",
+      "claimant": {
+        "id": "claimant_ministry_of_foreign_affairs_of_japan",
+        "name": "Ministry of Foreign Affairs of Japan",
+        "kind": "government",
+        "description": "Official donor reporting its own lending decisions.",
+        "source": "src_jp"
+      },
+      "madeAt": 1999,
+      "steelman": "A donor can respond immediately by halting new commitments even while payments under prior loans continue and total annual disbursements rise.",
+      "falsifiableBy": "Inspect pre-approved loan schedules, exchange-of-notes dates, exclusions and post-test decisions; compare actual commitments with the pre-test pipeline.",
+      "evidence": [
+        {
+          "id": "claim_japan_suspension_ev1",
+          "sourceId": "src_jp",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The donor explicitly ties the change in new lending to the tests. (Chapter 2, yen loans discussion)"
+        },
+        {
+          "id": "claim_japan_suspension_ev2",
+          "sourceId": "src_press",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "An independent legislative analysis documents a parallel change by a different donor. (1998 sanctions and relief sequence)"
+        },
+        {
+          "id": "claim_japan_suspension_ev3",
+          "sourceId": "src_jptable",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Net disbursements increased in both countries. This limits extrapolation from new loans to total aid. (India and Pakistan, Japan’s ODA Disbursements, rows 1997–98)"
+        },
+        {
+          "id": "claim_japan_suspension_ev4",
+          "sourceId": "src_jppost",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "Money still disbursed after the tests under a freeze on new loans. Net flows rose for India and fell for Pakistan compared with 1998. (Statistical appendix, India and Pakistan, 1999 net total)"
+        }
+      ]
+    },
+    {
+      "id": "claim_dprk_diplomacy",
+      "text": "CRS analysts Manyin and Nikitin linked the resumption of US energy assistance to progress in Six-Party Talks after the first DPRK test.",
+      "claimant": {
+        "id": "claimant_mark_e_manyin_and_mary_beth_nikitin",
+        "name": "Mark E. Manyin and Mary Beth Nikitin",
+        "kind": "institution",
+        "description": "Congressional Research Service analysts.",
+        "source": "src_korea"
+      },
+      "madeAt": 2009,
+      "steelman": "A nuclear milestone can elicit penalties and subsequently give rise to an agreement offering assistance in return for verifiable actions.",
+      "falsifiableBy": "Reconstruct shipment authorizations, diplomatic conditions and humanitarian allocations quarter by quarter, and compare them with an aid series excluding these programs.",
+      "evidence": [
+        {
+          "id": "claim_dprk_diplomacy_ev1",
+          "sourceId": "src_korea",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Gives the agreement, sequence and actual assistance streams. (Summary, table 1 and Six-Party Talks section)"
+        },
+        {
+          "id": "claim_dprk_diplomacy_ev2",
+          "sourceId": "src_nuclear_green",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The wider ledger also rises after the test-year boundary. (PRK, Obligations, FY2005–08, current_amount)"
+        },
+        {
+          "id": "claim_dprk_diplomacy_ev3",
+          "sourceId": "src_press",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Different legal and political settings produced sanctions after other tests. This challenges any universal positive relationship. (India and Pakistan sanctions)"
+        }
+      ]
+    }
+  ]
+}
