@@ -9,7 +9,11 @@ You are researching for **Infinity Timeline**, a public 3D timeline of human his
 ## Rules (please follow strictly)
 
 1. **Real, checkable sources only.** Every source needs a working URL, DOI or ISBN, and you must have actually found it in this research. Never write a citation from memory. If you can't find a source for something, leave it out or put it in `openQuestions`.
-2. **Prefer strong sources:** peer-reviewed work, books by recognised historians, primary documents (laws, decrees, UN resolutions, census tables), major reference works, and established news organisations for recent events. Wikipedia can help you find sources, but cite what it cites, not Wikipedia itself.
+2. **Prefer strong sources:** peer-reviewed work, books by recognised historians, primary documents (laws, decrees, UN resolutions, census tables), major reference works, and established news organisations for recent events. Wikipedia (and AI encyclopedias like Grokipedia) can help you find sources, but cite what they cite, never them.
+2a. **Independence on contested points.** An advocacy organisation, on any side of a question (e.g. the ADL, CAMERA, JVP, IfNotNow, Electronic Intifada, a government ministry, a party, a campaign group), can be cited for **what that organisation says**, i.e. as the claimant of a claim. It can never be the only support for a contested fact.
+   - **Independent support:** every contested fact also needs at least one independent scholarly or primary source. Two advocacy sources that draw on each other count as one.
+   - **Each source's standing:** in `notes`, give its affiliation, its funding (if documented) and any documented reliability disputes about it, each with a source (e.g. Wikipedia's 2024 reliable-sources ruling on the ADL, and the news coverage of it).
+   - **Judge the source, not its people:** judge a source by its stake in the specific question and its track record. Never upgrade or downgrade a source because of its authors' religion, ethnicity or nationality.
 3. **Summaries in your own words,** at most 2 sentences, neutral, no adjectives of praise or blame. Don't copy text. Quotes from sources go only in `evidence.note`, under 25 words, with a page or section.
 4. **Dates:** give the most precise date the sources support, and its precision. If sources disagree, give the range (`earliest`–`latest`) and say why in `dateNote`. Never round a disputed date to look certain.
 5. **Contested topics** (e.g. the founding of Israel, the "expelled from 109 countries" claim): don't pick a side.
@@ -20,6 +24,12 @@ You are researching for **Infinity Timeline**, a public 3D timeline of human his
 6. **Living people** (e.g. online personalities): only public, notable actions with sources. Labels like "far-right" or "woke" must be attributed: "described as … by [source]", never stated as fact by you. No private details, no family members, nobody under 18.
 7. **Numbers** (counts, casualties, adoption figures): only from a source, with that source. If sources give different numbers, list each with its source. Never estimate or average yourself.
 8. **Give Wikidata IDs (Q…) where they exist,** so items can be matched to what's already imported.
+9. **Only list sources you opened.** Not "found by a subagent", not "via pages quoting it". If you couldn't open a source, leave it out, or put it in `openQuestions` with what you know about it.
+10. **Clean JSON only.** The code block must parse as it is:
+    - **No citation links in it:** no `[name](url)` anywhere, not in values and not after commas.
+    - **Plain URLs:** normal `https://` and `.`, with no look-alike characters.
+    - **Numbers:** `publishedAt` is a year as a number, or null.
+    - **Fixed values:** `stance` is one of supports, opposes or refines. `claimant.kind` is one of person, institution, company, government, publication or group.
 
 ## Output format
 
@@ -113,9 +123,13 @@ Reply with **one JSON object** per bundle, in a single code block, exactly in th
 ## Bundles to research (one per chat)
 
 1. **Expulsions of Jewish communities.**
-   - **The events:** every documented expulsion, with its own date and place.
-   - **The "109 countries" claim:** where the figure comes from, what lists it rests on, what it counts (countries, cities, regions, repeat expulsions), what historians say, and how the claim is used in arguments today, with sources on each side.
-   - Group: `expulsions_of_jews`.
+   - **The events:** every documented expulsion, one event per place and per expulsion: country, kingdom, region, city or town. Give each its own dates (decree, deadline, readmission if any) and its own source. Aim for every location the scholarly literature records.
+   - **Main datasets:** the Encyclopaedia Judaica entries, and the city-level data in Anderson, Johnson & Koyama (Economic Journal, 2017) and its replication files.
+   - **The "109 countries" claim:**
+     - Find the actual list the figure comes from (an archived copy is fine), and check **each entry**: was it an expulsion, what kind of place was it, when, and is it a repeat? Give a source for each, and record entries with no record of an expulsion as `unsupported`.
+     - Then trace where the figure comes from, using sources independent of the advocacy groups on either side, and say how the claim is used today.
+   - **Group:** `expulsions_of_jews`. Also add a group per kind of place (`expulsions_of_jews_kingdoms`, `expulsions_of_jews_cities`).
+   - **1b (follow-up):** a gazetteer in the same `events` format covering German, Swiss, Italian, Spanish and other city and territory expulsions not yet listed.
 2. **The founding of Israel (roughly 1897–1949).**
    - **Events:** the First Zionist Congress, the Balfour Declaration, the British Mandate, the 1936–39 revolt, the Peel Commission, the 1939 White Paper, UN Resolution 181, the 1947–49 war, the Declaration of Independence, the Nakba and refugee displacement, the 1949 armistice agreements.
    - **Topics with claims from Israeli, Palestinian, Arab and international historians:** why Palestinians left or were expelled in 1948, the legitimacy of the partition plan, land ownership figures, and other questions the sources show are central.
