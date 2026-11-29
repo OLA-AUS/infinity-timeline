@@ -91,8 +91,10 @@ export default function App() {
   // "Show all N on their own river" from search: the river shows only those results.
   const [resultsRiver, setResultsRiver] = useState<ResultsRiver | null>(null);
   const focusSpace = personal.spaces.find((s) => s.id === laneFocus && !s.hidden);
-  const family = useMemo(() => (focusSpace ? familyLayout(focusSpace.people, focusSpace.events, new Date().getFullYear()) : null), [focusSpace]);
+  // A family is drawn as lifelines; a diary is one line with every entry on it.
+  const family = useMemo(() => (focusSpace && focusSpace.kind !== 'diary' ? familyLayout(focusSpace.people, focusSpace.events, new Date().getFullYear()) : null), [focusSpace]);
   const lanes = useMemo(() => {
+    if (focusSpace?.kind === 'diary') return laneLayout(laneTags, focusSpace.id, new Map(), 1, true);
     if (!focusSpace || !family) return laneLayout(laneTags, null);
     const slots = new Map<string, number>();
     family.eventSlot.forEach((v, k) => slots.set(pid(focusSpace.id, k), v));
@@ -488,7 +490,7 @@ export default function App() {
               className="spaces-btn"
               onClick={() => (spacesOpen ? setSpacesOpen(false) : openSpaces(focusSpace ? { spaceId: focusSpace.id, add: 'event' } : null))}
               aria-expanded={spacesOpen}
-              aria-label={focusSpace ? `Add to ${focusSpace.name} (private, on this device)` : 'My rivers: family, friends, work (private, on this device)'}
+              aria-label={focusSpace ? `Add to ${focusSpace.name} (private, on this device)` : 'My rivers: family, diary, friends, work (private, on this device)'}
             >
               ＋ {focusSpace ? (mobile ? 'Add' : `Add to ${focusSpace.name}`) : mobile ? 'Mine' : 'My rivers'}
             </button>
@@ -534,7 +536,9 @@ export default function App() {
                 <i style={{ background: l.color }} />{l.name}
               </button>
             ))}
-            {focusSpace ? (
+            {focusSpace?.kind === 'diary' ? (
+              <span><i style={{ background: focusSpace.color }} />{focusSpace.release?.years ? `entries open ${focusSpace.release.years} years after they're written` : 'entries · private'}</span>
+            ) : focusSpace ? (
               // Focused: the colours of this space's markers (threads are coloured by family name).
               Object.entries(FAMILY_KIND_COLOR).map(([k, c]) => <span key={k}><i style={{ background: c }} />{k}</span>)
             ) : (

@@ -49,4 +49,12 @@ describe('lane layout', () => {
     expect(big.water.right).toBeGreaterThan(small.water.right);
     expect(big.extent).toBeGreaterThan(small.extent);
   });
+
+  it('draws a diary as one line down the middle, with every entry on it', () => {
+    const spaces = [{ id: 's1', name: 'Family', color: '#fff', lane: 0 }, { id: 's2', name: 'My diary', color: '#f3e2c4', lane: 1 }];
+    const l = laneLayout(spaces, 's2', new Map(), 1, true);
+    expect(l.lines.find((x) => x.key === 's2')).toMatchObject({ offset: 0 });
+    expect(l.xOf({ id: 'p:s2:e1', field: 'culture', space: spaces[1] } as never)).toBe(0);
+    expect(laneLayout(spaces, 's1', new Map(), 1).lines.some((x) => x.key === 's1')).toBe(false);
+  });
 });

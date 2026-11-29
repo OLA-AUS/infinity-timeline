@@ -1,4 +1,4 @@
-// The "My spaces" drawer: personal timelines (Family, Friends, Work, your own) that only live
+// The "My spaces" drawer: personal timelines (Family, Diary, Friends, Work, your own) that only live
 // in this browser. Create a space, add people, events and sources, import a family tree
 // (GEDCOM), show or hide each space's lane, and export / import a space as a file.
 //
@@ -13,6 +13,7 @@ import { FAMILY_KIND_COLOR } from '../lib/time';
 import { attachmentsOf, packSpace, unpackSpace, ZIP_SUFFIX } from '../lib/attachments';
 import { readSpaceFiles, restoreSpaceFiles, storeFile } from '../lib/attachmentFiles';
 import { PersonAvatar, ResourcesHub } from './ResourcesHub';
+import { dayText, entryTitle, presetFor, RELEASE_CHOICES, releaseExample, releaseLabel, sealText, SPACE_PRESETS } from '../lib/spacePresets';
 import {
   FAMILY_EVENT_KINDS,
   type FamilyEventKind,
@@ -25,7 +26,6 @@ import {
   newId,
   pid,
   SPACE_KIND_LABEL,
-  SPACE_KINDS,
   updateSpace,
   upsert,
   type PersonalSpace,
@@ -111,7 +111,7 @@ function SpaceList({ spaces, onAdd, onOpen, onUpdate, onGoToLane }: {
   return (
     <>
       <div className="kicker">Personal spaces · only on this device</div>
-      <h3>My spaces</h3>
+      <h3>My rivers</h3>
       <p className="muted small">Each space is its own lane beside the main river. Its events cluster, expand and link to world history like any other.</p>
       {spaces.length === 0 && <p className="muted">No spaces yet — make one below.</p>}
       <ul className="space-list">
@@ -120,7 +120,7 @@ function SpaceList({ spaces, onAdd, onOpen, onUpdate, onGoToLane }: {
             <i className="space-dot" style={{ background: s.color }} />
             <button className="space-name" onClick={() => onOpen(s.id)}>
               <b>{s.name}</b>
-              <small>{SPACE_KIND_LABEL[s.kind]} · {count(s.events, 'event')} · {count(s.people, 'person', 'people')}</small>
+              <small>{presetFor(s.kind).icon} {SPACE_KIND_LABEL[s.kind]} · {s.kind === 'diary' ? count(s.events, 'entry', 'entries') : `${count(s.events, 'event')} · ${count(s.people, 'person', 'people')}`}</small>
             </button>
             <label className="toggle" title="Show this space's lane on the river">
               <input type="checkbox" checked={!s.hidden} onChange={(e) => onUpdate(s.id, (sp) => updateSpace(sp, { hidden: !e.target.checked }, now()))} />
@@ -133,18 +133,24 @@ function SpaceList({ spaces, onAdd, onOpen, onUpdate, onGoToLane }: {
 
       <form className="space-form" onSubmit={(e) => {
         e.preventDefault();
-        const made = createSpace(name || SPACE_KIND_LABEL[kind], kind, now(), spaces.map((s) => s.color));
+        const made = createSpace(name || presetFor(kind).label, kind, now(), spaces.map((s) => s.color));
         onAdd(made);
         setName('');
-        onOpen(made.id); // straight in, ready to add people and events
+        onOpen(made.id); // straight in, ready to add people, events or entries
       }}>
-        <h4>New space</h4>
+        <h4>New river</h4>
+        <div className="preset-cards" role="radiogroup" aria-label="Kind of river">
+          {SPACE_PRESETS.map((p) => (
+            <button type="button" key={p.kind} role="radio" aria-checked={kind === p.kind} className={`preset-card${kind === p.kind ? ' on' : ''}`} onClick={() => setKind(p.kind)}>
+              <span className="preset-icon" aria-hidden>{p.icon}</span>
+              <b>{p.label}</b>
+              <small>{p.blurb}</small>
+            </button>
+          ))}
+        </div>
         <div className="row">
-          <select value={kind} onChange={(e) => setKind(e.target.value as SpaceKind)} aria-label="Kind of space">
-            {SPACE_KINDS.map((k) => <option key={k} value={k}>{SPACE_KIND_LABEL[k]}</option>)}
-          </select>
-          <input value={name} onChange={(e) => setName(e.target.value)} placeholder={kind === 'custom' ? 'Name, e.g. “Football club”' : SPACE_KIND_LABEL[kind]} aria-label="Space name" />
-          <button type="submit" className="primary">Create</button>
+          <input value={name} onChange={(e) => setName(e.target.value)} placeholder={presetFor(kind).namePlaceholder} aria-label="Name of the river" />
+          <button type="submit" className="primary">Create {presetFor(kind).label.toLowerCase()}</button>
         </div>
       </form>
 
@@ -203,6 +209,7 @@ function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, on
   const people = space.people.filter((p) => !p.archived);
   const events = useMemo(() => space.events.filter((e) => !e.archived).sort((a, b) => a.date.best - b.date.best), [space.events]);
   const sources = space.sources.filter((s) => !s.archived);
+  const diary = space.kind === 'diary';
   const [message, setMessage] = useState<string | null>(null);
   // The quick "＋ Event / ＋ Person / ＋ Source" buttons open that section and scroll to its form.
   const sections = useRef<Partial<Record<AddWhat, HTMLDetailsElement | null>>>({});
@@ -274,7 +281,7 @@ function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, on
   return (
     <>
       <button className="back" onClick={onBack}>← All spaces</button>
-      <div className="kicker"><i className="space-dot" style={{ background: space.color }} /> {SPACE_KIND_LABEL[space.kind]} · only on this device</div>
+      <div className="kicker"><i className="space-dot" style={{ background: space.color }} /> {presetFor(space.kind).icon} {SPACE_KIND_LABEL[space.kind]} · only on this device</div>
       <h3>{space.name}</h3>
       <div className="row wrap">
         <label className="toggle"><input type="checkbox" checked={!space.hidden} onChange={(e) => onUpdate((s) => updateSpace(s, { hidden: !e.target.checked }, now()))} /> Show lane</label>
@@ -282,14 +289,45 @@ function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, on
         <button onClick={() => void download()} title="One file with everything, photos included">Back up</button>
       </div>
       <div className="quick-add" role="group" aria-label="Add to this space">
-        <button className="primary" onClick={() => showAdd('event')}>＋ Event</button>
-        <button className="primary" onClick={() => showAdd('person')}>＋ Person</button>
-        <button className="primary" onClick={() => showAdd('resource')}>＋ Photo / file</button>
-        <button onClick={() => showAdd('source')}>＋ Source</button>
+        {diary ? (
+          <>
+            <button className="primary" onClick={() => showAdd('event')}>＋ Entry</button>
+            <button className="primary" onClick={() => showAdd('resource')}>＋ Photo / file</button>
+          </>
+        ) : (
+          <>
+            <button className="primary" onClick={() => showAdd('event')}>＋ Event</button>
+            <button className="primary" onClick={() => showAdd('person')}>＋ Person</button>
+            <button className="primary" onClick={() => showAdd('resource')}>＋ Photo / file</button>
+            <button onClick={() => showAdd('source')}>＋ Source</button>
+          </>
+        )}
       </div>
       {message && <p className="form-note">{message}</p>}
 
-      <Section title={`Events (${events.length})`} open refEl={(el) => { sections.current.event = el; }}>
+      {diary && (
+        <Section title={`Entries (${events.length})`} open refEl={(el) => { sections.current.event = el; }}>
+          <AddEntry space={space} onUpdate={onUpdate} onMessage={setMessage} onAdded={(id) => !space.hidden && onShowEvent(pid(space.id, id))} />
+          <ul className="item-list diary-list">
+            {[...events].reverse().map((e) => (
+              <li key={e.id}>
+                <span><small>{formatDate(e.date)} · {sealText(e.date, space.release?.years)}</small>{' '}
+                  {/* An untitled entry's title is just its first words, so show the words once. */}
+                  {!e.summary.startsWith(e.title.replace(/…$/, '')) && <b>{e.title}</b>}
+                  {e.summary && e.summary !== e.title && <small className="excerpt">{e.summary.length > 140 ? `${e.summary.slice(0, 140)}…` : e.summary}</small>}</span>
+                {!space.hidden && <button onClick={() => onShowEvent(pid(space.id, e.id))}>Show</button>}
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
+      {diary && (
+        <Section title={`Open to the public later: ${space.release?.years ? `after ${space.release.years} years` : 'never'}`}>
+          <Release space={space} onUpdate={onUpdate} />
+        </Section>
+      )}
+
+      {!diary && <Section title={`Events (${events.length})`} open refEl={(el) => { sections.current.event = el; }}>
         <AddEvent space={space} onUpdate={onUpdate} onAdded={(id) => !space.hidden && onShowEvent(pid(space.id, id))} />
         <ul className="item-list">
           {events.map((e) => (
@@ -299,9 +337,9 @@ function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, on
             </li>
           ))}
         </ul>
-      </Section>
+      </Section>}
 
-      <Section title={`People (${people.length})`} open={space.kind === 'family' && people.length === 0} refEl={(el) => { sections.current.person = el; }}>
+      {!diary && <Section title={`People (${people.length})`} open={space.kind === 'family' && people.length === 0} refEl={(el) => { sections.current.person = el; }}>
         <AddPerson people={space.people.filter((p) => !p.archived)} onAdd={(p, photo) => { onUpdate((s) => upsert(s, 'person', p, now())); if (photo) void setPhoto(p.id, photo); }} />
         <ul className="item-list">
           {people.map((p) => (
@@ -313,13 +351,13 @@ function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, on
             </li>
           ))}
         </ul>
-      </Section>
+      </Section>}
 
       <Section title={`Photos & files (${attachmentsOf(space).length})`} refEl={(el) => { sections.current.resource = el; }}>
         <ResourcesHub space={space} onUpdate={onUpdate} />
       </Section>
 
-      <Section title={`Sources (${sources.length})`} refEl={(el) => { sections.current.source = el; }}>
+      {!diary && <Section title={`Sources (${sources.length})`} refEl={(el) => { sections.current.source = el; }}>
         <AddSource people={people} onAdd={(src) => onUpdate((s) => upsert(s, 'source', src, now()))} />
         <ul className="item-list">
           {sources.map((s) => (
@@ -328,12 +366,12 @@ function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, on
             </li>
           ))}
         </ul>
-      </Section>
+      </Section>}
 
-      <Section title="Import a family tree (GEDCOM)">
+      {space.kind === 'family' && <Section title="Import a family tree (GEDCOM)">
         <p className="muted small">A .ged file from Ancestry, FamilySearch, MyHeritage, Gramps and others. Births, marriages and deaths become events; everyone becomes a person. It stays on this device.</p>
         <input type="file" accept=".ged,.gedcom,text/plain" onChange={(e) => { void gedcom(e.target.files?.[0]); e.target.value = ''; }} aria-label="GEDCOM file to import" />
-      </Section>
+      </Section>}
 
       <Section title={`History (${space.log.length} changes)`}>
         <p className="muted small">Every change is kept, with the version before it. Removing something archives it.</p>
@@ -400,6 +438,71 @@ function AddEvent({ space, onUpdate, onAdded }: { space: PersonalSpace; onUpdate
       <label className="field"><span>Notes</span><textarea value={summary} onChange={(e) => setSummary(e.target.value)} rows={2} /></label>
       <button type="submit" className="primary" disabled={!title.trim() || !date}>Add event</button>
     </form>
+  );
+}
+
+/** A diary entry: a day (today unless changed), the words, and any photos or files with it. */
+function AddEntry({ space, onUpdate, onAdded, onMessage }: { space: PersonalSpace; onUpdate: (fn: (s: PersonalSpace) => PersonalSpace) => void; onAdded: (id: string) => void; onMessage: (m: string | null) => void }) {
+  const [when, setWhen] = useState(() => dayText(new Date()));
+  const [title, setTitle] = useState('');
+  const [text, setText] = useState('');
+  const [files, setFiles] = useState<File[]>([]);
+  const [saving, setSaving] = useState(false);
+  const date = parseDateText(when, 'documented');
+  const ok = !!text.trim() && !!date && !saving;
+
+  const submit = async () => {
+    if (!ok || !date) return;
+    const id = newId('event');
+    const entry = { id, title: entryTitle(text, title), date, summary: text.trim(), peopleIds: [], sourceIds: [] };
+    onUpdate((s) => upsert(s, 'event', entry, now(), `Wrote “${entry.title}”`));
+    setSaving(true);
+    const failed: string[] = [];
+    for (const file of files) {
+      try {
+        const a = await storeFile(space.id, file, { eventIds: [id] });
+        onUpdate((s) => upsert(s, 'attachment', { ...a, ...(a.date ? {} : { date }) }, now(), `Added “${a.title}” to “${entry.title}”`));
+      } catch (e) {
+        failed.push((e as Error).message);
+      }
+    }
+    setSaving(false);
+    onMessage(failed.length ? failed.join(' ') : null);
+    setTitle(''); setText(''); setFiles([]); setWhen(dayText(new Date()));
+    onAdded(id);
+  };
+
+  return (
+    <form className="space-form diary-form" onSubmit={(e) => { e.preventDefault(); void submit(); }}>
+      <h4>New entry</h4>
+      <DateField label="Day" value={when} onChange={setWhen} required />
+      <label className="field"><span>Title (optional)</span><input value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Left blank, the first few words are used" /></label>
+      <label className="field"><span>Entry</span><textarea value={text} onChange={(e) => setText(e.target.value)} rows={7} placeholder="What happened today, and how it felt…" required /></label>
+      <label className="field"><span>Photos and files (optional)</span><input type="file" multiple onChange={(e) => setFiles(Array.from(e.target.files ?? []))} /></label>
+      {files.length > 0 && <small className="muted">{files.length} file{files.length === 1 ? '' : 's'} will be kept with this entry.</small>}
+      <button type="submit" className="primary" disabled={!ok}>{saving ? 'Saving files…' : 'Save entry'}</button>
+    </form>
+  );
+}
+
+/**
+ * The diary's "open to the public later" choice. Only recorded for now: a diary never leaves the
+ * device, so this is a wish kept with it and its backups, honoured once the site can hold sealed
+ * diaries (docs/PERSONAL_SPACES.md, "Diaries that open later").
+ */
+function Release({ space, onUpdate }: { space: PersonalSpace; onUpdate: (fn: (s: PersonalSpace) => PersonalSpace) => void }) {
+  const years = space.release?.years ?? 0;
+  return (
+    <div className="space-form">
+      <p className="muted small">Choose whether entries may become public long after you wrote them, for example once you and the people in them have died. Each entry opens on its own date, so older entries open first.</p>
+      <div className="chip-picks" role="radiogroup" aria-label="Open to the public">
+        {RELEASE_CHOICES.map((y) => (
+          <label key={y} className="toggle"><input type="radio" name={`release-${space.id}`} checked={years === y} onChange={() => onUpdate((s) => updateSpace(s, { release: { years: y } }, now()))} />{y ? `${y} years` : 'Never'}</label>
+        ))}
+      </div>
+      <p className="small"><b>{releaseLabel(years)}.</b> {releaseExample(years)}</p>
+      <p className="form-note small">For now this is only recorded. The diary still never leaves this device, so nothing can open by itself yet. The choice is saved in the diary and in every backup, ready for when the site can keep sealed diaries safely. Keep a backup somewhere your family can find it.</p>
+    </div>
   );
 }
 
