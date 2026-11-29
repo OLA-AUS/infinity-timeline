@@ -43,3 +43,23 @@ Merged with v1 (`npm run merge:bundle`) into `bundle-4b-social-media-regulation.
 - The research report says 44 events; the JSON has 40.
 - **Checked by hand against Meta's Q3 2026 10-Q (legal note):** every 2026 litigation date and amount in the bundle matches it: NM privacy verdict 25 Sep and $25bn penalty 21 Oct; NM youth-safety $375m (24 Mar), $567m abatement (6 Aug), motions to vacate 8 Sep, stay (no date given); 52-AG agreement August, up to ~$18.59bn ($12.7bn over 10 years, $75m costs, ~$5.3bn contingent; excludes Florida, New Mexico, USVI); FTC ruling 18 Nov 2025, appeal 20 Jan 2026; JCCP first trial 27 Jan, verdict 25 Mar ($6m, 70/30), third dismissal 20 Aug, consolidated trial 28 Oct; school bellwether settled May 2026; DSA minors findings 29 Apr and 10 Jul; DMA appeal 4 Jul 2025. The 10-Q doesn't name K.G.M. (NBC does). These still rest on a party's filing.
 - FTC 2019 release (24 Jul 2019) and Justia's Gonzalez v. Google page (18 May 2023) both confirmed.
+
+## Run 4-B: 4a v2 and 4c (30 Nov 2026)
+
+From `bundle-4-run4b.md` (two bundles; 94 escaped footnote markers and 2 look-alike-character links fixed by the importer).
+
+**4a v2**, merged with v1 into `bundle-4a-social-media-platforms.merged.json`. v2 re-sent only 5 events; the 16 others and their 19 sources come from v1 unchanged.
+- iPhone split in two: announced 9 Jan 2007 (`iphone_first_generation`) and on sale in the US 29 Jun 2007 (`iphone_us_sale_2007`, new). Apple releases plus CNBC.
+- App Store: 10–11 Jul 2008 (iTunes on the 10th, on the phone on the 11th). The merge tool would have kept v1's single day; the range was put back by hand, as the report explains it. Apple's 10-million-downloads release and Computerworld added.
+- Bluesky: invite beta 17 Feb 2023 (rests on data.ai via TechCrunch; no Bluesky post found), open to all 6 Feb 2024 (Bluesky's blog and post, Shacknews, TechCrunch).
+- Wikidata: Weibo Q92526 (CI checks it). Snapchat stays empty (v1 had none stored). App Store and Telegram unchanged.
+- Kept from v1: `src_digitaltrends_appstore_2018` stays on the iPhone event (v2 replaced it, not for its stance), v1's places, the 4b topic on the feed-experiment event and 3c's App Store → Angry Birds link (the re-import had dropped the last two; restored). v1 group titles and descriptions kept; new members added.
+- v1 sources still not re-opened: Simon (TIME, CHM), Weibo F-1, Telegram FAQ, the S-1s and filings, Forbes Bluesky pieces, TechCrunch G1, NASEM, Science and Nature papers. Teen-smartphone figure could move to Pew's Dec 2024 teens report once opened.
+
+**4c early social web** (new): 17 events, 26 sources, 1 link, 3 groups, 1 topic (`adoption_over_time`: Pew and ITU only).
+- Facebook: Feb 2004 launch (month only, TIME), News Feed 5 Sep 2006 (some say 6 Sep), open to all 26 Sep 2006, Like button 9 Feb 2009 (Fast Company ME republication), 1 billion MAU 14 Sep–4 Oct 2012 (reached vs announced).
+- Instagram: 6 Oct 2010; Facebook deal 9 Apr 2012 (release, S-1/A, press); ranked feed Mar–Jun 2016; newer posts first 22 Mar 2018 (`response_to` the 2016 change, per TechCrunch).
+- Twitter: Musk's purchase closed 27 Oct 2022 (Twitter 8-K). Threads: 5 Jul 2023 Pacific time, 6 Jul in Asia.
+- Independent figures: Pew 7% (2005) and 65% (2015) of US adults; Pew 2024 platform use; ITU 5.8bn (2024, revised from 5.5bn) and 6.0bn (2025 nowcast). Pew's 2005 figure is 5% in later fact sheets (only third-party copies seen); 7% used.
+- Weaker: HuffPost contributor post (wording only; misdates the year), Fast Company Middle East, SixDegrees year only (boyd & Ellison read only in part), Facebook's launch day unconfirmed. Most user counts are company-reported.
+- Not yet in: CBBS, Usenet, The WELL, AOL, Classmates, LiveJournal, Friendster, MySpace, LinkedIn's launch, Twitter 2006 and the X rename, Tumblr, WhatsApp, Pinterest, WeChat, Discord, Mastodon, Reddit, Musical.ly/TikTok, Twitter's 2016 and Facebook's 2018 feed changes, Threads 100m MAU. Wikidata ids all empty; no cross-bundle links.

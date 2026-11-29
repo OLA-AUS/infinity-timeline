@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "threads_launch_2023",
+  "title": "Meta launches Threads",
+  "summary": "Meta launched Threads, a text-based app built by the Instagram team that uses Instagram accounts to log in.",
+  "field": "technology",
+  "date": {
+    "earliest": 2023.506849,
+    "latest": 2023.509589,
+    "best": 2023.508219,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_meta_threads_2023",
+      "src_meta_threads_archive",
+      "src_newscast_threads_2023",
+      "src_cbc_threads_2023",
+      "src_tbs_threads_2023"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Live 5 Jul 2023 Pacific time (newsroom 4:30 p.m. PT, 23:30 UTC), hours before the scheduled 6 Jul; 6 Jul in Asian time zones.",
+  "tags": [
+    "threads",
+    "meta",
+    "launch"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-11-30"
+  }
+}

@@ -1,0 +1,860 @@
+{
+ "bundle": "social-media-internet-4c-early-social-web",
+ "researchedAt": "2026-11-30",
+ "scope": "Early social web and social platform launches not covered in 4a, feed-ranking changes, and independent adoption series (Pew for US adults, ITU for world internet users).",
+ "sources": [
+  {
+   "id": "src_boyd_ellison_2007",
+   "title": "Social Network Sites: Definition, History, and Scholarship",
+   "type": "peer_reviewed",
+   "authors": [
+    "danah m. boyd",
+    "Nicole B. Ellison"
+   ],
+   "publisher": "Journal of Computer-Mediated Communication 13(1):210-230",
+   "publishedAt": 2007,
+   "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1083-6101.2007.00393.x",
+   "isbn": null,
+   "doi": "10.1111/j.1083-6101.2007.00393.x",
+   "funders": [],
+   "notes": "Only the History section opening was readable in search-rendered text (Wiley and OUP copies); full text failed to load, so later-site dates are not yet extracted."
+  },
+  {
+   "id": "src_time_facebook_2014",
+   "title": "Facebook 10 Year Anniversary: 10 Historic Moments",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "TIME",
+   "publishedAt": 2014,
+   "url": "https://time.com/archive/7025522/facebook-10-year-anniversary-history/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Anniversary retrospective; gives News Feed 5 Sept 2006 and open registration 26 Sept 2006."
+  },
+  {
+   "id": "src_fastco_like_2017",
+   "title": "The inside story of how Facebook designed the like button",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "Fast Company Middle East",
+   "publishedAt": null,
+   "url": "https://fastcompanyme.com/technology/the-inside-story-of-how-facebook-designed-the-like-button-and-made-social-media-into-a-popularity-contest/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Regional republication of a Fast Company feature; dates the Like launch to a 9 Feb 2009 Facebook Note by product manager Leah Pearlman."
+  },
+  {
+   "id": "src_techcrunch_fb_1b_2012",
+   "title": "Facebook Tops 1 Billion Monthly Active Users, CEO Mark Zuckerberg Shares A Personal Note",
+   "type": "journalism",
+   "authors": [
+    "Darrell Etherington"
+   ],
+   "publisher": "TechCrunch",
+   "publishedAt": 2012,
+   "url": "https://techcrunch.com/2012/10/04/facebook-tops-1-billion-monthly-users-ceo-mark-zuckerberg-shares-a-personal-note",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Same-day report of Facebook's company-reported 1 billion MAU."
+  },
+  {
+   "id": "src_cnn_fb_1b_2012",
+   "title": "Facebook reaches one billion users",
+   "type": "journalism",
+   "authors": [
+    "Aaron Smith",
+    "Laurie Segall",
+    "Stacy Cowley"
+   ],
+   "publisher": "CNNMoney",
+   "publishedAt": 2012,
+   "url": "https://money.cnn.com/2012/10/04/technology/facebook-billion-users/index.html?hpt=hp_t3",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Same-day independent report of the announcement on 4 Oct 2012."
+  },
+  {
+   "id": "src_thedrum_fb_1b_2012",
+   "title": "Facebook reaches one billion active users",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "The Drum",
+   "publishedAt": 2012,
+   "url": "https://www.thedrum.com/news/facebook-reaches-one-billion-active-users",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Reports Facebook's fact sheet saying the mark was hit on 14 Sept 2012 and 600 million mobile MAU (company-reported)."
+  },
+  {
+   "id": "src_inc_instagram",
+   "title": "Kevin Systrom and Mike Krieger, Founders of Instagram",
+   "type": "journalism",
+   "authors": [
+    "Christine Lagorio-Chafkin"
+   ],
+   "publisher": "Inc.",
+   "publishedAt": 2012,
+   "url": "https://www.inc.com/30under30/2011/profile-kevin-systrom-mike-krieger-founders-instagram.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "30 Under 30 2011 profile, updated 9 Apr 2012; describes the 6 Oct 2010 App Store release."
+  },
+  {
+   "id": "src_britannica_instagram",
+   "title": "Instagram",
+   "type": "reference_work",
+   "authors": [],
+   "publisher": "Encyclopaedia Britannica",
+   "publishedAt": null,
+   "url": "https://www.britannica.com/money/Instagram",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Gives 6 Oct 2010 public App Store release and 25,000 first-day users (company-derived figure)."
+  },
+  {
+   "id": "src_fb_instagram_2012",
+   "title": "Facebook to Acquire Instagram",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Facebook (Meta Newsroom)",
+   "publishedAt": 2012,
+   "url": "https://about.fb.com/news/2012/04/facebook-to-acquire-instagram/amp/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Company release dated 9 Apr 2012; consideration about USD 1 billion in cash and shares."
+  },
+  {
+   "id": "src_fb_s1a4_2012",
+   "title": "Facebook, Inc. Form S-1/A, Amendment No. 4",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "U.S. Securities and Exchange Commission (EDGAR)",
+   "publishedAt": 2012,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001326801/000119312512175673/d287954ds1a.htm",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Filed 23 Apr 2012; Recent Developments gives the Instagram terms as about 23 million shares plus USD 300 million cash."
+  },
+  {
+   "id": "src_techcrunch_instagram_2012",
+   "title": "Facebook Buys Instagram For $1 Billion, Turns Budding Rival Into Its Standalone Photo App",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "TechCrunch",
+   "publishedAt": 2012,
+   "url": "https://techcrunch.com/2012/04/09/facebook-to-acquire-instagram-for-1-billion/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Same-day report; names founders Kevin Systrom and Mike Krieger."
+  },
+  {
+   "id": "src_cnn_instagram_2012",
+   "title": "Facebook acquires Instagram for $1 billion",
+   "type": "journalism",
+   "authors": [
+    "Laurie Segall"
+   ],
+   "publisher": "CNNMoney",
+   "publishedAt": 2012,
+   "url": "https://money.cnn.com/2012/04/09/technology/facebook_acquires_instagram/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Reports about 30 million Instagram active users as stated by Zuckerberg (company-reported)."
+  },
+  {
+   "id": "src_sec_twitter_8k_2022",
+   "title": "Twitter, Inc. Form 8-K (event date 27 Oct 2022)",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "U.S. Securities and Exchange Commission (EDGAR)",
+   "publishedAt": 2022,
+   "url": "https://www.sec.gov/Archives/edgar/data/1418091/000119312522272772/d411753d8k.htm",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Filed 31 Oct 2022; Introductory Note records the merger closing on 27 Oct 2022 at USD 54.20 per share, parent controlled by Elon Musk."
+  },
+  {
+   "id": "src_meta_threads_2023",
+   "title": "Introducing Threads: A New Way to Share With Text",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Meta Newsroom",
+   "publishedAt": 2023,
+   "url": "https://about.fb.com/news/2023/07/introducing-threads-new-app-text-sharing/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Read by the research subagent; originally published 5 Jul 2023 at 4:30 p.m. PT (23:30 UTC)."
+  },
+  {
+   "id": "src_meta_threads_archive",
+   "title": "Threads Archives, Page 2 of 2",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Meta Newsroom",
+   "publishedAt": null,
+   "url": "https://about.fb.com/news/category/technologies/threads/page/2/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Newsroom archive listing Introducing Threads under 5 Jul 2023."
+  },
+  {
+   "id": "src_cbc_threads_2023",
+   "title": "Meta appears poised to compete with Twitter with new app Threads",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "Reuters via CBC News",
+   "publishedAt": 2023,
+   "url": "https://www.cbc.ca/lite/story/1.6896258",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Dated 4 Jul 2023; App Store listing pointed to a Thursday (6 Jul) release."
+  },
+  {
+   "id": "src_newscast_threads_2023",
+   "title": "How to use Threads as a journalist, news organization or broadcaster",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "NewscastStudio",
+   "publishedAt": 2023,
+   "url": "https://www.newscaststudio.com/2023/07/06/threads-tips-journalists-newsroom-broadcaster/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "States Threads went live 5 Jul 2023, a few hours ahead of schedule."
+  },
+  {
+   "id": "src_tbs_threads_2023",
+   "title": "Introducing Threads: A new way to share with text!",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "The Business Standard (Bangladesh)",
+   "publishedAt": 2023,
+   "url": "https://www.tbsnews.net/tech/introducing-threads-new-way-share-text-661702",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Dates Meta's announcement to Thursday 6 Jul local time, showing the time-zone split."
+  },
+  {
+   "id": "src_instagram_blog_2016",
+   "title": "See the Moments You Care About First",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Instagram (official blog on Tumblr)",
+   "publishedAt": 2016,
+   "url": "https://www.tumblr.com/instagram/145322772067/160602-news",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "June 2016 company post referring back to the March announcement of a new feed order."
+  },
+  {
+   "id": "src_huffpost_instagram_2016",
+   "title": "Instagram: See the Moments You Care About First",
+   "type": "op_ed",
+   "authors": [],
+   "publisher": "HuffPost (contributor platform)",
+   "publishedAt": 2016,
+   "url": "https://www.huffpost.com/entry/instagram-see-the-moments-you-care-about-first_b_57fcf819e4b090dec0e71d34",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Contributor post reproducing Instagram's announcement text; misstates the year as 2015, so used only for wording of the criteria."
+  },
+  {
+   "id": "src_techcrunch_instagram_2018",
+   "title": "Instagram will show more recent posts and stop auto-refreshing the feed",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "TechCrunch",
+   "publishedAt": 2018,
+   "url": "https://techcrunch.com/2018/03/22/instagram-recent/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Dated 22 Mar 2018; says Instagram switched to a relevancy-sorted feed in June 2016 and frames the 2018 change as answering complaints."
+  },
+  {
+   "id": "src_fortune_instagram_2018",
+   "title": "Instagram Tweaks Its Feed to Show Newer Posts First Again",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "Fortune",
+   "publishedAt": 2018,
+   "url": "https://www.fortune.com/2018/03/23/instagram-feed-chronological-order-new-posts",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Dated 23 Mar 2018; independent confirmation of the newer-posts change and New Posts button test."
+  },
+  {
+   "id": "src_pew_2015",
+   "title": "Social Media Usage: 2005-2015",
+   "type": "primary_document",
+   "authors": [
+    "Andrew Perrin"
+   ],
+   "publisher": "Pew Research Center",
+   "publishedAt": 2015,
+   "url": "https://www.pewresearch.org/internet/2015/10/08/social-networking-usage-2005-2015/",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "The Pew Charitable Trusts"
+   ],
+   "notes": "Nonpartisan survey organisation whose primary funder is The Pew Charitable Trusts (report About section); figures are for all US adults, not internet users only."
+  },
+  {
+   "id": "src_pew_factsheet_2024",
+   "title": "Social Media Fact Sheet",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Pew Research Center",
+   "publishedAt": 2024,
+   "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "The Pew Charitable Trusts"
+   ],
+   "notes": "Version read by the research subagent: survey of 5,626 US adults, 1 Feb to 10 Jun 2024; the live page has since been retitled (Oct 2026) and was not re-read."
+  },
+  {
+   "id": "src_itu_ff2025_pr",
+   "title": "ITU's Facts and Figures 2025 shows steady progress in connectivity, while highlighting gaps in quality and affordability",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "International Telecommunication Union",
+   "publishedAt": 2025,
+   "url": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "UN specialised agency; press release of 17 Nov 2025; prior-year estimates are revised each edition."
+  },
+  {
+   "id": "src_itu_ff2025_internet_use",
+   "title": "Facts and Figures 2025: Internet use",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "International Telecommunication Union",
+   "publishedAt": 2025,
+   "url": "https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-internet-use/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Gives 74% online in 2025 versus 71% in 2024; 2025 values are nowcast estimates."
+  }
+ ],
+ "events": [
+  {
+   "id": "sixdegrees_launch_1997",
+   "title": "SixDegrees.com launches",
+   "summary": "boyd and Ellison identify SixDegrees.com as the first recognizable social network site, combining profiles with lists of Friends.",
+   "field": "technology",
+   "kind": "first",
+   "date": {
+    "earliest": "1997",
+    "latest": "1997",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "Year per boyd and Ellison (2007); month and founder not extracted this run.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_boyd_ellison_2007"
+   ],
+   "tags": [
+    "early_web",
+    "social_network_site"
+   ]
+  },
+  {
+   "id": "facebook_launch_2004",
+   "title": "Thefacebook launches at Harvard",
+   "summary": "Mark Zuckerberg launched thefacebook.com from his Harvard dorm room as a site for students.",
+   "field": "technology",
+   "kind": "founding",
+   "date": {
+    "earliest": "2004-02",
+    "latest": "2004-02",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "TIME's tenth-anniversary piece places launch ten years before its February 2014 publication; day not confirmed against a primary source.",
+   "place": "Cambridge, Massachusetts, US",
+   "wikidata": null,
+   "sources": [
+    "src_time_facebook_2014"
+   ],
+   "tags": [
+    "facebook",
+    "launch"
+   ]
+  },
+  {
+   "id": "facebook_news_feed_2006",
+   "title": "Facebook introduces News Feed",
+   "summary": "Facebook added News Feed, pulling friends' status updates, new connections and other activity into one stream on the home page.",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "2006-09-05",
+    "latest": "2006-09-05",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Day per TIME (2014); some secondary accounts give 6 Sept, not verified this run.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_time_facebook_2014"
+   ],
+   "tags": [
+    "facebook",
+    "news_feed",
+    "feed"
+   ]
+  },
+  {
+   "id": "facebook_open_to_all_2006",
+   "title": "Facebook opens to everyone aged 13 and over",
+   "summary": "Facebook, previously limited to students and selected networks, opened registration to anyone above age 13.",
+   "field": "technology",
+   "kind": "adoption",
+   "date": {
+    "earliest": "2006-09-26",
+    "latest": "2006-09-26",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Day per TIME (2014).",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_time_facebook_2014"
+   ],
+   "tags": [
+    "facebook",
+    "open_registration"
+   ]
+  },
+  {
+   "id": "facebook_like_button_2009",
+   "title": "Facebook launches the Like button",
+   "summary": "Facebook launched the Like button, announced in a Facebook Note by product manager Leah Pearlman.",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "2009-02-09",
+    "latest": "2009-02-09",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Day per Fast Company feature.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_fastco_like_2017"
+   ],
+   "tags": [
+    "facebook",
+    "like_button",
+    "engagement"
+   ]
+  },
+  {
+   "id": "instagram_launch_2010",
+   "title": "Instagram launches on Apple's App Store",
+   "summary": "Kevin Systrom and Mike Krieger released Instagram as a free iPhone photo-sharing app.",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "2010-10-06",
+    "latest": "2010-10-06",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Released just after midnight on 6 Oct 2010 per Inc.; Britannica gives the same day.",
+   "place": "San Francisco, California, US",
+   "wikidata": null,
+   "sources": [
+    "src_inc_instagram",
+    "src_britannica_instagram"
+   ],
+   "tags": [
+    "instagram",
+    "launch",
+    "mobile"
+   ]
+  },
+  {
+   "id": "facebook_acquires_instagram_2012",
+   "title": "Facebook agrees to acquire Instagram",
+   "summary": "Facebook agreed to buy Instagram for about USD 1 billion in cash and stock, saying it would keep the app independent. Its S-1/A put the terms at about 23 million shares plus USD 300 million cash.",
+   "field": "economics",
+   "kind": "other",
+   "date": {
+    "earliest": "2012-04-09",
+    "latest": "2012-04-09",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Agreement announced 9 Apr 2012; closing not covered here.",
+   "place": "Menlo Park, California, US",
+   "wikidata": null,
+   "sources": [
+    "src_fb_instagram_2012",
+    "src_fb_s1a4_2012",
+    "src_techcrunch_instagram_2012",
+    "src_cnn_instagram_2012"
+   ],
+   "tags": [
+    "facebook",
+    "instagram",
+    "acquisition"
+   ]
+  },
+  {
+   "id": "facebook_1b_mau_2012",
+   "title": "Facebook announces 1 billion monthly active users",
+   "summary": "Facebook announced it had passed 1 billion monthly active users (company-reported MAU), including 600 million mobile MAU.",
+   "field": "technology",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2012-09-14",
+    "latest": "2012-10-04",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Announced 4 Oct 2012; Facebook's fact sheet, per The Drum, says the mark was reached 14 Sept 2012.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_techcrunch_fb_1b_2012",
+    "src_cnn_fb_1b_2012",
+    "src_thedrum_fb_1b_2012"
+   ],
+   "tags": [
+    "facebook",
+    "mau",
+    "company_reported"
+   ]
+  },
+  {
+   "id": "instagram_ranked_feed_2016",
+   "title": "Instagram switches to a ranked feed",
+   "summary": "Instagram replaced its reverse-chronological feed with one ordered by predicted interest, relationship to the poster and timeliness.",
+   "field": "technology",
+   "kind": "other",
+   "date": {
+    "earliest": "2016-03",
+    "latest": "2016-06",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "Announced 15 Mar 2016; Instagram's June 2016 post and TechCrunch (2018) place the switch in June 2016.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_instagram_blog_2016",
+    "src_huffpost_instagram_2016",
+    "src_techcrunch_instagram_2018"
+   ],
+   "tags": [
+    "instagram",
+    "ranked_feed",
+    "algorithm"
+   ]
+  },
+  {
+   "id": "instagram_newer_posts_2018",
+   "title": "Instagram tweaks ranked feed to favour newer posts",
+   "summary": "Instagram changed its ranked feed so newer posts were more likely to appear first and tested a New Posts button instead of auto-refresh.",
+   "field": "technology",
+   "kind": "other",
+   "date": {
+    "earliest": "2018-03-22",
+    "latest": "2018-03-22",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Announced 22 Mar 2018 per TechCrunch; Fortune reported it 23 Mar.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_techcrunch_instagram_2018",
+    "src_fortune_instagram_2018"
+   ],
+   "tags": [
+    "instagram",
+    "ranked_feed",
+    "algorithm"
+   ]
+  },
+  {
+   "id": "musk_acquires_twitter_2022",
+   "title": "Elon Musk's purchase of Twitter closes",
+   "summary": "Twitter merged into an acquisition entity controlled by Elon Musk, with shareholders receiving USD 54.20 per share in cash.",
+   "field": "economics",
+   "kind": "other",
+   "date": {
+    "earliest": "2022-10-27",
+    "latest": "2022-10-27",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Closing day per Twitter's 8-K; the filing itself was made 31 Oct 2022.",
+   "place": "San Francisco, California, US",
+   "wikidata": null,
+   "sources": [
+    "src_sec_twitter_8k_2022"
+   ],
+   "tags": [
+    "twitter",
+    "x",
+    "acquisition"
+   ]
+  },
+  {
+   "id": "threads_launch_2023",
+   "title": "Meta launches Threads",
+   "summary": "Meta launched Threads, a text-based app built by the Instagram team that uses Instagram accounts to log in.",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "2023-07-05",
+    "latest": "2023-07-05",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Live 5 Jul 2023 Pacific time (newsroom 4:30 p.m. PT, 23:30 UTC), hours before the scheduled 6 Jul; 6 Jul in Asian time zones.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_meta_threads_2023",
+    "src_meta_threads_archive",
+    "src_newscast_threads_2023",
+    "src_cbc_threads_2023",
+    "src_tbs_threads_2023"
+   ],
+   "tags": [
+    "threads",
+    "meta",
+    "launch"
+   ]
+  },
+  {
+   "id": "pew_social_media_2005",
+   "title": "Pew: 7% of US adults use social networking sites",
+   "summary": "Pew's first systematic measurement found 7% of all US adults used social networking sites.",
+   "field": "culture",
+   "kind": "adoption",
+   "date": {
+    "earliest": "2005",
+    "latest": "2005",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "Year of Pew's first tracking survey per its 2015 report; other Pew fact-sheet versions give 5% for an earlier 2005 wave.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_pew_2015"
+   ],
+   "tags": [
+    "pew",
+    "adoption",
+    "independent"
+   ]
+  },
+  {
+   "id": "pew_social_media_2015",
+   "title": "Pew: 65% of US adults use social networking sites",
+   "summary": "Pew reported that 65% of all US adults used social networking sites, a nearly tenfold rise in a decade, with 90% of those aged 18 to 29.",
+   "field": "culture",
+   "kind": "adoption",
+   "date": {
+    "earliest": "2015",
+    "latest": "2015",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "Survey data from 2015; report published 8 Oct 2015.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_pew_2015"
+   ],
+   "tags": [
+    "pew",
+    "adoption",
+    "independent"
+   ]
+  },
+  {
+   "id": "pew_platform_use_2024",
+   "title": "Pew: platform use among US adults, 2024",
+   "summary": "Pew's 2024 survey found 85% of US adults used YouTube, 70% Facebook and 50% Instagram.",
+   "field": "culture",
+   "kind": "adoption",
+   "date": {
+    "earliest": "2024-02-01",
+    "latest": "2024-06-10",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Range is the survey field period (5,626 adults).",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_pew_factsheet_2024"
+   ],
+   "tags": [
+    "pew",
+    "adoption",
+    "independent"
+   ]
+  },
+  {
+   "id": "itu_internet_users_2024",
+   "title": "ITU: 5.8 billion internet users in 2024 (revised)",
+   "summary": "ITU's 2025 edition revised its 2024 estimate of internet users to 5.8 billion, 71% of the world population. The original 2024 estimate was 5.5 billion.",
+   "field": "technology",
+   "kind": "adoption",
+   "date": {
+    "earliest": "2024",
+    "latest": "2024",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "Two figures for 2024: 5.5 billion (original) and 5.8 billion (revised in 2025).",
+   "place": "World",
+   "wikidata": null,
+   "sources": [
+    "src_itu_ff2025_pr",
+    "src_itu_ff2025_internet_use"
+   ],
+   "tags": [
+    "itu",
+    "internet_users",
+    "independent"
+   ]
+  },
+  {
+   "id": "itu_internet_users_2025",
+   "title": "ITU: 6 billion people online in 2025",
+   "summary": "ITU Facts and Figures 2025 estimated 6 billion internet users in 2025, 74% of the world's population (up from 71% a year earlier), after the online population grew by more than 240 million. It put 2.2 billion people still offline, down from a revised 2.3 billion in 2024.",
+   "field": "technology",
+   "kind": "adoption",
+   "date": {
+    "earliest": "2025",
+    "latest": "2025",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "Nowcast estimate published 17 Nov 2025; subject to revision.",
+   "place": "World",
+   "wikidata": null,
+   "sources": [
+    "src_itu_ff2025_pr",
+    "src_itu_ff2025_internet_use"
+   ],
+   "tags": [
+    "itu",
+    "internet_users",
+    "independent"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "instagram_ranked_feed_2016",
+   "to": "instagram_newer_posts_2018",
+   "type": "response_to",
+   "note": "TechCrunch frames the 2018 change as Instagram answering complaints about its algorithmic feed.",
+   "sources": [
+    "src_techcrunch_instagram_2018"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "early_social_web",
+   "title": "Early social web",
+   "description": "Pre-2004 social sites and online communities.",
+   "eventIds": [
+    "sixdegrees_launch_1997"
+   ]
+  },
+  {
+   "id": "social_platform_launches",
+   "title": "Social platform launches",
+   "description": "Launches, openings, acquisitions and milestones of major platforms not already in 4a.",
+   "eventIds": [
+    "facebook_launch_2004",
+    "facebook_open_to_all_2006",
+    "facebook_like_button_2009",
+    "instagram_launch_2010",
+    "facebook_acquires_instagram_2012",
+    "facebook_1b_mau_2012",
+    "musk_acquires_twitter_2022",
+    "threads_launch_2023"
+   ]
+  },
+  {
+   "id": "feed_changes",
+   "title": "Feed changes",
+   "description": "Introduction of feeds and shifts from chronological to ranked ordering.",
+   "eventIds": [
+    "facebook_news_feed_2006",
+    "instagram_ranked_feed_2016",
+    "instagram_newer_posts_2018"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "id": "adoption_over_time",
+   "title": "Independent adoption figures",
+   "question": "How fast did social media and internet use spread, by independent measures?",
+   "eventIds": [
+    "pew_social_media_2005",
+    "pew_social_media_2015",
+    "pew_platform_use_2024",
+    "itu_internet_users_2024",
+    "itu_internet_users_2025"
+   ],
+   "summary": "Pew measured US adult social-networking use rising from 7% in 2005 to 65% in 2015. ITU put world internet users at 6 billion in 2025."
+  }
+ ],
+ "claims": [],
+ "openQuestions": [
+  "CROSS-BUNDLE LINKS: none made in this run because no opened source states a causal or part_of relation; candidate 4a ids for later linking are facebook_845m_mau, facebook_3b_mau, app_store_opens, weibo_launch and meta_feed_experiments_published.",
+  "EARLY WEB NOT SOURCED: CBBS (Christensen and Suess, Chicago, Feb 1978), BBSes, Usenet (Truscott and Ellis, 1979-80), The WELL (1985), AOL, Classmates (1995), LiveJournal (1999), Friendster (2002), MySpace (2003), LinkedIn (2003); boyd and Ellison (2007) full text needed for the last five.",
+  "PLATFORMS NOT SOURCED: Twitter 2006 launch (Twitter S-1 2013), X rename (July 2023, day needed), Tumblr (2007), WhatsApp (2009), Pinterest (March 2010 beta; Pinterest S-1), WeChat (2011), Discord (2015), Mastodon (2016), Reddit (June 2005 per S-1/A of 11 Mar 2024, unverified), Musical.ly, Douyin and TikTok with the 2 Aug 2018 merger (only non-primary aggregator pages found).",
+  "FEEDS NOT SOURCED: Twitter's 2016 ranked timeline and Facebook's Jan 2018 meaningful social interactions change.",
+  "Threads MAU: on Meta's Q3 2023 earnings call (25 Oct 2023), Mark Zuckerberg said Threads had just under 100 million monthly actives three months after launch (company-reported MAU); I did not open the transcript myself, so add it as an event once it is opened in-run.",
+  "Pew 2005 baseline conflict: 7% (2015 report, used) versus 5% (later fact-sheet versions, seen only in third-party copies).",
+  "Pew updates not opened: Americans' Social Media Use 2025 (20 Nov 2025) and the fact sheet retitled 19 Oct 2026; Teens, Social Media and Technology 2024 (Faverio and Sidoti, 12 Dec 2024; 1,391 US teens surveyed 18 Sept to 10 Oct 2024; 95% have or have access to a smartphone).",
+  "ITU earlier series (for example 2005 and 2015 world internet users) not retrieved.",
+  "WIKIDATA: all 4c ids left null. Seen only on Wikidata property-talk pages, not opened as items: LinkedIn Q213660, WeChat Q283233, Discord Q22907849. Q40984 is Skype, not MySpace.",
+  "facebook_launch_2004 day (4 Feb) and facebook_news_feed_2006 (5 vs 6 Sept) need a primary source such as Facebook's S-1 or the original Facebook blog post."
+ ]
+}

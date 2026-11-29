@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "musk_acquires_twitter_2022",
+  "title": "Elon Musk's purchase of Twitter closes",
+  "summary": "Twitter merged into an acquisition entity controlled by Elon Musk, with shareholders receiving USD 54.20 per share in cash.",
+  "field": "economics",
+  "date": {
+    "earliest": 2022.819178,
+    "latest": 2022.821918,
+    "best": 2022.820548,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_sec_twitter_8k_2022"
+    ]
+  },
+  "topicIds": [],
+  "place": "San Francisco, California, US",
+  "dateNote": "Closing day per Twitter's 8-K; the filing itself was made 31 Oct 2022.",
+  "tags": [
+    "twitter",
+    "x",
+    "acquisition"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-11-30"
+  }
+}

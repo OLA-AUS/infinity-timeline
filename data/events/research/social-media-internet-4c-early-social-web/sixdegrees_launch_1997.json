@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "sixdegrees_launch_1997",
+  "title": "SixDegrees.com launches",
+  "summary": "boyd and Ellison identify SixDegrees.com as the first recognizable social network site, combining profiles with lists of Friends.",
+  "field": "technology",
+  "date": {
+    "earliest": 1997,
+    "latest": 1998,
+    "best": 1997.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_boyd_ellison_2007"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Year per boyd and Ellison (2007); month and founder not extracted this run.",
+  "tags": [
+    "early_web",
+    "social_network_site"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-11-30"
+  }
+}
