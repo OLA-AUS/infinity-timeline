@@ -15,6 +15,7 @@ import { LINK_WORDS } from '../lib/related';
 import { search } from '../lib/search';
 import { archive, newId, parsePid, upsert, type PersonalSpace } from '../lib/personal';
 import { AddSource, DateField } from './SpacesPanel';
+import { ResourcesHub } from './ResourcesHub';
 
 const now = () => new Date().toISOString();
 
@@ -47,6 +48,9 @@ export function PersonalEventPanel({ data, event, personal, onOpenStory }: Props
     <div className="personal-panel">
       <div className="demo-flag personal">{space.name} · personal · only on this device</div>
       {local.peopleIds.length > 0 && <p className="small">With {local.peopleIds.map(nameOf).join(', ')}</p>}
+
+      <h4>Photos & files</h4>
+      <ResourcesHub space={space} onUpdate={update} about={{ eventId: local.id }} />
 
       <h4>Stories</h4>
       {stories.length === 0 && <p className="muted small">No stories yet. What do people remember about this?</p>}

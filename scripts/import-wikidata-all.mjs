@@ -33,6 +33,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseExcludeList, relationsToLinks } from './lib/wikidata.mjs';
+import { flagLinkDates } from './lib/linkCheck.mjs';
 import {
   assignItems,
   chunks,
@@ -226,8 +227,17 @@ async function importEvents(alreadyHave) {
   for (const [qid, item] of events) {
     const l = links.get(qid);
     if (l?.length) item.ev.links = l;
-    writeItem(item.file, item.ev, item.previous);
   }
+  // "Caused" and "led to" links whose dates run backwards get a "needs review" note
+  // (scripts/lib/linkCheck.mjs) rather than being dropped or flipped.
+  const byId = new Map([...events.values()].map((item) => [item.ev.id, item.ev]));
+  for (const file of alreadyHave.values()) {
+    const ev = JSON.parse(fs.readFileSync(file, 'utf8'));
+    if (!byId.has(ev.id)) byId.set(ev.id, ev); // only read, to check dates: curated files aren't rewritten
+  }
+  const { flagged } = flagLinkDates(byId);
+  if (flagged) console.log(`  ⚠ ${flagged} links have dates that run backwards: marked "review" (see the files' links)`);
+  for (const item of events.values()) writeItem(item.file, item.ev, item.previous);
   console.log(`  ${events.size} usable events`);
 }
 
