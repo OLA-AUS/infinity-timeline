@@ -15,3 +15,8 @@ Imported `bundle-10-alliances-and-aid.json` (identical to the JSON in the resear
 - Later releases (CRS FY2023, the FY2024 tabulation, Pew and USAFacts FY2025) use different vintages or measure disbursements, so they are separate events, not corrections of the ledger.
 - Relevance scores are all 0.8 (editorial fit, not probabilities). Many funders arrays are empty: no item-level sponsor was found.
 - Wikidata ids: none assigned.
+
+## Hand checks of blocked links (30 Nov 2026)
+- GAO-22-105988 ($54.6bn, mostly purchases), the OECD's April 2026 release and DCD(2026)8 ($174.3bn, 0.26% of GNI), Chatham House's Sri Lanka chapter and the JAMA PEPFAR study (OR 0.84) confirmed by search.
+- The IMF Egypt staff report (Country Report 24/98) and the DataLumos DOI block the checker; both confirmed.
+- Worth adding later: a 2020 PLOS ONE replication of the JAMA PEPFAR study that reached the same result for 2004–2008.
