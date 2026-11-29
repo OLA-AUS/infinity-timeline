@@ -23,7 +23,7 @@ button:hover { background: #24304d; }
 .river { position: absolute; inset: 0; }
 
 /* HUD */
-.hud { z-index: 6; position: absolute; top: 0; left: 0; right: 0; display: flex; justify-content: space-between; align-items: center; padding: 14px 20px; pointer-events: none; }
+.hud { z-index: 9; /* above the bottom bar and the river's labels (≤ 8), so the search panel and results chip are never covered */ position: absolute; top: 0; left: 0; right: 0; display: flex; justify-content: space-between; align-items: center; padding: 14px 20px; pointer-events: none; }
 .brand { font-weight: 700; letter-spacing: 0.02em; }
 .demo-tag { font-weight: 400; font-size: 11px; color: #f5b83d; border: 1px solid #f5b83d55; border-radius: 999px; padding: 2px 8px; margin-left: 8px; }
 .year { font-size: 42px; font-weight: 800; font-variant-numeric: tabular-nums; text-shadow: 0 0 24px #7aa2ff88; white-space: nowrap; }
@@ -418,21 +418,26 @@ button.danger { margin-top: 12px; background: #2a1016; border-color: #ff5c6c88; 
 .hud .view-crumbs { align-self: flex-end; }
 .hud .view-crumbs button { background: #1a223888; }
 
-/* Bottom: legend, overview bar, then [🔒] [search…] */
+/* Bottom: legend and overview bar. Search and ＋ Mine sit at the top, under the scale bar. */
 .hud-bottom { padding: 8px 16px 12px; background: linear-gradient(transparent, #05070fdd 40%); }
 .hud-bottom .overview { margin: 8px 0 6px; }
 .hud-bottom .scrubber { margin: 2px 0 6px; }
-.dock-row { display: flex; align-items: flex-end; gap: 8px; }
-.dock-row .spaces-btn { align-self: flex-end; flex: none; min-height: 40px; }
+.dock-row { display: flex; align-items: flex-start; gap: 8px; pointer-events: auto; align-self: flex-end; width: min(620px, 100%); }
+.dock-row .spaces-btn { flex: none; min-height: 40px; }
+/* "🌊 54 results for “Crusade” ✕ Close", right under the search bar while a results river is open. */
+.results-chip { pointer-events: auto; align-self: flex-end; display: flex; align-items: center; justify-content: space-between; gap: 10px; width: min(620px, 100%);
+  min-height: 40px; padding: 6px 12px; border-radius: 12px; border: 1px solid #5cc8ff; background: #0e2a3a; color: #cdefff; font-weight: 600; text-align: left; cursor: pointer; }
+.results-chip span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.results-chip b { flex: none; color: #fff; background: #5cc8ff33; padding: 4px 10px; border-radius: 8px; }
 
-/* The search dock: a bordered bar that opens a panel upwards. */
-.search-dock { position: relative; flex: 1; min-width: 0; max-width: 680px; margin: 0 auto; pointer-events: auto; }
+/* The search bar: a bordered bar that opens a panel downwards. */
+.search-dock { position: relative; flex: 1; min-width: 0; pointer-events: auto; }
 .search-dock .search-row { min-height: 40px; background: #0e1528ee; border: 1px solid #3a4870; border-radius: 12px; }
 .search-dock.open .search-row { border-color: var(--accent); }
 .search-dock input { font-size: 15px; }
-.search-panel { position: absolute; left: 0; right: 0; bottom: calc(100% + 8px); max-height: min(62vh, 560px); overflow-y: auto; overscroll-behavior: contain;
-  padding: 10px 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 -10px 30px #000a; z-index: 30; animation: dockup 0.18s ease-out; }
-@keyframes dockup { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.search-panel { position: absolute; left: 0; right: 0; top: calc(100% + 8px); max-height: min(70vh, 620px); overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
+  padding: 10px 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 10px 30px #000a; z-index: 30; animation: dockdown 0.18s ease-out; }
+@keyframes dockdown { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
 .search-panel .search-fields { margin: 0 0 8px; }
 .search-panel .search-results { position: static; max-height: none; margin: 0; box-shadow: none; border: 0; background: transparent; padding: 0; }
 .hot h4 { margin: 4px 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
@@ -460,7 +465,9 @@ button.danger { margin-top: 12px; background: #2a1016; border-color: #ff5c6c88; 
   .search-dock { max-width: none; }
   .search-dock .search-row { min-height: 44px; }
   .search-dock input { font-size: 16px; /* 16px stops phones zooming the page on focus */ }
-  .search-panel { position: fixed; left: 8px; right: 8px; bottom: 66px; max-height: 70vh; }
+  .dock-row, .results-chip { width: 100%; }
+  /* Full width under the bar; its height is set from the room left above the keyboard (SearchBar). */
+  .search-panel { position: fixed; left: 8px; right: 8px; }
   .hot-list button { min-height: 44px; }
 }
 
