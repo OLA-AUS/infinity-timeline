@@ -549,3 +549,16 @@ button.danger { margin-top: 12px; background: #2a1016; border-color: #ff5c6c88; 
 }
 button.lane-name { cursor: pointer; font-family: inherit; min-height: 34px; padding: 4px 14px; }
 button.lane-name:hover { background: #18203acc; }
+
+/* Contribute: the way in to adding things. */
+.contribute { display: grid; gap: 8px; margin: 2px 0 12px; }
+.contribute button { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; min-height: 48px; padding: 8px 12px; border-radius: 12px; border: 1px solid #ffd16688; background: #ffd1661a; color: #ffe8a8; font-weight: 600; cursor: pointer; }
+.contribute button small { font-weight: 400; color: #c9cfdb; }
+@media (min-width: 600px) { .contribute { grid-template-columns: 1fr 1fr; } }
+.quick-add { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
+.quick-add button { min-height: 44px; padding: 0 16px; }
+.lane-chip.add { border-color: #ffd166; color: #ffd166; }
+.spaces-btn { white-space: nowrap; font-weight: 600; }
+.panel .linkish, .linkish { background: none; min-height: 0; border: 0; padding: 0; color: #8fc3ff; text-decoration: underline; cursor: pointer; font: inherit; }
+.suggest-preview { max-height: 240px; overflow: auto; font-size: 11px; background: #0b1020; padding: 8px; border-radius: 8px; white-space: pre-wrap; word-break: break-word; }
+.form-error li { margin-left: 1em; }

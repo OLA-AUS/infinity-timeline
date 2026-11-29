@@ -29,11 +29,13 @@ interface Props {
   onOpenPanel?: () => void;
   /** Every item of the bulk import (loaded or not), searched after the loaded data. */
   bulkRows?: SearchRow[] | null;
+  /** "Contribute" buttons before you type: suggest a world event, or add to your own rivers. */
+  onContribute?: (what: 'world' | 'mine') => void;
 }
 
 const KIND_ICON: Record<SearchResult['kind'], string> = { event: '●', entity: '◆', claim: '❝' };
 
-export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help, onOpenPanel, bulkRows }: Props) {
+export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help, onOpenPanel, bulkRows, onContribute }: Props) {
   const [query, setQuery] = useState('');
   const [fields, setFields] = useState<Field[]>([]); // empty = all fields
   const [open, setOpen] = useState(false);
@@ -130,6 +132,12 @@ export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help
           ) : (
             hot && (
               <div className="hot">
+                {onContribute && (
+                  <div className="contribute">
+                    <button onClick={() => { setOpen(false); onContribute('mine'); }}>＋ Add to my rivers <small>family, friends, work · private</small></button>
+                    <button onClick={() => { setOpen(false); onContribute('world'); }}>＋ Suggest a world event <small>needs a source · reviewed</small></button>
+                  </div>
+                )}
                 {/* Labelled by what it really is: busiest by votes, not "trending this week". */}
                 <HotList title="Hot debates" note="most votes" items={hot.hotDebates.map((d) => ({
                   key: d.eventId,

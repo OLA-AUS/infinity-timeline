@@ -4,7 +4,7 @@
 //
 // All editing goes through the pure functions in src/lib/personal.ts, which keep every
 // earlier version in the space's history. Nothing here uploads anything.
-import { useMemo, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { FuzzyDate, SourceType } from '../types';
 import { formatDate } from '../lib/dates';
 import { parseDateText } from '../lib/dateInput';
@@ -42,6 +42,8 @@ export const PERSONAL_SOURCE_TYPES: { type: SourceType; label: string }[] = [
 
 interface Props {
   spaces: PersonalSpace[];
+  /** Open at a space (and one of its Add forms) rather than the list. */
+  start?: { spaceId: string; add?: 'event' | 'person' | 'source' } | null;
   storageError: string | null;
   onAdd: (space: PersonalSpace) => void;
   onUpdate: (id: string, change: (s: PersonalSpace) => PersonalSpace) => void;
@@ -53,14 +55,15 @@ interface Props {
   onClose: () => void;
 }
 
-export function SpacesPanel({ spaces, storageError, onAdd, onUpdate, onRemove, onShowEvent, onGoToLane, onClose }: Props) {
-  const [openId, setOpenId] = useState<string | null>(null);
+export function SpacesPanel({ spaces, start, storageError, onAdd, onUpdate, onRemove, onShowEvent, onGoToLane, onClose }: Props) {
+  const [openId, setOpenId] = useState<string | null>(start?.spaceId ?? null);
+  useEffect(() => { if (start?.spaceId) setOpenId(start.spaceId); }, [start]);
   const open = spaces.find((s) => s.id === openId);
   return (
     <div className="panel spaces-panel" role="dialog" aria-label="My spaces">
       <button className="close" onClick={onClose} aria-label="Close">✕</button>
       {open ? (
-        <SpaceDetail space={open} onBack={() => setOpenId(null)} onUpdate={(fn) => onUpdate(open.id, fn)} onRemove={() => { onRemove(open.id); setOpenId(null); }} onShowEvent={onShowEvent} onGoToLane={() => onGoToLane(open.id)} />
+        <SpaceDetail space={open} start={start?.spaceId === open.id ? start.add : undefined} onBack={() => setOpenId(null)} onUpdate={(fn) => onUpdate(open.id, fn)} onRemove={() => { onRemove(open.id); setOpenId(null); }} onShowEvent={onShowEvent} onGoToLane={() => onGoToLane(open.id)} />
       ) : (
         <SpaceList spaces={spaces} onAdd={onAdd} onOpen={setOpenId} onUpdate={onUpdate} onGoToLane={onGoToLane} />
       )}
@@ -112,12 +115,18 @@ function SpaceList({ spaces, onAdd, onOpen, onUpdate, onGoToLane }: {
               <input type="checkbox" checked={!s.hidden} onChange={(e) => onUpdate(s.id, (sp) => updateSpace(sp, { hidden: !e.target.checked }, now()))} />
               Show
             </label>
-            {!s.hidden && <button onClick={() => onGoToLane(s.id)} title="Slide over to this lane">Go to lane</button>}
+            {!s.hidden && <button onClick={() => onGoToLane(s.id)} title="Show this space as the full river">Open river</button>}
           </li>
         ))}
       </ul>
 
-      <form className="space-form" onSubmit={(e) => { e.preventDefault(); onAdd(createSpace(name || SPACE_KIND_LABEL[kind], kind, now(), spaces.map((s) => s.color))); setName(''); }}>
+      <form className="space-form" onSubmit={(e) => {
+        e.preventDefault();
+        const made = createSpace(name || SPACE_KIND_LABEL[kind], kind, now(), spaces.map((s) => s.color));
+        onAdd(made);
+        setName('');
+        onOpen(made.id); // straight in, ready to add people and events
+      }}>
         <h4>New space</h4>
         <div className="row">
           <select value={kind} onChange={(e) => setKind(e.target.value as SpaceKind)} aria-label="Kind of space">
@@ -156,17 +165,21 @@ export function DateField({ label, value, onChange, required = false }: { label:
   );
 }
 
-function Section({ title, children, open = false }: { title: string; children: ReactNode; open?: boolean }) {
+function Section({ title, children, open = false, refEl }: { title: string; children: ReactNode; open?: boolean; refEl?: (el: HTMLDetailsElement | null) => void }) {
   return (
-    <details className="space-section" open={open}>
+    <details className="space-section" open={open} ref={refEl}>
       <summary>{title}</summary>
       {children}
     </details>
   );
 }
 
-function SpaceDetail({ space, onBack, onUpdate, onRemove, onShowEvent, onGoToLane }: {
+type AddWhat = 'event' | 'person' | 'source';
+
+function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, onGoToLane }: {
   space: PersonalSpace;
+  /** Open straight at one of the Add forms (e.g. from "＋ Add to Family"). */
+  start?: AddWhat;
   onBack: () => void;
   onUpdate: (fn: (s: PersonalSpace) => PersonalSpace) => void;
   onRemove: () => void;
@@ -177,6 +190,16 @@ function SpaceDetail({ space, onBack, onUpdate, onRemove, onShowEvent, onGoToLan
   const events = useMemo(() => space.events.filter((e) => !e.archived).sort((a, b) => a.date.best - b.date.best), [space.events]);
   const sources = space.sources.filter((s) => !s.archived);
   const [message, setMessage] = useState<string | null>(null);
+  // The quick "＋ Event / ＋ Person / ＋ Source" buttons open that section and scroll to its form.
+  const sections = useRef<Partial<Record<AddWhat, HTMLDetailsElement | null>>>({});
+  const showAdd = (what: AddWhat) => {
+    const el = sections.current[what];
+    if (!el) return;
+    el.open = true;
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    setTimeout(() => el.querySelector<HTMLInputElement>('input, textarea')?.focus({ preventScroll: true }), 350);
+  };
+  useEffect(() => { if (start) showAdd(start); }, [start]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const download = () => {
     const blob = new Blob([exportSpace(space, now())], { type: 'application/json' });
@@ -212,12 +235,17 @@ function SpaceDetail({ space, onBack, onUpdate, onRemove, onShowEvent, onGoToLan
       <h3>{space.name}</h3>
       <div className="row wrap">
         <label className="toggle"><input type="checkbox" checked={!space.hidden} onChange={(e) => onUpdate((s) => updateSpace(s, { hidden: !e.target.checked }, now()))} /> Show lane</label>
-        {!space.hidden && <button onClick={onGoToLane}>Go to lane</button>}
+        {!space.hidden && <button onClick={onGoToLane}>Open river</button>}
         <button onClick={download}>Export file</button>
+      </div>
+      <div className="quick-add" role="group" aria-label="Add to this space">
+        <button className="primary" onClick={() => showAdd('event')}>＋ Event</button>
+        <button className="primary" onClick={() => showAdd('person')}>＋ Person</button>
+        <button onClick={() => showAdd('source')}>＋ Source</button>
       </div>
       {message && <p className="form-note">{message}</p>}
 
-      <Section title={`Events (${events.length})`} open>
+      <Section title={`Events (${events.length})`} open refEl={(el) => { sections.current.event = el; }}>
         <AddEvent space={space} onUpdate={onUpdate} onAdded={(id) => !space.hidden && onShowEvent(pid(space.id, id))} />
         <ul className="item-list">
           {events.map((e) => (
@@ -229,7 +257,7 @@ function SpaceDetail({ space, onBack, onUpdate, onRemove, onShowEvent, onGoToLan
         </ul>
       </Section>
 
-      <Section title={`People (${people.length})`}>
+      <Section title={`People (${people.length})`} open={space.kind === 'family' && people.length === 0} refEl={(el) => { sections.current.person = el; }}>
         <AddPerson people={space.people.filter((p) => !p.archived)} onAdd={(p) => onUpdate((s) => upsert(s, 'person', p, now()))} />
         <ul className="item-list">
           {people.map((p) => (
@@ -241,7 +269,7 @@ function SpaceDetail({ space, onBack, onUpdate, onRemove, onShowEvent, onGoToLan
         </ul>
       </Section>
 
-      <Section title={`Sources (${sources.length})`}>
+      <Section title={`Sources (${sources.length})`} refEl={(el) => { sections.current.source = el; }}>
         <AddSource people={people} onAdd={(src) => onUpdate((s) => upsert(s, 'source', src, now()))} />
         <ul className="item-list">
           {sources.map((s) => (
