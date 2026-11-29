@@ -1,0 +1,76 @@
+// "Show these results as their own river": every match for a search (e.g. "expulsion of the
+// Jews", "Roman emperor", "chemical element"), on a river of their own that starts at the oldest
+// and spreads them over their own span. You scroll through them like the main river, and leave
+// it with ✕.
+//
+// Results come from what's loaded and from the bulk import's search list (src/lib/bulk.ts).
+// Bulk items that aren't loaded yet are drawn from what the search list knows (name, date,
+// field). Tapping one fetches its tile for the full details.
+//
+// Pure, tested in resultsRiver.test.ts.
+import type { Dataset, Field, TimelineEvent } from '../types';
+import type { SearchResult } from './search';
+
+/** Fewer than this and a river of their own isn't worth it: just pick them from the list. */
+export const MIN_FOR_RIVER = 3;
+/** The most results put on one river (beyond that, narrow the search). */
+export const MAX_ON_RIVER = 2000;
+
+export interface ResultsRiver {
+  query: string;
+  fields?: Field[];
+  /** Events (and loaded people/organisations), oldest first. */
+  results: SearchResult[];
+  /** How many matched in all, before leaving out claims and anything over MAX_ON_RIVER. */
+  total: number;
+}
+
+/**
+ * Which results go on the river, oldest first: events, and people/organisations. A claim
+ * is shown through its event. Duplicates are dropped.
+ */
+export function riverResults(all: SearchResult[], query: string, fields?: Field[]): ResultsRiver {
+  const seen = new Set<string>();
+  const out: SearchResult[] = [];
+  for (const r of all) {
+    const id = r.kind === 'claim' ? r.eventId : r.id;
+    if (!id || seen.has(id)) continue;
+    seen.add(id);
+    out.push(r.kind === 'claim' ? { ...r, kind: 'event', id, title: r.detail || r.title } : r);
+  }
+  out.sort((a, b) => a.date.best - b.date.best || a.title.localeCompare(b.title));
+  return { query, fields, results: out.slice(0, MAX_ON_RIVER), total: all.length };
+}
+
+/** A stand-in for a bulk event that isn't loaded yet, from what the search list knows. */
+export function stubEvent(r: SearchResult): TimelineEvent {
+  return { id: r.id, title: r.title, summary: r.detail, field: r.field, date: r.date, topicIds: [], provenance: { importedFrom: 'wikidata' } };
+}
+
+/**
+ * The dataset for a results river: only the results (full versions where loaded, stand-ins for
+ * the rest), and only the links between them. Claims, sources and the rest are kept, so a
+ * result's map and sources still open.
+ */
+export function resultsDataset(base: Dataset, river: ResultsRiver): Dataset {
+  const events = new Map(base.events.map((e) => [e.id, e]));
+  const entities = new Map(base.entities.map((e) => [e.id, e]));
+  const outEvents: TimelineEvent[] = [];
+  const outEntities: Dataset['entities'] = [];
+  for (const r of river.results) {
+    if (r.kind === 'event') outEvents.push(events.get(r.id) ?? stubEvent(r));
+    else if (r.kind === 'entity' && entities.has(r.id)) outEntities.push(entities.get(r.id)!);
+  }
+  const ids = new Set(outEvents.map((e) => e.id));
+  return { ...base, events: outEvents, entities: outEntities, links: base.links.filter((l) => ids.has(l.from) && ids.has(l.to)) };
+}
+
+/** The years to spread the river over: every result's date. */
+export const resultYears = (river: ResultsRiver) => river.results.map((r) => r.date.best);
+
+/** "109 results for “expulsion jews”" (+ "· politics" when filtered). */
+export function riverLabel(river: ResultsRiver): string {
+  const n = river.results.length;
+  const more = river.total > n ? ` (of ${river.total})` : '';
+  return `${n.toLocaleString()} result${n === 1 ? '' : 's'}${more} for “${river.query}”${river.fields?.length ? ` · ${river.fields.join(', ')}` : ''}`;
+}
