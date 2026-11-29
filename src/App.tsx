@@ -34,6 +34,7 @@ import { SuggestEvent } from './components/SuggestEvent';
 import { usePersonalSpaces } from './lib/usePersonalSpaces';
 import { parsePid, pid, votePersonal, withSpaces } from './lib/personal';
 import { familyLayout } from './lib/lifelines';
+import { resultsDataset, resultYears, riverLabel, type ResultsRiver } from './lib/resultsRiver';
 import { laneLayout } from './lib/laneLayout';
 import type { SpaceTag } from './types';
 import { FAMILY_KIND_COLOR, FIELD_COLOR } from './lib/time';
@@ -87,6 +88,8 @@ export default function App() {
   // other spaces shrink to single lines beside it), 'world' = back to the main river, or null =
   // the camera follows the highlighted item.
   const [laneFocus, setLaneFocus] = useState<string | null>(null);
+  // "Show all N on their own river" from search: the river shows only those results.
+  const [resultsRiver, setResultsRiver] = useState<ResultsRiver | null>(null);
   const focusSpace = personal.spaces.find((s) => s.id === laneFocus && !s.hidden);
   const family = useMemo(() => (focusSpace ? familyLayout(focusSpace.people, focusSpace.events, new Date().getFullYear()) : null), [focusSpace]);
   const lanes = useMemo(() => {
@@ -97,6 +100,7 @@ export default function App() {
     return laneLayout(laneTags, focusSpace.id, slots, family.width);
   }, [laneTags, focusSpace, family]);
   const sideFocus = laneFocus ? 0 : null;
+  const plainLanes = useMemo(() => laneLayout([], null), []);
   // Opening a space as the full river travels to its own time (the middle of its dates), so a
   // family that lived in the 1800s isn't off-screen while the camera sits in 1900.
   useEffect(() => {
@@ -121,6 +125,8 @@ export default function App() {
   const bulk = useBulkData(onScreen, worldIds);
   const withBulk = useMemo(() => mergeDatasets(world, bulk.data), [world, bulk.data]);
   const data = useMemo(() => withSpaces(withBulk, personal.spaces), [withBulk, personal.spaces]);
+  // What the river draws: everything, or only a search's results.
+  const riverData = useMemo(() => (resultsRiver ? resultsDataset(data, resultsRiver) : data), [data, resultsRiver]);
   const [selected, setSelected] = useState<string | null>(null); // the selected bubble on the main river
   const [path, setPath] = useState<Focus[] | null>(null); // open claim map breadcrumb, or null = river
   const [panel, setPanel] = useState<PanelTarget | null>(null); // open source/entity panel
@@ -182,7 +188,7 @@ export default function App() {
 
   /** "Expand these N events" on a fanned-out cluster. */
   const onExpandCluster = (ids: string[]) => {
-    const years = ids.map((id) => data.events.find((e) => e.id === id)).filter(Boolean).map((e) => resolveEventDate(e!, data).date.best);
+    const years = ids.map((id) => riverData.events.find((e) => e.id === id)).filter(Boolean).map((e) => resolveEventDate(e!, riverData).date.best);
     if (years.length) apply(expandCluster(stack, years));
   };
 
@@ -346,6 +352,35 @@ export default function App() {
     }
   }, [pendingPick, data, onPick]);
 
+  /** Open a search's results as their own river, spread over their span, starting at the oldest. */
+  const showResultsRiver = useCallback((r: ResultsRiver) => {
+    setPanel(null);
+    setLaneFocus(null);
+    setResultsRiver(r);
+    apply(expandCluster(FULL_RIVER, resultYears(r)));
+  }, [apply]);
+  const leaveResultsRiver = useCallback(() => {
+    setResultsRiver(null);
+    apply({ stack: FULL_RIVER, anchor: { at: year } });
+  }, [apply, year]);
+
+  // On a results river, a result that isn't loaded yet fetches its tile before its map opens.
+  const [pendingOpen, setPendingOpen] = useState<string | null>(null);
+  const openFromRiver = useCallback((id: string) => {
+    const r = resultsRiver?.results.find((x) => x.id === id);
+    if (r && r.tile !== undefined && !data.events.some((e) => e.id === id)) {
+      bulk.ensureTile(r.tile).then(() => setPendingOpen(id));
+      return;
+    }
+    openMap(id);
+  }, [resultsRiver, data, bulk, openMap]);
+  useEffect(() => {
+    if (pendingOpen && data.events.some((e) => e.id === pendingOpen)) {
+      setPendingOpen(null);
+      openMap(pendingOpen);
+    }
+  }, [pendingOpen, data, openMap]);
+
   // Local demo voting. In production this posts to the API and is logged in the edit history.
   // Note the two separate signals: "agree" only touches the claim's opinion counts;
   // "well sourced" touches the evidence, which is what moves a claim's status.
@@ -402,27 +437,27 @@ export default function App() {
   return (
     <div className="app">
       <River
-        data={data}
+        data={riverData}
         view={view}
         level={level}
         targetS={targetS}
         setTargetS={setTargetS}
         onCameraTime={setYear}
-        onOpenEvent={(id) => openMap(id)}
+        onOpenEvent={openFromRiver}
         onOpenEntity={(id) => setPanel({ kind: 'entity', id })}
         highlightId={highlight}
         selectedId={selected}
         onSelect={setSelected}
         mobile={mobile}
-        showImported={showImported}
+        showImported={showImported || !!resultsRiver}
         onExpandCluster={onExpandCluster}
         onContinue={(dir) => apply(continueWindow(stack, dir))}
         onCollapse={() => apply(collapse(stack))}
         onStep={stepScale}
         topic={path && river ? { data, river, pos: topicPos, mobile, onPick: goToStop, onBranch: (id) => switchTo(id, 'branch') } : undefined}
-        spaces={laneTags}
+        spaces={resultsRiver ? [] : laneTags}
         sideFocus={sideFocus}
-        lanes={lanes}
+        lanes={resultsRiver ? plainLanes : lanes}
         lifelines={family?.lines}
         onPickLane={(key) => setLaneFocus(key)}
       />
@@ -449,6 +484,11 @@ export default function App() {
           <div className="lanes">
             {/* In a focused space, the way back comes first. Then personal lanes, so they're always in
                 reach without swiping along the legend. */}
+            {resultsRiver && (
+              <button className="lane-chip results-chip" onClick={leaveResultsRiver} title="Back to the full river">
+                🌊 {riverLabel(resultsRiver)} <b aria-label="Close">✕</b>
+              </button>
+            )}
             {focusSpace && <button className="lane-chip" onClick={() => setLaneFocus('world')}>↩ World</button>}
             {focusSpace && (
               <button className="lane-chip add" onClick={() => openSpaces({ spaceId: focusSpace.id, add: 'event' })}>＋ Add to {focusSpace.name}</button>
@@ -456,7 +496,7 @@ export default function App() {
             {focusSpace && (
               <button className="lane-chip add" onClick={() => openSpaces({ spaceId: focusSpace.id, add: 'resource' })}>📎 {focusSpace.name} resources</button>
             )}
-            {laneTags.map((l) => (
+            {!resultsRiver && laneTags.map((l) => (
               <button key={l.id} className={`lane-chip ${laneFocus === l.id ? 'on' : ''}`} onClick={() => setLaneFocus(laneFocus === l.id ? 'world' : l.id)} title={`${l.name} — only on this device`}>
                 <i style={{ background: l.color }} />{l.name}
               </button>
@@ -507,6 +547,7 @@ export default function App() {
               mobile={mobile}
               onPick={onPick}
               onOpenPanel={bulk.loadSearch}
+              onShowRiver={showResultsRiver}
               onContribute={(what) => (what === 'world' ? (setSpacesOpen(false), setSuggestOpen(true)) : openSpaces())}
               bulkRows={bulk.searchRows}
               onOpenEvent={(id) => flyToEvent(id, [{ kind: 'event', id }])}

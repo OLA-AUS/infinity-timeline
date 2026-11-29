@@ -1,6 +1,7 @@
 // The slide-in panel for a source or an entity: who wrote/paid for it, its penalties,
 // and its trust score with the full "Explain this score" breakdown. Funding is always
 // shown as context next to the evidence — never as a verdict on its own.
+import { WikiAbout } from './WikiAbout';
 import type { Dataset } from '../types';
 import { effectiveTrust, formatMoney, sourceTrust, type TrustResult } from '../lib/trust';
 import { formatShort, formatYear } from '../lib/dates';
@@ -75,6 +76,7 @@ export function SourcePanel({ data, target, onOpen, onJump, onClose }: Props) {
       {e.space && <div className="demo-flag personal">Personal space · only on this device</div>}
       <h3>{e.name}</h3>
       <p className="muted">{e.description}</p>
+      <WikiAbout provenance={e.provenance} />
       {e.demo && <div className="demo-flag">Demo placeholder entity</div>}
       {!e.space?.undated && <button className="jump" onClick={() => onJump(e.id)}>⤳ Jump on timeline to {formatYear(e.founded.best)}</button>}
       <TrustBreakdown r={effectiveTrust(e.id, data)} />

@@ -13,7 +13,9 @@ import { FIELDS } from '../types';
 import { FIELD_COLOR } from '../lib/time';
 import { search, type SearchResult } from '../lib/search';
 import { trending } from '../lib/trending';
+import { formatYear } from '../lib/dates';
 import { mergeResults, searchBulk, type SearchRow } from '../lib/bulk';
+import { MAX_ON_RIVER, MIN_FOR_RIVER, riverResults, type ResultsRiver } from '../lib/resultsRiver';
 
 interface Props {
   data: Dataset;
@@ -31,21 +33,28 @@ interface Props {
   bulkRows?: SearchRow[] | null;
   /** "Contribute" buttons before you type: suggest a world event, or add to your own rivers. */
   onContribute?: (what: 'world' | 'mine') => void;
+  /** "Show all N on their own river": every result, oldest first (src/lib/resultsRiver.ts). */
+  onShowRiver?: (river: ResultsRiver) => void;
 }
 
 const KIND_ICON: Record<SearchResult['kind'], string> = { event: '●', entity: '◆', claim: '❝' };
 
-export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help, onOpenPanel, bulkRows, onContribute }: Props) {
+export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help, onOpenPanel, bulkRows, onContribute, onShowRiver }: Props) {
   const [query, setQuery] = useState('');
   const [fields, setFields] = useState<Field[]>([]); // empty = all fields
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
   const input = useRef<HTMLInputElement>(null);
   const dock = useRef<HTMLDivElement>(null);
-  const loadedResults = useMemo(() => search(data, query, { fields }), [data, query, fields]);
+  // Every match (up to MAX_ON_RIVER), so they can all go on a river of their own; the list shows the top 20.
+  const loadedResults = useMemo(() => search(data, query, { fields, limit: MAX_ON_RIVER }), [data, query, fields]);
   // Only re-searched when you type or change filters, not when the river moves.
-  const bulkResults = useMemo(() => (bulkRows && query.trim() ? searchBulk(bulkRows, query, { fields }) : []), [bulkRows, query, fields]);
+  const bulkResults = useMemo(() => (bulkRows && query.trim() ? searchBulk(bulkRows, query, { fields, limit: MAX_ON_RIVER }) : []), [bulkRows, query, fields]);
   const results = useMemo(() => mergeResults(loadedResults, bulkResults), [loadedResults, bulkResults]);
+  const asRiver = useMemo(
+    () => (query.trim() ? riverResults(mergeResults(loadedResults, bulkResults, MAX_ON_RIVER), query.trim(), fields.length ? fields : undefined) : null),
+    [loadedResults, bulkResults, query, fields],
+  );
   useEffect(() => { if (open) onOpenPanel?.(); }, [open, onOpenPanel]);
   // Only worked out while the panel is open, so it costs nothing the rest of the time.
   const hot = useMemo(() => (open ? trending(data) : null), [open, data]);
@@ -116,6 +125,11 @@ export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help
 
           {typing ? (
             <ul className="search-results" id="search-results" role="listbox">
+              {onShowRiver && asRiver && asRiver.results.length >= MIN_FOR_RIVER && (
+                <li className="as-river-row" role="presentation"><button className="as-river" onClick={() => { onShowRiver(asRiver); close(); }}>
+                🌊 Show all {asRiver.results.length.toLocaleString()} on their own river <small>oldest first · {formatYear(asRiver.results[0].date.best)} → {formatYear(asRiver.results[asRiver.results.length - 1].date.best)}</small>
+                </button></li>
+              )}
               {results.length === 0 && <li className="none">No matches{fields.length ? ' in these fields' : ''}.</li>}
               {results.map((r, i) => (
                 <li key={`${r.kind}-${r.id}`} id={`sr-${i}`} role="option" aria-selected={i === active}>
