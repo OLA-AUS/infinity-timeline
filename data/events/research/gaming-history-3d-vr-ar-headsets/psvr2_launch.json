@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "psvr2_launch",
+  "title": "PlayStation VR2 launches",
+  "summary": "Sony launched PS VR2 for the PS5 worldwide at $549.99, €599.99 or £529.99. At its 24 May 2023 Business Segment Meeting, Sony said PS VR2 sold just shy of 600,000 units in the six weeks to April, 8% more than the original PS VR in the same period (MIXED: almost 550,000).",
+  "field": "technology",
+  "date": {
+    "earliest": 2023.142466,
+    "latest": 2023.145205,
+    "best": 2023.143836,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_psblog_psvr2",
+      "src_wccftech_psvr2",
+      "src_mixednews_psvr2_sales"
+    ]
+  },
+  "topicIds": [
+    "vr_age_limits"
+  ],
+  "place": "Worldwide",
+  "dateNote": "Date announced 2 Nov 2022. The six-week figure is company-reported.",
+  "tags": [
+    "VR headsets",
+    "Sony",
+    "consumer product"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-11-30"
+  }
+}

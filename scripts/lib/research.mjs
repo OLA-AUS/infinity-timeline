@@ -29,7 +29,10 @@
 export function repairBundleText(text) {
   const fixes = [];
   const blocks = [...text.matchAll(/```json\s*\n([\s\S]*?)```/g)].map((m) => m[1]);
-  const parts = blocks.length ? blocks : [text];
+  // No ```json block: the bundle may still follow some notes, so start at the line that opens it.
+  const start = text.search(/^\s*\{\s*"bundle"/m);
+  if (!blocks.length && start > 0) fixes.push('skipped the notes before the bundle');
+  const parts = blocks.length ? blocks : [start > 0 ? text.slice(start) : text];
   return {
     bundles: parts.map((part) => {
       let t = part;

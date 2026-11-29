@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "steam_frame_launch",
+  "title": "Valve Steam Frame launches via reservations",
+  "summary": "Valve launched the Steam Frame, a wireless SteamOS headset built mainly for streaming from a PC, through a reservation queue at $1,059 (256GB) or $1,299 (1TB). Half-Life: Alyx is included.",
+  "field": "technology",
+  "date": {
+    "earliest": 2026.70137,
+    "latest": 2026.715068,
+    "best": 2026.708219,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_vrorg_steamframe",
+      "src_vrexpert_steamframe"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Reservations opened 14 Sep 2026; purchase emails began 18 Sep. EU price €1,049. No Valve primary source and no unit figures.",
+  "tags": [
+    "VR headsets",
+    "Valve",
+    "consumer product"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-11-30"
+  }
+}

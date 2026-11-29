@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "htc_vive_launch",
+  "title": "HTC Vive begins shipping",
+  "summary": "HTC and Valve's Vive shipped at $799, with motion controllers and base stations for room-scale tracking. Pre-orders covered the US and 23 other countries.",
+  "field": "technology",
+  "date": {
+    "earliest": 2016.259563,
+    "latest": 2016.262295,
+    "best": 2016.260929,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_engadget_vive_ship",
+      "src_techcrunch_vive",
+      "src_fortune_vive_price"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States and 23 other countries",
+  "dateNote": "Engadget, 5 Apr 2016. No HTC unit figures were found.",
+  "tags": [
+    "VR headsets",
+    "HTC",
+    "Valve",
+    "consumer product",
+    "PC VR"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-11-30"
+  }
+}

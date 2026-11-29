@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "magic_leap_one_launch",
+  "title": "Magic Leap One Creator Edition goes on sale",
+  "summary": "Magic Leap began selling its One Creator Edition AR headset at $2,295 in six US cities. It was aimed mainly at developers.",
+  "field": "technology",
+  "date": {
+    "earliest": 2018.6,
+    "latest": 2018.60274,
+    "best": 2018.60137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_variety_ml1",
+      "src_venturebeat_ml1"
+    ]
+  },
+  "topicIds": [],
+  "place": "Six US cities (Chicago, Los Angeles, Miami, New York, SF Bay Area, Seattle)",
+  "dateNote": "A developer kit, not a mass consumer product. No unit figures were found.",
+  "tags": [
+    "AR and mixed-reality headsets",
+    "Magic Leap",
+    "developer kit"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-11-30"
+  }
+}

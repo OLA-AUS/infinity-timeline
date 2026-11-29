@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "meta_parent_managed_accounts_2023",
+  "title": "Meta opens Quest to ages 10-12 via parent-managed accounts",
+  "summary": "Meta lowered the minimum age for Quest accounts from 13 to 10, using accounts that parents set up and manage. The rollout followed a June 2023 announcement.",
+  "field": "technology",
+  "date": {
+    "earliest": 2023.720548,
+    "latest": 2023.723288,
+    "best": 2023.721918,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_meta_parent_accounts",
+      "src_androidheadlines_meta_age",
+      "src_meta_help_age"
+    ]
+  },
+  "topicIds": [
+    "vr_age_limits"
+  ],
+  "dateNote": "Announced mid-June 2023; rollout began 21 Sep 2023.",
+  "tags": [
+    "age limits",
+    "Meta",
+    "children"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-11-30"
+  }
+}

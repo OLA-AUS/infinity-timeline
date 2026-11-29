@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "oculus_rift_cv1_launch",
+  "title": "Oculus Rift consumer version ships",
+  "summary": "The first consumer Oculus Rift, a PC-tethered headset, began shipping at $599. It came with an Xbox controller; the Touch motion controllers came later.",
+  "field": "technology",
+  "date": {
+    "earliest": 2016.237705,
+    "latest": 2016.240437,
+    "best": 2016.239071,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_fortune_vive_price",
+      "src_engadget_vive_ship",
+      "src_kickstarter_oculus_update"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Engadget (5 Apr) says the Rift had shipped about two weeks earlier. No unit figures were found.",
+  "tags": [
+    "VR headsets",
+    "Oculus",
+    "consumer product",
+    "PC VR"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-11-30"
+  }
+}

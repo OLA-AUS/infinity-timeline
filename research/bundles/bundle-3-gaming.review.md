@@ -62,6 +62,15 @@ Imported `bundle-3c-gaming-online-mobile-esports.json` (from the pasted report, 
 - Importer note: importing an older bundle again rewrites shared source and event files with its older copy. Re-imports here were limited to the files this bundle changes.
 - Hand checks (30 Nov): the six subagent-located sources passed the link check and web search confirmed what each is cited for. Both GameSpot pages confirmed by fetch. The Washington Post YouTube Gaming page is still unconfirmed (the event also cites TNW).
 
+## 3d: VR, AR and mixed-reality headsets (30 Nov 2026)
+
+Imported `bundle-3d-vr-ar-headsets.md` (notes before the JSON skipped; the importer now does this itself): 18 events from Heilig's Sensorama patent (1962) to Valve's Steam Frame (2026), 50 sources, 6 links, 2 debates (6 claims): minimum ages for VR (Meta 10+, Sony 12+, Apple 13+, three child studies) and whether consumer VR has succeeded (Reality Labs losses, IDC shipments).
+- New to the timeline: Virtual Boy (3a has none). Pokémon GO stays in 3b. The "Landmark VR games" group is empty, so it was left out until Beat Saber and Half-Life: Alyx arrive.
+- Weaker: Steam Frame (VR.org and a reseller, no Valve source); PS VR's launch day cites an SIEA release that isn't a source record yet; Galaxy XR's day is a 21–31 Oct range.
+- Studies: Tychsen 2020 read from its PubMed abstract only; Kelly 2025 authors work for Exponent (consultancy). Funding unchecked for both.
+- Not yet in: Glass, HoloLens 1/2, Ray-Ban Stories/Meta/Display, Orion, Quest 3S, Valve Index, Virtuality, Sega VR, Beat Saber, Half-Life: Alyx, the headset-privacy debate. Wikidata ids all empty.
+- Hand checks (30 Nov): Meta's FY2025 10-K and Facebook's 2014 8-K opened and match; Sutherland's paper, the Mobile World Live IDC report and VentureBeat's Magic Leap article confirmed by search. Not opened: the two Kickstarter pages (the campaign totals match other reports), Fast Company (Oculus's own blog confirms 21 May, $399), ARCompare (Samsung's newsroom gives 21 Oct US / 22 Oct Korea; BGR gives shipping 31 Oct), and IDC's paid-report abstract (IDC's public releases confirm the 2025 decline and forecast rebound).
+
 ## 3e: Gamergate, 2014–2017 (30 Nov 2026)
 
 Imported `bundle-3e-gamergate.json` (from `bundle-3e-gamergate.report.md`; 101 escaped footnote markers removed, which the importer now does itself): 11 events, 14 sources, 7 links, 1 group, 1 debate ("What was Gamergate about?") with three top-level claims (harassment campaign, ethics movement, alt-right catalyst) and four child claims.

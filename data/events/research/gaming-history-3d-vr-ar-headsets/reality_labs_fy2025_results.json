@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "reality_labs_fy2025_results",
+  "title": "Meta reports Reality Labs FY2025 operating loss",
+  "summary": "Meta's 2025 results and 10-K show its Reality Labs segment lost $19.19 billion on $2.21 billion of revenue. Meta expects 2026 losses to be similar.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.076712,
+    "latest": 2026.079452,
+    "best": 2026.078082,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_meta_10k_fy2025",
+      "src_auganix_rl_2025"
+    ]
+  },
+  "topicIds": [
+    "consumer_vr_success"
+  ],
+  "place": "Menlo Park, California, United States",
+  "dateNote": "Results and 10-K published 29 Jan 2026, for the fiscal year ended 31 Dec 2025.",
+  "tags": [
+    "Reality Labs",
+    "Meta",
+    "financial results"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-11-30"
+  }
+}

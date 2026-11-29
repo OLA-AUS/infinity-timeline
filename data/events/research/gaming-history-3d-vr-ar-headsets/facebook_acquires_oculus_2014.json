@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "facebook_acquires_oculus_2014",
+  "title": "Facebook agrees to acquire Oculus VR",
+  "summary": "Facebook agreed to buy Oculus VR for about $2 billion: $400 million in cash and 23.1 million shares, plus a possible $300 million earn-out. Oculus kept developing the Rift in Irvine.",
+  "field": "economics",
+  "date": {
+    "earliest": 2014.227397,
+    "latest": 2014.230137,
+    "best": 2014.228767,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_prn_fb_oculus",
+      "src_sec_8k_oculus",
+      "src_cnbc_oculus"
+    ]
+  },
+  "topicIds": [
+    "consumer_vr_success"
+  ],
+  "links": [
+    {
+      "to": "reality_labs_fy2025_results",
+      "type": "led_to",
+      "note": "Gulf News ties Reality Labs losses back to the 2014 Oculus purchase.",
+      "sources": [
+        "src_gulfnews_rl_2022"
+      ]
+    }
+  ],
+  "place": "Menlo Park, California, United States",
+  "dateNote": "Date of the announcement and the 8-K filing; the closing date was not sourced.",
+  "tags": [
+    "VR headsets",
+    "Oculus",
+    "acquisition"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-11-30"
+  }
+}

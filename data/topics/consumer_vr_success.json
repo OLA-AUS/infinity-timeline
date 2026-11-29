@@ -1,0 +1,118 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "consumer_vr_success",
+  "title": "Has consumer VR succeeded?",
+  "question": "Has consumer VR become a sustainable mass market, judged by company investment and independent shipment data?",
+  "summary": "Meta keeps investing even though Reality Labs lost $13.7B in FY2022 (Gulf News/IANS) and $19.19B in FY2025 (Meta 10-K). Sony reported 5 million PS VR units to 31 Dec 2019 (Jim Ryan, CES 2020). IDC estimates show headset shipments falling in 2025, with a forecast rebound in 2026.",
+  "eventIds": [
+    "facebook_acquires_oculus_2014",
+    "psvr_launch",
+    "quest_3_launch",
+    "apple_vision_pro_launch",
+    "reality_labs_fy2025_results"
+  ],
+  "claims": [
+    {
+      "id": "claim_meta_long_term_bet",
+      "text": "VR and mixed reality are a long-term platform worth sustained multi-billion-dollar investment despite current losses.",
+      "claimant": {
+        "id": "claimant_meta_platforms",
+        "name": "Meta Platforms",
+        "kind": "company",
+        "description": "Owner of Oculus since 2014 and of the Reality Labs segment.",
+        "source": "src_gulfnews_rl_2022"
+      },
+      "madeAt": "2023-02",
+      "steelman": "New computing platforms take years to mature. Meta leads headset shipments, and company-reported figures such as Sony's 5M PS VR units show real demand.",
+      "falsifiableBy": "Years of falling shipments and flat Reality Labs revenue despite new hardware, or Meta abandoning headsets.",
+      "evidence": [
+        {
+          "id": "claim_meta_long_term_bet_ev1",
+          "sourceId": "src_gulfnews_rl_2022",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'It is a long-duration investment'. (Paragraph quoting Susan Li)"
+        },
+        {
+          "id": "claim_meta_long_term_bet_ev2",
+          "sourceId": "src_meta_quest3_news",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'the world's first mass-market mixed reality headset'. (Takeaways)"
+        },
+        {
+          "id": "claim_meta_long_term_bet_ev3",
+          "sourceId": "src_auganix_ces2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'PlayStation VR, which has reached its 5 million unit sales milestone'. (Jim Ryan quote)"
+        },
+        {
+          "id": "claim_meta_long_term_bet_ev4",
+          "sourceId": "src_meta_10k_fy2025",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'RL loss from operations in 2025 increased $1.46 billion, or 8%'. (MD&A, Segment profitability)"
+        },
+        {
+          "id": "claim_meta_long_term_bet_ev5",
+          "sourceId": "src_auganix_rl_2025",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'The segment recorded a full-year operating loss of $19.19 billion'. (Paragraph 3)"
+        }
+      ]
+    },
+    {
+      "id": "claim_ar_vr_not_replace_phones",
+      "text": "Consumer AR/VR headsets have not become the mass platform once predicted, and demand is shifting to smart glasses.",
+      "claimant": {
+        "id": "claimant_francisco_jeronimo_idc",
+        "name": "Francisco Jeronimo (IDC)",
+        "kind": "person",
+        "description": "IDC vice president for data and analytics, quoted by The Register.",
+        "source": "src_register_idc_2025"
+      },
+      "madeAt": "2026-01",
+      "steelman": "IDC's independent tracker shows Quest and Vision Pro shipments falling in 2025 while smart glasses grow, and headset volumes remain below the 2021 peak.",
+      "falsifiableBy": "Headset shipments surpassing IDC's 2021 peak of 11.2 million and staying above it.",
+      "evidence": [
+        {
+          "id": "claim_ar_vr_not_replace_phones_ev1",
+          "sourceId": "src_register_idc_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'Meta, shipped 1.7 million Meta Quest units in the first three quarters of 2025' (down 16%). (Paragraph on Meta)"
+        },
+        {
+          "id": "claim_ar_vr_not_replace_phones_ev2",
+          "sourceId": "src_register_idc_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'managed to get just 45,000 out of the door in 2025'. (Paragraph on Apple)"
+        },
+        {
+          "id": "claim_ar_vr_not_replace_phones_ev3",
+          "sourceId": "src_mwl_idc_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "IDC: peak of 11.2M units in 2021; a 12% decline forecast for 2025. (Paragraph 2)"
+        },
+        {
+          "id": "claim_ar_vr_not_replace_phones_ev4",
+          "sourceId": "src_idc_forecast_1q26",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'2026 will be the start of a rebound for the headset market' (8.8M units). (Abstract)"
+        },
+        {
+          "id": "claim_ar_vr_not_replace_phones_ev5",
+          "sourceId": "src_mwl_idc_2025",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "IDC: shipments grew 10% in 2024. (Paragraph 1)"
+        }
+      ]
+    }
+  ]
+}
