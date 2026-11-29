@@ -125,11 +125,25 @@ export function valueToRange(time, precisionNumber, earliestQ, latestQ) {
       earliest = t.y;
       latest = t.y + 1;
       break;
+    case 'decade':
+      // "1940s" is stored as 1940: the decade runs 1940–1949.
+      earliest = Math.floor(t.y / 10) * 10;
+      latest = earliest + 10;
+      break;
     default: {
-      // decade / century / millennium: Wikidata stores a year inside the period.
-      const size = { decade: 10, century: 100, millennium: 1000 }[precision];
-      earliest = Math.floor(t.y / size) * size;
-      latest = earliest + size;
+      // Centuries and millennia count the strict way (Wikidata Help:Dates): any year from 1801
+      // to 1900 means the 19th century, which runs 1801–1900, and "19th century" itself is
+      // stored as 1900. BCE runs the other way: -200 to -101 is the 2nd century BCE
+      // (here -200 up to -100, as 1 BCE is the year from -1 to 0).
+      const size = precision === 'century' ? 100 : 1000;
+      const n = Math.ceil(Math.abs(t.y) / size) || 1; // which century/millennium (1st, 2nd…)
+      if (t.y > 0) {
+        earliest = (n - 1) * size + 1;
+        latest = n * size + 1;
+      } else {
+        earliest = -n * size;
+        latest = (1 - n) * size || 0; // no "-0"
+      }
     }
   }
   const best = precision === 'day' ? ymdToYear(t.y, t.m, t.d) : (earliest + latest) / 2;

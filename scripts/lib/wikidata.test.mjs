@@ -28,6 +28,29 @@ describe('Wikidata dates', () => {
     expect(r.latest).toBeGreaterThan(1944 - 1e-9);
   });
 
+  it('reads centuries and millennia the strict way, as Wikidata does', () => {
+    // "+1900" at century precision is the 19th century (1801–1900), and so is "+1850".
+    for (const t of ['+1900-00-00T00:00:00Z', '+1850-00-00T00:00:00Z', '+1801-00-00T00:00:00Z']) {
+      const r = valueToRange(t, 7);
+      expect([r.earliest, r.latest]).toEqual([1801, 1901]);
+    }
+    expect(valueToRange('+0400-00-00T00:00:00Z', 7).earliest).toBe(301); // 4th century, not the 5th
+    expect(valueToRange('+1300-00-00T00:00:00Z', 7).best).toBe(1251); // "13th century" → middle of 1201–1300
+    // BCE: -200 and -150 are both the 2nd century BCE.
+    for (const t of ['-0200-00-00T00:00:00Z', '-0150-00-00T00:00:00Z']) {
+      const r = valueToRange(t, 7);
+      expect([r.earliest, r.latest]).toEqual([-200, -100]);
+    }
+    expect([valueToRange('-0100-00-00T00:00:00Z', 7).earliest, valueToRange('-0100-00-00T00:00:00Z', 7).latest]).toEqual([-100, 0]);
+    // Millennia: "+2000" is the 2nd millennium (1001–2000).
+    const m = valueToRange('+2000-00-00T00:00:00Z', 6);
+    expect([m.earliest, m.latest]).toEqual([1001, 2001]);
+    expect([valueToRange('-3000-00-00T00:00:00Z', 6).earliest, valueToRange('-3000-00-00T00:00:00Z', 6).latest]).toEqual([-3000, -2000]);
+    // Decades are plain: "1940s" is stored as 1940.
+    const d = valueToRange('+1940-00-00T00:00:00Z', 8);
+    expect([d.earliest, d.latest]).toEqual([1940, 1950]);
+  });
+
   it('conflicting values become one wider range and are recorded', () => {
     const m = mergeValues([valueToRange('1941-12-08T00:00:00Z', 11), valueToRange('1941-12-07T00:00:00Z', 11)], 'Q184425');
     expect(m.conflicting).toEqual(['1941-12-07', '1941-12-08']);

@@ -26,6 +26,10 @@ Dates: events use "point in time" or "start time" (whichever is more precise), e
 
 **Calendars.** Wikidata stores many older dates in the Julian calendar. Following Wikipedia's convention, dates before the Gregorian reform (15 October 1582) stay as written (the Battle of Hastings is 14 October 1066), and Julian dates after it are converted to the modern calendar, so later dates all line up (Jacob Bernoulli: 27 December 1654 Julian → 6 January 1655).
 
+### Centuries and millennia
+
+Wikidata counts centuries the strict way: any year from 1801 to 1900 at century precision means the 19th century (1801–1900), and "19th century" itself is stored as 1900 (Wikidata Help:Dates). The importers read it that way. Before November 2026 they read 1900 as 1900–1999, which put those dates a century late. Re-importing fixes any files made before then. Decades are plain ("1940s" is stored as 1940).
+
 ### Links that run backwards
 
 Wikidata's "has effect", "has cause", "follows" and "followed by" become `caused` / `led_to` links. They're sometimes the wrong way round on Wikidata, for example "follows" and "followed by" swapped along a series of elections. Both importers check each link against the events' dates. A link whose cause is dated after its effect is kept with a `"review"` note, not dropped or flipped. See CONTRIBUTING.md → Linking events.
