@@ -31,11 +31,11 @@
    ],
    "publisher": "DataLumos, University of Michigan ICPSR",
    "publishedAt": null,
-   "url": "https://www.datalumos.org/datalumos/project/220227/version/V2/view",
+   "url": "https://doi.org/10.3886/E220227V2",
    "isbn": null,
    "doi": null,
    "funders": [],
-   "notes": "Archive catalogue identifies the original public agencies and dataset. The numerical rows used here are in src_nuclear_green, from a separately hosted snapshot. A specific sponsor for this item was not verified."
+   "notes": "Archive catalogue identifies the original public agencies and dataset. The numerical rows used here are in src_nuclear_green, from a separately hosted snapshot. A specific sponsor for this item was not verified. Link changed on import from https://www.datalumos.org/datalumos/project/220227/version/V2/view (blocked to checks) to a confirmed address for the same record."
   },
   {
    "id": "src_test",
@@ -321,7 +321,7 @@
    "isbn": null,
    "doi": null,
    "funders": [],
-   "notes": "Contemporaneous account of the Sunday Times publication, attributing the disclosures to Vanunu and reporting an Israeli minister’s response. A specific sponsor for this item was not verified."
+   "notes": "Contemporaneous account of the Sunday Times publication, attributing the disclosures to Vanunu and reporting an Israeli minister’s response. A specific sponsor for this item was not verified. Link not yet confirmed by hand: the Post archive times out for checks, and a web search found the paper covered the story on 6 Oct 1986 but not this page. The event also rests on src_bull."
   },
   {
    "id": "src_legalps",
@@ -604,7 +604,7 @@
    "funders": [
     "UK public funds"
    ],
-   "notes": "UK parliamentary research briefing distinguishes the Israeli and US strike dates from judgments about impact."
+   "notes": "UK parliamentary research briefing distinguishes the Israeli and US strike dates from judgments about impact. Link not yet confirmed by hand: the Commons Library blocks checks. The events also rest on other sources."
   },
   {
    "id": "src_irgov",
@@ -841,13 +841,13 @@
    ],
    "publisher": "UK Parliament",
    "publishedAt": 1996,
-   "url": "https://hansard.parliament.uk/Commons/1996-12-18/debates/fecaa133-023e-489b-ae44-5ac4f98e66dc/SouthAfrica",
+   "url": "https://api.parliament.uk/historic-hansard/written-answers/1996/dec/18/south-africa",
    "isbn": null,
    "doi": null,
    "funders": [
     "UK public funds"
    ],
-   "notes": "Ministerial answer in Hansard, net bilateral official development assistance table and footnote. Archive cautions that digitization may introduce transcription errors."
+   "notes": "Ministerial answer in Hansard, net bilateral official development assistance table and footnote. Archive cautions that digitization may introduce transcription errors. Link changed on import from https://hansard.parliament.uk/Commons/1996-12-18/debates/fecaa133-023e-489b-ae44-5ac4f98e66dc/SouthAfrica (blocked to checks) to a confirmed address for the same record."
   },
   {
    "id": "src_oecdhist",
@@ -3827,6 +3827,7 @@
   "Opened evidence for Aid before and after nuclear milestones — across 2 propositions: 4 distinct supporting sources and 3 distinct contrary or qualifying sources. Per proposition (for/against): claim_japan_suspension 2/2, claim_dprk_diplomacy 2/1. Counts measure cited records, including overlapping authors or institutions; they do not measure independence or the weight of evidence.",
   "Opened evidence for The Vela incident — across 3 propositions: 5 distinct supporting sources and 4 distinct contrary or qualifying sources. Per proposition (for/against): claim_vela_test 2/2, claim_vela_non_nuclear 2/2, claim_vela_israel 2/2. Counts measure cited records, including overlapping authors or institutions; they do not measure independence or the weight of evidence.",
   "Import review (29 Nov 2026): Wikidata ids added from items already on the river (npt_signature = Q186444, tpnw_adopt = Q28130514, lisbon_protocol = Q4263317), so those Wikidata copies are left out and their links point here. CI checks each id.",
-  "Link fixes on import (29 Nov 2026): src_defbrief (wrong letter case in the IRmep URL; an unofficial mirror replaced by the publisher's record)."
+  "Link fixes on import (29 Nov 2026): src_defbrief (wrong letter case in the IRmep URL; an unofficial mirror replaced by the publisher's record).",
+  "More link work on import (29 Nov 2026): src_nuclear_dat2, src_van, src_iranuk, src_uksa."
  ]
 }
