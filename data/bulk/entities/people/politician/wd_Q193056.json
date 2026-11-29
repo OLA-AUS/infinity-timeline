@@ -5,10 +5,20 @@
   "kind": "person",
   "field": "politics",
   "founded": {
-    "earliest": 500,
-    "latest": 600,
-    "best": 550,
+    "earliest": 401,
+    "latest": 501,
+    "best": 451,
     "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q193056"
+    ]
+  },
+  "ended": {
+    "earliest": 476,
+    "latest": 477,
+    "best": 476.5,
+    "precision": "year",
     "method": "wikidata",
     "sources": [
       "wikidata:Q193056"
@@ -18,7 +28,7 @@
   "provenance": {
     "importedFrom": "wikidata",
     "qid": "Q193056",
-    "retrievedAt": "2026-11-28",
+    "retrievedAt": "2026-11-29",
     "wikipedia": "https://en.wikipedia.org/wiki/Basiliscus",
     "sitelinks": 55,
     "manualEdits": false

@@ -5,10 +5,20 @@
   "kind": "person",
   "field": "politics",
   "founded": {
-    "earliest": 100,
-    "latest": 200,
-    "best": 150,
+    "earliest": 1,
+    "latest": 101,
+    "best": 51,
     "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q312396"
+    ]
+  },
+  "ended": {
+    "earliest": 89,
+    "latest": 90,
+    "best": 89.5,
+    "precision": "year",
     "method": "wikidata",
     "sources": [
       "wikidata:Q312396"
@@ -18,7 +28,7 @@
   "provenance": {
     "importedFrom": "wikidata",
     "qid": "Q312396",
-    "retrievedAt": "2026-11-28",
+    "retrievedAt": "2026-11-29",
     "wikipedia": "https://en.wikipedia.org/wiki/Lucius_Antonius_Saturninus",
     "sitelinks": 23,
     "manualEdits": false

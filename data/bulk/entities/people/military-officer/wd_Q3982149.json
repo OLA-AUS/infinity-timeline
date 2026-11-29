@@ -5,10 +5,20 @@
   "kind": "person",
   "field": "politics",
   "founded": {
-    "earliest": 300,
-    "latest": 400,
-    "best": 350,
+    "earliest": 201,
+    "latest": 301,
+    "best": 251,
     "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q3982149"
+    ]
+  },
+  "ended": {
+    "earliest": 303.347945,
+    "latest": 303.350685,
+    "best": 303.349315,
+    "precision": "day",
     "method": "wikidata",
     "sources": [
       "wikidata:Q3982149"
@@ -18,7 +28,7 @@
   "provenance": {
     "importedFrom": "wikidata",
     "qid": "Q3982149",
-    "retrievedAt": "2026-11-28",
+    "retrievedAt": "2026-11-29",
     "wikipedia": "https://en.wikipedia.org/wiki/Agathius",
     "sitelinks": 24,
     "manualEdits": false

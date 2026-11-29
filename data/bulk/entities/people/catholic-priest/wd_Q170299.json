@@ -5,10 +5,20 @@
   "kind": "person",
   "field": "culture",
   "founded": {
-    "earliest": 600,
-    "latest": 700,
-    "best": 650,
+    "earliest": 501,
+    "latest": 601,
+    "best": 551,
     "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q170299"
+    ]
+  },
+  "ended": {
+    "earliest": 625.813699,
+    "latest": 625.816438,
+    "best": 625.815068,
+    "precision": "day",
     "method": "wikidata",
     "sources": [
       "wikidata:Q170299"
@@ -18,7 +28,7 @@
   "provenance": {
     "importedFrom": "wikidata",
     "qid": "Q170299",
-    "retrievedAt": "2026-11-28",
+    "retrievedAt": "2026-11-29",
     "wikipedia": "https://en.wikipedia.org/wiki/Pope_Boniface_V",
     "sitelinks": 79,
     "manualEdits": false

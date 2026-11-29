@@ -5,10 +5,20 @@
   "kind": "person",
   "field": "culture",
   "founded": {
-    "earliest": 100,
-    "latest": 200,
-    "best": 150,
+    "earliest": 1,
+    "latest": 101,
+    "best": 51,
     "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q42887"
+    ]
+  },
+  "ended": {
+    "earliest": 99,
+    "latest": 100,
+    "best": 99.5,
+    "precision": "year",
     "method": "wikidata",
     "sources": [
       "wikidata:Q42887"
@@ -18,7 +28,7 @@
   "provenance": {
     "importedFrom": "wikidata",
     "qid": "Q42887",
-    "retrievedAt": "2026-11-28",
+    "retrievedAt": "2026-11-29",
     "wikipedia": "https://en.wikipedia.org/wiki/Clement_of_Rome",
     "sitelinks": 110,
     "manualEdits": false

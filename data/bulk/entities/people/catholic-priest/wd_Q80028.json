@@ -5,10 +5,20 @@
   "kind": "person",
   "field": "culture",
   "founded": {
-    "earliest": 100,
-    "latest": 200,
-    "best": 150,
+    "earliest": 1,
+    "latest": 101,
+    "best": 51,
     "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q80028"
+    ]
+  },
+  "ended": {
+    "earliest": 116,
+    "latest": 118,
+    "best": 116.5,
+    "precision": "year",
     "method": "wikidata",
     "sources": [
       "wikidata:Q80028"
@@ -18,7 +28,7 @@
   "provenance": {
     "importedFrom": "wikidata",
     "qid": "Q80028",
-    "retrievedAt": "2026-11-28",
+    "retrievedAt": "2026-11-29",
     "wikipedia": "https://en.wikipedia.org/wiki/Pope_Alexander_I",
     "sitelinks": 87,
     "manualEdits": false

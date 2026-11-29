@@ -5,10 +5,20 @@
   "kind": "person",
   "field": "medicine",
   "founded": {
-    "earliest": 200,
-    "latest": 300,
-    "best": 250,
+    "earliest": 101,
+    "latest": 201,
+    "best": 151,
     "precision": "century",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q31749"
+    ]
+  },
+  "ended": {
+    "earliest": 208,
+    "latest": 209,
+    "best": 208.5,
+    "precision": "year",
     "method": "wikidata",
     "sources": [
       "wikidata:Q31749"
@@ -18,7 +28,7 @@
   "provenance": {
     "importedFrom": "wikidata",
     "qid": "Q31749",
-    "retrievedAt": "2026-11-28",
+    "retrievedAt": "2026-11-29",
     "wikipedia": "https://en.wikipedia.org/wiki/Hua_Tuo",
     "sitelinks": 36,
     "manualEdits": false
