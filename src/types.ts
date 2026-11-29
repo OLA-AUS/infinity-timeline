@@ -151,6 +151,8 @@ export interface TimelineEvent {
   place?: string;
   /** Why the date is what it is: which source gives which date, what is unknown. */
   dateNote?: string;
+  /** The same event recorded twice: kept as a record, but only the event named here is shown and counted. */
+  sameAs?: string;
   /** Free tags from research, e.g. "expulsion", "geo:51.05,3.73". */
   tags?: string[];
   /** People involved (entity ids). Events sharing a person are related — e.g. Grandad's life. */

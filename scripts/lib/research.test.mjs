@@ -75,3 +75,29 @@ describe('research bundles → data files', () => {
     expect(bundleFolder('Test Bundle 2')).toBe('test-bundle-2');
   });
 });
+
+describe('the same event recorded twice', () => {
+  const bundle = {
+    bundle: 'b', researchedAt: '2026-11-29',
+    sources: [{ id: 'src_a', title: 'A', type: 'book' }, { id: 'src_d', title: 'Dataset', type: 'dataset' }],
+    events: [
+      { id: 'cologne', title: 'Cologne expels its Jews', summary: '', field: 'politics', date: { earliest: '1424', latest: '1424', precision: 'year' }, sources: ['src_a'] },
+      { id: 'ajk_cologne', title: 'Jews expelled from Cologne (1424)', summary: '', field: 'politics', date: { earliest: '1424', latest: '1424', precision: 'year' }, sources: ['src_d'] },
+    ],
+    links: [],
+    groups: [{ id: 'g', title: 'G', eventIds: ['cologne', 'ajk_cologne'] }],
+  };
+  it('keeps both files, marks the duplicate and counts the event once', () => {
+    const { files } = convertBundles([bundle], { sameEvents: [{ duplicate: 'ajk_cologne', sameAs: 'cologne', note: 'the dataset row.' }] });
+    const dup = files.get('data/events/research/b/ajk_cologne.json');
+    const main = files.get('data/events/research/b/cologne.json');
+    expect(dup.sameAs).toBe('cologne');
+    expect(main.date.sources).toEqual(['src_a', 'src_d']);
+    expect(main.dateNote).toBe('Also recorded as ajk_cologne: the dataset row.');
+    expect(files.get('data/groups/g.json').eventIds).toEqual(['cologne']);
+  });
+  it('ignores a pair whose events are not both there', () => {
+    const { problems } = convertBundles([bundle], { sameEvents: [{ duplicate: 'nope', sameAs: 'cologne' }] });
+    expect(problems.some((p) => p.includes('nope'))).toBe(true);
+  });
+});

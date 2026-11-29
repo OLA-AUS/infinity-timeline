@@ -10,6 +10,11 @@
 // Pure (no file access), tested in research.test.mjs. scripts/import-research.mjs does the
 // reading and writing. Several bundles can be converted together: groups with the same id are
 // merged, and links/topics may point at events from any of them.
+//
+// Same event twice: when two bundles record one expulsion (a researched entry and a dataset row,
+// say), research/same-events.json pairs them. Both files are kept, so the dataset stays whole:
+// the duplicate gets `sameAs: <the event kept>`, the kept event cites the duplicate's sources and
+// says so in its date note, and groups, topics and links use the kept event, so it's counted once.
 
 /** Bundle ids are lower_snake_case already; folder names use dashes. */
 export const bundleFolder = (bundle) => bundle.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -94,7 +99,7 @@ function sourceFile(s, researchedAt) {
  * Convert bundles to data files. Returns { files: Map<path, object>, problems: string[] }.
  * Anything that can't be converted cleanly is listed in `problems`, never silently dropped.
  */
-export function convertBundles(bundles) {
+export function convertBundles(bundles, { sameEvents = [] } = {}) {
   const files = new Map();
   const problems = [];
   const eventIds = new Set(bundles.flatMap((b) => b.events.map((e) => e.id)));
@@ -103,6 +108,17 @@ export function convertBundles(bundles) {
   const topicsByEvent = new Map();
   const linksByEvent = new Map();
   const eventPath = new Map();
+  // Duplicate id → the event kept in its place (only pairs whose two events are both here).
+  const canon = new Map();
+  for (const p of sameEvents) {
+    if (!eventIds.has(p.duplicate) || !eventIds.has(p.sameAs)) {
+      problems.push(`Same event ${p.duplicate} = ${p.sameAs}: one of them isn't in these bundles; ignored.`);
+      continue;
+    }
+    canon.set(p.duplicate, p.sameAs);
+  }
+  const kept = (id) => canon.get(id) ?? id;
+  const keptAll = (ids) => [...new Set(ids.map(kept))];
 
   for (const b of bundles) {
     for (const s of b.sources) {
@@ -116,10 +132,10 @@ export function convertBundles(bundles) {
         continue;
       }
       const list = linksByEvent.get(l.from) ?? [];
-      list.push({ to: l.to, type: l.type, ...(l.note ? { note: l.note } : {}), sources: (l.sources ?? []).filter((x) => sourceIds.has(x)) });
+      list.push({ to: kept(l.to), type: l.type, ...(l.note ? { note: l.note } : {}), sources: (l.sources ?? []).filter((x) => sourceIds.has(x)) });
       linksByEvent.set(l.from, list);
     }
-    for (const t of b.topics ?? []) for (const id of t.eventIds ?? []) topicsByEvent.set(id, [...(topicsByEvent.get(id) ?? []), t.id]);
+    for (const t of b.topics ?? []) for (const id of keptAll(t.eventIds ?? [])) topicsByEvent.set(id, [...(topicsByEvent.get(id) ?? []), t.id]);
     for (const g of b.groups ?? []) {
       const had = groups.get(g.id);
       groups.set(g.id, had ? { ...had, eventIds: [...new Set([...had.eventIds, ...g.eventIds])], description: had.description } : { ...g, eventIds: [...g.eventIds] });
@@ -157,10 +173,28 @@ export function convertBundles(bundles) {
     }
   }
 
+  // Pair up the same event recorded twice (see the note at the top).
+  for (const p of sameEvents) {
+    if (canon.get(p.duplicate) !== p.sameAs) continue;
+    const dup = files.get(eventPath.get(p.duplicate));
+    const main = files.get(eventPath.get(p.sameAs));
+    if (!dup || !main) continue;
+    dup.sameAs = p.sameAs;
+    if (dup.links) {
+      // Its links belong to the kept event now (a link from the duplicate would be counted twice).
+      main.links = [...(main.links ?? []), ...dup.links.filter((l) => l.to !== p.sameAs && !(main.links ?? []).some((m) => m.to === l.to && m.type === l.type))];
+      if (!main.links.length) delete main.links;
+      delete dup.links;
+    }
+    main.date = { ...main.date, sources: [...new Set([...main.date.sources, ...dup.date.sources])] };
+    const also = `Also recorded as ${p.duplicate}${p.note ? `: ${p.note}` : '.'}`;
+    main.dateNote = main.dateNote ? `${main.dateNote} ${also}` : also;
+  }
+
   // Topics: claims and evidence inside the topic's file; claimants by name.
   for (const b of bundles) {
     for (const t of b.topics ?? []) {
-      const onRiver = (t.eventIds ?? []).filter((id) => eventPath.has(id));
+      const onRiver = keptAll(t.eventIds ?? []).filter((id) => eventPath.has(id));
       if (!onRiver.length) {
         problems.push(`Topic ${t.id}: none of its events are in these bundles; left out.`);
         continue;
@@ -208,8 +242,8 @@ export function convertBundles(bundles) {
   }
 
   for (const g of groups.values()) {
-    const ids = g.eventIds.filter((id) => eventPath.has(id));
-    if (ids.length < g.eventIds.length) problems.push(`Group ${g.id}: ${g.eventIds.length - ids.length} events not in these bundles; left out of the group.`);
+    const ids = keptAll(g.eventIds).filter((id) => eventPath.has(id));
+    if (ids.length < keptAll(g.eventIds).length) problems.push(`Group ${g.id}: ${g.eventIds.length - ids.length} events not in these bundles; left out of the group.`);
     files.set(`data/groups/${g.id}.json`, { $schema: '../schema/group.schema.json', id: g.id, title: g.title, description: g.description ?? '', eventIds: ids });
   }
   return { files, problems };

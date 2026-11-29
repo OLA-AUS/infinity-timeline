@@ -32,6 +32,7 @@
       }
     },
     "place": { "type": "string", "description": "Where it happened, in words (e.g. \"Ghent, Belgium\")." },
+    "sameAs": { "type": "string", "description": "This is the same event as another (e.g. a dataset row and a researched entry). Kept as a record, but only the other is shown and counted." },
     "dateNote": { "type": "string", "description": "Why the date is what it is: which source gives which date, what is unknown." },
     "tags": { "type": "array", "items": { "type": "string" }, "description": "Free tags, e.g. \"expulsion\", \"city\", or \"geo:51.05,3.73\" (latitude, longitude)." },
     "provenance": {
