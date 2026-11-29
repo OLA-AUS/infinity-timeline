@@ -60,3 +60,4 @@ Imported `bundle-3c-gaming-online-mobile-esports.json` (from the pasted report, 
 - Weaker: Steam's day (fan site), Angry Birds (month only, a coding-school blog), the 1980 Space Invaders final (Oct or Nov), PSN (month only). The mixer → xCloud `part_of` link is the loosest.
 - Not yet in: League of Legends' 2009 launch. Worlds 2024 peak differs between sources (6,941,610 vs 6,856,769); the stored event keeps its figure.
 - Importer note: importing an older bundle again rewrites shared source and event files with its older copy. Re-imports here were limited to the files this bundle changes.
+- Hand checks (30 Nov): the six subagent-located sources passed the link check and web search confirmed what each is cited for. Both GameSpot pages confirmed by fetch. The Washington Post YouTube Gaming page is still unconfirmed (the event also cites TNW).
