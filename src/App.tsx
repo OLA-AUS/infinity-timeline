@@ -30,6 +30,7 @@ import { SourcePanel, type PanelTarget } from './components/SourcePanel';
 import { Breadcrumb, OverviewBar, ScaleBar } from './components/TimeNav';
 import { SearchBar } from './components/SearchBar';
 import { SpacesPanel } from './components/SpacesPanel';
+import { SuggestEvent } from './components/SuggestEvent';
 import { usePersonalSpaces } from './lib/usePersonalSpaces';
 import { parsePid, pid, votePersonal, withSpaces } from './lib/personal';
 import { familyLayout } from './lib/lifelines';
@@ -78,6 +79,10 @@ export default function App() {
   const personal = usePersonalSpaces();
   const laneTags = useMemo<SpaceTag[]>(() => personal.spaces.filter((s) => !s.hidden).map((s, lane) => ({ id: s.id, name: s.name, color: s.color, lane })), [personal.spaces]);
   const [spacesOpen, setSpacesOpen] = useState(false);
+  // Where the My rivers drawer opens: a space and one of its Add forms (null = the list).
+  const [spacesStart, setSpacesStart] = useState<{ spaceId: string; add?: 'event' | 'person' | 'source' } | null>(null);
+  const [suggestOpen, setSuggestOpen] = useState(false);
+  const openSpaces = (start: typeof spacesStart = null) => { setSuggestOpen(false); setSpacesStart(start); setSpacesOpen(true); };
   // A space chosen from its chip (shown as the full river, its people as lifelines; the world and
   // other spaces shrink to single lines beside it), 'world' = back to the main river, or null =
   // the camera follows the highlighted item.
@@ -438,6 +443,9 @@ export default function App() {
             {/* In a focused space, the way back comes first. Then personal lanes, so they're always in
                 reach without swiping along the legend. */}
             {focusSpace && <button className="lane-chip" onClick={() => setLaneFocus('world')}>↩ World</button>}
+            {focusSpace && (
+              <button className="lane-chip add" onClick={() => openSpaces({ spaceId: focusSpace.id, add: 'event' })}>＋ Add to {focusSpace.name}</button>
+            )}
             {laneTags.map((l) => (
               <button key={l.id} className={`lane-chip ${laneFocus === l.id ? 'on' : ''}`} onClick={() => setLaneFocus(laneFocus === l.id ? 'world' : l.id)} title={`${l.name} — only on this device`}>
                 <i style={{ background: l.color }} />{l.name}
@@ -475,14 +483,21 @@ export default function App() {
             />
           )}
           <div className="dock-row">
-            <button className="spaces-btn" onClick={() => setSpacesOpen((o) => !o)} aria-expanded={spacesOpen} aria-label="My spaces (private, on this device)">
-              🔒{mobile ? '' : ' My spaces'}{personal.spaces.length ? ` ${personal.spaces.length}` : ''}
+            {/* In a focused space this opens straight at its Add event form. */}
+            <button
+              className="spaces-btn"
+              onClick={() => (spacesOpen ? setSpacesOpen(false) : openSpaces(focusSpace ? { spaceId: focusSpace.id, add: 'event' } : null))}
+              aria-expanded={spacesOpen}
+              aria-label={focusSpace ? `Add to ${focusSpace.name} (private, on this device)` : 'My rivers: family, friends, work (private, on this device)'}
+            >
+              ＋ {focusSpace ? (mobile ? 'Add' : `Add to ${focusSpace.name}`) : mobile ? 'Mine' : 'My rivers'}
             </button>
             <SearchBar
               data={data}
               mobile={mobile}
               onPick={onPick}
               onOpenPanel={bulk.loadSearch}
+              onContribute={(what) => (what === 'world' ? (setSpacesOpen(false), setSuggestOpen(true)) : openSpaces())}
               bulkRows={bulk.searchRows}
               onOpenEvent={(id) => flyToEvent(id, [{ kind: 'event', id }])}
               onOpenClaim={openClaim}
@@ -524,6 +539,7 @@ export default function App() {
       {spacesOpen && !path && (
         <SpacesPanel
           spaces={personal.spaces}
+          start={spacesStart}
           storageError={personal.storageError}
           onAdd={personal.add}
           onUpdate={personal.update}
@@ -533,6 +549,8 @@ export default function App() {
           onClose={() => setSpacesOpen(false)}
         />
       )}
+
+      {suggestOpen && !path && <SuggestEvent onClose={() => setSuggestOpen(false)} onOpenSpaces={() => openSpaces()} />}
 
       {panel && (
         <SourcePanel data={data} target={panel} onOpen={setPanel} onJump={(id) => { setPanel(null); jumpToEntity(id); }} onClose={() => setPanel(null)} />
