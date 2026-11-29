@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "irgun_founded_1931",
+  "title": "Irgun founded",
+  "summary": "Commanders split from the Haganah and join Revisionists to form the Irgun.",
+  "field": "politics",
+  "date": {
+    "earliest": 1931,
+    "latest": 1932,
+    "best": 1931.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ej_haganah"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "lehi_founded_1940",
+      "type": "led_to",
+      "note": "Split.",
+      "sources": [
+        "src_ej_haganah"
+      ]
+    }
+  ],
+  "place": "Jerusalem",
+  "tags": [
+    "yishuv_armed_groups"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29",
+    "qid": "Q207913"
+  }
+}

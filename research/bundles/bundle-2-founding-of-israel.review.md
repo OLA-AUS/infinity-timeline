@@ -15,3 +15,29 @@ Imported with `npm run import:research`: 35 events, 11 sources, 6 topics (19 cla
   - The Journal of Palestine Studies is published by the Institute for Palestine Studies, which Khalidi co-founded.
   - Muir's article is possibly from Middle East Forum, an advocacy organisation.
 - A follow-up bundle should open Morris's *The Birth of the Palestinian Refugee Problem Revisited* directly, plus Gelber, Karsh, Shlaim, and a legal defence of Resolution 181. Lydda–Ramle, land ownership and the Deir Yassin casualty figures are still open.
+
+# v2 (29 Nov 2026): merged with v1
+
+v2 was imported as `bundle-2-founding-of-israel.merged.json`. v2 is the base, and nothing from v1 was dropped.
+
+**Why:** the research chat dropped every v1 item it couldn't re-open this time. That's 12 events, 7 sources and 8 claims, including Plan Dalet, the four armistices, Bernadotte, UNRWA, King David Hotel, Pappé, Khalidi 1988, Muir and the UN yearbook. All of them had been checked to exist when v1 was imported. Sources are never removed for their stance: their stake is shown in their notes, and people can challenge them with evidence on the site.
+
+**How:**
+- v1-only items are restored.
+- Events in both keep v1's sources as well. Where the dates differ, v1's date is noted in the date note.
+- Claims in both keep v1's evidence as well.
+- Groups and links are combined.
+- The 1948 war and the 1947–49 war end from January 1949 (end of the conventional fighting, per Morris) to 20 July 1949 (the last armistice).
+
+**What v2 adds:**
+- Morris's own book (the abstracts) and his "New Historiography" chapter.
+- Karsh (Commentary), BADIL (an advocacy group, shown as one), the UNCCP report itself, the Mallisons' legal study, and Resolution 273.
+- New events: Faisal–Weizmann, Nebi Musa and Jaffa riots, Haganah/Irgun/Lehi, the Shaw, Hope Simpson and Woodhead commissions, Biltmore, Lydda–Ramle, Lausanne, and Israel's UN admission.
+- New debates on land ownership and Deir Yassin casualties.
+- A Wikidata match for the 1947–49 war (Q49097, "1948 Palestine war"). Its Wikidata copy is now left off the river.
+
+**Still thin** (see openQuestions):
+- No independent scholar yet on most debates.
+- The Deir Yassin figures come via partisan sources.
+- Village Statistics 1945 wasn't opened.
+- Jewish departures from Arab countries weren't researched.

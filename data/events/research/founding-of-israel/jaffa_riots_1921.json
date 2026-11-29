@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "jaffa_riots_1921",
+  "title": "Jaffa riots",
+  "summary": "Riots begin in Jaffa; the UN study reports 95 dead and 220 injured.",
+  "field": "politics",
+  "date": {
+    "earliest": 1921.328767,
+    "latest": 1921.331507,
+    "best": 1921.330137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_un_origins_part1"
+    ]
+  },
+  "topicIds": [],
+  "place": "Jaffa",
+  "dateNote": "Start date.",
+  "tags": [
+    "mandate_violence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29"
+  }
+}

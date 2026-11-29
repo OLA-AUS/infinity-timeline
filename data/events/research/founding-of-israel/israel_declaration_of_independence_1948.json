@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "israel_declaration_of_independence_1948",
-  "title": "Israel's Declaration of Independence",
-  "summary": "The Jewish People's Council proclaimed the State of Israel as the British Mandate ended.",
+  "title": "Israel declares independence",
+  "summary": "The State of Israel is proclaimed.",
   "field": "politics",
   "date": {
     "earliest": 1948.36612,
@@ -11,17 +11,19 @@
     "precision": "day",
     "method": "documented",
     "sources": [
+      "src_morris_2007_new_historiography",
       "src_avalon_mideast"
     ]
   },
   "topicIds": [],
   "place": "Tel Aviv",
   "tags": [
-    "founding_of_israel"
+    "statehood"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "founding-of-israel",
-    "researchedAt": "2026-11-29"
+    "researchedAt": "2026-11-29",
+    "qid": "Q25487937"
   }
 }

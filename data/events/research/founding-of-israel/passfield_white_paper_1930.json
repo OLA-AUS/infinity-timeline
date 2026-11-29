@@ -2,7 +2,7 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "passfield_white_paper_1930",
   "title": "Passfield White Paper",
-  "summary": "Britain issued a new statement of Palestine policy in October 1930.",
+  "summary": "Britain proposes limits on Jewish immigration and land purchase.",
   "field": "politics",
   "date": {
     "earliest": 1930.747945,
@@ -11,17 +11,19 @@
     "precision": "month",
     "method": "documented",
     "sources": [
-      "src_un_origins_part1"
+      "src_un_origins_part1",
+      "src_avalon_aac_1946_app4"
     ]
   },
   "topicIds": [],
-  "place": "London, United Kingdom",
+  "place": "London",
   "tags": [
-    "founding_of_israel"
+    "british_policy"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "founding-of-israel",
-    "researchedAt": "2026-11-29"
+    "researchedAt": "2026-11-29",
+    "qid": "Q2670976"
   }
 }

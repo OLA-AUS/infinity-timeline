@@ -1,14 +1,88 @@
 {
   "$schema": "../schema/topic.schema.json",
   "id": "partition_181_legitimacy",
-  "title": "Was the 1947 partition plan legitimate and binding?",
-  "question": "Did the General Assembly have authority to partition Palestine, and was the plan consistent with self-determination?",
-  "summary": "The Jewish Agency accepted the partition solution subject to conditions; the Arab Higher Committee demanded an Arab state in the whole of Palestine. Legal scholars debate the Assembly's competence and the plan's consistency with self-determination.",
+  "title": "Was Resolution 181 lawful and legitimate?",
+  "question": "Was the General Assembly competent to recommend partition, and was the plan consistent with self-determination?",
+  "summary": "Lawyers debate whether the Assembly was competent to recommend partition, and whether partition against the wishes of the Arab majority breached self-determination.",
   "eventIds": [
     "unga_resolution_181_1947",
     "unscop_1947"
   ],
   "claims": [
+    {
+      "id": "claim_imseis_subalternity",
+      "text": "Resolution 181 was not ultra vires but breached self-determination, an instance of 'rule by law'.",
+      "claimant": {
+        "id": "claimant_ardi_imseis",
+        "name": "Ardi Imseis",
+        "kind": "person",
+        "description": "International law scholar",
+        "source": "src_imseis_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "Partitioning a Class A mandate against the wishes of its Arab majority breached self-determination.",
+      "falsifiableBy": "Showing that self-determination was not binding law in 1947.",
+      "evidence": [
+        {
+          "id": "claim_imseis_subalternity_ev1",
+          "sourceId": "src_imseis_2021",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'driven by distinctly European political goals' (p. 1)"
+        },
+        {
+          "id": "claim_imseis_subalternity_ev2",
+          "sourceId": "src_imseis_2021",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'neither procedurally ultra vires the General Assembly' (p. 5)"
+        },
+        {
+          "id": "claim_imseis_subalternity_ev3",
+          "sourceId": "src_mallison_1979",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "'The Continuing Validity of the Partition Resolution' (contents, s. II.C.3)"
+        },
+        {
+          "id": "claim_imseis_subalternity_ev4",
+          "sourceId": "src_imseis_2021",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'neither procedurally ultra vires the General Assembly'; 'driven by distinctly European political goals'. (p. 5)"
+        }
+      ]
+    },
+    {
+      "id": "claim_mallison_181_valid",
+      "text": "The General Assembly can prescribe international law, and the partition resolution remains valid.",
+      "claimant": {
+        "id": "claimant_w_thomas_mallison_and_sally_v_mallison",
+        "name": "W. Thomas Mallison and Sally V. Mallison",
+        "kind": "institution",
+        "description": "GWU law scholars; study commissioned by the CEIRPP",
+        "source": "src_mallison_1979"
+      },
+      "madeAt": 1979,
+      "steelman": "Resolutions passed by large Assembly majorities are evidence of law, and 181 remains a reference point for both states.",
+      "falsifiableBy": "Authoritative rulings that territorial recommendations have no legal effect.",
+      "evidence": [
+        {
+          "id": "claim_mallison_181_valid_ev1",
+          "sourceId": "src_mallison_1979",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Its political nature 'does not diminish its role as a prescriber'. (s. I.B)"
+        },
+        {
+          "id": "claim_mallison_181_valid_ev2",
+          "sourceId": "src_imseis_2021",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Its terms were not 'substantively consistent' with self-determination. (p. 5)"
+        }
+      ]
+    },
     {
       "id": "claim_jewish_agency_accepts_partition",
       "text": "The Jewish Agency was prepared to recommend acceptance of the partition solution, subject to further discussion.",
@@ -82,31 +156,6 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Imseis finds the resolution 'neither procedurally ultra vires the General Assembly'. (p. 5)"
-        }
-      ]
-    },
-    {
-      "id": "claim_imseis_subalternity",
-      "parentClaimId": "claim_jewish_agency_accepts_partition",
-      "stance": "opposes",
-      "text": "Resolution 181 was not procedurally ultra vires, but was driven by distinctly European political goals that subordinated Palestinian self-determination.",
-      "claimant": {
-        "id": "claimant_ardi_imseis",
-        "name": "Ardi Imseis",
-        "kind": "person",
-        "description": "International law scholar.",
-        "source": "src_imseis_2021"
-      },
-      "madeAt": 2021,
-      "steelman": "The Assembly acted within procedure but the plan's substance disregarded the majority's self-determination.",
-      "falsifiableBy": "Records showing the plan reflected the inhabitants' wishes or a neutral legal standard.",
-      "evidence": [
-        {
-          "id": "claim_imseis_subalternity_ev1",
-          "sourceId": "src_imseis_2021",
-          "direction": "for",
-          "relevance": 0.6,
-          "note": "'neither procedurally ultra vires the General Assembly'; 'driven by distinctly European political goals'. (p. 5)"
         }
       ]
     }

@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "land_ownership_1945",
+  "title": "Land ownership in Palestine by 1945",
+  "question": "How much land did Jews and Arabs own by the end of the Mandate, and how should state and uncultivable land be counted?",
+  "summary": "The Jewish share was small as a share of total area but larger as a share of cultivable land; readings differ on how to count state, uncultivable and Negev land.",
+  "eventIds": [
+    "british_mandate_palestine",
+    "hope_simpson_enquiry_1930"
+  ],
+  "claims": [
+    {
+      "id": "claim_badil_land_90pct",
+      "text": "Until 1947 Palestinians owned or used about 90 percent of the land.",
+      "claimant": {
+        "id": "claimant_badil_resource_center",
+        "name": "BADIL Resource Center",
+        "kind": "institution",
+        "description": "Refugee-rights advocacy organisation",
+        "source": "src_badil_survey_2008_09"
+      },
+      "steelman": "Mandate records show Jews owned only a small share of the total area.",
+      "falsifiableBy": "Counting state, uncultivable and Negev land as not Arab-owned or used.",
+      "evidence": [
+        {
+          "id": "claim_badil_land_90pct_ev1",
+          "sourceId": "src_badil_survey_2008_09",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'owned or used approximately 90 percent of the land' (ch. 1, p. 3)"
+        },
+        {
+          "id": "claim_badil_land_90pct_ev2",
+          "sourceId": "src_un_origins_part1",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Jewish holdings 'almost 1.5 million dunums' of 26 million by 1939. (s. V)"
+        },
+        {
+          "id": "claim_badil_land_90pct_ev3",
+          "sourceId": "src_un_origins_part1",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Hope Simpson: Jews held about a sixth of 6.5 million cultivable dunums. (s. V)"
+        }
+      ]
+    }
+  ]
+}

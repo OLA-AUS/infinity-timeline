@@ -1,29 +1,31 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "white_paper_1939",
-  "title": "1939 (MacDonald) White Paper",
-  "summary": "Britain limited Jewish immigration to 75,000 over five years, after which it would end.",
+  "title": "White Paper of 1939",
+  "summary": "Britain plans independence within ten years, caps Jewish immigration at 75,000 over five years and restricts land purchase.",
   "field": "politics",
   "date": {
-    "earliest": 1939,
-    "latest": 1940,
-    "best": 1939.5,
-    "precision": "year",
+    "earliest": 1939.372603,
+    "latest": 1939.375342,
+    "best": 1939.373973,
+    "precision": "day",
     "method": "documented",
     "sources": [
+      "src_avalon_aac_1946_app4",
       "src_avalon_mideast",
       "src_un_origins_part1"
     ]
   },
   "topicIds": [],
-  "place": "London, United Kingdom",
-  "dateNote": "Day (17 May 1939) and Command number not confirmed in opened sources.",
+  "place": "London",
+  "dateNote": "v1 gave 1939 (Day (17 May 1939) and Command number not confirmed in opened sources.).",
   "tags": [
-    "founding_of_israel"
+    "british_policy"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "founding-of-israel",
-    "researchedAt": "2026-11-29"
+    "researchedAt": "2026-11-29",
+    "qid": "Q1501775"
   }
 }

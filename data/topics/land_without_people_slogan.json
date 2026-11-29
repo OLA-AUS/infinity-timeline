@@ -1,42 +1,57 @@
 {
   "$schema": "../schema/topic.schema.json",
   "id": "land_without_people_slogan",
-  "title": "Was \"a land without a people for a people without a land\" a Zionist slogan?",
-  "question": "Who coined and used the phrase, and how widely did Zionists use it?",
-  "summary": "The phrase is often presented as a Zionist slogan; others trace it to nineteenth-century Christian writers and say Zionist use was limited.",
+  "title": "\"A land without a people for a people without a land\"",
+  "question": "Who used this slogan, and did it describe Palestine?",
+  "summary": "The phrase is often attributed to Zionism. Diana Muir (Middle East Quarterly, Spring 2008, a Middle East Forum publication) says nineteenth-century Christian writers coined it and that the first Zionist use was Zangwill's in 1901.",
   "eventIds": [
     "first_zionist_congress_1897"
   ],
   "claims": [
     {
       "id": "claim_un_study_slogan",
-      "text": "A land without people for a people without land (presented as a Zionist slogan).",
+      "text": "Zionists spread the slogan 'A land without people for a people without land'.",
       "claimant": {
-        "id": "claimant_un_study_the_origins_and_evolution_of_the_palestine_problem",
-        "name": "UN study 'The Origins and Evolution of the Palestine Problem'",
+        "id": "claimant_un_special_unit_on_palestinian_rights_for_the_ceirpp",
+        "name": "UN Special Unit on Palestinian Rights (for the CEIRPP)",
         "kind": "institution",
-        "description": "UN study prepared for the CEIRPP.",
+        "description": "UN unit serving the CEIRPP",
         "source": "src_un_origins_part1"
       },
-      "steelman": "The slogan reflected a Zionist view that discounted Palestine's Arab population.",
-      "falsifiableBy": "Evidence on who coined the phrase and how often Zionist leaders used it.",
+      "madeAt": 1978,
+      "steelman": "The slogan circulated in Zionist advocacy and ignored the existing population.",
+      "falsifiableBy": "Showing that the phrase was coined and used mainly by non-Zionists.",
       "evidence": [
         {
           "id": "claim_un_study_slogan_ev1",
+          "sourceId": "src_un_origins_part1",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'A stirring slogan was spread abroad' (s. II)"
+        },
+        {
+          "id": "claim_un_study_slogan_ev2",
+          "sourceId": "src_avalon_aac_1946_app4",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Pre-1914 population about 689,000, of whom about 85,000 were Jews. (App. IV)"
+        },
+        {
+          "id": "claim_un_study_slogan_ev3",
           "sourceId": "src_un_origins_part1",
           "direction": "for",
           "relevance": 0.4,
           "note": "Quotes the slogan as part of the background of the Jewish national home concept. (s. II)"
         },
         {
-          "id": "claim_un_study_slogan_ev2",
+          "id": "claim_un_study_slogan_ev4",
           "sourceId": "src_muir_2008",
           "direction": "against",
           "relevance": 0.5,
           "note": "'the phrase was coined and propagated by nineteenth-century Christian writers.' ('Origins of the Phrase')"
         },
         {
-          "id": "claim_un_study_slogan_ev3",
+          "id": "claim_un_study_slogan_ev5",
           "sourceId": "src_muir_2008",
           "direction": "against",
           "relevance": 0.4,

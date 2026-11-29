@@ -1,0 +1,102 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "deir_yassin_casualties",
+  "title": "How many were killed at Deir Yassin?",
+  "question": "How many villagers died on 9 April 1948, and in what circumstances?",
+  "summary": "Early reports gave over 200 dead. Later name-based counts give 107 dead and 12 wounded (Kanaana and Zeitawi, Birzeit, 1987) and 101 dead, 61 in combat (Tauber, 2017), both as reported by the Jewish Virtual Library. Whether the deaths were a massacre is disputed.",
+  "eventIds": [
+    "deir_yassin_1948"
+  ],
+  "claims": [
+    {
+      "id": "claim_birzeit_107",
+      "text": "107 villagers were killed and 12 wounded.",
+      "claimant": {
+        "id": "claimant_sharif_kanaana_and_nihad_zeitawi_birzeit_university",
+        "name": "Sharif Kanaana and Nihad Zeitawi (Birzeit University)",
+        "kind": "institution",
+        "description": "Birzeit researchers; figure as reported by the JVL",
+        "source": "src_jvl_deir_yassin"
+      },
+      "madeAt": 1987,
+      "steelman": "A name list compiled with each village family is the most specific count available.",
+      "falsifiableBy": "A named list with a different total.",
+      "evidence": [
+        {
+          "id": "claim_birzeit_107_ev1",
+          "sourceId": "src_jvl_deir_yassin",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'107 Arab civilians dead and 12 wounded' (Counting the Dead)"
+        },
+        {
+          "id": "claim_birzeit_107_ev2",
+          "sourceId": "src_jvl_deir_yassin",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Reports Tauber's total of 101. (Counting the Dead)"
+        }
+      ]
+    },
+    {
+      "id": "claim_tauber_101",
+      "text": "101 people were killed, most of them in combat.",
+      "claimant": {
+        "id": "claimant_eliezer_tauber",
+        "name": "Eliezer Tauber",
+        "kind": "person",
+        "description": "Israeli scholar; figure as reported by the JVL",
+        "source": "src_jvl_deir_yassin"
+      },
+      "madeAt": 2017,
+      "steelman": "A case-by-case study places 61 of the deaths in combat.",
+      "falsifiableBy": "Evidence of more non-combat killings or more victims.",
+      "evidence": [
+        {
+          "id": "claim_tauber_101_ev1",
+          "sourceId": "src_jvl_deir_yassin",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'a total of 101 people were killed, 61 in combat' (Counting the Dead)"
+        },
+        {
+          "id": "claim_tauber_101_ev2",
+          "sourceId": "src_jpost_tauber_review",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Morris 2005: 'haphazard slaughter of one or more families'. (para. 8)"
+        }
+      ]
+    },
+    {
+      "id": "claim_nyt_1948_over_200",
+      "text": "More than 200 Arabs were killed.",
+      "claimant": {
+        "id": "claimant_the_new_york_times",
+        "name": "The New York Times",
+        "kind": "publication",
+        "description": "1948 report as described by the JVL",
+        "source": "src_jvl_deir_yassin"
+      },
+      "madeAt": 1948,
+      "steelman": "Contemporary reports drew on figures from people at the scene.",
+      "falsifiableBy": "Name lists totalling well under 200.",
+      "evidence": [
+        {
+          "id": "claim_nyt_1948_over_200_ev1",
+          "sourceId": "src_jvl_deir_yassin",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "The NYT 'said more than 200 Arabs were killed'. (Counting the Dead)"
+        },
+        {
+          "id": "claim_nyt_1948_over_200_ev2",
+          "sourceId": "src_jvl_deir_yassin",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Later counts of 107 and 101. (Counting the Dead)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "woodhead_commission_1938",
+  "title": "Woodhead Commission report",
+  "summary": "The commission finds no workable partition scheme, and Britain drops partition.",
+  "field": "politics",
+  "date": {
+    "earliest": 1938.832877,
+    "latest": 1938.915068,
+    "best": 1938.873973,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_avalon_aac_1946_app4"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "white_paper_1939",
+      "type": "led_to",
+      "sources": [
+        "src_avalon_aac_1946_app4"
+      ]
+    }
+  ],
+  "place": "London",
+  "tags": [
+    "partition"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29",
+    "qid": "Q283031"
+  }
+}

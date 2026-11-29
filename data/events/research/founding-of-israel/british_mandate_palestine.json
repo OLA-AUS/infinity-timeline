@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "british_mandate_palestine",
-  "title": "League of Nations approves the Palestine Mandate",
-  "summary": "The League of Nations approved the British Mandate for Palestine, which incorporated the Balfour Declaration.",
+  "title": "League of Nations approves the Mandate for Palestine",
+  "summary": "The mandate, which incorporates the Balfour Declaration, is approved and takes effect in September 1923.",
   "field": "politics",
   "date": {
     "earliest": 1922.558904,
@@ -11,19 +11,23 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_avalon_mideast",
-      "src_un_origins_part1"
+      "src_un_origins_part1",
+      "src_avalon_aac_1946_app4",
+      "src_avalon_mideast"
     ]
   },
-  "topicIds": [],
-  "place": "Geneva, Switzerland",
-  "dateNote": "On 16 September 1922 the League Council passed a resolution on Transjordan (UN study). Entry into force (29 September 1923) not confirmed in opened sources.",
+  "topicIds": [
+    "land_ownership_1945"
+  ],
+  "place": "Geneva",
+  "dateNote": "The end of the Mandate was not re-sourced.",
   "tags": [
-    "founding_of_israel"
+    "mandate"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "founding-of-israel",
-    "researchedAt": "2026-11-29"
+    "researchedAt": "2026-11-29",
+    "qid": "Q4970316"
   }
 }

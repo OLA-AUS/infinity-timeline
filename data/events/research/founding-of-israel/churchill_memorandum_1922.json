@@ -1,29 +1,31 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "churchill_memorandum_1922",
-  "title": "Churchill White Paper (Churchill Memorandum)",
-  "summary": "A British statement of policy on Palestine, known as the Churchill Memorandum or 1922 White Paper.",
+  "title": "Churchill Memorandum (1922 White Paper)",
+  "summary": "Britain reaffirms the Balfour Declaration and ties immigration to the country's economic absorptive capacity.",
   "field": "politics",
   "date": {
-    "earliest": 1922.413699,
+    "earliest": 1922.49589,
     "latest": 1922.49863,
-    "best": 1922.456164,
+    "best": 1922.49726,
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_avalon_mideast",
-      "src_un_origins_part1"
+      "src_un_origins_part1",
+      "src_avalon_aac_1946_app4",
+      "src_avalon_mideast"
     ]
   },
   "topicIds": [],
-  "place": "London, United Kingdom",
-  "dateNote": "Avalon lists it as June 1922; the UN study dates the statement to 1 July 1922.",
+  "place": "London",
+  "dateNote": "Date from the UN study; v1's Avalon date of 'June 1922' was not re-opened. v1 gave 1922-06-01 to 1922-07-01 (Avalon lists it as June 1922; the UN study dates the statement to 1 July 1922.).",
   "tags": [
-    "founding_of_israel"
+    "british_policy"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "founding-of-israel",
-    "researchedAt": "2026-11-29"
+    "researchedAt": "2026-11-29",
+    "qid": "Q2671249"
   }
 }

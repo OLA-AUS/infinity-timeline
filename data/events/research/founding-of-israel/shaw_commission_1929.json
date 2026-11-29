@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "shaw_commission_1929",
+  "title": "Shaw Commission",
+  "summary": "A British commission investigates the 1929 violence.",
+  "field": "politics",
+  "date": {
+    "earliest": 1929,
+    "latest": 1931,
+    "best": 1930,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_un_origins_part1"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "passfield_white_paper_1930",
+      "type": "led_to",
+      "sources": [
+        "src_un_origins_part1"
+      ]
+    }
+  ],
+  "place": "Palestine",
+  "dateNote": "Exact dates not given in the sources opened.",
+  "tags": [
+    "commissions"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "founding-of-israel",
+    "researchedAt": "2026-11-29",
+    "qid": "Q2081975"
+  }
+}
