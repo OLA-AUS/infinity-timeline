@@ -16,6 +16,38 @@
 // the duplicate gets `sameAs: <the event kept>`, the kept event cites the duplicate's sources and
 // says so in its date note, and groups, topics and links use the kept event, so it's counted once.
 
+// ---- Repairing pasted bundles ---------------------------------------------------------------
+
+/**
+ * Research chats often return bundles with citation links pasted into the JSON, which breaks it:
+ * `"summary":"…"," [cbc](https://…) field":"technology"` or `}, [nature](https://…)`. Look-alike
+ * characters also turn up in links ("https∶//www·site"). This strips every markdown link (the
+ * sources list is what counts), trims the keys the links left spaces in, and puts plain ":" and "."
+ * back in links. It returns the JSON text of each bundle found (a .md file with ```json blocks
+ * may hold several) and what it fixed, so a person can check.
+ */
+export function repairBundleText(text) {
+  const fixes = [];
+  const blocks = [...text.matchAll(/```json\s*\n([\s\S]*?)```/g)].map((m) => m[1]);
+  const parts = blocks.length ? blocks : [text];
+  return {
+    bundles: parts.map((part) => {
+      let t = part;
+      const links = t.match(/\s*\[[^\][\n{}"]{1,80}\]\(https?:\/\/[^)\s]+\)/g) ?? [];
+      if (links.length) fixes.push(`removed ${links.length} pasted citation link(s)`);
+      t = t.replace(/\s*\[[^\][\n{}"]{1,80}\]\(https?:\/\/[^)\s]+\)/g, '');
+      const keys = t.match(/"\s+[A-Za-z_]+"\s*:/g) ?? [];
+      if (keys.length) fixes.push(`trimmed ${keys.length} key(s)`);
+      t = t.replace(/"\s+([A-Za-z_]+)"(\s*:)/g, '"$1"$2');
+      const lookAlike = t.match(/https?[∶:]\/\/[^"\s]*[·∶][^"\s]*|https?∶\/\//g) ?? [];
+      if (lookAlike.length) fixes.push(`fixed look-alike characters in ${lookAlike.length} link(s)`);
+      t = t.replace(/(https?)∶\/\//g, '$1://').replace(/(https?:\/\/[^"\s]*)/g, (u) => u.replace(/·/g, '.').replace(/∶/g, ':'));
+      return t;
+    }),
+    fixes,
+  };
+}
+
 /** Bundle ids are lower_snake_case already; folder names use dashes. */
 export const bundleFolder = (bundle) => bundle.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
@@ -244,6 +276,10 @@ export function convertBundles(bundles, { sameEvents = [] } = {}) {
 
   for (const g of groups.values()) {
     const ids = keptAll(g.eventIds).filter((id) => eventPath.has(id));
+    if (!ids.length) {
+      problems.push(`Group ${g.id}: no events; left out.`);
+      continue;
+    }
     if (ids.length < keptAll(g.eventIds).length) problems.push(`Group ${g.id}: ${g.eventIds.length - ids.length} events not in these bundles; left out of the group.`);
     files.set(`data/groups/${g.id}.json`, { $schema: '../schema/group.schema.json', id: g.id, title: g.title, description: g.description ?? '', eventIds: ids });
   }

@@ -12,7 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { convertBundles } from './lib/research.mjs';
+import { convertBundles, repairBundleText } from './lib/research.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -22,7 +22,18 @@ if (!inputs.length) {
   console.error('Give one or more bundle files, e.g. npm run import:research -- research/bundles/bundle-1.json');
   process.exit(1);
 }
-const bundles = inputs.map((f) => JSON.parse(fs.readFileSync(path.resolve(ROOT, f), 'utf8')));
+// A bundle that isn't clean JSON (citation links pasted in, look-alike characters, a .md file with
+// ```json blocks) is repaired and the repairs are listed. Save the repaired copy in research/bundles/.
+const bundles = inputs.flatMap((f) => {
+  const text = fs.readFileSync(path.resolve(ROOT, f), 'utf8');
+  try {
+    return [JSON.parse(text)];
+  } catch {
+    const { bundles: parts, fixes } = repairBundleText(text);
+    console.log(`⚠ ${f} wasn't clean JSON; repaired: ${fixes.join(', ') || 'nothing to fix'}.`);
+    return parts.map((p) => JSON.parse(p));
+  }
+});
 // The same event recorded twice (e.g. a researched entry and a dataset row): see research/same-events.json.
 const sameFile = path.join(ROOT, 'research/same-events.json');
 const sameEvents = fs.existsSync(sameFile) ? JSON.parse(fs.readFileSync(sameFile, 'utf8')).pairs ?? [] : [];

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_xbox_one_launch",
+  "title": "Xbox One launched",
+  "summary": "Microsoft launched the Xbox One in 13 markets.",
+  "field": "technology",
+  "date": {
+    "earliest": 2013.890411,
+    "latest": 2013.893151,
+    "best": 2013.891781,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_talkesport_xbox25"
+    ]
+  },
+  "topicIds": [],
+  "place": "North America and Europe",
+  "tags": [
+    "gaming",
+    "consoles"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

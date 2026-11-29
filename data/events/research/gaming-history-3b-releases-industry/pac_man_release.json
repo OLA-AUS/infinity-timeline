@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pac_man_release",
+  "title": "Pac-Man released",
+  "summary": "The Pac-Man arcade game was released.",
+  "field": "culture",
+  "date": {
+    "earliest": 1980,
+    "latest": 1981,
+    "best": 1980.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_strong_4min"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "tags": [
+    "gaming",
+    "arcade"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

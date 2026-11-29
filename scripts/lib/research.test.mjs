@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { bundleFolder, claimantId, convertBundles, toFuzzyDate } from './research.mjs';
+import { bundleFolder, claimantId, convertBundles, repairBundleText, toFuzzyDate } from './research.mjs';
 import { checkEvent, checkSource, checkTopic, checkGroup } from './validate.mjs';
 
 // A tiny made-up bundle in the research-prompt format (not real data).
@@ -100,5 +100,20 @@ describe('the same event recorded twice', () => {
     const { problems } = convertBundles([bundle], { sameEvents: [{ duplicate: 'nope', sameAs: 'cologne' }, { duplicate: 'other', sameAs: 'bundles' }] });
     expect(problems.some((p) => p.includes('nope'))).toBe(true);
     expect(problems.some((p) => p.includes('other'))).toBe(false); // neither is here: nothing to say
+  });
+});
+
+describe('repairing a pasted bundle', () => {
+  it('removes pasted citation links, trims keys and fixes look-alike link characters', () => {
+    const broken = '{"events":[{"id":"a","summary":"Text [cbc](https://cbc.ca/x?c=1) more."," [cbc](https://cbc.ca/x)  [w](https://en.wikipedia.org/wiki/A) field":"technology"}, [n](https://n.com/y)\n{"id":"b"}],"sources":[{"url":"https∶//www·site.org/page"}]}';
+    const { bundles, fixes } = repairBundleText(broken);
+    const b = JSON.parse(bundles[0].replace('}\n{', '},\n{'));
+    expect(b.events[0]).toEqual({ id: 'a', summary: 'Text more.', field: 'technology' });
+    expect(b.sources[0].url).toBe('https://www.site.org/page');
+    expect(fixes.join(' ')).toMatch(/4 pasted citation/);
+  });
+  it('finds every ```json block in a markdown file', () => {
+    const { bundles } = repairBundleText('# Title\n```json\n{"bundle":"a"}\n```\ntext\n```json\n{"bundle":"b"}\n```');
+    expect(bundles.map((t) => JSON.parse(t).bundle)).toEqual(['a', 'b']);
   });
 });

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_channel_f_launch",
+  "title": "Fairchild Channel F released",
+  "summary": "Fairchild released the Channel F, a programmable cartridge-based console.",
+  "field": "technology",
+  "date": {
+    "earliest": 1976,
+    "latest": 1977,
+    "best": 1976.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_strong_early_home",
+      "src_slu_lecture"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "tags": [
+    "gaming",
+    "consoles"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

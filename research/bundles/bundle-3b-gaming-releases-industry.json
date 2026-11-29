@@ -1,0 +1,1042 @@
+{
+ "bundle": "gaming-history-3b-releases-industry",
+ "researchedAt": "2026-11-29",
+ "scope": "Landmark releases, the 1983 crash, esports audiences, mobile share, Twitch, and the violent-games and loot-box debates. Many requested items are in openQuestions.",
+ "sources": [
+  {
+   "id": "src_strong_timeline",
+   "title": "Video Game History Timeline",
+   "type": "reference_work",
+   "authors": [],
+   "publisher": "The Strong National Museum of Play",
+   "publishedAt": null,
+   "url": "https://www.museumofplay.org/video-game-history-timeline/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "By The Strong's ICHEG."
+  },
+  {
+   "id": "src_strong_4min",
+   "title": "Video Game History in 4 Minutes",
+   "type": "journalism",
+   "authors": [
+    "Jon-Paul Dyson"
+   ],
+   "publisher": "The Strong National Museum of Play",
+   "publishedAt": null,
+   "url": "https://www.museumofplay.org/blog/video-game-history-in-4-minutes/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Museum blog; years may be regional."
+  },
+  {
+   "id": "src_slu_lecture",
+   "title": "History of Computer & Video Games (CSCI 1030 lecture notes)",
+   "type": "reference_work",
+   "authors": [
+    "Jason Fritts"
+   ],
+   "publisher": "Saint Louis University",
+   "publishedAt": null,
+   "url": "https://cs.slu.edu/~fritts/csci1030/schedule/csci1030_games_history.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Course slides; low weight."
+  },
+  {
+   "id": "src_taketwo_10k_2026",
+   "title": "Take-Two Interactive Form 10-K, fiscal year ended March 31, 2026",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Take-Two Interactive / US SEC",
+   "publishedAt": 2026,
+   "url": "https://www.sec.gov/Archives/edgar/data/0000946581/000162828026037434/ttwo-20260331.htm",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Regulatory filing; company-reported sell-in."
+  },
+  {
+   "id": "src_kotaku_twitch_2014",
+   "title": "Amazon Buys Twitch For $970 Million",
+   "type": "journalism",
+   "authors": [
+    "Jason Schreier"
+   ],
+   "publisher": "Kotaku",
+   "publishedAt": 2014,
+   "url": "https://kotaku.com/reports-amazon-to-buy-twitch-for-over-1-billion-1626564744",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Reproduces Amazon's press release."
+  },
+  {
+   "id": "src_pgbiz_newzoo_forecast",
+   "title": "Newzoo: Global games market set to hit $188.8bn in 2025",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "PocketGamer.biz",
+   "publishedAt": 2025,
+   "url": "https://www.pocketgamer.biz/newzoo-global-games-market-set-to-hit-1888bn-in-2025/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Reports a forecast by Newzoo, a commercial research firm."
+  },
+  {
+   "id": "src_pgbiz_newzoo_final",
+   "title": "Global Games revenue surpasses $200bn for the first time, mobile generates $113bn",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "PocketGamer.biz",
+   "publishedAt": null,
+   "url": "https://www.pocketgamer.biz/global-games-revenue-surpasses-200bn-for-the-first-time-mobile-generates-113bn/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Reports Newzoo year-end 2025 data."
+  },
+  {
+   "id": "src_escharts_worlds2024",
+   "title": "2024 League of Legends Worlds hits new record of 6.94M Peak Viewers",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "Esports Charts",
+   "publishedAt": 2024,
+   "url": "https://escharts.com/news/2024-league-legends-worlds-record",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Analytics firm; excludes Chinese platforms."
+  },
+  {
+   "id": "src_bo3_worlds2026",
+   "title": "Worlds 2026 Records Lowest Peak Viewership Since 2020",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "bo3.gg",
+   "publishedAt": 2026,
+   "url": "https://bo3.gg/lol/news/worlds-2026-recorded-lowest-peak-viewership-since-2020",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Cites Esports Charts."
+  },
+  {
+   "id": "src_nature_hb_2018",
+   "title": "Gaming or gambling?",
+   "type": "op_ed",
+   "authors": [],
+   "publisher": "Nature Human Behaviour",
+   "publishedAt": 2018,
+   "url": "https://www.nature.com/articles/s41562-018-0369-5",
+   "isbn": null,
+   "doi": "10.1038/s41562-018-0369-5",
+   "funders": [],
+   "notes": "Unsigned journal editorial."
+  },
+  {
+   "id": "src_pcgamer_belgium_2018",
+   "title": "Belgium's Gambling Commission rules against loot boxes in Overwatch, FIFA 18, and CS:GO",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "PC Gamer",
+   "publishedAt": 2018,
+   "url": "https://www.pcgamer.com/belgiums-gambling-commission-rules-against-loot-boxes-in-overwatch-fifa-18-and-csgo/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Reports EA's response."
+  },
+  {
+   "id": "src_nbc_lootbox_ftc",
+   "title": "Loot boxes in video games draw FTC look",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "NBC News",
+   "publishedAt": null,
+   "url": "https://www.nbcnews.com/tech/tech-news/loot-boxes-gambling-video-games-ftc-look-it-n941256",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Quotes ESRB and UK Gambling Commission."
+  },
+  {
+   "id": "src_apa_resolution_2020",
+   "title": "APA Resolution on Violent Video Games (February 2020 revision)",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "American Psychological Association",
+   "publishedAt": 2020,
+   "url": "https://www.apa.org/about/policy/resolution-violent-video-games.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Professional association policy."
+  },
+  {
+   "id": "src_ferguson_2015",
+   "title": "Do Angry Birds Make for Angry Children? A Meta-Analysis of Video Game Influences on Children's and Adolescents' Aggression, Mental Health, Prosocial Behavior, and Academic Performance",
+   "type": "meta_analysis",
+   "authors": [
+    "Christopher J. Ferguson"
+   ],
+   "publisher": "Perspectives on Psychological Science 10(5)",
+   "publishedAt": 2015,
+   "url": "https://christopherjferguson.com/Angry%20Birds.pdf",
+   "isbn": null,
+   "doi": "10.1177/1745691615592234",
+   "funders": [],
+   "notes": "Author-hosted PDF. In the same issue, Markey's commentary notes that its r = .06 is almost identical to the longitudinal r = .07 of Anderson and colleagues; other commentaries contest it."
+  },
+  {
+   "id": "src_markey_2015",
+   "title": "Finding the Middle Ground in Violent Video Game Research: Lessons From Ferguson (2015)",
+   "type": "peer_reviewed",
+   "authors": [
+    "Patrick M. Markey"
+   ],
+   "publisher": "Perspectives on Psychological Science 10(5)",
+   "publishedAt": 2015,
+   "url": "https://journals.sagepub.com/doi/10.1177/1745691615592236",
+   "isbn": null,
+   "doi": "10.1177/1745691615592236",
+   "funders": [],
+   "notes": "Commentary."
+  },
+  {
+   "id": "src_aps_commentary_2015",
+   "title": "Video Games Do Indeed Influence Children and Adolescents' Aggression, Prosocial Behavior, and Academic Performance",
+   "type": "peer_reviewed",
+   "authors": [],
+   "publisher": "Perspectives on Psychological Science",
+   "publishedAt": 2015,
+   "url": "https://www.psychologicalscience.org/journals/perspectives/1745691615592239/",
+   "isbn": null,
+   "doi": "10.1177/1745691615592239",
+   "funders": [],
+   "notes": "Critical commentary; authors not captured."
+  },
+  {
+   "id": "src_brown_ema_lii",
+   "title": "Brown v. Entertainment Merchants Assn., No. 08-1448, opinion of the Court",
+   "type": "primary_document",
+   "authors": [
+    "Antonin Scalia"
+   ],
+   "publisher": "Supreme Court of the United States (via Cornell LII)",
+   "publishedAt": 2011,
+   "url": "https://www.law.cornell.edu/supct/html/08-1448.ZO.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "7-2 decision."
+  }
+ ],
+ "events": [
+  {
+   "id": "space_invaders_release",
+   "title": "Space Invaders released",
+   "summary": "Taito's Space Invaders arcade game was released.",
+   "field": "culture",
+   "kind": "release",
+   "date": {
+    "earliest": "1978",
+    "latest": "1978",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Japan",
+   "wikidata": null,
+   "sources": [
+    "src_strong_4min"
+   ],
+   "tags": [
+    "gaming",
+    "arcade"
+   ]
+  },
+  {
+   "id": "pac_man_release",
+   "title": "Pac-Man released",
+   "summary": "The Pac-Man arcade game was released.",
+   "field": "culture",
+   "kind": "release",
+   "date": {
+    "earliest": "1980",
+    "latest": "1980",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Japan",
+   "wikidata": null,
+   "sources": [
+    "src_strong_4min"
+   ],
+   "tags": [
+    "gaming",
+    "arcade"
+   ]
+  },
+  {
+   "id": "donkey_kong_release",
+   "title": "Donkey Kong released",
+   "summary": "Nintendo's Donkey Kong introduced the character Jumpman.",
+   "field": "culture",
+   "kind": "release",
+   "date": {
+    "earliest": "1981",
+    "latest": "1981",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Japan",
+   "wikidata": null,
+   "sources": [
+    "src_strong_timeline",
+    "src_strong_4min"
+   ],
+   "tags": [
+    "gaming",
+    "arcade"
+   ]
+  },
+  {
+   "id": "crash_1983_north_america",
+   "title": "North American video game crash",
+   "summary": "The US home video game market collapsed. Coleco and Magnavox left the business, and Mattel closed its Intellivision division in 1984.",
+   "field": "economics",
+   "kind": "other",
+   "date": {
+    "earliest": "1983",
+    "latest": "1983",
+    "precision": "year"
+   },
+   "end": {
+    "earliest": "1985",
+    "latest": "1985",
+    "precision": "year"
+   },
+   "dateNote": "End taken as the 1985 US NES launch, which The Strong says revived an ailing industry.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_slu_lecture",
+    "src_strong_timeline"
+   ],
+   "tags": [
+    "gaming",
+    "industry"
+   ]
+  },
+  {
+   "id": "tetris_created",
+   "title": "Tetris created",
+   "summary": "Alexey Pajitnov created Tetris; five years later Nintendo bundled it with every Game Boy.",
+   "field": "culture",
+   "kind": "release",
+   "date": {
+    "earliest": "1984",
+    "latest": "1984",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "Year from The Strong timeline placement.",
+   "place": "Soviet Union",
+   "wikidata": null,
+   "sources": [
+    "src_strong_timeline"
+   ],
+   "tags": [
+    "gaming"
+   ]
+  },
+  {
+   "id": "super_mario_bros_release",
+   "title": "Super Mario Bros. released",
+   "summary": "Nintendo released Super Mario Bros.",
+   "field": "culture",
+   "kind": "release",
+   "date": {
+    "earliest": "1985",
+    "latest": "1985",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Japan",
+   "wikidata": null,
+   "sources": [
+    "src_strong_4min"
+   ],
+   "tags": [
+    "gaming"
+   ]
+  },
+  {
+   "id": "zelda_release",
+   "title": "The Legend of Zelda released",
+   "summary": "Shigeru Miyamoto's The Legend of Zelda was released.",
+   "field": "culture",
+   "kind": "release",
+   "date": {
+    "earliest": "1986",
+    "latest": "1986",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Japan",
+   "wikidata": null,
+   "sources": [
+    "src_strong_timeline"
+   ],
+   "tags": [
+    "gaming"
+   ]
+  },
+  {
+   "id": "street_fighter_ii_release",
+   "title": "Street Fighter II released",
+   "summary": "Capcom's Street Fighter II arcade game was released.",
+   "field": "culture",
+   "kind": "release",
+   "date": {
+    "earliest": "1991",
+    "latest": "1991",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Japan",
+   "wikidata": null,
+   "sources": [
+    "src_strong_4min"
+   ],
+   "tags": [
+    "gaming",
+    "arcade"
+   ]
+  },
+  {
+   "id": "half_life_release",
+   "title": "Half-Life released",
+   "summary": "Valve's first-person shooter Half-Life was released for PC.",
+   "field": "culture",
+   "kind": "release",
+   "date": {
+    "earliest": "1998",
+    "latest": "1999",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "The Strong lists 1999; the often-reported late-1998 release is not verified here.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_strong_4min"
+   ],
+   "tags": [
+    "gaming",
+    "pc"
+   ]
+  },
+  {
+   "id": "pokemon_red_blue_na_release",
+   "title": "Pokemon Red and Blue reach North America",
+   "summary": "The first Pokemon games were released in North America.",
+   "field": "culture",
+   "kind": "release",
+   "date": {
+    "earliest": "1999",
+    "latest": "1999",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "Japanese Red/Green release not sourced.",
+   "place": "North America",
+   "wikidata": null,
+   "sources": [
+    "src_strong_4min"
+   ],
+   "tags": [
+    "gaming",
+    "handhelds"
+   ]
+  },
+  {
+   "id": "the_sims_release",
+   "title": "The Sims released",
+   "summary": "Maxis's life simulation The Sims was released.",
+   "field": "culture",
+   "kind": "release",
+   "date": {
+    "earliest": "2000",
+    "latest": "2000",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_strong_4min"
+   ],
+   "tags": [
+    "gaming",
+    "pc"
+   ]
+  },
+  {
+   "id": "halo_release",
+   "title": "Halo: Combat Evolved released",
+   "summary": "Bungie's Halo was released for the original Xbox.",
+   "field": "culture",
+   "kind": "release",
+   "date": {
+    "earliest": "2001",
+    "latest": "2001",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_strong_4min"
+   ],
+   "tags": [
+    "gaming"
+   ]
+  },
+  {
+   "id": "world_of_warcraft_release",
+   "title": "World of Warcraft released",
+   "summary": "Blizzard's online role-playing game launched.",
+   "field": "culture",
+   "kind": "release",
+   "date": {
+    "earliest": "2004",
+    "latest": "2004",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_strong_4min"
+   ],
+   "tags": [
+    "gaming",
+    "online"
+   ]
+  },
+  {
+   "id": "brown_v_ema_2011",
+   "title": "Brown v. Entertainment Merchants Association decided",
+   "summary": "The US Supreme Court ruled 7-2 that California's ban on selling violent games to minors violated the First Amendment.",
+   "field": "politics",
+   "kind": "law",
+   "date": {
+    "earliest": "2011-06-27",
+    "latest": "2011-06-27",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_brown_ema_lii"
+   ],
+   "tags": [
+    "gaming",
+    "law"
+   ]
+  },
+  {
+   "id": "twitch_launch_2011",
+   "title": "Twitch launched",
+   "summary": "The live game-streaming site Twitch launched.",
+   "field": "technology",
+   "kind": "founding",
+   "date": {
+    "earliest": "2011",
+    "latest": "2011",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "From Bezos (Aug 2014): 'Twitch is only three years old'.",
+   "place": "San Francisco, United States",
+   "wikidata": null,
+   "sources": [
+    "src_kotaku_twitch_2014"
+   ],
+   "tags": [
+    "gaming",
+    "streaming"
+   ]
+  },
+  {
+   "id": "gta_v_release",
+   "title": "Grand Theft Auto V released",
+   "summary": "Rockstar released GTA V. Take-Two reports over 225M units sold-in as of 31 March 2026.",
+   "field": "culture",
+   "kind": "release",
+   "date": {
+    "earliest": "2013",
+    "latest": "2013",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_taketwo_10k_2026"
+   ],
+   "tags": [
+    "gaming"
+   ]
+  },
+  {
+   "id": "amazon_acquires_twitch",
+   "title": "Amazon agrees to buy Twitch",
+   "summary": "Amazon announced it would buy Twitch for about $970M in cash. Twitch had 55M unique visitors in July 2014.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2014-08-25",
+    "latest": "2014-08-25",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Announcement date.",
+   "place": "Seattle, United States",
+   "wikidata": null,
+   "sources": [
+    "src_kotaku_twitch_2014"
+   ],
+   "tags": [
+    "gaming",
+    "streaming"
+   ]
+  },
+  {
+   "id": "apa_resolution_2015",
+   "title": "APA adopts violent video game resolution",
+   "summary": "The APA found an association between violent game use and aggressive outcomes.",
+   "field": "science",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2015",
+    "latest": "2015",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_apa_resolution_2020"
+   ],
+   "tags": [
+    "gaming",
+    "psychology"
+   ]
+  },
+  {
+   "id": "belgium_loot_box_report_2018",
+   "title": "Belgian Gaming Commission rules on loot boxes",
+   "summary": "Belgium's regulator found paid loot boxes in Overwatch, FIFA 18 and CS:GO to be illegal gambling.",
+   "field": "politics",
+   "kind": "law",
+   "date": {
+    "earliest": "2018-04",
+    "latest": "2018-04",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "Reported 25 April 2018 by PC Gamer.",
+   "place": "Belgium",
+   "wikidata": null,
+   "sources": [
+    "src_nature_hb_2018",
+    "src_pcgamer_belgium_2018"
+   ],
+   "tags": [
+    "gaming",
+    "loot_boxes"
+   ]
+  },
+  {
+   "id": "apa_resolution_2020_revision",
+   "title": "APA revises violent video game resolution",
+   "summary": "The APA added a preface warning against attributing violence to violent video game use.",
+   "field": "science",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2020-02",
+    "latest": "2020-02",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_apa_resolution_2020"
+   ],
+   "tags": [
+    "gaming",
+    "psychology"
+   ]
+  },
+  {
+   "id": "lol_worlds_2024_peak",
+   "title": "LoL Worlds 2024 sets esports viewing record",
+   "summary": "Worlds 2024 peaked at 6.94M concurrent viewers per Esports Charts.",
+   "field": "culture",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2024",
+    "latest": "2024",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_escharts_worlds2024"
+   ],
+   "tags": [
+    "gaming",
+    "esports"
+   ]
+  },
+  {
+   "id": "mobile_majority_2025",
+   "title": "Mobile holds majority of games revenue in 2025",
+   "summary": "Newzoo forecast mobile at $103bn, 55% of a $188.8bn market. Its year-end data put mobile at $113.3bn of $201.6bn.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2025",
+    "latest": "2025",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "Forecast and year-end figures differ; both listed.",
+   "place": "Worldwide",
+   "wikidata": null,
+   "sources": [
+    "src_pgbiz_newzoo_forecast",
+    "src_pgbiz_newzoo_final"
+   ],
+   "tags": [
+    "gaming",
+    "mobile"
+   ]
+  },
+  {
+   "id": "lol_worlds_2026_decline",
+   "title": "Worlds 2026 peak audience falls",
+   "summary": "Worlds 2026 drew 3,956,700 peak viewers, its lowest since 2020, per Esports Charts data reported by bo3.gg.",
+   "field": "culture",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2026",
+    "latest": "2026",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_bo3_worlds2026"
+   ],
+   "tags": [
+    "gaming",
+    "esports"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "apa_resolution_2015",
+   "to": "apa_resolution_2020_revision",
+   "type": "led_to",
+   "note": "2020 text revises the 2015 resolution.",
+   "sources": [
+    "src_apa_resolution_2020"
+   ]
+  },
+  {
+   "from": "twitch_launch_2011",
+   "to": "amazon_acquires_twitch",
+   "type": "led_to",
+   "note": "Amazon bought the three-year-old service.",
+   "sources": [
+    "src_kotaku_twitch_2014"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "landmark_releases",
+   "title": "Landmark game releases",
+   "description": "Influential or best-selling titles at first release.",
+   "eventIds": [
+    "space_invaders_release",
+    "pac_man_release",
+    "donkey_kong_release",
+    "tetris_created",
+    "super_mario_bros_release",
+    "zelda_release",
+    "street_fighter_ii_release",
+    "half_life_release",
+    "pokemon_red_blue_na_release",
+    "the_sims_release",
+    "halo_release",
+    "world_of_warcraft_release",
+    "gta_v_release"
+   ]
+  },
+  {
+   "id": "industry_moments",
+   "title": "Gaming industry moments",
+   "description": "Market shifts, acquisitions, rulings and regulation.",
+   "eventIds": [
+    "crash_1983_north_america",
+    "brown_v_ema_2011",
+    "amazon_acquires_twitch",
+    "belgium_loot_box_report_2018",
+    "mobile_majority_2025"
+   ]
+  },
+  {
+   "id": "esports_milestones",
+   "title": "Esports audience milestones",
+   "description": "Peak concurrent viewers per Esports Charts, excluding Chinese platforms.",
+   "eventIds": [
+    "lol_worlds_2024_peak",
+    "lol_worlds_2026_decline"
+   ]
+  },
+  {
+   "id": "game_streaming",
+   "title": "Game streaming",
+   "description": "Streaming services; only Twitch sourced.",
+   "eventIds": [
+    "twitch_launch_2011",
+    "amazon_acquires_twitch"
+   ]
+  },
+  {
+   "id": "violent_games_debate",
+   "title": "Violent video games debate",
+   "description": "Scientific statements and court rulings.",
+   "eventIds": [
+    "apa_resolution_2015",
+    "apa_resolution_2020_revision",
+    "brown_v_ema_2011"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "id": "violent_games_aggression",
+   "title": "Do violent video games cause aggression?",
+   "question": "Does violent game play increase aggression or violence, and by how much?",
+   "eventIds": [
+    "apa_resolution_2015",
+    "apa_resolution_2020_revision",
+    "brown_v_ema_2011"
+   ],
+   "summary": "Meta-analyses report small associations with aggression, and researchers disagree about what they mean. The APA separates aggression from violence. The US Supreme Court found California's evidence insufficient for a sales ban."
+  },
+  {
+   "id": "loot_boxes_gambling",
+   "title": "Are loot boxes gambling?",
+   "question": "Do paid randomised rewards meet the legal or psychological definition of gambling?",
+   "eventIds": [
+    "belgium_loot_box_report_2018"
+   ],
+   "summary": "Belgian and Dutch regulators found some paid loot boxes to be gambling under national law. Industry bodies and publishers say they are not."
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_apa_association",
+   "topicId": "violent_games_aggression",
+   "parentClaimId": null,
+   "stance": null,
+   "text": "Research has demonstrated an association between violent video game use and increased aggressive behavior, affect and cognitions; attributing violence to violent video gaming is not scientifically sound.",
+   "claimant": {
+    "name": "American Psychological Association",
+    "kind": "institution",
+    "wikidata": null,
+    "description": "US professional association of psychologists",
+    "source": "src_apa_resolution_2020"
+   },
+   "madeAt": 2020,
+   "steelman": "Violent game exposure is a reliable small risk factor for aggression, which is distinct from lethal violence.",
+   "falsifiableBy": "Preregistered studies showing no association after controlling confounds and publication bias.",
+   "evidence": [
+    {
+     "sourceId": "src_apa_resolution_2020",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "p. 1",
+     "note": "Meta-analytic effect sizes reported as 0.19, 0.15, 0.08 and 0.16."
+    },
+    {
+     "sourceId": "src_ferguson_2015",
+     "direction": "against",
+     "relevance": 0.7,
+     "locator": "abstract",
+     "note": "Across 101 studies, finds influence on aggression (r = .06) and other outcomes 'minimal'."
+    }
+   ]
+  },
+  {
+   "id": "claim_ferguson_minimal",
+   "topicId": "violent_games_aggression",
+   "parentClaimId": null,
+   "stance": null,
+   "text": "Video games, whether violent or nonviolent, have minimal deleterious influence on children's well-being.",
+   "claimant": {
+    "name": "Christopher J. Ferguson",
+    "kind": "person",
+    "wikidata": null,
+    "description": "Psychologist; author of the 2015 meta-analysis",
+    "source": "src_ferguson_2015"
+   },
+   "madeAt": 2015,
+   "steelman": "Controlled effect sizes linking violent games to child aggression are near zero in practice.",
+   "falsifiableBy": "Controlled longitudinal data showing practically meaningful aggression increases.",
+   "evidence": [
+    {
+     "sourceId": "src_markey_2015",
+     "direction": "for",
+     "relevance": 0.6,
+     "locator": "abstract",
+     "note": "Says the data show violent games have almost no effect on children's aggression."
+    },
+    {
+     "sourceId": "src_aps_commentary_2015",
+     "direction": "against",
+     "relevance": 0.7,
+     "locator": "abstract",
+     "note": "Cites 'a variety of methodological weaknesses in his meta-analysis'."
+    },
+    {
+     "sourceId": "src_apa_resolution_2020",
+     "direction": "against",
+     "relevance": 0.6,
+     "locator": "p. 2",
+     "note": "All quantitative reviews found a direct association with aggressive outcomes."
+    }
+   ]
+  },
+  {
+   "id": "claim_belgium_gambling",
+   "topicId": "loot_boxes_gambling",
+   "parentClaimId": null,
+   "stance": null,
+   "text": "Paid loot boxes in Overwatch, FIFA 18 and Counter-Strike: Global Offensive constitute gambling under Belgian law and must be removed.",
+   "claimant": {
+    "name": "Belgian Gaming Commission",
+    "kind": "institution",
+    "wikidata": null,
+    "description": "Belgian federal gambling regulator",
+    "source": "src_nature_hb_2018"
+   },
+   "madeAt": 2018,
+   "steelman": "The boxes combine a money wager, a chance outcome and a win or loss, which are the legal elements of gambling.",
+   "falsifiableBy": "A court ruling that the items have no value or that outcomes depend on skill.",
+   "evidence": [
+    {
+     "sourceId": "src_nature_hb_2018",
+     "direction": "for",
+     "relevance": 0.7,
+     "locator": "para. 3",
+     "note": "Reports Drummond and Sauer conclude several loot boxes fit the definition of gambling."
+    },
+    {
+     "sourceId": "src_pcgamer_belgium_2018",
+     "direction": "for",
+     "relevance": 0.5,
+     "locator": "body",
+     "note": "The Netherlands regulator reached a similar conclusion a week earlier."
+    },
+    {
+     "sourceId": "src_pcgamer_belgium_2018",
+     "direction": "against",
+     "relevance": 0.5,
+     "locator": "body",
+     "note": "EA reasserted that its loot boxes do not constitute gambling."
+    }
+   ]
+  },
+  {
+   "id": "claim_esrb_not_gambling",
+   "topicId": "loot_boxes_gambling",
+   "parentClaimId": null,
+   "stance": null,
+   "text": "ESRB does not consider loot boxes to be gambling.",
+   "claimant": {
+    "name": "Entertainment Software Rating Board",
+    "kind": "institution",
+    "wikidata": null,
+    "description": "US industry self-regulatory ratings body",
+    "source": "src_nbc_lootbox_ftc"
+   },
+   "madeAt": 2018,
+   "steelman": "Players always receive content, and there is no evidence that loot boxes push children toward gambling.",
+   "falsifiableBy": "Longitudinal evidence that loot box spending causes later problem gambling.",
+   "evidence": [
+    {
+     "sourceId": "src_nature_hb_2018",
+     "direction": "for",
+     "relevance": 0.4,
+     "locator": "para. 4",
+     "note": "ESRB's Patricia Vance said they were 'unable to find any evidence' of impact on children."
+    },
+    {
+     "sourceId": "src_nature_hb_2018",
+     "direction": "against",
+     "relevance": 0.6,
+     "locator": "para. 3",
+     "note": "Some games let winners cash out items via third-party sites."
+    },
+    {
+     "sourceId": "src_nbc_lootbox_ftc",
+     "direction": "against",
+     "relevance": 0.5,
+     "locator": "body",
+     "note": "UK Gambling Commission's Young People and Gambling 2018 survey of 2,865 11-16-year-olds: 31% had opened loot boxes."
+    }
+   ]
+  }
+ ],
+ "openQuestions": [
+  "1983 crash causes: no named claimant opened, so no topic built. Subagent lead (not opened): arXiv 2607.25010 cites Mark J.P. Wolf's '3Ds' framing; about $3.2B (1982) to about $100M (1985).",
+  "Senate hearings 9 Dec 1993 and 4 Mar 1994; ESRB founded 1994 by the IDSA (https://www.esrb.org/history/): subagent leads, not opened.",
+  "Sales not opened: Minecraft (over 350M per Guinness; over 425M per secondary reports); Tetris over 520M (https://tetris.com/news/the-tetris-company-celebrates-a-landmark-year-of-global-growth-in-2025); PUBG 75M; GTA V nearly 230M (Take-Two 2026 proxy).",
+  "Unsourced releases: Mortal Kombat, Doom, Myst, Super Mario 64, GoldenEye 007, Pokemon Red/Green, Wii Sports, Minecraft, Fortnite, PUBG, Pokemon Go, Among Us, Elden Ring, Mario Kart 8 Deluxe.",
+  "Esports, mobile, free-to-play and streaming items not sourced: 1972 Stanford tournament, 1980 Space Invaders Championship, KeSPA, MLG, The International 2011, Snake, App Store, Angry Birds, Nexon, FarmVille, League of Legends, Australia 2024, YouTube Gaming, Mixer, OnLive, Stadia, Xbox Cloud, Steam. Esports Charts also reports Worlds 2025 at 6.7M.",
+  "Loot boxes: UK Gambling Commission primary text, Zendle and ESA statements not opened.",
+  "Import review (29 Nov 2026): repaired JSON (pasted citation links and look-alike link characters removed); the Belgian event's sentence on penalties (five years, €800,000) cited Engadget, which isn't among the bundle's opened sources, so it was taken out until sourced."
+ ]
+}

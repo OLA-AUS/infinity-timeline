@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mobile_majority_2025",
+  "title": "Mobile holds majority of games revenue in 2025",
+  "summary": "Newzoo forecast mobile at $103bn, 55% of a $188.8bn market. Its year-end data put mobile at $113.3bn of $201.6bn.",
+  "field": "economics",
+  "date": {
+    "earliest": 2025,
+    "latest": 2026,
+    "best": 2025.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_pgbiz_newzoo_forecast",
+      "src_pgbiz_newzoo_final"
+    ]
+  },
+  "topicIds": [],
+  "place": "Worldwide",
+  "dateNote": "Forecast and year-end figures differ; both listed.",
+  "tags": [
+    "gaming",
+    "mobile"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

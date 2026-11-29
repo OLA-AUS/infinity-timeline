@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "donkey_kong_release",
+  "title": "Donkey Kong released",
+  "summary": "Nintendo's Donkey Kong introduced the character Jumpman.",
+  "field": "culture",
+  "date": {
+    "earliest": 1981,
+    "latest": 1982,
+    "best": 1981.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_strong_timeline",
+      "src_strong_4min"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "tags": [
+    "gaming",
+    "arcade"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

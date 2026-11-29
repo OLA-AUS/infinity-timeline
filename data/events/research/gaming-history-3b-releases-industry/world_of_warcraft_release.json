@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "world_of_warcraft_release",
+  "title": "World of Warcraft released",
+  "summary": "Blizzard's online role-playing game launched.",
+  "field": "culture",
+  "date": {
+    "earliest": 2004,
+    "latest": 2005,
+    "best": 2004.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_strong_4min"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "tags": [
+    "gaming",
+    "online"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

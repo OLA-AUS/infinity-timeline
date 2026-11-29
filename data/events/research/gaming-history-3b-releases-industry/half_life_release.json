@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "half_life_release",
+  "title": "Half-Life released",
+  "summary": "Valve's first-person shooter Half-Life was released for PC.",
+  "field": "culture",
+  "date": {
+    "earliest": 1998,
+    "latest": 2000,
+    "best": 1999,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_strong_4min"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "The Strong lists 1999; the often-reported late-1998 release is not verified here.",
+  "tags": [
+    "gaming",
+    "pc"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

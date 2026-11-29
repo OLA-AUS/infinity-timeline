@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "spacewar_1962",
+  "title": "Spacewar! created",
+  "summary": "The two-player space combat computer game Spacewar! was written.",
+  "field": "technology",
+  "date": {
+    "earliest": 1962,
+    "latest": 1963,
+    "best": 1962.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_strong_dyson_ajp"
+    ]
+  },
+  "topicIds": [
+    "first_video_game"
+  ],
+  "links": [
+    {
+      "to": "galaxy_game_1971",
+      "type": "led_to",
+      "note": "Galaxy Game converted Spacewar!.",
+      "sources": [
+        "src_mobygames_galaxy"
+      ]
+    }
+  ],
+  "tags": [
+    "gaming",
+    "firsts"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

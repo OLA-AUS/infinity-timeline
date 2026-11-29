@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "apa_resolution_2020_revision",
+  "title": "APA revises violent video game resolution",
+  "summary": "The APA added a preface warning against attributing violence to violent video game use.",
+  "field": "science",
+  "date": {
+    "earliest": 2020.084699,
+    "latest": 2020.163934,
+    "best": 2020.124317,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_apa_resolution_2020"
+    ]
+  },
+  "topicIds": [
+    "violent_games_aggression"
+  ],
+  "place": "United States",
+  "tags": [
+    "gaming",
+    "psychology"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

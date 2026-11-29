@@ -1,0 +1,104 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "first_video_game",
+  "title": "What was the first video game?",
+  "question": "Which game counts as first, and should credit go to Higinbotham, the Spacewar! team led by Steve Russell, or Baer?",
+  "summary": "The answer depends on the definition. OXO preceded Tennis for Two, an analogue lab demo. Spacewar! spread between computers. Baer's Brown Box became the first commercial home console.",
+  "eventIds": [
+    "tennis_for_two_1958",
+    "spacewar_1962",
+    "brown_box_prototype",
+    "magnavox_odyssey_release"
+  ],
+  "claims": [
+    {
+      "id": "claim_tennis_for_two_first",
+      "text": "Tennis for Two, debuted at Brookhaven in 1958, was the first proper video game.",
+      "claimant": {
+        "id": "claimant_cbc_news",
+        "name": "CBC News",
+        "kind": "publication",
+        "description": "Canadian public broadcaster",
+        "source": "src_cbc_tennis_2008"
+      },
+      "madeAt": 2008,
+      "steelman": "First interactive game combining a computer, moving graphics on a display and handheld controllers, built for entertainment.",
+      "falsifiableBy": "An earlier documented game with moving graphics, display and controllers.",
+      "evidence": [
+        {
+          "id": "claim_tennis_for_two_first_ev1",
+          "sourceId": "src_cbc_tennis_2008",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Says it was first to feature moving graphics with computer, display and controller. (body)"
+        },
+        {
+          "id": "claim_tennis_for_two_first_ev2",
+          "sourceId": "src_cbc_tennis_2008",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Status disputed 'since a few electronic games actually preceeded it', naming OXO. (body)"
+        }
+      ]
+    },
+    {
+      "id": "claim_baer_first",
+      "text": "Ralph Baer will be remembered as the inventor of the first video game.",
+      "claimant": {
+        "id": "claimant_smithsonian_national_museum_of_american_history",
+        "name": "Smithsonian National Museum of American History",
+        "kind": "institution",
+        "description": "US national museum holding Baer's prototypes",
+        "source": "src_si_baer_workshop"
+      },
+      "steelman": "The Brown Box was the first multiplayer, multiprogram system for playing games on a home TV, and it became the first home console.",
+      "falsifiableBy": "An earlier TV-based interactive game system.",
+      "evidence": [
+        {
+          "id": "claim_baer_first_ev1",
+          "sourceId": "src_si_baer_group",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'a prototype for the first multiplayer, multiprogram video game system.' (description)"
+        },
+        {
+          "id": "claim_baer_first_ev2",
+          "sourceId": "src_cbc_tennis_2008",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Tennis for Two was shown publicly in 1958. (body)"
+        }
+      ]
+    },
+    {
+      "id": "claim_spacewar_first",
+      "stance": "refines",
+      "text": "Spacewar! (1962) is often cited as the first video game.",
+      "claimant": {
+        "id": "claimant_jon_paul_dyson",
+        "name": "Jon-Paul Dyson",
+        "kind": "person",
+        "description": "Director, International Center for the History of Electronic Games, The Strong",
+        "source": "src_strong_dyson_ajp"
+      },
+      "steelman": "First digital game to spread between installations and to inspire commercial games.",
+      "falsifiableBy": "An earlier digital game played at multiple sites.",
+      "evidence": [
+        {
+          "id": "claim_spacewar_first_ev1",
+          "sourceId": "src_mobygames_galaxy",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "The first arcade games were Spacewar! conversions. (description)"
+        },
+        {
+          "id": "claim_spacewar_first_ev2",
+          "sourceId": "src_cbc_tennis_2008",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Tennis for Two (1958) predates it. (body)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_xbox_launch",
+  "title": "Microsoft Xbox launched",
+  "summary": "Microsoft's first console went on sale in North America.",
+  "field": "technology",
+  "date": {
+    "earliest": 2001.871233,
+    "latest": 2001.873973,
+    "best": 2001.872603,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_talkesport_xbox25"
+    ]
+  },
+  "topicIds": [],
+  "place": "North America",
+  "tags": [
+    "gaming",
+    "consoles"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

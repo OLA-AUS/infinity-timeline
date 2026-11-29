@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_atari_2600_launch",
+  "title": "Atari VCS (2600) released",
+  "summary": "Atari released the Video Computer System, later renamed Atari 2600.",
+  "field": "technology",
+  "date": {
+    "earliest": 1977,
+    "latest": 1978,
+    "best": 1977.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_strong_early_home",
+      "src_slu_lecture"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "30M+ sales appear only in uncited lecture notes.",
+  "tags": [
+    "gaming",
+    "consoles"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

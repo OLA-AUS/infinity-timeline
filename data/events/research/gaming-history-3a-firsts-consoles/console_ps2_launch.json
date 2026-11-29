@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_ps2_launch",
+  "title": "PlayStation 2 launched",
+  "summary": "Sony launched the PS2 in Japan; Sony reports more than 160M shipped.",
+  "field": "technology",
+  "date": {
+    "earliest": 2000.172131,
+    "latest": 2000.174863,
+    "best": 2000.173497,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gamespot_ps_evolution",
+      "src_sie_business_data"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "tags": [
+    "gaming",
+    "consoles"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

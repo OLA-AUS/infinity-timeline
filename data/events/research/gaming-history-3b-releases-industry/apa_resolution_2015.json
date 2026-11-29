@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "apa_resolution_2015",
+  "title": "APA adopts violent video game resolution",
+  "summary": "The APA found an association between violent game use and aggressive outcomes.",
+  "field": "science",
+  "date": {
+    "earliest": 2015,
+    "latest": 2016,
+    "best": 2015.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_apa_resolution_2020"
+    ]
+  },
+  "topicIds": [
+    "violent_games_aggression"
+  ],
+  "links": [
+    {
+      "to": "apa_resolution_2020_revision",
+      "type": "led_to",
+      "note": "2020 text revises the 2015 resolution.",
+      "sources": [
+        "src_apa_resolution_2020"
+      ]
+    }
+  ],
+  "place": "United States",
+  "tags": [
+    "gaming",
+    "psychology"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

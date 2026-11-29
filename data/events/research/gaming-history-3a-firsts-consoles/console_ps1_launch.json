@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_ps1_launch",
+  "title": "Sony PlayStation launched",
+  "summary": "Sony launched the PlayStation in Japan; Sony reports more than 102.4M shipped.",
+  "field": "technology",
+  "date": {
+    "earliest": 1994.920548,
+    "latest": 1994.923288,
+    "best": 1994.921918,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_playstation_1994",
+      "src_gamespot_ps_evolution",
+      "src_sie_business_data"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "dateNote": "Sony lists later launches on 9 Sep and 29 Sep 1995.",
+  "tags": [
+    "gaming",
+    "consoles"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

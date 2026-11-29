@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "the_sims_release",
+  "title": "The Sims released",
+  "summary": "Maxis's life simulation The Sims was released.",
+  "field": "culture",
+  "date": {
+    "earliest": 2000,
+    "latest": 2001,
+    "best": 2000.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_strong_4min"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "tags": [
+    "gaming",
+    "pc"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}

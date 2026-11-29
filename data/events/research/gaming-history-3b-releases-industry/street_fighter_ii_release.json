@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "street_fighter_ii_release",
+  "title": "Street Fighter II released",
+  "summary": "Capcom's Street Fighter II arcade game was released.",
+  "field": "culture",
+  "date": {
+    "earliest": 1991,
+    "latest": 1992,
+    "best": 1991.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_strong_4min"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "tags": [
+    "gaming",
+    "arcade"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-11-29"
+  }
+}
