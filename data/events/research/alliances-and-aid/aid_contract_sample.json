@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_contract_sample",
+  "title": "Scholars publish comparative study of Chinese loan contracts",
+  "summary": "Gelpern and colleagues compared 100 Chinese state-lender contracts in 24 developing countries with contracts from other creditors. They identified clauses governing confidentiality, repayment priority and restructuring.",
+  "field": "economics",
+  "date": {
+    "earliest": 2023,
+    "latest": 2024,
+    "best": 2023.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_all_contracts"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_china"
+  ],
+  "dateNote": "Journal volume year. The research and data had earlier public versions.",
+  "tags": [
+    "aid_group_china"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

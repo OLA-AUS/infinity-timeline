@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_rank_1965",
+  "title": "Largest US country-attributed obligations in FY1965",
+  "summary": "The top three recipients in this ledger were India (US$689,165,000), Vietnam (former South) (US$597,363,000), Pakistan (US$361,544,000). Figures are nominal US fiscal-period obligations across the accounts in the snapshot.",
+  "field": "economics",
+  "date": {
+    "earliest": 1965.493151,
+    "latest": 1965.49589,
+    "best": 1965.494521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_ledger",
+      "src_all_arch"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Accounting period endpoint. Excludes World and regional aggregates, retains historical recipient entities and uses current_amount. The accompanying CSV gives the top five for every complete year and the transition quarter.",
+  "tags": [
+    "aid_group_rankings"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

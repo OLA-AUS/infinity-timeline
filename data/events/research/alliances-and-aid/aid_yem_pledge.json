@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_yem_pledge",
+  "title": "Gulf donors pledge humanitarian support for Yemen",
+  "summary": "At the UN pledging event, Saudi Arabia and the UAE each pledged a nominal US$500 million and Kuwait $250 million. A May 4 UK parliamentary answer recorded $930 million disbursed to the appeal by Saudi Arabia and the UAE together.",
+  "field": "economics",
+  "date": {
+    "earliest": 2018.252055,
+    "latest": 2018.254795,
+    "best": 2018.253425,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_yemgov",
+      "src_all_sanaa"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_saudi",
+    "aid_topic_gulf"
+  ],
+  "place": "Geneva",
+  "tags": [
+    "aid_group_gulf",
+    "aid_group_saudi"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

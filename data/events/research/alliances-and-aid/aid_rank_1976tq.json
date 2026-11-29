@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_rank_1976tq",
+  "title": "Largest US country-attributed obligations in 1976 transition quarter",
+  "summary": "The top three recipients in this ledger were Egypt (US$552,501,000), Israel (US$278,600,000), Korea, Republic of (US$149,401,000). Figures are nominal US fiscal-period obligations across the accounts in the snapshot.",
+  "field": "economics",
+  "date": {
+    "earliest": 1976.745902,
+    "latest": 1976.748634,
+    "best": 1976.747268,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_ledger",
+      "src_all_arch"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Accounting period endpoint. Excludes World and regional aggregates, retains historical recipient entities and uses current_amount. The accompanying CSV gives the top five for every complete year and the transition quarter.",
+  "tags": [
+    "aid_group_rankings"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

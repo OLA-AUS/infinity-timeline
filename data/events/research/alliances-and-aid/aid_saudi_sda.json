@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_saudi_sda",
+  "title": "United States and Saudi Arabia sign Strategic Defense Agreement",
+  "summary": "The White House reported a signed agreement covering defense cooperation and Saudi contributions to shared costs. Its public fact sheet does not specify an automatic US obligation to go to war.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.879452,
+    "latest": 2025.882192,
+    "best": 2025.880822,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_sauwh",
+      "src_all_sauddeb"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_saudi"
+  ],
+  "place": "Washington, DC",
+  "tags": [
+    "aid_group_saudi"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

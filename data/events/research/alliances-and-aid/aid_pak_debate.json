@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_pak_debate",
+  "title": "Pakistan’s army commanders publicly object to aid conditions",
+  "summary": "Dawn reported the commanders’ national-security objections and their call for parliamentary debate, alongside the civilian government’s different position.",
+  "field": "politics",
+  "date": {
+    "earliest": 2009.767123,
+    "latest": 2009.769863,
+    "best": 2009.768493,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_pkarmy",
+      "src_all_pklaw"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_pakistan"
+  ],
+  "links": [
+    {
+      "to": "aid_pak_senate",
+      "type": "response_to",
+      "note": "The commanders were responding to the version Congress had passed, before presidential signature.",
+      "sources": [
+        "src_all_pkarmy",
+        "src_all_kerry",
+        "src_all_pklaw"
+      ]
+    }
+  ],
+  "place": "Pakistan",
+  "dateNote": "Date of publication following the commanders’ meeting.",
+  "tags": [
+    "aid_group_pakistan"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

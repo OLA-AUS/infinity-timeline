@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_quincy",
+  "title": "Roosevelt and Abdul Aziz meet aboard the USS Quincy",
+  "summary": "The US memorandum records a substantive discussion of Palestine and Arab interests between the US president and Saudi king. It documents no contractual exchange of oil for military protection.",
+  "field": "politics",
+  "date": {
+    "earliest": 1945.120548,
+    "latest": 1945.123288,
+    "best": 1945.121918,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_quincy"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_saudi"
+  ],
+  "place": "Aboard USS Quincy, Egypt",
+  "tags": [
+    "aid_group_saudi"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

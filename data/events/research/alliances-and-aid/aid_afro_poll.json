@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_afro_poll",
+  "title": "Afrobarometer publishes views of China and the US in 34 African countries",
+  "summary": "Across 48,084 interviews in 2019–2021, equal-country averages were 63% positive about Chinese influence and 60% about US influence. Of the 47% aware of Chinese loans or development assistance, 57% thought their government had borrowed too much from China.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.871233,
+    "latest": 2021.873973,
+    "best": 2021.872603,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_afropoll"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_china"
+  ],
+  "tags": [
+    "aid_group_china",
+    "aid_group_opinion"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

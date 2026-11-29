@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_tai_grants",
+  "title": "US Congress receives notice of proposed FMF for Taiwan",
+  "summary": "The State Department notified Congress of its intention to obligate US$135 million in nominal Foreign Military Financing for Taiwan in the accounts described by CRS. Historically, Taiwan had purchased most US arms supplied to it.",
+  "field": "economics",
+  "date": {
+    "earliest": 2023,
+    "latest": 2024,
+    "best": 2023.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_all_tai",
+      "src_all_tai26"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_taiwan"
+  ],
+  "place": "United States",
+  "tags": [
+    "aid_group_taiwan"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

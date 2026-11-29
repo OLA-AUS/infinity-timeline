@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_ukr_address",
+  "title": "Zelenskyy makes public case for assistance to Congress",
+  "summary": "President Volodymyr Zelenskyy argued that Ukraine’s defense served international security and asked US lawmakers to sustain support.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.969863,
+    "latest": 2022.972603,
+    "best": 2022.971233,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_zel"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_ukraine"
+  ],
+  "links": [
+    {
+      "to": "aid_ukr_invasion",
+      "type": "response_to",
+      "note": "The president appealed for support during the full-scale invasion.",
+      "sources": [
+        "src_all_zel",
+        "src_all_ukhist"
+      ]
+    }
+  ],
+  "place": "Washington, DC",
+  "tags": [
+    "aid_group_ukraine"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

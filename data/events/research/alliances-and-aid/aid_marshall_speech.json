@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_marshall_speech",
+  "title": "Marshall proposes European-led economic recovery",
+  "summary": "Secretary of State George Marshall called for European governments to develop a common recovery program with US support.",
+  "field": "politics",
+  "date": {
+    "earliest": 1947.424658,
+    "latest": 1947.427397,
+    "best": 1947.426027,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_mspeech",
+      "src_all_mar"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_allocation"
+  ],
+  "links": [
+    {
+      "to": "aid_marshall_act",
+      "type": "led_to",
+      "note": "The address called for the cooperative program later authorized by Congress.",
+      "sources": [
+        "src_all_mar",
+        "src_all_mspeech"
+      ]
+    }
+  ],
+  "place": "Cambridge, Massachusetts",
+  "tags": [
+    "aid_group_rankings"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

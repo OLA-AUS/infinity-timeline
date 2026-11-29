@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_ukr_oar",
+  "title": "Inspectors general publish cumulative Ukraine-response appropriations",
+  "summary": "The report lists nominal US$198.59 billion appropriated or otherwise made available for Operation Atlantic Resolve and the broader response through September 30, including $143.65 billion for security assistance. The perimeter includes agency operations and spending outside Ukraine.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.873973,
+    "latest": 2026.876712,
+    "best": 2026.875342,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_uklastpage"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_ukraine"
+  ],
+  "links": [
+    {
+      "to": "aid_ukr_invasion",
+      "type": "response_to",
+      "note": "Inspectors general account for funds appropriated for this response.",
+      "sources": [
+        "src_all_uklastpage"
+      ]
+    }
+  ],
+  "place": "United States",
+  "tags": [
+    "aid_group_ukraine"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

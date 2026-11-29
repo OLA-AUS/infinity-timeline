@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_tai_act",
+  "title": "Taiwan Relations Act becomes law",
+  "summary": "Congress established a statutory basis for unofficial relations, defensive arms and US capacity to resist coercion against Taiwan. The statute leaves the response to a particular crisis to the US constitutional process.",
+  "field": "politics",
+  "date": {
+    "earliest": 1979.271233,
+    "latest": 1979.273973,
+    "best": 1979.272603,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_tra",
+      "src_all_tai"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_taiwan"
+  ],
+  "place": "United States",
+  "tags": [
+    "aid_group_taiwan"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

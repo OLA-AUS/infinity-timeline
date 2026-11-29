@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_pak_suspend",
+  "title": "US suspends most security assistance to Pakistan",
+  "summary": "US inspectors general reported suspended obligations affecting a nominal US$1.5–2.0 billion in planned assistance and pending deliveries, with up to another $900 million in coalition reimbursements. The stated aim was a change in Pakistan’s response to militant safe havens.",
+  "field": "politics",
+  "date": {
+    "earliest": 2018,
+    "latest": 2018.084932,
+    "best": 2018.042466,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_all_pksusp"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_pakistan"
+  ],
+  "place": "United States",
+  "tags": [
+    "aid_group_pakistan"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

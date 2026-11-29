@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_pak_press",
+  "title": "Pakistan-specific nuclear certification interrupts US assistance",
+  "summary": "The George H. W. Bush administration did not certify the condition on Pakistan’s nuclear status, triggering aid restrictions under the Pressler provision.",
+  "field": "politics",
+  "date": {
+    "earliest": 1990,
+    "latest": 1991,
+    "best": 1990.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_all_presslaw"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "tags": [
+    "aid_group_pakistan"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  },
+  "sameAs": "pressler_cutoff"
+}

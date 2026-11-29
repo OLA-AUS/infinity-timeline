@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_pew25",
+  "title": "Pew tabulates FY2025 US foreign-aid disbursements",
+  "summary": "In Pew’s July 1 federal extract, Ukraine led FY2025 nominal cash disbursements at US$6,697,398,275, followed by Israel at $3,310,740,466 and Jordan at $1,652,265,359. The measure combines economic and military disbursements.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.550685,
+    "latest": 2026.553425,
+    "best": 2026.552055,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_pewart"
+    ]
+  },
+  "topicIds": [],
+  "tags": [
+    "aid_group_rankings",
+    "aid_group_ukraine"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_oda_saoda",
+  "title": "Saudi Arabia development assistance in 2024",
+  "summary": "The OECD reports ODA of nominal US$5.6 billion for Saudi Arabia, equivalent to 0.45% of gross national income. This is a development-assistance measure with eligible grants and the grant equivalent of qualifying loans.",
+  "field": "economics",
+  "date": {
+    "earliest": 2024,
+    "latest": 2025,
+    "best": 2024.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_all_saoda"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_gulf"
+  ],
+  "place": "Saudi Arabia",
+  "dateNote": "Calendar-year observation. The Saudi profile reports 2024, while the three other profiles report preliminary 2025.",
+  "tags": [
+    "aid_group_gulf"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

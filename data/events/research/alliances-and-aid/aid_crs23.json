@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_crs23",
+  "title": "CRS publishes revised FY2023 foreign assistance ranking",
+  "summary": "Using an August 4, 2025 extract, CRS listed Ukraine at US$16.6 billion, Israel at $3.3 billion, Mexico at $3.1 billion, Jordan at $1.7 billion and Ethiopia at $1.7 billion in nominal FY2023 obligations. Its ten leading recipients accounted for about 62% of the total.",
+  "field": "economics",
+  "date": {
+    "earliest": 2025.632877,
+    "latest": 2025.635616,
+    "best": 2025.634247,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_fy24cr",
+      "src_all_ledger"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_allocation"
+  ],
+  "dateNote": "CRS figure 2. In the older country ledger Ethiopia placed third and Mexico fell outside the top five. The underlying agency-level revisions were not reconciled.",
+  "tags": [
+    "aid_group_rankings"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_pak_senate",
+  "title": "Senate passes the Kerry–Lugar Pakistan assistance bill",
+  "summary": "The sponsors presented extended civilian assistance as a way to build a relationship with Pakistan’s people and strengthen civilian institutions.",
+  "field": "politics",
+  "date": {
+    "earliest": 2009.728767,
+    "latest": 2009.731507,
+    "best": 2009.730137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_kerry"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_pakistan"
+  ],
+  "links": [
+    {
+      "to": "aid_pak_act",
+      "type": "led_to",
+      "note": "Senate passage preceded enactment of the civilian partnership law.",
+      "sources": [
+        "src_all_kerry",
+        "src_all_pklaw"
+      ]
+    }
+  ],
+  "place": "United States",
+  "tags": [
+    "aid_group_pakistan"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

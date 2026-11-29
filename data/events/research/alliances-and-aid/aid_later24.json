@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_later24",
+  "title": "Revised compilation identifies Ukraine as largest FY2024 recipient",
+  "summary": "A later ForeignAssistance.gov-derived tabulation reports FY2024 nominal US obligations of $24.8 billion for Ukraine, $6.8 billion for Israel and $1.8 billion for Jordan. The earlier replication file ends with only partial FY2024 reporting.",
+  "field": "economics",
+  "date": {
+    "earliest": 2024.745902,
+    "latest": 2024.748634,
+    "best": 2024.747268,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_fy24",
+      "src_all_ledger"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Fiscal-year endpoint. Rounded secondary tabulation, presented outside the frozen historical CSV.",
+  "tags": [
+    "aid_group_rankings"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

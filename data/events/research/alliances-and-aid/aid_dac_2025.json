@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_dac_2025",
+  "title": "OECD publishes preliminary 2025 international aid totals",
+  "summary": "DAC member and associate countries provided a nominal US$174.3 billion of ODA (0.26% of combined GNI), compared with $215.1 billion (0.34%) in 2024. The OECD reports a 23.1% real decline, which differs from a change calculated using the two current-dollar totals.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.246575,
+    "latest": 2026.328767,
+    "best": 2026.287671,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_all_oecd",
+      "src_all_dacann"
+    ]
+  },
+  "topicIds": [],
+  "tags": [
+    "aid_group_europe",
+    "aid_group_gulf"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

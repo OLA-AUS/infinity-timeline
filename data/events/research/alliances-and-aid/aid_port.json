@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_port",
+  "title": "Hambantota port concession terms announced",
+  "summary": "China Merchants Port disclosed agreed terms for a 99-year concession. Sri Lanka’s cabinet described a commercial partnership, and the later case study found that the original port loans remained outstanding.",
+  "field": "economics",
+  "date": {
+    "earliest": 2017.561644,
+    "latest": 2017.564384,
+    "best": 2017.563014,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_hk",
+      "src_all_slcab",
+      "src_all_hamb"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_china"
+  ],
+  "place": "Sri Lanka",
+  "dateNote": "Dates the issuer’s announcement of agreed terms. Its document described signature as a later step.",
+  "tags": [
+    "aid_group_china"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

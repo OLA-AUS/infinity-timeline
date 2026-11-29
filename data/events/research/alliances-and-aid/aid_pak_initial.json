@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_pak_initial",
+  "title": "US and Pakistan sign a mutual defense assistance agreement",
+  "summary": "The agreement provided for US military equipment and training assistance in a period when Washington was building regional security partnerships.",
+  "field": "politics",
+  "date": {
+    "earliest": 1954.378082,
+    "latest": 1954.380822,
+    "best": 1954.379452,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_pak54"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_pakistan"
+  ],
+  "place": "Karachi",
+  "tags": [
+    "aid_group_pakistan"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

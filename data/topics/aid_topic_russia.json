@@ -1,0 +1,106 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "aid_topic_russia",
+  "title": "Do arms relationships give Moscow political control?",
+  "question": "How do supplier influence, inherited inventories and customer bargaining power interact?",
+  "summary": "Technology and industrial offsets can create durable relationships. Volume of deliveries measures neither the price nor the buyer’s diplomatic alignment.",
+  "eventIds": [
+    "aid_ru_india",
+    "aid_ru_ministers",
+    "aid_jaishankar",
+    "aid_ru_study",
+    "aid_ru_transfers"
+  ],
+  "claims": [
+    {
+      "id": "aid_claim_russia_influence",
+      "text": "Countertrade helps Russia pursue commercial and diplomatic aims through arms relationships.",
+      "claimant": {
+        "id": "claimant_jonata_anicetti_shang_su_wu_and_ron_matthews",
+        "name": "Jonata Anicetti, Shang-Su Wu and Ron Matthews",
+        "kind": "institution",
+        "description": "Researchers in international security and defense economics.",
+        "source": "src_all_russch"
+      },
+      "madeAt": 2025,
+      "steelman": "Industrial participation or noncash terms can bring politically valuable deals within reach and sustain institutions and supplier ties over many years.",
+      "falsifiableBy": "Compare closely matched buyers and deals with and without offsets, tracing contract performance and specific later diplomatic decisions while controlling for inherited inventories.",
+      "evidence": [
+        {
+          "id": "aid_claim_russia_influence_ev1",
+          "sourceId": "src_all_russch",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Identifies concrete economic and political mechanisms. (Abstract, Russian post–Cold War counter-trade and case studies)"
+        },
+        {
+          "id": "aid_claim_russia_influence_ev2",
+          "sourceId": "src_all_rupart",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Indian public record documents continuing institutional and defense-industrial ties. (Strategic and defense partnership sections)"
+        },
+        {
+          "id": "aid_claim_russia_influence_ev3",
+          "sourceId": "src_all_india",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The customer describes supplier constraints and its own procurement needs. (Jaishankar’s Canberra explanation)"
+        },
+        {
+          "id": "aid_claim_russia_influence_ev4",
+          "sourceId": "src_all_rus",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The steep fall in Russian export volume limits inference from past dominance to current reach. (Table 1)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_india_agency",
+      "parentClaimId": "aid_claim_russia_influence",
+      "stance": "refines",
+      "text": "India’s use of Russian arms reflects a long supply relationship and a period in which Western suppliers often armed Pakistan rather than supplying India.",
+      "claimant": {
+        "id": "claimant_subrahmanyam_jaishankar",
+        "name": "Subrahmanyam Jaishankar",
+        "kind": "person",
+        "description": "Indian minister of external affairs speaking in Canberra.",
+        "source": "src_all_india"
+      },
+      "madeAt": 2022,
+      "steelman": "Earlier procurement choices leave inventories, trained personnel and industrial ties that make switching suppliers costly even when India wants diplomatic freedom.",
+      "falsifiableBy": "Test procurement archives, rejected bids, lifecycle costs and shifts in source shares against a model in which current political loyalty alone determines purchases.",
+      "evidence": [
+        {
+          "id": "aid_claim_india_agency_ev1",
+          "sourceId": "src_all_india",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Direct attribution of the historical explanation. (October 10 remarks on historical suppliers)"
+        },
+        {
+          "id": "aid_claim_india_agency_ev2",
+          "sourceId": "src_all_rupart",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "India documents the accumulated institutional relationship. (India-Russia defense cooperation)"
+        },
+        {
+          "id": "aid_claim_india_agency_ev3",
+          "sourceId": "src_all_russch",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Suppliers also actively use commercial terms to shape relationships. (Countertrade and diplomatic influence)"
+        },
+        {
+          "id": "aid_claim_india_agency_ev4",
+          "sourceId": "src_all_rus",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Current transfers reflect active choices as well as inherited equipment. The series cannot price the switching cost. (Table 1, Russia and its principal recipients)"
+        }
+      ]
+    }
+  ]
+}

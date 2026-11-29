@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_eu_geog",
+  "title": "Geographic distribution of EU institutional aid",
+  "summary": "ODA-eligible European countries received 58.2% of EU institutions’ 2024 gross bilateral ODA. Of the amount allocated to those European countries, 83.7% went to Ukraine.",
+  "field": "economics",
+  "date": {
+    "earliest": 2024,
+    "latest": 2025,
+    "best": 2024.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_all_euinst"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_europe"
+  ],
+  "dateNote": "Calendar-year flow, as reported in the OECD provider profile.",
+  "tags": [
+    "aid_group_europe"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

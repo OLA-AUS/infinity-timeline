@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_kuwait_flows",
+  "title": "Where Kuwait’s bilateral development aid went",
+  "summary": "Africa received 36.6% and the Middle East 35.6% of Kuwait’s 2024 gross bilateral ODA. Region totals were nominal US$175.9 million and $170.8 million respectively.",
+  "field": "economics",
+  "date": {
+    "earliest": 2024,
+    "latest": 2025,
+    "best": 2024.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_all_kuw"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_gulf"
+  ],
+  "dateNote": "Calendar-year flow, as reported in the OECD provider profile.",
+  "tags": [
+    "aid_group_gulf"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

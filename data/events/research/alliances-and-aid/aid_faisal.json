@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_faisal",
+  "title": "Saudi foreign minister addresses US visit and bilateral relationship",
+  "summary": "Faisal bin Farhan described defense and trade cooperation as enduring elements of the Saudi relationship with Washington.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.364384,
+    "latest": 2025.367123,
+    "best": 2025.365753,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_saudvoice"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_saudi"
+  ],
+  "place": "Riyadh, Saudi Arabia",
+  "tags": [
+    "aid_group_saudi",
+    "aid_group_opinion"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_egy_treaty",
+  "title": "Egypt and Israel sign their peace treaty",
+  "summary": "The treaty established peace and provided for Israeli withdrawal from Sinai and Egyptian sovereignty there.",
+  "field": "politics",
+  "date": {
+    "earliest": 1979.230137,
+    "latest": 1979.232877,
+    "best": 1979.231507,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_all_peace"
+    ]
+  },
+  "topicIds": [],
+  "place": "Washington, DC",
+  "tags": [
+    "aid_group_egypt"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  },
+  "sameAs": "egypt_treaty"
+}

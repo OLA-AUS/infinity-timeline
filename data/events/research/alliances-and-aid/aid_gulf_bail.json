@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_gulf_bail",
+  "title": "IISS publishes historical Gulf bailout estimates",
+  "summary": "Alhasan and Lons estimate that Gulf states disbursed US$363 billion in bailouts to 22 countries during 1963–2022, in constant 2020 dollars. The measure includes budget support, deposits and in-kind assistance and differs from official development assistance.",
+  "field": "economics",
+  "date": {
+    "earliest": 2023.747945,
+    "latest": 2023.832877,
+    "best": 2023.790411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_all_gulfi"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_gulf"
+  ],
+  "tags": [
+    "aid_group_gulf"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-11-29"
+  }
+}

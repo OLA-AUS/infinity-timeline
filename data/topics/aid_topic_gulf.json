@@ -1,0 +1,164 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "aid_topic_gulf",
+  "title": "Gulf flows: solidarity, rescue finance and regional influence",
+  "question": "When do ODA, humanitarian gifts, deposits and investments advance welfare or political influence?",
+  "summary": "The identity of the donor alone does not determine whether a flow is humanitarian assistance, a repayable deposit or an investment.",
+  "eventIds": [
+    "aid_yem_pledge",
+    "aid_gulf_bail",
+    "aid_ras",
+    "aid_oda_saoda",
+    "aid_oda_uae25",
+    "aid_oda_qatar",
+    "aid_oda_kuw",
+    "aid_saudi_flows",
+    "aid_qatar_flows",
+    "aid_uae_flows",
+    "aid_kuwait_flows"
+  ],
+  "claims": [
+    {
+      "id": "aid_claim_gulf_strategy",
+      "text": "Gulf bailout finance is a form of economic statecraft that can stabilize partners and extend influence during crises.",
+      "claimant": {
+        "id": "claimant_hasan_t_alhasan_and_camille_lons",
+        "name": "Hasan T. Alhasan and Camille Lons",
+        "kind": "institution",
+        "description": "IISS researchers who reconstructed Gulf bailout episodes.",
+        "source": "src_all_gulfi"
+      },
+      "madeAt": 2023,
+      "steelman": "Providing reserves, deposits or oil rapidly can give a donor political access or policy leverage at a point when market finance is scarce. Recipient governments may also shop between financiers.",
+      "falsifiableBy": "Reconstruct individual disbursements and subsequent concessions, compare similar crises with no Gulf rescue, and test whether borrower concessions persisted after liquidity pressures eased.",
+      "evidence": [
+        {
+          "id": "aid_claim_gulf_strategy_ev1",
+          "sourceId": "src_all_gulfi",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Defines the bailout perimeter and traces financing and diplomatic aims across crises. (Executive summary and country case studies)"
+        },
+        {
+          "id": "aid_claim_gulf_strategy_ev2",
+          "sourceId": "src_all_imf",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Records both new finance and the use of pre-existing deposits, illustrating the range of instruments. (Ras El-Hekma, staff report financing box)"
+        },
+        {
+          "id": "aid_claim_gulf_strategy_ev3",
+          "sourceId": "src_all_neum",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Historical allocation patterns are associated with regional affinity and diplomatic alignment. (Two-stage results)"
+        },
+        {
+          "id": "aid_claim_gulf_strategy_ev4",
+          "sourceId": "src_all_yemgov",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Pledges and disbursements through a humanitarian appeal document a separate mechanism with immediate relief purposes. (May 4 answer on UN appeal)"
+        },
+        {
+          "id": "aid_claim_gulf_strategy_ev5",
+          "sourceId": "src_all_qatar",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Most Qatari ODA in 2024 consisted of grants. A bailout interpretation cannot be applied across the full ODA portfolio. (Allocation and grant share sections)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_qatar_development",
+      "parentClaimId": "aid_claim_gulf_strategy",
+      "stance": "refines",
+      "text": "Qatar’s development fund describes its mandate as advancing human development, poverty reduction, education, health and humanitarian relief.",
+      "claimant": {
+        "id": "claimant_qatar_fund_for_development",
+        "name": "Qatar Fund for Development",
+        "kind": "institution",
+        "description": "State of Qatar’s international development provider.",
+        "source": "src_all_gulfpolicy"
+      },
+      "steelman": "A donor can finance public goods and emergency needs even in regions where it also seeks diplomatic relationships. Evidence of strategic interest alone cannot establish that delivered services had no value.",
+      "falsifiableBy": "Match grant-level agreements to independent evaluations, needs assessments and who received services, including projects in countries of low strategic interest.",
+      "evidence": [
+        {
+          "id": "aid_claim_qatar_development_ev1",
+          "sourceId": "src_all_gulfpolicy",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Direct evidence of institutional purpose. (About us, mandate)"
+        },
+        {
+          "id": "aid_claim_qatar_development_ev2",
+          "sourceId": "src_all_qatar",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "OECD reporting supports the existence and scale of grant activity. (Development co-operation profile, grants and bilateral ODA)"
+        },
+        {
+          "id": "aid_claim_qatar_development_ev3",
+          "sourceId": "src_all_gulfi",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Documents separate Qatari financial interventions with political objectives. (Case studies of Gulf rescues, including Qatar)"
+        },
+        {
+          "id": "aid_claim_qatar_development_ev4",
+          "sourceId": "src_all_neum",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Regional affinity also predicts allocation in historical Arab donor data. (Abstract: selection and shares)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_arab_allocation",
+      "parentClaimId": "aid_claim_gulf_strategy",
+      "stance": "refines",
+      "text": "Both recipient characteristics and donor interests influence Arab aid allocation, with different predictors for receiving any aid and for the share received.",
+      "claimant": {
+        "id": "claimant_eric_neumayer",
+        "name": "Eric Neumayer",
+        "kind": "person",
+        "description": "Economist analyzing bilateral Arab aid and Arab multilateral agencies.",
+        "source": "src_all_neum"
+      },
+      "madeAt": 2003,
+      "steelman": "A donor can prioritize poorer countries when choosing where to act, yet favor close diplomatic partners when distributing larger amounts among them.",
+      "falsifiableBy": "Repeat the two-stage estimates using recent comparable donor reporting, distinguishing grants, loans, emergency aid and regional institutions and testing changing relationships over time.",
+      "evidence": [
+        {
+          "id": "aid_claim_arab_allocation_ev1",
+          "sourceId": "src_all_neum",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Separates effects of poverty, regional affiliation and diplomatic alignment. (Abstract: gatekeeping and level stages)"
+        },
+        {
+          "id": "aid_claim_arab_allocation_ev2",
+          "sourceId": "src_all_saoda",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "OECD reports that Saudi Arabia’s ten largest recipients accounted for 85.2% of its gross bilateral ODA in 2024. Concentration is compatible with several mechanisms. (Geographic allocation of bilateral ODA)"
+        },
+        {
+          "id": "aid_claim_arab_allocation_ev3",
+          "sourceId": "src_all_sanaa",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Emergency needs and the structure of appeals can steer funding without explaining it through country affinity alone. (Humanitarian Response Plan and pledging conference)"
+        },
+        {
+          "id": "aid_claim_arab_allocation_ev4",
+          "sourceId": "src_all_imf",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "A major recent Gulf flow was investment with a deposit conversion, outside the historical ODA model. (Ras El-Hekma financing)"
+        }
+      ]
+    }
+  ]
+}
