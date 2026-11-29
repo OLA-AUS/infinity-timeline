@@ -16,13 +16,17 @@
 import type { Claim, Dataset, Entity, EventLink, Evidence, FuzzyDate, LinkType, Source, SourceType, SpaceTag, Story, TimelineEvent, Topic } from '../types';
 import { LINK_TYPES } from '../types';
 import { formatDate } from './dates';
+import { isSealed } from './spacePresets';
 
-export type SpaceKind = 'family' | 'diary' | 'friends' | 'work' | 'custom';
-export const SPACE_KINDS: SpaceKind[] = ['family', 'diary', 'friends', 'work', 'custom'];
-export const SPACE_KIND_LABEL: Record<SpaceKind, string> = { family: 'Family', diary: 'Diary', friends: 'Friends', work: 'Work', custom: 'Custom' };
+export type SpaceKind = 'family' | 'diary' | 'friends' | 'life' | 'capsule' | 'memorial' | 'travel' | 'place' | 'club' | 'research' | 'work' | 'custom';
+export const SPACE_KINDS: SpaceKind[] = ['family', 'diary', 'friends', 'life', 'capsule', 'memorial', 'travel', 'place', 'club', 'research', 'work', 'custom'];
+export const SPACE_KIND_LABEL: Record<SpaceKind, string> = {
+  family: 'Family', diary: 'Diary', friends: 'Friends', life: 'Life story', capsule: 'Time capsule', memorial: 'Memorial',
+  travel: 'Travel log', place: 'House or place', club: 'Club or organisation', research: 'Research notebook', work: 'Work', custom: 'Custom',
+};
 
 /** Lane colours. Chosen to stand apart from the six field colours of the main river. */
-export const SPACE_COLORS: Record<SpaceKind, string> = { family: '#ffcf99', diary: '#f3e2c4', friends: '#8ef0e4', work: '#c9b8ff', custom: '#e8f59a' };
+export const SPACE_COLORS: Record<SpaceKind, string> = { life: '#ffd9a8', capsule: '#d9c7ff', memorial: '#e6e6f0', travel: '#a8e6ff', place: '#e8d1b5', club: '#b9f2c9', research: '#f7c6e0', family: '#ffcf99', diary: '#f3e2c4', friends: '#8ef0e4', work: '#c9b8ff', custom: '#e8f59a' };
 const EXTRA_COLORS = ['#ffb3c7', '#b8e1ff', '#d4f7b0', '#ffe3a3'];
 
 /** Votes, as on public claims: "well sourced" moves strength/status, "agree" is opinion only. */
@@ -85,6 +89,11 @@ export interface PersonalEvent {
    * ends one, arrival marks someone coming to a new place (e.g. a convict ship landing).
    */
   kind?: FamilyEventKind;
+  /** Where it happened, in words (travel log). */
+  place?: string;
+  /** Time capsule: who the letter is for, and the day it opens (until then only "sealed" shows). */
+  forName?: string;
+  opensOn?: FuzzyDate;
   gedcomId?: string;
   archived?: boolean;
 }
@@ -361,11 +370,13 @@ export function spaceToDataset(space: PersonalSpace, lane: number): Pick<Dataset
 
   const outEvents: TimelineEvent[] = events.map((e) => ({
     id: P(e.id),
-    title: e.title,
+    // A sealed letter shows only who it's for, never its title (which may be its first words).
+    title: isSealed(e) ? `Sealed letter${e.forName ? ` for ${e.forName}` : ''}` : e.title,
     date: { ...e.date, sources: [...new Set([...e.date.sources, ...e.sourceIds])].filter((s) => sourceIds.has(s)).map(P) },
     ...(e.end ? { end: e.end } : {}),
     field: 'culture', // unused for personal events: their lane and colour come from `space`
-    summary: e.summary,
+    summary: isSealed(e) ? `Sealed${e.forName ? ` for ${e.forName}` : ''} until ${formatDate(e.opensOn!)}.` : e.summary,
+    ...(e.place ? { place: e.place } : {}),
     topicIds: disputed.has(e.id) ? [topicId(e.id)] : [],
     peopleIds: e.peopleIds.filter((p) => personIds.has(p)).map(P),
     space: e.kind && e.kind !== 'other' ? { ...tag, familyKind: e.kind } : tag,
@@ -490,7 +501,7 @@ export function spaceErrors(s: unknown): string[] {
   const errs: string[] = [];
   if (!isStr(s.id) || !s.id || s.id.includes(':')) errs.push('The space has no valid id.');
   if (!isStr(s.name)) errs.push('The space has no name.');
-  if (!SPACE_KINDS.includes(s.kind as SpaceKind)) errs.push('The space kind must be family, diary, friends, work or custom.');
+  if (!SPACE_KINDS.includes(s.kind as SpaceKind)) errs.push(`The space kind must be one of: ${SPACE_KINDS.join(', ')}.`);
   if (s.release !== undefined && !(isObj(s.release) && isNum(s.release.years) && Number.isInteger(s.release.years) && s.release.years >= 0 && s.release.years <= 500)) errs.push('“release” must say a whole number of years between 0 and 500.');
   for (const key of ['people', 'events', 'sources', 'stories', 'links', 'proposals', 'log'] as const) {
     if (!Array.isArray(s[key])) errs.push(`“${key}” must be a list.`);
@@ -515,6 +526,9 @@ export function spaceErrors(s: unknown): string[] {
     errs.push(...dateErrors(e.date, e.title));
     if (!Array.isArray(e.peopleIds) || !Array.isArray(e.sourceIds)) errs.push(`${e.title}: peopleIds and sourceIds must be lists.`);
     if (e.kind !== undefined && !FAMILY_EVENT_KINDS.includes(e.kind as FamilyEventKind)) errs.push(`${e.title}: unknown kind “${String(e.kind)}”.`);
+    if (e.place !== undefined && !isStr(e.place)) errs.push(`${e.title}: the place must be words.`);
+    if (e.forName !== undefined && !isStr(e.forName)) errs.push(`${e.title}: who it's for must be a name.`);
+    if (e.opensOn !== undefined) errs.push(...dateErrors(e.opensOn, `${e.title} (opens on)`));
   }
   for (const x of s.sources as unknown[]) {
     if (!isObj(x) || !isStr(x.title)) { errs.push('A source has no title.'); continue; }
