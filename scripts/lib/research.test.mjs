@@ -166,4 +166,11 @@ describe('merging a revised bundle with the earlier version', () => {
     expect(e.moved.date.precision).toBe('day');
     expect(e.moved.dateNote).toMatch(/earlier version gave 1922-06 to 1922-07/);
   });
+  it('uses the earlier evidence for items that only point back to it ("v1 locator"), and drops ones it never had', () => {
+    const o = { claims: [{ id: 'c', evidence: [{ sourceId: 'src_a', locator: 'p. 4', note: 'real' }] }] };
+    const n = { claims: [{ id: 'c', evidence: [{ sourceId: 'src_a', locator: 'v1 locator', note: 'copy (v1)' }, { sourceId: 'src_b', locator: 'v1 locator', note: 'only here' }] }] };
+    const { bundle: m, notes } = mergeBundleVersions(o, n);
+    expect(m.claims[0].evidence.map((x) => x.note)).toEqual(['real']);
+    expect(notes.join(' ')).toMatch(/left out 1 item.*src_b/);
+  });
 });

@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "dma_adopted",
-  "title": "EU adopts the Digital Markets Act",
-  "summary": "The EU adopted Regulation 2022/1925 on contestable and fair digital markets.",
+  "title": "Digital Markets Act adopted",
+  "summary": "The EU adopted the Digital Markets Act setting obligations for designated gatekeeper platforms.",
   "field": "politics",
   "date": {
     "earliest": 2022.70137,
@@ -16,9 +16,11 @@
   },
   "topicIds": [],
   "place": "European Union",
-  "dateNote": "Published 12 Oct 2022.",
+  "dateNote": "Date in the regulation's title; v1 source.",
   "tags": [
-    "competition"
+    "dma",
+    "competition",
+    "eu"
   ],
   "provenance": {
     "importedFrom": "research",

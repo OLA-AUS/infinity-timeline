@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gdpr_applies",
+  "title": "GDPR applies",
+  "summary": "The GDPR's rules became applicable across the EU two years after entry into force.",
+  "field": "politics",
+  "date": {
+    "earliest": 2018.394521,
+    "latest": 2018.39726,
+    "best": 2018.39589,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_eurlex_gdpr"
+    ]
+  },
+  "topicIds": [],
+  "place": "European Union",
+  "dateNote": "Art. 99(2) date; Article text not re-read in this run.",
+  "tags": [
+    "gdpr",
+    "privacy",
+    "eu"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}

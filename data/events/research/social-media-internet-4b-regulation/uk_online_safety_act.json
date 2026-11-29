@@ -1,14 +1,14 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "uk_online_safety_act",
-  "title": "UK Online Safety Act 2023 enacted",
-  "summary": "The UK enacted the Online Safety Act 2023 (c. 50), imposing duties on user-to-user and search services.",
+  "title": "UK Online Safety Act receives Royal Assent",
+  "summary": "The UK enacted the Online Safety Act 2023, giving Ofcom powers to regulate online services.",
   "field": "politics",
   "date": {
-    "earliest": 2023,
-    "latest": 2024,
-    "best": 2023.5,
-    "precision": "year",
+    "earliest": 2023.816438,
+    "latest": 2023.819178,
+    "best": 2023.817808,
+    "precision": "day",
     "method": "documented",
     "sources": [
       "src_uk_osa_2023"
@@ -16,9 +16,11 @@
   },
   "topicIds": [],
   "place": "United Kingdom",
-  "dateNote": "Royal Assent day and duty start dates not captured.",
+  "dateNote": "Duty start dates in openQuestions. The earlier version gave 2023.",
   "tags": [
-    "online_safety"
+    "online safety",
+    "ofcom",
+    "uk"
   ],
   "provenance": {
     "importedFrom": "research",

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "jccp_consolidated_trial",
+  "title": "Consolidated JCCP bellwether trial scheduled",
+  "summary": "Two user bellwether plaintiffs were set for a consolidated trial in Los Angeles beginning 28 Oct 2026.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.821918,
+    "latest": 2026.824658,
+    "best": 2026.823288,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_meta_10q_q3_2026"
+    ]
+  },
+  "topicIds": [],
+  "place": "Los Angeles, United States",
+  "dateNote": "Scheduled date per 10-Q; reported settlements without verdict not confirmed.",
+  "tags": [
+    "youth safety",
+    "jccp",
+    "snap"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}

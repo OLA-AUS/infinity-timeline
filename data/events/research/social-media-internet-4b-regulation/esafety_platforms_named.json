@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "esafety_platforms_named",
-  "title": "eSafety names platforms covered by under-16 rule",
-  "summary": "eSafety told Facebook, Instagram, Snapchat, Threads, TikTok, X, YouTube, Kick and Reddit it viewed them as age-restricted platforms.",
+  "title": "eSafety names age-restricted platforms",
+  "summary": "eSafety put platforms it considered age-restricted on notice to comply with the social media minimum age.",
   "field": "politics",
   "date": {
     "earliest": 2025.841096,
@@ -16,8 +16,10 @@
   },
   "topicIds": [],
   "place": "Australia",
+  "dateNote": "v1 day-level date not re-verified; merge v1 date.",
   "tags": [
-    "age_limits"
+    "australia",
+    "under-16"
   ],
   "provenance": {
     "importedFrom": "research",

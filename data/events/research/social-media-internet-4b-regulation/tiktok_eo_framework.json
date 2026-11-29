@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "tiktok_eo_framework",
-  "title": "Executive order on TikTok joint venture",
-  "summary": "President Trump signed an executive order on 25 Sep 2025 under which the TikTok US joint venture was later established.",
+  "title": "US executive order on TikTok divestiture framework",
+  "summary": "The US President issued an order approving a framework for a US-controlled TikTok joint venture.",
   "field": "politics",
   "date": {
     "earliest": 2025.731507,
@@ -11,6 +11,7 @@
     "precision": "day",
     "method": "documented",
     "sources": [
+      "src_hugheshubbard_2025",
       "src_fox_tiktok_2026"
     ]
   },
@@ -28,7 +29,8 @@
   "place": "United States",
   "dateNote": "Date as cited by TikTok.",
   "tags": [
-    "tiktok"
+    "tiktok",
+    "executive order"
   ],
   "provenance": {
     "importedFrom": "research",

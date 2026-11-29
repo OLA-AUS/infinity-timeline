@@ -352,8 +352,17 @@ export function mergeBundleVersions(older, newer) {
   for (const c of out.claims ?? []) {
     const o = oldClaims.get(c.id);
     if (!o) continue;
-    const seen = new Set((c.evidence ?? []).map((x) => `${x.sourceId}|${x.note}`));
-    c.evidence = [...(c.evidence ?? []), ...(o.evidence ?? []).filter((x) => !seen.has(`${x.sourceId}|${x.note}`))];
+    // A newer item that only points back at the earlier version ("v1 locator") wasn't checked
+    // in the newer run, so the earlier, checked evidence stands in for it. If the earlier
+    // version never had that item, it was never checked at all and is left out.
+    const oldFrom = new Set((o.evidence ?? []).map((x) => x.sourceId));
+    const placeholder = (x) => /\bv\d+ locator\b/i.test(x.locator ?? '');
+    const kept = (c.evidence ?? []).filter((x) => !placeholder(x));
+    const unchecked = (c.evidence ?? []).filter((x) => placeholder(x) && !oldFrom.has(x.sourceId));
+    if (kept.length < (c.evidence ?? []).length) notes.push(`${c.id}: used the earlier evidence for ${(c.evidence ?? []).length - kept.length} item(s) that only pointed back to it`);
+    if (unchecked.length) notes.push(`${c.id}: left out ${unchecked.length} item(s) said to come from the earlier version that it doesn't have (${unchecked.map((x) => x.sourceId).join(', ')})`);
+    const seen = new Set(kept.map((x) => `${x.sourceId}|${x.note}`));
+    c.evidence = [...kept, ...(o.evidence ?? []).filter((x) => !seen.has(`${x.sourceId}|${x.note}`))];
   }
   restore('claims');
 

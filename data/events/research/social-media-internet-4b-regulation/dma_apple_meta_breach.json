@@ -1,9 +1,9 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "dma_apple_meta_breach",
-  "title": "First DMA non-compliance decisions: Apple and Meta",
-  "summary": "The Commission found Apple breached DMA anti-steering rules and Meta breached the obligation to offer a less-personalised-data option.",
-  "field": "politics",
+  "title": "Commission fines Apple and Meta under the DMA",
+  "summary": "In its first DMA non-compliance decisions, the Commission fined Apple EUR 500 million over anti-steering rules and Meta EUR 200 million over its consent-or-pay model.",
+  "field": "economics",
   "date": {
     "earliest": 2025.306849,
     "latest": 2025.309589,
@@ -11,13 +11,18 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_ec_dma_2025"
+      "src_ec_dma_2025",
+      "src_meta_10q_q3_2026"
     ]
   },
   "topicIds": [],
   "place": "European Union",
+  "dateNote": "Meta's 10-Q says it appealed on 4 Jul 2025.",
   "tags": [
-    "competition"
+    "dma",
+    "apple",
+    "meta",
+    "fine"
   ],
   "provenance": {
     "importedFrom": "research",

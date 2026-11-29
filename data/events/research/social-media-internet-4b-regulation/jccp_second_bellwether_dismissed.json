@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "jccp_second_bellwether_dismissed",
+  "title": "Second JCCP user bellwether dismissed",
+  "summary": "The plaintiff in the second user bellwether, set for 27 Jul 2026, moved to dismiss and the court granted it; a third plaintiff dismissed on 20 Aug 2026.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.230137,
+    "latest": 2026.569863,
+    "best": 2026.4,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_meta_10q_q3_2026"
+    ]
+  },
+  "topicIds": [],
+  "place": "Los Angeles, United States",
+  "dateNote": "10-Q gives no dismissal date; range runs from after the first verdict to the vacated trial date.",
+  "tags": [
+    "youth safety",
+    "jccp"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}

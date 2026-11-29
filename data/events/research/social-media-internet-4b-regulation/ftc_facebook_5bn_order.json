@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ftc_facebook_5bn_order",
+  "title": "FTC announces $5bn penalty on Facebook",
+  "summary": "The FTC announced a $5 billion penalty and new privacy restrictions on Facebook, which took effect as a modified consent order in April 2020.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019.558904,
+    "latest": 2019.561644,
+    "best": 2019.560274,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ftc_facebook_2019",
+      "src_meta_10q_q3_2026"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Announcement date; per Meta's 10-Q the order took effect and the penalty was paid in April 2020.",
+  "tags": [
+    "ftc",
+    "privacy",
+    "facebook"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}

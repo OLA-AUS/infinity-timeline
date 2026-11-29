@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ftc_meta_appeal",
+  "title": "FTC appeals Meta antitrust ruling",
+  "summary": "The FTC filed a notice of appeal of the November 2025 judgment for Meta.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.052055,
+    "latest": 2026.054795,
+    "best": 2026.053425,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_meta_10q_q3_2026"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "From Meta's 10-Q only; docket confirmation pending.",
+  "tags": [
+    "antitrust",
+    "ftc",
+    "appeal"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "x_dsa_fine",
-  "title": "First DSA fine: X fined €120 million",
-  "summary": "The Commission fined X €120 million for breaching DSA transparency obligations, its first DSA non-compliance decision.",
+  "title": "Commission fines X under the DSA",
+  "summary": "The Commission issued its first DSA non-compliance fine, against X.",
   "field": "politics",
   "date": {
     "earliest": 2025.926027,
@@ -18,7 +18,9 @@
   "place": "European Union",
   "dateNote": "Commission release IP/25/2934 dated 'Brussels, 5 December 2025'; breaches concerned the blue checkmark, the ad repository and researchers' data access.",
   "tags": [
-    "enforcement"
+    "dsa",
+    "x",
+    "fine"
   ],
   "provenance": {
     "importedFrom": "research",

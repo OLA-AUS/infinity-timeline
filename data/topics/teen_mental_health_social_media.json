@@ -2,25 +2,26 @@
   "$schema": "../schema/topic.schema.json",
   "id": "teen_mental_health_social_media",
   "title": "Does social media harm teen mental health?",
-  "question": "Did smartphones and social media cause the post-2012 rise in adolescent mental illness?",
-  "summary": "Youth mental-health indicators worsened in the 2010s as smartphones spread. Jonathan Haidt argues social media is a major cause; Candice Odgers, Amy Orben and Andrew Przybylski say evidence shows small associations, not causation; a National Academies committee found no population-level causal link.",
+  "question": "Does social media harm teen mental health?",
+  "summary": "Researchers disagree on whether social media use caused the rise in adolescent mental-health problems since the early 2010s.",
   "eventIds": [
+    "new_mexico_meta_verdict",
     "kgm_bellwether_verdict"
   ],
   "claims": [
     {
       "id": "claim_haidt_causal",
-      "text": "Social media really is a cause of the epidemic of teenage mental illness.",
+      "text": "The shift to phone-based, social-media-heavy childhood after about 2012 is a major cause of rising adolescent anxiety and depression.",
       "claimant": {
         "id": "claimant_jonathan_haidt",
         "name": "Jonathan Haidt",
         "kind": "person",
-        "description": "Social psychologist, NYU; author of The Anxious Generation (2024).",
+        "description": "Social psychologist, NYU Stern School of Business",
         "source": "src_haidt_afterbabel_2024"
       },
       "madeAt": 2024,
-      "steelman": "Heavy social media use is a substantial causal contributor to the post-2012 rise in adolescent anxiety and depression, alongside other factors.",
-      "falsifiableBy": "Well-powered experiments or natural experiments showing no meaningful effect of reducing adolescent social media use.",
+      "steelman": "Timing across countries, dose-response patterns and some experiments point to heavy social media use as a plausible cause.",
+      "falsifiableBy": "Large preregistered studies showing no rise in harm with exposure, or rises in groups without adoption.",
       "evidence": [
         {
           "id": "claim_haidt_causal_ev1",
@@ -56,17 +57,17 @@
       "id": "claim_odgers_no_evidence",
       "parentClaimId": "claim_haidt_causal",
       "stance": "opposes",
-      "text": "There is no evidence that using these platforms is rewiring children's brains or driving an epidemic of mental illness.",
+      "text": "Available evidence does not show that social media is causing the adolescent mental-health crisis.",
       "claimant": {
         "id": "claimant_candice_l_odgers",
         "name": "Candice L. Odgers",
         "kind": "person",
-        "description": "Psychologist, University of California, Irvine.",
+        "description": "Psychologist, University of California, Irvine",
         "source": "src_odgers_nature_2024"
       },
       "madeAt": 2024,
-      "steelman": "Current evidence is mostly correlational with small effects and cannot attribute the population-level rise to social media.",
-      "falsifiableBy": "Causal studies showing large population-level effects of social media.",
+      "steelman": "Correlations are small and inconsistent, and other social and economic causes can explain the trends.",
+      "falsifiableBy": "Robust causal studies showing substantial harm from social media at population scale.",
       "evidence": [
         {
           "id": "claim_odgers_no_evidence_ev1",
