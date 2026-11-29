@@ -1,0 +1,70 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gamergate_begins_2014",
+  "title": "Gamergate begins",
+  "summary": "In mid-August 2014 a game developer's former partner published a long blog post about their relationship, and forum users recast it as a games-journalism ethics issue. Harassment of the developer and the 'Quinnspiracy' label followed.",
+  "field": "culture",
+  "date": {
+    "earliest": 2014.580822,
+    "latest": 2014.665753,
+    "best": 2014.623288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_britannica_gamergate",
+      "src_reason_young_2014",
+      "src_time_dockterman_2014"
+    ]
+  },
+  "topicIds": [
+    "topic_gamergate_nature"
+  ],
+  "links": [
+    {
+      "to": "gamergate_hashtag_2014",
+      "type": "led_to",
+      "note": "Britannica: the campaign was first called 'Quinnspiracy' before the hashtag was coined.",
+      "sources": [
+        "src_britannica_gamergate"
+      ]
+    },
+    {
+      "to": "kotaku_polygon_disclosure_2014",
+      "type": "led_to",
+      "note": "CinemaBlend reports the policy posts followed reader demands arising from the controversy.",
+      "sources": [
+        "src_cinemablend_2014"
+      ]
+    },
+    {
+      "to": "digra_statement_2014",
+      "type": "response_to",
+      "note": "Read as: the DiGRA statement (to) responds to harassment linked to Gamergate (from).",
+      "sources": [
+        "src_digra_2014",
+        "src_ihe_digra_2014"
+      ]
+    },
+    {
+      "to": "fbi_file_release_2017",
+      "type": "response_to",
+      "note": "Read as: the FBI investigation (to) responded to threats by people claiming Gamergate affiliation (from).",
+      "sources": [
+        "src_tomshardware_fbi_2017"
+      ]
+    }
+  ],
+  "place": "Online (United States-centred)",
+  "dateNote": "Reason gives 'mid-August' and Britannica 'days' after the game's August 2014 Steam release; no opened independent source gives the exact day.",
+  "tags": [
+    "gamergate",
+    "online harassment",
+    "games journalism"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3e-gamergate",
+    "researchedAt": "2026-11-30",
+    "qid": "Q18114445"
+  }
+}

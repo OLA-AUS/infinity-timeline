@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "chatzakou_measurement_2017",
+  "title": "First large-scale measurement study of #GamerGate on Twitter",
+  "summary": "Computer scientists compared 1.6M tweets from 340k users in a #GamerGate-seeded dataset with random Twitter users. They reported more negative sentiment and more hate words in the Gamergate set.",
+  "field": "technology",
+  "date": {
+    "earliest": 2017.147945,
+    "latest": 2017.150685,
+    "best": 2017.149315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_arxiv_chatzakou_2017"
+    ]
+  },
+  "topicIds": [
+    "topic_gamergate_nature"
+  ],
+  "place": "International",
+  "dateNote": "arXiv submission date; presented at the WWW 2017 Cybersafety Workshop.",
+  "tags": [
+    "gamergate",
+    "computational social science",
+    "twitter"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3e-gamergate",
+    "researchedAt": "2026-11-30"
+  }
+}

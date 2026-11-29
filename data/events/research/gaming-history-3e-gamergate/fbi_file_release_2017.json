@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "fbi_file_release_2017",
+  "title": "FBI releases its Gamergate investigation file",
+  "summary": "The FBI made public a redacted 173-page file (page count per MCV and Tom's Hardware coverage) on threats against women in gaming by people claiming affiliation with Gamergate. The investigation ran from September 2014 to September 2015 and ended without identified suspects.",
+  "field": "culture",
+  "date": {
+    "earliest": 2017,
+    "latest": 2017.084932,
+    "best": 2017.042466,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_tomshardware_fbi_2017",
+      "src_mcv_fbi_2017"
+    ]
+  },
+  "topicIds": [
+    "topic_gamergate_nature"
+  ],
+  "place": "United States",
+  "dateNote": "Coverage appeared on 27-30 Jan 2017 (Boing Boing 27 Jan, Tom's Hardware 30 Jan); the FBI Vault page could not be opened to confirm the posting day.",
+  "tags": [
+    "gamergate",
+    "FBI",
+    "investigation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3e-gamergate",
+    "researchedAt": "2026-11-30"
+  }
+}

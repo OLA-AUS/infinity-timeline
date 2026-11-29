@@ -112,6 +112,13 @@ describe('repairing a pasted bundle', () => {
     expect(b.sources[0].url).toBe('https://www.site.org/page');
     expect(fixes.join(' ')).toMatch(/4 pasted citation/);
   });
+  it('removes escaped footnote markers pasted from a Markdown export', () => {
+    const { bundles, fixes } = repairBundleText('{"bundle":"b","place":"Online\\[5\\]\\[11\\] (US)","events":[{"id":"e"},\\[7\\]\n{"id":"f"}]}');
+    const b = JSON.parse(bundles[0]);
+    expect(b.place).toBe('Online (US)');
+    expect(b.events.map((e) => e.id)).toEqual(['e', 'f']);
+    expect(fixes).toContain('removed 3 footnote marker(s)');
+  });
   it('finds every ```json block in a markdown file', () => {
     const { bundles } = repairBundleText('# Title\n```json\n{"bundle":"a"}\n```\ntext\n```json\n{"bundle":"b"}\n```');
     expect(bundles.map((t) => JSON.parse(t).bundle)).toEqual(['a', 'b']);

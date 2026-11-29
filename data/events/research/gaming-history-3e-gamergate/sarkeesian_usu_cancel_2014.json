@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "sarkeesian_usu_cancel_2014",
+  "title": "Anita Sarkeesian cancels Utah State University talk after threat",
+  "summary": "Staff at Utah State University received an emailed threat against media critic Anita Sarkeesian's 15 October talk. She cancelled when told that permit holders could legally carry concealed firearms at the venue.",
+  "field": "culture",
+  "date": {
+    "earliest": 2014.783562,
+    "latest": 2014.786301,
+    "best": 2014.784932,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_usu_2014",
+      "src_time_dockterman_2014",
+      "src_britannica_gamergate"
+    ]
+  },
+  "topicIds": [
+    "topic_gamergate_nature"
+  ],
+  "links": [
+    {
+      "to": "gamergate_begins_2014",
+      "type": "part_of",
+      "note": "TIME and Britannica place the Utah State threat within the Gamergate campaign; Kotaku-independent sources only.",
+      "sources": [
+        "src_time_dockterman_2014",
+        "src_britannica_gamergate"
+      ]
+    }
+  ],
+  "place": "Logan, Utah, United States",
+  "dateNote": "Threat received and cancellation announced on 14 October; the talk had been set for 15 October.",
+  "tags": [
+    "gamergate",
+    "threats",
+    "Anita Sarkeesian",
+    "Utah State University"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3e-gamergate",
+    "researchedAt": "2026-11-30"
+  }
+}
