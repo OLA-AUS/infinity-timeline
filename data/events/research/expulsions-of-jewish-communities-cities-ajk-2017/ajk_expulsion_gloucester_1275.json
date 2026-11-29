@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ajk_expulsion_gloucester_1275",
+  "title": "Jews expelled from Gloucester (1275)",
+  "summary": "The Anderson, Johnson & Koyama dataset, coded from the Encyclopaedia Judaica, records an expulsion of the Jewish community of Gloucester in 1275.",
+  "field": "politics",
+  "date": {
+    "earliest": 1275,
+    "latest": 1276,
+    "best": 1275.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ajk_2017_data_s1"
+    ]
+  },
+  "topicIds": [],
+  "place": "Gloucester, England",
+  "dateNote": "Year as coded in the dataset's yearly panel (one year per event); the dataset does not give decree, deadline or readmission dates.",
+  "tags": [
+    "expulsion",
+    "city",
+    "ajk_2017_dataset",
+    "country_england",
+    "century_13",
+    "geo:51.87,-2.24"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities-cities-ajk-2017",
+    "researchedAt": "2026-11-29"
+  }
+}

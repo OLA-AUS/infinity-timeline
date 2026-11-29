@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ajk_expulsion_lyons_1250",
+  "title": "Jews expelled from Lyons (1250)",
+  "summary": "The Anderson, Johnson & Koyama dataset, coded from the Encyclopaedia Judaica, records an expulsion of the Jewish community of Lyons in 1250.",
+  "field": "politics",
+  "date": {
+    "earliest": 1250,
+    "latest": 1251,
+    "best": 1250.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ajk_2017_data_s1"
+    ]
+  },
+  "topicIds": [],
+  "place": "Lyons, France",
+  "dateNote": "Year as coded in the dataset's yearly panel (one year per event); the dataset does not give decree, deadline or readmission dates.",
+  "tags": [
+    "expulsion",
+    "city",
+    "ajk_2017_dataset",
+    "country_france",
+    "century_13",
+    "geo:45.7597,4.8422"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities-cities-ajk-2017",
+    "researchedAt": "2026-11-29"
+  }
+}

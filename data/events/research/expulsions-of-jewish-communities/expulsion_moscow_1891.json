@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "expulsion_moscow_1891",
+  "title": "Expulsion of Jews from Moscow",
+  "summary": "Under Russia's Pale of Settlement regime, Jews were expelled from Moscow in 1891.",
+  "field": "politics",
+  "date": {
+    "earliest": 1891,
+    "latest": 1892,
+    "best": 1891.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ej_expulsions"
+    ]
+  },
+  "topicIds": [],
+  "place": "Moscow (city)",
+  "dateNote": "Encyclopaedia Judaica 'Moscow' (Jewish Virtual Library; seen only in a search snippet, not opened) says: 'On March 28, 1891 (Passover Eve 5651), a law was issued abolishing the right of Jewish craftsmen to reside in Moscow', and gives a police estimate of about 30,000 expelled.",
+  "tags": [
+    "expulsion",
+    "city",
+    "list_109",
+    "modern"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities",
+    "researchedAt": "2026-11-29"
+  }
+}

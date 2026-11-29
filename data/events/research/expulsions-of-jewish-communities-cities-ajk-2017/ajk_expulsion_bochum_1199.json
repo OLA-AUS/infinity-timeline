@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ajk_expulsion_bochum_1199",
+  "title": "Jews expelled from Bochum (1199)",
+  "summary": "The Anderson, Johnson & Koyama dataset, coded from the Encyclopaedia Judaica, records an expulsion of the Jewish community of Bochum in 1199.",
+  "field": "politics",
+  "date": {
+    "earliest": 1199,
+    "latest": 1200,
+    "best": 1199.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ajk_2017_data_s1"
+    ]
+  },
+  "topicIds": [],
+  "place": "Bochum, Germany",
+  "dateNote": "Year as coded in the dataset's yearly panel (one year per event); the dataset does not give decree, deadline or readmission dates. The dataset records no Jewish community present in this city-year, so the authors excluded it from their regression sample; treat with caution.",
+  "tags": [
+    "expulsion",
+    "city",
+    "ajk_2017_dataset",
+    "country_germany",
+    "century_12",
+    "geo:51.4819,7.2158"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities-cities-ajk-2017",
+    "researchedAt": "2026-11-29"
+  }
+}

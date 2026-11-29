@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Topic",
+  "description": "A question about one or more events, with its claims (who said what, with what evidence). One file per topic in data/topics/. Claim status is earned from evidence (src/lib/status.ts); 'agree' votes never move it.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "eventIds",
+    "claims"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "title": {
+      "type": "string"
+    },
+    "question": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "eventIds": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      },
+      "description": "Events this topic hangs off; the first is its home event."
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "text",
+          "claimant",
+          "evidence"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "parentClaimId": {
+            "type": "string"
+          },
+          "stance": {
+            "enum": [
+              "supports",
+              "opposes",
+              "refines"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "description": "The claim as its claimant makes it."
+          },
+          "claimant": {
+            "type": "object",
+            "required": [
+              "id",
+              "name",
+              "kind"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "kind": {
+                "enum": [
+                  "person",
+                  "institution",
+                  "company",
+                  "government",
+                  "funder",
+                  "publication"
+                ]
+              },
+              "description": {
+                "type": "string"
+              },
+              "qid": {
+                "type": "string"
+              },
+              "source": {
+                "type": "string",
+                "description": "A source showing they made the claim."
+              }
+            }
+          },
+          "madeAt": {
+            "type": "number"
+          },
+          "steelman": {
+            "type": "string"
+          },
+          "falsifiableBy": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "sourceId",
+                "direction",
+                "relevance",
+                "note"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "sourceId": {
+                  "type": "string"
+                },
+                "direction": {
+                  "enum": [
+                    "for",
+                    "against"
+                  ]
+                },
+                "relevance": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "note": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

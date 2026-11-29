@@ -1,0 +1,77 @@
+import { describe, expect, it } from 'vitest';
+import { bundleFolder, claimantId, convertBundles, toFuzzyDate } from './research.mjs';
+import { checkEvent, checkSource, checkTopic, checkGroup } from './validate.mjs';
+
+// A tiny made-up bundle in the research-prompt format (not real data).
+const bundle = (over = {}) => ({
+  bundle: 'test-bundle',
+  researchedAt: '2026-11-29',
+  sources: [
+    { id: 'src_a', title: 'A book', type: 'book', authors: ['Ann Author'], publisher: 'Press', publishedAt: 1999, url: 'https://example.org/a', doi: null, funders: [], notes: 'n' },
+    { id: 'src_b', title: 'An undated page', type: 'reference_work', authors: [], publishedAt: null, url: 'https://example.org/b' },
+  ],
+  events: [
+    { id: 'ev_decree', title: 'A decree', summary: 's', field: 'politics', kind: 'law', date: { earliest: '1290-07-18', latest: '1290-07-18', precision: 'day' }, end: { earliest: '1290-11-01', latest: '1290-11-01', precision: 'day' }, place: 'Somewhere', dateNote: 'note', sources: ['src_a'], tags: ['x'] },
+    { id: 'ev_city', title: 'A city', summary: 's', field: 'politics', kind: 'other', date: { earliest: '1290', latest: '1290', precision: 'year' }, end: null, sources: ['src_b'], tags: ['geo:51.5,-0.1'] },
+    { id: 'ev_bce', title: 'Old', summary: 's', field: 'politics', kind: 'other', date: { earliest: '-0139', latest: '-0139', precision: 'year' }, sources: ['src_b'] },
+  ],
+  links: [{ from: 'ev_city', to: 'ev_decree', type: 'part_of', note: 'same decree', sources: ['src_a'] }],
+  groups: [{ id: 'grp', title: 'Group', description: 'd', eventIds: ['ev_decree', 'ev_city'] }],
+  topics: [{ id: 'topic_t', title: 'T', question: 'Q?', eventIds: ['ev_decree'], summary: 'S' }],
+  claims: [
+    { id: 'claim_1', topicId: 'topic_t', parentClaimId: null, stance: null, text: 'It was so.', claimant: { name: 'Some Group', kind: 'group', description: 'd', source: 'src_a' }, madeAt: 2001, steelman: 'st', falsifiableBy: 'f', evidence: [{ sourceId: 'src_a', direction: 'for', relevance: 0.8, locator: 'p. 3', note: 'shows it' }, { sourceId: 'src_missing', direction: 'against', relevance: 0.5, note: 'x' }] },
+  ],
+  ...over,
+});
+
+describe('research bundles → data files', () => {
+  it('reads bundle dates as ranges', () => {
+    const day = toFuzzyDate({ earliest: '1290-07-18', latest: '1290-07-18', precision: 'day' }, []);
+    expect(Math.floor(day.earliest)).toBe(1290);
+    expect(day.latest - day.earliest).toBeCloseTo(1 / 365, 5);
+    const years = toFuzzyDate({ earliest: '1423', latest: '1424', precision: 'year' }, []);
+    expect([years.earliest, years.latest]).toEqual([1423, 1425]);
+    const bce = toFuzzyDate({ earliest: '-0139', latest: '-0139', precision: 'year' }, []);
+    expect([bce.earliest, bce.latest]).toEqual([-139, -138]);
+    expect(toFuzzyDate({ earliest: 'sometime' }, [])).toBeNull();
+  });
+
+  it('writes files that pass the data checker', () => {
+    const { files, problems } = convertBundles([bundle()]);
+    const ev = files.get('data/events/research/test-bundle/ev_decree.json');
+    expect(checkEvent(ev, 'ev_decree')).toEqual([]);
+    expect(ev.end.earliest).toBeGreaterThan(ev.date.earliest);
+    expect(ev.topicIds).toEqual(['topic_t']);
+    expect(ev.place).toBe('Somewhere');
+    expect(ev.provenance).toEqual({ importedFrom: 'research', bundle: 'test-bundle', researchedAt: '2026-11-29' });
+    const city = files.get('data/events/research/test-bundle/ev_city.json');
+    expect(city.links).toEqual([{ to: 'ev_decree', type: 'part_of', note: 'same decree', sources: ['src_a'] }]);
+    expect(checkSource(files.get('data/sources/src_a.json'), 'src_a')).toEqual([]);
+    expect(checkTopic(files.get('data/topics/topic_t.json'), 'topic_t')).toEqual([]);
+    expect(checkGroup(files.get('data/groups/grp.json'), 'grp')).toEqual([]);
+    expect(problems).toEqual(['Claim claim_1: evidence cites unknown source src_missing; left out.']);
+  });
+
+  it('keeps authors by name and dates undated pages by when they were accessed', () => {
+    const { files } = convertBundles([bundle()]);
+    expect(files.get('data/sources/src_a.json')).toMatchObject({ authorNames: ['Ann Author'], publisher: 'Press', publishedAt: 1999, authorIds: [] });
+    const b = files.get('data/sources/src_b.json');
+    expect(b.publishedAt).toBe(2026);
+    expect(b.notes).toMatch(/Undated page/);
+  });
+
+  it('turns claims into a topic with named claimants and evidence', () => {
+    const t = convertBundles([bundle()]).files.get('data/topics/topic_t.json');
+    expect(t.claims[0].claimant).toEqual({ id: 'claimant_some_group', name: 'Some Group', kind: 'institution', description: 'd', source: 'src_a' });
+    expect(t.claims[0].evidence).toEqual([{ id: 'claim_1_ev1', sourceId: 'src_a', direction: 'for', relevance: 0.8, note: 'shows it (p. 3)' }]);
+    expect(claimantId('Anti-Defamation League')).toBe('claimant_anti_defamation_league');
+  });
+
+  it('merges groups and links across bundles', () => {
+    const second = { bundle: 'Test Bundle 2', researchedAt: '2026-11-29', sources: [], events: [{ id: 'ev_more', title: 'M', summary: 's', field: 'politics', date: { earliest: '1300', latest: '1300', precision: 'year' }, sources: ['src_a'] }], links: [{ from: 'ev_more', to: 'ev_decree', type: 'part_of', sources: ['src_a'] }], groups: [{ id: 'grp', title: 'Group', eventIds: ['ev_more'] }] };
+    const { files } = convertBundles([bundle(), second]);
+    expect(files.get('data/groups/grp.json').eventIds).toEqual(['ev_decree', 'ev_city', 'ev_more']);
+    expect(files.get('data/events/research/test-bundle-2/ev_more.json').links[0].to).toBe('ev_decree');
+    expect(bundleFolder('Test Bundle 2')).toBe('test-bundle-2');
+  });
+});

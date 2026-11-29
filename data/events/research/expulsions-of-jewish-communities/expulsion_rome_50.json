@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "expulsion_rome_50",
+  "title": "Claudius expels Jews from Rome",
+  "summary": "Emperor Claudius expelled Jews from the city of Rome.",
+  "field": "politics",
+  "date": {
+    "earliest": 50,
+    "latest": 51,
+    "best": 50.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ej_expulsions"
+    ]
+  },
+  "topicIds": [],
+  "place": "Rome (city)",
+  "dateNote": "Year as given in EJ.",
+  "tags": [
+    "expulsion",
+    "city",
+    "antiquity"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities",
+    "researchedAt": "2026-11-29"
+  }
+}

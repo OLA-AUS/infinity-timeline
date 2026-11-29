@@ -53,10 +53,15 @@ export function SourcePanel({ data, target, onOpen, onJump, onClose }: Props) {
         {s.retracted && <div className="demo-flag red">Retracted</div>}
         {s.conflictOfInterest && <div className="demo-flag amber">⚠ Conflict of interest: {s.conflictOfInterest}</div>}
         <TrustBreakdown r={sourceTrust(s, data)} />
-        <section><h4>Authors</h4>{s.authorIds.length ? s.authorIds.map(link) : <span className="muted">Institutional / unattributed</span>}</section>
+        <section><h4>Authors</h4>{s.authorIds.length ? s.authorIds.map(link) : s.authorNames?.length ? s.authorNames.join(', ') : <span className="muted">Institutional / unattributed</span>}</section>
         {s.institutionId && <section><h4>Institution</h4>{link(s.institutionId)}</section>}
-        <section><h4>Funded by</h4>{s.funderIds.length ? s.funderIds.map(link) : <span className="muted">Unknown — flagged</span>}</section>
+        <section><h4>Funded by</h4>{s.funderIds.length ? s.funderIds.map(link) : s.funderNames?.length ? s.funderNames.join(', ') : <span className="muted">Unknown — flagged</span>}</section>
+        {/* Researched sources: authors and funders by name until they have entity files, plus
+            what a reader should know about the source (affiliation, disputes, undated page). */}
+        {s.publisher && <section><h4>Published by</h4><p>{s.publisher}</p></section>}
+        {s.notes && <section><h4>About this source</h4><p className="small">{s.notes}</p></section>}
         {s.url && <section><h4>Link</h4><a href={s.url} target="_blank" rel="noreferrer">{s.url}</a></section>}
+        {(s.doi || s.isbn) && <p className="small muted">{s.doi && <>DOI <a href={`https://doi.org/${s.doi}`} target="_blank" rel="noreferrer">{s.doi}</a></>}{s.doi && s.isbn ? ' · ' : ''}{s.isbn && `ISBN ${s.isbn}`}</p>}
       </div>
     );
   }

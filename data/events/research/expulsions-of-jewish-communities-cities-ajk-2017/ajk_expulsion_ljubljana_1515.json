@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ajk_expulsion_ljubljana_1515",
+  "title": "Jews expelled from Ljubljana (1515)",
+  "summary": "The Anderson, Johnson & Koyama dataset, coded from the Encyclopaedia Judaica, records an expulsion of the Jewish community of Ljubljana in 1515.",
+  "field": "politics",
+  "date": {
+    "earliest": 1515,
+    "latest": 1516,
+    "best": 1515.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ajk_2017_data_s1"
+    ]
+  },
+  "topicIds": [],
+  "place": "Ljubljana, Slovenia",
+  "dateNote": "Year as coded in the dataset's yearly panel (one year per event); the dataset does not give decree, deadline or readmission dates. Country code 25 is not in the dataset's country key; 'Slovenia' is inferred from the coordinates (all code-25 cities lie in present-day Slovenia).",
+  "tags": [
+    "expulsion",
+    "city",
+    "ajk_2017_dataset",
+    "country_slovenia",
+    "century_16",
+    "geo:46.0556,14.5083"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities-cities-ajk-2017",
+    "researchedAt": "2026-11-29"
+  }
+}

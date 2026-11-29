@@ -17,6 +17,12 @@
     "funderIds": { "type": "array", "items": { "type": "string" }, "description": "Entity ids. Empty means funding unknown, which the trust score flags." },
     "conflictOfInterest": { "type": "string", "description": "Fill in if a funder benefits from the conclusion." },
     "retracted": { "type": "boolean" },
-    "url": { "type": "string", "format": "uri" }
+    "url": { "type": "string", "format": "uri" },
+    "authorNames": { "type": "array", "items": { "type": "string" }, "description": "Authors by name, until they have entity files (then use authorIds)." },
+    "publisher": { "type": "string" },
+    "funderNames": { "type": "array", "items": { "type": "string" }, "description": "Funders by name, until they have entity files." },
+    "doi": { "type": "string" },
+    "isbn": { "type": "string" },
+    "notes": { "type": "string", "description": "What a reader should know: affiliation, advocacy, documented reliability disputes (with sources), undated page…" }
   }
 }

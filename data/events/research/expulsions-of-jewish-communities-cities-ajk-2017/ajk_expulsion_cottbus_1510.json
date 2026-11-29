@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ajk_expulsion_cottbus_1510",
+  "title": "Jews expelled from Cottbus (1510)",
+  "summary": "The Anderson, Johnson & Koyama dataset, coded from the Encyclopaedia Judaica, records an expulsion of the Jewish community of Cottbus in 1510. It also records a pogrom there in the same year.",
+  "field": "politics",
+  "date": {
+    "earliest": 1510,
+    "latest": 1511,
+    "best": 1510.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ajk_2017_data_s1"
+    ]
+  },
+  "topicIds": [],
+  "place": "Cottbus, Germany",
+  "dateNote": "Year as coded in the dataset's yearly panel (one year per event); the dataset does not give decree, deadline or readmission dates. Dataset spelling 'Cottbus\\xe6' has damaged characters; name corrected from the dataset's coordinates.",
+  "tags": [
+    "expulsion",
+    "city",
+    "ajk_2017_dataset",
+    "country_germany",
+    "century_16",
+    "geo:51.7606,14.3342",
+    "pogrom_same_year"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities-cities-ajk-2017",
+    "researchedAt": "2026-11-29"
+  }
+}

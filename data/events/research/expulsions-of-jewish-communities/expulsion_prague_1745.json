@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "expulsion_prague_1745",
+  "title": "Jews required to leave Prague",
+  "summary": "The same decree required that no Jew remain in the royal city of Prague after the last day of January 1745.",
+  "field": "politics",
+  "date": {
+    "earliest": 1744.961749,
+    "latest": 1744.964481,
+    "best": 1744.963115,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ghdi_prague_1744",
+      "src_ej_expulsions"
+    ]
+  },
+  "end": {
+    "earliest": 1745.082192,
+    "latest": 1745.084932,
+    "best": 1745.083562,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ghdi_prague_1744",
+      "src_ej_expulsions"
+    ]
+  },
+  "topicIds": [],
+  "place": "Prague (city)",
+  "dateNote": "Readmission year is not given in the opened primary source.",
+  "tags": [
+    "expulsion",
+    "city",
+    "list_109"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities",
+    "researchedAt": "2026-11-29"
+  }
+}

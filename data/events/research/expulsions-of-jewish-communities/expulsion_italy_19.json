@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "expulsion_italy_19",
+  "title": "Tiberius orders Jews out of Italy (19 CE)",
+  "summary": "Tiberius ordered Jews in Italy to leave unless they abandoned their religion.",
+  "field": "politics",
+  "date": {
+    "earliest": 19,
+    "latest": 20,
+    "best": 19.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ej_expulsions"
+    ]
+  },
+  "topicIds": [],
+  "place": "Italy (Roman region)",
+  "tags": [
+    "expulsion",
+    "region",
+    "antiquity"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities",
+    "researchedAt": "2026-11-29"
+  }
+}

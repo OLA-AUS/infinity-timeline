@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ajk_expulsion_montclus_1492",
+  "title": "Jews expelled from Montclus (1492)",
+  "summary": "The Anderson, Johnson & Koyama dataset, coded from the Encyclopaedia Judaica, records an expulsion of the Jewish community of Montclus in 1492.",
+  "field": "politics",
+  "date": {
+    "earliest": 1492,
+    "latest": 1493,
+    "best": 1492.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ajk_2017_data_s1"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "alhambra_decree_1492",
+      "type": "part_of",
+      "note": "Dataset authors treat this as part of the Spanish national expulsion of 1492 (nat1492).",
+      "sources": [
+        "src_ajk_2017_data_s1",
+        "src_ajk_2017"
+      ]
+    }
+  ],
+  "place": "Montclus, Spain",
+  "dateNote": "Year as coded in the dataset's yearly panel (one year per event); the dataset does not give decree, deadline or readmission dates. The authors flag this as part of the Spanish national expulsion of 1492 (variable nat1492).",
+  "tags": [
+    "expulsion",
+    "city",
+    "ajk_2017_dataset",
+    "country_spain",
+    "century_15",
+    "geo:41.7333,2.45",
+    "national_expulsion"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities-cities-ajk-2017",
+    "researchedAt": "2026-11-29"
+  }
+}

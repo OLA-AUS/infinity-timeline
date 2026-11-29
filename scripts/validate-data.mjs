@@ -8,7 +8,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { checkEntity, checkEvent, checkReferences, checkSource } from './lib/validate.mjs';
+import { checkEntity, checkEvent, checkGroup, checkReferences, checkSource, checkTopic } from './lib/validate.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(ROOT, 'data');
@@ -27,6 +27,8 @@ const KINDS = [
   { kind: 'event', dir: 'events', check: checkEvent },
   { kind: 'entity', dir: 'entities', check: checkEntity },
   { kind: 'source', dir: 'sources', check: checkSource },
+  { kind: 'topic', dir: 'topics', check: checkTopic },
+  { kind: 'group', dir: 'groups', check: checkGroup },
   // The big all-history import (npm run import:all) lives in data/bulk/ — see docs/IMPORTING.md.
   { kind: 'event', dir: 'bulk/events', check: checkEvent },
   { kind: 'entity', dir: 'bulk/entities', check: checkEntity },
@@ -54,7 +56,7 @@ for (const p of problems) {
   if (inCI) console.log(`::error file=${p.path}::${p.message}`);
   console.log(`✗ ${p.path}: ${p.message}`);
 }
-const counts = ['event', 'entity', 'source'].map((kind) => `${files.filter((f) => f.kind === kind).length} ${kind}${kind === 'entity' ? ' files' : 's'}`).join(', ');
+const counts = ['event', 'entity', 'source', 'topic', 'group'].map((kind) => `${files.filter((f) => f.kind === kind).length} ${kind}${kind === 'entity' ? ' files' : 's'}`).join(', ');
 if (problems.length) {
   console.log(`\n${problems.length} problem(s) in data/ (${counts}).`);
   process.exit(1);

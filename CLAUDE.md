@@ -13,6 +13,7 @@ A 3D community-edited timeline of human history. Every claim shows who made it, 
 
 - Dates are `FuzzyDate` {earliest, latest, best, precision, method, sources}. Disputed dates go through claims + evidence (`Topic.dateOf`, `Claim.proposedDate`), never votes.
 - Event links (`Dataset.links`: caused / led_to / part_of / response_to) are votable like claims: "well sourced" moves link strength, "agree" never does. Every strength has an Explain breakdown. A caused/led_to link whose dates run backwards carries a `review` note (`scripts/lib/linkCheck.mjs`; importers add it, `npm run flag:links` for existing files, the validator requires it): shown with a warning + its source, strength 0, never dropped or flipped automatically.
+- Topics (claims with claimants + evidence) live in `data/topics/`, groups (named sets of events, searchable, open as their own river) in `data/groups/`. Advocacy groups are claimants, never the only evidence for a contested fact.
 - Real data lives in `data/` as one JSON file per item and changes only via pull requests. Real data must not reference demo seed entities. Imported files edited by hand get `provenance.manualEdits: true`.
 - Code style and comment conventions: `CONTRIBUTING.md` (plain-English comments, pure logic in `src/lib` with tests).
 - Personal spaces (`docs/PERSONAL_SPACES.md`) stay on the device: IndexedDB only, no network code, no personal ids (`p:…`) in `data/` or the build. They reuse FuzzyDate, date disputes, typed links and topic rivers rather than parallel systems. Living people and minors are private by default.
@@ -29,7 +30,7 @@ A 3D community-edited timeline of human history. Every claim shows who made it, 
 - Topic rivers: `TopicRiver.tsx` (3D, shown instead of the main river while a claim map is open), `TopicStrip.tsx` (glide strip + relevance slider), `EventLinks.tsx` (link list + votes). State (anchor, topicPos, trail) lives in App.tsx.
 - Screen budget: at most 60 bubbles / 30 labels on phones (150 / 50 desktop), most important first; imported people/orgs beyond the top few in view are an instanced `EntityDots` mesh. Never draw one React component per bulk item.
 - Every 3D position goes through the current `TimeScale` (`place()` in RiverSpans.tsx) — never call `yearToS` directly in the scene. Sideways positions come from the lane layout (`useLaneX()` / `props.lanes.xOf` in River.tsx), never `laneX` directly, so the focus view works everywhere.
-- `scripts/` — `import-wikidata-ww2.mjs` (+ `lib/wikidata.mjs`), `import-wikidata-all.mjs` (+ `lib/wikidataBulk.mjs`; config `data/import/wikidata-all.json`; writes `data/bulk/`), `build-tiles.mjs` (+ `lib/tiles.mjs`: data/bulk → `public/tiles/` tiers + time tiles + search list; runs before dev/build; generated, not committed), `validate-data.mjs` (+ `lib/validate.mjs`), `flag-link-dates.mjs` (+ `lib/linkCheck.mjs`), `make-date.mjs`
+- `scripts/` — `import-research.mjs` (+ `lib/research.mjs`: researched bundles in `research/bundles/` → `data/sources`, `data/events/research/<bundle>/`, `data/topics/`, `data/groups/`), `check-sources.mjs` (every source URL exists; CI runs it on changed sources), `import-wikidata-ww2.mjs` (+ `lib/wikidata.mjs`), `import-wikidata-all.mjs` (+ `lib/wikidataBulk.mjs`; config `data/import/wikidata-all.json`; writes `data/bulk/`), `build-tiles.mjs` (+ `lib/tiles.mjs`: data/bulk → `public/tiles/` tiers + time tiles + search list; runs before dev/build; generated, not committed), `validate-data.mjs` (+ `lib/validate.mjs`), `flag-link-dates.mjs` (+ `lib/linkCheck.mjs`), `make-date.mjs`
 - `.github/workflows/` — `ci.yml` (PRs), `import-wikidata.yml` (monthly re-import PR), `import-wikidata-all.yml` (manual all-history import PR), `deploy.yml` (optional GitHub Pages, manual only)
 - Hosting: Render static site built from `main` (`npm ci && npm run build`, publish `dist`). Keep `base` at `/` for Render.
 
@@ -40,7 +41,7 @@ A 3D community-edited timeline of human history. Every claim shows who made it, 
 - Claim map on phones: opens zoomed out to fit every bubble; details live in a bottom sheet that starts tucked away and slides up over the strip when a bubble (or the centre) is tapped.
 
 ## Commands
-`npm run dev` · `npm test` · `npm run build` · `npm run check` (validate + test + build) · `npm run validate:data` · `npm run flag:links [-- --list]` · `npm run import:ww2` · `npm run import:all -- --scale 0.1 --dry-run` · `npm run date -- 1944-06-06`
+`npm run dev` · `npm test` · `npm run build` · `npm run check` (validate + test + build) · `npm run validate:data` · `npm run flag:links [-- --list]` · `npm run import:ww2` · `npm run import:all -- --scale 0.1 --dry-run` · `npm run import:research -- [--dry-run] files…` · `npm run check:sources [-- --changed origin/main]` · `npm run date -- 1944-06-06`
 On Windows Git Bash, set `MSYS_NO_PATHCONV=1` when passing `BASE_PATH=/repo/` to a build, or the path gets mangled.
 
 ## Next tasks (Phase 1)
@@ -48,5 +49,5 @@ On Windows Git Bash, set `MSYS_NO_PATHCONV=1` when passing `BASE_PATH=/repo/` to
 2. Voting with separate agree / well-sourced signals.
 3. Edit history UI and "view as of date".
 4. OpenAlex importer (Wikidata WW2 importer done); topics/claims as data files so date disputes can be opened by PR.
-5. Researched bundles (`docs/research-prompt.md`: events, sources, groups, topics, claims with claimants and evidence) need an importer into `data/` — check every source exists before merging.
+5. Researched bundles: importer done (`docs/IMPORTING.md`). Next: a group panel so dataset-level topics (e.g. `ajk_city_expulsion_counts`) have a home; further bundles as they arrive.
 6. Streaming of the bulk import is done (see `docs/IMPORTING.md`). Possible next steps: deep time before 3500 BCE; links from people/organisations to events and funding (P1027/P8324 etc.).

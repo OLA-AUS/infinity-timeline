@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "expulsion_rome_139bce",
+  "title": "Jews expelled from Rome (139 BCE)",
+  "summary": "Encyclopaedia Judaica reports uncertain evidence that Jews were expelled from Rome along with 'Chaldeans'.",
+  "field": "politics",
+  "date": {
+    "earliest": -139,
+    "latest": -138,
+    "best": -138.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ej_expulsions"
+    ]
+  },
+  "topicIds": [],
+  "place": "Rome (city)",
+  "dateNote": "EJ calls the evidence 'vague information'.",
+  "tags": [
+    "expulsion",
+    "city",
+    "antiquity"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities",
+    "researchedAt": "2026-11-29"
+  }
+}

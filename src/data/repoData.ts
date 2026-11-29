@@ -12,7 +12,7 @@
 //
 // Vite bundles these at build time (import.meta.glob), so the site stays fully static
 // and can be hosted on any static host (Render, GitHub Pages) with no server.
-import type { Dataset, Entity, EventLink, Source, TimelineEvent } from '../types';
+import type { Claim, Dataset, Entity, EventGroup, EventLink, Evidence, Source, TimelineEvent, Topic } from '../types';
 
 type EventFile = Omit<TimelineEvent, 'provenance'> & { $schema?: string; provenance?: TimelineEvent['provenance'] };
 type EntityFile = Entity & { $schema?: string };
@@ -21,6 +21,28 @@ type SourceFile = Source & { $schema?: string };
 const eventFiles = import.meta.glob<EventFile>('../../data/events/**/*.json', { eager: true, import: 'default' });
 const entityFiles = import.meta.glob<EntityFile>('../../data/entities/*.json', { eager: true, import: 'default' });
 const sourceFiles = import.meta.glob<SourceFile>('../../data/sources/*.json', { eager: true, import: 'default' });
+const topicFiles = import.meta.glob<TopicFile>('../../data/topics/*.json', { eager: true, import: 'default' });
+const groupFiles = import.meta.glob<EventGroup & { $schema?: string }>('../../data/groups/*.json', { eager: true, import: 'default' });
+
+/** A topic file (data/schema/topic.schema.json): claims and their evidence live inside it. */
+interface TopicFile {
+  id: string;
+  title: string;
+  question?: string;
+  summary?: string;
+  eventIds: string[];
+  claims: {
+    id: string;
+    parentClaimId?: string;
+    stance?: Claim['stance'];
+    text: string;
+    claimant: { id: string; name: string; kind: Entity['kind']; description?: string; qid?: string; source?: string };
+    madeAt?: number;
+    steelman?: string;
+    falsifiableBy?: string;
+    evidence: { id: string; sourceId: string; direction: 'for' | 'against'; relevance: number; note: string }[];
+  }[];
+}
 
 /** Turn the bundler's "../../data/x.json" key into the repo path "data/x.json". */
 const repoPath = (key: string) => key.replace(/^(\.\.\/)+/, '');
@@ -44,7 +66,51 @@ export function wikidataSource(id: string, ev: { title: string; provenance?: Tim
   };
 }
 
-type RepoData = Pick<Dataset, 'events' | 'entities' | 'sources' | 'links'>;
+type RepoData = Pick<Dataset, 'events' | 'entities' | 'sources' | 'links' | 'topics' | 'claims' | 'evidence' | 'groups'>;
+
+/**
+ * Topic files → topics, claims, evidence, and an entity for each claimant. A claimant is known
+ * only by name here (no birth or founding date), so it's marked undated and never drawn on the
+ * river; it still shows as "who made the claim", with its description.
+ */
+export function topicsFromFiles(files: TopicFile[]): Pick<Dataset, 'topics' | 'claims' | 'evidence' | 'entities'> {
+  const topics: Topic[] = [];
+  const claims: Claim[] = [];
+  const evidence: Evidence[] = [];
+  const claimants = new Map<string, Entity>();
+  for (const t of files) {
+    topics.push({ id: t.id, eventId: t.eventIds[0], title: t.title, ...(t.question ? { question: t.question } : {}), ...(t.summary ? { summary: t.summary } : {}), claimIds: t.claims.map((c) => c.id) });
+    for (const c of t.claims) {
+      if (!claimants.has(c.claimant.id)) {
+        claimants.set(c.claimant.id, {
+          id: c.claimant.id,
+          name: c.claimant.name,
+          kind: c.claimant.kind,
+          field: 'politics',
+          founded: { earliest: c.madeAt ?? 2000, latest: (c.madeAt ?? 2000) + 1, best: (c.madeAt ?? 2000) + 0.5, precision: 'year', method: 'documented', sources: c.claimant.source ? [c.claimant.source] : [] },
+          description: c.claimant.description ?? '',
+          undated: true,
+          ...(c.claimant.qid ? { provenance: { importedFrom: 'research' as const, qid: c.claimant.qid } } : {}),
+        });
+      }
+      claims.push({
+        id: c.id,
+        topicId: t.id,
+        ...(c.parentClaimId ? { parentClaimId: c.parentClaimId } : {}),
+        ...(c.stance ? { stance: c.stance } : {}),
+        text: c.text,
+        claimantId: c.claimant.id,
+        ...(c.steelman ? { steelman: c.steelman } : {}),
+        ...(c.falsifiableBy ? { falsifiableBy: c.falsifiableBy } : {}),
+        childClaimIds: t.claims.filter((x) => x.parentClaimId === c.id).map((x) => x.id),
+        evidenceIds: c.evidence.map((e) => e.id),
+        agree: { up: 0, down: 0 },
+      });
+      for (const e of c.evidence) evidence.push({ id: e.id, claimId: c.id, sourceId: e.sourceId, direction: e.direction, relevance: e.relevance, note: e.note, wellSourced: { up: 0, down: 0 } });
+    }
+  }
+  return { topics, claims, evidence, entities: [...claimants.values()] };
+}
 
 /** A stable id for a link from a data file, so votes and edits can refer to it. */
 export const linkId = (from: string, type: string, to: string) => `${from}>${type}>${to}`;
@@ -86,16 +152,22 @@ export function loadRepoData(): RepoData {
       };
     }),
   );
-  return { events, entities, sources: [...sources.values()], links };
+  const fromTopics = topicsFromFiles(Object.values(topicFiles));
+  const groups: EventGroup[] = Object.values(groupFiles).map(({ $schema: _schema, ...g }) => g);
+  return { events, entities: [...entities, ...fromTopics.entities], sources: [...sources.values()], links, topics: fromTopics.topics, claims: fromTopics.claims, evidence: fromTopics.evidence, groups };
 }
 
 /** Add repo data on top of the demo seed. Ids must not clash — the data validator checks this. */
-export function mergeDatasets(base: Dataset, extra: RepoData): Dataset {
+export function mergeDatasets(base: Dataset, extra: Pick<Dataset, 'events' | 'entities' | 'sources' | 'links'> & Partial<RepoData>): Dataset {
   return {
     ...base,
     events: [...base.events, ...extra.events],
     entities: [...base.entities, ...extra.entities],
     sources: [...base.sources, ...extra.sources],
     links: [...base.links, ...extra.links],
+    topics: [...base.topics, ...(extra.topics ?? [])],
+    claims: [...base.claims, ...(extra.claims ?? [])],
+    evidence: [...base.evidence, ...(extra.evidence ?? [])],
+    groups: [...(base.groups ?? []), ...(extra.groups ?? [])],
   };
 }

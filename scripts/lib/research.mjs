@@ -1,0 +1,216 @@
+// Research bundles → data files. A bundle (docs/research-prompt.md) is one JSON object with
+// sources, events, links, groups, topics and claims, written by a research chat and checked by a
+// person. This turns it into the one-file-per-item layout in data/:
+//
+//   data/sources/<id>.json                    a source (authors and publisher by name)
+//   data/events/research/<bundle>/<id>.json   an event, with its place, date note and tags
+//   data/topics/<id>.json                     a topic with its claims and their evidence
+//   data/groups/<id>.json                     a set of events to open as their own river
+//
+// Pure (no file access), tested in research.test.mjs. scripts/import-research.mjs does the
+// reading and writing. Several bundles can be converted together: groups with the same id are
+// merged, and links/topics may point at events from any of them.
+
+/** Bundle ids are lower_snake_case already; folder names use dashes. */
+export const bundleFolder = (bundle) => bundle.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+// ---- Dates --------------------------------------------------------------------------------
+
+/** "1290-07-18" / "1290-07" / "1290" / "-0139" → { y, m?, d? } (BCE as a negative year). */
+export function parseDatePart(s) {
+  const m = /^(-?\d{1,6})(?:-(\d{2}))?(?:-(\d{2}))?$/.exec(String(s).trim());
+  if (!m) return null;
+  return { y: Number(m[1]), m: m[2] ? Number(m[2]) : undefined, d: m[3] ? Number(m[3]) : undefined };
+}
+
+const isLeap = (y) => (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0;
+const daysIn = (y, m) => [31, isLeap(y) ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][m - 1];
+const dayOfYear = (y, m, d) => {
+  let n = d - 1;
+  for (let i = 1; i < m; i++) n += daysIn(y, i);
+  return n;
+};
+/** A calendar day → a fractional year (the start of that day), as in src/lib/dates.ts. */
+export const ymdToYear = (y, m = 1, d = 1) => y + dayOfYear(y, m, d) / (isLeap(y) ? 366 : 365);
+
+/** Start of a date part, and the end of the unit it names (a day, a month or a year). */
+function partRange({ y, m, d }) {
+  if (d) return [ymdToYear(y, m, d), ymdToYear(y, m, d) + 1 / (isLeap(y) ? 366 : 365)];
+  if (m) return [ymdToYear(y, m, 1), m === 12 ? y + 1 : ymdToYear(y, m + 1, 1)];
+  return [y, y + 1];
+}
+
+const round = (n) => Math.round(n * 1e6) / 1e6;
+
+/**
+ * A bundle date { earliest, latest, precision } → our FuzzyDate. The range runs from the start of
+ * `earliest` to the end of `latest` ("1423" – "1424" is all of both years). "best" is the middle,
+ * except for a single day, where it's that day.
+ */
+export function toFuzzyDate(date, sources) {
+  if (!date) return null;
+  const a = parseDatePart(date.earliest);
+  const b = parseDatePart(date.latest ?? date.earliest);
+  if (!a || !b) return null;
+  const [earliest] = partRange(a);
+  const [, latest] = partRange(b);
+  if (!(latest > earliest)) return null;
+  const precision = ['day', 'month', 'year', 'decade', 'century', 'millennium'].includes(date.precision) ? date.precision : 'year';
+  // A day-precise range (e.g. a decree issued over several days) is still day precision; its
+  // middle is the best guess.
+  return { earliest: round(earliest), latest: round(latest), best: round((earliest + latest) / 2), precision, method: 'documented', sources };
+}
+
+// ---- Items ------------------------------------------------------------------------------------
+
+const KIND_MAP = { person: 'person', institution: 'institution', company: 'company', government: 'government', publication: 'publication', group: 'institution', organization: 'institution' };
+
+/** "Anti-Defamation League" → "claimant_anti_defamation_league". */
+export const claimantId = (name) => `claimant_${name.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '').slice(0, 60)}`;
+
+function sourceFile(s, researchedAt) {
+  const year = typeof s.publishedAt === 'number' ? s.publishedAt : Number(String(s.publishedAt ?? '').slice(0, 4)) || null;
+  const accessed = Number(String(researchedAt).slice(0, 4));
+  const notes = [s.notes, year ? null : `Undated page; the year shown is when it was accessed (${researchedAt}).`].filter(Boolean).join(' ');
+  return {
+    $schema: '../schema/source.schema.json',
+    id: s.id,
+    title: s.title,
+    type: s.type,
+    publishedAt: year ?? accessed,
+    authorIds: [],
+    funderIds: [],
+    ...(s.authors?.length ? { authorNames: s.authors } : {}),
+    ...(s.publisher ? { publisher: s.publisher } : {}),
+    ...(s.funders?.length ? { funderNames: s.funders } : {}),
+    ...(s.url ? { url: s.url } : {}),
+    ...(s.doi ? { doi: s.doi } : {}),
+    ...(s.isbn ? { isbn: s.isbn } : {}),
+    ...(notes ? { notes } : {}),
+  };
+}
+
+/**
+ * Convert bundles to data files. Returns { files: Map<path, object>, problems: string[] }.
+ * Anything that can't be converted cleanly is listed in `problems`, never silently dropped.
+ */
+export function convertBundles(bundles) {
+  const files = new Map();
+  const problems = [];
+  const eventIds = new Set(bundles.flatMap((b) => b.events.map((e) => e.id)));
+  const sourceIds = new Set(bundles.flatMap((b) => b.sources.map((s) => s.id)));
+  const groups = new Map();
+  const topicsByEvent = new Map();
+  const linksByEvent = new Map();
+  const eventPath = new Map();
+
+  for (const b of bundles) {
+    for (const s of b.sources) {
+      const path = `data/sources/${s.id}.json`;
+      if (files.has(path)) continue; // the same source in two bundles: the first wins
+      files.set(path, sourceFile(s, b.researchedAt));
+    }
+    for (const l of b.links ?? []) {
+      if (!eventIds.has(l.from) || !eventIds.has(l.to)) {
+        problems.push(`Link ${l.from} → ${l.to}: one end isn't in these bundles.`);
+        continue;
+      }
+      const list = linksByEvent.get(l.from) ?? [];
+      list.push({ to: l.to, type: l.type, ...(l.note ? { note: l.note } : {}), sources: (l.sources ?? []).filter((x) => sourceIds.has(x)) });
+      linksByEvent.set(l.from, list);
+    }
+    for (const t of b.topics ?? []) for (const id of t.eventIds ?? []) topicsByEvent.set(id, [...(topicsByEvent.get(id) ?? []), t.id]);
+    for (const g of b.groups ?? []) {
+      const had = groups.get(g.id);
+      groups.set(g.id, had ? { ...had, eventIds: [...new Set([...had.eventIds, ...g.eventIds])], description: had.description } : { ...g, eventIds: [...g.eventIds] });
+    }
+  }
+
+  for (const b of bundles) {
+    const folder = bundleFolder(b.bundle);
+    for (const e of b.events) {
+      const date = toFuzzyDate(e.date, e.sources);
+      if (!date) {
+        problems.push(`${e.id}: couldn't read its date ${JSON.stringify(e.date)}; left out.`);
+        continue;
+      }
+      const end = e.end ? toFuzzyDate(e.end, e.sources) : null;
+      const missing = e.sources.filter((x) => !sourceIds.has(x));
+      if (missing.length) problems.push(`${e.id}: cites unknown sources ${missing.join(', ')}.`);
+      const path = `data/events/research/${folder}/${e.id}.json`;
+      eventPath.set(e.id, path);
+      files.set(path, {
+        $schema: '../../../schema/event.schema.json',
+        id: e.id,
+        title: e.title,
+        summary: e.summary,
+        field: e.field,
+        date,
+        ...(end && end.latest > date.earliest ? { end } : {}),
+        topicIds: topicsByEvent.get(e.id) ?? [],
+        ...(linksByEvent.get(e.id)?.length ? { links: linksByEvent.get(e.id) } : {}),
+        ...(e.place ? { place: e.place } : {}),
+        ...(e.dateNote ? { dateNote: e.dateNote } : {}),
+        ...(e.tags?.length ? { tags: e.tags } : {}),
+        provenance: { importedFrom: 'research', bundle: b.bundle, researchedAt: b.researchedAt, ...(e.wikidata ? { qid: e.wikidata } : {}) },
+      });
+    }
+  }
+
+  // Topics: claims and evidence inside the topic's file; claimants by name.
+  for (const b of bundles) {
+    for (const t of b.topics ?? []) {
+      const onRiver = (t.eventIds ?? []).filter((id) => eventPath.has(id));
+      if (!onRiver.length) {
+        problems.push(`Topic ${t.id}: none of its events are in these bundles; left out.`);
+        continue;
+      }
+      const claims = (b.claims ?? []).filter((c) => c.topicId === t.id);
+      files.set(`data/topics/${t.id}.json`, {
+        $schema: '../schema/topic.schema.json',
+        id: t.id,
+        title: t.title,
+        ...(t.question ? { question: t.question } : {}),
+        ...(t.summary ? { summary: t.summary } : {}),
+        eventIds: onRiver,
+        claims: claims.map((c) => ({
+          id: c.id,
+          ...(c.parentClaimId ? { parentClaimId: c.parentClaimId } : {}),
+          ...(['supports', 'opposes', 'refines'].includes(c.stance) ? { stance: c.stance } : {}),
+          text: c.text,
+          claimant: {
+            id: claimantId(c.claimant.name),
+            name: c.claimant.name,
+            kind: KIND_MAP[c.claimant.kind] ?? 'institution',
+            description: c.claimant.description ?? '',
+            ...(c.claimant.wikidata ? { qid: c.claimant.wikidata } : {}),
+            ...(c.claimant.source && sourceIds.has(c.claimant.source) ? { source: c.claimant.source } : {}),
+          },
+          ...(c.madeAt ? { madeAt: c.madeAt } : {}),
+          ...(c.steelman ? { steelman: c.steelman } : {}),
+          ...(c.falsifiableBy ? { falsifiableBy: c.falsifiableBy } : {}),
+          evidence: (c.evidence ?? [])
+            .filter((x) => {
+              if (sourceIds.has(x.sourceId)) return true;
+              problems.push(`Claim ${c.id}: evidence cites unknown source ${x.sourceId}; left out.`);
+              return false;
+            })
+            .map((x, i) => ({
+              id: `${c.id}_ev${i + 1}`,
+              sourceId: x.sourceId,
+              direction: x.direction === 'against' ? 'against' : 'for',
+              relevance: Math.max(0, Math.min(1, Number(x.relevance) || 0.5)),
+              note: [x.note, x.locator ? `(${x.locator})` : ''].filter(Boolean).join(' '),
+            })),
+        })),
+      });
+    }
+  }
+
+  for (const g of groups.values()) {
+    const ids = g.eventIds.filter((id) => eventPath.has(id));
+    if (ids.length < g.eventIds.length) problems.push(`Group ${g.id}: ${g.eventIds.length - ids.length} events not in these bundles; left out of the group.`);
+    files.set(`data/groups/${g.id}.json`, { $schema: '../schema/group.schema.json', id: g.id, title: g.title, description: g.description ?? '', eventIds: ids });
+  }
+  return { files, problems };
+}

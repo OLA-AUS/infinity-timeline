@@ -411,6 +411,11 @@ export function ClaimMap({ data, path, setPath, onClose, onOpenSource, onOpenEnt
             <div className="hint">
               <h3>{center.label}</h3>
               {focusEvent && <p className="muted">{focusEvent.summary}</p>}
+              {focusEvent?.place && <p className="small">📍 {focusEvent.place}</p>}
+              {focusEvent?.dateNote && <p className="small muted">About the date: {focusEvent.dateNote}</p>}
+              {focusEvent?.provenance?.importedFrom === 'research' && (
+                <p className="small muted">From researched data ({focusEvent.provenance.bundle}, {focusEvent.provenance.researchedAt}); every source is listed with the date.</p>
+              )}
               {focusEvent && <WikiAbout provenance={focusEvent.provenance} />}
               {focusEvent?.space && personal && <PersonalEventPanel data={data} event={focusEvent} personal={personal} onOpenStory={(id) => push({ kind: 'story', id })} />}
               {focusEvent && topic && (

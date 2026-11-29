@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "expulsion_cologne_1424",
+  "title": "Cologne expels its Jews",
+  "summary": "Cologne declined in 1423 to renew the Jews' residence permit and enforced the expulsion in 1424.",
+  "field": "politics",
+  "date": {
+    "earliest": 1423,
+    "latest": 1425,
+    "best": 1424,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ajk_2017"
+    ]
+  },
+  "topicIds": [],
+  "place": "Cologne (city)",
+  "dateNote": "Range reflects decision (1423) versus enforcement (1424), as noted by Anderson, Johnson & Koyama.",
+  "tags": [
+    "expulsion",
+    "city",
+    "list_109"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities",
+    "researchedAt": "2026-11-29"
+  }
+}

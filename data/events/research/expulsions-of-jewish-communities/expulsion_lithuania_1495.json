@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "expulsion_lithuania_1495",
+  "title": "Jews expelled from the Grand Duchy of Lithuania",
+  "summary": "EJ cites Lithuania in 1495 as an expulsion of short duration from the bounds of an entire country.",
+  "field": "politics",
+  "date": {
+    "earliest": 1495,
+    "latest": 1496,
+    "best": 1495.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ej_expulsions"
+    ]
+  },
+  "topicIds": [],
+  "place": "Grand Duchy of Lithuania",
+  "dateNote": "Readmission in 1503 appears only in pages not opened in this run.",
+  "tags": [
+    "expulsion",
+    "kingdom",
+    "list_109"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "expulsions-of-jewish-communities",
+    "researchedAt": "2026-11-29"
+  }
+}

@@ -59,3 +59,29 @@ Building tens of thousands of items into the page would make it far too heavy fo
 4. Searching finds every item, loaded or not. Picking one that isn't loaded fetches its tile first, then flies there.
 
 Tested with 60,000 generated items on a phone-sized screen: the page stayed responsive, expanding fetched only that period's tiles, and a search result from 642 AD loaded and opened.
+
+## Researched bundles
+
+Researched bundles (made with `docs/research-prompt.md` in another chat) are saved in `research/bundles/` as JSON, then turned into data files:
+
+```
+npm run import:research -- --dry-run research/bundles/bundle-1-expulsions.v2.json research/bundles/bundle-1c-city-expulsions-ajk-2017.json
+npm run import:research -- research/bundles/…        # writes the files
+npm run validate:data
+npm run check:sources -- --changed origin/main        # checks every new or changed source link exists
+```
+
+What each part of a bundle becomes:
+
+| Bundle part | Data files |
+| --- | --- |
+| `sources` | `data/sources/<id>.json` (authors, publisher, funders, DOI/ISBN, notes) |
+| `events` | `data/events/research/<bundle>/<id>.json` with `provenance.importedFrom: "research"`, `place`, `dateNote`, `tags`, typed links |
+| `topics` (claims, claimants, evidence) | `data/topics/<id>.json`; each claimant becomes an undated entity so its funding and sources can be shown |
+| `groups` | `data/groups/<id>.json`; searching for a group offers "🌊 <group>" to open it as its own river |
+
+Rules:
+- Every source must be opened and checked before merging. CI runs `check:sources` on the sources a pull request changes: a 404 or unknown host fails; 401/403/429 only warns (some sites block robots), so check those by hand.
+- Advocacy organisations appear as claimants, never as the only evidence for a contested fact (see rule 2a in `docs/research-prompt.md`).
+- A topic with no `eventIds` is left out (the importer lists it) until it has an event or group to sit on.
+- Re-running the importer replaces the files it wrote before; hand edits need `provenance.manualEdits: true`.
