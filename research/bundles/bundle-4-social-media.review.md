@@ -15,3 +15,16 @@ Imported together: 39 events, 46 sources, 2 debates (6 claims), 5 groups, 6 link
 - **National Academies funding:** the report's funders are listed. As always, funding is context next to the evidence, not proof.
 - **App Store overlap:** the gaming follow-up (3c) also asks for the App Store (2008). When it arrives, pair it with `app_store_opens` in `research/same-events.json`, or ask the research chat to reuse that id.
 - **Gaps:** pre-2004 precursors, Facebook/Twitter/Instagram/TikTok launches, Section 230, Cambridge Analytica and most US Supreme Court cases are still open. See openQuestions.
+
+## Sources checked by hand
+All 46 exist. The ones that blocked the automatic check were opened or found by hand:
+- **SEC filings:** opened directly. The figures match, with one exception: Twitter's S-1 says more than 215 million monthly users, not 200 million, so that event is corrected.
+- **Other pages:** the Australian fact sheet, eSafety, Axios, Forbes, Odgers's Substack and the Science paper were also confirmed.
+
+## Leads for a follow-up
+Meta's Q3 2026 10-Q also reports large later outcomes, none of them in this bundle yet:
+- New Mexico public-nuisance judgment (6 Aug 2026, about $567m abatement, stayed).
+- A $25 billion New Mexico Unfair Practices Act penalty (21 Oct 2026; Meta intends to appeal).
+- A multistate attorneys-general agreement (August 2026, up to about $18.59bn).
+
+They'd need adding with the 10-Q and an independent source.
