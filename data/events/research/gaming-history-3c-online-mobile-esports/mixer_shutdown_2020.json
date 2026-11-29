@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mixer_shutdown_2020",
+  "title": "Microsoft shuts down Mixer",
+  "summary": "Microsoft announced on 22 June 2020 that it would close Mixer and partner with Facebook Gaming instead; Xbox head Phil Spencer tied the decision to Mixer's inability to scale quickly enough for its streamers. Mixer sites and apps redirected to Facebook Gaming from 22 July 2020.",
+  "field": "technology",
+  "date": {
+    "earliest": 2020.554645,
+    "latest": 2020.557377,
+    "best": 2020.556011,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_cnn_mixer_2020",
+      "s_gamespot_mixer_2020"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "xbox_cloud_gaming_launch_2020",
+      "type": "part_of",
+      "note": "Same Microsoft gaming strategy shift: Mixer closure came with a Facebook partnership involving xCloud.",
+      "sources": [
+        "s_cnn_mixer_2020"
+      ]
+    }
+  ],
+  "dateNote": "Announced 22 Jun 2020; closure 22 Jul 2020.",
+  "tags": [
+    "game_streaming_and_cloud",
+    "microsoft"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3c-online-mobile-esports",
+    "researchedAt": "2026-11-29"
+  }
+}

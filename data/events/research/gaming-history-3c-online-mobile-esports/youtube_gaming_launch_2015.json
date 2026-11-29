@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "youtube_gaming_launch_2015",
+  "title": "YouTube Gaming launches",
+  "summary": "Google launched YouTube Gaming, a gaming-focused website and app for videos and live streams. Press framed it as Google's answer to Amazon-owned Twitch.",
+  "field": "technology",
+  "date": {
+    "earliest": 2015.649315,
+    "latest": 2015.652055,
+    "best": 2015.650685,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_wapo_ytgaming_2015",
+      "s_tnw_ytgaming_2015"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States; United Kingdom",
+  "dateNote": "Launched first in the US and UK.",
+  "tags": [
+    "game_streaming_and_cloud",
+    "google"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3c-online-mobile-esports",
+    "researchedAt": "2026-11-29"
+  }
+}

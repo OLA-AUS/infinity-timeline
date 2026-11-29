@@ -51,3 +51,12 @@ Merged with `npm run merge:bundle` into `bundle-3a-gaming-firsts-consoles.merged
 - One evidence item said to be from v1 (src_ferguson_2015 under claim_ferguson_minimal) wasn't in v1's claim, so it was left out.
 - Snippet-only sources to check by hand: Doom (Shacknews), Fortnite FAQ, PUBG (A.V. Club), Pokémon GO, Elden Ring, Mario Kart 8 Deluxe, Half-Life (Valve wiki), PEGI.
 - Not yet in: Mortal Kombat, Myst, Super Mario 64, GoldenEye 007, Pokémon Red/Green (JP), Among Us. The 1983-crash debate has only one claimant so far.
+
+## 3c part 1: online services, mobile, esports, streaming and cloud (30 Nov 2026)
+
+Imported `bundle-3c-gaming-online-mobile-esports.json` (from the pasted report, citation links removed): 21 events (the report says 22), 41 sources, 6 links, 5 groups, 1 debate (3 claims).
+- Cross-bundle: App Store → Angry Birds and Amazon buys Twitch → YouTube Gaming linked by id. `fortnite_battle_royale_f2p_2017` is the same event as 3b's `fortnite_release` (paired in `research/same-events.json`). The Zendle & Cairns paper uses 3b's `src_zendle_cairns_2018`.
+- Wikidata candidates set and checked by CI: Steam Q337535, Xbox Live Q170073, PlayStation Network Q719629, Stadia Q60309635.
+- Weaker: Steam's day (fan site), Angry Birds (month only, a coding-school blog), the 1980 Space Invaders final (Oct or Nov), PSN (month only). The mixer → xCloud `part_of` link is the loosest.
+- Not yet in: League of Legends' 2009 launch. Worlds 2024 peak differs between sources (6,941,610 vs 6,856,769); the stored event keeps its figure.
+- Importer note: importing an older bundle again rewrites shared source and event files with its older copy. Re-imports here were limited to the files this bundle changes.

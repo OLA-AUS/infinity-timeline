@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "steam_launch_2003",
+  "title": "Valve releases the Steam client",
+  "summary": "Valve took its Steam client out of beta and released it publicly alongside Counter-Strike 1.6. Steam was initially an update and distribution service for Valve's own games.",
+  "field": "technology",
+  "date": {
+    "earliest": 2003.69589,
+    "latest": 2003.69863,
+    "best": 2003.69726,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_ctg_cs16_steam"
+    ]
+  },
+  "topicIds": [],
+  "place": "Bellevue, Washington, USA",
+  "dateNote": "Date from a fan history of Valve's Steam news archive; a Valve primary page was not opened.",
+  "tags": [
+    "online_services",
+    "pc",
+    "digital_distribution"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3c-online-mobile-esports",
+    "researchedAt": "2026-11-29",
+    "qid": "Q337535"
+  }
+}

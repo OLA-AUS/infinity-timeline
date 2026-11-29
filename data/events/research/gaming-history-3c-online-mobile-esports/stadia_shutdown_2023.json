@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "stadia_shutdown_2023",
+  "title": "Google shuts down Stadia",
+  "summary": "Stadia VP Phil Harrison wrote in a Google blog post on 29 September 2022 that Stadia had not gained the user traction Google expected and would close, with hardware and game purchases refunded. The service went offline on 18 January 2023.",
+  "field": "technology",
+  "date": {
+    "earliest": 2023.046575,
+    "latest": 2023.049315,
+    "best": 2023.047945,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_gematsu_stadia_2022",
+      "s_gamespot_stadia_2022"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Announcement 29 Sep 2022; shutdown 18 Jan 2023.",
+  "tags": [
+    "game_streaming_and_cloud",
+    "google"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3c-online-mobile-esports",
+    "researchedAt": "2026-11-29"
+  }
+}
