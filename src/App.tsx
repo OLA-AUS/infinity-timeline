@@ -474,21 +474,48 @@ export default function App() {
           </div>
           <ScaleBar level={level} periodAvailable={periodAvailable(stack)} onChoose={chooseScale} />
           <Breadcrumb labels={crumbs(stack)} onGoTo={(i) => apply(goToStep(stack, i))} />
+          {/* Search at the top, under the scale: its results open downwards, into the room above
+              a phone's keyboard, and the "results river" chip sits right under it. */}
+          <div className="dock-row">
+            {/* In a focused space this opens straight at its Add event form. */}
+            <button
+              className="spaces-btn"
+              onClick={() => (spacesOpen ? setSpacesOpen(false) : openSpaces(focusSpace ? { spaceId: focusSpace.id, add: 'event' } : null))}
+              aria-expanded={spacesOpen}
+              aria-label={focusSpace ? `Add to ${focusSpace.name} (private, on this device)` : 'My rivers: family, friends, work (private, on this device)'}
+            >
+              ＋ {focusSpace ? (mobile ? 'Add' : `Add to ${focusSpace.name}`) : mobile ? 'Mine' : 'My rivers'}
+            </button>
+            <SearchBar
+              data={data}
+              mobile={mobile}
+              onPick={onPick}
+              onOpenPanel={bulk.loadSearch}
+              onShowRiver={showResultsRiver}
+              onContribute={(what) => (what === 'world' ? (setSpacesOpen(false), setSuggestOpen(true)) : openSpaces())}
+              bulkRows={bulk.searchRows}
+              onOpenEvent={(id) => flyToEvent(id, [{ kind: 'event', id }])}
+              onOpenClaim={openClaim}
+              help={mobile
+                ? 'Swipe the river to travel · pick a scale at the top · tap overlapping bubbles to list them and expand their period'
+                : 'Scroll or drag to travel · pick a scale under the date (or + / −) · click overlapping bubbles to fan them out and expand them · ◆ = people & organisations · press / to search'}
+            />
+          </div>
+          {resultsRiver && (
+            <button className="results-chip" onClick={leaveResultsRiver} title="Back to the full river">
+              <span>🌊 {riverLabel(resultsRiver)}</span> <b>✕ Close</b>
+            </button>
+          )}
         </header>
       )}
 
-      {/* Bottom: the legend, a thin "where am I in all of history" bar, then the search dock.
-          The search dock also holds what used to sit here (hot debates, help text). */}
+      {/* Bottom: the legend and a thin "where am I in all of history" bar (plus a fine scrubber
+          on big screens). Search and "＋ Mine" are at the top, under the scale bar. */}
       {!path && (
         <footer className="hud-bottom">
           <div className="lanes">
             {/* In a focused space, the way back comes first. Then personal lanes, so they're always in
                 reach without swiping along the legend. */}
-            {resultsRiver && (
-              <button className="lane-chip results-chip" onClick={leaveResultsRiver} title="Back to the full river">
-                🌊 {riverLabel(resultsRiver)} <b aria-label="Close">✕</b>
-              </button>
-            )}
             {focusSpace && <button className="lane-chip" onClick={() => setLaneFocus('world')}>↩ World</button>}
             {focusSpace && (
               <button className="lane-chip add" onClick={() => openSpaces({ spaceId: focusSpace.id, add: 'event' })}>＋ Add to {focusSpace.name}</button>
@@ -532,31 +559,6 @@ export default function App() {
               aria-label="Travel through time"
             />
           )}
-          <div className="dock-row">
-            {/* In a focused space this opens straight at its Add event form. */}
-            <button
-              className="spaces-btn"
-              onClick={() => (spacesOpen ? setSpacesOpen(false) : openSpaces(focusSpace ? { spaceId: focusSpace.id, add: 'event' } : null))}
-              aria-expanded={spacesOpen}
-              aria-label={focusSpace ? `Add to ${focusSpace.name} (private, on this device)` : 'My rivers: family, friends, work (private, on this device)'}
-            >
-              ＋ {focusSpace ? (mobile ? 'Add' : `Add to ${focusSpace.name}`) : mobile ? 'Mine' : 'My rivers'}
-            </button>
-            <SearchBar
-              data={data}
-              mobile={mobile}
-              onPick={onPick}
-              onOpenPanel={bulk.loadSearch}
-              onShowRiver={showResultsRiver}
-              onContribute={(what) => (what === 'world' ? (setSpacesOpen(false), setSuggestOpen(true)) : openSpaces())}
-              bulkRows={bulk.searchRows}
-              onOpenEvent={(id) => flyToEvent(id, [{ kind: 'event', id }])}
-              onOpenClaim={openClaim}
-              help={mobile
-                ? 'Swipe the river to travel · pick a scale at the top · tap overlapping bubbles to list them and expand their period'
-                : 'Scroll or drag to travel · pick a scale under the date (or + / −) · click overlapping bubbles to fan them out and expand them · ◆ = people & organisations · press / to search'}
-            />
-          </div>
         </footer>
       )}
 

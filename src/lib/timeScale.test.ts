@@ -1,6 +1,6 @@
 // Tests for the scale levels' windows, the year ⇄ distance mapping, labels and ticks.
 // (Anchoring and nesting are tested in viewStack.test.ts and cameraAnchor.test.ts.)
-import { describe, expect, it } from 'vitest';
+import {  describe, expect, it } from 'vitest';
 import { ymdToYear, yearToYmd } from './dates';
 import { yearToS } from './time';
 import {
@@ -14,6 +14,8 @@ import {
   weekStart,
   windowLabel,
   windowTicks,
+  MAX_YEAR_TICKS,
+  yearTickStep,
   type TimeWindow,
 } from './timeScale';
 
@@ -112,5 +114,22 @@ describe('time scale', () => {
       const m = blendScales(a, b, u);
       for (const y of [1900, 1940, 1941.6, 1945]) expect(m.toYear(m.toS(y))).toBeCloseTo(y, 6);
     }
+  });
+});
+
+describe('year ticks in long windows', () => {
+  it('spaces ticks out so a long period never draws more than MAX_YEAR_TICKS', () => {
+    for (const [start, end] of [[990, 1987], [1939.3, 1943.5], [-3000, 2000], [1500, 1520]]) {
+      const w = { level: 'period' as const, start, end, tick: 'years' as const };
+      const t = windowTicks(w);
+      expect(t.length).toBeLessThanOrEqual(MAX_YEAR_TICKS);
+      expect(t.length).toBeGreaterThan(0);
+    }
+    expect(yearTickStep(4)).toBe(1);
+    expect(yearTickStep(997)).toBe(25);
+    const t = windowTicks({ level: 'period', start: 990, end: 1987, tick: 'years' });
+    expect(t[0].year).toBe(1000);
+    expect(t.every((x) => x.year % 25 === 0)).toBe(true);
+    expect(t.filter((x) => x.major).every((x) => x.year % 125 === 0)).toBe(true);
   });
 });

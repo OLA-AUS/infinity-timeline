@@ -186,6 +186,15 @@ export function formatForWindow(year: Year, w: TimeWindow | null): string {
 }
 
 /** Tick marks across a window, in its tick unit. `major` ticks get a line right across the river. */
+/** The most year ticks drawn across a window. */
+export const MAX_YEAR_TICKS = 40;
+const NICE_STEPS = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 5000];
+
+/** A round number of years between ticks, so a window of `span` years has at most MAX_YEAR_TICKS. */
+export function yearTickStep(span: number): number {
+  return NICE_STEPS.find((n) => span / n <= MAX_YEAR_TICKS) ?? NICE_STEPS[NICE_STEPS.length - 1];
+}
+
 export function windowTicks(w: TimeWindow | null): { year: Year; label: string; major: boolean }[] {
   if (!w) return [];
   const ticks: { year: Year; label: string; major: boolean }[] = [];
@@ -194,9 +203,14 @@ export function windowTicks(w: TimeWindow | null): { year: Year; label: string; 
     if (t >= w.start - 1e-9 && t < w.end - 1e-9) ticks.push({ year: t, label, major });
   };
   switch (w.tick) {
-    case 'years':
-      for (let y = Math.ceil(w.start); y < w.end; y++) push(y, formatYear(y));
+    case 'years': {
+      // Every year in a short window; for longer ones a round step (2, 5, 10, 25, 50, 100…)
+      // so there are at most MAX_YEAR_TICKS. A tick per year across a 1,000-year period meant
+      // 2,000 lines and labels to redraw every frame, which made the river lag.
+      const step = yearTickStep(w.end - w.start);
+      for (let y = Math.ceil(w.start / step) * step; y < w.end; y += step) push(y, formatYear(y), y % (step * 5) === 0 || step === 1);
       break;
+    }
     case 'months':
       for (let y = y0; y <= yearToYmd(w.end).y; y++) {
         for (let m = 1; m <= 12; m++) push(ymdToYear(y, m, 1, 0), formatAt(ymdToYear(y, m, 15), 'month'));

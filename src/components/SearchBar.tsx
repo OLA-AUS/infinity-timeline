@@ -1,7 +1,8 @@
-// The search dock along the bottom of the screen.
+// The search bar at the top of the screen, under the scale bar.
 //
 // Closed, it's a single bordered bar ("Search events, people, claims…") so the river gets
-// as much room as possible. Tapping it opens a panel upwards:
+// as much room as possible. Tapping it opens a panel downwards, sized to the room left above
+// a phone's keyboard (so nothing hides behind it) and scrolled to the top:
 //   • before you type — "what's hot": the busiest debates, contested claims and disputed
 //     dates (src/lib/trending.ts), plus a one-line reminder of how to get around
 //   • once you type   — results as you type (src/lib/search.ts), with field filters
@@ -46,6 +47,28 @@ export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help
   const [active, setActive] = useState(0);
   const input = useRef<HTMLInputElement>(null);
   const dock = useRef<HTMLDivElement>(null);
+  const panel = useRef<HTMLDivElement>(null);
+  // Fit the panel between the search bar and the bottom of what's visible: with a phone's
+  // keyboard up, that's the top of the keyboard (the visual viewport), not the bottom of the page.
+  const [panelBox, setPanelBox] = useState<{ top: number; max: number } | null>(null);
+  useEffect(() => {
+    if (!open) return;
+    const fit = () => {
+      const top = dock.current?.getBoundingClientRect().bottom ?? 0;
+      const vv = window.visualViewport;
+      const bottom = vv ? vv.offsetTop + vv.height : window.innerHeight;
+      setPanelBox({ top: Math.round(top + 8), max: Math.max(160, Math.floor(bottom - top - 16)) });
+    };
+    fit();
+    window.visualViewport?.addEventListener('resize', fit);
+    window.visualViewport?.addEventListener('scroll', fit);
+    window.addEventListener('resize', fit);
+    return () => {
+      window.visualViewport?.removeEventListener('resize', fit);
+      window.visualViewport?.removeEventListener('scroll', fit);
+      window.removeEventListener('resize', fit);
+    };
+  }, [open]);
   // Every match (up to MAX_ON_RIVER), so they can all go on a river of their own; the list shows the top 20.
   const loadedResults = useMemo(() => search(data, query, { fields, limit: MAX_ON_RIVER }), [data, query, fields]);
   // Only re-searched when you type or change filters, not when the river moves.
@@ -58,7 +81,10 @@ export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help
   useEffect(() => { if (open) onOpenPanel?.(); }, [open, onOpenPanel]);
   // Only worked out while the panel is open, so it costs nothing the rest of the time.
   const hot = useMemo(() => (open ? trending(data) : null), [open, data]);
-  useEffect(() => setActive(0), [query, fields]);
+  useEffect(() => {
+    setActive(0);
+    panel.current?.scrollTo({ top: 0 }); // new results start from the top, "Show all on their own river" first
+  }, [query, fields]);
 
   const close = () => {
     setOpen(false);
@@ -105,7 +131,7 @@ export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help
   return (
     <div ref={dock} className={`search-dock ${open ? 'open' : ''} ${mobile ? 'mobile' : ''}`} role="search">
       {open && (
-        <div className="search-panel">
+        <div className="search-panel" ref={panel} style={panelBox ? { maxHeight: panelBox.max, ...(mobile ? { top: panelBox.top } : {}) } : undefined}>
           {/* Field filters apply to typed searches. */}
           {typing && (
             <div className="search-fields" role="group" aria-label="Only show these fields">
