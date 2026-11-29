@@ -82,6 +82,15 @@ What each part of a bundle becomes:
 
 Bundles that aren't clean JSON are repaired automatically and the repairs are listed. This covers citation links pasted into the JSON, look-alike characters in links, and a .md file with ```json blocks. Save the repaired copy in `research/bundles/`.
 
+A **revised bundle** (v2) is merged with the earlier version first, so nothing checked before is lost:
+
+```
+npm run merge:bundle -- research/bundles/old.json research/bundles/new.json research/bundles/merged.json
+npm run import:research -- research/bundles/merged.json
+```
+
+The newer version is the base. Items it dropped come back; sources it lists without a URL keep the earlier record; events keep both versions' sources (and the earlier date if the newer one is only vaguer); claims keep both versions' evidence. Sources are never dropped for their stance.
+
 Rules:
 - Every source must be opened and checked before merging. CI runs `check:sources` on the sources a pull request changes: a 404 or unknown host fails; 401/403/429 only warns (some sites block robots), so check those by hand.
 - Advocacy organisations appear as claimants, never as the only evidence for a contested fact (see rule 2a in `docs/research-prompt.md`).

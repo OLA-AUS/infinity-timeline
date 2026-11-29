@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pong_arcade_1972",
+  "title": "Atari Pong (arcade)",
+  "summary": "Allan Alcorn designed Pong for Atari, and a prototype was tested at Andy Capp's Tavern in Sunnyvale. The Computer History Museum says Atari sold over 8,000 units by 1974 and 35,000 in total (museum figure; original source not stated).",
+  "field": "technology",
+  "date": {
+    "earliest": 1972.581967,
+    "latest": 1972.912568,
+    "best": 1972.747268,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_chm_pong",
+      "src_britannica_pong"
+    ]
+  },
+  "topicIds": [
+    "first_video_game"
+  ],
+  "place": "Sunnyvale, California, United States",
+  "dateNote": "Britannica dates the prototype installation to 29 Nov 1972; CHM gives 1972; uncited accounts put the tavern test in Aug-Sep 1972.",
+  "tags": [
+    "gaming",
+    "arcade"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

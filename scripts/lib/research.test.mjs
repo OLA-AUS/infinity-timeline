@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { bundleFolder, claimantId, convertBundles, repairBundleText, toFuzzyDate } from './research.mjs';
+import { bundleFolder, claimantId, convertBundles, mergeBundleVersions, repairBundleText, toFuzzyDate } from './research.mjs';
 import { checkEvent, checkSource, checkTopic, checkGroup } from './validate.mjs';
 
 // A tiny made-up bundle in the research-prompt format (not real data).
@@ -115,5 +115,55 @@ describe('repairing a pasted bundle', () => {
   it('finds every ```json block in a markdown file', () => {
     const { bundles } = repairBundleText('# Title\n```json\n{"bundle":"a"}\n```\ntext\n```json\n{"bundle":"b"}\n```');
     expect(bundles.map((t) => JSON.parse(t).bundle)).toEqual(['a', 'b']);
+  });
+});
+
+describe('merging a revised bundle with the earlier version', () => {
+  const ev = (id, date, sources, extra = {}) => ({ id, title: id, summary: '', field: 'politics', date, sources, ...extra });
+  const older = {
+    bundle: 'b',
+    sources: [{ id: 'src_a', title: 'A', url: 'https://a.org' }, { id: 'src_old', title: 'Old', url: 'https://old.org' }],
+    events: [
+      ev('kept', { earliest: '1971-09', latest: '1971-11', precision: 'month' }, ['src_a'], { wikidata: 'Q1' }),
+      ev('moved', { earliest: '1922-06', latest: '1922-07', precision: 'month' }, ['src_a']),
+      ev('dropped', { earliest: '1949', latest: '1949', precision: 'year' }, ['src_old']),
+    ],
+    claims: [{ id: 'c1', evidence: [{ sourceId: 'src_old', note: 'old point' }] }],
+    topics: [{ id: 't', eventIds: ['dropped'] }],
+    groups: [{ id: 'g', eventIds: ['dropped'] }],
+    links: [{ from: 'kept', to: 'dropped', type: 'led_to' }],
+  };
+  const newer = {
+    bundle: 'b',
+    sources: [{ id: 'src_a', title: 'A', url: null }, { id: 'src_new', title: 'New', url: 'https://new.org' }],
+    events: [
+      ev('kept', { earliest: '1971-01-01', latest: '1971-12-31', precision: 'year' }, ['src_new']),
+      ev('moved', { earliest: '1922-07-01', latest: '1922-07-01', precision: 'day' }, ['src_new']),
+    ],
+    claims: [{ id: 'c1', evidence: [{ sourceId: 'src_new', note: 'new point' }] }],
+    topics: [{ id: 't', eventIds: [] }],
+    groups: [{ id: 'g', eventIds: ['kept'] }],
+    links: [],
+    openQuestions: [],
+  };
+  const { bundle } = mergeBundleVersions(older, newer);
+  const e = Object.fromEntries(bundle.events.map((x) => [x.id, x]));
+  it('restores what the newer version dropped and keeps earlier source records without URLs', () => {
+    expect(Object.keys(e).sort()).toEqual(['dropped', 'kept', 'moved']);
+    expect(bundle.sources.find((s) => s.id === 'src_a').url).toBe('https://a.org');
+    expect(bundle.sources.map((s) => s.id)).toContain('src_old');
+    expect(bundle.links).toHaveLength(1);
+    expect(bundle.groups[0].eventIds).toEqual(['kept', 'dropped']);
+    expect(bundle.topics[0].eventIds).toEqual(['dropped']);
+  });
+  it('keeps both versions\' sources and evidence, and the Wikidata id', () => {
+    expect(e.kept.sources).toEqual(['src_new', 'src_a']);
+    expect(e.kept.wikidata).toBe('Q1');
+    expect(bundle.claims[0].evidence.map((x) => x.note)).toEqual(['new point', 'old point']);
+  });
+  it('keeps the earlier date when the newer one is only vaguer, otherwise notes it', () => {
+    expect(e.kept.date).toEqual({ earliest: '1971-09', latest: '1971-11', precision: 'month' });
+    expect(e.moved.date.precision).toBe('day');
+    expect(e.moved.dateNote).toMatch(/earlier version gave 1922-06 to 1922-07/);
   });
 });

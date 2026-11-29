@@ -1,25 +1,27 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "console_ps5_launch",
-  "title": "PlayStation 5 launched",
-  "summary": "Sony launched the PS5; Sony reports more than 100M shipped as of 10 November 2026.",
+  "title": "PlayStation 5 launch",
+  "summary": "Sony launched the PS5 in seven markets (US, Canada, Mexico, Australia, New Zealand, Japan, South Korea), with other regions following on 19 Nov. SIE reports more than 100 million units as of 10 Nov 2026 (company-reported shipments, sell-in).",
   "field": "technology",
   "date": {
-    "earliest": 2020.833333,
-    "latest": 2020.915301,
-    "best": 2020.874317,
-    "precision": "month",
+    "earliest": 2020.863388,
+    "latest": 2020.86612,
+    "best": 2020.864754,
+    "precision": "day",
     "method": "documented",
     "sources": [
-      "src_maketecheasier_ps5",
-      "src_sie_business_data"
+      "src_sie_ps5_2020",
+      "src_sie_business_data",
+      "src_maketecheasier_ps5"
     ]
   },
   "topicIds": [],
-  "dateNote": "Day not in opened sources.",
+  "place": "United States, Japan and five other markets",
+  "dateNote": "The earlier version gave 2020-11.",
   "tags": [
     "gaming",
-    "consoles"
+    "console"
   ],
   "provenance": {
     "importedFrom": "research",

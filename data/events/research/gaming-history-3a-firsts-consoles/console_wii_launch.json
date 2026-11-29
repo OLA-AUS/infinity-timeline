@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_wii_launch",
+  "title": "Nintendo Wii launch",
+  "summary": "Nintendo released the Wii in North America first, then in Japan (2 Dec) and Europe (8 Dec). Nintendo reports 101.63 million units life-to-date (company-reported shipments, sell-in).",
+  "field": "technology",
+  "date": {
+    "earliest": 2006.882192,
+    "latest": 2006.884932,
+    "best": 2006.883562,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wikinews_wii",
+      "src_nintendo_ir_2007",
+      "src_nintendo_ir_hw"
+    ]
+  },
+  "topicIds": [],
+  "place": "North America",
+  "dateNote": "North American day from Wikinews; Japan and Europe days from Nintendo IR.",
+  "tags": [
+    "gaming",
+    "console"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

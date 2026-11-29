@@ -2,38 +2,56 @@
   "$schema": "../schema/topic.schema.json",
   "id": "first_video_game",
   "title": "What was the first video game?",
-  "question": "Which game counts as first, and should credit go to Higinbotham, the Spacewar! team led by Steve Russell, or Baer?",
-  "summary": "The answer depends on the definition. OXO preceded Tennis for Two, an analogue lab demo. Spacewar! spread between computers. Baer's Brown Box became the first commercial home console.",
+  "question": "Which game or machine should count as the first video game?",
+  "summary": "The answer depends on the definition used (computer game, electronic screen, moving graphics, home TV, or commercial product). The candidates date from 1950 to 1972.",
   "eventIds": [
+    "bertie_the_brain_1950",
+    "nimrod_1951",
+    "oxo_1952",
     "tennis_for_two_1958",
     "spacewar_1962",
     "brown_box_prototype",
-    "magnavox_odyssey_release"
+    "magnavox_odyssey_release",
+    "pong_arcade_1972"
   ],
   "claims": [
     {
       "id": "claim_tennis_for_two_first",
-      "text": "Tennis for Two, debuted at Brookhaven in 1958, was the first proper video game.",
+      "text": "Tennis for Two (1958) was the first video game.",
       "claimant": {
         "id": "claimant_cbc_news",
         "name": "CBC News",
         "kind": "publication",
-        "description": "Canadian public broadcaster",
+        "description": "Canadian public broadcaster (as in v1)",
         "source": "src_cbc_tennis_2008"
       },
       "madeAt": 2008,
-      "steelman": "First interactive game combining a computer, moving graphics on a display and handheld controllers, built for entertainment.",
-      "falsifiableBy": "An earlier documented game with moving graphics, display and controllers.",
+      "steelman": "It was an interactive game with moving graphics on an electronic display, built for entertainment and played by the public.",
+      "falsifiableBy": "An earlier interactive game with real-time moving graphics on an electronic display.",
       "evidence": [
         {
           "id": "claim_tennis_for_two_first_ev1",
+          "sourceId": "src_strong_timeline",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Museum timeline lists it among the earliest games. (1958 entry)"
+        },
+        {
+          "id": "claim_tennis_for_two_first_ev2",
+          "sourceId": "src_chm_1952",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "OXO: 'designed one of the earliest computer games' (1952). (1952 entry)"
+        },
+        {
+          "id": "claim_tennis_for_two_first_ev3",
           "sourceId": "src_cbc_tennis_2008",
           "direction": "for",
           "relevance": 0.7,
           "note": "Says it was first to feature moving graphics with computer, display and controller. (body)"
         },
         {
-          "id": "claim_tennis_for_two_first_ev2",
+          "id": "claim_tennis_for_two_first_ev4",
           "sourceId": "src_cbc_tennis_2008",
           "direction": "against",
           "relevance": 0.6,
@@ -43,26 +61,40 @@
     },
     {
       "id": "claim_baer_first",
-      "text": "Ralph Baer will be remembered as the inventor of the first video game.",
+      "text": "Ralph Baer's TV game work (Brown Box, then the Odyssey) produced the first game played on a television.",
       "claimant": {
-        "id": "claimant_smithsonian_national_museum_of_american_history",
-        "name": "Smithsonian National Museum of American History",
-        "kind": "institution",
-        "description": "US national museum holding Baer's prototypes",
+        "id": "claimant_ralph_baer",
+        "name": "Ralph Baer",
+        "kind": "person",
+        "description": "Engineer at Sanders Associates (died 2014)",
         "source": "src_si_baer_workshop"
       },
-      "steelman": "The Brown Box was the first multiplayer, multiprogram system for playing games on a home TV, and it became the first home console.",
-      "falsifiableBy": "An earlier TV-based interactive game system.",
+      "steelman": "The earlier games ran on oscilloscopes or computer CRTs; Baer's was the first raster TV-video game for consumers.",
+      "falsifiableBy": "Evidence of an earlier game that generated a TV video signal.",
       "evidence": [
         {
           "id": "claim_baer_first_ev1",
+          "sourceId": "src_si_odyssey_object",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Museum presents the Odyssey as the first home video game console. (object record)"
+        },
+        {
+          "id": "claim_baer_first_ev2",
+          "sourceId": "src_chm_1952",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "OXO showed its board on a 'cathode ray tube' in 1952. (1952 entry)"
+        },
+        {
+          "id": "claim_baer_first_ev3",
           "sourceId": "src_si_baer_group",
           "direction": "for",
           "relevance": 0.8,
           "note": "'a prototype for the first multiplayer, multiprogram video game system.' (description)"
         },
         {
-          "id": "claim_baer_first_ev2",
+          "id": "claim_baer_first_ev4",
           "sourceId": "src_cbc_tennis_2008",
           "direction": "against",
           "relevance": 0.6,
@@ -72,31 +104,130 @@
     },
     {
       "id": "claim_spacewar_first",
-      "stance": "refines",
-      "text": "Spacewar! (1962) is often cited as the first video game.",
+      "text": "Spacewar! (1962) was the first widely distributed and influential video game.",
       "claimant": {
-        "id": "claimant_jon_paul_dyson",
-        "name": "Jon-Paul Dyson",
-        "kind": "person",
-        "description": "Director, International Center for the History of Electronic Games, The Strong",
+        "id": "claimant_the_strong_national_museum_of_play",
+        "name": "The Strong National Museum of Play",
+        "kind": "institution",
+        "description": "US museum of play history (as in v1)",
         "source": "src_strong_dyson_ajp"
       },
-      "steelman": "First digital game to spread between installations and to inspire commercial games.",
-      "falsifiableBy": "An earlier digital game played at multiple sites.",
+      "steelman": "Earlier games stayed in one place; Spacewar! spread between institutions and inspired the first commercial games.",
+      "falsifiableBy": "Evidence that an earlier game was copied and played at several sites.",
       "evidence": [
         {
           "id": "claim_spacewar_first_ev1",
+          "sourceId": "src_strong_timeline",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Credits its spread across computer centres. (1962 entry)"
+        },
+        {
+          "id": "claim_spacewar_first_ev2",
+          "sourceId": "src_hoi_nimrod",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Nimrod was shown publicly in London and later in Berlin in 1951. (5/5/1951)"
+        },
+        {
+          "id": "claim_spacewar_first_ev3",
           "sourceId": "src_mobygames_galaxy",
           "direction": "for",
           "relevance": 0.5,
           "note": "The first arcade games were Spacewar! conversions. (description)"
         },
         {
-          "id": "claim_spacewar_first_ev2",
+          "id": "claim_spacewar_first_ev4",
           "sourceId": "src_cbc_tennis_2008",
           "direction": "against",
           "relevance": 0.6,
           "note": "Tennis for Two (1958) predates it. (body)"
+        }
+      ]
+    },
+    {
+      "id": "claim_oxo_first",
+      "text": "OXO (1952) on EDSAC was the first graphical computer game.",
+      "claimant": {
+        "id": "claimant_jeremy_norman_historyofinformation_com",
+        "name": "Jeremy Norman (HistoryofInformation.com)",
+        "kind": "person",
+        "description": "Bibliographer; editor of HistoryofInformation.com",
+        "source": "src_hoi_oxo"
+      },
+      "steelman": "It was software on a general-purpose stored-program computer that showed the game state on an electronic screen, not on light bulbs as Bertie and Nimrod did.",
+      "falsifiableBy": "An earlier documented game displayed on a CRT, or a definition that requires moving graphics.",
+      "evidence": [
+        {
+          "id": "claim_oxo_first_ev1",
+          "sourceId": "src_hoi_oxo",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'wrote Noughts and Crosses, the first graphical computer game' (1952 entry)"
+        },
+        {
+          "id": "claim_oxo_first_ev2",
+          "sourceId": "src_chm_1952",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'designed one of the earliest computer games'; board on a CRT. (1952 entry)"
+        },
+        {
+          "id": "claim_oxo_first_ev3",
+          "sourceId": "src_chm_1952",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "'Few outside of Cambridge ever played OXO.' Display was static. (1952 entry)"
+        },
+        {
+          "id": "claim_oxo_first_ev4",
+          "sourceId": "src_ct_kates",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Bertie (1950) came first: 'designing the first digital game-playing machine'. (Kates entry)"
+        }
+      ]
+    },
+    {
+      "id": "claim_nimrod_first",
+      "text": "Nimrod (1951) was the first digital computer designed specifically to play a game.",
+      "claimant": {
+        "id": "claimant_jeremy_norman_historyofinformation_com",
+        "name": "Jeremy Norman (HistoryofInformation.com)",
+        "kind": "person",
+        "description": "Bibliographer; editor of HistoryofInformation.com",
+        "source": "src_hoi_nimrod"
+      },
+      "steelman": "It was an electronic digital computer built only to play a game, and the public played it at a national exhibition.",
+      "falsifiableBy": "An earlier digital computer built only for game play; Bertie the Brain (1950) is the main challenge.",
+      "evidence": [
+        {
+          "id": "claim_nimrod_first_ev1",
+          "sourceId": "src_hoi_nimrod",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'The First Special Purpose Digital Computer Designed to Play a Game' (5/5/1951)"
+        },
+        {
+          "id": "claim_nimrod_first_ev2",
+          "sourceId": "src_tna_nimrod",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Ferranti booklet survives; catalogue dates it 'c1951?'. (ref. 1996.10/3/2/2171)"
+        },
+        {
+          "id": "claim_nimrod_first_ev3",
+          "sourceId": "src_ct_kates",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Bertie 'exhibited in August 1950 at the Canadian National Exhibition'. (Kates entry)"
+        },
+        {
+          "id": "claim_nimrod_first_ev4",
+          "sourceId": "src_mobygames_bertie",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "'Built for the 1950 Canadian National Exhibition' (description)"
         }
       ]
     }

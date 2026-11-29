@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "console_xbox_launch",
-  "title": "Microsoft Xbox launched",
-  "summary": "Microsoft's first console went on sale in North America.",
+  "title": "Microsoft Xbox launch",
+  "summary": "Microsoft entered the console market with the Xbox in North America. Microsoft does not report lifetime console unit sales.",
   "field": "technology",
   "date": {
     "earliest": 2001.871233,
@@ -11,14 +11,18 @@
     "precision": "day",
     "method": "documented",
     "sources": [
+      "src_ms_xbox_2001",
+      "src_ms_xbox360_2005",
+      "src_geekwire_xbox_2015",
       "src_talkesport_xbox25"
     ]
   },
   "topicIds": [],
   "place": "North America",
+  "dateNote": "Microsoft's press release of 15 Nov 2001 reports the Xbox in stores across North America that day.",
   "tags": [
     "gaming",
-    "consoles"
+    "console"
   ],
   "provenance": {
     "importedFrom": "research",

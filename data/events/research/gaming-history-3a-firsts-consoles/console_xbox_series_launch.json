@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "console_xbox_series_launch",
-  "title": "Xbox Series X and Series S launched",
-  "summary": "Microsoft launched two models worldwide on the same day.",
+  "title": "Xbox Series X and Series S launch",
+  "summary": "Microsoft launched two consoles worldwide on the same day; it does not report lifetime units.",
   "field": "technology",
   "date": {
     "earliest": 2020.857923,
@@ -11,14 +11,15 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_xbox_wire_2020"
+      "src_xbox_wire_2020",
+      "src_variety_xbox_2018"
     ]
   },
   "topicIds": [],
   "place": "Worldwide",
   "tags": [
     "gaming",
-    "consoles"
+    "console"
   ],
   "provenance": {
     "importedFrom": "research",

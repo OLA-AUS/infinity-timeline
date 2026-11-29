@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "bertie_the_brain_1950",
+  "title": "Bertie the Brain at the Canadian National Exhibition",
+  "summary": "Josef Kates's tic-tac-toe machine let visitors play against a computer, with the board shown by light bulbs, not a screen.",
+  "field": "technology",
+  "date": {
+    "earliest": 1950.580822,
+    "latest": 1950.665753,
+    "best": 1950.623288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ct_kates",
+      "src_mobygames_bertie"
+    ]
+  },
+  "topicIds": [
+    "first_video_game"
+  ],
+  "place": "Toronto, Canada",
+  "dateNote": "Sources give August 1950; exact days not confirmed.",
+  "tags": [
+    "gaming",
+    "first"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

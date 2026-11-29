@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "console_ps4_launch",
-  "title": "PlayStation 4 launched",
-  "summary": "Sony launched the PS4 in North America; Sony reports more than 117M shipped.",
+  "title": "PlayStation 4 launch",
+  "summary": "Sony released the PS4 in North America first, then in Europe from 29 Nov 2013. SIE reports more than 117 million units as of 30 Jun 2022 (company-reported shipments, sell-in).",
   "field": "technology",
   "date": {
     "earliest": 2013.871233,
@@ -11,15 +11,17 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_psnshop_generations",
-      "src_sie_business_data"
+      "src_sie_ps4_2014",
+      "src_sie_business_data",
+      "src_psnshop_generations"
     ]
   },
   "topicIds": [],
   "place": "North America",
+  "dateNote": "Inferred from SIE's sales-data collection start dates (NA 11/15/13, EU 11/29/13).",
   "tags": [
     "gaming",
-    "consoles"
+    "console"
   ],
   "provenance": {
     "importedFrom": "research",

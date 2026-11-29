@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "console_ps1_launch",
-  "title": "Sony PlayStation launched",
-  "summary": "Sony launched the PlayStation in Japan; Sony reports more than 102.4M shipped.",
+  "title": "PlayStation launch",
+  "summary": "Sony released the CD-based PlayStation in Japan. SIE reports more than 102.4 million units as of 31 Mar 2012 (company-reported shipments, sell-in).",
   "field": "technology",
   "date": {
     "earliest": 1994.920548,
@@ -12,16 +12,17 @@
     "method": "documented",
     "sources": [
       "src_playstation_1994",
-      "src_gamespot_ps_evolution",
-      "src_sie_business_data"
+      "src_britannica_playstation",
+      "src_sie_business_data",
+      "src_gamespot_ps_evolution"
     ]
   },
   "topicIds": [],
   "place": "Japan",
-  "dateNote": "Sony lists later launches on 9 Sep and 29 Sep 1995.",
+  "dateNote": "Britannica: December 1994. The day comes from the v1 Sony source.",
   "tags": [
     "gaming",
-    "consoles"
+    "console"
   ],
   "provenance": {
     "importedFrom": "research",

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_n64_launch",
+  "title": "Nintendo 64 launch",
+  "summary": "Nintendo released the Nintendo 64 in Japan. Nintendo reports 32.93 million units life-to-date (company-reported shipments, sell-in).",
+  "field": "technology",
+  "date": {
+    "earliest": 1996.47541,
+    "latest": 1996.478142,
+    "best": 1996.476776,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nintendo_eu_history",
+      "src_nintendo_ir_hw"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "dateNote": "Nintendo of Europe gives 23 June; one secondary site gives 21 June, which is not used.",
+  "tags": [
+    "gaming",
+    "console"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-11-29"
+  }
+}

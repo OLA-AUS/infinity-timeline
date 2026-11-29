@@ -10,6 +10,7 @@
     "import:research": "node scripts/import-research.mjs",
     "check:sources": "node scripts/check-sources.mjs",
     "check:qids": "node scripts/check-qids.mjs",
+    "merge:bundle": "node scripts/merge-bundle.mjs",
     "flag:links": "node scripts/flag-link-dates.mjs",
     "validate:data": "node scripts/validate-data.mjs",
     "import:ww2": "node scripts/import-wikidata-ww2.mjs",
