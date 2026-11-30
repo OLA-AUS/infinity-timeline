@@ -2,7 +2,7 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "dvd_sales_peak_2005",
   "title": "US DVD sales peak",
-  "summary": "According to DEG figures relayed by Cord Cutters News, US DVD sales peaked in 2005 at over $16 billion. Other reports citing DEG put the peak in 2006, so the year is disputed.",
+  "summary": "US consumer spending on DVD purchases peaked in the mid-2000s. DEG-based sources give $16.3 billion (2005) or $16.6 billion (2006) as the high point.",
   "field": "economics",
   "date": {
     "earliest": 2005,
@@ -11,6 +11,7 @@
     "precision": "year",
     "method": "documented",
     "sources": [
+      "src_sec_image_10q_2007",
       "src_cordcutters_deg_2024"
     ]
   },
@@ -19,8 +20,7 @@
   "dateNote": "The opened source relays a DEG figure of 'over $16 billion' for 2005. Billboard and the Lions Gate 10-K give $16.3B for 2005, and the Hollywood Reporter gives $16.6B for 2006; all three were read in search-result text, not opened. Do not treat the peak year or amount as settled.",
   "tags": [
     "dvd",
-    "physical-media",
-    "industry-reported"
+    "physical_media"
   ],
   "provenance": {
     "importedFrom": "research",

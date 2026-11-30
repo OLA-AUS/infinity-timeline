@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mp3_iso_standard_1993",
+  "title": "MPEG-1 Audio standard ISO/IEC 11172-3 published",
+  "summary": "ISO and IEC published ISO/IEC 11172-3, the MPEG-1 audio coding standard for digital storage media at about 1.5 Mbit/s.",
+  "field": "technology",
+  "date": {
+    "earliest": 1993.580822,
+    "latest": 1993.665753,
+    "best": 1993.623288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_iso_11172_3"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "ISO catalogue lists Edition 1 as 1993-08. A search listing showed stage 60.60 (published) on 1993-08-12, but that date was not in the fetched text.",
+  "tags": [
+    "mp3",
+    "standards"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

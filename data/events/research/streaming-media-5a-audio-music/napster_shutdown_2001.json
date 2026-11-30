@@ -2,15 +2,16 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "napster_shutdown_2001",
   "title": "Napster network goes offline",
-  "summary": "Napster stopped file transfers in early July 2001 while trying to meet a court-ordered filtering requirement, and on 11 July Judge Patel ordered it to stay offline until filtering was fully effective.",
+  "summary": "Napster's file-sharing service went offline on 2 July 2001 under a copyright injunction. A ruling by Judge Marilyn Hall Patel then kept it offline until its filtering blocked all infringing transfers.",
   "field": "technology",
   "date": {
-    "earliest": 2001.49589,
-    "latest": 2001.526027,
-    "best": 2001.510959,
+    "earliest": 2001.49863,
+    "latest": 2001.50137,
+    "best": 2001.5,
     "precision": "day",
     "method": "documented",
     "sources": [
+      "src_cbs_napster_2001",
       "src_rollingstone_napster_2001",
       "src_register_napster_2001",
       "src_ebsco_napster"
@@ -18,11 +19,12 @@
   },
   "topicIds": [],
   "place": "United States",
-  "dateNote": "Sources disagree. Rolling Stone (July 2001) says offline 'since the beginning of the month'. EBSCO says 1 July. 11 July is the date of Patel's stay-offline order. AP via CBS News (12 Jul 2001) says 'down since July 2', and Reuters also gives 2 July; both were read in search-result text, not opened.",
+  "dateNote": "AP (via CBS News, 12 Jul 2001): down since 2 July; Reuters also gives 2 July. Judge Patel's order to stay offline was on 11 July (Rolling Stone), which some references give as the shutdown date; EBSCO gives 1 July. The earlier version used the range 1-11 July.",
   "tags": [
     "napster",
-    "court",
-    "piracy"
+    "piracy",
+    "litigation",
+    "court"
   ],
   "provenance": {
     "importedFrom": "research",

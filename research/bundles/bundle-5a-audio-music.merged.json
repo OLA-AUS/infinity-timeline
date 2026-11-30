@@ -1,8 +1,174 @@
 {
  "bundle": "streaming-media-5a-audio-music",
  "researchedAt": "2026-11-30",
- "scope": "delta run 5a-c: Napster launch/shutdown, industry-reported streaming and physical-media milestones, podcasting milestones; new or corrected items only",
+ "scope": "Third delta run (5a-d): URL fixes, artist-pay and piracy evidence, date corrections; only new or corrected items.",
  "sources": [
+  {
+   "id": "src_cordcutters_deg_2024",
+   "title": "DVD & Blu-ray Sales Plummet Over 93% Since 2005 Peak, Dipping Below $1 Billion in 2024",
+   "type": "journalism",
+   "authors": [
+    "Luke Bouma"
+   ],
+   "publisher": "Cord Cutters News",
+   "publishedAt": 2025,
+   "url": "https://cordcuttersnews.com/dvd-blu-ray-sales-plummet-over-93-since-2005-peak-dipping-below-1-billion-in-2024/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "URL corrected to plain ASCII. Trade news site reporting DEG/Omdia year-end figures, so not independent of DEG."
+  },
+  {
+   "id": "src_wapo_last_blockbuster_2019",
+   "title": "'The Last Blockbuster on the Planet!!!!' is in Oregon, and it's not going away",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "The Washington Post",
+   "publishedAt": 2019,
+   "url": "https://www.washingtonpost.com/business/2019/03/07/video-store-australia-closed-now-one-oregon-is-last-blockbuster-planet/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "URL corrected to plain ASCII. Byline not shown in the fetched text."
+  },
+  {
+   "id": "src_mu_cma_2022",
+   "title": "Musicians' Union response to the CMA music and streaming market study interim report",
+   "type": "primary_document",
+   "authors": [
+    "Musicians' Union"
+   ],
+   "publisher": "Competition and Markets Authority (published submission)",
+   "publishedAt": 2022,
+   "url": "https://assets.publishing.service.gov.uk/media/6322017fd3bf7f33d6200ca8/Musicians__Union_21.9.22.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "UK musicians' trade union (self-stated 32,000 members); runs #FixStreaming with the Ivors Academy. Interested party, so cite as claimant."
+  },
+  {
+   "id": "src_zentner_2006",
+   "title": "Measuring the Effect of File Sharing on Music Purchases",
+   "type": "peer_reviewed",
+   "authors": [
+    "Alejandro Zentner"
+   ],
+   "publisher": "Journal of Law and Economics 49(1):63-90, University of Chicago Press",
+   "publishedAt": 2006,
+   "url": "https://econpapers.repec.org/article/ucpjlawec/y_3a2006_3av_3a49_3ai_3a1_3ap_3a63-90.htm",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Abstract read on the EconPapers record. Data: 2001 European cross-section of 15,000 people, with instrumental variables."
+  },
+  {
+   "id": "src_rob_waldfogel_2006",
+   "title": "Piracy on the High C's: Music Downloading, Sales Displacement, and Social Welfare in a Sample of College Students",
+   "type": "peer_reviewed",
+   "authors": [
+    "Rafael Rob",
+    "Joel Waldfogel"
+   ],
+   "publisher": "NBER Working Paper 10874 (2004); published in Journal of Law and Economics 49(1):29-62 (2006)",
+   "publishedAt": 2006,
+   "url": "https://www.nber.org/papers/w10874",
+   "isbn": null,
+   "doi": "10.3386/w10874",
+   "funders": [],
+   "notes": "Opened the NBER and EconPapers records; the fetched text cut off before the abstract. The DOI is for the NBER working paper."
+  },
+  {
+   "id": "src_ec_displacement_2017",
+   "title": "Study on estimating displacement rates of copyrighted content in the EU",
+   "type": "primary_document",
+   "authors": [
+    "Ecorys"
+   ],
+   "publisher": "European Commission, DG GROW newsroom",
+   "publishedAt": 2017,
+   "url": "https://ec.europa.eu/newsroom/growth/items/604502",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "European Commission"
+   ],
+   "notes": "Study by the consultancy Ecorys, commissioned by the Commission. Survey of approximately 30,000 people in six EU Member States (DE, FR, PL, ES, SE, UK), run Sept-Oct 2013 per EDRi; the EC newsroom reports 2014 piracy rates, so the survey dates need checking. The full report (van der Ende, Poort et al., May 2015, 306 pp., doi 10.2780/26736) is in the University of Amsterdam repository; press coverage quotes its conclusion that 'the results do not show robust statistical evidence of displacement of sales by online copyright infringements', except for recent top films (checked by search on import, 30 Nov 2026)."
+  },
+  {
+   "id": "src_zhen_2022",
+   "title": "Career challenges facing musicians in the United States",
+   "type": "peer_reviewed",
+   "authors": [
+    "Ying Zhen"
+   ],
+   "publisher": "Journal of Cultural Economics 46:519-540, Springer",
+   "publishedAt": 2022,
+   "url": "https://link.springer.com/article/10.1007/s10824-022-09442-x",
+   "isbn": null,
+   "doi": "10.1007/s10824-022-09442-x",
+   "funders": [],
+   "notes": "Based on the 2018 MIRA/Princeton Survey Research Center survey of 1,227 musicians, run in partnership with MusiCares (Recording Academy charity). A correction was published on 28 July 2022."
+  },
+  {
+   "id": "src_cbs_napster_2001",
+   "title": "Napster Still Offline",
+   "type": "journalism",
+   "authors": [
+    "Associated Press"
+   ],
+   "publisher": "CBS News",
+   "publishedAt": 2001,
+   "url": "https://www.cbsnews.com/news/napster-still-offline/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "AP wire story dated 12 July 2001."
+  },
+  {
+   "id": "src_prn_serial_2014",
+   "title": "This American Life's New Podcast, Serial, Begins with Season One on October 3, 2014",
+   "type": "primary_document",
+   "authors": [
+    "This American Life"
+   ],
+   "publisher": "PR Newswire",
+   "publishedAt": 2014,
+   "url": "https://www.prnewswire.com/news-releases/this-american-lifes-new-podcast-serial-begins-with-season-one-on-october-3-2014-275808091.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Producer's own press release, dated 19 Sep 2014."
+  },
+  {
+   "id": "src_iso_11172_3",
+   "title": "ISO/IEC 11172-3:1993 Coding of moving pictures and associated audio for digital storage media at up to about 1,5 Mbit/s, Part 3: Audio",
+   "type": "primary_document",
+   "authors": [
+    "ISO/IEC JTC 1/SC 29"
+   ],
+   "publisher": "International Organization for Standardization",
+   "publishedAt": 1993,
+   "url": "https://www.iso.org/standard/22412.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "ISO catalogue page: Edition 1, 1993-08; last confirmed in 2021."
+  },
+  {
+   "id": "src_sec_image_10q_2007",
+   "title": "Image Entertainment Inc. Form 10-Q for quarter ended 31 December 2006",
+   "type": "primary_document",
+   "authors": [
+    "Image Entertainment, Inc."
+   ],
+   "publisher": "US Securities and Exchange Commission (EDGAR)",
+   "publishedAt": 2007,
+   "url": "https://www.sec.gov/Archives/edgar/data/0000216324/000136231007000164/c70213e10vq.htm",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Filed 2007-02-14 by a DVD distributor (has a stake in the market). Repeats DEG figures, so not independent of DEG."
+  },
   {
    "id": "src_ebsco_napster",
    "title": "Napster Is Released (Research Starters)",
@@ -88,34 +254,6 @@
    "doi": null,
    "funders": [],
    "notes": "Recorded-music industry body, so the figures are industry-reported. Published 24 Apr 2018, covering 2017."
-  },
-  {
-   "id": "src_cordcutters_deg_2024",
-   "title": "DVD & Blu-ray Sales Plummet Over 93% Since 2005 Peak, Dipping Below $1 Billion in 2024",
-   "type": "journalism",
-   "authors": [
-    "Luke Bouma"
-   ],
-   "publisher": "Cord Cutters News",
-   "publishedAt": 2025,
-   "url": "https://cordcuttersnews.com/dvd-blu-ray-sales-plummet-over-93-since-2005-peak-dipping-below-1-billion-in-2024/",
-   "isbn": null,
-   "doi": null,
-   "funders": [],
-   "notes": "Niche outlet relaying DEG (an industry-funded trade group) data; secondhand. DEG primary not opened."
-  },
-  {
-   "id": "src_wapo_last_blockbuster_2019",
-   "title": "Video store in Australia closed; now one in Oregon is last Blockbuster on the planet",
-   "type": "journalism",
-   "authors": [],
-   "publisher": "The Washington Post",
-   "publishedAt": 2019,
-   "url": "https://www.washingtonpost.com/business/2019/03/07/video-store-australia-closed-now-one-oregon-is-last-blockbuster-planet/",
-   "isbn": null,
-   "doi": null,
-   "funders": [],
-   "notes": "Dated 7 Mar 2019. Perth store to close 31 March; Bend became the last US store in July 2018."
   },
   {
    "id": "src_podnews_first_feed",
@@ -678,6 +816,105 @@
  ],
  "events": [
   {
+   "id": "napster_shutdown_2001",
+   "title": "Napster network goes offline",
+   "summary": "Napster's file-sharing service went offline on 2 July 2001 under a copyright injunction. A ruling by Judge Marilyn Hall Patel then kept it offline until its filtering blocked all infringing transfers.",
+   "field": "technology",
+   "kind": "conflict",
+   "date": {
+    "earliest": "2001-07-02",
+    "latest": "2001-07-02",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "AP (via CBS News, 12 Jul 2001): down since 2 July; Reuters also gives 2 July. Judge Patel's order to stay offline was on 11 July (Rolling Stone), which some references give as the shutdown date; EBSCO gives 1 July. The earlier version used the range 1-11 July.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_cbs_napster_2001",
+    "src_rollingstone_napster_2001",
+    "src_register_napster_2001",
+    "src_ebsco_napster"
+   ],
+   "tags": [
+    "napster",
+    "piracy",
+    "litigation",
+    "court"
+   ]
+  },
+  {
+   "id": "serial_podcast_2014",
+   "title": "Serial podcast debuts",
+   "summary": "This American Life's podcast Serial, hosted by Sarah Koenig, released its first two episodes on iTunes on 3 October 2014.",
+   "field": "culture",
+   "kind": "release",
+   "date": {
+    "earliest": "2014-10-03",
+    "latest": "2014-10-03",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "PR Newswire release of 19 Sep 2014 announces the 3 Oct 2014 release at 10am ET. The earlier version gave 2014-09 to 2014-11.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_prn_serial_2014",
+    "src_cnn_serial_2014"
+   ],
+   "tags": [
+    "podcasting",
+    "serial"
+   ]
+  },
+  {
+   "id": "dvd_sales_peak_2005",
+   "title": "US DVD sales peak",
+   "summary": "US consumer spending on DVD purchases peaked in the mid-2000s. DEG-based sources give $16.3 billion (2005) or $16.6 billion (2006) as the high point.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2005",
+    "latest": "2005",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "The opened source relays a DEG figure of 'over $16 billion' for 2005. Billboard and the Lions Gate 10-K give $16.3B for 2005, and the Hollywood Reporter gives $16.6B for 2006; all three were read in search-result text, not opened. Do not treat the peak year or amount as settled.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_sec_image_10q_2007",
+    "src_cordcutters_deg_2024"
+   ],
+   "tags": [
+    "dvd",
+    "physical_media"
+   ]
+  },
+  {
+   "id": "mp3_iso_standard_1993",
+   "title": "MPEG-1 Audio standard ISO/IEC 11172-3 published",
+   "summary": "ISO and IEC published ISO/IEC 11172-3, the MPEG-1 audio coding standard for digital storage media at about 1.5 Mbit/s.",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "1993-08",
+    "latest": "1993-08",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "ISO catalogue lists Edition 1 as 1993-08. A search listing showed stage 60.60 (published) on 1993-08-12, but that date was not in the fetched text.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_iso_11172_3"
+   ],
+   "tags": [
+    "mp3",
+    "standards"
+   ]
+  },
+  {
    "id": "napster_launch_1999",
    "title": "Napster launches",
    "summary": "Shawn Fanning released Napster, a peer-to-peer service for finding and swapping MP3 files using a central index.",
@@ -698,32 +935,6 @@
    "tags": [
     "napster",
     "p2p",
-    "piracy"
-   ]
-  },
-  {
-   "id": "napster_shutdown_2001",
-   "title": "Napster network goes offline",
-   "summary": "Napster stopped file transfers in early July 2001 while trying to meet a court-ordered filtering requirement, and on 11 July Judge Patel ordered it to stay offline until filtering was fully effective.",
-   "field": "technology",
-   "kind": "conflict",
-   "date": {
-    "earliest": "2001-07-01",
-    "latest": "2001-07-11",
-    "precision": "day"
-   },
-   "end": null,
-   "dateNote": "Sources disagree. Rolling Stone (July 2001) says offline 'since the beginning of the month'. EBSCO says 1 July. 11 July is the date of Patel's stay-offline order. AP via CBS News (12 Jul 2001) says 'down since July 2', and Reuters also gives 2 July; both were read in search-result text, not opened.",
-   "place": "United States",
-   "wikidata": null,
-   "sources": [
-    "src_rollingstone_napster_2001",
-    "src_register_napster_2001",
-    "src_ebsco_napster"
-   ],
-   "tags": [
-    "napster",
-    "court",
     "piracy"
    ]
   },
@@ -797,30 +1008,6 @@
    "tags": [
     "ifpi",
     "streaming",
-    "industry-reported"
-   ]
-  },
-  {
-   "id": "dvd_sales_peak_2005",
-   "title": "US DVD sales peak",
-   "summary": "According to DEG figures relayed by Cord Cutters News, US DVD sales peaked in 2005 at over $16 billion. Other reports citing DEG put the peak in 2006, so the year is disputed.",
-   "field": "economics",
-   "kind": "milestone",
-   "date": {
-    "earliest": "2005",
-    "latest": "2005",
-    "precision": "year"
-   },
-   "end": null,
-   "dateNote": "The opened source relays a DEG figure of 'over $16 billion' for 2005. Billboard and the Lions Gate 10-K give $16.3B for 2005, and the Hollywood Reporter gives $16.6B for 2006; all three were read in search-result text, not opened. Do not treat the peak year or amount as settled.",
-   "place": "United States",
-   "wikidata": null,
-   "sources": [
-    "src_cordcutters_deg_2024"
-   ],
-   "tags": [
-    "dvd",
-    "physical-media",
     "industry-reported"
    ]
   },
@@ -943,29 +1130,6 @@
    "tags": [
     "podcasting",
     "language"
-   ]
-  },
-  {
-   "id": "serial_podcast_2014",
-   "title": "Serial podcast debuts",
-   "summary": "Serial, hosted by Sarah Koenig, became the fastest podcast to reach 5 million iTunes downloads (Nov 2014, per Apple), and CNN estimated 40 million downloads by 23 Dec 2014.",
-   "field": "culture",
-   "kind": "release",
-   "date": {
-    "earliest": "2014-09",
-    "latest": "2014-11",
-    "precision": "month"
-   },
-   "end": null,
-   "dateNote": "A This American Life press release (PR Newswire, 19 Sep 2014) scheduled the first two episodes for iTunes on Friday 3 Oct 2014 and names Serial as a WBEZ Chicago production; it was read in search-result text, not opened. The opened CNN source says only 'in the fall'. Download figures: 5M (Apple, Nov 2014); 40M (CNN estimate, 23 Dec 2014); 3.4M average per episode (as of 22 Dec 2014).",
-   "place": "United States",
-   "wikidata": null,
-   "sources": [
-    "src_cnn_serial_2014"
-   ],
-   "tags": [
-    "podcasting",
-    "serial"
    ]
   },
   {
@@ -1704,6 +1868,25 @@
  ],
  "groups": [
   {
+   "id": "digital_music_services",
+   "title": "Digital music services",
+   "description": "Formats, standards and services that moved recorded music online, from early streaming and MP3 to stores and subscription streaming.",
+   "eventIds": [
+    "mp3_iso_standard_1993",
+    "progressive_networks_founded_1994",
+    "realaudio_release_1995",
+    "mp3_name_chosen_1995",
+    "napster_launch_1999",
+    "music_genome_project_2000",
+    "itunes_music_store_launch_2003",
+    "pandora_launch_2005",
+    "spotify_founded_2006",
+    "spotify_launch_2008",
+    "spotify_us_launch_2011",
+    "apple_music_launch_2015"
+   ]
+  },
+  {
    "id": "physical_media_decline",
    "title": "Physical media decline",
    "description": "The decline of discs and video rental against streaming, using industry-reported figures.",
@@ -1746,23 +1929,6 @@
    ]
   },
   {
-   "id": "digital_music_services",
-   "title": "Digital music services, 1994–2015",
-   "description": "Founding and launch dates of the main download and streaming services, plus the naming of the MP3 format.",
-   "eventIds": [
-    "progressive_networks_founded_1994",
-    "realaudio_release_1995",
-    "mp3_name_chosen_1995",
-    "music_genome_project_2000",
-    "itunes_music_store_launch_2003",
-    "pandora_launch_2005",
-    "spotify_founded_2006",
-    "spotify_launch_2008",
-    "spotify_us_launch_2011",
-    "apple_music_launch_2015"
-   ]
-  },
-  {
    "id": "streaming_pay_inquiries",
    "title": "Inquiries and campaigns on streaming pay",
    "description": "Official inquiries, commissioned studies, campaigns and company reports on how streaming revenue reaches musicians.",
@@ -1789,6 +1955,23 @@
  ],
  "topics": [
   {
+   "id": "streaming_artist_pay",
+   "title": "Does streaming pay artists fairly?",
+   "question": "Do music streaming services and the deals behind them pay performers and songwriters fairly?",
+   "eventIds": [
+    "umaw_justice_at_spotify_2020",
+    "dcms_economics_of_music_streaming_2021",
+    "ipo_music_creators_earnings_2021",
+    "cma_music_streaming_study_2022",
+    "spotify_loud_clear_2026",
+    "living_wage_for_musicians_act_2025",
+    "riaa_2024_streaming_84_percent",
+    "spotify_q3_2026_306m_subscribers",
+    "riaa_2025_vinyl_cd_wholesale"
+   ],
+   "summary": "Unions, campaigns and US legislators such as Rep. Rashida Tlaib argue streaming pays most musicians too little, while Spotify and labels point to growing payouts and more artists earning. UK parliamentary, IPO and CMA inquiries examined how streaming revenue is split and reached differing conclusions on remedies."
+  },
+  {
    "id": "first_internet_stream",
    "title": "First internet radio or live stream",
    "question": "What was the first internet radio or live stream?",
@@ -1802,23 +1985,6 @@
    "summary": "The competing claims use different definitions: a downloadable talk show, a live band on the MBone, a major band, or a full-time station simulcast."
   },
   {
-   "id": "streaming_artist_pay",
-   "title": "Streaming and artist pay",
-   "question": "Does streaming pay artists fairly?",
-   "eventIds": [
-    "riaa_2024_streaming_84_percent",
-    "living_wage_for_musicians_act_2025",
-    "spotify_q3_2026_306m_subscribers",
-    "riaa_2025_vinyl_cd_wholesale",
-    "umaw_justice_at_spotify_2020",
-    "dcms_economics_of_music_streaming_2021",
-    "ipo_music_creators_earnings_2021",
-    "cma_music_streaming_study_2022",
-    "spotify_loud_clear_2026"
-   ],
-   "summary": "Spotify says streaming restored industry growth, while legislators and a musicians' union say per-stream pay is too low. No independent study was opened in this run."
-  },
-  {
    "id": "piracy_and_music_sales",
    "title": "File sharing and record sales",
    "question": "Did file sharing reduce record sales?",
@@ -1829,6 +1995,215 @@
   }
  ],
  "claims": [
+  {
+   "id": "claim_mu_brokenrecord",
+   "topicId": "streaming_artist_pay",
+   "parentClaimId": "claim_lwma_streaming_underpays",
+   "stance": "supports",
+   "text": "Streaming revenue is not shared fairly with musicians, and for most it cannot sustain a career without changes to copyright law or market structure.",
+   "claimant": {
+    "name": "Musicians' Union (UK)",
+    "kind": "group",
+    "wikidata": null,
+    "description": "UK musicians' trade union; co-runs #FixStreaming with the Ivors Academy and backed the #BrokenRecord campaign.",
+    "source": "src_mu_cma_2022"
+   },
+   "madeAt": "2022-09",
+   "steelman": "Fixed subscription prices and more artists mean per-stream value falls. The CMA interim update put recording artists' share of streaming revenue at 16% for 2017-2021 (AEPO-ARTIS puts it at 13% after recoupment), so most performers earn little.",
+   "falsifiableBy": "Independent data showing that a substantial share of non-superstar UK performers earn a living wage mainly from streaming.",
+   "evidence": [
+    {
+     "sourceId": "src_mu_cma_2022",
+     "direction": "for",
+     "relevance": 0.5,
+     "locator": "p.2, 'The dominance of the majors' (quoting CMA interim report)",
+     "note": "MU quotes CMA: for all but the most popular artists cannot sustain a living"
+    },
+    {
+     "sourceId": "src_zhen_2022",
+     "direction": "for",
+     "relevance": 0.3,
+     "locator": "Abstract",
+     "note": "for 61% of musicians this is not sufficient to meet living expenses"
+    }
+   ]
+  },
+  {
+   "id": "claim_cma_not_competition_problem",
+   "topicId": "streaming_artist_pay",
+   "evidence": [
+    {
+     "sourceId": "src_mu_cma_2022",
+     "direction": "against",
+     "relevance": 0.4,
+     "locator": "p.4, 'The CMA's conclusion'",
+     "note": "MU disputes CMA: 'We would refute this'"
+    },
+    {
+     "sourceId": "src_cma_exec_summary_2022",
+     "direction": "for",
+     "relevance": 0.7,
+     "locator": "para. 22",
+     "note": "Attributes outcomes to factors 'more inherent to how music streaming works'."
+    },
+    {
+     "sourceId": "src_cma_press_2022",
+     "direction": "for",
+     "relevance": 0.6,
+     "locator": "para. 3",
+     "note": "Neither labels nor services likely 'making significant excess profits' to share."
+    },
+    {
+     "sourceId": "src_dcms_press_2021",
+     "direction": "against",
+     "relevance": 0.5,
+     "locator": "section on CMA referral",
+     "note": "Committee cited 'deep concerns' about the majors' unassailable market position."
+    }
+   ],
+   "parentClaimId": "claim_lwma_streaming_underpays",
+   "stance": "refines",
+   "text": "Many creators struggle to earn a sustainable income from streaming, but this is not the result of ineffective competition, and a CMA intervention would not release more money to pay them.",
+   "claimant": {
+    "name": "Competition and Markets Authority",
+    "kind": "institution",
+    "wikidata": null,
+    "description": "UK statutory competition regulator.",
+    "source": "src_cma_press_2022"
+   },
+   "madeAt": 2022,
+   "steelman": "Low median pay comes from an oversupply of new and back-catalogue music and audiences clustering on few artists, not from label or platform excess profits, so restructuring the market would not raise pay.",
+   "falsifiableBy": "Evidence of sustained excess profits at majors or streaming services, or of collusion holding down royalty or publishing shares."
+  },
+  {
+   "id": "claim_lwma_streaming_underpays",
+   "topicId": "streaming_artist_pay",
+   "evidence": [
+    {
+     "sourceId": "src_zhen_2022",
+     "direction": "for",
+     "relevance": 0.3,
+     "locator": "Abstract (music income overall, not streaming-specific)",
+     "note": "not sufficient to meet living expenses"
+    },
+    {
+     "sourceId": "src_dcms_press_2021",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "section 'Pitiful returns from streaming'",
+     "note": "Committee found performers receive 'only a small portion of streaming revenue'."
+    },
+    {
+     "sourceId": "src_ipo_mce_2021",
+     "direction": "for",
+     "relevance": 0.6,
+     "locator": "Foreword, p. 4",
+     "note": "IPO commissioned it 'to deliver robust and independent evidence'; see ch. 5–6 for earnings data."
+    },
+    {
+     "sourceId": "src_cma_exec_summary_2022",
+     "direction": "against",
+     "relevance": 0.6,
+     "locator": "para. 24",
+     "note": "CMA 'has not found evidence of substantial and sustained excess profits by the majors'."
+    },
+    {
+     "sourceId": "src_tlaib_lwma_2025",
+     "direction": "for",
+     "relevance": "Claimant figures",
+     "locator": "para 2",
+     "note": "2025 release: 'average per-stream royalty around $0.003'; Mar 2024 Tlaib/Bowman release proposed 'a penny per stream'."
+    },
+    {
+     "sourceId": "src_spotify_q3_2026",
+     "direction": "against",
+     "relevance": "Company-reported scale",
+     "locator": "Executive Summary",
+     "note": "306M Premium Subscribers on its own metric; this is about scale, not per-artist pay."
+    }
+   ],
+   "parentClaimId": null,
+   "stance": null,
+   "text": "Streaming pays musicians too little per stream, so a new artist royalty fund is needed.",
+   "claimant": {
+    "name": "Rep. Rashida Tlaib with United Musicians and Allied Workers",
+    "kind": "government",
+    "wikidata": null,
+    "description": "Bill sponsor and the union that co-wrote the bill",
+    "source": "src_tlaib_lwma_2025"
+   },
+   "madeAt": "2025",
+   "steelman": "Spotify pays rights holders per stream, so artists with modest audiences earn little even as total streaming revenue grows.",
+   "falsifiableBy": "Independent evidence that typical working musicians earn a living wage from streaming."
+  },
+  {
+   "id": "claim_file_sharing_reduced_record_sales",
+   "topicId": "piracy_and_music_sales",
+   "evidence": [
+    {
+     "sourceId": "src_zentner_2006",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "Abstract, JLE 49(1):63-90",
+     "note": "peer-to-peer usage reduces the probability of buying music by 30 percent"
+    },
+    {
+     "sourceId": "src_rob_waldfogel_2006",
+     "direction": "for",
+     "relevance": 0.6,
+     "locator": "Abstract (IDEAS/RePEc), JLE 49(1):29-62; 2003 US college-student sample",
+     "note": "Each album download reduces purchases by about 0.2 in our sample"
+    },
+    {
+     "sourceId": "src_ec_displacement_2017",
+     "direction": "against",
+     "relevance": 0.6,
+     "locator": "Newsroom summary, 'Results' (25 Sep 2017)",
+     "note": "displacement of legal by illegal consumption is difficult to estimate"
+    },
+    {
+     "sourceId": "src_napster_9th_cir_amended",
+     "direction": "for",
+     "relevance": 0.5,
+     "locator": "slip op. pp. 4233–4235",
+     "note": "Upholds finding that Napster 'reduces audio CD sales among college students' (Jay, Fine reports)."
+    },
+    {
+     "sourceId": "src_napster_9th_cir_amended",
+     "direction": "against",
+     "relevance": 0.2,
+     "locator": "slip op. p. 4235",
+     "note": "Fader report: file-sharing 'stimulates more audio CD sales than it displaces'; court gave it little weight."
+    },
+    {
+     "sourceId": "src_liebowitz_2006",
+     "direction": "for",
+     "relevance": "Peer-reviewed",
+     "locator": "abstract",
+     "note": "'a fairly close linkage between changes in file sharing and changes in record sales'"
+    },
+    {
+     "sourceId": "src_ogs_2007",
+     "direction": "against",
+     "relevance": "Peer-reviewed counter-study",
+     "locator": "JPE 115(1):1-42, abstract (SSRN 961830 / EconPapers)",
+     "note": "Download effect on sales 'statistically indistinguishable from zero'."
+    }
+   ],
+   "parentClaimId": null,
+   "stance": null,
+   "text": "File sharing substantially reduced record sales after 1999.",
+   "claimant": {
+    "name": "Stan J. Liebowitz",
+    "kind": "person",
+    "wikidata": null,
+    "description": "Economist, UT Dallas",
+    "source": "src_liebowitz_2006"
+   },
+   "madeAt": "2006",
+   "steelman": "Sales fell as file sharing rose, and other explanations (prices, income, substitutes) do not fit the timing.",
+   "falsifiableBy": "Credible causal estimates showing near-zero displacement of sales by downloads."
+  },
   {
    "id": "claim_spotify_streaming_sustains_careers",
    "topicId": "streaming_artist_pay",
@@ -1905,60 +2280,6 @@
    "falsifiableBy": "Independent data showing falling median artist income from recordings despite streaming growth."
   },
   {
-   "id": "claim_lwma_streaming_underpays",
-   "topicId": "streaming_artist_pay",
-   "evidence": [
-    {
-     "sourceId": "src_dcms_press_2021",
-     "direction": "for",
-     "relevance": 0.8,
-     "locator": "section 'Pitiful returns from streaming'",
-     "note": "Committee found performers receive 'only a small portion of streaming revenue'."
-    },
-    {
-     "sourceId": "src_ipo_mce_2021",
-     "direction": "for",
-     "relevance": 0.6,
-     "locator": "Foreword, p. 4",
-     "note": "IPO commissioned it 'to deliver robust and independent evidence'; see ch. 5–6 for earnings data."
-    },
-    {
-     "sourceId": "src_cma_exec_summary_2022",
-     "direction": "against",
-     "relevance": 0.6,
-     "locator": "para. 24",
-     "note": "CMA 'has not found evidence of substantial and sustained excess profits by the majors'."
-    },
-    {
-     "sourceId": "src_tlaib_lwma_2025",
-     "direction": "for",
-     "relevance": "Claimant figures",
-     "locator": "para 2",
-     "note": "2025 release: 'average per-stream royalty around $0.003'; Mar 2024 Tlaib/Bowman release proposed 'a penny per stream'."
-    },
-    {
-     "sourceId": "src_spotify_q3_2026",
-     "direction": "against",
-     "relevance": "Company-reported scale",
-     "locator": "Executive Summary",
-     "note": "306M Premium Subscribers on its own metric; this is about scale, not per-artist pay."
-    }
-   ],
-   "parentClaimId": null,
-   "stance": null,
-   "text": "Streaming pays musicians too little per stream, so a new artist royalty fund is needed.",
-   "claimant": {
-    "name": "Rep. Rashida Tlaib with United Musicians and Allied Workers",
-    "kind": "government",
-    "wikidata": null,
-    "description": "Bill sponsor and the union that co-wrote the bill",
-    "source": "src_tlaib_lwma_2025"
-   },
-   "madeAt": "2025",
-   "steelman": "Spotify pays rights holders per stream, so artists with modest audiences earn little even as total streaming revenue grows.",
-   "falsifiableBy": "Independent evidence that typical working musicians earn a living wage from streaming."
-  },
-  {
    "id": "claim_dcms_streaming_reset",
    "topicId": "streaming_artist_pay",
    "parentClaimId": "claim_lwma_streaming_underpays",
@@ -1988,46 +2309,6 @@
      "relevance": 0.6,
      "locator": "paras. 6–7",
      "note": "CMA saw no competition fix; split of revenues left as 'a matter for Government'."
-    }
-   ]
-  },
-  {
-   "id": "claim_cma_not_competition_problem",
-   "topicId": "streaming_artist_pay",
-   "parentClaimId": "claim_lwma_streaming_underpays",
-   "stance": "refines",
-   "text": "Many creators struggle to earn a sustainable income from streaming, but this is not the result of ineffective competition, and a CMA intervention would not release more money to pay them.",
-   "claimant": {
-    "name": "Competition and Markets Authority",
-    "kind": "institution",
-    "wikidata": null,
-    "description": "UK statutory competition regulator.",
-    "source": "src_cma_press_2022"
-   },
-   "madeAt": 2022,
-   "steelman": "Low median pay comes from an oversupply of new and back-catalogue music and audiences clustering on few artists, not from label or platform excess profits, so restructuring the market would not raise pay.",
-   "falsifiableBy": "Evidence of sustained excess profits at majors or streaming services, or of collusion holding down royalty or publishing shares.",
-   "evidence": [
-    {
-     "sourceId": "src_cma_exec_summary_2022",
-     "direction": "for",
-     "relevance": 0.7,
-     "locator": "para. 22",
-     "note": "Attributes outcomes to factors 'more inherent to how music streaming works'."
-    },
-    {
-     "sourceId": "src_cma_press_2022",
-     "direction": "for",
-     "relevance": 0.6,
-     "locator": "para. 3",
-     "note": "Neither labels nor services likely 'making significant excess profits' to share."
-    },
-    {
-     "sourceId": "src_dcms_press_2021",
-     "direction": "against",
-     "relevance": 0.5,
-     "locator": "section on CMA referral",
-     "note": "Committee cited 'deep concerns' about the majors' unassailable market position."
     }
    ]
   },
@@ -2070,53 +2351,6 @@
      "note": "Company-reported: 'more than 1,500 artists generated over $1 million' in 2025."
     }
    ]
-  },
-  {
-   "id": "claim_file_sharing_reduced_record_sales",
-   "topicId": "piracy_and_music_sales",
-   "evidence": [
-    {
-     "sourceId": "src_napster_9th_cir_amended",
-     "direction": "for",
-     "relevance": 0.5,
-     "locator": "slip op. pp. 4233–4235",
-     "note": "Upholds finding that Napster 'reduces audio CD sales among college students' (Jay, Fine reports)."
-    },
-    {
-     "sourceId": "src_napster_9th_cir_amended",
-     "direction": "against",
-     "relevance": 0.2,
-     "locator": "slip op. p. 4235",
-     "note": "Fader report: file-sharing 'stimulates more audio CD sales than it displaces'; court gave it little weight."
-    },
-    {
-     "sourceId": "src_liebowitz_2006",
-     "direction": "for",
-     "relevance": "Peer-reviewed",
-     "locator": "abstract",
-     "note": "'a fairly close linkage between changes in file sharing and changes in record sales'"
-    },
-    {
-     "sourceId": "src_ogs_2007",
-     "direction": "against",
-     "relevance": "Peer-reviewed counter-study",
-     "locator": "JPE 115(1):1-42, abstract (SSRN 961830 / EconPapers)",
-     "note": "Download effect on sales 'statistically indistinguishable from zero'."
-    }
-   ],
-   "parentClaimId": null,
-   "stance": null,
-   "text": "File sharing substantially reduced record sales after 1999.",
-   "claimant": {
-    "name": "Stan J. Liebowitz",
-    "kind": "person",
-    "wikidata": null,
-    "description": "Economist, UT Dallas",
-    "source": "src_liebowitz_2006"
-   },
-   "madeAt": "2006",
-   "steelman": "Sales fell as file sharing rose, and other explanations (prices, income, substitutes) do not fit the timing.",
-   "falsifiableBy": "Credible causal estimates showing near-zero displacement of sales by downloads."
   },
   {
    "id": "claim_itr_first_internet_radio_show",
@@ -2311,6 +2545,20 @@
   }
  ],
  "openQuestions": [
+  "DCMS HC 50 report not opened (bot-blocked): https://publications.parliament.uk/pa/cm5802/cmselect/cmcumeds/50/50.pdf and https://committees.parliament.uk/publications/6739/documents/72525/default/ ; no paragraph-located evidence added.",
+  "Spotify launch 7 Oct 2008 seen only in search snippets (rsms.me quoting Spotify press release; Music Business Research blog citing Spotify post 'We've only just begun!'); spotify_launch_2008 not corrected.",
+  "Hammersley article https://www.theguardian.com/media/2004/feb/12/broadcasting.digitalmedia rejected by fetch tool; podcasting_term_hammersley_2004 and podcasting group update not sent; secondary sources give 11, 12 or 13 Feb 2004.",
+  "RIAA U.S. Sales Database https://www.riaa.com/u-s-sales-database/ not opened; secondary sources (UPI 2022; Statista) report CD peak in 2000 at 942.5M units shipped; us_cd_sales_peak not added.",
+  "DEG primary not opened; Hollywood Reporter (DEG 2006: $16.6B vs $16.3B) and Billboard (2005: $16.3B) were found but blocked.",
+  "Wikidata items not opened (fetch tool rejected wikidata.org URLs; search budget exhausted); no Q-ids sent for Napster, iTunes Store, Spotify, Apple Music, RealAudio, Pandora, Serial, Blockbuster, MP3 or podcast.",
+  "Helper-reported, unverified by me: IPO Music Creators' Earnings 2021 (opened front matter only) gives about GBP 0.011 average per stream (p.16), 37% earning GBP 5,000 or less from music in 2019 (p.17), top 0.1% of tracks over 40% of streams (p.18), audio streaming 6% of creators' earnings (ch.5).",
+  "Helper-reported, unverified: MIRA 2018 survey (Krueger and Zhen) says streaming was 1.5% of musicians' overall music income (p.1), median streaming income about $100 (p.18).",
+  "Helper-reported, unverified: Watson, Watson and Tompkins, Journal of Cultural Economy, doi 10.1080/17530350.2022.2087720: streaming 30% of independent artists' royalty income in 2018, up from 12% in 2016.",
+  "Helper found no US Copyright Office report (2018-2026) measuring musicians' streaming income.",
+  "Rob and Waldfogel abstract (IDEAS/RePEc) gives about 0.2 albums displaced per download and says downloading cut per-capita spending on 1999-2003 hit albums from $126 to $100 while raising consumer welfare by $70; the Danaher, Smith and Telang review (Innovation Policy and the Economy, doi 10.1086/674020; page blocked) was not opened.",
+  "EDRi (20 Sep 2017) reports the EC displacement study was finalised in 2015 with public funds and released after MEP Julia Reda's July 2017 freedom-of-information request; EDRi page not opened by me, so not listed as a source.",
+  "digital_music_services group eventIds reconstructed from known imported ids; check against stored group before merging.",
+  "MU's own #BrokenRecord or #FixStreaming campaign page not opened; MU CMA submission used instead.",
   "Napster shutdown day: AP via CBS News (https://www.cbsnews.com/news/napster-still-offline/, 12 Jul 2001) reports 'Napster's service has been down since July 2'. A separate AP story and a Reuters report also say offline since 2 July. All were read in search-result text; my fetch of the CBS page rendered metadata only. Open one to narrow the range to 2001-07-02.",
   "Napster launch: The Register (2004, not opened) says May 1999; no contemporary 1999 news opened.",
   "podcasting_term_hammersley_2004 not sent: the Guardian URL could not be fetched in this run; reopen https://www.theguardian.com/media/2004/feb/12/broadcasting.digitalmedia.",
@@ -2346,6 +2594,7 @@
   "Napster opinion: only caption opened; court findings on market harm not quoted. RIAA statements on piracy not opened.",
   "Wikidata: no Q-ids opened; all set to null. Links left empty: no causal link verified.",
   "Merged with the earlier version on import: restored 16 sources from the earlier version: src_std_livestreaming, src_wxyc_first, src_savetz_mbone, src_radiosurvivor_itr, src_cypherpunks_sciencefriday, src_apple_podcasts_2005, src_riaa_2024, src_riaa_2025, src_spotify_q3_2026, src_spotify_audio_first, src_napster_9th_cir, src_blockbuster_10k_2011, src_ogs_2007, src_liebowitz_2006, src_waldfogel_2012, src_tlaib_lwma_2025; restored 14 events from the earlier version: internet_talk_radio_geek_of_the_week_1993, science_friday_live_internet_1993, severe_tire_damage_mbone_1993, wxyc_internet_simulcast_1994, rolling_stones_mbone_1994, am_records_v_napster_2001, itunes_adds_podcasts_2005, spotify_gimlet_anchor_2019, riaa_2024_streaming_84_percent, vinyl_outsells_cds_us_2024, riaa_2025_vinyl_cd_wholesale, blockbuster_chapter11_2010, living_wage_for_musicians_act_2025, spotify_q3_2026_306m_subscribers; restored 6 claims from the earlier version: claim_itr_first_internet_radio_show, claim_std_first_band_live_internet, claim_stones_first_band_mbone, claim_wxyc_first_station_simulcast, claim_spotify_piracy_grip, claim_supply_not_reduced; restored 3 topics from the earlier version: first_internet_stream, streaming_artist_pay, piracy_and_music_sales; restored 4 groups from the earlier version: internet_radio_firsts, music_streaming, physical_media_decline, podcasting.",
-  "Merged with the earlier version on import: restored 32 sources from the earlier version: src_apple_itms_2003, src_apple_music_2015, src_spotify_f1_2018, src_npr_spotify_us_2011, src_gale_realnetworks, src_pandora_s1_2011, src_fraunhofer_mp3_30, src_register_mp3_2005, src_napster_9th_cir_amended, src_dcms_press_2021, src_cma_exec_summary_2022, src_cma_press_2022, src_ipo_mce_2021, src_leeds_mce_2021, src_spotify_loud_clear_2026, src_techcrunch_umaw_2020, src_std_livestreaming, src_wxyc_first, src_savetz_mbone, src_radiosurvivor_itr, src_cypherpunks_sciencefriday, src_apple_podcasts_2005, src_riaa_2024, src_riaa_2025, src_spotify_q3_2026, src_spotify_audio_first, src_napster_9th_cir, src_blockbuster_10k_2011, src_ogs_2007, src_liebowitz_2006, src_waldfogel_2012, src_tlaib_lwma_2025; restored 29 events from the earlier version: progressive_networks_founded_1994, realaudio_release_1995, mp3_name_chosen_1995, music_genome_project_2000, itunes_music_store_launch_2003, pandora_launch_2005, spotify_founded_2006, spotify_launch_2008, spotify_us_launch_2011, apple_music_launch_2015, umaw_justice_at_spotify_2020, dcms_economics_of_music_streaming_2021, ipo_music_creators_earnings_2021, cma_music_streaming_study_2022, spotify_loud_clear_2026, internet_talk_radio_geek_of_the_week_1993, science_friday_live_internet_1993, severe_tire_damage_mbone_1993, wxyc_internet_simulcast_1994, rolling_stones_mbone_1994, am_records_v_napster_2001, itunes_adds_podcasts_2005, spotify_gimlet_anchor_2019, riaa_2024_streaming_84_percent, vinyl_outsells_cds_us_2024, riaa_2025_vinyl_cd_wholesale, blockbuster_chapter11_2010, living_wage_for_musicians_act_2025, spotify_q3_2026_306m_subscribers; restored 12 claims from the earlier version: claim_spotify_streaming_sustains_careers, claim_lwma_streaming_underpays, claim_dcms_streaming_reset, claim_cma_not_competition_problem, claim_umaw_penny_per_stream, claim_file_sharing_reduced_record_sales, claim_itr_first_internet_radio_show, claim_std_first_band_live_internet, claim_stones_first_band_mbone, claim_wxyc_first_station_simulcast, claim_spotify_piracy_grip, claim_supply_not_reduced; restored 3 topics from the earlier version: first_internet_stream, streaming_artist_pay, piracy_and_music_sales; restored 3 groups from the earlier version: digital_music_services, streaming_pay_inquiries, internet_radio_firsts."
+  "Merged with the earlier version on import: restored 32 sources from the earlier version: src_apple_itms_2003, src_apple_music_2015, src_spotify_f1_2018, src_npr_spotify_us_2011, src_gale_realnetworks, src_pandora_s1_2011, src_fraunhofer_mp3_30, src_register_mp3_2005, src_napster_9th_cir_amended, src_dcms_press_2021, src_cma_exec_summary_2022, src_cma_press_2022, src_ipo_mce_2021, src_leeds_mce_2021, src_spotify_loud_clear_2026, src_techcrunch_umaw_2020, src_std_livestreaming, src_wxyc_first, src_savetz_mbone, src_radiosurvivor_itr, src_cypherpunks_sciencefriday, src_apple_podcasts_2005, src_riaa_2024, src_riaa_2025, src_spotify_q3_2026, src_spotify_audio_first, src_napster_9th_cir, src_blockbuster_10k_2011, src_ogs_2007, src_liebowitz_2006, src_waldfogel_2012, src_tlaib_lwma_2025; restored 29 events from the earlier version: progressive_networks_founded_1994, realaudio_release_1995, mp3_name_chosen_1995, music_genome_project_2000, itunes_music_store_launch_2003, pandora_launch_2005, spotify_founded_2006, spotify_launch_2008, spotify_us_launch_2011, apple_music_launch_2015, umaw_justice_at_spotify_2020, dcms_economics_of_music_streaming_2021, ipo_music_creators_earnings_2021, cma_music_streaming_study_2022, spotify_loud_clear_2026, internet_talk_radio_geek_of_the_week_1993, science_friday_live_internet_1993, severe_tire_damage_mbone_1993, wxyc_internet_simulcast_1994, rolling_stones_mbone_1994, am_records_v_napster_2001, itunes_adds_podcasts_2005, spotify_gimlet_anchor_2019, riaa_2024_streaming_84_percent, vinyl_outsells_cds_us_2024, riaa_2025_vinyl_cd_wholesale, blockbuster_chapter11_2010, living_wage_for_musicians_act_2025, spotify_q3_2026_306m_subscribers; restored 12 claims from the earlier version: claim_spotify_streaming_sustains_careers, claim_lwma_streaming_underpays, claim_dcms_streaming_reset, claim_cma_not_competition_problem, claim_umaw_penny_per_stream, claim_file_sharing_reduced_record_sales, claim_itr_first_internet_radio_show, claim_std_first_band_live_internet, claim_stones_first_band_mbone, claim_wxyc_first_station_simulcast, claim_spotify_piracy_grip, claim_supply_not_reduced; restored 3 topics from the earlier version: first_internet_stream, streaming_artist_pay, piracy_and_music_sales; restored 3 groups from the earlier version: digital_music_services, streaming_pay_inquiries, internet_radio_firsts.",
+  "Merged with the earlier version on import: restored 43 sources from the earlier version: src_ebsco_napster, src_rollingstone_napster_2001, src_register_napster_2001, src_riaa_2016, src_musicweek_ifpi_2016, src_ifpi_gmr_2018, src_podnews_first_feed, src_harvard_gazette_podcast_2011, src_upi_woty_2005, src_cnn_serial_2014, src_edison_infinite_dial_2026, src_apple_itms_2003, src_apple_music_2015, src_spotify_f1_2018, src_npr_spotify_us_2011, src_gale_realnetworks, src_pandora_s1_2011, src_fraunhofer_mp3_30, src_register_mp3_2005, src_napster_9th_cir_amended, src_dcms_press_2021, src_cma_exec_summary_2022, src_cma_press_2022, src_ipo_mce_2021, src_leeds_mce_2021, src_spotify_loud_clear_2026, src_techcrunch_umaw_2020, src_std_livestreaming, src_wxyc_first, src_savetz_mbone, src_radiosurvivor_itr, src_cypherpunks_sciencefriday, src_apple_podcasts_2005, src_riaa_2024, src_riaa_2025, src_spotify_q3_2026, src_spotify_audio_first, src_napster_9th_cir, src_blockbuster_10k_2011, src_ogs_2007, src_liebowitz_2006, src_waldfogel_2012, src_tlaib_lwma_2025; dvd_sales_peak_2005: kept the earlier, more precise date (2005); restored 39 events from the earlier version: napster_launch_1999, riaa_streaming_majority_us_2016, ifpi_digital_overtakes_physical_2015, ifpi_streaming_largest_global_source_2017, dvd_sales_under_1bn_2024, last_blockbuster_bend, first_rss_audio_enclosure_feed_2001, open_source_lydon_2003, podcast_word_of_the_year_2005, infinite_dial_2026_podcasts, progressive_networks_founded_1994, realaudio_release_1995, mp3_name_chosen_1995, music_genome_project_2000, itunes_music_store_launch_2003, pandora_launch_2005, spotify_founded_2006, spotify_launch_2008, spotify_us_launch_2011, apple_music_launch_2015, umaw_justice_at_spotify_2020, dcms_economics_of_music_streaming_2021, ipo_music_creators_earnings_2021, cma_music_streaming_study_2022, spotify_loud_clear_2026, internet_talk_radio_geek_of_the_week_1993, science_friday_live_internet_1993, severe_tire_damage_mbone_1993, wxyc_internet_simulcast_1994, rolling_stones_mbone_1994, am_records_v_napster_2001, itunes_adds_podcasts_2005, spotify_gimlet_anchor_2019, riaa_2024_streaming_84_percent, vinyl_outsells_cds_us_2024, riaa_2025_vinyl_cd_wholesale, blockbuster_chapter11_2010, living_wage_for_musicians_act_2025, spotify_q3_2026_306m_subscribers; restored 9 claims from the earlier version: claim_spotify_streaming_sustains_careers, claim_dcms_streaming_reset, claim_umaw_penny_per_stream, claim_itr_first_internet_radio_show, claim_std_first_band_live_internet, claim_stones_first_band_mbone, claim_wxyc_first_station_simulcast, claim_spotify_piracy_grip, claim_supply_not_reduced; restored 2 topics from the earlier version: first_internet_stream, piracy_and_music_sales; restored 5 groups from the earlier version: physical_media_decline, music_streaming, podcasting, streaming_pay_inquiries, internet_radio_firsts."
  ]
 }
