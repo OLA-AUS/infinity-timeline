@@ -51,3 +51,4 @@ From `bundle-5a-audio-music.delta-5a-b.md` (85 pasted citation links removed). P
   - Sections 2–3 of the brief (RIAA 2016, IFPI, DVD peak, Bend, podcasting).
   - The Musicians' Union, Zentner, and Rob & Waldfogel.
   - Wikidata ids.
+- **Link checks (30 Nov):** Parliament's DCMS release, the Pandora S-1 and the Spotify F-1 block automatic checks. All three were confirmed by search: Knight's quote, the S-1's 'conceived in 2000… in 2005 we launched' and the F-1 filed 28 Feb 2018.
