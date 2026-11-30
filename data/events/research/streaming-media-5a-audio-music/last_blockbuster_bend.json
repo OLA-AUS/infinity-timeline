@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "last_blockbuster_bend",
+  "title": "Bend, Oregon store becomes the last Blockbuster",
+  "summary": "The Blockbuster store in Bend, Oregon, already the last in the US since July 2018, became the last one in the world when the Perth, Australia store closed.",
+  "field": "culture",
+  "date": {
+    "earliest": 2019.169863,
+    "latest": 2019.246575,
+    "best": 2019.208219,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wapo_last_blockbuster_2019"
+    ]
+  },
+  "topicIds": [],
+  "place": "Bend, Oregon, United States",
+  "dateNote": "Harding announced it on Monday 4 Mar 2019, and the Perth store's closure was set for 31 Mar 2019 (Washington Post, 7 Mar 2019).",
+  "tags": [
+    "blockbuster",
+    "video-rental",
+    "physical-media"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

@@ -1,21 +1,157 @@
 {
   "$schema": "../schema/topic.schema.json",
   "id": "streaming_artist_pay",
-  "title": "Streaming and artist pay",
-  "question": "Does streaming pay artists fairly?",
-  "summary": "Spotify says streaming restored industry growth, while legislators and a musicians' union say per-stream pay is too low. No independent study was opened in this run.",
+  "title": "Does streaming pay artists fairly?",
+  "question": "Do music streaming services and the deals behind them pay performers and songwriters fairly?",
+  "summary": "Unions, campaigns and US legislators such as Rep. Rashida Tlaib argue streaming pays most musicians too little, while Spotify and labels point to growing payouts and more artists earning. UK parliamentary, IPO and CMA inquiries examined how streaming revenue is split and reached differing conclusions on remedies.",
   "eventIds": [
-    "riaa_2024_streaming_84_percent",
-    "living_wage_for_musicians_act_2025",
-    "spotify_q3_2026_306m_subscribers",
-    "riaa_2025_vinyl_cd_wholesale",
     "umaw_justice_at_spotify_2020",
     "dcms_economics_of_music_streaming_2021",
     "ipo_music_creators_earnings_2021",
     "cma_music_streaming_study_2022",
-    "spotify_loud_clear_2026"
+    "spotify_loud_clear_2026",
+    "living_wage_for_musicians_act_2025",
+    "riaa_2024_streaming_84_percent",
+    "spotify_q3_2026_306m_subscribers",
+    "riaa_2025_vinyl_cd_wholesale"
   ],
   "claims": [
+    {
+      "id": "claim_mu_brokenrecord",
+      "parentClaimId": "claim_lwma_streaming_underpays",
+      "stance": "supports",
+      "text": "Streaming revenue is not shared fairly with musicians, and for most it cannot sustain a career without changes to copyright law or market structure.",
+      "claimant": {
+        "id": "claimant_musicians_union_uk",
+        "name": "Musicians' Union (UK)",
+        "kind": "institution",
+        "description": "UK musicians' trade union; co-runs #FixStreaming with the Ivors Academy and backed the #BrokenRecord campaign.",
+        "source": "src_mu_cma_2022"
+      },
+      "madeAt": "2022-09",
+      "steelman": "Fixed subscription prices and more artists mean per-stream value falls. The CMA interim update put recording artists' share of streaming revenue at 16% for 2017-2021 (AEPO-ARTIS puts it at 13% after recoupment), so most performers earn little.",
+      "falsifiableBy": "Independent data showing that a substantial share of non-superstar UK performers earn a living wage mainly from streaming.",
+      "evidence": [
+        {
+          "id": "claim_mu_brokenrecord_ev1",
+          "sourceId": "src_mu_cma_2022",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "MU quotes CMA: for all but the most popular artists cannot sustain a living (p.2, 'The dominance of the majors' (quoting CMA interim report))"
+        },
+        {
+          "id": "claim_mu_brokenrecord_ev2",
+          "sourceId": "src_zhen_2022",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "for 61% of musicians this is not sufficient to meet living expenses (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_cma_not_competition_problem",
+      "parentClaimId": "claim_lwma_streaming_underpays",
+      "stance": "refines",
+      "text": "Many creators struggle to earn a sustainable income from streaming, but this is not the result of ineffective competition, and a CMA intervention would not release more money to pay them.",
+      "claimant": {
+        "id": "claimant_competition_and_markets_authority",
+        "name": "Competition and Markets Authority",
+        "kind": "institution",
+        "description": "UK statutory competition regulator.",
+        "source": "src_cma_press_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "Low median pay comes from an oversupply of new and back-catalogue music and audiences clustering on few artists, not from label or platform excess profits, so restructuring the market would not raise pay.",
+      "falsifiableBy": "Evidence of sustained excess profits at majors or streaming services, or of collusion holding down royalty or publishing shares.",
+      "evidence": [
+        {
+          "id": "claim_cma_not_competition_problem_ev1",
+          "sourceId": "src_mu_cma_2022",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "MU disputes CMA: 'We would refute this' (p.4, 'The CMA's conclusion')"
+        },
+        {
+          "id": "claim_cma_not_competition_problem_ev2",
+          "sourceId": "src_cma_exec_summary_2022",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Attributes outcomes to factors 'more inherent to how music streaming works'. (para. 22)"
+        },
+        {
+          "id": "claim_cma_not_competition_problem_ev3",
+          "sourceId": "src_cma_press_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Neither labels nor services likely 'making significant excess profits' to share. (para. 3)"
+        },
+        {
+          "id": "claim_cma_not_competition_problem_ev4",
+          "sourceId": "src_dcms_press_2021",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Committee cited 'deep concerns' about the majors' unassailable market position. (section on CMA referral)"
+        }
+      ]
+    },
+    {
+      "id": "claim_lwma_streaming_underpays",
+      "text": "Streaming pays musicians too little per stream, so a new artist royalty fund is needed.",
+      "claimant": {
+        "id": "claimant_rep_rashida_tlaib_with_united_musicians_and_allied_workers",
+        "name": "Rep. Rashida Tlaib with United Musicians and Allied Workers",
+        "kind": "government",
+        "description": "Bill sponsor and the union that co-wrote the bill",
+        "source": "src_tlaib_lwma_2025"
+      },
+      "madeAt": "2025",
+      "steelman": "Spotify pays rights holders per stream, so artists with modest audiences earn little even as total streaming revenue grows.",
+      "falsifiableBy": "Independent evidence that typical working musicians earn a living wage from streaming.",
+      "evidence": [
+        {
+          "id": "claim_lwma_streaming_underpays_ev1",
+          "sourceId": "src_zhen_2022",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "not sufficient to meet living expenses (Abstract (music income overall, not streaming-specific))"
+        },
+        {
+          "id": "claim_lwma_streaming_underpays_ev2",
+          "sourceId": "src_dcms_press_2021",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Committee found performers receive 'only a small portion of streaming revenue'. (section 'Pitiful returns from streaming')"
+        },
+        {
+          "id": "claim_lwma_streaming_underpays_ev3",
+          "sourceId": "src_ipo_mce_2021",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "IPO commissioned it 'to deliver robust and independent evidence'; see ch. 5–6 for earnings data. (Foreword, p. 4)"
+        },
+        {
+          "id": "claim_lwma_streaming_underpays_ev4",
+          "sourceId": "src_cma_exec_summary_2022",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "CMA 'has not found evidence of substantial and sustained excess profits by the majors'. (para. 24)"
+        },
+        {
+          "id": "claim_lwma_streaming_underpays_ev5",
+          "sourceId": "src_tlaib_lwma_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Claimant figures: 2025 release: 'average per-stream royalty around $0.003'; Mar 2024 Tlaib/Bowman release proposed 'a penny per stream'. (para 2)"
+        },
+        {
+          "id": "claim_lwma_streaming_underpays_ev6",
+          "sourceId": "src_spotify_q3_2026",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Company-reported scale: 306M Premium Subscribers on its own metric; this is about scale, not per-artist pay. (Executive Summary)"
+        }
+      ]
+    },
     {
       "id": "claim_spotify_streaming_sustains_careers",
       "text": "Paid on-demand streaming restored music-industry growth and supports artists.",
@@ -89,57 +225,6 @@
       ]
     },
     {
-      "id": "claim_lwma_streaming_underpays",
-      "text": "Streaming pays musicians too little per stream, so a new artist royalty fund is needed.",
-      "claimant": {
-        "id": "claimant_rep_rashida_tlaib_with_united_musicians_and_allied_workers",
-        "name": "Rep. Rashida Tlaib with United Musicians and Allied Workers",
-        "kind": "government",
-        "description": "Bill sponsor and the union that co-wrote the bill",
-        "source": "src_tlaib_lwma_2025"
-      },
-      "madeAt": "2025",
-      "steelman": "Spotify pays rights holders per stream, so artists with modest audiences earn little even as total streaming revenue grows.",
-      "falsifiableBy": "Independent evidence that typical working musicians earn a living wage from streaming.",
-      "evidence": [
-        {
-          "id": "claim_lwma_streaming_underpays_ev1",
-          "sourceId": "src_dcms_press_2021",
-          "direction": "for",
-          "relevance": 0.8,
-          "note": "Committee found performers receive 'only a small portion of streaming revenue'. (section 'Pitiful returns from streaming')"
-        },
-        {
-          "id": "claim_lwma_streaming_underpays_ev2",
-          "sourceId": "src_ipo_mce_2021",
-          "direction": "for",
-          "relevance": 0.6,
-          "note": "IPO commissioned it 'to deliver robust and independent evidence'; see ch. 5–6 for earnings data. (Foreword, p. 4)"
-        },
-        {
-          "id": "claim_lwma_streaming_underpays_ev3",
-          "sourceId": "src_cma_exec_summary_2022",
-          "direction": "against",
-          "relevance": 0.6,
-          "note": "CMA 'has not found evidence of substantial and sustained excess profits by the majors'. (para. 24)"
-        },
-        {
-          "id": "claim_lwma_streaming_underpays_ev4",
-          "sourceId": "src_tlaib_lwma_2025",
-          "direction": "for",
-          "relevance": 0.5,
-          "note": "Claimant figures: 2025 release: 'average per-stream royalty around $0.003'; Mar 2024 Tlaib/Bowman release proposed 'a penny per stream'. (para 2)"
-        },
-        {
-          "id": "claim_lwma_streaming_underpays_ev5",
-          "sourceId": "src_spotify_q3_2026",
-          "direction": "against",
-          "relevance": 0.5,
-          "note": "Company-reported scale: 306M Premium Subscribers on its own metric; this is about scale, not per-artist pay. (Executive Summary)"
-        }
-      ]
-    },
-    {
       "id": "claim_dcms_streaming_reset",
       "parentClaimId": "claim_lwma_streaming_underpays",
       "stance": "supports",
@@ -168,45 +253,6 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "CMA saw no competition fix; split of revenues left as 'a matter for Government'. (paras. 6–7)"
-        }
-      ]
-    },
-    {
-      "id": "claim_cma_not_competition_problem",
-      "parentClaimId": "claim_lwma_streaming_underpays",
-      "stance": "refines",
-      "text": "Many creators struggle to earn a sustainable income from streaming, but this is not the result of ineffective competition, and a CMA intervention would not release more money to pay them.",
-      "claimant": {
-        "id": "claimant_competition_and_markets_authority",
-        "name": "Competition and Markets Authority",
-        "kind": "institution",
-        "description": "UK statutory competition regulator.",
-        "source": "src_cma_press_2022"
-      },
-      "madeAt": 2022,
-      "steelman": "Low median pay comes from an oversupply of new and back-catalogue music and audiences clustering on few artists, not from label or platform excess profits, so restructuring the market would not raise pay.",
-      "falsifiableBy": "Evidence of sustained excess profits at majors or streaming services, or of collusion holding down royalty or publishing shares.",
-      "evidence": [
-        {
-          "id": "claim_cma_not_competition_problem_ev1",
-          "sourceId": "src_cma_exec_summary_2022",
-          "direction": "for",
-          "relevance": 0.7,
-          "note": "Attributes outcomes to factors 'more inherent to how music streaming works'. (para. 22)"
-        },
-        {
-          "id": "claim_cma_not_competition_problem_ev2",
-          "sourceId": "src_cma_press_2022",
-          "direction": "for",
-          "relevance": 0.6,
-          "note": "Neither labels nor services likely 'making significant excess profits' to share. (para. 3)"
-        },
-        {
-          "id": "claim_cma_not_competition_problem_ev3",
-          "sourceId": "src_dcms_press_2021",
-          "direction": "against",
-          "relevance": 0.5,
-          "note": "Committee cited 'deep concerns' about the majors' unassailable market position. (section on CMA referral)"
         }
       ]
     },

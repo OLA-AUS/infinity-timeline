@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "infinite_dial_2026_podcasts",
+  "title": "Infinite Dial 2026 estimates 58% monthly US podcast reach",
+  "summary": "Edison Research's 2026 survey estimated that 58% of Americans aged 12+ consumed a podcast in the past month and 45% in the past week.",
+  "field": "culture",
+  "date": {
+    "earliest": 2026.161644,
+    "latest": 2026.246575,
+    "best": 2026.20411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_edison_infinite_dial_2026"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Survey fielded January 2026 (n=2,050); results released March 2026. Survey estimate, not a census.",
+  "tags": [
+    "podcasting",
+    "survey",
+    "edison"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

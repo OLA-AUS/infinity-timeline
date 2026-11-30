@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "first_rss_audio_enclosure_feed_2001",
+  "title": "First RSS feed carrying an audio enclosure",
+  "summary": "Dave Winer, following Adam Curry's suggestion, published an RSS feed with an audio enclosure (a Grateful Dead song), the technical basis of podcast feeds.",
+  "field": "technology",
+  "date": {
+    "earliest": 2001.027397,
+    "latest": 2001.054795,
+    "best": 2001.041096,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_podnews_first_feed"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Podnews says the feed launched on 20 Jan 2001; several unopened secondary sources give 11 Jan 2001. The enclosure element itself was defined in RSS 0.92 (late 2000).",
+  "tags": [
+    "rss",
+    "podcasting",
+    "winer",
+    "curry"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

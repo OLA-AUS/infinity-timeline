@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "napster_shutdown_2001",
+  "title": "Napster network goes offline",
+  "summary": "Napster's file-sharing service went offline on 2 July 2001 under a copyright injunction. A ruling by Judge Marilyn Hall Patel then kept it offline until its filtering blocked all infringing transfers.",
+  "field": "technology",
+  "date": {
+    "earliest": 2001.49863,
+    "latest": 2001.50137,
+    "best": 2001.5,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbs_napster_2001",
+      "src_rollingstone_napster_2001",
+      "src_register_napster_2001",
+      "src_ebsco_napster"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "AP (via CBS News, 12 Jul 2001): down since 2 July; Reuters also gives 2 July. Judge Patel's order to stay offline was on 11 July (Rolling Stone), which some references give as the shutdown date; EBSCO gives 1 July. The earlier version used the range 1-11 July.",
+  "tags": [
+    "napster",
+    "piracy",
+    "litigation",
+    "court"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

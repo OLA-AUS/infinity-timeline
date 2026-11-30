@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "riaa_streaming_majority_us_2016",
+  "title": "Streaming becomes majority of US recorded-music revenue",
+  "summary": "The RIAA reported that streaming made up 51% of US recorded-music revenue in 2016 ($3.9B of $7.7B at estimated retail value), the first time it was a majority.",
+  "field": "economics",
+  "date": {
+    "earliest": 2016,
+    "latest": 2017,
+    "best": 2016.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_riaa_2016"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Calendar-year 2016 data, published March 2017. Industry-reported at estimated retail value; not comparable with RIAA's 2025 wholesale-basis figures.",
+  "tags": [
+    "riaa",
+    "streaming",
+    "industry-reported"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

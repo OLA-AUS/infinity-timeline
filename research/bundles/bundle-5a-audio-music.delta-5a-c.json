@@ -1,0 +1,576 @@
+{
+ "bundle": "streaming-media-5a-audio-music",
+ "researchedAt": "2026-11-30",
+ "scope": "delta run 5a-c: Napster launch/shutdown, industry-reported streaming and physical-media milestones, podcasting milestones; new or corrected items only",
+ "sources": [
+  {
+   "id": "src_ebsco_napster",
+   "title": "Napster Is Released (Research Starters)",
+   "type": "reference_work",
+   "authors": [
+    "Michael Pelusi"
+   ],
+   "publisher": "EBSCO",
+   "publishedAt": 2021,
+   "url": "https://www.ebsco.com/research-starters/computer-science/napster-released/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Commercial reference database. Gives launch as 1 June 1999 and shutdown as 1 July 2001; the shutdown date conflicts with contemporary news."
+  },
+  {
+   "id": "src_rollingstone_napster_2001",
+   "title": "Judge Orders Napster Offline",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "Rolling Stone",
+   "publishedAt": 2001,
+   "url": "https://www.rollingstone.com/music/music-news/judge-orders-napster-offline-236381/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Contemporary report, July 2001. Patel ordered Napster to stay offline; it had been offline since the beginning of the month."
+  },
+  {
+   "id": "src_register_napster_2001",
+   "title": "Appeal Court says Napster can go live again",
+   "type": "journalism",
+   "authors": [
+    "Tony Smith"
+   ],
+   "publisher": "The Register",
+   "publishedAt": 2001,
+   "url": "https://www.theregister.com/2001/07/19/appeal_court_says_napster_can/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Dated 19 July 2001. The Ninth Circuit stayed Patel's stay-offline order; Napster remained offline. The fetched page rendered mainly navigation, and the body text was read in the search result."
+  },
+  {
+   "id": "src_riaa_2016",
+   "title": "News and Notes on 2016 RIAA Shipment and Revenue Statistics",
+   "type": "primary_document",
+   "authors": [
+    "Joshua P. Friedlander"
+   ],
+   "publisher": "Recording Industry Association of America",
+   "publishedAt": 2017,
+   "url": "https://www.riaa.com/wp-content/uploads/2017/03/RIAA-2016-Year-End-News-Notes.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Industry trade body (labels), so the figures are industry-reported. Figures are at estimated retail value, a different basis from RIAA's 2025 wholesale reporting."
+  },
+  {
+   "id": "src_musicweek_ifpi_2016",
+   "title": "Global music revenue grew 3.2% in 2015 - report",
+   "type": "journalism",
+   "authors": [
+    "Murray Stassen"
+   ],
+   "publisher": "Music Week",
+   "publishedAt": 2016,
+   "url": "https://www.musicweek.com/news/read/global-music-revenue-grew-3-2-in-2015-report/064509",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Trade press reporting IFPI GMR 2016 (12 Apr 2016). The fetched page was mostly behind a login wall; the figures were read in the search result."
+  },
+  {
+   "id": "src_ifpi_gmr_2018",
+   "title": "IFPI Global Music Report 2018 (press release)",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "IFPI",
+   "publishedAt": 2018,
+   "url": "https://www.ifpi.org/ifpi-global-music-report-2018/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Recorded-music industry body, so the figures are industry-reported. Published 24 Apr 2018, covering 2017."
+  },
+  {
+   "id": "src_cordcutters_deg_2024",
+   "title": "DVD & Blu-ray Sales Plummet Over 93% Since 2005 Peak, Dipping Below $1 Billion in 2024",
+   "type": "journalism",
+   "authors": [
+    "Luke Bouma"
+   ],
+   "publisher": "Cord Cutters News",
+   "publishedAt": 2025,
+   "url": "https://cordcuttersnews.com/dvd-blu-ray-sales-plummet-over-93-since-2005-peak-dipping-below-1-billion-in-2024/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Niche outlet relaying DEG (an industry-funded trade group) data; secondhand. DEG primary not opened."
+  },
+  {
+   "id": "src_wapo_last_blockbuster_2019",
+   "title": "Video store in Australia closed; now one in Oregon is last Blockbuster on the planet",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "The Washington Post",
+   "publishedAt": 2019,
+   "url": "https://www.washingtonpost.com/business/2019/03/07/video-store-australia-closed-now-one-oregon-is-last-blockbuster-planet/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Dated 7 Mar 2019. Perth store to close 31 March; Bend became the last US store in July 2018."
+  },
+  {
+   "id": "src_podnews_first_feed",
+   "title": "The Story of the First Podcast Feed",
+   "type": "journalism",
+   "authors": [
+    "Eric Nuzum"
+   ],
+   "publisher": "Podnews",
+   "publishedAt": 2021,
+   "url": "https://podnews.net/article/first-podcast-feed-history",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Podcast trade newsletter, retrospective. Says the Winer feed launched on 20 Jan 2001 with a Grateful Dead song and Lydon recorded on 9 Jul 2003."
+  },
+  {
+   "id": "src_harvard_gazette_podcast_2011",
+   "title": "The podcast revolution",
+   "type": "journalism",
+   "authors": [
+    "Colleen Walsh"
+   ],
+   "publisher": "Harvard Gazette",
+   "publishedAt": 2011,
+   "url": "https://news.harvard.edu/gazette/story/2011/10/the-podcast-revolution/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "University news office (Harvard was the host institution, a stake in the credit). Says Lydon interviewed Winer in July 2003."
+  },
+  {
+   "id": "src_upi_woty_2005",
+   "title": "Oxford says 'podcast' is word of the year",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "UPI",
+   "publishedAt": 2005,
+   "url": "https://www.upi.com/Odd_News/2005/12/07/Oxford-says-podcast-is-word-of-the-year/87121133975588/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Wire report dated 7 Dec 2005, quoting NOAD editor-in-chief Erin McKean."
+  },
+  {
+   "id": "src_cnn_serial_2014",
+   "title": "The 'Serial' podcast: By the numbers",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "CNN",
+   "publishedAt": 2014,
+   "url": "https://www.cnn.com/2014/12/18/showbiz/feat-serial-podcast-btn/index.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Apple-sourced 5M figure (Nov 2014); 40M is CNN's estimate as of 23 Dec 2014; 3.4M average per episode."
+  },
+  {
+   "id": "src_edison_infinite_dial_2026",
+   "title": "The Infinite Dial 2026 (presentation)",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Edison Research at SSRS",
+   "publishedAt": 2026,
+   "url": "https://www.edisonresearch.com/wp-content/uploads/2026/03/The-Infinite-Dial-2026-Presentation.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Commercial survey (Jan 2026, n=2,050, age 12+, half probability panel and half non-probability sample); the figures are estimates."
+  }
+ ],
+ "events": [
+  {
+   "id": "napster_launch_1999",
+   "title": "Napster launches",
+   "summary": "Shawn Fanning released Napster, a peer-to-peer service for finding and swapping MP3 files using a central index.",
+   "field": "technology",
+   "kind": "release",
+   "date": {
+    "earliest": "1999-06-01",
+    "latest": "1999-06-01",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "EBSCO gives 1 June 1999. Other dates (May 1999; September 1999 for 'went live') appear in sources not opened; no contemporary 1999 news was opened.",
+   "place": "Massachusetts, United States",
+   "wikidata": null,
+   "sources": [
+    "src_ebsco_napster"
+   ],
+   "tags": [
+    "napster",
+    "p2p",
+    "piracy"
+   ]
+  },
+  {
+   "id": "napster_shutdown_2001",
+   "title": "Napster network goes offline",
+   "summary": "Napster stopped file transfers in early July 2001 while trying to meet a court-ordered filtering requirement, and on 11 July Judge Patel ordered it to stay offline until filtering was fully effective.",
+   "field": "technology",
+   "kind": "conflict",
+   "date": {
+    "earliest": "2001-07-01",
+    "latest": "2001-07-11",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Sources disagree. Rolling Stone (July 2001) says offline 'since the beginning of the month'. EBSCO says 1 July. 11 July is the date of Patel's stay-offline order. AP via CBS News (12 Jul 2001) says 'down since July 2', and Reuters also gives 2 July; both were read in search-result text, not opened.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_rollingstone_napster_2001",
+    "src_register_napster_2001",
+    "src_ebsco_napster"
+   ],
+   "tags": [
+    "napster",
+    "court",
+    "piracy"
+   ]
+  },
+  {
+   "id": "riaa_streaming_majority_us_2016",
+   "title": "Streaming becomes majority of US recorded-music revenue",
+   "summary": "The RIAA reported that streaming made up 51% of US recorded-music revenue in 2016 ($3.9B of $7.7B at estimated retail value), the first time it was a majority.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2016",
+    "latest": "2016",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "Calendar-year 2016 data, published March 2017. Industry-reported at estimated retail value; not comparable with RIAA's 2025 wholesale-basis figures.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_riaa_2016"
+   ],
+   "tags": [
+    "riaa",
+    "streaming",
+    "industry-reported"
+   ]
+  },
+  {
+   "id": "ifpi_digital_overtakes_physical_2015",
+   "title": "Digital overtakes physical in global recorded-music revenue",
+   "summary": "IFPI's Global Music Report 2016 said digital revenue (45%) overtook physical (39%) worldwide in 2015 for the first time.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2015",
+    "latest": "2015",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "Calendar-year 2015 data, published 12 Apr 2016; industry-reported.",
+   "place": "Global",
+   "wikidata": null,
+   "sources": [
+    "src_musicweek_ifpi_2016"
+   ],
+   "tags": [
+    "ifpi",
+    "digital",
+    "physical",
+    "industry-reported"
+   ]
+  },
+  {
+   "id": "ifpi_streaming_largest_global_source_2017",
+   "title": "Streaming becomes largest global recorded-music revenue source",
+   "summary": "IFPI reported that streaming grew 41.1% in 2017 to become the single largest source of recorded-music revenue (38.4% of $17.3B).",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2017",
+    "latest": "2017",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "Calendar-year 2017 data, published 24 Apr 2018; industry-reported.",
+   "place": "Global",
+   "wikidata": null,
+   "sources": [
+    "src_ifpi_gmr_2018"
+   ],
+   "tags": [
+    "ifpi",
+    "streaming",
+    "industry-reported"
+   ]
+  },
+  {
+   "id": "dvd_sales_peak_2005",
+   "title": "US DVD sales peak",
+   "summary": "DEG put 2005 US DVD retail sales at $16.3B (Billboard; Lions Gate FY2006 10-K citing DEG), but the Hollywood Reporter, also citing DEG, has 2006 sell-through at $16.6B, so the peak year is disputed.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2005",
+    "latest": "2005",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "The opened source relays a DEG figure of 'over $16 billion' for 2005. Billboard and the Lions Gate 10-K give $16.3B for 2005, and the Hollywood Reporter gives $16.6B for 2006; all three were read in search-result text, not opened. Do not treat the peak year or amount as settled.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_cordcutters_deg_2024"
+   ],
+   "tags": [
+    "dvd",
+    "physical-media",
+    "industry-reported"
+   ]
+  },
+  {
+   "id": "dvd_sales_under_1bn_2024",
+   "title": "US disc sales fall below $1 billion",
+   "summary": "Sales of DVD, Blu-ray and UHD Blu-ray discs in the US fell 23.4% in 2024 to under $1B, according to DEG data reported in the news.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2024",
+    "latest": "2024",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "Calendar-year 2024; reported March 2025; industry-reported via news.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_cordcutters_deg_2024"
+   ],
+   "tags": [
+    "dvd",
+    "physical-media",
+    "industry-reported"
+   ]
+  },
+  {
+   "id": "last_blockbuster_bend",
+   "title": "Bend, Oregon store becomes the last Blockbuster",
+   "summary": "The Blockbuster store in Bend, Oregon, already the last in the US since July 2018, became the last one in the world when the Perth, Australia store closed.",
+   "field": "culture",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2019-03-04",
+    "latest": "2019-03-31",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Harding announced it on Monday 4 Mar 2019, and the Perth store's closure was set for 31 Mar 2019 (Washington Post, 7 Mar 2019).",
+   "place": "Bend, Oregon, United States",
+   "wikidata": null,
+   "sources": [
+    "src_wapo_last_blockbuster_2019"
+   ],
+   "tags": [
+    "blockbuster",
+    "video-rental",
+    "physical-media"
+   ]
+  },
+  {
+   "id": "first_rss_audio_enclosure_feed_2001",
+   "title": "First RSS feed carrying an audio enclosure",
+   "summary": "Dave Winer, following Adam Curry's suggestion, published an RSS feed with an audio enclosure (a Grateful Dead song), the technical basis of podcast feeds.",
+   "field": "technology",
+   "kind": "first",
+   "date": {
+    "earliest": "2001-01-11",
+    "latest": "2001-01-20",
+    "precision": "day"
+   },
+   "dateNote": "Podnews says the feed launched on 20 Jan 2001; several unopened secondary sources give 11 Jan 2001. The enclosure element itself was defined in RSS 0.92 (late 2000).",
+   "end": null,
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_podnews_first_feed"
+   ],
+   "tags": [
+    "rss",
+    "podcasting",
+    "winer",
+    "curry"
+   ]
+  },
+  {
+   "id": "open_source_lydon_2003",
+   "title": "Christopher Lydon records first Open Source interview",
+   "summary": "Former radio host Christopher Lydon, a Berkman Center fellow, recorded an interview with Dave Winer that was later distributed through an RSS enclosure feed and is widely called the first podcast.",
+   "field": "culture",
+   "kind": "first",
+   "date": {
+    "earliest": "2003-07-09",
+    "latest": "2003-07-09",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Podnews gives 9 Jul 2003; the Harvard Gazette says July 2003. The enclosure feed for Lydon's interviews followed in September 2003 (unopened sources).",
+   "place": "Cambridge, Massachusetts, United States",
+   "wikidata": null,
+   "sources": [
+    "src_podnews_first_feed",
+    "src_harvard_gazette_podcast_2011"
+   ],
+   "tags": [
+    "podcasting",
+    "lydon",
+    "open-source"
+   ]
+  },
+  {
+   "id": "podcast_word_of_the_year_2005",
+   "title": "'Podcast' named New Oxford American Dictionary word of the year",
+   "summary": "Editors of the New Oxford American Dictionary chose 'podcast' as their 2005 word of the year, ahead of terms such as 'bird flu'.",
+   "field": "culture",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2005-12",
+    "latest": "2005-12",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "UPI report dated 7 Dec 2005; the exact announcement day is not stated in the opened source.",
+   "place": "New York, United States",
+   "wikidata": null,
+   "sources": [
+    "src_upi_woty_2005"
+   ],
+   "tags": [
+    "podcasting",
+    "language"
+   ]
+  },
+  {
+   "id": "serial_podcast_2014",
+   "title": "Serial podcast debuts",
+   "summary": "Serial, hosted by Sarah Koenig, became the fastest podcast to reach 5 million iTunes downloads (Nov 2014, per Apple), and CNN estimated 40 million downloads by 23 Dec 2014.",
+   "field": "culture",
+   "kind": "release",
+   "date": {
+    "earliest": "2014-09",
+    "latest": "2014-11",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "A This American Life press release (PR Newswire, 19 Sep 2014) scheduled the first two episodes for iTunes on Friday 3 Oct 2014 and names Serial as a WBEZ Chicago production; it was read in search-result text, not opened. The opened CNN source says only 'in the fall'. Download figures: 5M (Apple, Nov 2014); 40M (CNN estimate, 23 Dec 2014); 3.4M average per episode (as of 22 Dec 2014).",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_cnn_serial_2014"
+   ],
+   "tags": [
+    "podcasting",
+    "serial"
+   ]
+  },
+  {
+   "id": "infinite_dial_2026_podcasts",
+   "title": "Infinite Dial 2026 estimates 58% monthly US podcast reach",
+   "summary": "Edison Research's 2026 survey estimated that 58% of Americans aged 12+ consumed a podcast in the past month and 45% in the past week.",
+   "field": "culture",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2026-03",
+    "latest": "2026-03",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "Survey fielded January 2026 (n=2,050); results released March 2026. Survey estimate, not a census.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_edison_infinite_dial_2026"
+   ],
+   "tags": [
+    "podcasting",
+    "survey",
+    "edison"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "am_records_v_napster_2001",
+   "to": "napster_shutdown_2001",
+   "type": "led_to",
+   "note": "Rolling Stone reports Patel, in the RIAA-backed suit, ordered Napster to stay offline until filtering was fully effective.",
+   "sources": [
+    "src_rollingstone_napster_2001"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "physical_media_decline",
+   "title": "Physical media decline",
+   "description": "The decline of discs and video rental against streaming, using industry-reported figures.",
+   "eventIds": [
+    "vinyl_outsells_cds_us_2024",
+    "riaa_2025_vinyl_cd_wholesale",
+    "blockbuster_chapter11_2010",
+    "ifpi_digital_overtakes_physical_2015",
+    "dvd_sales_peak_2005",
+    "dvd_sales_under_1bn_2024",
+    "last_blockbuster_bend"
+   ]
+  },
+  {
+   "id": "music_streaming",
+   "title": "Music streaming",
+   "description": "Growth of music streaming as a share of recorded-music revenue and listening.",
+   "eventIds": [
+    "riaa_2024_streaming_84_percent",
+    "spotify_q3_2026_306m_subscribers",
+    "riaa_streaming_majority_us_2016",
+    "ifpi_streaming_largest_global_source_2017"
+   ]
+  },
+  {
+   "id": "podcasting",
+   "title": "Podcasting",
+   "description": "Origins and growth of podcasting from RSS enclosures to mass audiences.",
+   "eventIds": [
+    "first_rss_audio_enclosure_feed_2001",
+    "open_source_lydon_2003",
+    "itunes_adds_podcasts_2005",
+    "podcast_word_of_the_year_2005",
+    "serial_podcast_2014",
+    "spotify_gimlet_anchor_2019",
+    "infinite_dial_2026_podcasts"
+   ]
+  }
+ ],
+ "topics": [],
+ "claims": [],
+ "openQuestions": [
+  "Napster shutdown day: AP via CBS News (https://www.cbsnews.com/news/napster-still-offline/, 12 Jul 2001) reports 'Napster's service has been down since July 2'. A separate AP story and a Reuters report also say offline since 2 July. All were read in search-result text; my fetch of the CBS page rendered metadata only. Open one to narrow the range to 2001-07-02.",
+  "Napster launch: The Register (2004, not opened) says May 1999; no contemporary 1999 news opened.",
+  "podcasting_term_hammersley_2004 not sent: the Guardian URL could not be fetched in this run; reopen https://www.theguardian.com/media/2004/feb/12/broadcasting.digitalmedia.",
+  "Serial: a This American Life press release (PR Newswire, 19 Sep 2014; read in search-result text, not opened) gives a 3 Oct 2014 debut and names Serial as a WBEZ Chicago production produced by This American Life's Julie Snyder. Open it to narrow the date to 2014-10-03.",
+  "itunes_music_store_launch_2003 -> itunes_adds_podcasts_2005 link: no opened source states the connection.",
+  "us_cd_sales_peak (1999 938.9M vs 2000 942.5M units) not resolved; RIAA U.S. Sales Database not opened.",
+  "DVD peak: Billboard and Lions Gate's FY2006 10-K give DEG's 2005 DVD retail sales as $16.3B, but the Hollywood Reporter cites DEG for $16.6B in 2006; all were read in search-result text. Open the DEG primary to settle the peak year.",
+  "Group membership: music_streaming and physical_media_decline were reconstructed from the id lists; check against the stored groups for members not identifiable from the lists.",
+  "Item 4 (Musicians' Union/#BrokenRecord, DCMS HC 50 PDF page locators, US Copyright Office studies) not done; the DCMS PDF fetch was refused; streaming_artist_pay topic not updated.",
+  "Item 5 (Zentner 2006; Rob & Waldfogel 2006 J. Law & Econ. 49(1):29-62; a 2010-2026 review) not opened; no new evidence on claim_file_sharing_reduced_record_sales.",
+  "Item 6: a Spotify press release relayed by rsms.me (7 Oct 2008, secondary, read in search-result text) says 'Spotify will launch on October 7th 2008' in the UK, Germany, France, Italy, Spain, Finland, Norway and Sweden. Confirm from a primary or established source before correcting spotify_launch_2008. The April 2006 founding is not confirmed.",
+  "Item 7: ISO/IEC 11172-3 catalogue page not opened; mp3_iso_standard_1993 not sent.",
+  "Item 8: no Wikidata Q-ids verified on wikidata.org in this run; all new events have wikidata null."
+ ]
+}
