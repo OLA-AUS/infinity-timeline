@@ -117,3 +117,4 @@ Imported `bundle-5b-video-live.json` (from `bundle-5b-video-live.md`; 105 footno
   - The 2023 strike start dates and the Google–YouTube closing.
   - Box-office figures and the other studies the helper found.
   - Wikidata ids.
+- **Link checks (30 Nov):** Britannica (Hulu), CNN (Qwikster) and Google's 8-K exhibit were confirmed by search. Google's closing release (13 Nov 2006, 8-K exhibit) was found and added, so the deal's closing date is now sourced.
