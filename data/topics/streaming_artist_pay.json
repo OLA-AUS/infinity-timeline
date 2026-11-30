@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "streaming_artist_pay",
+  "title": "Streaming and artist pay",
+  "question": "Does streaming pay artists fairly?",
+  "summary": "Spotify says streaming restored industry growth, while legislators and a musicians' union say per-stream pay is too low. No independent study was opened in this run.",
+  "eventIds": [
+    "riaa_2024_streaming_84_percent",
+    "living_wage_for_musicians_act_2025",
+    "spotify_q3_2026_306m_subscribers",
+    "riaa_2025_vinyl_cd_wholesale"
+  ],
+  "claims": [
+    {
+      "id": "claim_spotify_streaming_sustains_careers",
+      "text": "Paid on-demand streaming restored music-industry growth and supports artists.",
+      "claimant": {
+        "id": "claimant_spotify_daniel_ek",
+        "name": "Spotify (Daniel Ek)",
+        "kind": "company",
+        "description": "Largest music streaming service",
+        "source": "src_spotify_audio_first"
+      },
+      "madeAt": "2019",
+      "steelman": "Industry data show streaming revenue at record highs and paid subscriptions at 100 million in the US.",
+      "falsifiableBy": "Independent data showing falling median artist income from recordings despite streaming growth.",
+      "evidence": [
+        {
+          "id": "claim_spotify_streaming_sustains_careers_ev1",
+          "sourceId": "src_spotify_audio_first",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Claimant statement: 'restored the growth of global music through paid on-demand streaming' (intro)"
+        },
+        {
+          "id": "claim_spotify_streaming_sustains_careers_ev2",
+          "sourceId": "src_riaa_2024",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Industry-reported revenue (retail value): '84% of total revenues for the third year in a row' (Streaming section)"
+        },
+        {
+          "id": "claim_spotify_streaming_sustains_careers_ev3",
+          "sourceId": "src_tlaib_lwma_2025",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Legislative claimant, not independent: 'musicians make tiny fractions of a penny per stream' (para 2)"
+        }
+      ]
+    },
+    {
+      "id": "claim_lwma_streaming_underpays",
+      "text": "Streaming pays musicians too little per stream, so a new artist royalty fund is needed.",
+      "claimant": {
+        "id": "claimant_rep_rashida_tlaib_with_united_musicians_and_allied_workers",
+        "name": "Rep. Rashida Tlaib with United Musicians and Allied Workers",
+        "kind": "government",
+        "description": "Bill sponsor and the union that co-wrote the bill",
+        "source": "src_tlaib_lwma_2025"
+      },
+      "madeAt": "2025",
+      "steelman": "Spotify pays rights holders per stream, so artists with modest audiences earn little even as total streaming revenue grows.",
+      "falsifiableBy": "Independent evidence that typical working musicians earn a living wage from streaming.",
+      "evidence": [
+        {
+          "id": "claim_lwma_streaming_underpays_ev1",
+          "sourceId": "src_tlaib_lwma_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Claimant figures: 2025 release: 'average per-stream royalty around $0.003'; Mar 2024 Tlaib/Bowman release proposed 'a penny per stream'. (para 2)"
+        },
+        {
+          "id": "claim_lwma_streaming_underpays_ev2",
+          "sourceId": "src_spotify_q3_2026",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Company-reported scale: 306M Premium Subscribers on its own metric; this is about scale, not per-artist pay. (Executive Summary)"
+        }
+      ]
+    }
+  ]
+}

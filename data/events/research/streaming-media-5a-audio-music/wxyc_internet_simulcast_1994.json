@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wxyc_internet_simulcast_1994",
+  "title": "WXYC begins official 24-hour internet simulcast",
+  "summary": "UNC-Chapel Hill's student station began an official simulcast of its over-the-air signal using CU-SeeMe, after testing that started in August 1994. WREK connected its first client the same day but launched officially later.",
+  "field": "technology",
+  "date": {
+    "earliest": 1994.849315,
+    "latest": 1994.852055,
+    "best": 1994.850685,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wxyc_first"
+    ]
+  },
+  "topicIds": [
+    "first_internet_stream"
+  ],
+  "place": "Chapel Hill, North Carolina",
+  "dateNote": "Testing from Aug 1994; official start 7 Nov 1994 per station.",
+  "tags": [
+    "internet_radio",
+    "simulcast"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

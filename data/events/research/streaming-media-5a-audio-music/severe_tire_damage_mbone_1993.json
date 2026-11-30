@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "severe_tire_damage_mbone_1993",
+  "title": "Severe Tire Damage plays live on the MBone",
+  "summary": "A Palo Alto band of research-lab employees sent live audio and video from Xerox PARC over the Internet Multicast Backbone. A 1996 MBone book also records the event.",
+  "field": "technology",
+  "date": {
+    "earliest": 1993.476712,
+    "latest": 1993.479452,
+    "best": 1993.478082,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_std_livestreaming",
+      "src_savetz_mbone"
+    ]
+  },
+  "topicIds": [
+    "first_internet_stream"
+  ],
+  "place": "Xerox PARC, Palo Alto, California",
+  "tags": [
+    "live_streaming",
+    "mbone"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

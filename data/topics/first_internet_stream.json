@@ -1,0 +1,135 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "first_internet_stream",
+  "title": "First internet radio or live stream",
+  "question": "What was the first internet radio or live stream?",
+  "summary": "The competing claims use different definitions: a downloadable talk show, a live band on the MBone, a major band, or a full-time station simulcast.",
+  "eventIds": [
+    "internet_talk_radio_geek_of_the_week_1993",
+    "science_friday_live_internet_1993",
+    "severe_tire_damage_mbone_1993",
+    "wxyc_internet_simulcast_1994",
+    "rolling_stones_mbone_1994"
+  ],
+  "claims": [
+    {
+      "id": "claim_itr_first_internet_radio_show",
+      "text": "Internet Talk Radio (1993) was the first internet radio station or show.",
+      "claimant": {
+        "id": "claimant_matthew_lasar_radio_survivor",
+        "name": "Matthew Lasar (Radio Survivor)",
+        "kind": "person",
+        "description": "Radio historian, writing in 2014",
+        "source": "src_radiosurvivor_itr"
+      },
+      "madeAt": "2014",
+      "steelman": "ITR produced regular radio-style programmes for the internet months before any station simulcast.",
+      "falsifiableBy": "A dated, regularly scheduled internet audio programme from before March 1993.",
+      "evidence": [
+        {
+          "id": "claim_itr_first_internet_radio_show_ev1",
+          "sourceId": "src_radiosurvivor_itr",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Cites NYT 4 Mar 1993 report: 'identified what is arguably the first Internet radio station' (lede)"
+        },
+        {
+          "id": "claim_itr_first_internet_radio_show_ev2",
+          "sourceId": "src_wxyc_first",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Different definition: live off-air simulcast: Station claims first 'live Internet simulcast of an off-air signal'; ITR shows were downloadable files. (para 1)"
+        }
+      ]
+    },
+    {
+      "id": "claim_std_first_band_live_internet",
+      "text": "Severe Tire Damage was the first band to perform live on the internet (24 Jun 1993).",
+      "claimant": {
+        "id": "claimant_severe_tire_damage",
+        "name": "Severe Tire Damage",
+        "kind": "institution",
+        "description": "Palo Alto band of research-lab staff",
+        "source": "src_std_livestreaming"
+      },
+      "steelman": "A contemporary MBone book independently records the June 1993 multicast of live audio and video.",
+      "falsifiableBy": "A documented live band performance sent over the internet before 24 Jun 1993.",
+      "evidence": [
+        {
+          "id": "claim_std_first_band_live_internet_ev1",
+          "sourceId": "src_std_livestreaming",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Claimant's own statement: 'Severe Tire Damage became the first band to livestream' (Livestreaming, para 1)"
+        },
+        {
+          "id": "claim_std_first_band_live_internet_ev2",
+          "sourceId": "src_savetz_mbone",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Independent 1996 book: 'Severe Tire Damage was the first live band on the Internet.' (ch. 6.4, para 1)"
+        }
+      ]
+    },
+    {
+      "id": "claim_stones_first_band_mbone",
+      "text": "The Rolling Stones' 18 Nov 1994 MBone broadcast was the first by a major band.",
+      "claimant": {
+        "id": "claimant_the_rolling_stones_mbone_concert_organisers",
+        "name": "The Rolling Stones / MBone concert organisers",
+        "kind": "institution",
+        "description": "Promoted the multicast in advance; per std.org first billed it as the first band on the MBone",
+        "source": "src_std_livestreaming"
+      },
+      "madeAt": "1994",
+      "steelman": "With 'major' added, the claim is accurate, and it was the most publicised MBone event.",
+      "falsifiableBy": "An earlier MBone or internet broadcast by a nationally charting act.",
+      "evidence": [
+        {
+          "id": "claim_stones_first_band_mbone_ev1",
+          "sourceId": "src_savetz_mbone",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Contemporary account: 'The session was a 20 minute clip of their live concert in Dallas.' (ch. 6.4, Rolling Stones)"
+        },
+        {
+          "id": "claim_stones_first_band_mbone_ev2",
+          "sourceId": "src_std_livestreaming",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Disputes the unqualified 'first': Says the Stones were corrected and re-billed as first by a major band. (Livestreaming, Rolling Stones section)"
+        }
+      ]
+    },
+    {
+      "id": "claim_wxyc_first_station_simulcast",
+      "text": "WXYC was the first radio station in the world to offer a live internet simulcast of its off-air signal (7 Nov 1994).",
+      "claimant": {
+        "id": "claimant_wxyc",
+        "name": "WXYC",
+        "kind": "institution",
+        "description": "UNC-Chapel Hill student radio station",
+        "source": "src_wxyc_first"
+      },
+      "madeAt": "2004",
+      "steelman": "The station cites contemporary press and rival stations' own dates (KJHK 3 Dec 1994; WREK official later).",
+      "falsifiableBy": "An earlier continuous simulcast of an over-the-air station.",
+      "evidence": [
+        {
+          "id": "claim_wxyc_first_station_simulcast_ev1",
+          "sourceId": "src_wxyc_first",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Claimant's statement: 'first radio station in the world to offer a live Internet simulcast' (para 4)"
+        },
+        {
+          "id": "claim_wxyc_first_station_simulcast_ev2",
+          "sourceId": "src_wxyc_first",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Same-day rival: WREK 'connected to its first Internet client on Nov. 7, 1994'. (para on WREK)"
+        }
+      ]
+    }
+  ]
+}

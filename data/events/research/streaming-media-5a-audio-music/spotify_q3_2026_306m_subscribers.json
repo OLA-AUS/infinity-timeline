@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "spotify_q3_2026_306m_subscribers",
+  "title": "Spotify reports 306M Premium Subscribers (Q3 2026)",
+  "summary": "Spotify reported 306 million Premium Subscribers and 788 million monthly active users for the quarter. These are company-reported figures on its own metrics.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.805479,
+    "latest": 2026.808219,
+    "best": 2026.806849,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_spotify_q3_2026"
+    ]
+  },
+  "topicIds": [
+    "streaming_artist_pay"
+  ],
+  "place": "Stockholm",
+  "dateNote": "Report date; figures as of 30 Sep 2026.",
+  "tags": [
+    "music_streaming",
+    "company_reported"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}
