@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "instagram_newer_posts_2018",
+  "title": "Instagram tweaks ranked feed to favour newer posts",
+  "summary": "Instagram changed its ranked feed so newer posts were more likely to appear first and tested a New Posts button instead of auto-refresh.",
+  "field": "technology",
+  "date": {
+    "earliest": 2018.219178,
+    "latest": 2018.221918,
+    "best": 2018.220548,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_techcrunch_instagram_2018",
+      "src_fortune_instagram_2018"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Announced 22 Mar 2018 per TechCrunch; Fortune reported it 23 Mar.",
+  "tags": [
+    "instagram",
+    "ranked_feed",
+    "algorithm"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-11-30"
+  }
+}

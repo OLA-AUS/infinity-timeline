@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "facebook_news_feed_2006",
+  "title": "Facebook introduces News Feed",
+  "summary": "Facebook added News Feed, pulling friends' status updates, new connections and other activity into one stream on the home page.",
+  "field": "technology",
+  "date": {
+    "earliest": 2006.676712,
+    "latest": 2006.679452,
+    "best": 2006.678082,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_time_facebook_2014"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Day per TIME (2014); some secondary accounts give 6 Sept, not verified this run.",
+  "tags": [
+    "facebook",
+    "news_feed",
+    "feed"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-11-30"
+  }
+}

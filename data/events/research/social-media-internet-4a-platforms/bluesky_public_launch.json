@@ -1,28 +1,34 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "bluesky_public_launch",
-  "title": "Bluesky opens to the public",
-  "summary": "Bluesky ended invite codes and opened sign-ups to anyone.",
+  "title": "Bluesky opens sign-ups to everyone",
+  "summary": "Bluesky dropped its invite-code requirement and opened registration to the public after almost a year as an invite-only app, per TechCrunch.",
   "field": "technology",
   "date": {
-    "earliest": 2024.084699,
-    "latest": 2024.163934,
-    "best": 2024.124317,
-    "precision": "month",
+    "earliest": 2024.098361,
+    "latest": 2024.101093,
+    "best": 2024.099727,
+    "precision": "day",
     "method": "documented",
     "sources": [
+      "src_bluesky_blog_index",
+      "src_bluesky_post_2024",
+      "src_shacknews_bluesky_2024",
+      "src_techcrunch_bluesky_2024",
       "src_forbesau_bluesky_2024"
     ]
   },
   "topicIds": [],
   "place": "Worldwide",
-  "dateNote": "6 Feb 2024 widely reported.",
+  "dateNote": "Day per Bluesky's blog post Join Bluesky Today (Bye, Invites!) and same-day coverage. The earlier version gave 2024-02.",
   "tags": [
-    "social_network"
+    "bluesky",
+    "decentralized",
+    "launch"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "social-media-internet-4a-platforms",
-    "researchedAt": "2026-11-29"
+    "researchedAt": "2026-11-30"
   }
 }

@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "itu_internet_users_2024",
+  "title": "ITU: 5.8 billion internet users in 2024 (revised)",
+  "summary": "ITU's 2025 edition revised its 2024 estimate of internet users to 5.8 billion, 71% of the world population. The original 2024 estimate was 5.5 billion.",
+  "field": "technology",
+  "date": {
+    "earliest": 2024,
+    "latest": 2025,
+    "best": 2024.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_itu_ff2025_pr",
+      "src_itu_ff2025_internet_use"
+    ]
+  },
+  "topicIds": [
+    "adoption_over_time"
+  ],
+  "place": "World",
+  "dateNote": "Two figures for 2024: 5.5 billion (original) and 5.8 billion (revised in 2025).",
+  "tags": [
+    "itu",
+    "internet_users",
+    "independent"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-11-30"
+  }
+}

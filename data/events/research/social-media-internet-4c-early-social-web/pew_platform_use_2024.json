@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pew_platform_use_2024",
+  "title": "Pew: platform use among US adults, 2024",
+  "summary": "Pew's 2024 survey found 85% of US adults used YouTube, 70% Facebook and 50% Instagram.",
+  "field": "culture",
+  "date": {
+    "earliest": 2024.084699,
+    "latest": 2024.442623,
+    "best": 2024.263661,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pew_factsheet_2024"
+    ]
+  },
+  "topicIds": [
+    "adoption_over_time"
+  ],
+  "place": "United States",
+  "dateNote": "Range is the survey field period (5,626 adults).",
+  "tags": [
+    "pew",
+    "adoption",
+    "independent"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-11-30"
+  }
+}

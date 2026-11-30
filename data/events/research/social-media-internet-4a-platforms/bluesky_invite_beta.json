@@ -1,29 +1,43 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "bluesky_invite_beta",
-  "title": "Bluesky opens invite-only iOS beta",
-  "summary": "Bluesky released an invite-only app on Apple's App Store, adding Android in April 2023.",
+  "title": "Bluesky iOS app launches as invite-only beta",
+  "summary": "Bluesky's iOS app appeared on the App Store as an invite-only beta requiring an invite code to create an account.",
   "field": "technology",
   "date": {
-    "earliest": 2023.084932,
-    "latest": 2023.161644,
-    "best": 2023.123288,
-    "precision": "month",
+    "earliest": 2023.128767,
+    "latest": 2023.131507,
+    "best": 2023.130137,
+    "precision": "day",
     "method": "documented",
     "sources": [
-      "src_forbes_bluesky_2023",
-      "src_techcrunch_bluesky_2023"
+      "src_techcrunch_bluesky_2023",
+      "src_9to5mac_bluesky_2023",
+      "src_shacknews_bluesky_2024",
+      "src_forbes_bluesky_2023"
     ]
   },
   "topicIds": [],
+  "links": [
+    {
+      "to": "bluesky_public_launch",
+      "type": "led_to",
+      "note": "Bluesky said it used invite codes for a year to manage growth before opening.",
+      "sources": [
+        "src_shacknews_bluesky_2024"
+      ]
+    }
+  ],
   "place": "Worldwide",
-  "dateNote": "17 Feb 2023 attributed to data.ai; earlier Oct 2022 activity explains '2022' reports.",
+  "dateNote": "Debut day per data.ai as cited by TechCrunch; press coverage followed on 28 Feb 2023. No Bluesky announcement of the beta day was found. The earlier version gave 2023-02. Earlier Oct 2022 activity explains '2022' reports (v1).",
   "tags": [
-    "social_network"
+    "bluesky",
+    "decentralized",
+    "launch"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "social-media-internet-4a-platforms",
-    "researchedAt": "2026-11-29"
+    "researchedAt": "2026-11-30"
   }
 }

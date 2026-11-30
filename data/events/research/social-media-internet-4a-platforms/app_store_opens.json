@@ -1,17 +1,19 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "app_store_opens",
-  "title": "Apple App Store opens",
-  "summary": "Apple opened its App Store with over 500 native iPhone apps, a day before the iPhone 3G went on sale.",
+  "title": "Apple's App Store opens",
+  "summary": "Apple opened the App Store for iPhone and iPod touch with more than 500 native apps (Apple-reported). Apple reported more than 10 million downloads in the first three days.",
   "field": "technology",
   "date": {
     "earliest": 2008.521858,
-    "latest": 2008.52459,
-    "best": 2008.523224,
+    "latest": 2008.527322,
+    "best": 2008.52459,
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_apple_3g_2008"
+      "src_apple_3g_2008",
+      "src_apple_appstore_10m_2008",
+      "src_computerworld_appstore_2008"
     ]
   },
   "topicIds": [],
@@ -34,14 +36,16 @@
     }
   ],
   "place": "Worldwide",
+  "dateNote": "Store available via iTunes 7.7 on 10 Jul 2008; on-device via iPhone 2.0 on 11 Jul, which Computerworld calls the official launch.",
   "tags": [
-    "smartphones",
+    "app_store",
+    "apple",
     "apps"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "social-media-internet-4a-platforms",
-    "researchedAt": "2026-11-29",
+    "researchedAt": "2026-11-30",
     "qid": "Q368215"
   }
 }

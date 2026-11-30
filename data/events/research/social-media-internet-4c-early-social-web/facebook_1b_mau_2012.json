@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "facebook_1b_mau_2012",
+  "title": "Facebook announces 1 billion monthly active users",
+  "summary": "Facebook announced it had passed 1 billion monthly active users (company-reported MAU), including 600 million mobile MAU.",
+  "field": "technology",
+  "date": {
+    "earliest": 2012.702186,
+    "latest": 2012.759563,
+    "best": 2012.730874,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_techcrunch_fb_1b_2012",
+      "src_cnn_fb_1b_2012",
+      "src_thedrum_fb_1b_2012"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Announced 4 Oct 2012; Facebook's fact sheet, per The Drum, says the mark was reached 14 Sept 2012.",
+  "tags": [
+    "facebook",
+    "mau",
+    "company_reported"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-11-30"
+  }
+}

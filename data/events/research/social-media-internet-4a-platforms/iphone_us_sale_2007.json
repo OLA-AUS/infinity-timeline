@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "iphone_us_sale_2007",
+  "title": "First iPhone goes on sale in the US",
+  "summary": "The first iPhone went on sale in the US through Apple and AT&T stores, priced at USD 499 (4GB) and USD 599 (8GB).",
+  "field": "technology",
+  "date": {
+    "earliest": 2007.490411,
+    "latest": 2007.493151,
+    "best": 2007.491781,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_apple_iphone_sale_2007",
+      "src_apple_iphone_battery_2007",
+      "src_cnbc_iphone_2007"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Sales began at 6 p.m. local time per Apple's 28 Jun 2007 release; CNBC reported the date on 4 Jun 2007.",
+  "tags": [
+    "iphone",
+    "apple",
+    "smartphone"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4a-platforms",
+    "researchedAt": "2026-11-30"
+  }
+}

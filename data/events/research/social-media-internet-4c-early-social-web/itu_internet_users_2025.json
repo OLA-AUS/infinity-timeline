@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "itu_internet_users_2025",
+  "title": "ITU: 6 billion people online in 2025",
+  "summary": "ITU Facts and Figures 2025 estimated 6 billion internet users in 2025, 74% of the world's population (up from 71% a year earlier), after the online population grew by more than 240 million. It put 2.2 billion people still offline, down from a revised 2.3 billion in 2024.",
+  "field": "technology",
+  "date": {
+    "earliest": 2025,
+    "latest": 2026,
+    "best": 2025.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_itu_ff2025_pr",
+      "src_itu_ff2025_internet_use"
+    ]
+  },
+  "topicIds": [
+    "adoption_over_time"
+  ],
+  "place": "World",
+  "dateNote": "Nowcast estimate published 17 Nov 2025; subject to revision.",
+  "tags": [
+    "itu",
+    "internet_users",
+    "independent"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-11-30"
+  }
+}

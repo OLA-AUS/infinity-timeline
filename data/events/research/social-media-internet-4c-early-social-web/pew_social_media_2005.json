@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pew_social_media_2005",
+  "title": "Pew: 7% of US adults use social networking sites",
+  "summary": "Pew's first systematic measurement found 7% of all US adults used social networking sites.",
+  "field": "culture",
+  "date": {
+    "earliest": 2005,
+    "latest": 2006,
+    "best": 2005.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_pew_2015"
+    ]
+  },
+  "topicIds": [
+    "adoption_over_time"
+  ],
+  "place": "United States",
+  "dateNote": "Year of Pew's first tracking survey per its 2015 report; other Pew fact-sheet versions give 5% for an earlier 2005 wave.",
+  "tags": [
+    "pew",
+    "adoption",
+    "independent"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-11-30"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "instagram_ranked_feed_2016",
+  "title": "Instagram switches to a ranked feed",
+  "summary": "Instagram replaced its reverse-chronological feed with one ordered by predicted interest, relationship to the poster and timeliness.",
+  "field": "technology",
+  "date": {
+    "earliest": 2016.163934,
+    "latest": 2016.497268,
+    "best": 2016.330601,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_instagram_blog_2016",
+      "src_huffpost_instagram_2016",
+      "src_techcrunch_instagram_2018"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "instagram_newer_posts_2018",
+      "type": "response_to",
+      "note": "TechCrunch frames the 2018 change as Instagram answering complaints about its algorithmic feed.",
+      "sources": [
+        "src_techcrunch_instagram_2018"
+      ]
+    }
+  ],
+  "dateNote": "Announced 15 Mar 2016; Instagram's June 2016 post and TechCrunch (2018) place the switch in June 2016.",
+  "tags": [
+    "instagram",
+    "ranked_feed",
+    "algorithm"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-11-30"
+  }
+}
