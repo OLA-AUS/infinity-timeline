@@ -64,3 +64,25 @@ From `bundle-4-run4b.md` (two bundles; 94 escaped footnote markers and 2 look-al
 - Weaker: HuffPost contributor post (wording only; misdates the year), Fast Company Middle East, SixDegrees year only (boyd & Ellison read only in part), Facebook's launch day unconfirmed. Most user counts are company-reported.
 - Not yet in: CBBS, Usenet, The WELL, AOL, Classmates, LiveJournal, Friendster, MySpace, LinkedIn's launch, Twitter 2006 and the X rename, Tumblr, WhatsApp, Pinterest, WeChat, Discord, Mastodon, Reddit, Musical.ly/TikTok, Twitter's 2016 and Facebook's 2018 feed changes, Threads 100m MAU. Wikidata ids all empty; no cross-bundle links.
 - Link check (30 Nov): the @bsky.app post answered 404 and couldn't be found, so `src_bluesky_post_2024` now points to the blog post it linked (Join Bluesky Today (Bye, Invites!), 6 Feb 2024, confirmed by search). Nine blocked sites confirmed by search (`research/link-checks.json`). The Drum wasn't found; the 14 Sep 2012 figure it carries is confirmed by Reuters (via CSMonitor) and Al Jazeera. Wikipedia's Instagram timeline calls the 6 Oct 2010 app "Burbn beta" and dates the renamed stable release 12 Oct; MacStories and Britannica give 6 Oct.
+
+## Run 4-C: 4b debates delta (30 Nov 2026)
+
+From `bundle-4b-social-media-regulation.debates.md` (80 footnote markers removed). Prepared as `…debates.json` and merged into `…merged.json`, keeping all of v2.
+- **Under-16 ban (new topic `under16_social_media_ban`):** 5 events, 3 new sources (NPR on Reddit, AHRC, ANU Reporter), 6 claims. For: the Australian Government and eSafety. Refines: eSafety's own compliance gaps. Against: AHRC, the academic open letter and Reddit (as claimant). No independent outcome study yet.
+- **Duplicates:** the delta's eSafety PDF is v2's `src_esafety_compliance_mar2026`, so its id was mapped to that. `au_smma_rule_amended_2026_03_25` and `esafety_compliance_update_2026_03` repeat v2's `au_amendment_rules_2026` and `esafety_compliance_update_2026`, so they're paired in `research/same-events.json`.
+- **Teen mental health:** adds the Surgeon General's 2023 advisory (`claim_sg_precautionary`) and Allcott et al. 2020 (`claim_allcott_deactivation_rct`; adults, not teens). No new sources on the no-harm side.
+- **Feeds and polarisation:** adds the Nyhan (Nature), González-Bailón and Guess reshares (Science) 2020 Election Project papers (summary pages; full texts blocked) and Wagner's "independence by permission" interview.
+- **Kept from v2:** the delta rewrote `claim_haidt_causal`, `claim_odgers_no_evidence` and `claim_guess_no_polarisation` from its brief. v2's checked text, steelman and "falsifiable by" are kept; only the new claimant descriptions (stake notes) and new evidence come from the delta. v2 topic titles and event lists are kept.
+- **Evidence marked "existing 4b source":** this wasn't opened in the run. Where v2 has the same source on that claim, v2's checked item is used. Otherwise it's left out: Haidt's own post on his claim; Odgers' Nature piece, NASEM and her Substack on hers; NASEM on the Surgeon General claim; Orben on the Allcott claim. They can return once checked.
+- **Fixes:**
+  - The importer now keeps a relevance written in words at the front of the evidence note; it used to become 0.5 with the wording lost.
+  - The feeds topic on the site was still v1, because the v2 import (PR 47) ran without bundle 4a, which holds that topic's events. This import includes 4a (only the topic file kept), so v2's and this run's changes now show.
+- **Not cited, open questions only:**
+  - eSafety's "Early days, early insights" evaluation (31 Jul 2026; 52.4% → 42.1%).
+  - The High Court hearing (3–4 Nov 2026, judgment reserved).
+  - The signatory-count conflict (150+ / about 140 / 140).
+  - The penalty increase to $99m.
+  - The Bursztyn et al. ban study.
+  - Ferguson's meta-analysis and its reanalysis.
+  - Stake notes for Twenge, Orben, Przybylski and Ferguson.
+  - The Section 230 debate.

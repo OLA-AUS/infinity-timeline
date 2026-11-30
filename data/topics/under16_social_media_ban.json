@@ -1,0 +1,232 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "under16_social_media_ban",
+  "title": "Should under-16s be banned from social media?",
+  "question": "Is a legal minimum age of 16 for social media accounts an effective and proportionate way to protect children?",
+  "summary": "Australia's government and regulator argue a minimum age gives children time to build resilience and shifts the burden to platforms. Human-rights bodies, academics and platforms argue it is blunt, rights-limiting and easily evaded.",
+  "eventIds": [
+    "au_under16_rule_starts",
+    "esafety_platforms_named",
+    "dfp_high_court_challenge_filed",
+    "reddit_high_court_challenge_filed",
+    "esafety_47m_accounts_update",
+    "au_amendment_rules_2026",
+    "esafety_compliance_update_2026"
+  ],
+  "claims": [
+    {
+      "id": "claim_au_minimum_age_protects",
+      "text": "A legal minimum age of 16 for social media accounts protects children by giving them more time to build digital literacy and resilience, with the burden on platforms.",
+      "claimant": {
+        "id": "claimant_australian_government_and_esafety_commissioner",
+        "name": "Australian Government and eSafety Commissioner",
+        "kind": "government",
+        "description": "Federal government and online-safety regulator that legislated and enforce the minimum age.",
+        "source": "src_esafety_compliance_mar2026"
+      },
+      "madeAt": "2026-03",
+      "steelman": "Individual parental limits fail against network effects; a universal rule changes norms and forces platforms to act.",
+      "falsifiableBy": "Longitudinal evaluation showing no fall in under-16 account holding or harms, or displacement to riskier services.",
+      "evidence": [
+        {
+          "id": "claim_au_minimum_age_protects_ev1",
+          "sourceId": "src_esafety_compliance_mar2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Stated purpose: To 'give Australian children more time to develop their digital literacy skills and resilience'. (p.5)"
+        },
+        {
+          "id": "claim_au_minimum_age_protects_ev2",
+          "sourceId": "src_esafety_compliance_mar2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Platform-reported removals: '4.7 million age-restricted accounts were removed or restricted from platforms'. (p.11)"
+        },
+        {
+          "id": "claim_au_minimum_age_protects_ev3",
+          "sourceId": "src_esafety_compliance_mar2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Further blocking by March 2026: 'more than 300,000 additional accounts were prevented from signing in'. (p.12)"
+        },
+        {
+          "id": "claim_au_minimum_age_protects_ev4",
+          "sourceId": "src_esafety_compliance_mar2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Anecdotal educator feedback: 'some students appeared relieved they were no longer on social media'. (p.6)"
+        },
+        {
+          "id": "claim_au_minimum_age_protects_ev5",
+          "sourceId": "src_esafety_compliance_mar2026",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Accounts are not children: Figure is 'not the number of users who have lost access'. (p.12)"
+        },
+        {
+          "id": "claim_au_minimum_age_protects_ev6",
+          "sourceId": "src_deb_ahrc_submission_2024",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Independent human-rights body opposed the bill: 'serious concerns about the human rights implications of a blanket ban'. (para 2)"
+        },
+        {
+          "id": "claim_au_minimum_age_protects_ev7",
+          "sourceId": "src_deb_anu_open_letter_2024",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Academic open letter: 'too blunt an instrument to address the risks effectively'. (para 6)"
+        }
+      ]
+    },
+    {
+      "id": "claim_esafety_compliance_gaps",
+      "parentClaimId": "claim_au_minimum_age_protects",
+      "stance": "refines",
+      "text": "Three months in, platforms had removed many accounts but a substantial proportion of under-16s kept, recreated or verified their way back into accounts.",
+      "claimant": {
+        "id": "claimant_office_of_the_esafety_commissioner",
+        "name": "Office of the eSafety Commissioner",
+        "kind": "government",
+        "description": "Australian online-safety regulator.",
+        "source": "src_esafety_compliance_mar2026"
+      },
+      "madeAt": "2026-03",
+      "steelman": "Early leakage reflects weak platform age assurance rather than a flaw in the rule, and is the target of enforcement.",
+      "falsifiableBy": "Later evaluation showing account retention fell to low levels after enforcement.",
+      "evidence": [
+        {
+          "id": "claim_esafety_compliance_gaps_ev1",
+          "sourceId": "src_esafety_compliance_mar2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Regulator's finding: Children 'continue to retain accounts, create new accounts, or pass platforms' age assurance systems'. (p.5)"
+        },
+        {
+          "id": "claim_esafety_compliance_gaps_ev2",
+          "sourceId": "src_esafety_compliance_mar2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Five investigations opened: eSafety is 'actively investigating potential non-compliance'. (p.6)"
+        },
+        {
+          "id": "claim_esafety_compliance_gaps_ev3",
+          "sourceId": "src_esafety_compliance_mar2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Baseline from parent pulse survey (n=898, 19 Jan-2 Feb 2026): 'Almost half (49.7%) of surveyed parents reported their child had their own account'. (p.13)"
+        }
+      ]
+    },
+    {
+      "id": "claim_ahrc_blanket_ban_wrong",
+      "parentClaimId": "claim_au_minimum_age_protects",
+      "stance": "opposes",
+      "text": "A blanket ban disproportionately limits children's rights to expression, information, privacy and participation; a duty of care on platforms and digital literacy are better.",
+      "claimant": {
+        "id": "claimant_australian_human_rights_commission",
+        "name": "Australian Human Rights Commission",
+        "kind": "institution",
+        "description": "Independent national human-rights statutory body.",
+        "source": "src_deb_ahrc_submission_2024"
+      },
+      "madeAt": "2024-11",
+      "steelman": "Rights limits must be necessary and proportionate, and less restrictive options such as a statutory duty of care were available.",
+      "falsifiableBy": "Evaluation showing large child-wellbeing gains with no measurable loss of access to information, support or participation.",
+      "evidence": [
+        {
+          "id": "claim_ahrc_blanket_ban_wrong_ev1",
+          "sourceId": "src_deb_ahrc_submission_2024",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Claimant's submission: 'The Commission recommends that the Bill should not be passed in its current form.' (Alternative approaches)"
+        },
+        {
+          "id": "claim_ahrc_blanket_ban_wrong_ev2",
+          "sourceId": "src_esafety_compliance_mar2026",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Regulator reports educator-observed relief among students: 'some students appeared relieved they were no longer on social media'. (p.6)"
+        }
+      ]
+    },
+    {
+      "id": "claim_academics_blunt_instrument",
+      "parentClaimId": "claim_au_minimum_age_protects",
+      "stance": "opposes",
+      "text": "An age ban is too blunt to address social media risks and should give way to safety-by-design regulation of platforms.",
+      "claimant": {
+        "id": "claimant_open_letter_signatories_organised_by_faith_gordon_rhys_farth",
+        "name": "Open-letter signatories (organised by Faith Gordon, Rhys Farthing and James McDougall)",
+        "kind": "institution",
+        "description": "Academics and organisations, including the advocacy group Reset Tech, writing to the Prime Minister in October 2024.",
+        "source": "src_deb_anu_open_letter_2024"
+      },
+      "madeAt": "2024-10",
+      "steelman": "A ban does not make products safer for anyone, and evaded bans may push children to less safe spaces without adult support.",
+      "falsifiableBy": "Evaluation showing reduced harms without displacement to less regulated services.",
+      "evidence": [
+        {
+          "id": "claim_academics_blunt_instrument_ev1",
+          "sourceId": "src_deb_anu_open_letter_2024",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Letter's core claim: 'We're concerned a ban is too blunt an instrument'. (para 6)"
+        },
+        {
+          "id": "claim_academics_blunt_instrument_ev2",
+          "sourceId": "src_esafety_compliance_mar2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Regulator documents evasion: Children 'create new accounts, or pass platforms' age assurance systems'. (p.5)"
+        },
+        {
+          "id": "claim_academics_blunt_instrument_ev3",
+          "sourceId": "src_esafety_compliance_mar2026",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Large numbers of accounts were removed: '4.7 million age-restricted accounts were removed or restricted from platforms'. (p.11)"
+        }
+      ]
+    },
+    {
+      "id": "claim_reddit_better_ways",
+      "parentClaimId": "claim_au_minimum_age_protects",
+      "stance": "opposes",
+      "text": "The law imposes intrusive verification on adults, isolates teens from political discussion and covers platforms inconsistently; other measures would protect youth better.",
+      "claimant": {
+        "id": "claimant_reddit_inc",
+        "name": "Reddit, Inc.",
+        "kind": "company",
+        "description": "Platform designated age-restricted; litigant in the High Court.",
+        "source": "src_deb_npr_reddit_2025"
+      },
+      "madeAt": "2025-12-12",
+      "steelman": "Account bans leave content viewable while forcing age checks on everyone, so they may cost privacy without reducing exposure.",
+      "falsifiableBy": "Evidence that age assurance under the law was minimally intrusive for adults and reduced under-16 exposure.",
+      "evidence": [
+        {
+          "id": "claim_reddit_better_ways_ev1",
+          "sourceId": "src_deb_npr_reddit_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Claimant statement: 'more effective ways for the Australian government to accomplish our shared goal'. (para 4)"
+        },
+        {
+          "id": "claim_reddit_better_ways_ev2",
+          "sourceId": "src_deb_npr_reddit_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Privacy argument: 'intrusive and potentially insecure verification processes on adults as well as minors'. (para 5)"
+        },
+        {
+          "id": "claim_reddit_better_ways_ev3",
+          "sourceId": "src_deb_npr_reddit_2025",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Government response: Government is 'on the side of Australian parents and kids, not platforms'. (para 7)"
+        }
+      ]
+    }
+  ]
+}

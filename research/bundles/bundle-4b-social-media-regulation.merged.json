@@ -1,9 +1,155 @@
 {
  "bundle": "social-media-internet-4b-regulation",
- "version": 2,
- "researchedAt": "2026-11-29",
- "scope": "Regulation and litigation of social media and the internet (EU, UK, US, Australia): laws, regulator actions, court rulings and youth-safety litigation, to November 2026. Platform and early-web history (4a, 4c) excluded.",
+ "researchedAt": "2026-11-30",
+ "scope": "Debates delta (RUN 4-C, item 5) to 4b v2: adds the under-16 ban debate and updates the teen mental health and feeds/polarisation debates; Section 230 debate deferred.",
  "sources": [
+  {
+   "id": "src_deb_npr_reddit_2025",
+   "title": "Reddit challenges Australia's world-first law banning children under 16 from social media",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "NPR",
+   "publishedAt": 2025,
+   "url": "https://www.npr.org/2025/12/12/g-s1-101828/reddit-challenges-australias-social-media-law",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Established US public broadcaster; quotes Reddit's and the Australian Government's statements, so it is used here for claimant statements and filing facts only."
+  },
+  {
+   "id": "src_deb_ahrc_submission_2024",
+   "title": "Social media ban (AHRC submission on the Online Safety Amendment (Social Media Minimum Age) Bill 2024)",
+   "type": "primary_document",
+   "authors": [
+    "Australian Human Rights Commission"
+   ],
+   "publisher": "Australian Human Rights Commission",
+   "publishedAt": 2024,
+   "url": "https://humanrights.gov.au/our-work/legal/submission/social-media-ban",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Independent statutory human-rights body; the opened page summarises the submission (submission PDF dated 22 Nov 2024 could not be opened)."
+  },
+  {
+   "id": "src_deb_anu_open_letter_2024",
+   "title": "Experts say social media ban a 'blunt instrument'",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "ANU Reporter, Australian National University",
+   "publishedAt": 2024,
+   "url": "https://reporter.anu.edu.au/all-stories/experts-say-social-media-ban-a-blunt-instrument",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "University news report (dated 9 Oct 2024) on the open letter organised by Faith Gordon (ANU), Rhys Farthing (Reset Tech, an advocacy group) and James McDougall (Australian Child Rights Taskforce)."
+  },
+  {
+   "id": "src_deb_hhs_sg_advisory_2023",
+   "title": "Social Media and Youth Mental Health: The U.S. Surgeon General's Advisory",
+   "type": "primary_document",
+   "authors": [
+    "Office of the Surgeon General"
+   ],
+   "publisher": "US Department of Health and Human Services",
+   "publishedAt": 2023,
+   "url": "https://www.hhs.gov/sites/default/files/sg-youth-mental-health-social-media-advisory.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Official public-health advisory; it states it is not an exhaustive literature review (p.3) and prioritises meta-analyses and systematic reviews."
+  },
+  {
+   "id": "src_deb_allcott_aer_2020",
+   "title": "The Welfare Effects of Social Media",
+   "type": "rct",
+   "authors": [
+    "Hunt Allcott",
+    "Luca Braghieri",
+    "Sarah Eichmeyer",
+    "Matthew Gentzkow"
+   ],
+   "publisher": "American Economic Review 110(3):629-76",
+   "publishedAt": 2020,
+   "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.20190658",
+   "isbn": null,
+   "doi": "10.1257/aer.20190658",
+   "funders": [],
+   "notes": "Randomised Facebook deactivation of US adults before the 2018 midterms; funding not checked in this run; Allcott and Gentzkow later co-authored Meta 2020 Election Project papers."
+  },
+  {
+   "id": "src_deb_nyhan_nature_2023",
+   "title": "Like-minded sources on Facebook are prevalent but not polarizing",
+   "type": "peer_reviewed",
+   "authors": [
+    "Brendan Nyhan",
+    "Jaime Settle",
+    "Emily Thorson",
+    "Magdalena Wojcieszak",
+    "Pablo Barbera",
+    "et al."
+   ],
+   "publisher": "Nature 620:137-144 (summary page at NYU Center for Social Media, AI, and Politics)",
+   "publishedAt": 2023,
+   "url": "https://csmapnyu.org/research/academic-research/like-minded-sources-on-facebook-are-prevalent-but-not-polarizing",
+   "isbn": null,
+   "doi": "10.1038/s41586-023-06297-w",
+   "funders": [],
+   "notes": "Meta-academic US 2020 Election Project paper with Meta-employed co-authors; the Nature full text was blocked, so only the NYU CSMaP summary was opened."
+  },
+  {
+   "id": "src_deb_gonzalez_bailon_science_2023",
+   "title": "Asymmetric ideological segregation in exposure to political news on Facebook",
+   "type": "peer_reviewed",
+   "authors": [
+    "Sandra Gonzalez-Bailon",
+    "David Lazer",
+    "Pablo Barbera",
+    "Meiqing Zhang",
+    "et al."
+   ],
+   "publisher": "Science 381:392-398 (summary page at NYU Center for Social Media, AI, and Politics)",
+   "publishedAt": 2023,
+   "url": "https://csmapnyu.org/research/academic-research/asymmetric-ideological-segregation-in-exposure-to-political-news-on-facebook",
+   "isbn": null,
+   "doi": "10.1126/science.ade7138",
+   "funders": [],
+   "notes": "Meta-academic 2020 Election Project paper; Barbera and Zhang were the Meta lead authors; Science full text not opened."
+  },
+  {
+   "id": "src_deb_guess_reshares_science_2023",
+   "title": "Reshares on social media amplify political news but do not detectably affect beliefs or opinions",
+   "type": "peer_reviewed",
+   "authors": [
+    "Andrew M. Guess",
+    "Neil Malhotra",
+    "Jennifer Pan",
+    "Pablo Barbera",
+    "et al."
+   ],
+   "publisher": "Science 381:404-408 (summary page at NYU Center for Social Media, AI, and Politics)",
+   "publishedAt": 2023,
+   "url": "https://csmapnyu.org/research/academic-research/reshares-on-social-media-amplify-political-news-but-do-not-detectably-affect-beliefs-or-opinions",
+   "isbn": null,
+   "doi": "10.1126/science.add8424",
+   "funders": [],
+   "notes": "Meta-academic 2020 Election Project field experiment over 3 months; Science full text not opened."
+  },
+  {
+   "id": "src_deb_wagner_techpolicy_2023",
+   "title": "Examining the Meta 2020 US Election Research Partnership",
+   "type": "journalism",
+   "authors": [
+    "Justin Hendrix"
+   ],
+   "publisher": "Tech Policy Press",
+   "publishedAt": 2023,
+   "url": "https://www.techpolicy.press/examining-the-meta-2020-us-election-research-partnership/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Interview with project rapporteur Michael W. Wagner (UW-Madison) summarising his Science Policy Forum 'Independence by permission' (doi 10.1126/science.adi2430, not opened)."
+  },
   {
    "id": "src_meta_10q_q3_2026",
    "title": "Meta Platforms, Inc. Form 10-Q for the quarter ended September 30, 2026",
@@ -585,6 +731,125 @@
   }
  ],
  "events": [
+  {
+   "id": "dfp_high_court_challenge_filed",
+   "title": "Digital Freedom Project files High Court challenge to under-16 law",
+   "summary": "A Sydney-based rights group filed a constitutional challenge on behalf of two 15-year-olds, arguing the law infringes the implied freedom of political communication.",
+   "field": "politics",
+   "kind": "conflict",
+   "date": {
+    "earliest": "2025-11",
+    "latest": "2025-11",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "NPR (12 Dec 2025) says the case was filed 'last month'.",
+   "place": "Australia",
+   "wikidata": null,
+   "sources": [
+    "src_deb_npr_reddit_2025"
+   ],
+   "tags": [
+    "under-16 ban",
+    "High Court",
+    "litigation"
+   ]
+  },
+  {
+   "id": "reddit_high_court_challenge_filed",
+   "title": "Reddit files High Court challenge to under-16 law",
+   "summary": "Reddit asked the High Court to declare the minimum-age law invalid or, alternatively, that Reddit is not an age-restricted platform, while saying it would comply meanwhile.",
+   "field": "politics",
+   "kind": "conflict",
+   "date": {
+    "earliest": "2025-12-12",
+    "latest": "2025-12-12",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "NPR report dated 12 Dec 2025 says the suit was filed 'on Friday'.",
+   "place": "Australia",
+   "wikidata": null,
+   "sources": [
+    "src_deb_npr_reddit_2025"
+   ],
+   "tags": [
+    "under-16 ban",
+    "High Court",
+    "Reddit"
+   ]
+  },
+  {
+   "id": "esafety_47m_accounts_update",
+   "title": "eSafety reports 4.7 million under-16 accounts removed or restricted",
+   "summary": "eSafety published platform-reported figures showing about 4.7 million age-restricted accounts removed or restricted as at mid-December 2025.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2026-01-16",
+    "latest": "2026-01-16",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Date of the public update as stated in eSafety's March 2026 compliance update (p.11).",
+   "place": "Australia",
+   "wikidata": null,
+   "sources": [
+    "src_esafety_compliance_mar2026"
+   ],
+   "tags": [
+    "under-16 ban",
+    "evaluation data",
+    "eSafety"
+   ]
+  },
+  {
+   "id": "au_smma_rule_amended_2026_03_25",
+   "title": "Minister registers rule tying age restriction to harmful features",
+   "summary": "The Minister for Communications registered a new legislative rule linking the definition of age-restricted platform to addictive or harmful design features; eSafety said its platform list did not change.",
+   "field": "politics",
+   "kind": "law",
+   "date": {
+    "earliest": "2026-03-25",
+    "latest": "2026-03-25",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Australia",
+   "wikidata": null,
+   "sources": [
+    "src_esafety_compliance_mar2026"
+   ],
+   "tags": [
+    "under-16 ban",
+    "legislative rule"
+   ]
+  },
+  {
+   "id": "esafety_compliance_update_2026_03",
+   "title": "eSafety March 2026 compliance update opens five investigations",
+   "summary": "eSafety reported over 300,000 further accounts blocked but said many under-16s retained accounts, and announced investigations into Facebook, Instagram, Snapchat, TikTok and YouTube.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2026-03",
+    "latest": "2026-03",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "Report is dated March 2026; exact publication day not stated in the opened text.",
+   "place": "Australia",
+   "wikidata": null,
+   "sources": [
+    "src_esafety_compliance_mar2026"
+   ],
+   "tags": [
+    "under-16 ban",
+    "evaluation data",
+    "enforcement"
+   ]
+  },
   {
    "id": "gdpr_adopted",
    "title": "GDPR adopted",
@@ -1549,6 +1814,33 @@
  ],
  "links": [
   {
+   "from": "au_under16_rule_starts",
+   "to": "esafety_47m_accounts_update",
+   "type": "led_to",
+   "note": "First legal information notices went to platforms on 11 Dec 2025, the day after commencement.",
+   "sources": [
+    "src_esafety_compliance_mar2026"
+   ]
+  },
+  {
+   "from": "au_under16_rule_starts",
+   "to": "reddit_high_court_challenge_filed",
+   "type": "led_to",
+   "note": "Reddit filed two days after the obligation took effect.",
+   "sources": [
+    "src_deb_npr_reddit_2025"
+   ]
+  },
+  {
+   "from": "esafety_47m_accounts_update",
+   "to": "esafety_compliance_update_2026_03",
+   "type": "led_to",
+   "note": "Further notices produced the March figures and compliance concerns.",
+   "sources": [
+    "src_esafety_compliance_mar2026"
+   ]
+  },
+  {
    "from": "jccp_first_trial_starts",
    "to": "kgm_bellwether_verdict",
    "type": "led_to",
@@ -1739,22 +2031,37 @@
   {
    "id": "teen_mental_health_social_media",
    "title": "Does social media harm teen mental health?",
-   "question": "Does social media harm teen mental health?",
+   "question": "Is social media use a substantial cause of the rise in adolescent depression and anxiety?",
    "eventIds": [
     "new_mexico_meta_verdict",
     "kgm_bellwether_verdict"
    ],
-   "summary": "Researchers disagree on whether social media use caused the rise in adolescent mental-health problems since the early 2010s."
+   "summary": "Advocates of a causal link cite correlational trends, experiments and official advisories; critics argue effects are small, mostly correlational and possibly reversed. Randomised reduction studies exist but mostly involve adults or students over short periods."
   },
   {
    "id": "feeds_and_polarisation",
    "title": "Do algorithmic feeds increase polarisation?",
-   "question": "Do algorithmic feeds increase polarisation?",
+   "question": "Do social media feed designs measurably increase political polarisation?",
    "eventIds": [
     "meta_feed_experiments_published",
     "x_feed_study_published"
    ],
-   "summary": "Experiments on Facebook, Instagram and X give different results on whether ranking algorithms change political attitudes."
+   "summary": "Large 2020 Meta-academic experiments found segregated exposure but no detectable attitude change from feed changes, while independent deactivation and later X studies found some effects. The industry collaboration's independence is itself debated."
+  },
+  {
+   "id": "under16_social_media_ban",
+   "title": "Should under-16s be banned from social media?",
+   "question": "Is a legal minimum age of 16 for social media accounts an effective and proportionate way to protect children?",
+   "eventIds": [
+    "au_under16_rule_starts",
+    "esafety_platforms_named",
+    "dfp_high_court_challenge_filed",
+    "reddit_high_court_challenge_filed",
+    "esafety_47m_accounts_update",
+    "au_smma_rule_amended_2026_03_25",
+    "esafety_compliance_update_2026_03"
+   ],
+   "summary": "Australia's government and regulator argue a minimum age gives children time to build resilience and shifts the burden to platforms. Human-rights bodies, academics and platforms argue it is blunt, rights-limiting and easily evaded."
   }
  ],
  "claims": [
@@ -1768,13 +2075,27 @@
     "name": "Jonathan Haidt",
     "kind": "person",
     "wikidata": null,
-    "description": "Social psychologist, NYU Stern School of Business",
+    "description": "NYU Stern social psychologist; author of The Anxious Generation (2024), which gives him a book and campaign stake.",
     "source": "src_haidt_afterbabel_2024"
    },
    "madeAt": 2024,
    "steelman": "Timing across countries, dose-response patterns and some experiments point to heavy social media use as a plausible cause.",
    "falsifiableBy": "Large preregistered studies showing no rise in harm with exposure, or rises in groups without adoption.",
    "evidence": [
+    {
+     "sourceId": "src_deb_hhs_sg_advisory_2023",
+     "direction": "for",
+     "relevance": "Official advisory citing longitudinal evidence of risk.",
+     "locator": "p.6",
+     "note": "Adolescents over 3 hours a day 'faced double the risk of experiencing poor mental health outcomes'."
+    },
+    {
+     "sourceId": "src_deb_allcott_aer_2020",
+     "direction": "for",
+     "relevance": "Randomised deactivation improved well-being, but in US adults.",
+     "locator": "abstract",
+     "note": "Four-week Facebook deactivation 'increased subjective well-being'."
+    },
     {
      "sourceId": "src_nasem_2024",
      "direction": "for",
@@ -1815,13 +2136,27 @@
     "name": "Candice L. Odgers",
     "kind": "person",
     "wikidata": null,
-    "description": "Psychologist, University of California, Irvine",
+    "description": "Developmental psychologist (UC Irvine); has publicly denied being paid to critique Haidt's book.",
     "source": "src_odgers_nature_2024"
    },
    "madeAt": 2024,
    "steelman": "Correlations are small and inconsistent, and other social and economic causes can explain the trends.",
    "falsifiableBy": "Robust causal studies showing substantial harm from social media at population scale.",
    "evidence": [
+    {
+     "sourceId": "src_deb_hhs_sg_advisory_2023",
+     "direction": "against",
+     "relevance": "Official advisory sees enough risk to act.",
+     "locator": "p.4",
+     "note": "Warns of 'profound risk of harm to the mental health' of youth."
+    },
+    {
+     "sourceId": "src_deb_allcott_aer_2020",
+     "direction": "against",
+     "relevance": "Randomised design shows causal well-being effect, though in adults.",
+     "locator": "abstract",
+     "note": "Deactivation 'increased subjective well-being'."
+    },
     {
      "sourceId": "src_orben_2019",
      "direction": "for",
@@ -1839,6 +2174,72 @@
    ]
   },
   {
+   "id": "claim_sg_precautionary",
+   "topicId": "teen_mental_health_social_media",
+   "parentClaimId": "claim_haidt_causal",
+   "stance": "refines",
+   "text": "There is not yet enough evidence to show social media is safe for children, and there are ample indicators of risk, so precautionary action is warranted.",
+   "claimant": {
+    "name": "Office of the US Surgeon General (Vivek H. Murthy)",
+    "kind": "government",
+    "wikidata": null,
+    "description": "US federal public-health office; issued the advisory in May 2023.",
+    "source": "src_deb_hhs_sg_advisory_2023"
+   },
+   "madeAt": "2023-05",
+   "steelman": "Up to 95% of US 13-17-year-olds report using a social media platform, more than a third 'almost constantly' (HHS advisory p.4); with no independent safety testing of so widely used a product, the burden of proof should sit with the product, not the users.",
+   "falsifiableBy": "Independent safety analyses showing no meaningful harm across adolescent subgroups and use levels.",
+   "evidence": [
+    {
+     "sourceId": "src_deb_hhs_sg_advisory_2023",
+     "direction": "for",
+     "relevance": "Core statement.",
+     "locator": "p.4",
+     "note": "'do not yet have enough evidence to determine if social media is sufficiently safe'."
+    },
+    {
+     "sourceId": "src_deb_hhs_sg_advisory_2023",
+     "direction": "for",
+     "relevance": "Notes absence of independent safety research.",
+     "locator": "p.4",
+     "note": "No 'robust independent safety analyses on the impact of social media' yet."
+    },
+    {
+     "sourceId": "src_deb_hhs_sg_advisory_2023",
+     "direction": "against",
+     "relevance": "The advisory itself acknowledges benefits and limits of its review.",
+     "locator": "p.3, p.5",
+     "note": "'not an exhaustive review of the literature'; potential 'to both benefit and harm'."
+    }
+   ]
+  },
+  {
+   "id": "claim_allcott_deactivation_rct",
+   "topicId": "teen_mental_health_social_media",
+   "parentClaimId": "claim_haidt_causal",
+   "stance": "supports",
+   "text": "Randomly assigned Facebook deactivation for four weeks increased users' subjective well-being and cut later use.",
+   "claimant": {
+    "name": "Allcott, Braghieri, Eichmeyer and Gentzkow",
+    "kind": "group",
+    "wikidata": null,
+    "description": "Economists (then NYU, UCSD, Stanford) reporting a pre-registered randomised experiment.",
+    "source": "src_deb_allcott_aer_2020"
+   },
+   "madeAt": "2020-03",
+   "steelman": "Randomisation removes the reverse-causation problem that weakens correlational studies.",
+   "falsifiableBy": "Replications in adolescents or over longer periods finding no well-being effect.",
+   "evidence": [
+    {
+     "sourceId": "src_deb_allcott_aer_2020",
+     "direction": "for",
+     "relevance": "Randomised experiment.",
+     "locator": "abstract",
+     "note": "'deactivating Facebook for the four weeks before the 2018 US midterm election'."
+    }
+   ]
+  },
+  {
    "id": "claim_guess_no_polarisation",
    "topicId": "feeds_and_polarisation",
    "parentClaimId": null,
@@ -1846,15 +2247,43 @@
    "text": "Replacing Facebook and Instagram's algorithmic feeds with chronological feeds for three months in 2020 did not significantly change users' polarisation.",
    "claimant": {
     "name": "Andrew M. Guess et al.",
-    "kind": "person",
+    "kind": "group",
     "wikidata": null,
-    "description": "Academic team in the 2020 Facebook and Instagram Election Study, run with Meta",
+    "description": "Academic and Meta co-authors of the 2023 Science and Nature papers.",
     "source": "src_guess_science_2023"
    },
    "madeAt": 2023,
    "steelman": "A large randomized experiment on real platforms is the strongest available causal design.",
    "falsifiableBy": "Replications or reanalyses finding polarisation effects, or evidence the control feed was altered during the study.",
    "evidence": [
+    {
+     "sourceId": "src_deb_nyhan_nature_2023",
+     "direction": "for",
+     "relevance": "Reducing like-minded content had no attitude effects.",
+     "locator": "summary page",
+     "note": "'no measurable effects on eight preregistered attitudinal measures'."
+    },
+    {
+     "sourceId": "src_deb_guess_reshares_science_2023",
+     "direction": "for",
+     "relevance": "Removing reshares did not detectably shift beliefs.",
+     "locator": "title",
+     "note": "Reshares 'do not detectably affect beliefs or opinions'."
+    },
+    {
+     "sourceId": "src_deb_allcott_aer_2020",
+     "direction": "against",
+     "relevance": "Independent deactivation RCT found reduced polarisation.",
+     "locator": "abstract",
+     "note": "'reduced both factual news knowledge and political polarization'."
+    },
+    {
+     "sourceId": "src_deb_wagner_techpolicy_2023",
+     "direction": "against",
+     "relevance": "Rapporteur notes Meta funding and limits on researcher access.",
+     "locator": "transcript",
+     "note": "'Meta paid for the study.'"
+    },
     {
      "sourceId": "src_guess_science_2023",
      "direction": "for",
@@ -1882,6 +2311,333 @@
      "relevance": 0.6,
      "locator": "Results",
      "note": "X algorithmic feed shifted policy priorities by 0.11 s.d."
+    }
+   ]
+  },
+  {
+   "id": "claim_nyhan_like_minded",
+   "topicId": "feeds_and_polarisation",
+   "parentClaimId": "claim_guess_no_polarisation",
+   "stance": "supports",
+   "text": "Like-minded sources dominate what US Facebook users see, but cutting that exposure by about a third did not reduce polarisation.",
+   "claimant": {
+    "name": "Nyhan, Settle, Thorson, Wojcieszak et al.",
+    "kind": "group",
+    "wikidata": null,
+    "description": "Academic and Meta co-authors in the US 2020 Election Project.",
+    "source": "src_deb_nyhan_nature_2023"
+   },
+   "madeAt": "2023-07",
+   "steelman": "Echo chambers exist but are not the main driver of attitudes, so breaking them up may not cure polarisation.",
+   "falsifiableBy": "Longer or larger-dose reductions of like-minded exposure producing measurable attitude change.",
+   "evidence": [
+    {
+     "sourceId": "src_deb_nyhan_nature_2023",
+     "direction": "for",
+     "relevance": "Field experiment.",
+     "locator": "summary page",
+     "note": "Interventions 'reduced their exposure to content from like-minded sources'."
+    },
+    {
+     "sourceId": "src_deb_wagner_techpolicy_2023",
+     "direction": "against",
+     "relevance": "Independence caveat on the whole project.",
+     "locator": "transcript",
+     "note": "'they didn't have access to the raw data'."
+    }
+   ]
+  },
+  {
+   "id": "claim_gonzalez_bailon_segregation",
+   "topicId": "feeds_and_polarisation",
+   "parentClaimId": "claim_guess_no_polarisation",
+   "stance": "refines",
+   "text": "Exposure to political news on Facebook in 2020 was ideologically segregated and asymmetric, shaped by both algorithmic curation and user engagement.",
+   "claimant": {
+    "name": "Gonzalez-Bailon, Lazer et al.",
+    "kind": "group",
+    "wikidata": null,
+    "description": "Academic and Meta co-authors in the US 2020 Election Project.",
+    "source": "src_deb_gonzalez_bailon_science_2023"
+   },
+   "madeAt": "2023-07",
+   "steelman": "Even without attitude effects, platform-level segregation shapes which audiences see which news and misinformation.",
+   "falsifiableBy": "Platform-wide data showing similar segregation for liberal and conservative audiences or none after curation.",
+   "evidence": [
+    {
+     "sourceId": "src_deb_gonzalez_bailon_science_2023",
+     "direction": "for",
+     "relevance": "Aggregate platform data analysis.",
+     "locator": "summary page",
+     "note": "Compared how 'exposure to political news on users' feeds is affected by algorithmic curation'."
+    },
+    {
+     "sourceId": "src_deb_wagner_techpolicy_2023",
+     "direction": "against",
+     "relevance": "Data access limited to Meta-run code checks.",
+     "locator": "transcript",
+     "note": "'they didn't have access to the raw data'."
+    }
+   ]
+  },
+  {
+   "id": "claim_wagner_independence",
+   "topicId": "feeds_and_polarisation",
+   "parentClaimId": "claim_guess_no_polarisation",
+   "stance": "refines",
+   "text": "The 2020 Meta-academic studies were rigorous and trustworthy, but their independence existed only by Meta's permission, so the project is not a model.",
+   "claimant": {
+    "name": "Michael W. Wagner",
+    "kind": "person",
+    "wikidata": null,
+    "description": "UW-Madison journalism professor; independent rapporteur of the Meta 2020 Election Project.",
+    "source": "src_deb_wagner_techpolicy_2023"
+   },
+   "madeAt": "2023-07",
+   "steelman": "Academics kept control over design and interpretation and took no Meta money, but Meta funded the study, held the data and could veto on privacy or legal grounds.",
+   "falsifiableBy": "Documentation showing academics had raw-data access and no Meta veto points.",
+   "evidence": [
+    {
+     "sourceId": "src_deb_wagner_techpolicy_2023",
+     "direction": "for",
+     "relevance": "Rapporteur's own summary.",
+     "locator": "transcript",
+     "note": "'independence by permission from Meta'."
+    },
+    {
+     "sourceId": "src_deb_wagner_techpolicy_2023",
+     "direction": "for",
+     "relevance": "Funding arrangement.",
+     "locator": "transcript",
+     "note": "'Meta paid for the study.' Academics 'took no money from Meta'."
+    },
+    {
+     "sourceId": "src_deb_wagner_techpolicy_2023",
+     "direction": "against",
+     "relevance": "Same assessor vouches for quality.",
+     "locator": "transcript",
+     "note": "'rigorous, carefully checked, transparent, ethical, and path breaking studies'."
+    }
+   ]
+  },
+  {
+   "id": "claim_au_minimum_age_protects",
+   "topicId": "under16_social_media_ban",
+   "parentClaimId": null,
+   "stance": null,
+   "text": "A legal minimum age of 16 for social media accounts protects children by giving them more time to build digital literacy and resilience, with the burden on platforms.",
+   "claimant": {
+    "name": "Australian Government and eSafety Commissioner",
+    "kind": "government",
+    "wikidata": null,
+    "description": "Federal government and online-safety regulator that legislated and enforce the minimum age.",
+    "source": "src_esafety_compliance_mar2026"
+   },
+   "madeAt": "2026-03",
+   "steelman": "Individual parental limits fail against network effects; a universal rule changes norms and forces platforms to act.",
+   "falsifiableBy": "Longitudinal evaluation showing no fall in under-16 account holding or harms, or displacement to riskier services.",
+   "evidence": [
+    {
+     "sourceId": "src_esafety_compliance_mar2026",
+     "direction": "for",
+     "relevance": "Stated purpose.",
+     "locator": "p.5",
+     "note": "To 'give Australian children more time to develop their digital literacy skills and resilience'."
+    },
+    {
+     "sourceId": "src_esafety_compliance_mar2026",
+     "direction": "for",
+     "relevance": "Platform-reported removals.",
+     "locator": "p.11",
+     "note": "'4.7 million age-restricted accounts were removed or restricted from platforms'."
+    },
+    {
+     "sourceId": "src_esafety_compliance_mar2026",
+     "direction": "for",
+     "relevance": "Further blocking by March 2026.",
+     "locator": "p.12",
+     "note": "'more than 300,000 additional accounts were prevented from signing in'."
+    },
+    {
+     "sourceId": "src_esafety_compliance_mar2026",
+     "direction": "for",
+     "relevance": "Anecdotal educator feedback.",
+     "locator": "p.6",
+     "note": "'some students appeared relieved they were no longer on social media'."
+    },
+    {
+     "sourceId": "src_esafety_compliance_mar2026",
+     "direction": "against",
+     "relevance": "Accounts are not children.",
+     "locator": "p.12",
+     "note": "Figure is 'not the number of users who have lost access'."
+    },
+    {
+     "sourceId": "src_deb_ahrc_submission_2024",
+     "direction": "against",
+     "relevance": "Independent human-rights body opposed the bill.",
+     "locator": "para 2",
+     "note": "'serious concerns about the human rights implications of a blanket ban'."
+    },
+    {
+     "sourceId": "src_deb_anu_open_letter_2024",
+     "direction": "against",
+     "relevance": "Academic open letter.",
+     "locator": "para 6",
+     "note": "'too blunt an instrument to address the risks effectively'."
+    }
+   ]
+  },
+  {
+   "id": "claim_esafety_compliance_gaps",
+   "topicId": "under16_social_media_ban",
+   "parentClaimId": "claim_au_minimum_age_protects",
+   "stance": "refines",
+   "text": "Three months in, platforms had removed many accounts but a substantial proportion of under-16s kept, recreated or verified their way back into accounts.",
+   "claimant": {
+    "name": "Office of the eSafety Commissioner",
+    "kind": "government",
+    "wikidata": null,
+    "description": "Australian online-safety regulator.",
+    "source": "src_esafety_compliance_mar2026"
+   },
+   "madeAt": "2026-03",
+   "steelman": "Early leakage reflects weak platform age assurance rather than a flaw in the rule, and is the target of enforcement.",
+   "falsifiableBy": "Later evaluation showing account retention fell to low levels after enforcement.",
+   "evidence": [
+    {
+     "sourceId": "src_esafety_compliance_mar2026",
+     "direction": "for",
+     "relevance": "Regulator's finding.",
+     "locator": "p.5",
+     "note": "Children 'continue to retain accounts, create new accounts, or pass platforms' age assurance systems'."
+    },
+    {
+     "sourceId": "src_esafety_compliance_mar2026",
+     "direction": "for",
+     "relevance": "Five investigations opened.",
+     "locator": "p.6",
+     "note": "eSafety is 'actively investigating potential non-compliance'."
+    },
+    {
+     "sourceId": "src_esafety_compliance_mar2026",
+     "direction": "for",
+     "relevance": "Baseline from parent pulse survey (n=898, 19 Jan-2 Feb 2026).",
+     "locator": "p.13",
+     "note": "'Almost half (49.7%) of surveyed parents reported their child had their own account'."
+    }
+   ]
+  },
+  {
+   "id": "claim_ahrc_blanket_ban_wrong",
+   "topicId": "under16_social_media_ban",
+   "parentClaimId": "claim_au_minimum_age_protects",
+   "stance": "opposes",
+   "text": "A blanket ban disproportionately limits children's rights to expression, information, privacy and participation; a duty of care on platforms and digital literacy are better.",
+   "claimant": {
+    "name": "Australian Human Rights Commission",
+    "kind": "institution",
+    "wikidata": null,
+    "description": "Independent national human-rights statutory body.",
+    "source": "src_deb_ahrc_submission_2024"
+   },
+   "madeAt": "2024-11",
+   "steelman": "Rights limits must be necessary and proportionate, and less restrictive options such as a statutory duty of care were available.",
+   "falsifiableBy": "Evaluation showing large child-wellbeing gains with no measurable loss of access to information, support or participation.",
+   "evidence": [
+    {
+     "sourceId": "src_deb_ahrc_submission_2024",
+     "direction": "for",
+     "relevance": "Claimant's submission.",
+     "locator": "Alternative approaches",
+     "note": "'The Commission recommends that the Bill should not be passed in its current form.'"
+    },
+    {
+     "sourceId": "src_esafety_compliance_mar2026",
+     "direction": "against",
+     "relevance": "Regulator reports educator-observed relief among students.",
+     "locator": "p.6",
+     "note": "'some students appeared relieved they were no longer on social media'."
+    }
+   ]
+  },
+  {
+   "id": "claim_academics_blunt_instrument",
+   "topicId": "under16_social_media_ban",
+   "parentClaimId": "claim_au_minimum_age_protects",
+   "stance": "opposes",
+   "text": "An age ban is too blunt to address social media risks and should give way to safety-by-design regulation of platforms.",
+   "claimant": {
+    "name": "Open-letter signatories (organised by Faith Gordon, Rhys Farthing and James McDougall)",
+    "kind": "group",
+    "wikidata": null,
+    "description": "Academics and organisations, including the advocacy group Reset Tech, writing to the Prime Minister in October 2024.",
+    "source": "src_deb_anu_open_letter_2024"
+   },
+   "madeAt": "2024-10",
+   "steelman": "A ban does not make products safer for anyone, and evaded bans may push children to less safe spaces without adult support.",
+   "falsifiableBy": "Evaluation showing reduced harms without displacement to less regulated services.",
+   "evidence": [
+    {
+     "sourceId": "src_deb_anu_open_letter_2024",
+     "direction": "for",
+     "relevance": "Letter's core claim.",
+     "locator": "para 6",
+     "note": "'We're concerned a ban is too blunt an instrument'."
+    },
+    {
+     "sourceId": "src_esafety_compliance_mar2026",
+     "direction": "for",
+     "relevance": "Regulator documents evasion.",
+     "locator": "p.5",
+     "note": "Children 'create new accounts, or pass platforms' age assurance systems'."
+    },
+    {
+     "sourceId": "src_esafety_compliance_mar2026",
+     "direction": "against",
+     "relevance": "Large numbers of accounts were removed.",
+     "locator": "p.11",
+     "note": "'4.7 million age-restricted accounts were removed or restricted from platforms'."
+    }
+   ]
+  },
+  {
+   "id": "claim_reddit_better_ways",
+   "topicId": "under16_social_media_ban",
+   "parentClaimId": "claim_au_minimum_age_protects",
+   "stance": "opposes",
+   "text": "The law imposes intrusive verification on adults, isolates teens from political discussion and covers platforms inconsistently; other measures would protect youth better.",
+   "claimant": {
+    "name": "Reddit, Inc.",
+    "kind": "company",
+    "wikidata": null,
+    "description": "Platform designated age-restricted; litigant in the High Court.",
+    "source": "src_deb_npr_reddit_2025"
+   },
+   "madeAt": "2025-12-12",
+   "steelman": "Account bans leave content viewable while forcing age checks on everyone, so they may cost privacy without reducing exposure.",
+   "falsifiableBy": "Evidence that age assurance under the law was minimally intrusive for adults and reduced under-16 exposure.",
+   "evidence": [
+    {
+     "sourceId": "src_deb_npr_reddit_2025",
+     "direction": "for",
+     "relevance": "Claimant statement.",
+     "locator": "para 4",
+     "note": "'more effective ways for the Australian government to accomplish our shared goal'."
+    },
+    {
+     "sourceId": "src_deb_npr_reddit_2025",
+     "direction": "for",
+     "relevance": "Privacy argument.",
+     "locator": "para 5",
+     "note": "'intrusive and potentially insecure verification processes on adults as well as minors'."
+    },
+    {
+     "sourceId": "src_deb_npr_reddit_2025",
+     "direction": "against",
+     "relevance": "Government response.",
+     "locator": "para 7",
+     "note": "Government is 'on the side of Australian parents and kids, not platforms'."
     }
    ]
   },
@@ -1920,6 +2676,20 @@
   }
  ],
  "openQuestions": [
+  "Source counts (opened this run): under-16 debate: pro side 1 (eSafety, government claimant; government statement also via NPR), against side 3 (AHRC, ANU open-letter report, NPR for Reddit); independent of government and platforms: AHRC, ANU Reporter, NPR; independent outcome studies: 0.",
+  "Source counts: teen mental health: harm side 2 new (Surgeon General advisory, official; Allcott et al. RCT, independent peer-reviewed); no-harm side 0 new (relies on existing src_orben_2019, src_odgers_nature_2024, src_nasem_2024).",
+  "Source counts: feeds and polarisation: 3 new Meta-collaboration papers (count as one cluster for independence), 1 independent assessment (Wagner interview), 1 independent RCT (Allcott et al.).",
+  "Not opened (blocked or snippet only), so not cited: eSafety 'Early days, early insights' evaluation (31 Jul 2026; reported 52.4% to 42.1% fall in under-16 account holding, 4,000+ families, Stanford Social Media Lab); verify and add as event.",
+  "Not opened: Explanatory Memorandum of the Social Media Minimum Age Bill 2024; Minister Anika Wells releases of 25 Mar 2026 and 28 Jun 2026 (penalty doubled to $99m); later reports of a $109.2m maximum need checking.",
+  "High Court hearing: the Full High Court heard The Digital Freedom Project Inc and Ors v Commonwealth (S163/2025, filed 27 Nov 2025) and Reddit, Inc. v Commonwealth on 3-4 Nov 2026 and reserved its decision (Dig.Watch, 5 Nov 2026, search snippet only); Jake McKinley Lawyers (6 Nov 2026) expects judgment 'early next year'. Not opened; add as event once verified.",
+  "Open-letter signatory count conflict: ANU Reporter and the ANU College of Law page (9 Oct 2024) say more than 150 academics and organisations; the Australian Child Rights Taskforce describes over 100 Australian academics, 20 international experts and 20 civil-society organisations; LSE and Sydney blogs say 140 (latter sources not opened here).",
+  "Teen mental health gaps: Haidt-Rausch-Twenge Collaborative Review (Google Doc), Twenge papers or iGen, Ferguson 2024 meta-analysis (27 experiments, null pooled effect) and its 2025 reanalysis, Hunt et al. 2018, newer Orben/Przybylski work, and the 2024 warning-label call were not opened.",
+  "Stake documentation for Twenge, Orben, Przybylski and Ferguson (books, consultancies, platform funding) not yet sourced.",
+  "Wagner's Science Policy Forum (doi 10.1126/science.adi2430), Science's editorial, Meta's own statements and the full texts of the three 2020 papers were blocked; only summaries were opened.",
+  "Independent (non-eSafety) evaluation of the Australian ban, e.g. Bursztyn et al. 'Understanding the Limits of Social Media Bans', not opened.",
+  "Platform statements from Meta, Google/YouTube, Snap and TikTok on the ban not found or opened.",
+  "Section 230 debate (d) not started.",
+  "Wikidata Q-ids left null throughout because no Wikidata items were opened in this run.",
   "Section 230 (8 Feb 1996), COPPA (21 Oct 1998), PAFACA (Pub. L. 118-50, 24 Apr 2024) and KOSA S.1748: congress.gov blocked fetching, so no primary text was opened. KOSA was reportedly ordered reported by Senate Commerce on 5 Aug 2026 (snippets).",
   "Cambridge Analytica revelation (March 2018): no opened source gives the day, and the FTC release's Cambridge Analytica link was not verified. The cambridge_analytica_revealed event and its led_to link are deferred.",
   "Australia's News Media Bargaining Code Act 2021 and Online Safety Act 2021 (assent 23 Jul 2021 per legislation.gov.au snippet): not opened.",
@@ -1934,6 +2704,7 @@
   "Wikidata: no Q-ids opened on wikidata.org; all null (Section 230 reportedly Q16191934, unverified).",
   "Null-url sources must be merged from v1 by id; src_hugheshubbard_2025 still needs its URL characters fixed.",
   "Debate claims were copied from v1 without re-opening their sources; quotes and locators need restoring from v1.",
-  "Merged with the earlier version on import: kept the earlier record (with its URL) for 20 source(s): src_meta_10q_q1_2026, src_cl_remedies_2025, src_cl_stay_2026, src_eurlex_dsa, src_eurlex_dma, src_ec_x_dsa_2025, src_hugheshubbard_2025, src_cnbc_ftc_meta_2025, src_sullcrom_2025, src_cnbc_tiktok_jv_2025, src_axios_tiktok_2026, src_nbc_kgm_2026, src_nasem_2024, src_haidt_afterbabel_2024, src_odgers_substack, src_orben_2019, src_guess_science_2023, src_bagchi_2024, src_eurekalert_eletter_2024, src_nature_x_2026; tiktok_eo_framework: kept the earlier, more precise date (2025-09-25); esafety_platforms_named: kept the earlier, more precise date (2025-11-04); x_dsa_fine: kept the earlier, more precise date (2025-12-05); tiktok_jv_agreements: kept the earlier, more precise date (2025-12-18); tiktok_jv_closes: kept the earlier, more precise date (2026-01-22); claim_haidt_causal: used the earlier evidence for 3 item(s) that only pointed back to it; claim_haidt_causal: left out 1 item(s) said to come from the earlier version that it doesn't have (src_haidt_afterbabel_2024); claim_odgers_no_evidence: used the earlier evidence for 3 item(s) that only pointed back to it; claim_odgers_no_evidence: left out 3 item(s) said to come from the earlier version that it doesn't have (src_odgers_nature_2024, src_odgers_substack, src_nasem_2024); claim_guess_no_polarisation: used the earlier evidence for 3 item(s) that only pointed back to it; claim_x_algorithm_shift: used the earlier evidence for 2 item(s) that only pointed back to it."
+  "Merged with the earlier version on import: kept the earlier record (with its URL) for 20 source(s): src_meta_10q_q1_2026, src_cl_remedies_2025, src_cl_stay_2026, src_eurlex_dsa, src_eurlex_dma, src_ec_x_dsa_2025, src_hugheshubbard_2025, src_cnbc_ftc_meta_2025, src_sullcrom_2025, src_cnbc_tiktok_jv_2025, src_axios_tiktok_2026, src_nbc_kgm_2026, src_nasem_2024, src_haidt_afterbabel_2024, src_odgers_substack, src_orben_2019, src_guess_science_2023, src_bagchi_2024, src_eurekalert_eletter_2024, src_nature_x_2026; tiktok_eo_framework: kept the earlier, more precise date (2025-09-25); esafety_platforms_named: kept the earlier, more precise date (2025-11-04); x_dsa_fine: kept the earlier, more precise date (2025-12-05); tiktok_jv_agreements: kept the earlier, more precise date (2025-12-18); tiktok_jv_closes: kept the earlier, more precise date (2026-01-22); claim_haidt_causal: used the earlier evidence for 3 item(s) that only pointed back to it; claim_haidt_causal: left out 1 item(s) said to come from the earlier version that it doesn't have (src_haidt_afterbabel_2024); claim_odgers_no_evidence: used the earlier evidence for 3 item(s) that only pointed back to it; claim_odgers_no_evidence: left out 3 item(s) said to come from the earlier version that it doesn't have (src_odgers_nature_2024, src_odgers_substack, src_nasem_2024); claim_guess_no_polarisation: used the earlier evidence for 3 item(s) that only pointed back to it; claim_x_algorithm_shift: used the earlier evidence for 2 item(s) that only pointed back to it.",
+  "Merged with the earlier version on import: restored 38 sources from the earlier version: src_meta_10q_q3_2026, src_meta_10q_q1_2026, src_ij_nm_25bn_2026, src_wsmv_tn_trial_2026, src_esafety_compliance_mar2026, src_au_smma_factsheet, src_esafety_notice_2025, src_dcd_google_stay_2026, src_cl_remedies_2025, src_cl_stay_2026, src_ec_dma_2025, src_ftc_facebook_2019, src_eurlex_gdpr, src_eurlex_dsa, src_eurlex_dma, src_ec_x_dsa_2025, src_uk_osa_2023, src_scotus_moody_2024, src_scotus_taamneh_2023, src_justia_gonzalez_2023, src_lii_reno_1997, src_lii_tiktok_garland_2025, src_hugheshubbard_2025, src_cnbc_ftc_meta_2025, src_sullcrom_2025, src_cnbc_tiktok_jv_2025, src_axios_tiktok_2026, src_fox_tiktok_2026, src_nbc_kgm_2026, src_nasem_2024, src_haidt_afterbabel_2024, src_odgers_nature_2024, src_odgers_substack, src_orben_2019, src_guess_science_2023, src_bagchi_2024, src_eurekalert_eletter_2024, src_nature_x_2026; restored 40 events from the earlier version: gdpr_adopted, gdpr_applies, dma_adopted, dsa_adopted, uk_online_safety_act, reno_v_aclu, ftc_facebook_5bn_order, gonzalez_v_google, twitter_v_taamneh, moody_v_netchoice, google_search_liability, tiktok_v_garland, dma_apple_meta_breach, google_search_remedies, tiktok_eo_framework, esafety_platforms_named, ftc_v_meta_ruling, x_dsa_fine, google_final_judgment, au_under16_rule_starts, tiktok_jv_agreements, google_appeal_filed, ftc_meta_appeal, tiktok_jv_closes, jccp_first_trial_starts, new_mexico_meta_verdict, kgm_bellwether_verdict, au_amendment_rules_2026, esafety_compliance_update_2026, dsa_meta_minors_findings_apr2026, google_stay_ruling_2026, school_bellwether_settled, dsa_meta_minors_findings_jul2026, jccp_second_bellwether_dismissed, tn_ag_trial_starts, nm_public_nuisance_judgment, multistate_ag_agreement, nm_privacy_verdict, nm_privacy_penalty, jccp_consolidated_trial; claim_haidt_causal: used the earlier evidence for 3 item(s) that only pointed back to it; claim_haidt_causal: left out 1 item(s) said to come from the earlier version that it doesn't have (src_haidt_afterbabel_2024); claim_odgers_no_evidence: used the earlier evidence for 1 item(s) that only pointed back to it; claim_odgers_no_evidence: left out 3 item(s) said to come from the earlier version that it doesn't have (src_odgers_nature_2024, src_nasem_2024, src_odgers_substack); claim_sg_precautionary: left out 1 item(s) said to come from the earlier version that it doesn't have (src_nasem_2024); claim_allcott_deactivation_rct: left out 1 item(s) said to come from the earlier version that it doesn't have (src_orben_2019); claim_guess_no_polarisation: used the earlier evidence for 3 item(s) that only pointed back to it; restored 1 claims from the earlier version: claim_x_algorithm_shift; restored 5 groups from the earlier version: youth_safety_litigation, australia_under16_rule, platform_law_us, internet_regulation, internet_court_cases."
  ]
 }

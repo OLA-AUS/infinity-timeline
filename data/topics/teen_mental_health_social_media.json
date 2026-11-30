@@ -2,8 +2,8 @@
   "$schema": "../schema/topic.schema.json",
   "id": "teen_mental_health_social_media",
   "title": "Does social media harm teen mental health?",
-  "question": "Does social media harm teen mental health?",
-  "summary": "Researchers disagree on whether social media use caused the rise in adolescent mental-health problems since the early 2010s.",
+  "question": "Is social media use a substantial cause of the rise in adolescent depression and anxiety?",
+  "summary": "Advocates of a causal link cite correlational trends, experiments and official advisories; critics argue effects are small, mostly correlational and possibly reversed. Randomised reduction studies exist but mostly involve adults or students over short periods.",
   "eventIds": [
     "new_mexico_meta_verdict",
     "kgm_bellwether_verdict"
@@ -16,7 +16,7 @@
         "id": "claimant_jonathan_haidt",
         "name": "Jonathan Haidt",
         "kind": "person",
-        "description": "Social psychologist, NYU Stern School of Business",
+        "description": "NYU Stern social psychologist; author of The Anxious Generation (2024), which gives him a book and campaign stake.",
         "source": "src_haidt_afterbabel_2024"
       },
       "madeAt": 2024,
@@ -25,27 +25,41 @@
       "evidence": [
         {
           "id": "claim_haidt_causal_ev1",
+          "sourceId": "src_deb_hhs_sg_advisory_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Official advisory citing longitudinal evidence of risk: Adolescents over 3 hours a day 'faced double the risk of experiencing poor mental health outcomes'. (p.6)"
+        },
+        {
+          "id": "claim_haidt_causal_ev2",
+          "sourceId": "src_deb_allcott_aer_2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Randomised deactivation improved well-being, but in US adults: Four-week Facebook deactivation 'increased subjective well-being'. (abstract)"
+        },
+        {
+          "id": "claim_haidt_causal_ev3",
           "sourceId": "src_nasem_2024",
           "direction": "for",
           "relevance": 0.4,
           "note": "Mental health declined as smartphones gained popularity (correlation only). (Summary)"
         },
         {
-          "id": "claim_haidt_causal_ev2",
+          "id": "claim_haidt_causal_ev4",
           "sourceId": "src_odgers_nature_2024",
           "direction": "against",
           "relevance": 0.8,
           "note": "Odgers: the rewiring claim 'is not supported by science'. (Nature 628:29-30)"
         },
         {
-          "id": "claim_haidt_causal_ev3",
+          "id": "claim_haidt_causal_ev5",
           "sourceId": "src_orben_2019",
           "direction": "against",
           "relevance": 0.7,
           "note": "Technology use explains 'at most 0.4% of the variation in well-being'. (Abstract)"
         },
         {
-          "id": "claim_haidt_causal_ev4",
+          "id": "claim_haidt_causal_ev6",
           "sourceId": "src_nasem_2024",
           "direction": "against",
           "relevance": 0.8,
@@ -62,7 +76,7 @@
         "id": "claimant_candice_l_odgers",
         "name": "Candice L. Odgers",
         "kind": "person",
-        "description": "Psychologist, University of California, Irvine",
+        "description": "Developmental psychologist (UC Irvine); has publicly denied being paid to critique Haidt's book.",
         "source": "src_odgers_nature_2024"
       },
       "madeAt": 2024,
@@ -71,17 +85,95 @@
       "evidence": [
         {
           "id": "claim_odgers_no_evidence_ev1",
+          "sourceId": "src_deb_hhs_sg_advisory_2023",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Official advisory sees enough risk to act: Warns of 'profound risk of harm to the mental health' of youth. (p.4)"
+        },
+        {
+          "id": "claim_odgers_no_evidence_ev2",
+          "sourceId": "src_deb_allcott_aer_2020",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Randomised design shows causal well-being effect, though in adults: Deactivation 'increased subjective well-being'. (abstract)"
+        },
+        {
+          "id": "claim_odgers_no_evidence_ev3",
           "sourceId": "src_orben_2019",
           "direction": "for",
           "relevance": 0.7,
           "note": "Small negative association, n=355,358. (Abstract)"
         },
         {
-          "id": "claim_odgers_no_evidence_ev2",
+          "id": "claim_odgers_no_evidence_ev4",
           "sourceId": "src_haidt_afterbabel_2024",
           "direction": "against",
           "relevance": 0.5,
           "note": "Haidt says Odgers is wrong that he has no causal evidence. (Section 1)"
+        }
+      ]
+    },
+    {
+      "id": "claim_sg_precautionary",
+      "parentClaimId": "claim_haidt_causal",
+      "stance": "refines",
+      "text": "There is not yet enough evidence to show social media is safe for children, and there are ample indicators of risk, so precautionary action is warranted.",
+      "claimant": {
+        "id": "claimant_office_of_the_us_surgeon_general_vivek_h_murthy",
+        "name": "Office of the US Surgeon General (Vivek H. Murthy)",
+        "kind": "government",
+        "description": "US federal public-health office; issued the advisory in May 2023.",
+        "source": "src_deb_hhs_sg_advisory_2023"
+      },
+      "madeAt": "2023-05",
+      "steelman": "Up to 95% of US 13-17-year-olds report using a social media platform, more than a third 'almost constantly' (HHS advisory p.4); with no independent safety testing of so widely used a product, the burden of proof should sit with the product, not the users.",
+      "falsifiableBy": "Independent safety analyses showing no meaningful harm across adolescent subgroups and use levels.",
+      "evidence": [
+        {
+          "id": "claim_sg_precautionary_ev1",
+          "sourceId": "src_deb_hhs_sg_advisory_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Core statement: 'do not yet have enough evidence to determine if social media is sufficiently safe'. (p.4)"
+        },
+        {
+          "id": "claim_sg_precautionary_ev2",
+          "sourceId": "src_deb_hhs_sg_advisory_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Notes absence of independent safety research: No 'robust independent safety analyses on the impact of social media' yet. (p.4)"
+        },
+        {
+          "id": "claim_sg_precautionary_ev3",
+          "sourceId": "src_deb_hhs_sg_advisory_2023",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The advisory itself acknowledges benefits and limits of its review: 'not an exhaustive review of the literature'; potential 'to both benefit and harm'. (p.3, p.5)"
+        }
+      ]
+    },
+    {
+      "id": "claim_allcott_deactivation_rct",
+      "parentClaimId": "claim_haidt_causal",
+      "stance": "supports",
+      "text": "Randomly assigned Facebook deactivation for four weeks increased users' subjective well-being and cut later use.",
+      "claimant": {
+        "id": "claimant_allcott_braghieri_eichmeyer_and_gentzkow",
+        "name": "Allcott, Braghieri, Eichmeyer and Gentzkow",
+        "kind": "institution",
+        "description": "Economists (then NYU, UCSD, Stanford) reporting a pre-registered randomised experiment.",
+        "source": "src_deb_allcott_aer_2020"
+      },
+      "madeAt": "2020-03",
+      "steelman": "Randomisation removes the reverse-causation problem that weakens correlational studies.",
+      "falsifiableBy": "Replications in adolescents or over longer periods finding no well-being effect.",
+      "evidence": [
+        {
+          "id": "claim_allcott_deactivation_rct_ev1",
+          "sourceId": "src_deb_allcott_aer_2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Randomised experiment: 'deactivating Facebook for the four weeks before the 2018 US midterm election'. (abstract)"
         }
       ]
     }
