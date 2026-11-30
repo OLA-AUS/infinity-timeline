@@ -1,0 +1,86 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "topic_blm_2020_peaceful",
+  "title": "How peaceful were the 2020 protests?",
+  "question": "Were the 2020 BLM-linked protests mostly peaceful, and how costly was the unrest?",
+  "summary": "ACLED counts about 93% of demonstrations as peaceful, while insurers estimate record insured losses from the violence that did occur.",
+  "eventIds": [
+    "protests_2020_us"
+  ],
+  "claims": [
+    {
+      "id": "claim_acled_mostly_peaceful",
+      "text": "About 93% of BLM-linked demonstrations from late May to late August 2020 were peaceful and nondestructive.",
+      "claimant": {
+        "id": "claimant_acled_with_princeton_s_bridging_divides_initiative",
+        "name": "ACLED (with Princeton's Bridging Divides Initiative)",
+        "kind": "institution",
+        "description": "Conflict-data nonprofit that issued a June 2020 'solidarity' statement with protest movements (s_seattletimes_2020)",
+        "source": "s_acled_2020"
+      },
+      "madeAt": "2020-09-03",
+      "steelman": "Event-level coding of about 7,750 demonstrations shows violence was confined to a small set of places.",
+      "falsifiableBy": "Independent event datasets coding a substantially higher share of BLM demonstrations as violent or destructive.",
+      "evidence": [
+        {
+          "id": "claim_acled_mostly_peaceful_ev1",
+          "sourceId": "s_seattletimes_2020",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'About 93% of the racial justice protests' were peaceful, per report (para 1)"
+        },
+        {
+          "id": "claim_acled_mostly_peaceful_ev2",
+          "sourceId": "s_seattletimes_2020",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "'about 220 locations where the protests did become violent' (para 4)"
+        },
+        {
+          "id": "claim_acled_mostly_peaceful_ev3",
+          "sourceId": "s_natinterest_2022",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "'at least $1 billion to $2 billion of paid insurance claims' (para 6)"
+        }
+      ]
+    },
+    {
+      "id": "claim_riot_losses_record",
+      "text": "Unrest from 26 May to 8 June 2020 produced record insured losses of at least $1-2 billion.",
+      "claimant": {
+        "id": "claimant_property_claim_services_pcs",
+        "name": "Property Claim Services (PCS)",
+        "kind": "company",
+        "description": "Insurance-loss tracker that withheld its exact figure to sell data, per s_natinterest_2022",
+        "source": "s_natinterest_2022"
+      },
+      "madeAt": "2020-09",
+      "steelman": "PCS has tracked civil-disorder claims since 1950 and the 2020 range exceeds the nominal 1992 record.",
+      "falsifiableBy": "Published PCS or insurer totals below the 1992 Los Angeles figure in constant dollars.",
+      "evidence": [
+        {
+          "id": "claim_riot_losses_record_ev1",
+          "sourceId": "s_natinterest_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Exceeds '$775 million figure of the Los Angeles Riots in 1992' (para 7)"
+        },
+        {
+          "id": "claim_riot_losses_record_ev2",
+          "sourceId": "s_natinterest_2022",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "In 2020 dollars '1992 riots are listed at $1.42 billion' (para 7)"
+        },
+        {
+          "id": "claim_riot_losses_record_ev3",
+          "sourceId": "s_natinterest_2022",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "'not necessarily a false claim, but it is thin' (final para)"
+        }
+      ]
+    }
+  ]
+}

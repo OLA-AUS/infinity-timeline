@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "george_floyd_murder",
+  "title": "George Floyd killed by a Minneapolis police officer",
+  "summary": "George Floyd, an unarmed Black man, was killed by White officer Derek Chauvin, who was later found guilty of murder and manslaughter.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.396175,
+    "latest": 2020.398907,
+    "best": 2020.397541,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_pew_2025"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "protests_2020_us",
+      "type": "caused",
+      "note": "Protests were over the death of George Floyd and others.",
+      "sources": [
+        "s_nyt_portside_2020",
+        "s_pew_2025"
+      ]
+    }
+  ],
+  "place": "Minneapolis, Minnesota, USA",
+  "dateNote": "s_pew_2025 says 'May 25 marks five years' since the killing.",
+  "tags": [
+    "blm",
+    "policing"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-11-30"
+  }
+}

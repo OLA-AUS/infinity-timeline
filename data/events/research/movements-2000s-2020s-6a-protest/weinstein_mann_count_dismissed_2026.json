@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "weinstein_mann_count_dismissed_2026",
+  "title": "Manhattan DA declines a fourth trial on the Mann count",
+  "summary": "The Manhattan District Attorney announced it would not retry the remaining Mann count and moved to dismiss it, while stating it believed Mann's account.",
+  "field": "culture",
+  "date": {
+    "earliest": 2026.479452,
+    "latest": 2026.482192,
+    "best": 2026.480822,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_manhattanda_2026",
+      "s_npr_2026"
+    ]
+  },
+  "topicIds": [
+    "topic_metoo_backlash"
+  ],
+  "place": "New York City, USA",
+  "dateNote": "Date from the statement's page metadata. The 'will not pursue a fourth trial' wording was seen in search text of the same page, because my fetch extracted only metadata.",
+  "tags": [
+    "metoo",
+    "weinstein"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-11-30"
+  }
+}

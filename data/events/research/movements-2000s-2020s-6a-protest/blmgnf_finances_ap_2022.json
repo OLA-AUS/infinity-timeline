@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "blmgnf_finances_ap_2022",
+  "title": "AP reports BLM Global Network Foundation's first IRS filing",
+  "summary": "AP reported that the foundation ended fiscal year 2020-21 with nearly $42 million in net assets, after controversy over a $6 million Los Angeles property.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.372603,
+    "latest": 2022.375342,
+    "best": 2022.373973,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_ap_knkx_2022"
+    ]
+  },
+  "topicIds": [
+    "topic_blmgnf_finances"
+  ],
+  "place": "United States",
+  "dateNote": "Publication date of the AP report.",
+  "tags": [
+    "blm",
+    "blmgnf"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-11-30"
+  }
+}

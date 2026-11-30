@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "topic_metoo_backlash",
+  "title": "Due-process and backlash critiques of #MeToo",
+  "question": "Did #MeToo overreach into policing ordinary seduction and public denunciation?",
+  "summary": "The 2018 Le Monde signatories said it did; French ministers and historians replied that the letter minimised real violence.",
+  "eventIds": [
+    "lemonde_open_letter_2018",
+    "weinstein_third_trial_mistrial_2026",
+    "weinstein_mann_count_dismissed_2026"
+  ],
+  "claims": [
+    {
+      "id": "claim_lemonde_freedom_to_importune",
+      "text": "Post-Weinstein denunciations went beyond abuse of power, conflating clumsy seduction with assault and fostering hatred of men.",
+      "claimant": {
+        "id": "claimant_signatories_of_the_9_january_2018_le_monde_letter_incl_cathe",
+        "name": "Signatories of the 9 January 2018 Le Monde letter (incl. Catherine Deneuve, Catherine Millet)",
+        "kind": "institution",
+        "description": "100 French women writers, performers and academics, per France 24",
+        "source": "s_france24_2018"
+      },
+      "madeAt": "2018-01-09",
+      "steelman": "Public naming without due process can punish minor or ambiguous conduct as harshly as crimes.",
+      "falsifiableBy": "Evidence that #MeToo-era sanctions overwhelmingly targeted conduct that is criminal or clearly harassment.",
+      "evidence": [
+        {
+          "id": "claim_lemonde_freedom_to_importune_ev1",
+          "sourceId": "s_france24_2018",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Nadine Morano called 'l'appel a la delation' 'scandaleux' (section 'Enormes aneries')"
+        },
+        {
+          "id": "claim_lemonde_freedom_to_importune_ev2",
+          "sourceId": "s_france24_2018",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Schiappa: 'il y a des choses profondement choquantes' (section 'Enormes aneries')"
+        },
+        {
+          "id": "claim_lemonde_freedom_to_importune_ev3",
+          "sourceId": "s_france24_2018",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Historian Michelle Perrot cites signatories' 'absence de solidarite' (section 'antifeminisme')"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "michael_brown_killed_ferguson_2014",
+  "title": "Police shooting of Michael Brown in Ferguson, Missouri",
+  "summary": "A white police officer shot dead an unarmed young Black man in Ferguson, setting off unrest and the 'Ferguson effect' debate.",
+  "field": "politics",
+  "date": {
+    "earliest": 2014.580822,
+    "latest": 2014.665753,
+    "best": 2014.623288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "s_pyrooz_2016"
+    ]
+  },
+  "topicIds": [
+    "topic_blm_police_crime_effects"
+  ],
+  "place": "Ferguson, Missouri, USA",
+  "dateNote": "s_pyrooz_2016 dates the shooting to August 2014 but does not name him. The name and the 9 Aug day come from the brief and are unverified in this run.",
+  "tags": [
+    "blm",
+    "policing"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-11-30"
+  }
+}

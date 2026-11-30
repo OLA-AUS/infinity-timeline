@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "topic_blmgnf_finances",
+  "title": "BLM Global Network Foundation finances",
+  "question": "How did the foundation use 2020 donations?",
+  "summary": "AP's review of the first IRS filing reported $42 million in net assets and a disputed $6 million property purchase.",
+  "eventIds": [
+    "blmgnf_finances_ap_2022"
+  ],
+  "claims": [
+    {
+      "id": "claim_blmgnf_house_purchase",
+      "text": "The BLM Global Network Foundation bought a roughly $6 million Los Angeles property and held nearly $42 million net assets at June 2021.",
+      "claimant": {
+        "id": "claimant_the_associated_press",
+        "name": "The Associated Press",
+        "kind": "publication",
+        "description": "Reporting on the foundation's 63-page IRS filing",
+        "source": "s_ap_knkx_2022"
+      },
+      "madeAt": "2022-05-17",
+      "steelman": "Figures come from the foundation's own IRS filing.",
+      "falsifiableBy": "Amended filings or audits showing different asset or property figures.",
+      "evidence": [
+        {
+          "id": "claim_blmgnf_house_purchase_ev1",
+          "sourceId": "s_ap_knkx_2022",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'nearly $42 million in net assets'; '$6 million property in Los Angeles' (summary)"
+        }
+      ]
+    }
+  ]
+}
