@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "napster_launch_1999",
+  "title": "Napster launches",
+  "summary": "Shawn Fanning released Napster, a peer-to-peer service for finding and swapping MP3 files using a central index.",
+  "field": "technology",
+  "date": {
+    "earliest": 1999.413699,
+    "latest": 1999.416438,
+    "best": 1999.415068,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ebsco_napster"
+    ]
+  },
+  "topicIds": [],
+  "place": "Massachusetts, United States",
+  "dateNote": "EBSCO gives 1 June 1999. Other dates (May 1999; September 1999 for 'went live') appear in sources not opened; no contemporary 1999 news was opened.",
+  "tags": [
+    "napster",
+    "p2p",
+    "piracy"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

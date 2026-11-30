@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "napster_shutdown_2001",
+  "title": "Napster network goes offline",
+  "summary": "Napster stopped file transfers in early July 2001 while trying to meet a court-ordered filtering requirement, and on 11 July Judge Patel ordered it to stay offline until filtering was fully effective.",
+  "field": "technology",
+  "date": {
+    "earliest": 2001.49589,
+    "latest": 2001.526027,
+    "best": 2001.510959,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_rollingstone_napster_2001",
+      "src_register_napster_2001",
+      "src_ebsco_napster"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Sources disagree. Rolling Stone (July 2001) says offline 'since the beginning of the month'. EBSCO says 1 July. 11 July is the date of Patel's stay-offline order. AP via CBS News (12 Jul 2001) says 'down since July 2', and Reuters also gives 2 July; both were read in search-result text, not opened.",
+  "tags": [
+    "napster",
+    "court",
+    "piracy"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}
