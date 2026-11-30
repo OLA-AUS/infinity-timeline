@@ -22,3 +22,4 @@ Imported `bundle-5a-audio-music.json` (from `bundle-5a-audio-music.md`; 98 footn
   - **Podcasting:** RSS enclosures, Open Source, Hammersley's "podcasting", word of the year 2005, Serial, Infinite Dial 2026.
   - **Artist pay:** the DCMS 2021 report and Spotify Loud & Clear.
 - Wikidata ids all empty; no cause-and-effect links yet.
+- **Hand checks (30 Nov):** five blocked or slow sites were confirmed by search: the Blockbuster 10-K, the Cypherpunks post, Justia's Napster page, Spotify's Q3 2026 update and Waldfogel. The Ninth Circuit's own PDF gives "Filed February 12, 2001", so the Napster date no longer rests only on Justia's header.
