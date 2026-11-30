@@ -274,7 +274,8 @@ export function convertBundles(bundles, { sameEvents = [] } = {}) {
               sourceId: x.sourceId,
               direction: x.direction === 'against' ? 'against' : 'for',
               relevance: Math.max(0, Math.min(1, Number(x.relevance) || 0.5)),
-              note: [x.note, x.locator ? `(${x.locator})` : ''].filter(Boolean).join(' '),
+              // A relevance written in words (not 0–1) is kept at the front of the note, not lost.
+              note: [typeof x.relevance === 'string' && !Number.isFinite(Number(x.relevance)) ? `${x.relevance.trim().replace(/[.:]?$/, ':')}` : '', x.note, x.locator ? `(${x.locator})` : ''].filter(Boolean).join(' '),
             })),
         })),
       });
@@ -365,16 +366,17 @@ export function mergeBundleVersions(older, newer) {
   // Claims: keep the earlier evidence too.
   const oldClaims = by(older.claims);
   for (const c of out.claims ?? []) {
-    const o = oldClaims.get(c.id);
-    if (!o) continue;
-    // A newer item that only points back at the earlier version ("v1 locator") wasn't checked
-    // in the newer run, so the earlier, checked evidence stands in for it. If the earlier
-    // version never had that item, it was never checked at all and is left out.
+    const o = oldClaims.get(c.id) ?? { evidence: [] };
+    // A newer item that only points back at the earlier version ("v1 locator", or "existing 4b
+    // source" in a delta) wasn't checked in the newer run, so the earlier, checked evidence stands
+    // in for it. If the earlier version never had that item for this claim (or the claim is new),
+    // it was never checked at all and is left out.
     const oldFrom = new Set((o.evidence ?? []).map((x) => x.sourceId));
-    const placeholder = (x) => /\bv\d+ locator\b|^\s*v\d+\s*$/i.test(x.locator ?? '');
+    const placeholder = (x) => /\bv\d+ locator\b|^\s*v\d+\s*$|^\s*existing [\w-]+ source\s*$/i.test(x.locator ?? '');
     const kept = (c.evidence ?? []).filter((x) => !placeholder(x));
     const unchecked = (c.evidence ?? []).filter((x) => placeholder(x) && !oldFrom.has(x.sourceId));
-    if (kept.length < (c.evidence ?? []).length) notes.push(`${c.id}: used the earlier evidence for ${(c.evidence ?? []).length - kept.length} item(s) that only pointed back to it`);
+    const stoodIn = (c.evidence ?? []).length - kept.length - unchecked.length;
+    if (stoodIn) notes.push(`${c.id}: used the earlier evidence for ${stoodIn} item(s) that only pointed back to it`);
     if (unchecked.length) notes.push(`${c.id}: left out ${unchecked.length} item(s) said to come from the earlier version that it doesn't have (${unchecked.map((x) => x.sourceId).join(', ')})`);
     const seen = new Set(kept.map((x) => `${x.sourceId}|${x.note}`));
     c.evidence = [...kept, ...(o.evidence ?? []).filter((x) => !seen.has(`${x.sourceId}|${x.note}`))];
@@ -390,6 +392,9 @@ export function mergeBundleVersions(older, newer) {
   const linkKey = (l) => `${l.from}|${l.type}|${l.to}`;
   const seenLinks = new Set((out.links ?? []).map(linkKey));
   out.links = [...(out.links ?? []), ...(older.links ?? []).filter((l) => !seenLinks.has(linkKey(l)))];
-  out.openQuestions = [...(out.openQuestions ?? []), `Merged with the earlier version on import: ${notes.join('; ') || 'nothing needed restoring'}.`];
+  // A delta (a run that only adds to a bundle) leaves the earlier open questions standing.
+  const delta = /\bdelta\b/i.test(newer.scope ?? '');
+  const earlierQs = delta ? (older.openQuestions ?? []).filter((q) => !(out.openQuestions ?? []).includes(q)) : [];
+  out.openQuestions = [...(out.openQuestions ?? []), ...earlierQs, `Merged with the earlier version on import: ${notes.join('; ') || 'nothing needed restoring'}.`];
   return { bundle: out, notes };
 }

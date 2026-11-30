@@ -66,6 +66,17 @@ describe('research bundles → data files', () => {
     expect(t.claims[0].evidence).toEqual([{ id: 'claim_1_ev1', sourceId: 'src_a', direction: 'for', relevance: 0.8, note: 'shows it (p. 3)' }]);
     expect(claimantId('Anti-Defamation League')).toBe('claimant_anti_defamation_league');
   });
+  it('keeps the earlier open questions when the newer bundle is a delta', () => {
+    const o = { openQuestions: ['old gap'] };
+    expect(mergeBundleVersions(o, { scope: 'Debates delta to v2', openQuestions: ['new gap'] }).bundle.openQuestions.slice(0, 2)).toEqual(['new gap', 'old gap']);
+    expect(mergeBundleVersions(o, { scope: 'Revised v2', openQuestions: ['new gap'] }).bundle.openQuestions).toHaveLength(2);
+  });
+  it('keeps a relevance written in words at the front of the evidence note', () => {
+    const b = bundle();
+    b.claims[0].evidence[0].relevance = 'Randomised, but in adults.';
+    const t = convertBundles([b]).files.get('data/topics/topic_t.json');
+    expect(t.claims[0].evidence[0]).toMatchObject({ relevance: 0.5, note: 'Randomised, but in adults: shows it (p. 3)' });
+  });
 
   it('merges groups and links across bundles', () => {
     const second = { bundle: 'Test Bundle 2', researchedAt: '2026-11-29', sources: [], events: [{ id: 'ev_more', title: 'M', summary: 's', field: 'politics', date: { earliest: '1300', latest: '1300', precision: 'year' }, sources: ['src_a'] }], links: [{ from: 'ev_more', to: 'ev_decree', type: 'part_of', sources: ['src_a'] }], groups: [{ id: 'grp', title: 'Group', eventIds: ['ev_more'] }] };
@@ -186,6 +197,19 @@ describe('merging a revised bundle with the earlier version', () => {
     const { bundle: m, notes } = mergeBundleVersions(o, n);
     expect(m.claims[0].evidence.map((x) => x.note)).toEqual(['real']);
     expect(notes.join(' ')).toMatch(/left out 1 item.*src_b/);
+  });
+  it('treats "existing 4b source" like "v1 locator", in new claims too', () => {
+    const o = { claims: [{ id: 'c', evidence: [{ sourceId: 'src_a', locator: 'p. 4', note: 'real' }] }] };
+    const n = { claims: [
+      { id: 'c', evidence: [{ sourceId: 'src_a', locator: 'existing 4b source', note: 'see v2' }, { sourceId: 'src_c', locator: 'p. 9', note: 'new' }] },
+      { id: 'd', evidence: [{ sourceId: 'src_a', locator: 'existing 4b source', note: 'see v2' }, { sourceId: 'src_c', locator: 'abstract', note: 'opened' }] },
+    ] };
+    const { bundle: m, notes } = mergeBundleVersions(o, n);
+    expect(m.claims.find((c) => c.id === 'c').evidence.map((x) => x.note)).toEqual(['new', 'real']);
+    expect(m.claims.find((c) => c.id === 'd').evidence.map((x) => x.note)).toEqual(['opened']);
+    expect(notes.join(' ')).toMatch(/d: left out 1 item.*src_a/);
+    expect(notes.join(' ')).toMatch(/c: used the earlier evidence for 1 item/);
+    expect(notes.join(' ')).not.toMatch(/d: used the earlier/);
   });
 });
   it('skips notes written before a bundle that has no json block', () => {

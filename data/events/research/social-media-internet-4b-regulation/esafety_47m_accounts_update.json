@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "esafety_47m_accounts_update",
+  "title": "eSafety reports 4.7 million under-16 accounts removed or restricted",
+  "summary": "eSafety published platform-reported figures showing about 4.7 million age-restricted accounts removed or restricted as at mid-December 2025.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.041096,
+    "latest": 2026.043836,
+    "best": 2026.042466,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_esafety_compliance_mar2026"
+    ]
+  },
+  "topicIds": [
+    "under16_social_media_ban"
+  ],
+  "links": [
+    {
+      "to": "esafety_compliance_update_2026",
+      "type": "led_to",
+      "note": "Further notices produced the March figures and compliance concerns.",
+      "sources": [
+        "src_esafety_compliance_mar2026"
+      ]
+    }
+  ],
+  "place": "Australia",
+  "dateNote": "Date of the public update as stated in eSafety's March 2026 compliance update (p.11).",
+  "tags": [
+    "under-16 ban",
+    "evaluation data",
+    "eSafety"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-30"
+  }
+}

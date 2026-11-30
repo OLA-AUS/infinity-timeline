@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "reddit_high_court_challenge_filed",
+  "title": "Reddit files High Court challenge to under-16 law",
+  "summary": "Reddit asked the High Court to declare the minimum-age law invalid or, alternatively, that Reddit is not an age-restricted platform, while saying it would comply meanwhile.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.945205,
+    "latest": 2025.947945,
+    "best": 2025.946575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_deb_npr_reddit_2025"
+    ]
+  },
+  "topicIds": [
+    "under16_social_media_ban"
+  ],
+  "place": "Australia",
+  "dateNote": "NPR report dated 12 Dec 2025 says the suit was filed 'on Friday'.",
+  "tags": [
+    "under-16 ban",
+    "High Court",
+    "Reddit"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-30"
+  }
+}
