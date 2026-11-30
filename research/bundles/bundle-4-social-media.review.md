@@ -43,3 +43,25 @@ Merged with v1 (`npm run merge:bundle`) into `bundle-4b-social-media-regulation.
 - The research report says 44 events; the JSON has 40.
 - **Checked by hand against Meta's Q3 2026 10-Q (legal note):** every 2026 litigation date and amount in the bundle matches it: NM privacy verdict 25 Sep and $25bn penalty 21 Oct; NM youth-safety $375m (24 Mar), $567m abatement (6 Aug), motions to vacate 8 Sep, stay (no date given); 52-AG agreement August, up to ~$18.59bn ($12.7bn over 10 years, $75m costs, ~$5.3bn contingent; excludes Florida, New Mexico, USVI); FTC ruling 18 Nov 2025, appeal 20 Jan 2026; JCCP first trial 27 Jan, verdict 25 Mar ($6m, 70/30), third dismissal 20 Aug, consolidated trial 28 Oct; school bellwether settled May 2026; DSA minors findings 29 Apr and 10 Jul; DMA appeal 4 Jul 2025. The 10-Q doesn't name K.G.M. (NBC does). These still rest on a party's filing.
 - FTC 2019 release (24 Jul 2019) and Justia's Gonzalez v. Google page (18 May 2023) both confirmed.
+
+## Run 4-C: 4b debates delta (30 Nov 2026)
+
+From `bundle-4b-social-media-regulation.debates.md` (80 footnote markers removed). Prepared as `…debates.json` and merged into `…merged.json`, keeping all of v2.
+- **Under-16 ban (new topic `under16_social_media_ban`):** 5 events, 3 new sources (NPR on Reddit, AHRC, ANU Reporter), 6 claims. For: the Australian Government and eSafety. Refines: eSafety's own compliance gaps. Against: AHRC, the academic open letter and Reddit (as claimant). No independent outcome study yet.
+- **Duplicates:** the delta's eSafety PDF is v2's `src_esafety_compliance_mar2026`, so its id was mapped to that. `au_smma_rule_amended_2026_03_25` and `esafety_compliance_update_2026_03` repeat v2's `au_amendment_rules_2026` and `esafety_compliance_update_2026`, so they're paired in `research/same-events.json`.
+- **Teen mental health:** adds the Surgeon General's 2023 advisory (`claim_sg_precautionary`) and Allcott et al. 2020 (`claim_allcott_deactivation_rct`; adults, not teens). No new sources on the no-harm side.
+- **Feeds and polarisation:** adds the Nyhan (Nature), González-Bailón and Guess reshares (Science) 2020 Election Project papers (summary pages; full texts blocked) and Wagner's "independence by permission" interview.
+- **Kept from v2:** the delta rewrote `claim_haidt_causal`, `claim_odgers_no_evidence` and `claim_guess_no_polarisation` from its brief. v2's checked text, steelman and "falsifiable by" are kept; only the new claimant descriptions (stake notes) and new evidence come from the delta. v2 topic titles and event lists are kept.
+- **Evidence marked "existing 4b source":** this wasn't opened in the run. Where v2 has the same source on that claim, v2's checked item is used. Otherwise it's left out: Haidt's own post on his claim; Odgers' Nature piece, NASEM and her Substack on hers; NASEM on the Surgeon General claim; Orben on the Allcott claim. They can return once checked.
+- **Fixes:**
+  - The importer now keeps a relevance written in words at the front of the evidence note; it used to become 0.5 with the wording lost.
+  - The feeds topic on the site was still v1, because the v2 import (PR 47) ran without bundle 4a, which holds that topic's events. This import includes 4a (only the topic file kept), so v2's and this run's changes now show.
+- **Not cited, open questions only:**
+  - eSafety's "Early days, early insights" evaluation (31 Jul 2026; 52.4% → 42.1%).
+  - The High Court hearing (3–4 Nov 2026, judgment reserved).
+  - The signatory-count conflict (150+ / about 140 / 140).
+  - The penalty increase to $99m.
+  - The Bursztyn et al. ban study.
+  - Ferguson's meta-analysis and its reanalysis.
+  - Stake notes for Twenge, Orben, Przybylski and Ferguson.
+  - The Section 230 debate.

@@ -2,8 +2,8 @@
   "$schema": "../schema/topic.schema.json",
   "id": "feeds_and_polarisation",
   "title": "Do algorithmic feeds increase polarisation?",
-  "question": "Does algorithmic ranking of feeds change political attitudes or polarisation?",
-  "summary": "A 2023 Meta–academic experiment found chronological feeds did not change polarisation over three months; critics noted Meta altered its feed during the study, and a 2026 experiment on X by Gauthier, Hodler, Widmer and Zhuravskaya found its algorithm shifted policy attitudes towards more conservative opinions without significantly affecting polarisation or partisanship.",
+  "question": "Do social media feed designs measurably increase political polarisation?",
+  "summary": "Large 2020 Meta-academic experiments found segregated exposure but no detectable attitude change from feed changes, while independent deactivation and later X studies found some effects. The industry collaboration's independence is itself debated.",
   "eventIds": [
     "meta_feed_experiments_published",
     "x_feed_study_published"
@@ -11,41 +11,69 @@
   "claims": [
     {
       "id": "claim_guess_no_polarisation",
-      "text": "The chronological feed did not significantly alter levels of issue polarization, affective polarization, political knowledge, or other key attitudes.",
+      "text": "Replacing Facebook and Instagram's algorithmic feeds with chronological feeds for three months in 2020 did not significantly change users' polarisation.",
       "claimant": {
-        "id": "claimant_andrew_m_guess",
-        "name": "Andrew M. Guess",
-        "kind": "person",
-        "description": "Princeton political scientist; lead author of the 2023 Science study.",
+        "id": "claimant_andrew_m_guess_et_al",
+        "name": "Andrew M. Guess et al.",
+        "kind": "institution",
+        "description": "Academic and Meta co-authors of the 2023 Science and Nature papers.",
         "source": "src_guess_science_2023"
       },
       "madeAt": 2023,
-      "steelman": "Over three months in 2020, removing algorithmic ranking changed what users saw but not their measured political attitudes.",
-      "falsifiableBy": "Experiments showing feed ranking changes attitudes over similar or longer periods.",
+      "steelman": "A large randomized experiment on real platforms is the strongest available causal design.",
+      "falsifiableBy": "Replications or reanalyses finding polarisation effects, or evidence the control feed was altered during the study.",
       "evidence": [
         {
           "id": "claim_guess_no_polarisation_ev1",
+          "sourceId": "src_deb_nyhan_nature_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Reducing like-minded content had no attitude effects: 'no measurable effects on eight preregistered attitudinal measures'. (summary page)"
+        },
+        {
+          "id": "claim_guess_no_polarisation_ev2",
+          "sourceId": "src_deb_guess_reshares_science_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Removing reshares did not detectably shift beliefs: Reshares 'do not detectably affect beliefs or opinions'. (title)"
+        },
+        {
+          "id": "claim_guess_no_polarisation_ev3",
+          "sourceId": "src_deb_allcott_aer_2020",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Independent deactivation RCT found reduced polarisation: 'reduced both factual news knowledge and political polarization'. (abstract)"
+        },
+        {
+          "id": "claim_guess_no_polarisation_ev4",
+          "sourceId": "src_deb_wagner_techpolicy_2023",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Rapporteur notes Meta funding and limits on researcher access: 'Meta paid for the study.' (transcript)"
+        },
+        {
+          "id": "claim_guess_no_polarisation_ev5",
           "sourceId": "src_guess_science_2023",
           "direction": "for",
           "relevance": 0.8,
           "note": "Randomized experiment; attitudes unchanged over 3 months. (Abstract)"
         },
         {
-          "id": "claim_guess_no_polarisation_ev2",
+          "id": "claim_guess_no_polarisation_ev6",
           "sourceId": "src_bagchi_2024",
           "direction": "against",
           "relevance": 0.5,
           "note": "Control feed changed via Meta's post-election emergency measures. (eLetter)"
         },
         {
-          "id": "claim_guess_no_polarisation_ev3",
+          "id": "claim_guess_no_polarisation_ev7",
           "sourceId": "src_eurekalert_eletter_2024",
           "direction": "for",
           "relevance": 0.4,
           "note": "Authors reply that generalisability, not validity, was affected. (Release)"
         },
         {
-          "id": "claim_guess_no_polarisation_ev4",
+          "id": "claim_guess_no_polarisation_ev8",
           "sourceId": "src_nature_x_2026",
           "direction": "against",
           "relevance": 0.6,
@@ -54,20 +82,123 @@
       ]
     },
     {
+      "id": "claim_nyhan_like_minded",
+      "parentClaimId": "claim_guess_no_polarisation",
+      "stance": "supports",
+      "text": "Like-minded sources dominate what US Facebook users see, but cutting that exposure by about a third did not reduce polarisation.",
+      "claimant": {
+        "id": "claimant_nyhan_settle_thorson_wojcieszak_et_al",
+        "name": "Nyhan, Settle, Thorson, Wojcieszak et al.",
+        "kind": "institution",
+        "description": "Academic and Meta co-authors in the US 2020 Election Project.",
+        "source": "src_deb_nyhan_nature_2023"
+      },
+      "madeAt": "2023-07",
+      "steelman": "Echo chambers exist but are not the main driver of attitudes, so breaking them up may not cure polarisation.",
+      "falsifiableBy": "Longer or larger-dose reductions of like-minded exposure producing measurable attitude change.",
+      "evidence": [
+        {
+          "id": "claim_nyhan_like_minded_ev1",
+          "sourceId": "src_deb_nyhan_nature_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Field experiment: Interventions 'reduced their exposure to content from like-minded sources'. (summary page)"
+        },
+        {
+          "id": "claim_nyhan_like_minded_ev2",
+          "sourceId": "src_deb_wagner_techpolicy_2023",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Independence caveat on the whole project: 'they didn't have access to the raw data'. (transcript)"
+        }
+      ]
+    },
+    {
+      "id": "claim_gonzalez_bailon_segregation",
+      "parentClaimId": "claim_guess_no_polarisation",
+      "stance": "refines",
+      "text": "Exposure to political news on Facebook in 2020 was ideologically segregated and asymmetric, shaped by both algorithmic curation and user engagement.",
+      "claimant": {
+        "id": "claimant_gonzalez_bailon_lazer_et_al",
+        "name": "Gonzalez-Bailon, Lazer et al.",
+        "kind": "institution",
+        "description": "Academic and Meta co-authors in the US 2020 Election Project.",
+        "source": "src_deb_gonzalez_bailon_science_2023"
+      },
+      "madeAt": "2023-07",
+      "steelman": "Even without attitude effects, platform-level segregation shapes which audiences see which news and misinformation.",
+      "falsifiableBy": "Platform-wide data showing similar segregation for liberal and conservative audiences or none after curation.",
+      "evidence": [
+        {
+          "id": "claim_gonzalez_bailon_segregation_ev1",
+          "sourceId": "src_deb_gonzalez_bailon_science_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Aggregate platform data analysis: Compared how 'exposure to political news on users' feeds is affected by algorithmic curation'. (summary page)"
+        },
+        {
+          "id": "claim_gonzalez_bailon_segregation_ev2",
+          "sourceId": "src_deb_wagner_techpolicy_2023",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Data access limited to Meta-run code checks: 'they didn't have access to the raw data'. (transcript)"
+        }
+      ]
+    },
+    {
+      "id": "claim_wagner_independence",
+      "parentClaimId": "claim_guess_no_polarisation",
+      "stance": "refines",
+      "text": "The 2020 Meta-academic studies were rigorous and trustworthy, but their independence existed only by Meta's permission, so the project is not a model.",
+      "claimant": {
+        "id": "claimant_michael_w_wagner",
+        "name": "Michael W. Wagner",
+        "kind": "person",
+        "description": "UW-Madison journalism professor; independent rapporteur of the Meta 2020 Election Project.",
+        "source": "src_deb_wagner_techpolicy_2023"
+      },
+      "madeAt": "2023-07",
+      "steelman": "Academics kept control over design and interpretation and took no Meta money, but Meta funded the study, held the data and could veto on privacy or legal grounds.",
+      "falsifiableBy": "Documentation showing academics had raw-data access and no Meta veto points.",
+      "evidence": [
+        {
+          "id": "claim_wagner_independence_ev1",
+          "sourceId": "src_deb_wagner_techpolicy_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Rapporteur's own summary: 'independence by permission from Meta'. (transcript)"
+        },
+        {
+          "id": "claim_wagner_independence_ev2",
+          "sourceId": "src_deb_wagner_techpolicy_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Funding arrangement: 'Meta paid for the study.' Academics 'took no money from Meta'. (transcript)"
+        },
+        {
+          "id": "claim_wagner_independence_ev3",
+          "sourceId": "src_deb_wagner_techpolicy_2023",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Same assessor vouches for quality: 'rigorous, carefully checked, transparent, ethical, and path breaking studies'. (transcript)"
+        }
+      ]
+    },
+    {
       "id": "claim_x_algorithm_shift",
       "parentClaimId": "claim_guess_no_polarisation",
       "stance": "refines",
-      "text": "Exposure to X's algorithmic feed shifted political attitudes and account-following in a more conservative direction compared with a chronological feed.",
+      "text": "Exposure to X's algorithmic feed shifted users' political views, so feed effects may depend on platform and design.",
       "claimant": {
-        "id": "claimant_gauthier_hodler_widmer_and_zhuravskaya_authors_of_the_politi",
-        "name": "Gauthier, Hodler, Widmer and Zhuravskaya (authors of 'The political effects of X's feed algorithm')",
-        "kind": "publication",
-        "description": "Peer-reviewed study in Nature 652:416-423, published 18 Feb 2026.",
+        "id": "claimant_germain_gauthier_roland_hodler_philine_widmer_and_ekaterina_",
+        "name": "Germain Gauthier, Roland Hodler, Philine Widmer and Ekaterina Zhuravskaya",
+        "kind": "person",
+        "description": "Economists; authors of the Nature 2026 X study",
         "source": "src_nature_x_2026"
       },
       "madeAt": 2026,
-      "steelman": "Platform-specific algorithms can have persistent attitudinal effects even when partisanship is unchanged.",
-      "falsifiableBy": "Replications on X or other platforms finding no effect.",
+      "steelman": "Different platforms and ranking systems can produce different effects, so one null result does not generalise.",
+      "falsifiableBy": "Replications on X finding no attitude change, or design flaws in the 2026 study.",
       "evidence": [
         {
           "id": "claim_x_algorithm_shift_ev1",
