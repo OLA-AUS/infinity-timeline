@@ -482,10 +482,11 @@ export default function App() {
             <div className="year" aria-live="polite">{formatForWindow(year, window_)}</div>
           </div>
           <ScaleBar level={level} periodAvailable={periodAvailable(stack)} onChoose={chooseScale} />
-          <Breadcrumb labels={crumbs(stack)} onGoTo={(i) => apply(goToStep(stack, i))} />
           {/* Search at the top, under the scale: its results open downwards, into the room above
-              a phone's keyboard, and the "results river" chip sits right under it. */}
-          <div className="dock-row">
+              a phone's keyboard, and the "results river" chip sits right under it. While a period
+              is expanded, its breadcrumb shares this row instead of taking a line of its own. */}
+          <div className={`dock-row${stack.length > 1 ? ' with-crumbs' : ''}`}>
+            <Breadcrumb labels={crumbs(stack)} onGoTo={(i) => apply(goToStep(stack, i))} />
             {/* In a focused space this opens straight at its Add event form. */}
             <button
               className="spaces-btn"
@@ -506,7 +507,7 @@ export default function App() {
               onOpenEvent={(id) => flyToEvent(id, [{ kind: 'event', id }])}
               onOpenClaim={openClaim}
               help={mobile
-                ? 'Swipe the river to travel · pick a scale at the top · tap overlapping bubbles to list them and expand their period'
+                ? 'Swipe the river to travel · pick a scale at the top · tap overlapping bubbles to list them and expand their period · tap near a small dot or ◆ to see what it is (◆ = people & organisations)'
                 : 'Scroll or drag to travel · pick a scale under the date (or + / −) · click overlapping bubbles to fan them out and expand them · ◆ = people & organisations · press / to search'}
             />
           </div>
@@ -547,6 +548,7 @@ export default function App() {
                 {FIELDS.map((f) => <span key={f}><i style={{ background: FIELD_COLOR[f] }} />{f}</span>)}
                 <span><i className="span-swatch" />uncertain date</span>
                 <span><i className="span-swatch disputed" />disputed date</span>
+                <span title={mobile ? 'Tap near one to see who it is' : 'Hover over one to see who it is'}><b className="entity-swatch" aria-hidden>◆</b>people &amp; organisations</span>
                 {importedCount > 0 && (
                   <label className="toggle">
                     <input type="checkbox" checked={showImported} onChange={(e) => setShowImported(e.target.checked)} />
