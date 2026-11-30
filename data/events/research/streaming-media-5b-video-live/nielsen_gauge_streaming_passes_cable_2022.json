@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "nielsen_gauge_streaming_passes_cable_2022",
+  "title": "Streaming passes cable in US TV viewing share (Nielsen The Gauge)",
+  "summary": "Nielsen's The Gauge reported that streaming took the largest share of US TV viewing for the first time in July 2022, ahead of cable.",
+  "field": "culture",
+  "date": {
+    "earliest": 2022.49589,
+    "latest": 2022.580822,
+    "best": 2022.538356,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "s_nielsen_gauge_july_2022"
+    ]
+  },
+  "topicIds": [
+    "streaming_killed_or_saved_screen"
+  ],
+  "place": "United States",
+  "dateNote": "Measurement month July 2022; report released August 2022. Industry measurement, not independent census.",
+  "tags": [
+    "cord_cutting",
+    "nielsen",
+    "viewing_share"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5b-video-live",
+    "researchedAt": "2026-11-30"
+  }
+}

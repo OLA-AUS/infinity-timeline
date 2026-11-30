@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "nielsen_gauge_streaming_passes_linear_2025",
+  "title": "Streaming exceeds broadcast and cable combined (Nielsen The Gauge)",
+  "summary": "TVLine reported that Nielsen's The Gauge for May 2025 put streaming at 44.8% of US TV viewing, against 44.2% for broadcast (20.1%) and cable (24.1%) combined. This was the first time streaming exceeded the two together.",
+  "field": "culture",
+  "date": {
+    "earliest": 2025.328767,
+    "latest": 2025.413699,
+    "best": 2025.371233,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "s_tvline_gauge_may_2025"
+    ]
+  },
+  "topicIds": [
+    "streaming_killed_or_saved_screen"
+  ],
+  "place": "United States",
+  "dateNote": "Measurement month May 2025; reported 17 Jun 2025 (TVLine).",
+  "tags": [
+    "cord_cutting",
+    "nielsen",
+    "viewing_share"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5b-video-live",
+    "researchedAt": "2026-11-30"
+  }
+}

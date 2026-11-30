@@ -1,0 +1,84 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "streaming_residuals_fair",
+  "title": "Do streamers pay creators and residuals fairly?",
+  "question": "Did streaming-era pay, and the 2023 settlements, compensate writers and actors fairly?",
+  "summary": "Guilds describe 2023 gains in streaming residuals and bonuses; studios describe the deals as a new paradigm; independent assessment is limited.",
+  "eventIds": [
+    "wga_mba_2023",
+    "sag_aftra_tentative_agreement_2023"
+  ],
+  "claims": [
+    {
+      "id": "c_wga_won_streaming_gains",
+      "text": "The 2023 WGA contract substantially improved writers' streaming pay and residuals.",
+      "claimant": {
+        "id": "claimant_writers_guild_of_america",
+        "name": "Writers Guild of America",
+        "kind": "institution",
+        "description": "Writers' union; party to the agreement.",
+        "source": "s_wga_mba_summary_2023"
+      },
+      "madeAt": "2023-09",
+      "steelman": "Higher foreign streaming residuals and streaming-feature minimums raise payments on the largest services.",
+      "falsifiableBy": "Residual payment data after 2023 showing no real increase for typical writers.",
+      "evidence": [
+        {
+          "id": "c_wga_won_streaming_gains_ev1",
+          "sourceId": "s_wga_mba_summary_2023",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "3-year residual of $216,000, 'a 49% increase' (union-reported). (Sec. 6, Streaming features)"
+        }
+      ]
+    },
+    {
+      "id": "c_sag_deal_extraordinary",
+      "text": "The 2023 SAG-AFTRA deal delivered unusually large gains, including new streaming compensation.",
+      "claimant": {
+        "id": "claimant_sag_aftra",
+        "name": "SAG-AFTRA",
+        "kind": "institution",
+        "description": "Performers' union; party to the agreement.",
+        "source": "s_thewrap_sag_deal_2023"
+      },
+      "madeAt": "2023-11-08",
+      "steelman": "Union valued the contract at over $1 billion.",
+      "falsifiableBy": "Independent valuation showing much smaller gains.",
+      "evidence": [
+        {
+          "id": "c_sag_deal_extraordinary_ev1",
+          "sourceId": "s_thewrap_sag_deal_2023",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Quote: 'Hails Extraordinary $1 Billion Deal' (union claim as reported). (Headline)"
+        }
+      ]
+    },
+    {
+      "id": "c_amptp_new_paradigm",
+      "parentClaimId": "c_sag_deal_extraordinary",
+      "stance": "refines",
+      "text": "Studios framed the actors' settlement as a new paradigm for the industry rather than a concession.",
+      "claimant": {
+        "id": "claimant_alliance_of_motion_picture_and_television_producers",
+        "name": "Alliance of Motion Picture and Television Producers",
+        "kind": "institution",
+        "description": "Studio and streamer bargaining association; party to the agreement.",
+        "source": "s_thewrap_sag_deal_2023"
+      },
+      "madeAt": "2023-11-08",
+      "steelman": "Studios argue the deal shares streaming success while preserving business models.",
+      "falsifiableBy": "Studio filings or statements describing the deal as unaffordable or imposed.",
+      "evidence": [
+        {
+          "id": "c_amptp_new_paradigm_ev1",
+          "sourceId": "s_thewrap_sag_deal_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Quote: 'Studios Welcome New Paradigm for Industry'. (Headline)"
+        }
+      ]
+    }
+  ]
+}

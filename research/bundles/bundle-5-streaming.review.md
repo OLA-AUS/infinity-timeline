@@ -93,3 +93,27 @@ From `bundle-5a-audio-music.delta-5a-d.md` (48 pasted links, 11 damaged keys and
   - The DEG primary and Wikidata ids.
   - Helper-reported IPO, MIRA and Watson figures.
 - **Link checks (30 Nov):** the ISO catalogue (1993-08) and the Image Entertainment 10-Q (DEG: $16.6B in 2006 vs $16.3B in 2005) were confirmed by search. The same search found DEG's own year-end 2006 update (8 Jan 2007), not opened; it would settle the peak.
+
+## 5b: video and live streaming (30 Nov 2026)
+
+Imported `bundle-5b-video-live.json` (from `bundle-5b-video-live.md`; 105 footnote markers removed). The draft link "Google buys YouTube part_of Me at the zoo" was left out, as the researcher asked: it runs backwards and was marked invalid. 19 events, 20 sources, 3 links, 3 groups, 2 debates (7 claims). Nothing overlapped. Twitch stays in the gaming bundle (3b).
+- **Platforms:**
+  - YouTube: founded Feb 2005; "Me at the zoo" 23 Apr 2005; Google deal announced 9 Oct 2006 (SEC 8-K exhibit).
+  - Amazon: Unbox 7 Sep 2006; Prime Video in 200+ countries 14 Dec 2016.
+  - Netflix: Watch Now 16 Jan 2007; Qwikster announced 18 Sep and dropped 10 Oct 2011; final DVDs 29 Sep 2023.
+  - Hulu: announced 22 Mar 2007, private beta 29 Oct 2007, public 12 Mar 2008 (Britannica).
+  - Apple TV+: 1 Nov 2019.
+- **Live streaming:** Justin.tv (19 Mar 2007). Facebook Live opened to public figures in Aug 2015 and to everyone in Apr 2016.
+- **Viewing share** (industry measurement): Nielsen's The Gauge shows streaming passing cable in Jul 2022, and broadcast plus cable together in May 2025 (44.8% vs 44.2%, via TVLine).
+- **Labour:** the WGA MBA's term (25 Sep 2023 – 1 May 2026) and SAG-AFTRA's tentative deal (8–9 Nov 2023, after 118 days).
+- **Debates:**
+  - "Did streaming kill or save TV and film?": one peer-reviewed study (Sanchez et al. 2024, J. Cultural Economics), Nielsen, TVLine and Netflix's own claim.
+  - "Do streamers pay creators and residuals fairly?": claimant sources only (WGA, SAG-AFTRA, AMPTP). It still needs independent analysis.
+- **Weaker:** about half the sources returned only headers or metadata (Apple, Amazon, TechCrunch, HeraldNet, MIT Tech Review, TVLine, TheWrap, GMA, V&A, CBS). Their dates come from that visible text; each note says so.
+- **Not added (no opened source):**
+  - The Justin.tv → Twitch link (the 3b Twitch source doesn't mention Justin.tv).
+  - Netflix's 1997/1998 founding and first DVD, and House of Cards.
+  - Disney+, HBO Max and Max; YouTube Live, Kick, Meerkat and Periscope.
+  - The 2023 strike start dates and the Google–YouTube closing.
+  - Box-office figures and the other studies the helper found.
+  - Wikidata ids.

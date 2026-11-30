@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wga_mba_2023",
+  "title": "WGA 2023 Minimum Basic Agreement takes effect",
+  "summary": "The Writers Guild's new contract with the studios began, adding streaming residual changes, AI rules and minimum increases.",
+  "field": "economics",
+  "date": {
+    "earliest": 2023.731507,
+    "latest": 2023.734247,
+    "best": 2023.732877,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_wga_mba_summary_2023"
+    ]
+  },
+  "end": {
+    "earliest": 2026.328767,
+    "latest": 2026.331507,
+    "best": 2026.330137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_wga_mba_summary_2023"
+    ]
+  },
+  "topicIds": [
+    "streaming_residuals_fair"
+  ],
+  "place": "Los Angeles, California, USA",
+  "dateNote": "Term 25 Sep 2023 to 1 May 2026 per WGA summary. Strike start/end dates not verified from opened sources (see openQuestions).",
+  "tags": [
+    "labor",
+    "residuals",
+    "wga"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5b-video-live",
+    "researchedAt": "2026-11-30"
+  }
+}
