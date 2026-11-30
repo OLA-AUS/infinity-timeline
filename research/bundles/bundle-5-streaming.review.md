@@ -23,3 +23,31 @@ Imported `bundle-5a-audio-music.json` (from `bundle-5a-audio-music.md`; 98 footn
   - **Artist pay:** the DCMS 2021 report and Spotify Loud & Clear.
 - Wikidata ids all empty; no cause-and-effect links yet.
 - **Hand checks (30 Nov):** five blocked or slow sites were confirmed by search: the Blockbuster 10-K, the Cypherpunks post, Justia's Napster page, Spotify's Q3 2026 update and Waldfogel. The Ninth Circuit's own PDF gives "Filed February 12, 2001", so the Napster date no longer rests only on Justia's header.
+
+## 5a-b: services and independent artist-pay evidence (30 Nov 2026)
+
+From `bundle-5a-audio-music.delta-5a-b.md` (85 pasted citation links removed). Prepared as `…delta-5a-b.json` and merged with 5a into `bundle-5a-audio-music.merged.json`. Nothing from 5a was dropped. 15 new events, 16 new sources, 3 new claims.
+- **Services** (new group `digital_music_services`):
+  - Progressive Networks (Feb 1994) and RealAudio (Apr–Jul 1995). Both rest on a reference work (Gale), not a company primary.
+  - The ".mp3" name (14 Jul 1995: Fraunhofer, plus the Register's copy of the email).
+  - Savage Beast / Music Genome Project (Jan 2000) and Pandora's launch (2005, year only). Both from the S-1.
+  - iTunes Music Store (28 Apr 2003, Apple).
+  - Spotify founded (2006) and launched (2008, year only, per its F-1, which settles Britannica's 2009); US launch 14 Jul 2011 (NPR).
+  - Apple Music (30 Jun 2015, from Apple's pre-launch announcement).
+- **Artist pay** (new group `streaming_pay_inquiries`; the five events are now on the `streaming_artist_pay` topic as the researcher suggested):
+  - DCMS Committee HC 50 (15 Jul 2021), from the committee's own release; the full report PDF wasn't opened.
+  - IPO *Music Creators' Earnings* (Sep 2021); its steering group included the Ivors Academy.
+  - CMA market study (29 Nov 2022).
+  - UMAW "Justice at Spotify" (Oct 2020).
+  - Spotify Loud & Clear 2026: company-reported royalties to rightsholders, not artists' take-home pay.
+- **New claims:** DCMS "complete reset", CMA "not a competition problem" and UMAW "a cent per stream". New evidence on Spotify's and the Living Wage claims.
+- **Piracy:** the Ninth Circuit's amended opinion (slip op. pp. 4233–4235) now counts as evidence for and against harm. Its findings rest on party-commissioned expert reports at the preliminary-injunction stage.
+- **Not cited, open questions only:**
+  - Napster's launch and shutdown, plus the three links the brief asked for.
+  - Spotify's launch month (7 Oct 2008).
+  - The ISO MP3 standard.
+  - The US CD peak (942.5M units in 2000, helper-reported).
+  - Hammersley's date (12 Feb 2004 GMT, helper-reported).
+  - Sections 2–3 of the brief (RIAA 2016, IFPI, DVD peak, Bend, podcasting).
+  - The Musicians' Union, Zentner, and Rob & Waldfogel.
+  - Wikidata ids.

@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cma_music_streaming_study_2022",
+  "title": "CMA publishes music and streaming market study",
+  "summary": "The UK competition regulator concluded that artist-pay concerns were not caused by weak competition and decided not to open a market investigation.",
+  "field": "economics",
+  "date": {
+    "earliest": 2022.909589,
+    "latest": 2022.912329,
+    "best": 2022.910959,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cma_exec_summary_2022",
+      "src_cma_press_2022"
+    ]
+  },
+  "topicIds": [
+    "streaming_artist_pay"
+  ],
+  "place": "London, UK",
+  "tags": [
+    "music",
+    "streaming",
+    "artist_pay",
+    "competition"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

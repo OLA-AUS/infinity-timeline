@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "spotify_founded_2006",
+  "title": "Spotify founded",
+  "summary": "Daniel Ek and Martin Lorentzon founded Spotify; the Luxembourg parent, Spotify Technology S.A., was incorporated on 27 December 2006.",
+  "field": "technology",
+  "date": {
+    "earliest": 2006,
+    "latest": 2007,
+    "best": 2006.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_spotify_f1_2018"
+    ]
+  },
+  "topicIds": [],
+  "place": "Stockholm, Sweden",
+  "dateNote": "The F-1 (p. 7) gives 27 Dec 2006 for the Luxembourg holding company only. The April 2006 founding of the Swedish operating company appears in secondary sources not opened here.",
+  "tags": [
+    "music",
+    "streaming"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

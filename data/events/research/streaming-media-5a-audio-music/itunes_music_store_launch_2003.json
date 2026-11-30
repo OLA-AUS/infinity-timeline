@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "itunes_music_store_launch_2003",
+  "title": "Apple launches the iTunes Music Store",
+  "summary": "Apple opened the iTunes Music Store inside iTunes 4 for Mac, with over 200,000 songs from BMG, EMI, Sony Music Entertainment, Universal and Warner at 99 cents per song. Songs were encoded as 128 kbps AAC, and buyers needed a US credit card.",
+  "field": "technology",
+  "date": {
+    "earliest": 2003.320548,
+    "latest": 2003.323288,
+    "best": 2003.321918,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_apple_itms_2003"
+    ]
+  },
+  "topicIds": [],
+  "place": "Cupertino, California, USA",
+  "tags": [
+    "music",
+    "digital_downloads"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

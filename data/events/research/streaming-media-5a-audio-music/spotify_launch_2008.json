@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "spotify_launch_2008",
+  "title": "Spotify launches its service",
+  "summary": "Spotify launched its music streaming service in Europe in 2008, according to its own SEC registration statement.",
+  "field": "technology",
+  "date": {
+    "earliest": 2008,
+    "latest": 2009,
+    "best": 2008.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_spotify_f1_2018"
+    ]
+  },
+  "topicIds": [],
+  "place": "Sweden and other European markets",
+  "dateNote": "F-1 (p. 1) says 'When we launched our Service in 2008', which settles the year against Britannica's 2009. October 2008 (7 Oct) comes from secondary sources not opened here, so precision is kept at year.",
+  "tags": [
+    "music",
+    "streaming"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

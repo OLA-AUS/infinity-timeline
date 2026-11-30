@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mp3_name_chosen_1995",
+  "title": "Fraunhofer IIS adopts the \".mp3\" file extension",
+  "summary": "After an internal email poll, Fraunhofer IIS chose \".mp3\" as the file extension for MPEG-1 Audio Layer III files, replacing \".bit\".",
+  "field": "technology",
+  "date": {
+    "earliest": 1995.531507,
+    "latest": 1995.534247,
+    "best": 1995.532877,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_fraunhofer_mp3_30",
+      "src_register_mp3_2005"
+    ]
+  },
+  "topicIds": [],
+  "place": "Erlangen, Germany",
+  "tags": [
+    "music",
+    "mp3",
+    "audio_coding"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

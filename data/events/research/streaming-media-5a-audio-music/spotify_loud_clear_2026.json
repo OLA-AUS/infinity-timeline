@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "spotify_loud_clear_2026",
+  "title": "Spotify publishes Loud & Clear 2026 (2025 royalty data)",
+  "summary": "Spotify reported paying more than $11 billion to the music industry in 2025, up more than 10% year on year, bringing lifetime payouts to nearly $70 billion. It said over 1,500 artists generated more than $1 million each; all figures are company-reported.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.189041,
+    "latest": 2026.191781,
+    "best": 2026.190411,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_spotify_loud_clear_2026"
+    ]
+  },
+  "topicIds": [
+    "streaming_artist_pay"
+  ],
+  "place": "Stockholm, Sweden",
+  "dateNote": "Site update date. Figures are royalties generated for rightsholders (labels and publishers), not artists' take-home pay.",
+  "tags": [
+    "music",
+    "streaming",
+    "artist_pay"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

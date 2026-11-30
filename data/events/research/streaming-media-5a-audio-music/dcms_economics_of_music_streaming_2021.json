@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "dcms_economics_of_music_streaming_2021",
+  "title": "DCMS Committee report 'Economics of music streaming' (HC 50)",
+  "summary": "A House of Commons committee called for a 'complete reset' of streaming and equitable remuneration for performers. It also asked for a CMA market study of the dominance of Universal, Sony and Warner, and for the CMA to examine YouTube's dominance.",
+  "field": "economics",
+  "date": {
+    "earliest": 2021.534247,
+    "latest": 2021.536986,
+    "best": 2021.535616,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_dcms_press_2021"
+    ]
+  },
+  "topicIds": [
+    "streaming_artist_pay"
+  ],
+  "links": [
+    {
+      "to": "cma_music_streaming_study_2022",
+      "type": "led_to",
+      "note": "The committee asked for a CMA market study; the CMA summary (para. 25) cites the government's response to the committee.",
+      "sources": [
+        "src_dcms_press_2021",
+        "src_cma_exec_summary_2022"
+      ]
+    }
+  ],
+  "place": "London, UK",
+  "dateNote": "Date of the committee's press release announcing publication.",
+  "tags": [
+    "music",
+    "streaming",
+    "artist_pay",
+    "policy"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

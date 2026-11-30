@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pandora_launch_2005",
+  "title": "Pandora internet radio service launches",
+  "summary": "Savage Beast Technologies launched the Pandora personalised internet radio service built on the Music Genome Project and took the name Pandora Media in July 2005.",
+  "field": "technology",
+  "date": {
+    "earliest": 2005,
+    "latest": 2006,
+    "best": 2005.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_pandora_s1_2011"
+    ]
+  },
+  "topicIds": [],
+  "place": "Oakland, California, USA",
+  "dateNote": "The S-1 gives only the year; it dates the name change to July 2005. Secondary sources give August or November 2005 for the public launch (not opened).",
+  "tags": [
+    "music",
+    "streaming",
+    "internet_radio"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}
