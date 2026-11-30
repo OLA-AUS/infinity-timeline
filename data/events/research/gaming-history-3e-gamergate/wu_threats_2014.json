@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wu_threats_2014",
+  "title": "Developer Brianna Wu leaves home after online threats",
+  "summary": "Game developer Brianna Wu reported threatening tweets that included her home address, contacted police and left her home. Local police said their criminal investigation bureau was investigating.",
+  "field": "culture",
+  "date": {
+    "earliest": 2014.772603,
+    "latest": 2014.778082,
+    "best": 2014.775342,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_kotaku_wu_2014"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "clark_cyberharassment_request_2015",
+      "type": "led_to",
+      "note": "Clark says learning Wu was a constituent led her office to the FBI and then to the appropriations request.",
+      "sources": [
+        "src_gamespot_clark_2015"
+      ]
+    }
+  ],
+  "place": "Massachusetts, United States",
+  "dateNote": "Kotaku (2014-10-11) says she left 'last night'; reported tweet times fall around midnight, so the date spans 10-11 October depending on time zone.",
+  "tags": [
+    "gamergate",
+    "harassment"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3e-gamergate",
+    "researchedAt": "2026-11-30"
+  }
+}

@@ -367,6 +367,8 @@ export function mergeBundleVersions(older, newer) {
   const oldClaims = by(older.claims);
   for (const c of out.claims ?? []) {
     const o = oldClaims.get(c.id) ?? { evidence: [] };
+    // A delta may send an existing claim with only its new evidence: fields it leaves out stay.
+    for (const [k, v] of Object.entries(o)) if (!(k in c)) c[k] = v;
     // A newer item that only points back at the earlier version ("v1 locator", or "existing 4b
     // source" in a delta) wasn't checked in the newer run, so the earlier, checked evidence stands
     // in for it. If the earlier version never had that item for this claim (or the claim is new),
