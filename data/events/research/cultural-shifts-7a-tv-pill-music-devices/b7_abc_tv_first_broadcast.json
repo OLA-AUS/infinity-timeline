@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_abc_tv_first_broadcast",
+  "title": "ABC television begins transmitting from Sydney",
+  "summary": "The national broadcaster began television transmission from Sydney (ABN-2) two weeks before the Olympic opening.",
+  "field": "culture",
+  "date": {
+    "earliest": 1956.844262,
+    "latest": 1956.846995,
+    "best": 1956.845628,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_nma_tv_olympics"
+    ]
+  },
+  "topicIds": [],
+  "place": "Sydney, New South Wales, Australia",
+  "dateNote": "NMA says 'the following day' after HSV-7's 4 November start.",
+  "tags": [
+    "television",
+    "Australia",
+    "ABC"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-11-30"
+  }
+}

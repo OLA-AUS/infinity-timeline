@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_baird_selfridges_1925",
+  "title": "Baird shows silhouette 'Shadowgraph' television at Selfridges",
+  "summary": "John Logie Baird publicly demonstrated a mechanical system transmitting moving silhouettes at Selfridges in London.",
+  "field": "technology",
+  "date": {
+    "earliest": 1925.161644,
+    "latest": 1925.328767,
+    "best": 1925.245205,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "s_smg_baird_televisor"
+    ]
+  },
+  "topicIds": [
+    "first_television"
+  ],
+  "links": [
+    {
+      "to": "b7_baird_demo_1926",
+      "type": "led_to",
+      "note": "SMG describes progression from silhouettes to greyscale images and the 1926 demonstration.",
+      "sources": [
+        "s_smg_baird_televisor"
+      ]
+    }
+  ],
+  "place": "Selfridges, Oxford Street, London, UK",
+  "dateNote": "Science Museum Group says April 1925; other accounts (search text only) give a three-week run from 25 Mar 1925.",
+  "tags": [
+    "television",
+    "mechanical",
+    "Baird"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-11-30"
+  }
+}

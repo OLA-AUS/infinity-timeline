@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_eisenstadt",
+  "title": "Eisenstadt v. Baird decided",
+  "summary": "The US Supreme Court struck down a Massachusetts law limiting contraceptive distribution to married persons.",
+  "field": "politics",
+  "date": {
+    "earliest": 1972.221311,
+    "latest": 1972.224044,
+    "best": 1972.222678,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_lii_eisenstadt"
+    ]
+  },
+  "topicIds": [
+    "pill_social_effects"
+  ],
+  "place": "Washington, D.C., USA",
+  "tags": [
+    "pill",
+    "contraception",
+    "Supreme Court"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-11-30"
+  }
+}

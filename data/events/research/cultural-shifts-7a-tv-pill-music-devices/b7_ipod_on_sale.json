@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_ipod_on_sale",
+  "title": "First iPod sold",
+  "summary": "Apple states the first iPod was sold in November 2001.",
+  "field": "technology",
+  "date": {
+    "earliest": 2001.832877,
+    "latest": 2001.915068,
+    "best": 2001.873973,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "s_apple_100m_ipods"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "b7_ipod_100m",
+      "type": "led_to",
+      "note": "Apple counts sales from November 2001.",
+      "sources": [
+        "s_apple_100m_ipods"
+      ]
+    }
+  ],
+  "place": "USA",
+  "dateNote": "10 Nov 2001 is not confirmed in an opened Apple source.",
+  "tags": [
+    "iPod",
+    "Apple",
+    "portable music"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-11-30"
+  }
+}

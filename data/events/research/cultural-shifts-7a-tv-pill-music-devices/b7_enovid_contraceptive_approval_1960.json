@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_enovid_contraceptive_approval_1960",
+  "title": "FDA approves Enovid for contraception",
+  "summary": "Enovid became the first oral contraceptive approved in the US, before the thalidomide revelations and the 1962 Drug Amendments.",
+  "field": "medicine",
+  "date": {
+    "earliest": 1960.352459,
+    "latest": 1960.478142,
+    "best": 1960.415301,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_nma_pill",
+      "s_fda_junod_enovid"
+    ]
+  },
+  "topicIds": [
+    "pill_social_effects"
+  ],
+  "place": "USA",
+  "dateNote": "NMA gives 9 May 1960; 11 May (announcement) and 23 Jun (approval) appear only in unopened sources; the FDA historian gives no day.",
+  "tags": [
+    "pill",
+    "FDA",
+    "Enovid"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-11-30"
+  }
+}

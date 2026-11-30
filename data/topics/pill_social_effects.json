@@ -1,0 +1,96 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "pill_social_effects",
+  "title": "The pill and social change",
+  "question": "Did the pill cause the sexual revolution and women's economic gains?",
+  "summary": "Economists credit legal pill access with changing women's career and marriage timing, while demographic and historical sources point to trends that began before the pill.",
+  "eventIds": [
+    "b7_enovid_contraceptive_approval_1960",
+    "b7_us_enovid_users_1965",
+    "b7_eisenstadt",
+    "b7_pill_australia_1961"
+  ],
+  "claims": [
+    {
+      "id": "claim_pill_drove_gains",
+      "text": "Legal access to the pill changed young women's career and marriage decisions and raised their labour supply.",
+      "claimant": {
+        "id": "claimant_claudia_goldin_and_lawrence_f_katz",
+        "name": "Claudia Goldin and Lawrence F. Katz",
+        "kind": "person",
+        "description": "Economists; authors of 'The Power of the Pill' (JPE 2002).",
+        "source": "s_goldin_katz_2002"
+      },
+      "madeAt": "2002",
+      "steelman": "Reliable, woman-controlled contraception lowered the cost of delaying marriage and investing in long careers.",
+      "falsifiableBy": "No change in career or marriage outcomes where legal pill access arrived earlier for young unmarried women.",
+      "evidence": [
+        {
+          "id": "claim_pill_drove_gains_ev1",
+          "sourceId": "s_bailey_2006",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Abstract: legal access to the pill before age 21 reduced first births before 22, raised the number of women in the paid labour force and their annual hours worked. (EconPapers abstract, checked at import)"
+        },
+        {
+          "id": "claim_pill_drove_gains_ev2",
+          "sourceId": "s_nma_pill",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Says reproductive control 'saw more women enter the workforce' (Introduction)"
+        },
+        {
+          "id": "claim_pill_drove_gains_ev3",
+          "sourceId": "s_cdc_taffel_1977",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Fertility decline began 1958; pill 'could not have initiated the decline in births' (p. 20, Contraceptive Pills)"
+        },
+        {
+          "id": "claim_pill_drove_gains_ev_bailey_erratum",
+          "sourceId": "s_bailey_erratum_2009",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Bailey's 2009 erratum: early legal access still shows pronounced, albeit smaller, effects on birth timing; it corrects part of the 2006 attribution. Added at import."
+        }
+      ]
+    },
+    {
+      "id": "claim_pill_reinforced_existing_trends",
+      "text": "The pill reinforced social and demographic changes already under way rather than starting them.",
+      "claimant": {
+        "id": "claimant_national_center_for_health_statistics_selma_taffel",
+        "name": "National Center for Health Statistics (Selma Taffel)",
+        "kind": "government",
+        "description": "US federal health statistics agency report, 1977.",
+        "source": "s_cdc_taffel_1977"
+      },
+      "madeAt": "1977",
+      "steelman": "Falling fertility and rising non-marital sex predate 1960, so other forces were at work.",
+      "falsifiableBy": "Evidence that the trends accelerated sharply only where and when the pill became legally available.",
+      "evidence": [
+        {
+          "id": "claim_pill_reinforced_existing_trends_ev1",
+          "sourceId": "s_cdc_taffel_1977",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Pill 'probably did have a reinforcing effect on the rate of decline' (p. 20, Contraceptive Pills)"
+        },
+        {
+          "id": "claim_pill_reinforced_existing_trends_ev2",
+          "sourceId": "s_nma_pill",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Rise in non-marital sex from 1945 linked to 'greater access of young people to cars' (Significance section)"
+        },
+        {
+          "id": "claim_pill_reinforced_existing_trends_ev3",
+          "sourceId": "s_goldin_katz_2002",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Argues the pill's 'Power' over career and marriage decisions; full text not opened. (Title (Crossref record))"
+        }
+      ]
+    }
+  ]
+}

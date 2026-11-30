@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_farnsworth_patent_ruling_1935",
+  "title": "US Patent Office awards Farnsworth priority over Zworykin",
+  "summary": "In Patent Interference No. 64,027 the Patent Office awarded priority of invention to Farnsworth over RCA's Zworykin claim.",
+  "field": "technology",
+  "date": {
+    "earliest": 1934,
+    "latest": 1936,
+    "best": 1935,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "s_census_farnsworth_tv",
+      "s_farnovision_who_invented"
+    ]
+  },
+  "topicIds": [
+    "first_television"
+  ],
+  "links": [
+    {
+      "to": "b7_rca_farnsworth_royalties_1939",
+      "type": "led_to",
+      "note": "Royalty agreement ended the litigation sequence.",
+      "sources": [
+        "s_britannica_farnsworth",
+        "s_census_farnsworth_tv"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., USA",
+  "dateNote": "Census Bureau and Farnovision give 1935; a Farnsworth Chronicles page (search text only) describes an April 1934 decision with an appeal limit of 22 Aug 1935.",
+  "tags": [
+    "television",
+    "patent",
+    "Farnsworth",
+    "RCA"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-11-30"
+  }
+}

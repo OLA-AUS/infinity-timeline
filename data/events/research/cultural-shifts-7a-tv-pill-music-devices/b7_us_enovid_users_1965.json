@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_us_enovid_users_1965",
+  "title": "Pill use among US married contraceptors, 1965",
+  "summary": "National fertility study estimates put pill use (all brands, not only Enovid) at 24 percent of married women practising contraception by 1965.",
+  "field": "medicine",
+  "date": {
+    "earliest": 1965,
+    "latest": 1966,
+    "best": 1965.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "s_cdc_taffel_1977"
+    ]
+  },
+  "topicIds": [
+    "pill_social_effects"
+  ],
+  "place": "USA",
+  "dateNote": "Same source gives 36 percent (about 6.7 million women) by 1973.",
+  "tags": [
+    "pill",
+    "adoption"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-11-30"
+  }
+}

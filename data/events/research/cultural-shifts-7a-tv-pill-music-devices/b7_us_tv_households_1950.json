@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_us_tv_households_1950",
+  "title": "US households with television, 1950 Census",
+  "summary": "The 1950 Census, the first to ask about television, found about 5 million households owning a set.",
+  "field": "culture",
+  "date": {
+    "earliest": 1950,
+    "latest": 1951,
+    "best": 1950.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "s_census_farnsworth_tv"
+    ]
+  },
+  "topicIds": [],
+  "place": "USA",
+  "dateNote": "Census history page gives 5,030,270 households and '9 percent'; the 12.0% figure from the 1950 Census table was not opened (see openQuestions).",
+  "tags": [
+    "television",
+    "adoption",
+    "census"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-11-30"
+  }
+}

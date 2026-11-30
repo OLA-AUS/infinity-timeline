@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_melbourne_olympics_televised",
+  "title": "Melbourne Olympics televised by Australia's first stations",
+  "summary": "TCN-9, HSV-7 and ABN-2 all televised the 1956 Melbourne Olympics, after rights arrangements were settled three days beforehand.",
+  "field": "culture",
+  "date": {
+    "earliest": 1956.89071,
+    "latest": 1956.893443,
+    "best": 1956.892077,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_nma_tv_olympics"
+    ]
+  },
+  "end": {
+    "earliest": 1956.934426,
+    "latest": 1956.937158,
+    "best": 1956.935792,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_nma_tv_olympics"
+    ]
+  },
+  "topicIds": [],
+  "place": "Melbourne, Victoria, Australia",
+  "dateNote": "Opening 22 Nov; end date from the official poster text on the NMA page.",
+  "tags": [
+    "television",
+    "Australia",
+    "Olympics"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-11-30"
+  }
+}
