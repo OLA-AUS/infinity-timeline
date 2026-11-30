@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_rca_nbc_worlds_fair_1939",
+  "title": "RCA televises the New York World's Fair opening",
+  "summary": "RCA sponsored the Television Pavilion at the New York World's Fair and broadcast the fair's opening ceremony.",
+  "field": "technology",
+  "date": {
+    "earliest": 1939,
+    "latest": 1940,
+    "best": 1939.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "s_census_farnsworth_tv"
+    ]
+  },
+  "topicIds": [],
+  "place": "New York, USA",
+  "dateNote": "Year only in the opened Census page; 30 Apr 1939 is not confirmed in an opened source.",
+  "tags": [
+    "television",
+    "RCA",
+    "broadcast"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-11-30"
+  }
+}

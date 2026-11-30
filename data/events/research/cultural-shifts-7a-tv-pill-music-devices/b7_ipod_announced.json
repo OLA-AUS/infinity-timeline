@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_ipod_announced",
+  "title": "Apple introduces the iPod",
+  "summary": "Apple announced a 5 GB hard-drive MP3 player marketed as holding up to 1,000 songs.",
+  "field": "technology",
+  "date": {
+    "earliest": 2001.808219,
+    "latest": 2001.810959,
+    "best": 2001.809589,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_apple_presents_ipod"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "b7_ipod_on_sale",
+      "type": "led_to",
+      "sources": [
+        "s_apple_presents_ipod",
+        "s_apple_100m_ipods"
+      ]
+    }
+  ],
+  "place": "Cupertino, California, USA",
+  "tags": [
+    "iPod",
+    "Apple",
+    "portable music"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-11-30"
+  }
+}

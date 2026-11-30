@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_zworykin_iconoscope_patent_1923",
+  "title": "Zworykin files a television patent application at Westinghouse",
+  "summary": "Vladimir Zworykin applied for a US patent on an electronic television approach; a patent bearing that filing date was issued only in 1938 after revisions.",
+  "field": "technology",
+  "date": {
+    "earliest": 1923.991781,
+    "latest": 1923.994521,
+    "best": 1923.993151,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_google_patents_us2141059",
+      "s_britannica_tv_electronic",
+      "s_farnovision_who_invented"
+    ]
+  },
+  "topicIds": [
+    "first_television"
+  ],
+  "links": [
+    {
+      "to": "b7_farnsworth_patent_ruling_1935",
+      "type": "led_to",
+      "note": "RCA relied on Zworykin's 1923 application in the interference.",
+      "sources": [
+        "s_farnovision_who_invented"
+      ]
+    }
+  ],
+  "place": "Pittsburgh, Pennsylvania, USA",
+  "dateNote": "Application Serial No. 683,337, filed 29 Dec 1923 (patent record), issued as US Patent 2,141,059 in 1938; Britannica confirms the 1923 filing.",
+  "tags": [
+    "television",
+    "electronic",
+    "Zworykin",
+    "RCA"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-11-30",
+    "manualEdits": true
+  }
+}

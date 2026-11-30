@@ -1,0 +1,215 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "first_television",
+  "title": "Who invented television?",
+  "question": "Who invented television?",
+  "summary": "The answer depends on the definition: first public demonstration of live greyscale moving images (Baird, mechanical), first all-electronic image (Farnsworth), or the camera tube and patents behind commercial TV (Zworykin/RCA).",
+  "eventIds": [
+    "b7_baird_selfridges_1925",
+    "b7_baird_demo_1926",
+    "b7_zworykin_iconoscope_patent_1923",
+    "b7_farnsworth_electronic_1927",
+    "b7_farnsworth_patent_ruling_1935",
+    "b7_rca_farnsworth_royalties_1939"
+  ],
+  "claims": [
+    {
+      "id": "claim_baird_first_demo",
+      "text": "Baird gave the world's first public demonstration of true television (live moving greyscale images) on 26 January 1926.",
+      "claimant": {
+        "id": "claimant_ieee_milestone_citation",
+        "name": "IEEE (Milestone citation)",
+        "kind": "institution",
+        "description": "Professional engineering body; milestone nominated by its UK and Ireland Section.",
+        "source": "s_ethw_baird_milestone"
+      },
+      "madeAt": "2017-01-26",
+      "steelman": "Television means real-time transmission of recognisable moving images, and Baird demonstrated that publicly before anyone else.",
+      "falsifiableBy": "A documented earlier public demonstration of live greyscale moving images by another inventor.",
+      "evidence": [
+        {
+          "id": "claim_baird_first_demo_ev1",
+          "sourceId": "s_ethw_baird_milestone",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'world's first public demonstration of live television on 26 January 1926' (Citation section)"
+        },
+        {
+          "id": "claim_baird_first_demo_ev2",
+          "sourceId": "s_smg_baird_receiver",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Independent museum: 'This was the first demonstration of television' (Object description)"
+        },
+        {
+          "id": "claim_baird_first_demo_ev3",
+          "sourceId": "s_farnovision_who_invented",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Advocacy site calls spinning-disk systems not the breakthrough 'real television required'. ('In The Beginning' section)"
+        }
+      ]
+    },
+    {
+      "id": "claim_farnsworth_electronic",
+      "text": "Farnsworth invented television in its modern, all-electronic form, demonstrated on 7 September 1927.",
+      "claimant": {
+        "id": "claimant_farnovision",
+        "name": "Farnovision",
+        "kind": "publication",
+        "description": "Pro-Farnsworth website that sells a Farnsworth book.",
+        "source": "s_farnovision_who_invented"
+      },
+      "steelman": "All later television descends from electronic scanning, and Farnsworth was first to make it work and won patent priority.",
+      "falsifiableBy": "Evidence of a working all-electronic image transmission before 7 Sep 1927.",
+      "evidence": [
+        {
+          "id": "claim_farnsworth_electronic_ev1",
+          "sourceId": "s_britannica_farnsworth",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'developed the first all-electronic television system' (Opening paragraph)"
+        },
+        {
+          "id": "claim_farnsworth_electronic_ev2",
+          "sourceId": "s_census_farnsworth_tv",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Patent Office 'ruled in 1935 that he was the undisputed inventor of television.' (History section)"
+        },
+        {
+          "id": "claim_farnsworth_electronic_ev3",
+          "sourceId": "s_britannica_farnsworth",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'Zworykin's receiver, the kinescope, was superior to that of Farnsworth' (RCA paragraph)"
+        },
+        {
+          "id": "claim_farnsworth_electronic_ev4",
+          "sourceId": "s_ethw_baird_milestone",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Credits Baird with reaching 'true television' in 1926. (Historical significance)"
+        }
+      ]
+    },
+    {
+      "id": "claim_zworykin_rca",
+      "text": "Zworykin and RCA deserve priority, based on Zworykin's 1923 application and the iconoscope camera tube.",
+      "claimant": {
+        "id": "claimant_radio_corporation_of_america_rca",
+        "name": "Radio Corporation of America (RCA)",
+        "kind": "company",
+        "description": "Radio and TV manufacturer that contested Farnsworth's patents; claim as described by the Census Bureau.",
+        "source": "s_census_farnsworth_tv"
+      },
+      "madeAt": "1934",
+      "steelman": "Commercial television was built on RCA's camera and picture tubes, and Zworykin's ideas were filed in 1923.",
+      "falsifiableBy": "Proof that the 1923 application disclosed no workable electronic image, as the interference held.",
+      "evidence": [
+        {
+          "id": "claim_zworykin_rca_ev1",
+          "sourceId": "s_britannica_farnsworth",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'Zworykin had developed a successful camera tube, the iconoscope' (RCA paragraph)"
+        },
+        {
+          "id": "claim_zworykin_rca_ev2",
+          "sourceId": "s_census_farnsworth_tv",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "RCA began 'a years-long legal battle to challenge Farnsworth's patents' (History section)"
+        },
+        {
+          "id": "claim_zworykin_rca_ev3",
+          "sourceId": "s_census_farnsworth_tv",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Industry group 'named David Sarnoff Father of Television in 1950' (History section)"
+        }
+      ]
+    },
+    {
+      "id": "claim_zworykin_1923_inoperable",
+      "parentClaimId": "claim_zworykin_rca",
+      "stance": "opposes",
+      "text": "Zworykin's 1923 application described a device that could not work, so it cannot establish priority.",
+      "claimant": {
+        "id": "claimant_farnovision",
+        "name": "Farnovision",
+        "kind": "publication",
+        "description": "Pro-Farnsworth website.",
+        "source": "s_farnovision_who_invented"
+      },
+      "steelman": "Priority should rest on a working disclosure, and the Patent Office found the 1923 disclosure inadequate.",
+      "falsifiableBy": "The 1923 application text showing a charge-storage mosaic capable of an electrical image.",
+      "evidence": [
+        {
+          "id": "claim_zworykin_1923_inoperable_ev1",
+          "sourceId": "s_farnovision_who_invented",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'the system that Zworykin disclosed in 1923—simply could not work' ('What About Zworykin?' section)"
+        },
+        {
+          "id": "claim_zworykin_1923_inoperable_ev2",
+          "sourceId": "s_farnovision_who_invented",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Quotes interference: 'priority of invention is awarded to Farnsworth' (Introduction)"
+        },
+        {
+          "id": "claim_zworykin_1923_inoperable_ev3",
+          "sourceId": "s_census_farnsworth_tv",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Independent confirmation of the 1935 ruling for Farnsworth. (History section)"
+        },
+        {
+          "id": "claim_zworykin_1923_inoperable_ev_britannica",
+          "sourceId": "s_britannica_tv_electronic",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Britannica: Zworykin filed in 1923 'although he was as yet unable to build and demonstrate it'. (Electronic systems section) Added at import."
+        }
+      ]
+    },
+    {
+      "id": "claim_tv_many_inventors",
+      "text": "Television had no single inventor; mechanical and electronic pioneers each supplied essential parts.",
+      "claimant": {
+        "id": "claimant_encyclopaedia_britannica",
+        "name": "Encyclopaedia Britannica",
+        "kind": "publication",
+        "description": "General reference work; its Farnsworth entry credits different parts to Farnsworth and Zworykin.",
+        "source": "s_britannica_farnsworth"
+      },
+      "steelman": "Working television needed a camera tube, picture tube, scanning and broadcasting, which came from different people.",
+      "falsifiableBy": "A single inventor shown to have independently produced every essential component first.",
+      "evidence": [
+        {
+          "id": "claim_tv_many_inventors_ev1",
+          "sourceId": "s_britannica_farnsworth",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Kinescope superior, but 'image dissector, was superior to that of Zworykin' (RCA paragraph)"
+        },
+        {
+          "id": "claim_tv_many_inventors_ev2",
+          "sourceId": "s_farnovision_who_invented",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Concedes 'literally hundreds of scientists and engineers contributed' ('In The Beginning' section)"
+        },
+        {
+          "id": "claim_tv_many_inventors_ev3",
+          "sourceId": "s_farnovision_who_invented",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "'there was one inventor of electronic television' (Middle section)"
+        }
+      ]
+    }
+  ]
+}

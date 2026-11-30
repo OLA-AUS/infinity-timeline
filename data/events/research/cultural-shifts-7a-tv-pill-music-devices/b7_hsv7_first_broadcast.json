@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_hsv7_first_broadcast",
+  "title": "HSV-7 Melbourne begins broadcasting",
+  "summary": "HSV-7 became Melbourne's first television station on air.",
+  "field": "culture",
+  "date": {
+    "earliest": 1956.84153,
+    "latest": 1956.844262,
+    "best": 1956.842896,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_nma_tv_olympics"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "b7_melbourne_olympics_televised",
+      "type": "led_to",
+      "note": "NMA says the network was to be in place for the Olympics, which all three stations televised.",
+      "sources": [
+        "s_nma_tv_olympics"
+      ]
+    }
+  ],
+  "place": "Melbourne, Victoria, Australia",
+  "tags": [
+    "television",
+    "Australia"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-11-30"
+  }
+}

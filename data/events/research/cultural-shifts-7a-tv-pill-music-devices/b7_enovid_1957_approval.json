@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_enovid_1957_approval",
+  "title": "Enovid enters FDA review for menstrual disorders",
+  "summary": "Searle's Enovid was first submitted to the FDA in 1957 as a treatment for menstrual disorders and infertility, not as a contraceptive.",
+  "field": "medicine",
+  "date": {
+    "earliest": 1957,
+    "latest": 1958,
+    "best": 1957.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "s_fda_junod_enovid"
+    ]
+  },
+  "topicIds": [],
+  "place": "USA",
+  "dateNote": "FDA historian confirms the 1957 submission; the 10 Jun 1957 approval day is not in an opened source.",
+  "tags": [
+    "pill",
+    "FDA",
+    "Enovid"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-11-30"
+  }
+}

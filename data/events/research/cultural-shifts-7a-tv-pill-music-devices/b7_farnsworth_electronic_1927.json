@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_farnsworth_electronic_1927",
+  "title": "Farnsworth transmits the first all-electronic television image",
+  "summary": "Philo Farnsworth used his image dissector tube to transmit an image of a straight line to a receiver in an adjacent room.",
+  "field": "technology",
+  "date": {
+    "earliest": 1927.682192,
+    "latest": 1927.684932,
+    "best": 1927.683562,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_britannica_farnsworth",
+      "s_census_farnsworth_tv"
+    ]
+  },
+  "topicIds": [
+    "first_television"
+  ],
+  "links": [
+    {
+      "to": "b7_farnsworth_press_demo_1928",
+      "type": "led_to",
+      "note": "Press demonstration followed the 1927 transmission.",
+      "sources": [
+        "s_census_farnsworth_tv"
+      ]
+    }
+  ],
+  "place": "San Francisco, California, USA",
+  "tags": [
+    "television",
+    "electronic",
+    "Farnsworth"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-11-30"
+  }
+}

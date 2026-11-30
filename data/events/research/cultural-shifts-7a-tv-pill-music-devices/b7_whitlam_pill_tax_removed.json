@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_whitlam_pill_tax_removed",
+  "title": "Whitlam government abolishes luxury tax on contraceptives",
+  "summary": "In its first ten days in office the Whitlam government removed the luxury tax on contraceptives and listed the pill on the PBS at $1 a month.",
+  "field": "politics",
+  "date": {
+    "earliest": 1972,
+    "latest": 1973,
+    "best": 1972.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "s_nma_pill"
+    ]
+  },
+  "topicIds": [],
+  "place": "Australia",
+  "dateNote": "NMA gives 1972 and 'first 10 days in office'; no exact day in an opened source.",
+  "tags": [
+    "pill",
+    "Australia",
+    "tax"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-11-30"
+  }
+}

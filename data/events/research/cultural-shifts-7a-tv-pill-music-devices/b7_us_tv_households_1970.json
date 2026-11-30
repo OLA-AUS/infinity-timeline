@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_us_tv_households_1970",
+  "title": "US households with television, 1970 Census",
+  "summary": "The 1970 Census recorded near-universal television ownership in US housing units.",
+  "field": "culture",
+  "date": {
+    "earliest": 1970,
+    "latest": 1971,
+    "best": 1970.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "s_census_farnsworth_tv"
+    ]
+  },
+  "topicIds": [],
+  "place": "USA",
+  "dateNote": "Census page gives 60.6 million (95.5 percent) of 68.7 million housing units, and elsewhere '95 percent'.",
+  "tags": [
+    "television",
+    "adoption",
+    "census"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-11-30"
+  }
+}
