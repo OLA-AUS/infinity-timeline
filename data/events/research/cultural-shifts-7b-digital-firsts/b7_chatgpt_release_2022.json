@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_chatgpt_release_2022",
+  "title": "OpenAI releases ChatGPT",
+  "summary": "OpenAI released its ChatGPT chatbot to the public.",
+  "field": "technology",
+  "date": {
+    "earliest": 2022.912329,
+    "latest": 2022.915068,
+    "best": 2022.913699,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_history_chatgpt",
+      "src_itif_chatgpt",
+      "src_openai_introducing_chatgpt"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "b7_chatgpt_100m_users_2023",
+      "type": "led_to",
+      "note": "Adoption figure measured from the launch date.",
+      "sources": [
+        "src_itif_chatgpt"
+      ]
+    }
+  ],
+  "place": "Online (OpenAI, San Francisco)",
+  "dateNote": "30 Nov 2022 per HISTORY.com and ITIF; OpenAI's own announcement page does not show its date.",
+  "tags": [
+    "AI",
+    "chatbot"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-11-30",
+    "manualEdits": true
+  }
+}

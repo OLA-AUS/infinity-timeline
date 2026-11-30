@@ -1,0 +1,76 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "first_text_message",
+  "title": "First text message",
+  "question": "What was the first SMS text message?",
+  "summary": "Vodafone credits Papworth's computer-sent 1992 message; phone-originated texting came later.",
+  "eventIds": [
+    "b7_first_sms",
+    "b7_nokia_sms_feature_1993",
+    "b7_sms_cross_network_1999"
+  ],
+  "claims": [
+    {
+      "id": "claim_papworth_first_sms",
+      "text": "The first SMS text message was Neil Papworth's 'Merry Christmas', sent from a computer to Richard Jarvis on 3 Dec 1992.",
+      "claimant": {
+        "id": "claimant_vodafone_group",
+        "name": "Vodafone Group",
+        "kind": "company",
+        "description": "Mobile operator on whose network the message was sent",
+        "source": "src_vodafone_25"
+      },
+      "madeAt": "2017-12-04",
+      "steelman": "The message was a test of a working SMS service centre on a live commercial network.",
+      "falsifiableBy": "A documented SMS delivered over a GSM network before 3 Dec 1992.",
+      "evidence": [
+        {
+          "id": "claim_papworth_first_sms_ev1",
+          "sourceId": "src_vodafone_25",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Quote: \"sent the first ever text message from a computer\". Company source. (Paragraphs 1-2)"
+        },
+        {
+          "id": "claim_papworth_first_sms_ev_history",
+          "sourceId": "src_history_first_sms",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Independent of Vodafone: 3 Dec 1992, Papworth used a personal computer to send 'Merry Christmas' via the Vodafone network."
+        },
+        {
+          "id": "claim_papworth_first_sms_ev_smithsonian",
+          "sourceId": "src_smithsonian_texting",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Independent of Vodafone: Papworth texted 'Merry Christmas' to Vodafone director Richard Jarvis on 3 Dec 1992 in Newbury."
+        }
+      ]
+    },
+    {
+      "id": "claim_sms_phone_to_phone_later",
+      "parentClaimId": "claim_papworth_first_sms",
+      "stance": "refines",
+      "text": "The 1992 text was computer-to-phone; handset SMS features (Nokia, 1993) and cross-network texting (1999) came later.",
+      "claimant": {
+        "id": "claimant_vodafone_group",
+        "name": "Vodafone Group",
+        "kind": "company",
+        "description": "Mobile operator",
+        "source": "src_vodafone_25"
+      },
+      "madeAt": "2017-12-04",
+      "steelman": "If 'text message' means one typed on a phone, the 1992 test does not qualify.",
+      "falsifiableBy": "Evidence that Papworth's message was typed on a handset.",
+      "evidence": [
+        {
+          "id": "claim_sms_phone_to_phone_later_ev1",
+          "sourceId": "src_vodafone_25",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Quote: \"One year later in 1993, Nokia introduced an SMS feature\" (Paragraphs 3 and 5)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_cern_web_release_1993",
+  "title": "CERN releases the WWW software for anyone to use",
+  "summary": "CERN issued a statement making the WWW software freely usable, described by CERN as public domain and as royalty-free.",
+  "field": "technology",
+  "date": {
+    "earliest": 1993.326027,
+    "latest": 1993.328767,
+    "best": 1993.327397,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cern_birth_web",
+      "src_cern_short_history",
+      "src_cern_web30"
+    ]
+  },
+  "topicIds": [],
+  "place": "CERN, Geneva",
+  "dateNote": "All opened CERN pages give 30 Apr 1993; CERN later moved to an open licence.",
+  "tags": [
+    "open standards",
+    "public domain"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-11-30"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "first_viral_video",
+  "title": "First viral video",
+  "question": "Which video was the first to go viral?",
+  "summary": "Only the Dancing Baby claim is sourced; later candidates are listed in openQuestions.",
+  "eventIds": [
+    "b7_dancing_baby",
+    "b7_dancing_baby_ally_mcbeal"
+  ],
+  "claims": [
+    {
+      "id": "claim_dancing_baby_first_viral",
+      "text": "The 1996 Dancing Baby animation was one of the first internet viral videos or memes.",
+      "claimant": {
+        "id": "claimant_hivi_project_university_of_luxembourg",
+        "name": "HIVI project, University of Luxembourg",
+        "kind": "institution",
+        "description": "Academic project on the history of online virality",
+        "source": "src_hivi_dancing_baby"
+      },
+      "madeAt": "2022-02-22",
+      "steelman": "It spread person-to-person by email and GIF before video platforms existed.",
+      "falsifiableBy": "A documented earlier video that spread online at comparable scale.",
+      "evidence": [
+        {
+          "id": "claim_dancing_baby_first_viral_ev1",
+          "sourceId": "src_hivi_dancing_baby",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Quote: \"The Dancing Baby is nowadays considered the proto meme.\" (Short history)"
+        },
+        {
+          "id": "claim_dancing_baby_first_viral_ev2",
+          "sourceId": "src_cnn_dancing_baby",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Quote: \"one of the internet's earliest viral phenomenons\" (Paragraph 1)"
+        },
+        {
+          "id": "claim_dancing_baby_first_viral_ev3",
+          "sourceId": "src_hivi_dancing_baby",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Notes too few people owned computers for worldwide reach then. (How do different groups... spread)"
+        }
+      ]
+    },
+    {
+      "id": "claim_dancing_baby_tv_amplified",
+      "parentClaimId": "claim_dancing_baby_first_viral",
+      "stance": "refines",
+      "text": "The Dancing Baby's mass virality depended on television (Ally McBeal), not the internet alone.",
+      "claimant": {
+        "id": "claimant_jessica_pereira_hivi_project",
+        "name": "Jessica Pereira (HIVI project)",
+        "kind": "person",
+        "description": "Author of the HIVI blog post",
+        "source": "src_hivi_dancing_baby"
+      },
+      "madeAt": "2022-02-22",
+      "steelman": "Online reach in 1996-97 was small; TV exposure created the mass audience.",
+      "falsifiableBy": "Data showing mass online circulation before the TV appearances.",
+      "evidence": [
+        {
+          "id": "claim_dancing_baby_tv_amplified_ev1",
+          "sourceId": "src_hivi_dancing_baby",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Quote: \"truly became viral after appearing on several episodes of Ally Mcbeal\" (How do different groups... spread)"
+        },
+        {
+          "id": "claim_dancing_baby_tv_amplified_ev2",
+          "sourceId": "src_cnn_dancing_baby",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Says email spread and news coverage preceded the TV appearance. (Paragraph 1)"
+        }
+      ]
+    }
+  ]
+}

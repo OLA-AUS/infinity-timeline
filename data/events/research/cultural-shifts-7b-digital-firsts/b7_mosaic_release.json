@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_mosaic_release",
+  "title": "NCSA Mosaic browser released",
+  "summary": "NCSA at the University of Illinois released Mosaic, a graphical browser that CERN and the university credit with spreading the web.",
+  "field": "technology",
+  "date": {
+    "earliest": 1993,
+    "latest": 1993.30411,
+    "best": 1993.152055,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cern_web30",
+      "src_cern_short_history",
+      "src_illinois_mosaic"
+    ]
+  },
+  "topicIds": [],
+  "place": "Urbana-Champaign, Illinois",
+  "dateNote": "Pre-releases from January 1993; first official release 21 Apr 1993 (CERN web30); PC and Mac versions followed later in 1993.",
+  "tags": [
+    "browser",
+    "Mosaic"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-11-30"
+  }
+}

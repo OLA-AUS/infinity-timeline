@@ -1,0 +1,81 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "first_website",
+  "title": "First website",
+  "question": "Which site counts as the first website, and when did it exist?",
+  "summary": "CERN identifies info.cern.ch as the first website; its date depends on whether internal operation (late 1990) or public availability (Aug 1991) is meant.",
+  "eventIds": [
+    "b7_first_web_server",
+    "b7_web_announced_newsgroups",
+    "b7_first_website_restored_2013"
+  ],
+  "claims": [
+    {
+      "id": "claim_info_cern_first_website",
+      "text": "info.cern.ch, hosted on Berners-Lee's NeXT at CERN, was the world's first website.",
+      "claimant": {
+        "id": "claimant_cern",
+        "name": "CERN",
+        "kind": "institution",
+        "description": "European particle physics laboratory where the web was developed",
+        "source": "src_cern_short_history"
+      },
+      "steelman": "CERN's contemporaneous project pages document the server, browser and project page working by Christmas 1990.",
+      "falsifiableBy": "A documented, publicly linked hypertext site served over HTTP before late 1990.",
+      "evidence": [
+        {
+          "id": "claim_info_cern_first_website_ev1",
+          "sourceId": "src_cern_short_history",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Quote: \"address of the world's first website and Web server\" (How the Web began)"
+        },
+        {
+          "id": "claim_info_cern_first_website_ev2",
+          "sourceId": "src_info_cern_history",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Quote: \"Line mode and NeXTStep browsers demonstrable.\" Original project page. (Christmas 1990 entry)"
+        },
+        {
+          "id": "claim_info_cern_first_website_ev3",
+          "sourceId": "src_cern_birth_web",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "CERN states the first site was 'at CERN - and in the world'. Same institution, not independent. (Intro)"
+        }
+      ]
+    },
+    {
+      "id": "claim_first_website_public_1991",
+      "parentClaimId": "claim_info_cern_first_website",
+      "stance": "refines",
+      "text": "Outside CERN, the web and its first site became usable only after the August 1991 newsgroup announcement.",
+      "claimant": {
+        "id": "claimant_www_project_cern_info_cern_ch_history_page",
+        "name": "WWW project, CERN (info.cern.ch history page)",
+        "kind": "institution",
+        "description": "Berners-Lee's project team's own chronology",
+        "source": "src_info_cern_history"
+      },
+      "steelman": "Before August 1991 the software ran only on CERN machines, so 'first public website' dates to 1991.",
+      "falsifiableBy": "Evidence of off-CERN public access to info.cern.ch before August 1991.",
+      "evidence": [
+        {
+          "id": "claim_first_website_public_1991_ev1",
+          "sourceId": "src_info_cern_history",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Quote: \"Files available on the net, posted on alt.hypertext\" (August 1991 entry)"
+        },
+        {
+          "id": "claim_first_website_public_1991_ev2",
+          "sourceId": "src_cern_web30",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "First announcement on 6 Aug 1991 to alt.hypertext. (August 1991)"
+        }
+      ]
+    }
+  ]
+}

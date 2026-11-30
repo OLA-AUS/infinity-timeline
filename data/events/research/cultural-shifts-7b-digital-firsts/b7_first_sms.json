@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_first_sms",
+  "title": "First SMS text message: 'Merry Christmas'",
+  "summary": "Neil Papworth sent 'Merry Christmas' from a computer to Richard Jarvis over Vodafone's network while testing an SMS service.",
+  "field": "technology",
+  "date": {
+    "earliest": 1992.920765,
+    "latest": 1992.923497,
+    "best": 1992.922131,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_history_first_sms",
+      "src_smithsonian_texting",
+      "src_vodafone_25"
+    ]
+  },
+  "topicIds": [
+    "first_text_message"
+  ],
+  "place": "United Kingdom (Vodafone network)",
+  "dateNote": "3 Dec 1992 per Vodafone, HISTORY.com and Smithsonian Magazine (the last two independent of Vodafone).",
+  "tags": [
+    "SMS",
+    "mobile"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-11-30",
+    "manualEdits": true
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "first_selfie",
+  "title": "First selfie",
+  "question": "What was the first selfie, by photograph or by word?",
+  "summary": "Depends on the meaning. As a photograph: the Library of Congress calls Robert Cornelius's 1839 daguerreotype self-portrait 'the first selfie'. As a word: Oxford traced 'selfie' to a 2002 ABC Online forum post.",
+  "eventIds": [
+    "b7_cornelius_selfportrait_1839",
+    "b7_selfie_word_first_use",
+    "b7_selfie_word_of_year"
+  ],
+  "claims": [
+    {
+      "id": "claim_selfie_word_2002",
+      "text": "The word 'selfie' was first used in 2002 on an ABC Online forum in Australia.",
+      "claimant": {
+        "id": "claimant_oxford_dictionaries_oxford_university_press",
+        "name": "Oxford Dictionaries (Oxford University Press)",
+        "kind": "publication",
+        "description": "Dictionary publisher that named 'selfie' Word of the Year 2013",
+        "source": "src_abc_selfie"
+      },
+      "madeAt": "2013-11-19",
+      "steelman": "Lexicographers searched corpora and archives and found no earlier instance.",
+      "falsifiableBy": "A dated use of 'selfie' (self-photograph sense) before 2002.",
+      "evidence": [
+        {
+          "id": "claim_selfie_word_2002_ev1",
+          "sourceId": "src_abc_selfie",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Quote: \"'Selfie', coined on ABC Online in 2002\" (Headline)"
+        },
+        {
+          "id": "claim_selfie_word_2002_ev2",
+          "sourceId": "src_cbs_selfie",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Confirms the Oxford Word of the Year decision only. (Headline)"
+        }
+      ]
+    },
+    {
+      "id": "claim_cornelius_first_selfie",
+      "text": "Robert Cornelius's 1839 daguerreotype self-portrait was the first selfie.",
+      "claimant": {
+        "id": "claimant_library_of_congress",
+        "name": "Library of Congress",
+        "kind": "institution",
+        "description": "US national library; owns the daguerreotype",
+        "source": "src_loc_blog_cornelius_2022"
+      },
+      "madeAt": "2022-07",
+      "steelman": "A deliberate photographic self-portrait is what 'selfie' means, and this is the oldest known one.",
+      "falsifiableBy": "An earlier surviving photographic self-portrait.",
+      "evidence": [
+        {
+          "id": "claim_cornelius_first_selfie_ev1",
+          "sourceId": "src_loc_blog_cornelius_2022",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "LoC blog: 'the world's first selfie' and 'the earliest extant photographic portrait in the world'. The Library owns the object."
+        },
+        {
+          "id": "claim_cornelius_first_selfie_ev2",
+          "sourceId": "src_loc_cornelius_item",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "LoC catalogue record says more narrowly 'the earliest extant American portrait photograph' (Oct or Nov 1839)."
+        }
+      ]
+    }
+  ]
+}

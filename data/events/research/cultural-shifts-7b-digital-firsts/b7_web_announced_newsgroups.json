@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_web_announced_newsgroups",
+  "title": "WWW software announced on Internet newsgroups",
+  "summary": "Berners-Lee announced the WWW project and how to obtain its software on alt.hypertext and other newsgroups.",
+  "field": "technology",
+  "date": {
+    "earliest": 1991.594521,
+    "latest": 1991.59726,
+    "best": 1991.59589,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cern_web30",
+      "src_info_cern_history",
+      "src_cern_short_history"
+    ]
+  },
+  "topicIds": [
+    "first_website"
+  ],
+  "place": "Internet (Usenet)",
+  "dateNote": "First post 6 Aug 1991 (web30); info.cern.ch lists alt.hypertext posts on 6, 16 and 19 Aug, then other groups 20-22 Aug.",
+  "tags": [
+    "world wide web",
+    "usenet"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-11-30"
+  }
+}
