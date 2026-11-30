@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ipo_music_creators_earnings_2021",
+  "title": "IPO publishes 'Music Creators' Earnings in the Digital Era'",
+  "summary": "A UK IPO-commissioned study by Hesmondhalgh, Osborne, Sun and Barr measured UK music creators' earnings and how concentrated streaming popularity is.",
+  "field": "economics",
+  "date": {
+    "earliest": 2021.665753,
+    "latest": 2021.747945,
+    "best": 2021.706849,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ipo_mce_2021",
+      "src_leeds_mce_2021"
+    ]
+  },
+  "topicIds": [
+    "streaming_artist_pay"
+  ],
+  "place": "United Kingdom",
+  "dateNote": "The report is dated September 2021; the Leeds release is dated 29 Sep 2021.",
+  "tags": [
+    "music",
+    "streaming",
+    "artist_pay"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "spotify_us_launch_2011",
+  "title": "Spotify launches in the United States",
+  "summary": "Spotify launched in the US after licensing negotiations with the major labels, offering free ad-supported and paid tiers.",
+  "field": "technology",
+  "date": {
+    "earliest": 2011.531507,
+    "latest": 2011.534247,
+    "best": 2011.532877,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_npr_spotify_us_2011"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "tags": [
+    "music",
+    "streaming"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

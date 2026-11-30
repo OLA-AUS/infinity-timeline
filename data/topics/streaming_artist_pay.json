@@ -8,7 +8,12 @@
     "riaa_2024_streaming_84_percent",
     "living_wage_for_musicians_act_2025",
     "spotify_q3_2026_306m_subscribers",
-    "riaa_2025_vinyl_cd_wholesale"
+    "riaa_2025_vinyl_cd_wholesale",
+    "umaw_justice_at_spotify_2020",
+    "dcms_economics_of_music_streaming_2021",
+    "ipo_music_creators_earnings_2021",
+    "cma_music_streaming_study_2022",
+    "spotify_loud_clear_2026"
   ],
   "claims": [
     {
@@ -27,20 +32,55 @@
       "evidence": [
         {
           "id": "claim_spotify_streaming_sustains_careers_ev1",
+          "sourceId": "src_spotify_loud_clear_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Company-reported: '100,000th highest-earning artist generated more than $7,300' in 2025. (Takeaways 3–4)"
+        },
+        {
+          "id": "claim_spotify_streaming_sustains_careers_ev2",
+          "sourceId": "src_cma_exec_summary_2022",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Average royalty rate in new major-label deals 'increased from 19.7% to 23.3%' (2012–2021). (para. 20(a))"
+        },
+        {
+          "id": "claim_spotify_streaming_sustains_careers_ev3",
+          "sourceId": "src_cma_exec_summary_2022",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Over 60% of 2020 streams went to 'only the top 0.4% of artists'. (para. 14)"
+        },
+        {
+          "id": "claim_spotify_streaming_sustains_careers_ev4",
+          "sourceId": "src_cma_exec_summary_2022",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Twelve million streams a year 'could earn an artist around £12,000'; under 1% reach it. (para. 14)"
+        },
+        {
+          "id": "claim_spotify_streaming_sustains_careers_ev5",
+          "sourceId": "src_leeds_mce_2021",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Summarises IPO study: about 720 UK artists 'may have achieved this level' in 2020. (news release, para. 1–3)"
+        },
+        {
+          "id": "claim_spotify_streaming_sustains_careers_ev6",
           "sourceId": "src_spotify_audio_first",
           "direction": "for",
           "relevance": 0.5,
           "note": "Claimant statement: 'restored the growth of global music through paid on-demand streaming' (intro)"
         },
         {
-          "id": "claim_spotify_streaming_sustains_careers_ev2",
+          "id": "claim_spotify_streaming_sustains_careers_ev7",
           "sourceId": "src_riaa_2024",
           "direction": "for",
           "relevance": 0.5,
           "note": "Industry-reported revenue (retail value): '84% of total revenues for the third year in a row' (Streaming section)"
         },
         {
-          "id": "claim_spotify_streaming_sustains_careers_ev3",
+          "id": "claim_spotify_streaming_sustains_careers_ev8",
           "sourceId": "src_tlaib_lwma_2025",
           "direction": "against",
           "relevance": 0.5,
@@ -64,17 +104,148 @@
       "evidence": [
         {
           "id": "claim_lwma_streaming_underpays_ev1",
+          "sourceId": "src_dcms_press_2021",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Committee found performers receive 'only a small portion of streaming revenue'. (section 'Pitiful returns from streaming')"
+        },
+        {
+          "id": "claim_lwma_streaming_underpays_ev2",
+          "sourceId": "src_ipo_mce_2021",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "IPO commissioned it 'to deliver robust and independent evidence'; see ch. 5–6 for earnings data. (Foreword, p. 4)"
+        },
+        {
+          "id": "claim_lwma_streaming_underpays_ev3",
+          "sourceId": "src_cma_exec_summary_2022",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "CMA 'has not found evidence of substantial and sustained excess profits by the majors'. (para. 24)"
+        },
+        {
+          "id": "claim_lwma_streaming_underpays_ev4",
           "sourceId": "src_tlaib_lwma_2025",
           "direction": "for",
           "relevance": 0.5,
           "note": "Claimant figures: 2025 release: 'average per-stream royalty around $0.003'; Mar 2024 Tlaib/Bowman release proposed 'a penny per stream'. (para 2)"
         },
         {
-          "id": "claim_lwma_streaming_underpays_ev2",
+          "id": "claim_lwma_streaming_underpays_ev5",
           "sourceId": "src_spotify_q3_2026",
           "direction": "against",
           "relevance": 0.5,
           "note": "Company-reported scale: 306M Premium Subscribers on its own metric; this is about scale, not per-artist pay. (Executive Summary)"
+        }
+      ]
+    },
+    {
+      "id": "claim_dcms_streaming_reset",
+      "parentClaimId": "claim_lwma_streaming_underpays",
+      "stance": "supports",
+      "text": "Streaming needs a complete reset: performers should get a legal right to equitable remuneration, and the CMA should study the market dominance of Universal, Sony and Warner.",
+      "claimant": {
+        "id": "claimant_house_of_commons_digital_culture_media_and_sport_committee",
+        "name": "House of Commons Digital, Culture, Media and Sport Committee",
+        "kind": "institution",
+        "description": "Cross-party UK parliamentary select committee, chaired in 2021 by Julian Knight MP.",
+        "source": "src_dcms_press_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "Royalty splits set by contract under the 'making available' right leave most performers with little streaming income, and a statutory equitable-remuneration right would raise it without new money from listeners.",
+      "falsifiableBy": "Data showing performers' streaming income share would not rise, or would fall, under equitable remuneration in countries that apply it to streaming.",
+      "evidence": [
+        {
+          "id": "claim_dcms_streaming_reset_ev1",
+          "sourceId": "src_dcms_press_2021",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Knight: 'Only a complete reset of streaming' with fair-share rights in law will do. (Chair's comment)"
+        },
+        {
+          "id": "claim_dcms_streaming_reset_ev2",
+          "sourceId": "src_cma_exec_summary_2022",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "CMA saw no competition fix; split of revenues left as 'a matter for Government'. (paras. 6–7)"
+        }
+      ]
+    },
+    {
+      "id": "claim_cma_not_competition_problem",
+      "parentClaimId": "claim_lwma_streaming_underpays",
+      "stance": "refines",
+      "text": "Many creators struggle to earn a sustainable income from streaming, but this is not the result of ineffective competition, and a CMA intervention would not release more money to pay them.",
+      "claimant": {
+        "id": "claimant_competition_and_markets_authority",
+        "name": "Competition and Markets Authority",
+        "kind": "institution",
+        "description": "UK statutory competition regulator.",
+        "source": "src_cma_press_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "Low median pay comes from an oversupply of new and back-catalogue music and audiences clustering on few artists, not from label or platform excess profits, so restructuring the market would not raise pay.",
+      "falsifiableBy": "Evidence of sustained excess profits at majors or streaming services, or of collusion holding down royalty or publishing shares.",
+      "evidence": [
+        {
+          "id": "claim_cma_not_competition_problem_ev1",
+          "sourceId": "src_cma_exec_summary_2022",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Attributes outcomes to factors 'more inherent to how music streaming works'. (para. 22)"
+        },
+        {
+          "id": "claim_cma_not_competition_problem_ev2",
+          "sourceId": "src_cma_press_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Neither labels nor services likely 'making significant excess profits' to share. (para. 3)"
+        },
+        {
+          "id": "claim_cma_not_competition_problem_ev3",
+          "sourceId": "src_dcms_press_2021",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Committee cited 'deep concerns' about the majors' unassailable market position. (section on CMA referral)"
+        }
+      ]
+    },
+    {
+      "id": "claim_umaw_penny_per_stream",
+      "parentClaimId": "claim_lwma_streaming_underpays",
+      "stance": "supports",
+      "text": "Spotify should pay artists at least one cent per stream, adopt a user-centric payment model and make its contracts public.",
+      "claimant": {
+        "id": "claimant_union_of_musicians_and_allied_workers_umaw",
+        "name": "Union of Musicians and Allied Workers (UMAW)",
+        "kind": "institution",
+        "description": "US musicians' advocacy union running the 'Justice at Spotify' campaign.",
+        "source": "src_techcrunch_umaw_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Average per-stream payouts well below one cent mean only very high stream counts yield a living wage, so the rate must rise for working musicians to be sustained.",
+      "falsifiableBy": "Evidence that a one-cent rate is infeasible within streaming revenues, or that most working musicians already earn sustainable streaming income.",
+      "evidence": [
+        {
+          "id": "claim_umaw_penny_per_stream_ev1",
+          "sourceId": "src_techcrunch_umaw_2020",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Advocacy claim reported: demand of 'one cent per stream on the service'. (para. 3)"
+        },
+        {
+          "id": "claim_umaw_penny_per_stream_ev2",
+          "sourceId": "src_cma_exec_summary_2022",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Artists and songwriters told CMA they are 'unable to make a sustainable income'. (para. 14)"
+        },
+        {
+          "id": "claim_umaw_penny_per_stream_ev3",
+          "sourceId": "src_spotify_loud_clear_2026",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Company-reported: 'more than 1,500 artists generated over $1 million' in 2025. (Takeaway 3)"
         }
       ]
     }
