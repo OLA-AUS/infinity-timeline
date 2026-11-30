@@ -1,0 +1,123 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "streaming_killed_or_saved_screen",
+  "title": "Did streaming kill or save TV and film?",
+  "question": "Has streaming displaced or sustained theatrical film and traditional TV?",
+  "summary": "Viewing-share data show streaming overtaking linear TV, while studies disagree on whether earlier streaming release reduces box office.",
+  "eventIds": [
+    "netflix_watch_now_2007",
+    "nielsen_gauge_streaming_passes_cable_2022",
+    "nielsen_gauge_streaming_passes_linear_2025",
+    "netflix_dvd_service_ends_2023"
+  ],
+  "claims": [
+    {
+      "id": "c_secondary_release_cuts_box_office",
+      "text": "Making a film available on a secondary (e.g. streaming) channel lowers its theatrical gross.",
+      "claimant": {
+        "id": "claimant_mercedes_sanchez_and_co_authors_journal_of_cultural_economic",
+        "name": "Mercedes Sanchez and co-authors (Journal of Cultural Economics)",
+        "kind": "institution",
+        "description": "Business-school researchers (EDHEC, Ivey per article metadata).",
+        "source": "s_jce_secondary_channel_2024"
+      },
+      "madeAt": "2024-09-18",
+      "steelman": "Difference-in-differences design isolates the effect of early availability on screens and gross.",
+      "falsifiableBy": "Causal studies finding no box-office decline when early digital release is introduced.",
+      "evidence": [
+        {
+          "id": "c_secondary_release_cuts_box_office_ev1",
+          "sourceId": "s_jce_secondary_channel_2024",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Quote: 'shown in fewer theatres and has a lower theatrical gross'. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "c_streaming_displaces_linear_tv",
+      "text": "Streaming has overtaken traditional cable and broadcast as the main way Americans watch TV.",
+      "claimant": {
+        "id": "claimant_nielsen",
+        "name": "Nielsen",
+        "kind": "company",
+        "description": "Commercial audience-measurement firm publishing The Gauge.",
+        "source": "s_nielsen_gauge_july_2022"
+      },
+      "madeAt": "2022-08",
+      "steelman": "Panel-based monthly shares show streaming rising past cable (2022) and past broadcast plus cable (2025).",
+      "falsifiableBy": "Later Gauge months or independent measurement showing linear share back above streaming on a sustained basis.",
+      "evidence": [
+        {
+          "id": "c_streaming_displaces_linear_tv_ev1",
+          "sourceId": "s_nielsen_gauge_july_2022",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Quote: 'Streaming claims largest piece of TV viewing pie in July'. (Title)"
+        },
+        {
+          "id": "c_streaming_displaces_linear_tv_ev2",
+          "sourceId": "s_tvline_gauge_may_2025",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Quote: 'Streaming Viewing Topped Broadcast And Cable Combined In May'. (Headline)"
+        }
+      ]
+    },
+    {
+      "id": "c_linear_combined_still_larger_2022",
+      "parentClaimId": "c_streaming_displaces_linear_tv",
+      "stance": "refines",
+      "text": "The 2022 crossover was against cable alone; broadcast and cable together still exceeded streaming until May 2025.",
+      "claimant": {
+        "id": "claimant_tvline_reporting_nielsen",
+        "name": "TVLine (reporting Nielsen)",
+        "kind": "publication",
+        "description": "Entertainment trade news site.",
+        "source": "s_tvline_gauge_may_2025"
+      },
+      "madeAt": "2025-06-17",
+      "steelman": "A 'first time' combined crossover in 2025 implies linear TV jointly led before then.",
+      "falsifiableBy": "Earlier Gauge month with streaming above broadcast plus cable.",
+      "evidence": [
+        {
+          "id": "c_linear_combined_still_larger_2022_ev1",
+          "sourceId": "s_tvline_gauge_may_2025",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Quote: 'For First Time' (headline). (Headline)"
+        }
+      ]
+    },
+    {
+      "id": "c_dvd_paved_way_streaming",
+      "text": "Netflix's DVD-by-mail business built the base that enabled its shift to streaming.",
+      "claimant": {
+        "id": "claimant_ted_sarandos_netflix_co_ceo",
+        "name": "Ted Sarandos (Netflix co-CEO)",
+        "kind": "person",
+        "description": "Netflix executive; company is an interested party.",
+        "source": "s_netflix_dvd_final_season_2023"
+      },
+      "madeAt": "2023-04-18",
+      "steelman": "Subscription habits and catalog built on DVDs carried over to streaming.",
+      "falsifiableBy": "Evidence that streaming growth came mainly from non-DVD customers.",
+      "evidence": [
+        {
+          "id": "c_dvd_paved_way_streaming_ev1",
+          "sourceId": "s_netflix_dvd_final_season_2023",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Quote: 'they paved the way for the shift to streaming'. (Para. 2)"
+        },
+        {
+          "id": "c_dvd_paved_way_streaming_ev2",
+          "sourceId": "s_cnn_qwikster_2011",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Analysts put DVD at 'between one-third and one-half' of 2011 overall sales. (Analyst comments)"
+        }
+      ]
+    }
+  ]
+}

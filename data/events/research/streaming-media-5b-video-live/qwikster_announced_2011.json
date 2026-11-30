@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "qwikster_announced_2011",
+  "title": "Netflix announces Qwikster DVD spin-off",
+  "summary": "Netflix said it would rebrand its DVD-by-mail service as Qwikster and keep the Netflix name for streaming, then reversed the plan weeks later.",
+  "field": "economics",
+  "date": {
+    "earliest": 2011.712329,
+    "latest": 2011.715068,
+    "best": 2011.713699,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_cnn_qwikster_2011"
+    ]
+  },
+  "end": {
+    "earliest": 2011.772603,
+    "latest": 2011.775342,
+    "best": 2011.773973,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_cnn_qwikster_2011"
+    ]
+  },
+  "topicIds": [],
+  "place": "Los Gatos, California, USA",
+  "dateNote": "Announced 18 Sep 2011; abandoned 10 Oct 2011 (CNNMoney).",
+  "tags": [
+    "netflix",
+    "dvd",
+    "corporate_strategy"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5b-video-live",
+    "researchedAt": "2026-11-30"
+  }
+}

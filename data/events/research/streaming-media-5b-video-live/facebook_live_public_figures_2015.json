@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "facebook_live_public_figures_2015",
+  "title": "Facebook Live opens to high-profile users",
+  "summary": "Facebook began offering live video broadcasting to some high-profile users from August 2015, according to CNBC citing the Wall Street Journal.",
+  "field": "technology",
+  "date": {
+    "earliest": 2015.580822,
+    "latest": 2015.665753,
+    "best": 2015.623288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "s_cnbc_facebook_live_2017"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "facebook_live_expansion_2016",
+      "type": "led_to",
+      "note": "Limited launch widened to all users.",
+      "sources": [
+        "s_cnbc_facebook_live_2017"
+      ]
+    }
+  ],
+  "place": "Menlo Park, California, USA",
+  "dateNote": "CNBC: launched to some high-profile users beginning August 2015.",
+  "tags": [
+    "facebook",
+    "live_streaming"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5b-video-live",
+    "researchedAt": "2026-11-30"
+  }
+}

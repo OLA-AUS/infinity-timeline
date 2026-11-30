@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "facebook_live_expansion_2016",
+  "title": "Facebook Live rolled out to all users",
+  "summary": "Facebook extended live broadcasting to all users worldwide.",
+  "field": "technology",
+  "date": {
+    "earliest": 2016.262295,
+    "latest": 2016.330601,
+    "best": 2016.296448,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "s_cnbc_facebook_live_2017",
+      "s_gma_facebook_live_2016"
+    ]
+  },
+  "topicIds": [],
+  "place": "Worldwide",
+  "dateNote": "CNBC: by April 2016 everyone could go Live; GMA (7 Apr 2016) reports announcement of worldwide rollout, with rollout over following weeks.",
+  "tags": [
+    "facebook",
+    "live_streaming"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5b-video-live",
+    "researchedAt": "2026-11-30"
+  }
+}

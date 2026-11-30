@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "netflix_dvd_service_ends_2023",
+  "title": "Netflix ships its final DVDs",
+  "summary": "Netflix wound down its DVD.com rental business, shipping its final discs after announcing the closure in April 2023.",
+  "field": "culture",
+  "date": {
+    "earliest": 2023.742466,
+    "latest": 2023.745205,
+    "best": 2023.743836,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_netflix_dvd_final_season_2023",
+      "s_engadget_final_dvd_2023"
+    ]
+  },
+  "topicIds": [
+    "streaming_killed_or_saved_screen"
+  ],
+  "place": "United States",
+  "dateNote": "Closure announced 18 Apr 2023 for 29 Sep 2023; Engadget reported final mailing on 29 Sep 2023.",
+  "tags": [
+    "netflix",
+    "dvd"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5b-video-live",
+    "researchedAt": "2026-11-30"
+  }
+}

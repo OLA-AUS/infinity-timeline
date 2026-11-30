@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "me_at_the_zoo_2005",
+  "title": "First YouTube video, 'Me at the zoo', uploaded",
+  "summary": "Co-founder Jawed Karim uploaded a 19-second clip filmed at the San Diego Zoo, regarded as YouTube's first video.",
+  "field": "technology",
+  "date": {
+    "earliest": 2005.306849,
+    "latest": 2005.309589,
+    "best": 2005.308219,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_smithsonian_me_at_zoo",
+      "s_vam_me_at_zoo"
+    ]
+  },
+  "topicIds": [],
+  "place": "San Diego, California, USA",
+  "dateNote": "23 April 2005 per Smithsonian; time zone (US Pacific) not stated in fetched text.",
+  "tags": [
+    "youtube",
+    "first"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5b-video-live",
+    "researchedAt": "2026-11-30"
+  }
+}

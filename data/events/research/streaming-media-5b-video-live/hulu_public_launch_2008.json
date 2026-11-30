@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "hulu_public_launch_2008",
+  "title": "Hulu opens to the public",
+  "summary": "Hulu became available to the general US internet public, streaming TV shows and films with advertising.",
+  "field": "technology",
+  "date": {
+    "earliest": 2008.193989,
+    "latest": 2008.196721,
+    "best": 2008.195355,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_britannica_hulu"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Per Britannica; US-only due to licensing.",
+  "tags": [
+    "hulu",
+    "avod"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5b-video-live",
+    "researchedAt": "2026-11-30"
+  }
+}
