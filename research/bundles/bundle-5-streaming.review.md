@@ -52,3 +52,22 @@ From `bundle-5a-audio-music.delta-5a-b.md` (85 pasted citation links removed). P
   - The Musicians' Union, Zentner, and Rob & Waldfogel.
   - Wikidata ids.
 - **Link checks (30 Nov):** Parliament's DCMS release, the Pandora S-1 and the Spotify F-1 block automatic checks. All three were confirmed by search: Knight's quote, the S-1's 'conceived in 2000… in 2005 we launched' and the F-1 filed 28 Feb 2018.
+
+## 5a-c: Napster, industry milestones, podcasting (30 Nov 2026)
+
+From `bundle-5a-audio-music.delta-5a-c.md` (45 pasted links, 19 damaged keys and 2 look-alike links fixed by the importer). Merged into `bundle-5a-audio-music.merged.json`. 13 new events (the report says 14), 13 sources, 1 link. The three groups gained members and lost none.
+- **Napster:** launched 1 Jun 1999 (EBSCO only; The Register says May). Its shutdown is 1–11 Jul 2001: offline from early July, and Patel's stay-offline order came on 11 July. AP and Reuters give 2 July, but neither was opened. The new link from the Ninth Circuit ruling to the shutdown is sourced to Rolling Stone.
+- **Industry-reported:** RIAA 2016 (51%, retail value), IFPI 2015 (digital 45% vs physical 39%, via Music Week) and IFPI 2017 (38.4%).
+- **DEG:** disc sales fell below $1B in 2024 (via Cord Cutters News). The DVD peak is disputed (2005 vs 2006). Its summary was rewritten on import to rest only on the opened source; the $16.3B and $16.6B figures stay in the date note.
+- **Last Blockbuster:** Bend, 4–31 Mar 2019.
+- **Podcasting:**
+  - First RSS audio enclosure (11–20 Jan 2001, Podnews).
+  - Lydon/Winer (9 Jul 2003).
+  - Word of the year 2005. Search found the OUP press release dated 5 Dec 2005, so the month precision is right.
+  - Serial (Sep–Nov 2014; the 3 Oct debut wasn't opened).
+  - Infinite Dial 2026 (58% monthly reach, a survey estimate).
+- **Link checks:** UPI confirmed by search. The Washington Post timed out; the event is confirmed by AP, Fortune and ABC, but the page itself wasn't seen.
+- **Still open:**
+  - Hammersley (Guardian), the CD peak, the ISO MP3 standard and Spotify's 7 Oct 2008 date.
+  - The Musicians' Union, Zentner, Rob & Waldfogel and the US Copyright Office.
+  - Wikidata ids.
