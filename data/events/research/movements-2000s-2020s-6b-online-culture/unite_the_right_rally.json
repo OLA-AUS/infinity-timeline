@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "unite_the_right_rally",
+  "title": "Unite the Right rally, Charlottesville",
+  "summary": "CBS News describes it as a two-day rally organised by white nationalist and neo-Nazi leaders that 'left one dead and scores injured'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.608219,
+    "latest": 2017.613699,
+    "best": 2017.610959,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_abc7_charlottesville_timeline",
+      "s_cbs_sines"
+    ]
+  },
+  "topicIds": [
+    "topic_alt_right_label"
+  ],
+  "links": [
+    {
+      "to": "sines_v_kessler_verdict",
+      "type": "led_to",
+      "note": "Civil suit against rally organisers.",
+      "sources": [
+        "s_cbs_sines"
+      ]
+    }
+  ],
+  "place": "Charlottesville, Virginia, US",
+  "dateNote": "11-12 Aug 2017 (Friday torch march, Saturday rally) per the ABC7 timeline.",
+  "tags": [
+    "alt-right",
+    "rally"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6b-online-culture",
+    "researchedAt": "2026-11-30",
+    "manualEdits": true
+  }
+}

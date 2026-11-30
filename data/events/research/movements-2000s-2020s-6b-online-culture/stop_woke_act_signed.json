@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "stop_woke_act_signed",
+  "title": "Florida Individual Freedom Act ('Stop WOKE Act') enacted",
+  "summary": "Florida enacted a 2022 law restricting how certain race and gender concepts may be promoted in workplace trainings and classrooms.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022,
+    "latest": 2023,
+    "best": 2022.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "s_nfts_pernell",
+      "s_proskauer_honeyfund"
+    ]
+  },
+  "topicIds": [
+    "topic_stop_woke_constitutionality"
+  ],
+  "links": [
+    {
+      "to": "honeyfund_eleventh_circuit_2024",
+      "type": "led_to",
+      "note": "Employer challenge to the Act produced the 2024 appellate ruling.",
+      "sources": [
+        "s_proskauer_honeyfund"
+      ]
+    },
+    {
+      "to": "pernell_eleventh_circuit_2026",
+      "type": "led_to",
+      "note": "University challenge to the 2022 law produced the 2026 ruling.",
+      "sources": [
+        "s_nfts_pernell"
+      ]
+    }
+  ],
+  "place": "Florida, US",
+  "dateNote": "Opened sources give 2022 only; signing day not confirmed.",
+  "tags": [
+    "woke",
+    "law",
+    "Florida"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6b-online-culture",
+    "researchedAt": "2026-11-30"
+  }
+}

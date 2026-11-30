@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "woke_houston_informer_1924",
+  "title": "'Stay woke' in the Houston Informer",
+  "summary": "An African American newspaper printed 'stay woke' as current street slang with a meaning of alertness. Merriam-Webster cites it as an early written instance.",
+  "field": "culture",
+  "date": {
+    "earliest": 1924,
+    "latest": 1925,
+    "best": 1924.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "s_mw_stay_woke"
+    ]
+  },
+  "topicIds": [
+    "topic_meaning_of_woke"
+  ],
+  "place": "Houston, Texas, US",
+  "dateNote": "Year only, per Merriam-Webster.",
+  "tags": [
+    "woke",
+    "AAVE"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6b-online-culture",
+    "researchedAt": "2026-11-30"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "adolescence_netflix_2025",
+  "title": "Netflix drama 'Adolescence' released",
+  "summary": "A four-part UK drama about a 13-year-old boy accused of murdering a classmate prompted wide debate about online misogyny.",
+  "field": "culture",
+  "date": {
+    "earliest": 2025.161644,
+    "latest": 2025.246575,
+    "best": 2025.20411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "s_itv_adolescence",
+      "s_cbs_adolescence"
+    ]
+  },
+  "topicIds": [
+    "topic_manosphere_harm"
+  ],
+  "links": [
+    {
+      "to": "adolescence_schools_initiative_2025",
+      "type": "led_to",
+      "note": "Series prompted Downing Street meeting and schools access.",
+      "sources": [
+        "s_itv_adolescence"
+      ]
+    }
+  ],
+  "place": "UK",
+  "dateNote": "Opened sources confirm March 2025; 13 Mar 2025 premiere reported by TheWrap (not opened).",
+  "tags": [
+    "manosphere",
+    "television"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6b-online-culture",
+    "researchedAt": "2026-11-30"
+  }
+}

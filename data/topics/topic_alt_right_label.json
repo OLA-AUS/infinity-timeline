@@ -1,0 +1,85 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "topic_alt_right_label",
+  "title": "What is the 'alt-right' label?",
+  "question": "Is 'alt-right' a meaningful self-description or a euphemism, and did mainstream attention amplify it?",
+  "summary": "AP treated the label as possibly a public-relations device; Clinton framed it as racist ideology. Critics argued that publicising it gave it a bigger platform. Gamergate's role is covered by claim_gamergate_altright_catalyst in bundle gaming-history-3e-gamergate.",
+  "eventIds": [
+    "clinton_reno_altright_speech",
+    "ap_altright_guidance_2016",
+    "unite_the_right_rally"
+  ],
+  "claims": [
+    {
+      "id": "claim_ap_altright_pr_device",
+      "text": "'Alt-right' may exist mainly as a public-relations device to make supporters' beliefs seem more acceptable.",
+      "claimant": {
+        "id": "claimant_john_daniszewski_associated_press",
+        "name": "John Daniszewski (Associated Press)",
+        "kind": "person",
+        "description": "AP vice president for standards",
+        "source": "s_poynter_ap"
+      },
+      "madeAt": "2016-11-28",
+      "steelman": "Beliefs once called racist or white supremacist were rebranded under a neutral-sounding label.",
+      "falsifiableBy": "Evidence that self-described alt-right adherents broadly reject white-nationalist positions.",
+      "evidence": [
+        {
+          "id": "claim_ap_altright_pr_device_ev1",
+          "sourceId": "s_poynter_ap",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'may exist primarily as a public-relations device' (quoted guidance)"
+        }
+      ]
+    },
+    {
+      "id": "claim_clinton_mainstreaming",
+      "text": "Trump's campaign was taking hate groups mainstream through the alt-right.",
+      "claimant": {
+        "id": "claimant_hillary_clinton",
+        "name": "Hillary Clinton",
+        "kind": "person",
+        "description": "2016 Democratic presidential nominee (electoral stake)",
+        "source": "s_cbc_clinton"
+      },
+      "madeAt": "2016-08-25",
+      "steelman": "Hiring Breitbart's chairman and amplifying fringe voices gave the movement unprecedented reach.",
+      "falsifiableBy": "Evidence alt-right activity did not grow or gain access during the campaign.",
+      "evidence": [
+        {
+          "id": "claim_clinton_mainstreaming_ev1",
+          "sourceId": "s_cbc_clinton",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Bannon: 'We're the platform for the alt-right.' (Bannon passage)"
+        }
+      ]
+    },
+    {
+      "id": "claim_attention_amplifies_altright",
+      "parentClaimId": "claim_clinton_mainstreaming",
+      "stance": "refines",
+      "text": "Publicly naming the alt-right risked amplifying a marginal movement.",
+      "claimant": {
+        "id": "claimant_wilfred_reilly",
+        "name": "Wilfred Reilly",
+        "kind": "person",
+        "description": "Kentucky State University professor, quoted by CBC",
+        "source": "s_cbc_clinton"
+      },
+      "madeAt": "2016-08-26",
+      "steelman": "National attention can recruit for fringe movements even when it criticises them.",
+      "falsifiableBy": "Data showing no rise in alt-right attention after the speech.",
+      "evidence": [
+        {
+          "id": "claim_attention_amplifies_altright_ev1",
+          "sourceId": "s_cbc_clinton",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'I regret the light it's shining on some dark crevices' ('Feeding the trolls')"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "topic_meaning_of_woke",
+  "title": "What does 'woke' mean?",
+  "question": "Is 'woke' primarily a term for awareness of injustice or a pejorative for left-leaning politics?",
+  "summary": "Merriam-Webster records both an awareness sense and later insult use. Writers dispute which sense now dominates and what the shift means.",
+  "eventIds": [
+    "woke_houston_informer_1924",
+    "woke_kelley_nyt_1962",
+    "woke_spread_ferguson_2014",
+    "woke_pejorative_shift"
+  ],
+  "claims": [
+    {
+      "id": "claim_woke_dictionary_sense",
+      "text": "'Woke' means being actively attentive to important issues, especially racial and social justice.",
+      "claimant": {
+        "id": "claimant_merriam_webster",
+        "name": "Merriam-Webster",
+        "kind": "publication",
+        "description": "US dictionary publisher",
+        "source": "s_mw_stay_woke"
+      },
+      "steelman": "The sense has a documented century-long history in African American English and a stable dictionary definition.",
+      "falsifiableBy": "Corpus evidence that the awareness sense is now rare compared with pejorative use.",
+      "evidence": [
+        {
+          "id": "claim_woke_dictionary_sense_ev1",
+          "sourceId": "s_mw_stay_woke",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'aware of and actively attentive to important facts and issues' (What to Know)"
+        },
+        {
+          "id": "claim_woke_dictionary_sense_ev2",
+          "sourceId": "s_perry_rwj",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Traces woke's early uses in the Black Atlantic. (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_woke_pejorative_use",
+      "parentClaimId": "claim_woke_dictionary_sense",
+      "stance": "refines",
+      "text": "'Woke' is also used as a general insult for anyone seen as politically left-leaning.",
+      "claimant": {
+        "id": "claimant_merriam_webster",
+        "name": "Merriam-Webster",
+        "kind": "publication",
+        "description": "US dictionary publisher",
+        "source": "s_mw_stay_woke"
+      },
+      "steelman": "Political use since the late 2010s has broadened the word into a catch-all criticism.",
+      "falsifiableBy": "Usage data showing pejorative use is marginal.",
+      "evidence": [
+        {
+          "id": "claim_woke_pejorative_use_ev1",
+          "sourceId": "s_mw_stay_woke",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'applied by some as a general insult' (What to Know)"
+        },
+        {
+          "id": "claim_woke_pejorative_use_ev2",
+          "sourceId": "s_perry_rwj",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Argues woke's 'death' shows Black speakers lost possession of it. (abstract)"
+        }
+      ]
+    }
+  ]
+}
