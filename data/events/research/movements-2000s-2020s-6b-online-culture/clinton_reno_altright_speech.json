@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "clinton_reno_altright_speech",
+  "title": "Hillary Clinton's Reno speech on the 'alt-right'",
+  "summary": "Clinton tied Donald Trump's campaign to the 'alt-right', which she called an emerging racist ideology. CBC reports this brought the term into mainstream political vocabulary.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.647541,
+    "latest": 2016.650273,
+    "best": 2016.648907,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_cbc_clinton"
+    ]
+  },
+  "topicIds": [
+    "topic_alt_right_label"
+  ],
+  "place": "Reno, Nevada, US",
+  "dateNote": "CBC (26 Aug 2016) reports speech given 'Thursday', i.e. 25 Aug 2016.",
+  "tags": [
+    "alt-right",
+    "election 2016"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6b-online-culture",
+    "researchedAt": "2026-11-30"
+  }
+}

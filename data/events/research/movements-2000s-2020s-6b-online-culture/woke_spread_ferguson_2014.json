@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "woke_spread_ferguson_2014",
+  "title": "'Woke' spreads with Black Lives Matter",
+  "summary": "Merriam-Webster dates wider use of 'woke' to 2014 as part of the Black Lives Matter movement after the Ferguson shooting.",
+  "field": "culture",
+  "date": {
+    "earliest": 2014,
+    "latest": 2015,
+    "best": 2014.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "s_mw_stay_woke"
+    ]
+  },
+  "topicIds": [
+    "topic_meaning_of_woke"
+  ],
+  "place": "US",
+  "dateNote": "Year per Merriam-Webster.",
+  "tags": [
+    "woke",
+    "BLM"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6b-online-culture",
+    "researchedAt": "2026-11-30"
+  }
+}

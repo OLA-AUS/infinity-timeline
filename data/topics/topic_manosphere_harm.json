@@ -1,0 +1,137 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "topic_manosphere_harm",
+  "title": "Is the manosphere harmful, and are its grievances real?",
+  "question": "Does manosphere content radicalise boys and men, and do underlying problems facing males deserve attention?",
+  "summary": "Peer-reviewed studies describe antifeminist and increasingly toxic communities, and UK leaders backed schools discussion. Others argue that boys' and men's struggles are real and need to be addressed directly.",
+  "eventIds": [
+    "adolescence_netflix_2025",
+    "adolescence_schools_initiative_2025",
+    "tate_romania_indictment_2023"
+  ],
+  "claims": [
+    {
+      "id": "claim_manosphere_more_extreme",
+      "text": "Manosphere communities have shifted toward more extreme, toxic and misogynistic groups.",
+      "claimant": {
+        "id": "claimant_manoel_horta_ribeiro_et_al",
+        "name": "Manoel Horta Ribeiro et al.",
+        "kind": "institution",
+        "description": "Computational social scientists (EPFL, UCL, Binghamton and others)",
+        "source": "s_ribeiro_2021"
+      },
+      "madeAt": "2021",
+      "steelman": "Large-scale data show user migration from pick-up artist and men's rights forums to incel and MGTOW spaces with higher toxicity.",
+      "falsifiableBy": "Replication on other platforms finding no toxicity increase or migration.",
+      "evidence": [
+        {
+          "id": "claim_manosphere_more_extreme_ev1",
+          "sourceId": "s_ribeiro_2021",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'newer communities are more toxic and misogynistic' (abstract)"
+        },
+        {
+          "id": "claim_manosphere_more_extreme_ev2",
+          "sourceId": "s_ging_2019",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'a particularly toxic brand of antifeminism' (abstract)"
+        },
+        {
+          "id": "claim_manosphere_more_extreme_ev3",
+          "sourceId": "s_marwick_caplan_2018",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Links manosphere language to networked harassment. (title)"
+        }
+      ]
+    },
+    {
+      "id": "claim_manosphere_gateway",
+      "parentClaimId": "claim_manosphere_more_extreme",
+      "stance": "supports",
+      "text": "Platform recommendation systems push young men toward misogynistic content without prompting.",
+      "claimant": {
+        "id": "claimant_institute_for_strategic_dialogue",
+        "name": "Institute for Strategic Dialogue",
+        "kind": "institution",
+        "description": "Counter-extremism think tank (advocacy claimant)",
+        "source": "s_isd_youtube_au"
+      },
+      "steelman": "Experimental accounts for young Australian men received anti-trans and misogynistic recommendations.",
+      "falsifiableBy": "Independent audits finding no such recommendation drift.",
+      "evidence": [
+        {
+          "id": "claim_manosphere_gateway_ev1",
+          "sourceId": "s_isd_youtube_au",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Recommendations 'including anti-trans and misogynistic content' (summary)"
+        }
+      ]
+    },
+    {
+      "id": "claim_uk_gov_online_misogyny",
+      "parentClaimId": "claim_manosphere_more_extreme",
+      "stance": "supports",
+      "text": "Online misogyny and radicalisation of boys warrant a schools-based response.",
+      "claimant": {
+        "id": "claimant_keir_starmer",
+        "name": "Keir Starmer",
+        "kind": "person",
+        "description": "UK Prime Minister (government stake)",
+        "source": "s_itv_adolescence"
+      },
+      "madeAt": "2025-03-31",
+      "steelman": "A widely watched drama gives schools a shared starting point for discussing online harms.",
+      "falsifiableBy": "Evaluation showing screenings had no effect on attitudes.",
+      "evidence": [
+        {
+          "id": "claim_uk_gov_online_misogyny_ev1",
+          "sourceId": "s_itv_adolescence",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'It's been hard to watch' (headline)"
+        },
+        {
+          "id": "claim_uk_gov_online_misogyny_ev2",
+          "sourceId": "s_cbs_adolescence",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Series a 'wakeup call' about online world radicalizing boys. (summary)"
+        }
+      ]
+    },
+    {
+      "id": "claim_mra_grievances",
+      "text": "Boys and men face real problems in education, work and family that deserve attention alongside women's issues.",
+      "claimant": {
+        "id": "claimant_richard_reeves",
+        "name": "Richard Reeves",
+        "kind": "person",
+        "description": "Founding president, American Institute for Boys and Men; author of Of Boys and Men",
+        "source": "s_richmond_reeves"
+      },
+      "madeAt": "2025-03-22",
+      "steelman": "Ignoring measurable male struggles leaves the field to manosphere figures who exploit them.",
+      "falsifiableBy": "Data showing no male disadvantage in education, employment or health outcomes.",
+      "evidence": [
+        {
+          "id": "claim_mra_grievances_ev1",
+          "sourceId": "s_richmond_reeves",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'People can care about more than one thing.' (page summary)"
+        },
+        {
+          "id": "claim_mra_grievances_ev2",
+          "sourceId": "s_ging_2019",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Frames manosphere grievance as 'aggrieved manhood'. (abstract)"
+        }
+      ]
+    }
+  ]
+}

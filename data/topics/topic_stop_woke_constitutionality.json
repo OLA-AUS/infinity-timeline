@@ -1,0 +1,75 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "topic_stop_woke_constitutionality",
+  "title": "Is Florida's Stop WOKE Act constitutional?",
+  "question": "Do the Act's workplace and university provisions regulate conduct or protected speech?",
+  "summary": "Florida argued the Act regulates conduct and prevents discrimination. Eleventh Circuit panels in 2024 and 2026 held key provisions likely or actually violate the First Amendment.",
+  "eventIds": [
+    "stop_woke_act_signed",
+    "honeyfund_eleventh_circuit_2024",
+    "pernell_eleventh_circuit_2026"
+  ],
+  "claims": [
+    {
+      "id": "claim_stop_woke_unconstitutional",
+      "text": "The Act's workplace and university provisions violate the First Amendment by penalising viewpoints.",
+      "claimant": {
+        "id": "claimant_us_court_of_appeals_for_the_eleventh_circuit",
+        "name": "US Court of Appeals for the Eleventh Circuit",
+        "kind": "institution",
+        "description": "Federal appeals court; panels in Honeyfund (2024) and Pernell (2026)",
+        "source": "s_nfts_pernell"
+      },
+      "madeAt": "2026-07-07",
+      "steelman": "Restricting only speech that endorses listed ideas is viewpoint discrimination, whether by employers or professors.",
+      "falsifiableBy": "En banc or Supreme Court reversal upholding the provisions.",
+      "evidence": [
+        {
+          "id": "claim_stop_woke_unconstitutional_ev1",
+          "sourceId": "s_proskauer_honeyfund",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'penalizes certain viewpoints - the greatest First Amendment sin' (summary of 2024 opinion)"
+        },
+        {
+          "id": "claim_stop_woke_unconstitutional_ev2",
+          "sourceId": "s_nfts_pernell",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Two of three judges affirmed rulings that the law is unconstitutional. (lead)"
+        },
+        {
+          "id": "claim_stop_woke_unconstitutional_ev3",
+          "sourceId": "s_nfts_pernell",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Decision was 2-1; one judge dissented. (lead)"
+        }
+      ]
+    },
+    {
+      "id": "claim_stop_woke_conduct",
+      "parentClaimId": "claim_stop_woke_unconstitutional",
+      "stance": "opposes",
+      "text": "The Act regulates employer conduct and discrimination, not protected speech.",
+      "claimant": {
+        "id": "claimant_state_of_florida",
+        "name": "State of Florida",
+        "kind": "government",
+        "description": "Defendant state, Governor Ron DeSantis's administration",
+        "source": "s_proskauer_honeyfund"
+      },
+      "steelman": "Compelling employees to attend sessions endorsing listed concepts is conduct the state may regulate like other workplace discrimination.",
+      "falsifiableBy": "A final appellate ruling that the provisions regulate speech (largely what occurred at preliminary stage).",
+      "evidence": [
+        {
+          "id": "claim_stop_woke_conduct_ev1",
+          "sourceId": "s_proskauer_honeyfund",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Court rejected 'recharacterizing it as conduct'. (court holding)"
+        }
+      ]
+    }
+  ]
+}

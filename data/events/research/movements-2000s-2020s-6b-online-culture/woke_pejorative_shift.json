@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "woke_pejorative_shift",
+  "title": "'Woke' used as a general insult",
+  "summary": "Merriam-Webster records that by the end of the 2010s 'woke' was also applied by some as a general insult for anyone seen as left-leaning.",
+  "field": "culture",
+  "date": {
+    "earliest": 2014,
+    "latest": 2020,
+    "best": 2017,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "s_mw_stay_woke"
+    ]
+  },
+  "topicIds": [
+    "topic_meaning_of_woke"
+  ],
+  "dateNote": "Source says 'by the end of that decade'; range spans 2014 to 2019, no single year.",
+  "tags": [
+    "woke",
+    "pejorative"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6b-online-culture",
+    "researchedAt": "2026-11-30"
+  }
+}
