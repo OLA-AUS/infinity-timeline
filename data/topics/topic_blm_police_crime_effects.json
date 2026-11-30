@@ -1,0 +1,112 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "topic_blm_police_crime_effects",
+  "title": "BLM, policing and crime ('Ferguson effect')",
+  "question": "Did post-Ferguson protests change police behaviour, police killings or crime?",
+  "summary": "Studies find less proactive policing and fewer police homicides after protests; evidence on crime is mixed.",
+  "eventIds": [
+    "michael_brown_killed_ferguson_2014",
+    "protests_2020_us"
+  ],
+  "claims": [
+    {
+      "id": "claim_blm_reduced_police_homicides",
+      "text": "Places with early BLM protests saw a 10-15% fall in police homicides from 2014 to 2019, about 200 fewer deaths.",
+      "claimant": {
+        "id": "claimant_travis_campbell",
+        "name": "Travis Campbell",
+        "kind": "person",
+        "description": "Economist; Journal of Urban Economics author",
+        "source": "s_campbell_2024"
+      },
+      "madeAt": "2024",
+      "steelman": "An event-study comparison of early-protest and later-protest places shows the effect is largest where protests were large and frequent.",
+      "falsifiableBy": "Replication showing no divergence in police homicides between protest and non-protest places after 2014.",
+      "evidence": [
+        {
+          "id": "claim_blm_reduced_police_homicides_ev1",
+          "sourceId": "s_campbell_2024",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'experienced a 10% to 15% decrease in police homicides' (abstract)"
+        },
+        {
+          "id": "claim_blm_reduced_police_homicides_ev2",
+          "sourceId": "s_campbell_2024",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "'Fewer property crime arrests, but more reported murders' (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_ferguson_effect_unsettled",
+      "text": "There was no systematic post-Ferguson change in crime trends in large US cities, though some cities saw homicide rises.",
+      "claimant": {
+        "id": "claimant_david_c_pyrooz_et_al",
+        "name": "David C. Pyrooz et al.",
+        "kind": "person",
+        "description": "Criminologists (Colorado Boulder, Arizona State, South Carolina)",
+        "source": "s_pyrooz_2016"
+      },
+      "madeAt": "2016",
+      "steelman": "Crime trends in 81 cities show no break after August 2014 apart from robbery.",
+      "falsifiableBy": "Longer series or better-identified designs showing a city-wide crime break tied to Ferguson.",
+      "evidence": [
+        {
+          "id": "claim_ferguson_effect_unsettled_ev1",
+          "sourceId": "s_pyrooz_2016",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'No evidence was found to support a systematic post-Ferguson change' (abstract, Results)"
+        },
+        {
+          "id": "claim_ferguson_effect_unsettled_ev2",
+          "sourceId": "s_pyrooz_2016",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "'select cities did experience increases in homicide' (abstract, Results)"
+        },
+        {
+          "id": "claim_ferguson_effect_unsettled_ev3",
+          "sourceId": "s_cheng_long_2022",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'those high-profile killings reduced policing activities' (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_depolicing_after_killings",
+      "parentClaimId": "claim_ferguson_effect_unsettled",
+      "stance": "refines",
+      "text": "Highly publicised police killings in 2014-2016 led police to withdraw from proactive enforcement (de-policing).",
+      "claimant": {
+        "id": "claimant_cheng_cheng_and_wei_long",
+        "name": "Cheng Cheng and Wei Long",
+        "kind": "person",
+        "description": "Economists; Long at Tulane University",
+        "source": "s_cheng_long_2022"
+      },
+      "madeAt": "2022",
+      "steelman": "Regression-discontinuity and difference-in-differences estimates across 60 cities agree.",
+      "falsifiableBy": "No drop in self-initiated police activity after high-profile killings in other city samples.",
+      "evidence": [
+        {
+          "id": "claim_depolicing_after_killings_ev1",
+          "sourceId": "s_cheng_long_2022",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'providing direct evidence of de-policing' (abstract)"
+        },
+        {
+          "id": "claim_depolicing_after_killings_ev2",
+          "sourceId": "s_campbell_2024",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Lists a 'so-called Ferguson effect' among likely mechanisms (abstract)"
+        }
+      ]
+    }
+  ]
+}

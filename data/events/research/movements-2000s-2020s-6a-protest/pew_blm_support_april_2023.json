@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pew_blm_support_april_2023",
+  "title": "Pew: BLM support falls to 51%",
+  "summary": "Pew reported that 51% of US adults supported the Black Lives Matter movement, down from 67% in June 2020.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.246575,
+    "latest": 2023.49589,
+    "best": 2023.371233,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "s_pew_2023"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Published 14 June 2023. The April 2023 fieldwork dates appear only in search text, so the range runs from fieldwork month to publication month.",
+  "tags": [
+    "blm",
+    "polling"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-11-30"
+  }
+}

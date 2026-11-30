@@ -1,0 +1,47 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "weinstein_retrial_verdict_2025",
+  "title": "Weinstein New York retrial: split verdict and mistrial on one count",
+  "summary": "In the second New York trial Weinstein was found guilty on one first-degree criminal sexual act count and not guilty on another; the jury did not reach a verdict on the Mann rape count.",
+  "field": "culture",
+  "date": {
+    "earliest": 2025.413699,
+    "latest": 2025.665753,
+    "best": 2025.539726,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "s_npr_2026"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "weinstein_third_trial_mistrial_2026",
+      "type": "led_to",
+      "note": "Third trial retried the deadlocked Mann count.",
+      "sources": [
+        "s_npr_2026"
+      ]
+    },
+    {
+      "to": "weinstein_sentenced_2026",
+      "type": "led_to",
+      "note": "Sentence is for the 2025 Haley conviction.",
+      "sources": [
+        "s_abc_2026"
+      ]
+    }
+  ],
+  "place": "New York City, USA",
+  "dateNote": "s_npr_2026 says 'last summer' (2025); the exact verdict day was not in opened text.",
+  "tags": [
+    "metoo",
+    "weinstein"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-11-30"
+  }
+}

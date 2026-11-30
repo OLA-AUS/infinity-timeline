@@ -1,0 +1,116 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "topic_arab_spring_social_media",
+  "title": "Role of social media in the Arab Spring",
+  "question": "Were social media central to the 2011 uprisings, or secondary to offline politics?",
+  "summary": "Howard et al. argue that social media were central. Shirky argues their main effect is long-run, and he summarises the Gladwell and Morozov critiques.",
+  "eventIds": [
+    "bouazizi_self_immolation",
+    "egypt_jan25_protests"
+  ],
+  "claims": [
+    {
+      "id": "claim_social_media_central_arab_spring",
+      "text": "Social media played a central role in shaping political debates in the Arab Spring.",
+      "claimant": {
+        "id": "claimant_philip_n_howard_et_al",
+        "name": "Philip N. Howard et al.",
+        "kind": "institution",
+        "description": "University of Washington researchers plus one Amazon Web Services co-author",
+        "source": "s_howard_page_2011"
+      },
+      "madeAt": "2011",
+      "steelman": "Analysis of 3 million tweets showed online revolutionary talk often preceded events on the ground.",
+      "falsifiableBy": "Evidence that online spikes followed rather than preceded street mobilisation, or that offline-only regions mobilised equally.",
+      "evidence": [
+        {
+          "id": "claim_social_media_central_arab_spring_ev1",
+          "sourceId": "s_howard_page_2011",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'played a central role in shaping political debates in the Arab Spring' (summary para 1)"
+        },
+        {
+          "id": "claim_social_media_central_arab_spring_ev2",
+          "sourceId": "s_shirky_2011",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Pre-uprising hedge: tools 'probably do not hurt in the short run' (p.2)"
+        }
+      ]
+    },
+    {
+      "id": "claim_shirky_public_sphere",
+      "text": "Social media's main political power lies in strengthening civil society over years, not toppling governments quickly.",
+      "claimant": {
+        "id": "claimant_clay_shirky",
+        "name": "Clay Shirky",
+        "kind": "person",
+        "description": "NYU professor of new media (s_shirky_2011 p.1)",
+        "source": "s_shirky_2011"
+      },
+      "madeAt": "2011-01",
+      "steelman": "Lower coordination costs and shared awareness let loose groups act, as in Manila in 2001.",
+      "falsifiableBy": "Cross-national data showing social-media use has no association with later public-sphere strength or regime change.",
+      "evidence": [
+        {
+          "id": "claim_shirky_public_sphere_ev1",
+          "sourceId": "s_shirky_2011",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Claimant's own text: 'real potential lies in supporting civil society' (p.1 summary)"
+        }
+      ]
+    },
+    {
+      "id": "claim_gladwell_weak_ties",
+      "parentClaimId": "claim_shirky_public_sphere",
+      "stance": "opposes",
+      "text": "Social media activism is ineffective low-cost 'slacktivism' that cannot replace committed action.",
+      "claimant": {
+        "id": "claimant_malcolm_gladwell",
+        "name": "Malcolm Gladwell",
+        "kind": "person",
+        "description": "New Yorker writer; position as summarised by Shirky (original not opened)",
+        "source": "s_shirky_2011"
+      },
+      "madeAt": "2010",
+      "steelman": "Weak online ties lower participation costs but also commitment, so high-risk activism still needs strong ties.",
+      "falsifiableBy": "Cases where social-media-coordinated protesters accepted high personal risk.",
+      "evidence": [
+        {
+          "id": "claim_gladwell_weak_ties_ev1",
+          "sourceId": "s_shirky_2011",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Shirky: tools used 'not as a replacement for real-world action' (p.9 'Social Media Skepticism')"
+        }
+      ]
+    },
+    {
+      "id": "claim_morozov_net_delusion",
+      "parentClaimId": "claim_shirky_public_sphere",
+      "stance": "refines",
+      "text": "Social media are as likely to strengthen authoritarian regimes as to weaken them.",
+      "claimant": {
+        "id": "claimant_evgeny_morozov_with_rebecca_mackinnon",
+        "name": "Evgeny Morozov (with Rebecca MacKinnon)",
+        "kind": "person",
+        "description": "Then at the Open Society Institute, per Shirky; original works not opened",
+        "source": "s_shirky_2011"
+      },
+      "madeAt": "2010",
+      "steelman": "States learn to monitor, censor and co-opt the same tools activists use.",
+      "falsifiableBy": "Evidence that regimes with high social-media penetration lost control more often than comparable regimes.",
+      "evidence": [
+        {
+          "id": "claim_morozov_net_delusion_ev1",
+          "sourceId": "s_shirky_2011",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Shirky calls it the 'much more serious' critique, citing China (pp.9-10)"
+        }
+      ]
+    }
+  ]
+}

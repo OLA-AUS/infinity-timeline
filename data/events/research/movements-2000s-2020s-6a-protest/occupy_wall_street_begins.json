@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "occupy_wall_street_begins",
+  "title": "Occupy Wall Street protest begins in lower Manhattan",
+  "summary": "Protesters gathered in Manhattan's financial district on the date Adbusters had set, aiming to camp for two months.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.709589,
+    "latest": 2011.712329,
+    "best": 2011.710959,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_cnnmoney_2011"
+    ]
+  },
+  "topicIds": [
+    "topic_occupy_aims"
+  ],
+  "place": "New York City, USA",
+  "dateNote": "s_cnnmoney_2011 was written 16 Sep as a preview, with later updates reporting hundreds on the streets; the Zuccotti Park encampment details were not opened.",
+  "tags": [
+    "occupy"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-11-30"
+  }
+}

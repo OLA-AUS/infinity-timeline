@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "blm_hashtag_founded_2013",
+  "title": "Black Lives Matter emerges after the Zimmerman acquittal",
+  "summary": "Black Lives Matter first rose to prominence in 2013 after George Zimmerman was acquitted in the shooting death of Trayvon Martin.",
+  "field": "politics",
+  "date": {
+    "earliest": 2013,
+    "latest": 2014,
+    "best": 2013.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "s_pew_2025",
+      "s_nyt_portside_2020"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States (online)",
+  "dateNote": "The opened sources give the year only. The July 2013 timing and the founders Garza, Cullors and Tometi were not confirmed in opened text (see openQuestions).",
+  "tags": [
+    "blm"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-11-30"
+  }
+}

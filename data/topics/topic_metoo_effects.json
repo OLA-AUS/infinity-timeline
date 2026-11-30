@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "topic_metoo_effects",
+  "title": "Measured effects of #MeToo",
+  "question": "Did #MeToo change the reporting of sexual offences?",
+  "summary": "A cross-country study finds about a 10% rise in reported sex crimes; workplace-cost studies were not opened in this run.",
+  "eventIds": [
+    "lemonde_open_letter_2018"
+  ],
+  "claims": [
+    {
+      "id": "claim_metoo_increased_reporting",
+      "text": "#MeToo increased the reporting of sex crimes to police by about 10%, through a higher propensity to report.",
+      "claimant": {
+        "id": "claimant_ro_ee_levy_and_martin_mattsson",
+        "name": "Ro'ee Levy and Martin Mattsson",
+        "kind": "person",
+        "description": "Economists; CEPR discussion paper authors",
+        "source": "s_cepr_levy_2025"
+      },
+      "madeAt": "2025",
+      "steelman": "Difference-in-differences and triple-difference designs across countries isolate the movement's effect from general crime trends.",
+      "falsifiableBy": "Victimisation surveys showing incidence, not reporting, rose; or no break in countries with strong #MeToo movements.",
+      "evidence": [
+        {
+          "id": "claim_metoo_increased_reporting_ev1",
+          "sourceId": "s_cepr_levy_2025",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'increased the number of sex crimes reported by approximately 10%' (abstract)"
+        },
+        {
+          "id": "claim_metoo_increased_reporting_ev2",
+          "sourceId": "s_cepr_levy_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Effects similar across groups, 'in contrast to a common criticism' (abstract)"
+        }
+      ]
+    }
+  ]
+}

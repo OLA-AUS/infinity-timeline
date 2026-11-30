@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "adbusters_occupy_call",
+  "title": "Adbusters posts the #OccupyWallStreet call",
+  "summary": "The Canadian magazine Adbusters called on its blog for a 17 September occupation of lower Manhattan.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.528767,
+    "latest": 2011.531507,
+    "best": 2011.530137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_cnnmoney_2011"
+    ]
+  },
+  "topicIds": [
+    "topic_occupy_aims"
+  ],
+  "links": [
+    {
+      "to": "occupy_wall_street_begins",
+      "type": "led_to",
+      "note": "The call set the 17 September date.",
+      "sources": [
+        "s_cnnmoney_2011"
+      ]
+    }
+  ],
+  "place": "Vancouver, Canada (online)",
+  "dateNote": "Date per s_cnnmoney_2011; the Adbusters post itself was not opened.",
+  "tags": [
+    "occupy"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-11-30"
+  }
+}

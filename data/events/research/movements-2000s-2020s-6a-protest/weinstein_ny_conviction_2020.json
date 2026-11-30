@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "weinstein_ny_conviction_2020",
+  "title": "Weinstein first convicted in New York",
+  "summary": "A New York jury convicted Harvey Weinstein, including on a count involving Jessica Mann; the verdict was later overturned.",
+  "field": "culture",
+  "date": {
+    "earliest": 2020,
+    "latest": 2021,
+    "best": 2020.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "s_npr_2026"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "weinstein_retrial_verdict_2025",
+      "type": "led_to",
+      "note": "Retrial followed the overturning of the 2020 verdict.",
+      "sources": [
+        "s_npr_2026"
+      ]
+    }
+  ],
+  "place": "New York City, USA",
+  "dateNote": "Year only in opened sources; the overturning date was not opened (see openQuestions).",
+  "tags": [
+    "metoo",
+    "weinstein"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-11-30"
+  }
+}

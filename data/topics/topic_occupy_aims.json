@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "topic_occupy_aims",
+  "title": "What did Occupy Wall Street aim for?",
+  "question": "Did Occupy have defined demands at launch?",
+  "summary": "Organisers called for 'one demand' but left it to be crowdsourced; only the organisers' side was sourced in this run.",
+  "eventIds": [
+    "adbusters_occupy_call",
+    "occupy_wall_street_begins"
+  ],
+  "claims": [
+    {
+      "id": "claim_ows_lasn_aims",
+      "text": "Occupy's demand would target those responsible for the 2008 financial meltdown.",
+      "claimant": {
+        "id": "claimant_kalle_lasn",
+        "name": "Kalle Lasn",
+        "kind": "person",
+        "description": "Editor-in-chief of Adbusters, per CNNMoney",
+        "source": "s_cnnmoney_2011"
+      },
+      "madeAt": "2011-09-16",
+      "steelman": "A crowdsourced single demand could unify a leaderless movement around accountability.",
+      "falsifiableBy": "Records showing Occupy assemblies never adopted any accountability-focused demand.",
+      "evidence": [
+        {
+          "id": "claim_ows_lasn_aims_ev1",
+          "sourceId": "s_cnnmoney_2011",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Lasn: 'taking to task the people who perpetrated the economic meltdown' (paras 5-6)"
+        },
+        {
+          "id": "claim_ows_lasn_aims_ev2",
+          "sourceId": "s_cnnmoney_2011",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "CNN: 'What's that demand? They haven't decided yet.' (para 3)"
+        }
+      ]
+    }
+  ]
+}

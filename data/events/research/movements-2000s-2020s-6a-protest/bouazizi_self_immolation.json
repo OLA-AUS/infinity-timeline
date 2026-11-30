@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "bouazizi_self_immolation",
+  "title": "Mohamed Bouazizi sets himself on fire in Sidi Bouzid",
+  "summary": "Tunisian street vendor Mohamed Bouazizi set himself alight, setting off nationwide unrest in Tunisia.",
+  "field": "politics",
+  "date": {
+    "earliest": 2010.958904,
+    "latest": 2010.961644,
+    "best": 2010.960274,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_aljazeera_2011"
+    ]
+  },
+  "topicIds": [
+    "topic_arab_spring_social_media"
+  ],
+  "links": [
+    {
+      "to": "bouazizi_death",
+      "type": "caused",
+      "note": "Died of burns from the self-immolation.",
+      "sources": [
+        "s_aljazeera_2011"
+      ]
+    }
+  ],
+  "place": "Sidi Bouzid, Tunisia",
+  "dateNote": "17 December appears in the body of s_aljazeera_2011 as seen in a search extract; my fetch extracted only metadata, which confirms the self-immolation and unrest.",
+  "tags": [
+    "arab_spring",
+    "tunisia"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-11-30"
+  }
+}

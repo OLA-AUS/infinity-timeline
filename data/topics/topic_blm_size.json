@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "topic_blm_size",
+  "title": "Size of the 2020 BLM protests",
+  "question": "Were the 2020 protests the largest movement in US history?",
+  "summary": "Polls cited by the NYT suggest 15-26 million participants; the figures are self-reports.",
+  "eventIds": [
+    "protests_2020_us"
+  ],
+  "claims": [
+    {
+      "id": "claim_blm_largest_movement",
+      "text": "About 15-26 million people took part in the 2020 protests, making them the largest movement in US history.",
+      "claimant": {
+        "id": "claimant_the_new_york_times_analysis_citing_civis_analytics_and_other",
+        "name": "The New York Times (analysis citing Civis Analytics and other polls)",
+        "kind": "publication",
+        "description": "Civis works with businesses and Democratic campaigns, per the article",
+        "source": "s_nyt_portside_2020"
+      },
+      "madeAt": "2020-07-03",
+      "steelman": "Four separate polls converged on tens of millions of self-reported participants across about 2,500 places.",
+      "falsifiableBy": "Crowd-count totals well below the poll range, or validated surveys showing heavy over-reporting.",
+      "evidence": [
+        {
+          "id": "claim_blm_largest_movement_ev1",
+          "sourceId": "s_nyt_portside_2020",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'about 15 million to 26 million people in the United States have participated' (para 3)"
+        },
+        {
+          "id": "claim_blm_largest_movement_ev2",
+          "sourceId": "s_nyt_portside_2020",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Self-report caveat: 'even if only half told the truth' (para 6)"
+        }
+      ]
+    }
+  ]
+}
