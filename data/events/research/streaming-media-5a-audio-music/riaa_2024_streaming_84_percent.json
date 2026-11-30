@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "riaa_2024_streaming_84_percent",
+  "title": "Streaming is 84% of US recorded-music revenue in 2024 (RIAA, retail value)",
+  "summary": "The RIAA reported $14.9B of streaming revenue, 84% of a $17.7B total at estimated retail value, with paid subscriptions averaging 100 million.",
+  "field": "economics",
+  "date": {
+    "earliest": 2024,
+    "latest": 2025,
+    "best": 2024.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_riaa_2024"
+    ]
+  },
+  "topicIds": [
+    "streaming_artist_pay"
+  ],
+  "place": "United States",
+  "dateNote": "Calendar 2024 data; report published 2025.",
+  "tags": [
+    "music_streaming",
+    "industry_reported"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

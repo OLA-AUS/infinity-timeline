@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "rolling_stones_mbone_1994",
+  "title": "Rolling Stones multicast 20 minutes of a Dallas concert",
+  "summary": "The Stones put a 20-minute clip of their Cotton Bowl show on the MBone to promote a pay-per-view broadcast. Severe Tire Damage played an 'opening' set on the MBone beforehand.",
+  "field": "culture",
+  "date": {
+    "earliest": 1994.879452,
+    "latest": 1994.882192,
+    "best": 1994.880822,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_savetz_mbone",
+      "src_std_livestreaming"
+    ]
+  },
+  "topicIds": [
+    "first_internet_stream"
+  ],
+  "place": "Cotton Bowl, Dallas, Texas",
+  "dateNote": "Date from std.org; the MBone book gives no date.",
+  "tags": [
+    "live_streaming",
+    "mbone"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

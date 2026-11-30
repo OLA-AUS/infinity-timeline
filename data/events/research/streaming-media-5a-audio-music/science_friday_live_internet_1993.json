@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "science_friday_live_internet_1993",
+  "title": "NPR Science Friday joined to the Internet via MBone",
+  "summary": "Malamud's Internet Multicasting Service announced a special Talk of the Nation/Science Friday that took audience questions over the MBone. The source is an announcement made before the broadcast.",
+  "field": "technology",
+  "date": {
+    "earliest": 1993.383562,
+    "latest": 1993.386301,
+    "best": 1993.384932,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cypherpunks_sciencefriday"
+    ]
+  },
+  "topicIds": [
+    "first_internet_stream"
+  ],
+  "place": "United States",
+  "dateNote": "Scheduled date from the 19 May 1993 announcement; airing not independently confirmed.",
+  "tags": [
+    "internet_radio",
+    "mbone"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "itunes_adds_podcasts_2005",
+  "title": "iTunes 4.9 adds podcast directory and subscriptions",
+  "summary": "Apple added podcast subscription and a podcast directory to iTunes. Apple reported more than one million podcast subscriptions in the first two days.",
+  "field": "technology",
+  "date": {
+    "earliest": 2005.487671,
+    "latest": 2005.490411,
+    "best": 2005.489041,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_apple_podcasts_2005"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Apple release 'Apple Takes Podcasting Mainstream' dated 28 Jun 2005; 1M-subscription release dated 30 Jun 2005.",
+  "tags": [
+    "podcasting"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

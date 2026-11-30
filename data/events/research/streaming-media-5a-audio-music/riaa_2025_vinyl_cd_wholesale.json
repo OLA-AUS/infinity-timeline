@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "riaa_2025_vinyl_cd_wholesale",
+  "title": "RIAA switches to wholesale values; vinyl tops $1B (2025)",
+  "summary": "The RIAA's 2025 report moved to wholesale values. It shows vinyl at $1,042.9M on 46.8M units and CDs at $312.4M on 29.5M units, out of $11,535.3M in total.",
+  "field": "economics",
+  "date": {
+    "earliest": 2025,
+    "latest": 2026,
+    "best": 2025.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_riaa_2025"
+    ]
+  },
+  "topicIds": [
+    "streaming_artist_pay"
+  ],
+  "place": "United States",
+  "dateNote": "Calendar 2025 data, published Mar 2026; not comparable with earlier retail-value series.",
+  "tags": [
+    "physical_media",
+    "vinyl",
+    "cd",
+    "industry_reported"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}

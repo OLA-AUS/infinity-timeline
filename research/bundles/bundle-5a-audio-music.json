@@ -1,0 +1,974 @@
+{
+ "bundle": "streaming-media-5a-audio-music",
+ "researchedAt": "2026-11-30",
+ "scope": "Run 5a: first internet audio/live streams, digital music and streaming economics, physical-media decline, podcasting. Video and live-video platforms are left to run 5b.",
+ "sources": [
+  {
+   "id": "src_std_livestreaming",
+   "title": "Livestreaming - Severe Tire Damage",
+   "type": "primary_document",
+   "authors": [
+    "Severe Tire Damage"
+   ],
+   "publisher": "Severe Tire Damage (std.org)",
+   "publishedAt": null,
+   "url": "https://www.std.org/text/live.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "The band's own site, used as a claimant. Its members worked at research labs (the page credits Xerox PARC for the MBone engineering). No funding is documented. The fetch cut off before the Rolling Stones section, so that section was read from the search extract of the same page."
+  },
+  {
+   "id": "src_wxyc_first",
+   "title": "WXYC Simulcast (WXYC's groundbreaking internet simulcast is now 10 years old!)",
+   "type": "primary_document",
+   "authors": [
+    "WXYC"
+   ],
+   "publisher": "WXYC / ibiblio.org",
+   "publishedAt": 2004,
+   "url": "http://www.ibiblio.org/wxyc/about/first/index.shtml",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "The station's own claim page, hosted by ibiblio at UNC-Chapel Hill. It quotes Gavin (1996) and Hobbes' Internet Timeline, but those are excerpts chosen by the station. No funding is documented."
+  },
+  {
+   "id": "src_savetz_mbone",
+   "title": "MBONE: Multicasting Tomorrow's Internet, ch. 6.4 Musical Events",
+   "type": "book",
+   "authors": [
+    "Kevin Savetz",
+    "Neil Randall",
+    "Yves Lepage"
+   ],
+   "publisher": "IDG Books / John Wiley",
+   "publishedAt": 1996,
+   "url": "https://www.savetz.com/mbone/ch6_4.html",
+   "isbn": "1-56884-723-8",
+   "doi": null,
+   "funders": [],
+   "notes": "A contemporary technical book whose full text is posted by co-author Savetz. The ISBN was taken from a search listing and was not checked against the publisher. No documented stake in the band or the station."
+  },
+  {
+   "id": "src_radiosurvivor_itr",
+   "title": "Still asynchronous? Internet radio at 21",
+   "type": "journalism",
+   "authors": [
+    "Matthew Lasar"
+   ],
+   "publisher": "Radio Survivor",
+   "publishedAt": 2014,
+   "url": "https://www.radiosurvivor.com/2014/01/still-asynchronous-internet-radio-at-21/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "An independent site on radio history that cites John Markoff's New York Times report of 4 Mar 1993. The site is supported by its readers and underwriters (from its 'Support Us' menu). No reliability disputes were found."
+  },
+  {
+   "id": "src_cypherpunks_sciencefriday",
+   "title": "A good venue for distributing Clipper info perhaps (forwarded Internet Multicasting Service announcement)",
+   "type": "primary_document",
+   "authors": [
+    "Internet Multicasting Service"
+   ],
+   "publisher": "Cypherpunks mailing list archive, MIT (diswww.mit.edu)",
+   "publishedAt": 1993,
+   "url": "https://diswww.mit.edu/menelaus/cpunks/416",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "A contemporary list posting dated 19 May 1993 that announces the 21 May broadcast. It is an announcement made before the event, not a record that the broadcast happened."
+  },
+  {
+   "id": "src_apple_podcasts_2005",
+   "title": "iTunes Podcast Subscriptions Top One Million in First Two Days",
+   "type": "primary_document",
+   "authors": [
+    "Apple"
+   ],
+   "publisher": "Apple Newsroom",
+   "publishedAt": 2005,
+   "url": "https://www.apple.com/newsroom/2005/06/30iTunes-Podcast-Subscriptions-Top-One-Million-in-First-Two-Days/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Company press release, so the subscription count is company-reported. The fetch returned the title and metadata. The figure is Apple's own measure: Podcast subscriptions, not listeners."
+  },
+  {
+   "id": "src_riaa_2024",
+   "title": "RIAA 2024 Year-End Revenue Report",
+   "type": "primary_document",
+   "authors": [
+    "Matt Bass"
+   ],
+   "publisher": "Recording Industry Association of America",
+   "publishedAt": 2025,
+   "url": "https://www.riaa.com/wp-content/uploads/2025/04/RIAA-2024Year-End-Revenue-Report.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Industry-body statistics, used as primary data for the industry's own reported figures. Values are estimated retail value. The RIAA is a trade association of record labels."
+  },
+  {
+   "id": "src_riaa_2025",
+   "title": "RIAA 2025 Year-End Recorded Music Revenue Report",
+   "type": "primary_document",
+   "authors": [
+    "RIAA"
+   ],
+   "publisher": "Recording Industry Association of America",
+   "publishedAt": 2026,
+   "url": "https://www.riaa.com/wp-content/uploads/2026/03/RIAA-Year-End-Revenue-2025.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Industry-reported wholesale values (the report says it now uses wholesale data), with 2024 restated at wholesale. These figures can't be compared with earlier retail-value reports."
+  },
+  {
+   "id": "src_spotify_q3_2026",
+   "title": "Spotify Technology S.A. Form 6-K Exhibit 99.1: Q3 2026 Update",
+   "type": "primary_document",
+   "authors": [
+    "Spotify Technology S.A."
+   ],
+   "publisher": "U.S. SEC EDGAR",
+   "publishedAt": 2026,
+   "url": "https://www.sec.gov/Archives/edgar/data/0001639920/000114036126040435/ef20084028_ex99-1.htm",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Company filing, so the figures are company-reported. The metrics are Spotify's own definitions of 'Premium Subscribers' and 'Monthly Active Users'."
+  },
+  {
+   "id": "src_spotify_audio_first",
+   "title": "Audio-First",
+   "type": "primary_document",
+   "authors": [
+    "Daniel Ek"
+   ],
+   "publisher": "Spotify Newsroom",
+   "publishedAt": 2019,
+   "url": "https://newsroom.spotify.com/2019-02-06/audio-first/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "A post by the company CEO, cited here as a claimant. It announced the Gimlet and Anchor acquisitions."
+  },
+  {
+   "id": "src_napster_9th_cir",
+   "title": "A&M Records, Inc. v. Napster, Inc., 239 F.3d 1004 (9th Cir. 2001)",
+   "type": "primary_document",
+   "authors": [
+    "U.S. Court of Appeals for the Ninth Circuit"
+   ],
+   "publisher": "Justia",
+   "publishedAt": 2001,
+   "url": "https://law.justia.com/cases/federal/appellate-courts/F3/239/1004/636120/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "The court opinion, as reproduced by Justia. The fetch returned the caption and the counsel list. The decision date comes from Justia's case header in the search listing."
+  },
+  {
+   "id": "src_blockbuster_10k_2011",
+   "title": "Blockbuster Inc. Form 10-K for fiscal year ended January 2, 2011",
+   "type": "primary_document",
+   "authors": [
+    "Blockbuster Inc."
+   ],
+   "publisher": "U.S. SEC EDGAR",
+   "publishedAt": 2011,
+   "url": "https://www.sec.gov/Archives/edgar/data/1085734/000119312511186981/d10k.htm",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Company filing (filed 13 Jul 2011). It states that Blockbuster filed a voluntary Chapter 11 petition on 23 Sep 2010 in the Southern District of New York, case no. 10-14997."
+  },
+  {
+   "id": "src_ogs_2007",
+   "title": "The Effect of File Sharing on Record Sales: An Empirical Analysis",
+   "type": "peer_reviewed",
+   "authors": [
+    "Felix Oberholzer-Gee",
+    "Koleman Strumpf"
+   ],
+   "publisher": "Journal of Political Economy (University of Chicago Press)",
+   "publishedAt": 2007,
+   "url": "https://api.crossref.org/works/10.1086/511995",
+   "isbn": null,
+   "doi": "10.1086/511995",
+   "funders": [],
+   "notes": "Crossref metadata: vol. 115, no. 1, pp. 1-42, Feb 2007, cited 468 times. The abstract (SSRN 961830 / EconPapers) finds the effect of downloads on sales 'statistically indistinguishable from zero'. Funding isn't listed in the metadata."
+  },
+  {
+   "id": "src_liebowitz_2006",
+   "title": "File Sharing: Creative Destruction or Just Plain Destruction?",
+   "type": "peer_reviewed",
+   "authors": [
+    "Stan J. Liebowitz"
+   ],
+   "publisher": "Journal of Law and Economics (University of Chicago Press), via EconPapers",
+   "publishedAt": 2006,
+   "url": "https://econpapers.repec.org/article/ucpjlawec/y_3a2006_3av_3a49_3ai_3a1_3ap_3a1-28.htm",
+   "isbn": null,
+   "doi": "10.1086/503518",
+   "funders": [],
+   "notes": "Abstract opened on EconPapers (vol. 49, no. 1, pp. 1-28). The author is an economist at UT Dallas. His funding was not checked in this run."
+  },
+  {
+   "id": "src_waldfogel_2012",
+   "title": "Music Piracy and Its Effects on Demand, Supply, and Welfare",
+   "type": "peer_reviewed",
+   "authors": [
+    "Joel Waldfogel"
+   ],
+   "publisher": "Innovation Policy and the Economy 12 (University of Chicago Press / NBER)",
+   "publishedAt": 2012,
+   "url": "https://www.journals.uchicago.edu/doi/full/10.1086/663157",
+   "isbn": null,
+   "doi": "10.1086/663157",
+   "funders": [],
+   "notes": "An NBER volume chapter (copyright line: 2012 by NBER). Only the executive summary was opened."
+  },
+  {
+   "id": "src_tlaib_lwma_2025",
+   "title": "Tlaib Introduces Living Wage for Musicians Act",
+   "type": "primary_document",
+   "authors": [
+    "Office of Rep. Rashida Tlaib"
+   ],
+   "publisher": "U.S. House of Representatives (tlaib.house.gov)",
+   "publishedAt": 2025,
+   "url": "https://tlaib.house.gov/posts/tlaib-introduces-living-wage-for-musicians-act-2",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "A sponsor's press release, cited as a claimant. It says the bill was written with UMAW. Its per-stream figure is a claimant's approximation, not an audited number."
+  }
+ ],
+ "events": [
+  {
+   "id": "internet_talk_radio_geek_of_the_week_1993",
+   "title": "Internet Talk Radio's Geek of the Week begins",
+   "summary": "Carl Malamud's Internet Talk Radio released taped, downloadable interview shows aimed at network engineers. The New York Times announced it in March 1993.",
+   "field": "technology",
+   "kind": "first",
+   "date": {
+    "earliest": "1993-03-31",
+    "latest": "1993-03-31",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "NYT announcement 4 Mar 1993; earliest dated episode 31 Mar 1993 per Radio Survivor.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_radiosurvivor_itr",
+    "src_cypherpunks_sciencefriday"
+   ],
+   "tags": [
+    "internet_radio",
+    "podcast_precursor"
+   ]
+  },
+  {
+   "id": "science_friday_live_internet_1993",
+   "title": "NPR Science Friday joined to the Internet via MBone",
+   "summary": "Malamud's Internet Multicasting Service announced a special Talk of the Nation/Science Friday that took audience questions over the MBone. The source is an announcement made before the broadcast.",
+   "field": "technology",
+   "kind": "first",
+   "date": {
+    "earliest": "1993-05-21",
+    "latest": "1993-05-21",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Scheduled date from the 19 May 1993 announcement; airing not independently confirmed.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_cypherpunks_sciencefriday"
+   ],
+   "tags": [
+    "internet_radio",
+    "mbone"
+   ]
+  },
+  {
+   "id": "severe_tire_damage_mbone_1993",
+   "title": "Severe Tire Damage plays live on the MBone",
+   "summary": "A Palo Alto band of research-lab employees sent live audio and video from Xerox PARC over the Internet Multicast Backbone. A 1996 MBone book also records the event.",
+   "field": "technology",
+   "kind": "first",
+   "date": {
+    "earliest": "1993-06-24",
+    "latest": "1993-06-24",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Xerox PARC, Palo Alto, California",
+   "wikidata": null,
+   "sources": [
+    "src_std_livestreaming",
+    "src_savetz_mbone"
+   ],
+   "tags": [
+    "live_streaming",
+    "mbone"
+   ]
+  },
+  {
+   "id": "wxyc_internet_simulcast_1994",
+   "title": "WXYC begins official 24-hour internet simulcast",
+   "summary": "UNC-Chapel Hill's student station began an official simulcast of its over-the-air signal using CU-SeeMe, after testing that started in August 1994. WREK connected its first client the same day but launched officially later.",
+   "field": "technology",
+   "kind": "first",
+   "date": {
+    "earliest": "1994-11-07",
+    "latest": "1994-11-07",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Testing from Aug 1994; official start 7 Nov 1994 per station.",
+   "place": "Chapel Hill, North Carolina",
+   "wikidata": null,
+   "sources": [
+    "src_wxyc_first"
+   ],
+   "tags": [
+    "internet_radio",
+    "simulcast"
+   ]
+  },
+  {
+   "id": "rolling_stones_mbone_1994",
+   "title": "Rolling Stones multicast 20 minutes of a Dallas concert",
+   "summary": "The Stones put a 20-minute clip of their Cotton Bowl show on the MBone to promote a pay-per-view broadcast. Severe Tire Damage played an 'opening' set on the MBone beforehand.",
+   "field": "culture",
+   "kind": "milestone",
+   "date": {
+    "earliest": "1994-11-18",
+    "latest": "1994-11-18",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Date from std.org; the MBone book gives no date.",
+   "place": "Cotton Bowl, Dallas, Texas",
+   "wikidata": null,
+   "sources": [
+    "src_savetz_mbone",
+    "src_std_livestreaming"
+   ],
+   "tags": [
+    "live_streaming",
+    "mbone"
+   ]
+  },
+  {
+   "id": "am_records_v_napster_2001",
+   "title": "Ninth Circuit rules in A&M Records v. Napster",
+   "summary": "The Ninth Circuit largely upheld the preliminary injunction against Napster, finding contributory and vicarious infringement likely. It also ordered that the injunction's scope be modified.",
+   "field": "politics",
+   "kind": "law",
+   "date": {
+    "earliest": "2001-02-12",
+    "latest": "2001-02-12",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Opinion filed 12 Feb 2001; amended 3 Apr 2001.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_napster_9th_cir"
+   ],
+   "tags": [
+    "piracy",
+    "copyright"
+   ]
+  },
+  {
+   "id": "itunes_adds_podcasts_2005",
+   "title": "iTunes 4.9 adds podcast directory and subscriptions",
+   "summary": "Apple added podcast subscription and a podcast directory to iTunes. Apple reported more than one million podcast subscriptions in the first two days.",
+   "field": "technology",
+   "kind": "adoption",
+   "date": {
+    "earliest": "2005-06-28",
+    "latest": "2005-06-28",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Apple release 'Apple Takes Podcasting Mainstream' dated 28 Jun 2005; 1M-subscription release dated 30 Jun 2005.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_apple_podcasts_2005"
+   ],
+   "tags": [
+    "podcasting"
+   ]
+  },
+  {
+   "id": "spotify_gimlet_anchor_2019",
+   "title": "Spotify announces Gimlet and Anchor acquisitions",
+   "summary": "Spotify's CEO announced the purchase of podcast studio Gimlet and creation platform Anchor as part of an 'audio-first' strategy.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2019-02-06",
+    "latest": "2019-02-06",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Announcement date; closing dates (14-15 Feb 2019) seen only in search listings of Spotify 6-Ks.",
+   "place": "Stockholm / New York",
+   "wikidata": null,
+   "sources": [
+    "src_spotify_audio_first"
+   ],
+   "tags": [
+    "podcasting",
+    "music_streaming"
+   ]
+  },
+  {
+   "id": "riaa_2024_streaming_84_percent",
+   "title": "Streaming is 84% of US recorded-music revenue in 2024 (RIAA, retail value)",
+   "summary": "The RIAA reported $14.9B of streaming revenue, 84% of a $17.7B total at estimated retail value, with paid subscriptions averaging 100 million.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2024",
+    "latest": "2024",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "Calendar 2024 data; report published 2025.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_riaa_2024"
+   ],
+   "tags": [
+    "music_streaming",
+    "industry_reported"
+   ]
+  },
+  {
+   "id": "vinyl_outsells_cds_us_2024",
+   "title": "Vinyl outsells CDs in US units for third straight year (2024)",
+   "summary": "The RIAA reported that vinyl albums outsold CDs in units for the third year in a row. The retail-basis report and the later wholesale restatement give slightly different unit counts.",
+   "field": "culture",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2024",
+    "latest": "2024",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "Retail report: 44M vs 33M; 2025 wholesale table restates 2024 as 43.4M vs 33.3M.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_riaa_2024",
+    "src_riaa_2025"
+   ],
+   "tags": [
+    "physical_media",
+    "vinyl",
+    "industry_reported"
+   ]
+  },
+  {
+   "id": "riaa_2025_vinyl_cd_wholesale",
+   "title": "RIAA switches to wholesale values; vinyl tops $1B (2025)",
+   "summary": "The RIAA's 2025 report moved to wholesale values. It shows vinyl at $1,042.9M on 46.8M units and CDs at $312.4M on 29.5M units, out of $11,535.3M in total.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2025",
+    "latest": "2025",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "Calendar 2025 data, published Mar 2026; not comparable with earlier retail-value series.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_riaa_2025"
+   ],
+   "tags": [
+    "physical_media",
+    "vinyl",
+    "cd",
+    "industry_reported"
+   ]
+  },
+  {
+   "id": "blockbuster_chapter11_2010",
+   "title": "Blockbuster files for Chapter 11",
+   "summary": "The video-rental chain Blockbuster filed a voluntary Chapter 11 petition. Its last fiscal-2010 annual report was filed in July 2011.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2010-09-23",
+    "latest": "2010-09-23",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Per Blockbuster FY2010 10-K: petition filed 23 Sep 2010, S.D.N.Y. case no. 10-14997.",
+   "place": "New York (S.D.N.Y.)",
+   "wikidata": null,
+   "sources": [
+    "src_blockbuster_10k_2011"
+   ],
+   "tags": [
+    "physical_media",
+    "video_rental"
+   ]
+  },
+  {
+   "id": "living_wage_for_musicians_act_2025",
+   "title": "Living Wage for Musicians Act reintroduced",
+   "summary": "Rep. Rashida Tlaib reintroduced a bill to create a new streaming royalty paid into an artist compensation fund, written with UMAW.",
+   "field": "politics",
+   "kind": "law",
+   "date": {
+    "earliest": "2025",
+    "latest": "2025",
+    "precision": "year"
+   },
+   "end": null,
+   "dateNote": "Press release year; govinfo listing (not opened) gives 30 Sep 2025, H.R. 5664.",
+   "place": "Washington, D.C.",
+   "wikidata": null,
+   "sources": [
+    "src_tlaib_lwma_2025"
+   ],
+   "tags": [
+    "artist_pay",
+    "legislation"
+   ]
+  },
+  {
+   "id": "spotify_q3_2026_306m_subscribers",
+   "title": "Spotify reports 306M Premium Subscribers (Q3 2026)",
+   "summary": "Spotify reported 306 million Premium Subscribers and 788 million monthly active users for the quarter. These are company-reported figures on its own metrics.",
+   "field": "economics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2026-10-22",
+    "latest": "2026-10-22",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Report date; figures as of 30 Sep 2026.",
+   "place": "Stockholm",
+   "wikidata": null,
+   "sources": [
+    "src_spotify_q3_2026"
+   ],
+   "tags": [
+    "music_streaming",
+    "company_reported"
+   ]
+  }
+ ],
+ "links": [],
+ "groups": [
+  {
+   "id": "internet_radio_firsts",
+   "title": "Internet radio and live-stream firsts",
+   "description": "Early internet audio and live music streams, 1993-1994.",
+   "eventIds": [
+    "internet_talk_radio_geek_of_the_week_1993",
+    "science_friday_live_internet_1993",
+    "severe_tire_damage_mbone_1993",
+    "wxyc_internet_simulcast_1994",
+    "rolling_stones_mbone_1994"
+   ]
+  },
+  {
+   "id": "music_streaming",
+   "title": "Digital music and streaming",
+   "description": "Litigation, market share, company metrics and artist-pay legislation.",
+   "eventIds": [
+    "am_records_v_napster_2001",
+    "riaa_2024_streaming_84_percent",
+    "spotify_gimlet_anchor_2019",
+    "living_wage_for_musicians_act_2025",
+    "spotify_q3_2026_306m_subscribers"
+   ]
+  },
+  {
+   "id": "physical_media_decline",
+   "title": "Decline of physical media",
+   "description": "CDs, vinyl and video rental, using industry-reported data.",
+   "eventIds": [
+    "vinyl_outsells_cds_us_2024",
+    "riaa_2025_vinyl_cd_wholesale",
+    "blockbuster_chapter11_2010"
+   ]
+  },
+  {
+   "id": "podcasting",
+   "title": "Podcasting",
+   "description": "Podcast distribution and platform consolidation.",
+   "eventIds": [
+    "itunes_adds_podcasts_2005",
+    "spotify_gimlet_anchor_2019"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "id": "first_internet_stream",
+   "title": "First internet radio or live stream",
+   "question": "What was the first internet radio or live stream?",
+   "eventIds": [
+    "internet_talk_radio_geek_of_the_week_1993",
+    "science_friday_live_internet_1993",
+    "severe_tire_damage_mbone_1993",
+    "wxyc_internet_simulcast_1994",
+    "rolling_stones_mbone_1994"
+   ],
+   "summary": "The competing claims use different definitions: a downloadable talk show, a live band on the MBone, a major band, or a full-time station simulcast."
+  },
+  {
+   "id": "streaming_artist_pay",
+   "title": "Streaming and artist pay",
+   "question": "Does streaming pay artists fairly?",
+   "eventIds": [
+    "riaa_2024_streaming_84_percent",
+    "living_wage_for_musicians_act_2025",
+    "spotify_q3_2026_306m_subscribers",
+    "riaa_2025_vinyl_cd_wholesale"
+   ],
+   "summary": "Spotify says streaming restored industry growth, while legislators and a musicians' union say per-stream pay is too low. No independent study was opened in this run."
+  },
+  {
+   "id": "piracy_and_music_sales",
+   "title": "File sharing and record sales",
+   "question": "Did file sharing reduce record sales?",
+   "eventIds": [
+    "am_records_v_napster_2001"
+   ],
+   "summary": "Peer-reviewed economists disagree about how much file sharing displaced sales. Later work moves the question to the supply of new music."
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_itr_first_internet_radio_show",
+   "topicId": "first_internet_stream",
+   "parentClaimId": null,
+   "stance": null,
+   "text": "Internet Talk Radio (1993) was the first internet radio station or show.",
+   "claimant": {
+    "name": "Matthew Lasar (Radio Survivor)",
+    "kind": "person",
+    "wikidata": null,
+    "description": "Radio historian, writing in 2014",
+    "source": "src_radiosurvivor_itr"
+   },
+   "madeAt": "2014",
+   "steelman": "ITR produced regular radio-style programmes for the internet months before any station simulcast.",
+   "falsifiableBy": "A dated, regularly scheduled internet audio programme from before March 1993.",
+   "evidence": [
+    {
+     "sourceId": "src_radiosurvivor_itr",
+     "direction": "for",
+     "relevance": "Cites NYT 4 Mar 1993 report",
+     "locator": "lede",
+     "note": "'identified what is arguably the first Internet radio station'"
+    },
+    {
+     "sourceId": "src_wxyc_first",
+     "direction": "against",
+     "relevance": "Different definition: live off-air simulcast",
+     "locator": "para 1",
+     "note": "Station claims first 'live Internet simulcast of an off-air signal'; ITR shows were downloadable files."
+    }
+   ]
+  },
+  {
+   "id": "claim_std_first_band_live_internet",
+   "topicId": "first_internet_stream",
+   "parentClaimId": null,
+   "stance": null,
+   "text": "Severe Tire Damage was the first band to perform live on the internet (24 Jun 1993).",
+   "claimant": {
+    "name": "Severe Tire Damage",
+    "kind": "group",
+    "wikidata": null,
+    "description": "Palo Alto band of research-lab staff",
+    "source": "src_std_livestreaming"
+   },
+   "madeAt": null,
+   "steelman": "A contemporary MBone book independently records the June 1993 multicast of live audio and video.",
+   "falsifiableBy": "A documented live band performance sent over the internet before 24 Jun 1993.",
+   "evidence": [
+    {
+     "sourceId": "src_std_livestreaming",
+     "direction": "for",
+     "relevance": "Claimant's own statement",
+     "locator": "Livestreaming, para 1",
+     "note": "'Severe Tire Damage became the first band to livestream'"
+    },
+    {
+     "sourceId": "src_savetz_mbone",
+     "direction": "for",
+     "relevance": "Independent 1996 book",
+     "locator": "ch. 6.4, para 1",
+     "note": "'Severe Tire Damage was the first live band on the Internet.'"
+    }
+   ]
+  },
+  {
+   "id": "claim_stones_first_band_mbone",
+   "topicId": "first_internet_stream",
+   "parentClaimId": null,
+   "stance": null,
+   "text": "The Rolling Stones' 18 Nov 1994 MBone broadcast was the first by a major band.",
+   "claimant": {
+    "name": "The Rolling Stones / MBone concert organisers",
+    "kind": "group",
+    "wikidata": null,
+    "description": "Promoted the multicast in advance; per std.org first billed it as the first band on the MBone",
+    "source": "src_std_livestreaming"
+   },
+   "madeAt": "1994",
+   "steelman": "With 'major' added, the claim is accurate, and it was the most publicised MBone event.",
+   "falsifiableBy": "An earlier MBone or internet broadcast by a nationally charting act.",
+   "evidence": [
+    {
+     "sourceId": "src_savetz_mbone",
+     "direction": "for",
+     "relevance": "Contemporary account",
+     "locator": "ch. 6.4, Rolling Stones",
+     "note": "'The session was a 20 minute clip of their live concert in Dallas.'"
+    },
+    {
+     "sourceId": "src_std_livestreaming",
+     "direction": "against",
+     "relevance": "Disputes the unqualified 'first'",
+     "locator": "Livestreaming, Rolling Stones section",
+     "note": "Says the Stones were corrected and re-billed as first by a major band."
+    }
+   ]
+  },
+  {
+   "id": "claim_wxyc_first_station_simulcast",
+   "topicId": "first_internet_stream",
+   "parentClaimId": null,
+   "stance": null,
+   "text": "WXYC was the first radio station in the world to offer a live internet simulcast of its off-air signal (7 Nov 1994).",
+   "claimant": {
+    "name": "WXYC",
+    "kind": "institution",
+    "wikidata": null,
+    "description": "UNC-Chapel Hill student radio station",
+    "source": "src_wxyc_first"
+   },
+   "madeAt": "2004",
+   "steelman": "The station cites contemporary press and rival stations' own dates (KJHK 3 Dec 1994; WREK official later).",
+   "falsifiableBy": "An earlier continuous simulcast of an over-the-air station.",
+   "evidence": [
+    {
+     "sourceId": "src_wxyc_first",
+     "direction": "for",
+     "relevance": "Claimant's statement",
+     "locator": "para 4",
+     "note": "'first radio station in the world to offer a live Internet simulcast'"
+    },
+    {
+     "sourceId": "src_wxyc_first",
+     "direction": "against",
+     "relevance": "Same-day rival",
+     "locator": "para on WREK",
+     "note": "WREK 'connected to its first Internet client on Nov. 7, 1994'."
+    }
+   ]
+  },
+  {
+   "id": "claim_spotify_streaming_sustains_careers",
+   "topicId": "streaming_artist_pay",
+   "parentClaimId": null,
+   "stance": null,
+   "text": "Paid on-demand streaming restored music-industry growth and supports artists.",
+   "claimant": {
+    "name": "Spotify (Daniel Ek)",
+    "kind": "company",
+    "wikidata": null,
+    "description": "Largest music streaming service",
+    "source": "src_spotify_audio_first"
+   },
+   "madeAt": "2019",
+   "steelman": "Industry data show streaming revenue at record highs and paid subscriptions at 100 million in the US.",
+   "falsifiableBy": "Independent data showing falling median artist income from recordings despite streaming growth.",
+   "evidence": [
+    {
+     "sourceId": "src_spotify_audio_first",
+     "direction": "for",
+     "relevance": "Claimant statement",
+     "locator": "intro",
+     "note": "'restored the growth of global music through paid on-demand streaming'"
+    },
+    {
+     "sourceId": "src_riaa_2024",
+     "direction": "for",
+     "relevance": "Industry-reported revenue (retail value)",
+     "locator": "Streaming section",
+     "note": "'84% of total revenues for the third year in a row'"
+    },
+    {
+     "sourceId": "src_tlaib_lwma_2025",
+     "direction": "against",
+     "relevance": "Legislative claimant, not independent",
+     "locator": "para 2",
+     "note": "'musicians make tiny fractions of a penny per stream'"
+    }
+   ]
+  },
+  {
+   "id": "claim_lwma_streaming_underpays",
+   "topicId": "streaming_artist_pay",
+   "parentClaimId": null,
+   "stance": null,
+   "text": "Streaming pays musicians too little per stream, so a new artist royalty fund is needed.",
+   "claimant": {
+    "name": "Rep. Rashida Tlaib with United Musicians and Allied Workers",
+    "kind": "government",
+    "wikidata": null,
+    "description": "Bill sponsor and the union that co-wrote the bill",
+    "source": "src_tlaib_lwma_2025"
+   },
+   "madeAt": "2025",
+   "steelman": "Spotify pays rights holders per stream, so artists with modest audiences earn little even as total streaming revenue grows.",
+   "falsifiableBy": "Independent evidence that typical working musicians earn a living wage from streaming.",
+   "evidence": [
+    {
+     "sourceId": "src_tlaib_lwma_2025",
+     "direction": "for",
+     "relevance": "Claimant figures",
+     "locator": "para 2",
+     "note": "2025 release: 'average per-stream royalty around $0.003'; Mar 2024 Tlaib/Bowman release proposed 'a penny per stream'."
+    },
+    {
+     "sourceId": "src_spotify_q3_2026",
+     "direction": "against",
+     "relevance": "Company-reported scale",
+     "locator": "Executive Summary",
+     "note": "306M Premium Subscribers on its own metric; this is about scale, not per-artist pay."
+    }
+   ]
+  },
+  {
+   "id": "claim_file_sharing_reduced_record_sales",
+   "topicId": "piracy_and_music_sales",
+   "parentClaimId": null,
+   "stance": null,
+   "text": "File sharing substantially reduced record sales after 1999.",
+   "claimant": {
+    "name": "Stan J. Liebowitz",
+    "kind": "person",
+    "wikidata": null,
+    "description": "Economist, UT Dallas",
+    "source": "src_liebowitz_2006"
+   },
+   "madeAt": "2006",
+   "steelman": "Sales fell as file sharing rose, and other explanations (prices, income, substitutes) do not fit the timing.",
+   "falsifiableBy": "Credible causal estimates showing near-zero displacement of sales by downloads.",
+   "evidence": [
+    {
+     "sourceId": "src_liebowitz_2006",
+     "direction": "for",
+     "relevance": "Peer-reviewed",
+     "locator": "abstract",
+     "note": "'a fairly close linkage between changes in file sharing and changes in record sales'"
+    },
+    {
+     "sourceId": "src_ogs_2007",
+     "direction": "against",
+     "relevance": "Peer-reviewed counter-study",
+     "locator": "JPE 115(1):1-42, abstract (SSRN 961830 / EconPapers)",
+     "note": "Download effect on sales 'statistically indistinguishable from zero'."
+    }
+   ]
+  },
+  {
+   "id": "claim_spotify_piracy_grip",
+   "topicId": "piracy_and_music_sales",
+   "parentClaimId": "claim_file_sharing_reduced_record_sales",
+   "stance": "supports",
+   "text": "Piracy had a grip on the music industry that legal streaming broke.",
+   "claimant": {
+    "name": "Spotify (Daniel Ek)",
+    "kind": "company",
+    "wikidata": null,
+    "description": "Streaming company with a commercial stake",
+    "source": "src_spotify_audio_first"
+   },
+   "madeAt": "2019",
+   "steelman": "Revenue recovered once a convenient legal alternative to piracy existed.",
+   "falsifiableBy": "Evidence that piracy did not lower revenue before streaming.",
+   "evidence": [
+    {
+     "sourceId": "src_spotify_audio_first",
+     "direction": "for",
+     "relevance": "Claimant statement",
+     "locator": "intro",
+     "note": "'we broke the grip piracy had on our industry'"
+    }
+   ]
+  },
+  {
+   "id": "claim_supply_not_reduced",
+   "topicId": "piracy_and_music_sales",
+   "parentClaimId": "claim_file_sharing_reduced_record_sales",
+   "stance": "refines",
+   "text": "Whatever the effect on revenue, the supply of new high-quality music did not fall after Napster.",
+   "claimant": {
+    "name": "Joel Waldfogel",
+    "kind": "person",
+    "wikidata": null,
+    "description": "Economist; NBER chapter",
+    "source": "src_waldfogel_2012"
+   },
+   "madeAt": "2012",
+   "steelman": "The policy concern is creative output, and an index built from critics' lists shows no decline.",
+   "falsifiableBy": "Output indices showing fewer notable new releases after 1999.",
+   "evidence": [
+    {
+     "sourceId": "src_waldfogel_2012",
+     "direction": "for",
+     "relevance": "Peer-reviewed",
+     "locator": "Executive Summary",
+     "note": "'quantity of new consequential recorded music has not declined since Napster'"
+    },
+    {
+     "sourceId": "src_waldfogel_2012",
+     "direction": "against",
+     "relevance": "Notes industry position",
+     "locator": "Executive Summary",
+     "note": "Industry groups 'have argued, first, that piracy explains this' revenue fall."
+    }
+   ]
+  }
+ ],
+ "openQuestions": [
+  "Search budget exhausted (18 queries). Requested IDs not delivered, for lack of an opened source: progressive_networks_founded_1994, realaudio_release_1995, microsoft_progressive_networks_partnership_1996, realvideo_release_1997, napster_launch_1999, napster_shutdown_2001, itunes_music_store_launch_2003, spotify_founded_2006, spotify_launch_2008 (Britannica 2009 conflict unresolved), spotify_us_launch_2011, apple_music_launch_2015, riaa_streaming_majority_us_2016, ifpi_streaming_largest_global_source_2017, spotify_71m_premium_2017, dcms_economics_of_music_streaming_2021, spotify_loud_clear_2026, first_rss_audio_enclosure_feed_2001, open_source_lydon_2003, podcasting_term_hammersley_2004, podcast_word_of_the_year_2005, podcast_adoption_us_2006, infinite_dial_2026_podcasts; also Radio HK, MP3/ISO 11172-3, Pandora, Serial, US CD and DVD peaks, last Blockbuster in Bend.",
+  "Subagent leads (seen in search results; not opened by lead): Stereophile says RIAA 1999 CD shipments 939M units, $12.8B retail, total $14.6B; secondary blogs claim 942.5M in 2000 - peak year unresolved. https://www.stereophile.com/content/us-music-sales-hit-new-high-1999",
+  "Subagent DVD leads (DEG, industry-reported): Billboard 2006 - 2005 DVD retail sales $16.3B, rentals $6.5B, >1.6B units, total home video $24.3B; Cord Cutters News 2025 - 93.75% drop from 2005 peak to under $1B in 2024; Forbes 2023 - 2022 disc sales $1.58B vs $1.97B in 2021.",
+  "Blockbuster: FY2010 10-K states 'On September 23, 2010, Blockbuster filed a voluntary petition' (S.D.N.Y. No. 10-14997); CNNMoney (23 Sep 2010) agrees; Bloomberg reported $1.02B assets vs $1.46B debt. KOIN 6 (30 Oct 2024) says Bend was last store by March 2019, last corporate store closed Jan 2014; Bend item not opened by lead.",
+  "Subagent opened Spotify F-1 (sec.gov, filed 28 Feb 2018; founders Daniel Ek and Martin Lorentzon) but text truncated; 71M Premium figure and 2006/Oct 2008 dates not verified.",
+  "Subagent leads not opened: Apple 28 Apr 2003 iTunes Music Store release (200,000+ songs, 99 cents); Fraunhofer IIS: .mp3 chosen 14 Jul 1995 by internal email poll; IFPI GMR 2016: digital 45% vs physical 39% of 2015 revenue, global US$15.0B (+3.2%), streaming +45.2%.",
+  "Podcast leads not opened: Guardian 'Audible revolution' (Hammersley), dated 11, 12 or 13 Feb 2004 by different sources; Macworld 5 Dec 2005 NOAD word of year; CNN 2014 Serial fastest to 5M downloads (Nov 2014), est. 40M by 23 Dec 2014, 3.4M/episode; Edison Infinite Dial 2026: 80% of 12+ (230M) ever listened/watched, 45% (130M) past week (survey estimate).",
+  "DCMS report (HC 50, published 15 Jul 2021 per committee page listing) could not be opened (bot block); claim_dcms_performers_underpaid omitted. Spotify Loud & Clear 2026 (loudandclear.byspotify.com/takeaways, company-reported): 'more than $11 billion in 2025', lifetime payouts 'nearly $70 billion', roughly half from independent artists and labels; not opened by lead. UMAW 'Justice at Spotify' and UK Musicians' Union not searched.",
+  "Debate source counts opened by lead: first_internet_stream - ITR side 1 (independent journalism), STD 2 (claimant + independent book), Stones 2 (book + rival claimant), WXYC 1 (claimant only). streaming_artist_pay - pro 2 (Spotify, RIAA: both claimants), con 1 (Tlaib/UMAW claimant); independent 0. piracy - harm side 2 (Liebowitz peer-reviewed; Spotify claimant), no-harm/refine side 2 (OGS 2007: download effect 'statistically indistinguishable from zero' per abstract; Waldfogel). Zentner 2006 and Rob & Waldfogel 2006 not opened.",
+  "Napster opinion: only caption opened; court findings on market harm not quoted. RIAA statements on piracy not opened.",
+  "Wikidata: no Q-ids opened; all set to null. Links left empty: no causal link verified."
+ ]
+}

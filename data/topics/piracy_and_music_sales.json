@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "piracy_and_music_sales",
+  "title": "File sharing and record sales",
+  "question": "Did file sharing reduce record sales?",
+  "summary": "Peer-reviewed economists disagree about how much file sharing displaced sales. Later work moves the question to the supply of new music.",
+  "eventIds": [
+    "am_records_v_napster_2001"
+  ],
+  "claims": [
+    {
+      "id": "claim_file_sharing_reduced_record_sales",
+      "text": "File sharing substantially reduced record sales after 1999.",
+      "claimant": {
+        "id": "claimant_stan_j_liebowitz",
+        "name": "Stan J. Liebowitz",
+        "kind": "person",
+        "description": "Economist, UT Dallas",
+        "source": "src_liebowitz_2006"
+      },
+      "madeAt": "2006",
+      "steelman": "Sales fell as file sharing rose, and other explanations (prices, income, substitutes) do not fit the timing.",
+      "falsifiableBy": "Credible causal estimates showing near-zero displacement of sales by downloads.",
+      "evidence": [
+        {
+          "id": "claim_file_sharing_reduced_record_sales_ev1",
+          "sourceId": "src_liebowitz_2006",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Peer-reviewed: 'a fairly close linkage between changes in file sharing and changes in record sales' (abstract)"
+        },
+        {
+          "id": "claim_file_sharing_reduced_record_sales_ev2",
+          "sourceId": "src_ogs_2007",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Peer-reviewed counter-study: Download effect on sales 'statistically indistinguishable from zero'. (JPE 115(1):1-42, abstract (SSRN 961830 / EconPapers))"
+        }
+      ]
+    },
+    {
+      "id": "claim_spotify_piracy_grip",
+      "parentClaimId": "claim_file_sharing_reduced_record_sales",
+      "stance": "supports",
+      "text": "Piracy had a grip on the music industry that legal streaming broke.",
+      "claimant": {
+        "id": "claimant_spotify_daniel_ek",
+        "name": "Spotify (Daniel Ek)",
+        "kind": "company",
+        "description": "Streaming company with a commercial stake",
+        "source": "src_spotify_audio_first"
+      },
+      "madeAt": "2019",
+      "steelman": "Revenue recovered once a convenient legal alternative to piracy existed.",
+      "falsifiableBy": "Evidence that piracy did not lower revenue before streaming.",
+      "evidence": [
+        {
+          "id": "claim_spotify_piracy_grip_ev1",
+          "sourceId": "src_spotify_audio_first",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Claimant statement: 'we broke the grip piracy had on our industry' (intro)"
+        }
+      ]
+    },
+    {
+      "id": "claim_supply_not_reduced",
+      "parentClaimId": "claim_file_sharing_reduced_record_sales",
+      "stance": "refines",
+      "text": "Whatever the effect on revenue, the supply of new high-quality music did not fall after Napster.",
+      "claimant": {
+        "id": "claimant_joel_waldfogel",
+        "name": "Joel Waldfogel",
+        "kind": "person",
+        "description": "Economist; NBER chapter",
+        "source": "src_waldfogel_2012"
+      },
+      "madeAt": "2012",
+      "steelman": "The policy concern is creative output, and an index built from critics' lists shows no decline.",
+      "falsifiableBy": "Output indices showing fewer notable new releases after 1999.",
+      "evidence": [
+        {
+          "id": "claim_supply_not_reduced_ev1",
+          "sourceId": "src_waldfogel_2012",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Peer-reviewed: 'quantity of new consequential recorded music has not declined since Napster' (Executive Summary)"
+        },
+        {
+          "id": "claim_supply_not_reduced_ev2",
+          "sourceId": "src_waldfogel_2012",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Notes industry position: Industry groups 'have argued, first, that piracy explains this' revenue fall. (Executive Summary)"
+        }
+      ]
+    }
+  ]
+}

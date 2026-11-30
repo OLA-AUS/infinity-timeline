@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "internet_talk_radio_geek_of_the_week_1993",
+  "title": "Internet Talk Radio's Geek of the Week begins",
+  "summary": "Carl Malamud's Internet Talk Radio released taped, downloadable interview shows aimed at network engineers. The New York Times announced it in March 1993.",
+  "field": "technology",
+  "date": {
+    "earliest": 1993.243836,
+    "latest": 1993.246575,
+    "best": 1993.245205,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_radiosurvivor_itr",
+      "src_cypherpunks_sciencefriday"
+    ]
+  },
+  "topicIds": [
+    "first_internet_stream"
+  ],
+  "place": "United States",
+  "dateNote": "NYT announcement 4 Mar 1993; earliest dated episode 31 Mar 1993 per Radio Survivor.",
+  "tags": [
+    "internet_radio",
+    "podcast_precursor"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-11-30"
+  }
+}
