@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "amazon_unbox_2006",
+  "title": "Amazon launches Unbox video downloads",
+  "summary": "Amazon opened Amazon Unbox, a paid download service for films and TV episodes, the predecessor of Prime Video.",
+  "field": "technology",
+  "date": {
+    "earliest": 2006.682192,
+    "latest": 2006.684932,
+    "best": 2006.683562,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_techcrunch_unbox_2006",
+      "s_heraldnet_unbox_2006"
+    ]
+  },
+  "topicIds": [],
+  "place": "Seattle, Washington, USA",
+  "dateNote": "TechCrunch dated 7 Sep 2006 Pacific; HeraldNet/AP says launched Thursday (7 Sep).",
+  "tags": [
+    "amazon",
+    "prime_video_predecessor",
+    "download"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5b-video-live",
+    "researchedAt": "2026-11-30"
+  }
+}

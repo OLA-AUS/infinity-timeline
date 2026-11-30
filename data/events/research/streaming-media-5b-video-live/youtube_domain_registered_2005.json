@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "youtube_domain_registered_2005",
+  "title": "YouTube founded",
+  "summary": "YouTube was founded as a video-sharing site in February 2005.",
+  "field": "technology",
+  "date": {
+    "earliest": 2005.084932,
+    "latest": 2005.123288,
+    "best": 2005.10411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "s_sec_google_youtube_2006",
+      "s_smithsonian_me_at_zoo"
+    ]
+  },
+  "topicIds": [],
+  "place": "San Mateo County, California, USA",
+  "dateNote": "Google's 2006 release says February 2005; Smithsonian says 14 Feb 2005. Whether this is the domain-registration date is unverified (id kept from earlier draft).",
+  "tags": [
+    "youtube",
+    "video_sharing"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5b-video-live",
+    "researchedAt": "2026-11-30"
+  }
+}

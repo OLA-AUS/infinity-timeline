@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "sag_aftra_tentative_agreement_2023",
+  "title": "SAG-AFTRA reaches tentative agreement ending actors' strike",
+  "summary": "SAG-AFTRA's negotiators approved a tentative deal with the AMPTP, ending a 118-day strike.",
+  "field": "economics",
+  "date": {
+    "earliest": 2023.852055,
+    "latest": 2023.857534,
+    "best": 2023.854795,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_thewrap_sag_deal_2023"
+    ]
+  },
+  "topicIds": [
+    "streaming_residuals_fair"
+  ],
+  "place": "Los Angeles, California, USA",
+  "dateNote": "TheWrap published 9 Nov 2023 00:41 UTC (8 Nov US Pacific); '118 days' per TheWrap headline/URL.",
+  "tags": [
+    "labor",
+    "residuals",
+    "sag_aftra"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5b-video-live",
+    "researchedAt": "2026-11-30"
+  }
+}

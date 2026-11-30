@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "netflix_watch_now_2007",
+  "title": "Netflix launches 'Watch Now' streaming",
+  "summary": "Netflix began offering instant web streaming to subscribers alongside DVD-by-mail. CBS/AP reported that only a small number of its more than 6 million subscribers got immediate access, with about 250,000 more to be added each week through June.",
+  "field": "technology",
+  "date": {
+    "earliest": 2007.041096,
+    "latest": 2007.043836,
+    "best": 2007.042466,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_cbs_netflix_watch_now_2007"
+    ]
+  },
+  "topicIds": [
+    "streaming_killed_or_saved_screen"
+  ],
+  "place": "Los Gatos, California, USA",
+  "dateNote": "CBS/AP item dated 16 Jan 2007; rollout to all members was gradual (completion date not verified).",
+  "tags": [
+    "netflix",
+    "svod"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5b-video-live",
+    "researchedAt": "2026-11-30"
+  }
+}

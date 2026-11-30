@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "prime_video_global_2016",
+  "title": "Prime Video available in 200+ countries",
+  "summary": "Amazon made Prime Video available to customers in more than 200 countries and territories.",
+  "field": "technology",
+  "date": {
+    "earliest": 2016.95082,
+    "latest": 2016.953552,
+    "best": 2016.952186,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_amazon_prime_video_200_2016"
+    ]
+  },
+  "topicIds": [],
+  "place": "Worldwide (London release)",
+  "dateNote": "Company press release dated 14 Dec 2016.",
+  "tags": [
+    "amazon",
+    "prime_video",
+    "global_expansion"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5b-video-live",
+    "researchedAt": "2026-11-30"
+  }
+}
