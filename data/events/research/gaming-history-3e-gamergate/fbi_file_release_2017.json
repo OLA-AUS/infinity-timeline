@@ -1,9 +1,9 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "fbi_file_release_2017",
-  "title": "FBI releases its Gamergate investigation file",
-  "summary": "The FBI made public a redacted 173-page file (page count per MCV and Tom's Hardware coverage) on threats against women in gaming by people claiming affiliation with Gamergate. The investigation ran from September 2014 to September 2015 and ended without identified suspects.",
-  "field": "culture",
+  "title": "FBI posts its Gamergate investigation file",
+  "summary": "The FBI posted a heavily redacted file on its Gamergate threat investigation, which ran from September 2014 to September 2015 and ended without identified suspects. Boing Boing and MCV report 173 pages; other counts are in openQuestions.",
+  "field": "politics",
   "date": {
     "earliest": 2017,
     "latest": 2017.084932,
@@ -11,17 +11,20 @@
     "precision": "month",
     "method": "documented",
     "sources": [
-      "src_tomshardware_fbi_2017",
-      "src_mcv_fbi_2017"
+      "src_boingboing_fbi_2017",
+      "src_mcv_fbi_2017",
+      "src_tomshardware_fbi_2017"
     ]
   },
   "topicIds": [
     "topic_gamergate_nature"
   ],
   "place": "United States",
-  "dateNote": "Coverage appeared on 27-30 Jan 2017 (Boing Boing 27 Jan, Tom's Hardware 30 Jan); the FBI Vault page could not be opened to confirm the posting day.",
+  "dateNote": "Earliest dated report is Boing Boing on 2017-01-27; MCV and Tom's Hardware reported on 2017-01-30. The Vault page itself blocked access, so its posting date is unverified.",
   "tags": [
     "gamergate",
+    "fbi",
+    "foia",
     "FBI",
     "investigation"
   ],

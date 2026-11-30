@@ -31,38 +31,126 @@
       "evidence": [
         {
           "id": "claim_gamergate_harassment_ev1",
-          "sourceId": "src_time_dockterman_2014",
+          "sourceId": "src_massanari_2017",
           "direction": "for",
-          "relevance": 0.5,
-          "note": "Says 'The campaign has roots in hate speech towards women'. ('How did #GamerGate begin?' section, para 1)"
+          "relevance": 0.8,
+          "note": "Ethnographic study says GG 'became a campaign of systematic harassment' of developers, journalists, critics. (Introduction, p. 3 (author draft))"
         },
         {
           "id": "claim_gamergate_harassment_ev2",
-          "sourceId": "src_newsweek_brandwatch_2014",
+          "sourceId": "src_mortensen_2018",
           "direction": "for",
-          "relevance": 0.5,
-          "note": "Wu got 38,952 and Sarkeesian 35,188 tagged tweets; Kotaku's account 23,500 (1 Sep-23 Oct 2014). (paras on tweet counts)"
+          "relevance": 0.7,
+          "note": "States GG users 'harassed and threatened several people engaged with games'; author was herself doxxed. (Introduction, p. 2 (accepted manuscript))"
         },
         {
           "id": "claim_gamergate_harassment_ev3",
-          "sourceId": "src_britannica_gamergate",
+          "sourceId": "src_kotaku_wu_2014",
           "direction": "for",
-          "relevance": 0.5,
-          "note": "Describes a campaign that 'targeted women in the video game industry'; says the accusations 'were proved false'. (opening and third paragraphs)"
+          "relevance": 0.6,
+          "note": "Contemporary report: developer left home after threatening tweets; police confirmed an investigation. (paras 1-3)"
         },
         {
           "id": "claim_gamergate_harassment_ev4",
-          "sourceId": "src_reason_young_2014",
+          "sourceId": "src_forbes_kain_2015",
           "direction": "against",
-          "relevance": 0.5,
-          "note": "Says most supporters reject harassment and it was 'a two-way street'. (para 2)"
+          "relevance": 0.2,
+          "note": "Context only: threats also hit a supporter event; Kain says they 'could have come from anyone'. (final para)"
         },
         {
           "id": "claim_gamergate_harassment_ev5",
+          "sourceId": "src_kotaku_dc_2015",
+          "direction": "against",
+          "relevance": 0.2,
+          "note": "Context only: supporter meetup evacuated after a Twitter bomb threat, per police via Polygon. (Update 2)"
+        },
+        {
+          "id": "claim_gamergate_harassment_ev6",
+          "sourceId": "src_time_dockterman_2014",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "claimant statement: Says 'The campaign has roots in hate speech towards women'. ('How did #GamerGate begin?' section, para 1)"
+        },
+        {
+          "id": "claim_gamergate_harassment_ev7",
+          "sourceId": "src_newsweek_brandwatch_2014",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "quantitative sample: Wu got 38,952 and Sarkeesian 35,188 tagged tweets; Kotaku's account 23,500 (1 Sep-23 Oct 2014). (paras on tweet counts)"
+        },
+        {
+          "id": "claim_gamergate_harassment_ev8",
+          "sourceId": "src_britannica_gamergate",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "reference work: Describes a campaign that 'targeted women in the video game industry'; says the accusations 'were proved false'. (opening and third paragraphs)"
+        },
+        {
+          "id": "claim_gamergate_harassment_ev9",
+          "sourceId": "src_reason_young_2014",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "supporter-side account: Says most supporters reject harassment and it was 'a two-way street'. (para 2)"
+        },
+        {
+          "id": "claim_gamergate_harassment_ev10",
           "sourceId": "src_newsweek_brandwatch_2014",
           "direction": "against",
           "relevance": 0.5,
-          "note": "Brandwatch says 'neutral' tweets were really 'undetermined', limiting sentiment conclusions. (sentiment section)"
+          "note": "method limitation: Brandwatch says 'neutral' tweets were really 'undetermined', limiting sentiment conclusions. (sentiment section)"
+        }
+      ]
+    },
+    {
+      "id": "claim_gamergate_press_reforms",
+      "parentClaimId": "claim_gamergate_ethics",
+      "stance": "supports",
+      "text": "Pressure from readers in August 2014 led games outlets to tighten disclosure rules on writers' financial support for developers.",
+      "claimant": {
+        "id": "claimant_will_usher",
+        "name": "Will Usher",
+        "kind": "person",
+        "description": "Writer, CinemaBlend",
+        "source": "src_cinemablend_2014"
+      },
+      "madeAt": "2014-08-27",
+      "steelman": "Outlets changed rules within days, quoting editors who accepted that Patreon support could create conflicts.",
+      "falsifiableBy": "Evidence that the policy changes were planned before August 2014 or that the outlets attributed them to other causes.",
+      "evidence": [
+        {
+          "id": "claim_gamergate_press_reforms_ev1",
+          "sourceId": "src_kotaku_totilo_2014",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Kotaku bans writers' Patreon backing of developers: 'nixing any such contributions by our writers'; later narrow exception. (para 2 and Update)"
+        },
+        {
+          "id": "claim_gamergate_press_reforms_ev2",
+          "sourceId": "src_cinemablend_escapist_2014",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Reports Escapist policy effective 8 Sep 2014 across Defy Media sites; Destructoid clarified its stance. (paras 2-5)"
+        },
+        {
+          "id": "claim_gamergate_press_reforms_ev3",
+          "sourceId": "src_cinemablend_2014",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "report of editors' posts: Kotaku editor: 'nixing any such contributions by our writers'. (Kotaku quote)"
+        },
+        {
+          "id": "claim_gamergate_press_reforms_ev4",
+          "sourceId": "src_cinemablend_2014",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "report of editors' posts: Polygon to 'disclose on their staff pages any outstanding Patreon contributions'. (Polygon quote)"
+        },
+        {
+          "id": "claim_gamergate_press_reforms_ev5",
+          "sourceId": "src_time_dockterman_2014",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "context: The triggering accusation involved no review; Kotaku found no ethical violation. ('How did #GamerGate begin?' section)"
         }
       ]
     },
@@ -83,31 +171,45 @@
       "evidence": [
         {
           "id": "claim_gamergate_ethics_ev1",
-          "sourceId": "src_reason_young_2014",
+          "sourceId": "src_kotaku_totilo_2014",
           "direction": "for",
           "relevance": 0.5,
-          "note": "Says 'the gamers' revolt has very legitimate issues'. (para 2)"
+          "note": "Kotaku itself cites 'pitfalls of cliquishness in the indie dev scene' among reporters. (para 1)"
         },
         {
           "id": "claim_gamergate_ethics_ev2",
-          "sourceId": "src_cinemablend_2014",
-          "direction": "for",
-          "relevance": 0.5,
-          "note": "Kotaku and Polygon revised Patreon and disclosure rules after community demands for transparency. (opening paras)"
+          "sourceId": "src_massanari_2017",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Calls GG 'ostensibly' about a perceived lack of ethics in games journalism. (Introduction, p. 3 (author draft))"
         },
         {
           "id": "claim_gamergate_ethics_ev3",
-          "sourceId": "src_time_dockterman_2014",
-          "direction": "against",
+          "sourceId": "src_reason_young_2014",
+          "direction": "for",
           "relevance": 0.5,
-          "note": "Kotaku 'said it found no ethical violations' in the originating case. ('How did #GamerGate begin?' section)"
+          "note": "claimant statement: Says 'the gamers' revolt has very legitimate issues'. (para 2)"
         },
         {
           "id": "claim_gamergate_ethics_ev4",
+          "sourceId": "src_cinemablend_2014",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "policy outcome: Kotaku and Polygon revised Patreon and disclosure rules after community demands for transparency. (opening paras)"
+        },
+        {
+          "id": "claim_gamergate_ethics_ev5",
+          "sourceId": "src_time_dockterman_2014",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "fact check of trigger: Kotaku 'said it found no ethical violations' in the originating case. ('How did #GamerGate begin?' section)"
+        },
+        {
+          "id": "claim_gamergate_ethics_ev6",
           "sourceId": "src_newsweek_brandwatch_2014",
           "direction": "against",
           "relevance": 0.5,
-          "note": "Women critics and developers received more tagged tweets than the journalists sampled. (tweet-count paras)"
+          "note": "quantitative sample: Women critics and developers received more tagged tweets than the journalists sampled. (tweet-count paras)"
         }
       ]
     },
@@ -127,24 +229,222 @@
       "evidence": [
         {
           "id": "claim_gamergate_altright_catalyst_ev1",
-          "sourceId": "src_britannica_gamergate",
+          "sourceId": "src_mortensen_2018",
           "direction": "for",
-          "relevance": 0.5,
-          "note": "Says it 'served as a recruiting tool for the growing alt-right movement'. (first paragraph)"
+          "relevance": 0.6,
+          "note": "Says GG members 'adopted ideas from the extreme right wing', e.g. Cultural Marxism theory. (Introduction, p. 2 (accepted manuscript))"
         },
         {
           "id": "claim_gamergate_altright_catalyst_ev2",
-          "sourceId": "src_britannica_gamergate",
+          "sourceId": "src_massanari_2018",
           "direction": "for",
-          "relevance": 0.5,
-          "note": "Says Bannon and Yiannopoulos used Breitbart to draw supporters into the alt-right. (third paragraph)"
+          "relevance": 0.6,
+          "note": "Argues GG 'signaled the mainstreaming of the ideology and tactics' of the alt-right. (section on #OperationDiggingDiGRA)"
         },
         {
           "id": "claim_gamergate_altright_catalyst_ev3",
+          "sourceId": "src_wells_2024",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Review cites Reddit analyses finding 'substantial overlap' between Gamergaters and Trump supporters. (review section on Gamergate)"
+        },
+        {
+          "id": "claim_gamergate_altright_catalyst_ev4",
+          "sourceId": "src_massanari_2018",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Notes tactics 'often borrowed from subcultural trolling communities', implying pre-GG origins. (Footnotes)"
+        },
+        {
+          "id": "claim_gamergate_altright_catalyst_ev5",
+          "sourceId": "src_reason_soave_2015",
+          "direction": "against",
+          "relevance": 0.2,
+          "note": "Commentator calls branding the DC meetup a right-wing hate group 'hyperbolic'. (paras 4-6)"
+        },
+        {
+          "id": "claim_gamergate_altright_catalyst_ev6",
+          "sourceId": "src_ferguson_glasgow_2021",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Survey of 725 self-identified members: they 'do not fit the stereotype of a heterosexual White man' and lean more liberal than the general population. (abstract)"
+        },
+        {
+          "id": "claim_gamergate_altright_catalyst_ev7",
+          "sourceId": "src_britannica_gamergate",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "claimant statement: Says it 'served as a recruiting tool for the growing alt-right movement'. (first paragraph)"
+        },
+        {
+          "id": "claim_gamergate_altright_catalyst_ev8",
+          "sourceId": "src_britannica_gamergate",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "mechanism: Says Bannon and Yiannopoulos used Breitbart to draw supporters into the alt-right. (third paragraph)"
+        },
+        {
+          "id": "claim_gamergate_altright_catalyst_ev9",
           "sourceId": "src_reason_young_2014",
           "direction": "against",
           "relevance": 0.5,
-          "note": "In 2014 Young described gamergaters as people 'who seem to lean left-libertarian'. (para 1)"
+          "note": "contemporary participant profile: In 2014 Young described gamergaters as people 'who seem to lean left-libertarian'. (para 1)"
+        }
+      ]
+    },
+    {
+      "id": "claim_gamergate_digra_conspiracy",
+      "parentClaimId": "claim_gamergate_ethics",
+      "stance": "refines",
+      "text": "Some supporters extended the ethics complaint to academia, alleging that the Digital Games Research Association was coordinating a feminist takeover of games.",
+      "claimant": {
+        "id": "claimant_gamergate_supporters_including_youtuber_carl_benjamin_sargon",
+        "name": "Gamergate supporters, including YouTuber Carl Benjamin ('Sargon of Akkad'), as reported by Inside Higher Ed",
+        "kind": "institution",
+        "description": "Online supporters of Gamergate",
+        "source": "src_ihe_digra_2014"
+      },
+      "madeAt": "2014-11",
+      "steelman": "Supporters saw overlapping networks of academics and journalists and argued that scholarship shaped press coverage of gamers.",
+      "falsifiableBy": "Documentation of DiGRA's funding and governance showing no coordination with media outlets.",
+      "evidence": [
+        {
+          "id": "claim_gamergate_digra_conspiracy_ev1",
+          "sourceId": "src_chess_shaw_2015",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Analyses GamerGate 'conspiracy documents' about DiGRA through the lens of conspiracy theories; the authors were among those targeted. (abstract (publisher page, confirmed by search on import))"
+        },
+        {
+          "id": "claim_gamergate_digra_conspiracy_ev2",
+          "sourceId": "src_mortensen_2018",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Describes 'conspiracy accusations against researchers' and stalking of DiGRA figures. (Introduction, pp. 2-3)"
+        },
+        {
+          "id": "claim_gamergate_digra_conspiracy_ev3",
+          "sourceId": "src_ihe_digra_2014",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "reported claim: Reports claims DiGRA 'is planning a feminist takeover of the video game industry'. (summary/standfirst)"
+        },
+        {
+          "id": "claim_gamergate_digra_conspiracy_ev4",
+          "sourceId": "src_digra_2014",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "organisation's own account: States it is independent, volunteer-run and 'financed by membership dues'. ('About DiGRA' para)"
+        },
+        {
+          "id": "claim_gamergate_digra_conspiracy_ev5",
+          "sourceId": "src_ihe_digra_2014",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "response: Mia Consalvo: 'It's hard to ascribe motive to a hashtag'. (DiGRA president quote)"
+        }
+      ]
+    },
+    {
+      "id": "claim_altright_massanari",
+      "parentClaimId": "claim_gamergate_altright_catalyst",
+      "stance": "supports",
+      "text": "#Gamergate (2014-2015) signaled the mainstreaming of the ideology and tactics of the 'alt-right'.",
+      "claimant": {
+        "id": "claimant_adrienne_l_massanari",
+        "name": "Adrienne L. Massanari",
+        "kind": "person",
+        "description": "Communication scholar (University of Illinois at Chicago per her 2017 draft); author of peer-reviewed Gamergate studies",
+        "source": "src_massanari_2018"
+      },
+      "madeAt": 2018,
+      "steelman": "Gamergate's harassment methods, vocabulary and online networks were reused by the later alt-right, making it an early, visible case of that movement's mobilisation.",
+      "falsifiableBy": "Account-level longitudinal data showing little overlap between 2014-15 Gamergate participants and 2016-17 alt-right networks, or showing the same tactics in routine use by those networks before 2014.",
+      "evidence": [
+        {
+          "id": "claim_altright_massanari_ev1",
+          "sourceId": "src_wells_2024",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Cites studies finding 'substantial overlap' with Trump-supporting Reddit communities. (review section on Gamergate)"
+        },
+        {
+          "id": "claim_altright_massanari_ev2",
+          "sourceId": "src_massanari_2018",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Same author notes tactics were 'often borrowed from subcultural trolling communities'. (Footnotes)"
+        }
+      ]
+    },
+    {
+      "id": "claim_altright_soave",
+      "parentClaimId": "claim_gamergate_altright_catalyst",
+      "stance": "opposes",
+      "text": "It seems hyperbolic (to say the very least) to brand the entire meetup as a right-wing, anti-women hate group.",
+      "claimant": {
+        "id": "claimant_robby_soave",
+        "name": "Robby Soave",
+        "kind": "person",
+        "description": "Writer for Reason magazine (per the article's byline)",
+        "source": "src_reason_soave_2015"
+      },
+      "madeAt": 2015,
+      "steelman": "Gamergate participants were politically mixed, so describing the movement as a right-wing formation misdescribes many of them.",
+      "falsifiableBy": "Survey or network data on participants' political orientation and later movement membership.",
+      "evidence": [
+        {
+          "id": "claim_altright_soave_ev1",
+          "sourceId": "src_wells_2024",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Review reports 'substantial overlap' of Gamergaters with Trump-supporting communities. (review section on Gamergate)"
+        },
+        {
+          "id": "claim_altright_soave_ev2",
+          "sourceId": "src_mortensen_2018",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Reports GG members 'adopted ideas from the extreme right wing'. (Introduction, p. 2)"
+        },
+        {
+          "id": "claim_altright_soave_ev3",
+          "sourceId": "src_ferguson_glasgow_2021",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Self-identified members tended to hold more liberal attitudes than the general population. (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_escapist_macris_ethics",
+      "parentClaimId": "claim_gamergate_ethics",
+      "stance": "supports",
+      "text": "Any personal or professional interests that conflict with that obligation, whether in appearance or in reality, risk compromising our credibility.",
+      "claimant": {
+        "id": "claimant_alexander_macris",
+        "name": "Alexander Macris",
+        "kind": "person",
+        "description": "Publisher of The Escapist whose policy applied across Defy Media sites (per CinemaBlend); stake: his outlet adopted the policy",
+        "source": "src_cinemablend_escapist_2014"
+      },
+      "madeAt": 2014,
+      "steelman": "Ties between games writers and developers were a real credibility risk that most outlets had not addressed in written policy before 2014.",
+      "falsifiableBy": "An audit of 2013-14 games coverage showing whether undisclosed ties existed and whether they changed coverage.",
+      "evidence": [
+        {
+          "id": "claim_escapist_macris_ethics_ev1",
+          "sourceId": "src_kotaku_totilo_2014",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Kotaku concedes 'pitfalls of cliquishness' and commits to consistent transparency. (para 1)"
+        },
+        {
+          "id": "claim_escapist_macris_ethics_ev2",
+          "sourceId": "src_massanari_2017",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Describes the ethics framing as 'ostensibly' the movement's purpose. (Introduction, p. 3 (author draft))"
         }
       ]
     },
@@ -169,14 +469,14 @@
           "sourceId": "src_newsweek_brandwatch_2014",
           "direction": "for",
           "relevance": 0.5,
-          "note": "'BrandWatch sampled 25 percent of tweets' from more than 2 million since 1 September. (method para)"
+          "note": "claimant data: 'BrandWatch sampled 25 percent of tweets' from more than 2 million since 1 September. (method para)"
         },
         {
           "id": "claim_gamergate_tweet_targets_ev2",
           "sourceId": "src_newsweek_brandwatch_2014",
           "direction": "against",
           "relevance": 0.5,
-          "note": "Most tweets were sentiment-'undetermined', so negativity estimates are uncertain. (sentiment section)"
+          "note": "method limitation: Most tweets were sentiment-'undetermined', so negativity estimates are uncertain. (sentiment section)"
         }
       ]
     },
@@ -201,92 +501,14 @@
           "sourceId": "src_arxiv_chatzakou_2017",
           "direction": "for",
           "relevance": 0.5,
-          "note": "Users 'post tweets with negative sentiment, less joy, and more hate than random users'. (abstract)"
+          "note": "measurement study: Users 'post tweets with negative sentiment, less joy, and more hate than random users'. (abstract)"
         },
         {
           "id": "claim_gamergate_measured_hate_ev2",
           "sourceId": "src_arxiv_chatzakou_2017",
           "direction": "against",
           "relevance": 0.5,
-          "note": "Dataset seeded by the hashtag (340k users) mixes participants and others; workshop paper, not journal-reviewed. (abstract)"
-        }
-      ]
-    },
-    {
-      "id": "claim_gamergate_press_reforms",
-      "parentClaimId": "claim_gamergate_ethics",
-      "stance": "supports",
-      "text": "Pressure from readers in August 2014 led games outlets to tighten disclosure rules on writers' financial support for developers.",
-      "claimant": {
-        "id": "claimant_will_usher",
-        "name": "Will Usher",
-        "kind": "person",
-        "description": "Writer, CinemaBlend",
-        "source": "src_cinemablend_2014"
-      },
-      "madeAt": "2014-08-27",
-      "steelman": "Outlets changed rules within days, quoting editors who accepted that Patreon support could create conflicts.",
-      "falsifiableBy": "Evidence that the policy changes were planned before August 2014 or that the outlets attributed them to other causes.",
-      "evidence": [
-        {
-          "id": "claim_gamergate_press_reforms_ev1",
-          "sourceId": "src_cinemablend_2014",
-          "direction": "for",
-          "relevance": 0.5,
-          "note": "Kotaku editor: 'nixing any such contributions by our writers'. (Kotaku quote)"
-        },
-        {
-          "id": "claim_gamergate_press_reforms_ev2",
-          "sourceId": "src_cinemablend_2014",
-          "direction": "for",
-          "relevance": 0.5,
-          "note": "Polygon to 'disclose on their staff pages any outstanding Patreon contributions'. (Polygon quote)"
-        },
-        {
-          "id": "claim_gamergate_press_reforms_ev3",
-          "sourceId": "src_time_dockterman_2014",
-          "direction": "against",
-          "relevance": 0.5,
-          "note": "The triggering accusation involved no review; Kotaku found no ethical violation. ('How did #GamerGate begin?' section)"
-        }
-      ]
-    },
-    {
-      "id": "claim_gamergate_digra_conspiracy",
-      "parentClaimId": "claim_gamergate_ethics",
-      "stance": "refines",
-      "text": "Some supporters extended the ethics complaint to academia, alleging that the Digital Games Research Association was coordinating a feminist takeover of games.",
-      "claimant": {
-        "id": "claimant_gamergate_supporters_including_youtuber_carl_benjamin_sargon",
-        "name": "Gamergate supporters, including YouTuber Carl Benjamin ('Sargon of Akkad'), as reported by Inside Higher Ed",
-        "kind": "institution",
-        "description": "Online supporters of Gamergate",
-        "source": "src_ihe_digra_2014"
-      },
-      "madeAt": "2014-11",
-      "steelman": "Supporters saw overlapping networks of academics and journalists and argued that scholarship shaped press coverage of gamers.",
-      "falsifiableBy": "Documentation of DiGRA's funding and governance showing no coordination with media outlets.",
-      "evidence": [
-        {
-          "id": "claim_gamergate_digra_conspiracy_ev1",
-          "sourceId": "src_ihe_digra_2014",
-          "direction": "for",
-          "relevance": 0.5,
-          "note": "Reports claims DiGRA 'is planning a feminist takeover of the video game industry'. (summary/standfirst)"
-        },
-        {
-          "id": "claim_gamergate_digra_conspiracy_ev2",
-          "sourceId": "src_digra_2014",
-          "direction": "against",
-          "relevance": 0.5,
-          "note": "States it is independent, volunteer-run and 'financed by membership dues'. ('About DiGRA' para)"
-        },
-        {
-          "id": "claim_gamergate_digra_conspiracy_ev3",
-          "sourceId": "src_ihe_digra_2014",
-          "direction": "against",
-          "relevance": 0.5,
-          "note": "Mia Consalvo: 'It's hard to ascribe motive to a hashtag'. (DiGRA president quote)"
+          "note": "scope limitation: Dataset seeded by the hashtag (340k users) mixes participants and others; workshop paper, not journal-reviewed. (abstract)"
         }
       ]
     }

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gamergate_dc_meetup_threat_2015",
+  "title": "GamerGate supporters' meetup in Washington DC evacuated after bomb threat",
+  "summary": "Police cleared a Washington DC bar hosting a GamerGate supporters' meetup; a police spokesperson told Polygon the evacuation followed a bomb threat posted on Twitter.",
+  "field": "culture",
+  "date": {
+    "earliest": 2015.328767,
+    "latest": 2015.331507,
+    "best": 2015.330137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_kotaku_dc_2015",
+      "src_reason_soave_2015"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "spj_airplay_threat_2015",
+      "type": "led_to",
+      "note": "Young reports the organiser took security precautions with the DC threat in mind.",
+      "sources": [
+        "src_reason_young_airplay_2015"
+      ]
+    }
+  ],
+  "place": "Washington, DC, United States",
+  "dateNote": "Kotaku (2015-05-02) reports it happened 'last night'.",
+  "tags": [
+    "gamergate",
+    "threats"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3e-gamergate",
+    "researchedAt": "2026-11-30"
+  }
+}

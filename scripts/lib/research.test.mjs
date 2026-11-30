@@ -66,6 +66,13 @@ describe('research bundles → data files', () => {
     expect(t.claims[0].evidence).toEqual([{ id: 'claim_1_ev1', sourceId: 'src_a', direction: 'for', relevance: 0.8, note: 'shows it (p. 3)' }]);
     expect(claimantId('Anti-Defamation League')).toBe('claimant_anti_defamation_league');
   });
+  it("keeps a claim's text and claimant when a delta sends only new evidence", () => {
+    const o = { claims: [{ id: 'c', topicId: 't', text: 'old text', claimant: { name: 'A' }, evidence: [{ sourceId: 's1', locator: 'p. 1', note: 'old' }] }] };
+    const n = { claims: [{ id: 'c', topicId: 't', evidence: [{ sourceId: 's2', locator: 'p. 2', note: 'new' }] }] };
+    const c = mergeBundleVersions(o, n).bundle.claims[0];
+    expect(c).toMatchObject({ text: 'old text', claimant: { name: 'A' } });
+    expect(c.evidence.map((x) => x.note)).toEqual(['new', 'old']);
+  });
   it('keeps the earlier open questions when the newer bundle is a delta', () => {
     const o = { openQuestions: ['old gap'] };
     expect(mergeBundleVersions(o, { scope: 'Debates delta to v2', openQuestions: ['new gap'] }).bundle.openQuestions.slice(0, 2)).toEqual(['new gap', 'old gap']);

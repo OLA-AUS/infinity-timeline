@@ -78,3 +78,33 @@ Imported `bundle-3e-gamergate.json` (from `bundle-3e-gamergate.report.md`; 101 e
 - The August 2014 blog post is described in neutral terms only; no private allegations are repeated.
 - Wikidata: Gamergate Q18114445 on `gamergate_begins_2014` (checked in CI).
 - Not yet in: The Escapist's ethics policy, the FBI Vault file itself, Massanari 2017, Mortensen 2018, Chess & Shaw 2015, supporter-side reports of threats (e.g. the May 2015 DC meetup bomb threat), and independent evidence against the alt-right-catalyst claim.
+
+## 3e-b: Gamergate delta (30 Nov 2026)
+
+From `bundle-3e-gamergate.delta-3e-b.md` (101 pasted citation links removed). Prepared as `…delta-3e-b.json` and merged with the imported 3e bundle into `bundle-3e-gamergate.merged.json`. Nothing from 3e was dropped.
+- **New events (7):**
+  - The Escapist's ethics policy (8 Sep 2014, via CinemaBlend).
+  - Threats against Brianna Wu (10–11 Oct 2014).
+  - Adobe's Gawker statement (week of 20 Oct 2014).
+  - Rep. Clark's appropriations request (Mar 2015).
+  - The DC meetup bomb threat (1 May 2015) and the SPJ AirPlay evacuation (15 Aug 2015).
+  - The UN Broadband Commission report (24 Sep 2015).
+- **Corrected:**
+  - Kotaku's post is dated 26 Aug 2014, 19:45 UTC (primary). Polygon's post is still unopened.
+  - The FBI file is "posted in the FOIA reading room". 173 pages per Boing Boing and MCV; the reported 179 (The Register) is in openQuestions only. The investigation-period line and the old tags are kept.
+- **New claims:** Massanari (supports the alt-right claim), Soave (opposes it; his quote is about the DC meetup, so it fits loosely) and Macris (supports the ethics claim). New evidence from Massanari 2017 and 2018, Mortensen 2018, Chess & Shaw 2015 and Wells et al. 2024.
+- **Added on import:** Ferguson & Glasgow 2021 (doi 10.1037/ppm0000280), from the publisher's abstract read via search: 725 self-identified members, who don't fit the stereotype and lean more liberal than the general population. It's evidence against the alt-right claim and for Soave's. The full text was not read and funding wasn't checked.
+- **Checks on import:**
+  - **DiGRA direction:** the stored claim is the supporters' allegation, so "against" is right.
+  - **Chess & Shaw:** confirmed from the abstract (it analyses GamerGate "conspiracy documents" as conspiracy theory); the locator is now "abstract".
+  - **Mortensen:** both quotes confirmed in the CORE copy.
+  - **Massanari 2018 and Wells et al.:** quotes not found by search; still to spot-check.
+- **Importer fix:** a delta that sends an existing claim with only new evidence now keeps that claim's text, claimant and other fields. Before, they were dropped.
+- **Still open:**
+  - The FBI Vault itself (and its Parts 01–03) and the Polygon post.
+  - An independent date for the August 2014 blog post, and the Escapist's own page.
+  - Bezio 2018.
+  - Gawker advertisers other than Adobe, and the SPJ threat count (6 vs 10).
+  - The UN report's withdrawal, and the Twitter Trust and Safety Council.
+  - Sommers, Yiannopoulos and Koretzky as claimants.
+  - Wikidata ids (helper-reported, unverified).
