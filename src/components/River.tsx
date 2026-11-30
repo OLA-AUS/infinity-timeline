@@ -50,6 +50,7 @@ import { blendScales, formatAtUnit, makeScale, windowTicks, type ScaleLevel, typ
 import { currentWindow, type ViewChange } from '../lib/viewStack';
 import { place, spanVisible, UncertaintySpan } from './RiverSpans';
 import { HitArea, MIN_TAP_RADIUS } from './HitArea';
+import { nearestWithin } from '../lib/dotPick';
 import { TopicScene, type TopicProps } from './TopicRiver';
 
 /**
@@ -119,6 +120,18 @@ const useLaneX = () => useContext(LaneCtx);
 
 /** Is a moment inside the window (or is there no window)? */
 const inside = (w: TimeWindow | null, t: number) => !w || (t >= w.start && t < w.end);
+
+type LaneXOf = ReturnType<typeof useLaneX>;
+/** Where a faint event dot sits: a little sideways and upward jitter so dots on one date don't stack. */
+function faintDotPos(ev: TimelineEvent, best: number, xOf: LaneXOf, scale: TimeScale) {
+  const [x, , z] = place(scale, best, xOf(ev), 0);
+  return new THREE.Vector3(x + (hash01(ev.id) - 0.5) * 1.2, 0.15 + hash01(ev.id, 7) * 1.1, z);
+}
+/** Where a faint person/organisation marker sits, just under the river's surface. */
+function entityDotPos(en: Dataset['entities'][number], xOf: LaneXOf, scale: TimeScale) {
+  const [x, , z] = place(scale, en.founded.best, xOf(en), 0);
+  return new THREE.Vector3(x + (hash01(en.id, 3) - 0.5) * 1.2, -0.1 - hash01(en.id, 11) * 0.3, z);
+}
 
 /**
  * The water and one coloured line per field lane. Inside a window: a brighter, wider stretch.
@@ -477,10 +490,7 @@ function FaintDots({ events, faint, outside, resolved, scale, mobile, onSelect }
   const [hover, setHover] = useState<number | null>(null);
   const points = useMemo(
     () =>
-      events.map((ev) => {
-        const [x, , z] = place(scale, resolved.get(ev.id)!.date.best, xOf(ev), 0);
-        return new THREE.Vector3(x + (hash01(ev.id) - 0.5) * 1.2, 0.15 + hash01(ev.id, 7) * 1.1, z);
-      }),
+      events.map((ev) => faintDotPos(ev, resolved.get(ev.id)!.date.best, xOf, scale)),
     [events, resolved, scale, xOf],
   );
 
@@ -572,8 +582,8 @@ const ENTITY_BUDGET = { full: 25, expanded: 60 };
 /**
  * Imported people and organisations that aren't among the most-covered in view: one instanced
  * mesh of small faint diamonds (cheap however many there are). On desktop, hover shows the name
- * and a click opens them; on phones they're too small to tap, so they're found through search
- * or by expanding to a narrower period, where more of them become full diamonds.
+ * and a click opens them. On phones they're smaller than a fingertip, so they aren't hit-tested
+ * here: a tap on the river picks the nearest one on screen instead (DotTap).
  */
 function EntityDots({ entities, scale, win, mobile, onOpen }: {
   entities: Dataset['entities'];
@@ -587,10 +597,7 @@ function EntityDots({ entities, scale, win, mobile, onOpen }: {
   const [hover, setHover] = useState<number | null>(null);
   const points = useMemo(
     () =>
-      entities.map((en) => {
-        const [x, , z] = place(scale, en.founded.best, xOf(en), 0);
-        return new THREE.Vector3(x + (hash01(en.id, 3) - 0.5) * 1.2, -0.1 - hash01(en.id, 11) * 0.3, z);
-      }),
+      entities.map((en) => entityDotPos(en, xOf, scale)),
     [entities, scale, xOf],
   );
   useLayoutEffect(() => {
@@ -627,6 +634,72 @@ function EntityDots({ entities, scale, win, mobile, onOpen }: {
         </Html>
       )}
     </group>
+  );
+}
+
+const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+type Picked = { pos: THREE.Vector3; kind: 'event' | 'entity'; id: string; title: string; sub: string; color: string } | null;
+
+/**
+ * Phones: faint event dots and people/organisation markers are smaller than a fingertip, so a tap
+ * on the river (one that didn't hit a bubble) picks the nearest of them on screen, within a
+ * fingertip's reach, and shows a small card saying what it is, with a button to open it.
+ */
+function DotTap({ tapRef, events, faint, outside, resolved, entities, win, scale, onOpenEvent, onOpenEntity }: {
+  tapRef: MutableRefObject<((e: MouseEvent) => void) | undefined>;
+  events: TimelineEvent[];
+  faint: Set<string>;
+  outside: Set<string>;
+  resolved: Map<string, ResolvedDate>;
+  entities: Dataset['entities'];
+  win: TimeScale['window'];
+  scale: TimeScale;
+  onOpenEvent: (id: string) => void;
+  onOpenEntity: (id: string) => void;
+}) {
+  const { camera, size, gl } = useThree();
+  const xOf = useLaneX();
+  const [picked, setPicked] = useState<Picked>(null);
+  useEffect(() => setPicked(null), [win]); // a new view: the card would point at the wrong place
+  useEffect(() => {
+    tapRef.current = (e: MouseEvent) => {
+      if (e.target !== gl.domElement) return; // a tap on a card or label, not on the river
+      const rect = gl.domElement.getBoundingClientRect();
+      const cands: Exclude<Picked, null>[] = [];
+      for (const ev of events) {
+        if (!faint.has(ev.id) || outside.has(ev.id)) continue;
+        const d = resolved.get(ev.id)!.date;
+        cands.push({ pos: faintDotPos(ev, d.best, xOf, scale), kind: 'event', id: ev.id, title: ev.title, color: colorOf(ev), sub: `${formatShort(d)} · ${cap(ev.field)} event` });
+      }
+      for (const en of entities) {
+        if (!inside(win, en.founded.best)) continue;
+        cands.push({ pos: entityDotPos(en, xOf, scale), kind: 'entity', id: en.id, title: en.name, color: '#c9d2e6', sub: `${en.kind === 'person' ? 'Person · born' : `${cap(en.kind)} · founded`} ${formatShort(en.founded)}` });
+      }
+      const v = new THREE.Vector3();
+      const pts = cands.map((c) => {
+        v.copy(c.pos).project(camera);
+        return { x: ((v.x + 1) / 2) * size.width, y: ((1 - v.y) / 2) * size.height, visible: v.z < 1 && Math.abs(v.x) <= 1.05 && Math.abs(v.y) <= 1.05 };
+      });
+      const i = nearestWithin(pts, e.clientX - rect.left, e.clientY - rect.top);
+      setPicked(i < 0 ? null : cands[i]);
+    };
+    return () => { tapRef.current = undefined; };
+  });
+  if (!picked) return null;
+  return (
+    <Html position={picked.pos.toArray()} center zIndexRange={[7, 0]}>
+      <div className="dot-card" onPointerDown={(e) => e.stopPropagation()}>
+        <div className="dot-card-head">
+          <span className="dot-card-mark" style={{ color: picked.color }} aria-hidden>{picked.kind === 'entity' ? '◆' : '●'}</span>
+          <b>{picked.title}</b>
+          <button className="dot-card-x" onClick={() => setPicked(null)} aria-label="Close">✕</button>
+        </div>
+        <small>{picked.sub}</small>
+        <button className="primary" onClick={() => { const p = picked; setPicked(null); (p.kind === 'entity' ? onOpenEntity : onOpenEvent)(p.id); }}>
+          Open {picked.kind === 'entity' ? picked.sub.split(' ·')[0].toLowerCase() : 'event'}
+        </button>
+      </div>
+    </Html>
   );
 }
 
@@ -863,7 +936,7 @@ function BubbleMenu({ ev, resolved, at, onOpen, onClose }: {
 }
 
 /** Everything inside the 3D canvas: camera, animations, level-of-detail planner and the river. */
-function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void }) {
+function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void; dotTap: MutableRefObject<((e: MouseEvent) => void) | undefined> }) {
   const { fan, setFan } = props;
   const { data, view, level, highlightId, selectedId, onSelect, mobile, showImported, onOpenEvent, onOpenEntity } = props;
   const { camera, size, gl } = useThree();
@@ -1125,6 +1198,10 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void }) 
         <EntityNode key={en.id} en={en} scale={display} onOpen={() => onOpenEntity(en.id)} highlighted={highlightId === en.id} mobile={mobile} outside={!inside(win, en.founded.best)} />
       ))}
       <EntityDots entities={entityDots} scale={display} win={win} mobile={mobile} onOpen={onOpenEntity} />
+      {mobile && (
+        <DotTap tapRef={props.dotTap} events={events} faint={faint} outside={outside} resolved={resolved} entities={entityDots} win={win} scale={display}
+          onOpenEvent={(id) => { setFan(null); onSelect(id); }} onOpenEntity={onOpenEntity} />
+      )}
 
       {fan && !mobile && (
         <FanRing
@@ -1158,6 +1235,8 @@ export function River(props: Props) {
   const scale = useMemo(() => makeScale(currentWindow(view.change.stack)), [view.change.stack]);
   // The fanned-out cluster lives here (not in the 3D scene) so the page-level dim layer can see it.
   const [fan, setFan] = useState<FanState>(null);
+  // A tap that hit nothing in 3D goes to DotTap (phones), which finds the dot it meant.
+  const dotTap = useRef<((e: MouseEvent) => void) | undefined>(undefined);
   const fanOpen = useRef(false);
   fanOpen.current = !!fan;
 
@@ -1208,8 +1287,8 @@ export function River(props: Props) {
 
   return (
     <div ref={wrap} className="river" style={{ touchAction: 'none' }}>
-      <Canvas camera={{ fov: mobile ? 70 : 60, near: 0.1, far: 400 }} dpr={[1, 2]}>
-        {props.topic ? <TopicScene {...props.topic} /> : <Scene {...props} fan={fan} setFan={setFan} />}
+      <Canvas camera={{ fov: mobile ? 70 : 60, near: 0.1, far: 400 }} dpr={[1, 2]} onPointerMissed={(e) => dotTap.current?.(e)}>
+        {props.topic ? <TopicScene {...props.topic} /> : <Scene {...props} fan={fan} setFan={setFan} dotTap={dotTap} />}
       </Canvas>
       {/* While a cluster is fanned out, dim everything else; a click on the dim closes the ring. */}
       {fan && !props.topic && <div className="scene-dim" onPointerDown={() => setFan(null)} />}

@@ -424,6 +424,23 @@ button.danger { margin-top: 12px; background: #2a1016; border-color: #ff5c6c88; 
 .hud-bottom .scrubber { margin: 2px 0 6px; }
 .dock-row { display: flex; align-items: flex-start; gap: 8px; pointer-events: auto; align-self: flex-end; width: min(620px, 100%); }
 .dock-row .spaces-btn { flex: none; min-height: 40px; }
+/* While a period is expanded, its breadcrumb sits at the start of the search row (no line of its own). */
+.dock-row.with-crumbs { width: 100%; justify-content: flex-end; align-items: center; }
+.dock-row.with-crumbs .search-dock { flex: 1 1 200px; max-width: 520px; }
+.dock-row .view-crumbs { flex: 0 1 auto; min-width: 0; overflow-x: auto; scrollbar-width: none; margin-right: auto; }
+/* The step you're on is bright yellow, so it's obvious which period is open. */
+.view-crumbs button.active, .hud .view-crumbs button.active { background: #ffd23f; border-color: #ffd23f; color: #1a1400; font-weight: 700; }
+/* Legend: the faint diamonds are people and organisations. */
+.entity-swatch { color: #c9d2e6; font-size: 11px; margin-right: 5px; }
+/* Phones: what a tapped faint dot or ◆ is, floating just above it. */
+.dot-card { transform: translateY(calc(-50% - 22px)); min-width: 170px; max-width: 240px; display: flex; flex-direction: column; gap: 4px; padding: 8px 10px; border-radius: 12px;
+  background: #121a2ff2; border: 1px solid #ffe06688; box-shadow: 0 6px 20px #000a; color: var(--text, #e6ecff); pointer-events: auto; }
+.dot-card-head { display: flex; align-items: flex-start; gap: 6px; }
+.dot-card-head b { flex: 1; font-size: 14px; line-height: 1.25; }
+.dot-card-mark { color: #c9d2e6; }
+.dot-card small { color: var(--muted); font-size: 12px; }
+.dot-card .dot-card-x { flex: none; min-width: 36px; min-height: 36px; padding: 0; background: transparent; border: 0; color: var(--muted); }
+.dot-card .primary { min-height: 40px; font-size: 13.5px; }
 /* "🌊 54 results for “Crusade” ✕ Close", right under the search bar while a results river is open. */
 .results-chip { pointer-events: auto; align-self: flex-end; display: flex; align-items: center; justify-content: space-between; gap: 10px; width: min(620px, 100%);
   min-height: 40px; padding: 6px 12px; border-radius: 12px; border: 1px solid #5cc8ff; background: #0e2a3a; color: #cdefff; font-weight: 600; text-align: left; cursor: pointer; }
@@ -466,6 +483,9 @@ button.danger { margin-top: 12px; background: #2a1016; border-color: #ff5c6c88; 
   .search-dock .search-row { min-height: 44px; }
   .search-dock input { font-size: 16px; /* 16px stops phones zooming the page on focus */ }
   .dock-row, .results-chip { width: 100%; }
+  /* Breadcrumb, ＋ Mine and search on one line: the crumbs scroll sideways if they run long. */
+  .dock-row.with-crumbs .search-dock { flex: 1 1 120px; min-width: 120px; max-width: none; }
+  .hud .dock-row .view-crumbs { align-self: center; max-width: 55%; }
   /* Full width under the bar; its height is set from the room left above the keyboard (SearchBar). */
   .search-panel { position: fixed; left: 8px; right: 8px; }
   .hot-list button { min-height: 44px; }
