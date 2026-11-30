@@ -92,3 +92,4 @@ From `bundle-5a-audio-music.delta-5a-d.md` (48 pasted links, 11 damaged keys and
   - The DCMS HC 50 full report, Spotify's 7 Oct 2008 launch, Hammersley and the RIAA CD peak.
   - The DEG primary and Wikidata ids.
   - Helper-reported IPO, MIRA and Watson figures.
+- **Link checks (30 Nov):** the ISO catalogue (1993-08) and the Image Entertainment 10-Q (DEG: $16.6B in 2006 vs $16.3B in 2005) were confirmed by search. The same search found DEG's own year-end 2006 update (8 Jan 2007), not opened; it would settle the peak.
