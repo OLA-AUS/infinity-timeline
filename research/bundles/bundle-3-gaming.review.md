@@ -108,3 +108,9 @@ From `bundle-3e-gamergate.delta-3e-b.md` (101 pasted citation links removed). Pr
   - The UN report's withdrawal, and the Twitter Trust and Safety Council.
   - Sommers, Yiannopoulos and Koretzky as claimants.
   - Wikidata ids (helper-reported, unverified).
+- **Link checks (30 Nov):**
+  - Confirmed by search: Boing Boing, Forbes, GameSpot, UN Women and Wells et al. Massanari 2018 (SAGE) and the Hawaii copy of Massanari 2017 weren't found by search and stay as warnings.
+  - Clark's own press release (10 Mar 2015) was found and added, so her request now has a day date.
+  - The ITU's revised release (12 Oct 2015) calls the UN report a "discussion paper". This bears on the withdrawal question.
+  - MuckRock shows the FOIA requests behind the FBI file were filed in December 2016.
+  - Breitbart reports SPJ organisers counted ten threats; Forbes relays six.
