@@ -27,3 +27,20 @@ The importer drops links from events a delta doesn't re-send, and claims whose t
 - **Not imported:** the delta's evidence for `claim_tate_reach_boys` and `claim_tate_misogynist`. Those claims were never imported, and the delta sent no claim text. Haslop et al. 2024 and the PsyPost survey are on file as sources. The survey has its own event.
 - **Farrell event:** `myth_of_male_power_1996` renamed to `myth_of_male_power_1993` to match its date.
 - **Groups:** the new events were added to `alt_right`, `manosphere`, `tate_legal_proceedings` and `word_woke_history`.
+
+## 6a delta B2 (Dec 2026)
+- **Groups:** `occupy_movement`, `arab_spring`, `metoo_movement` and `black_lives_matter` were merged with their earlier members, keeping only ids that exist.
+- **Links:** the importer dropped these, so they were added by hand:
+  - `george_floyd_murder` led to `chauvin_convicted`
+  - `weinstein_ny_conviction_2020` led to `weinstein_conviction_overturned`
+  - `occupy_wall_street_begins` led to `zuccotti_park_cleared`
+- **New links:**
+  - `michael_brown_killed_ferguson_2014` led to `doj_ferguson_findings`
+  - `weinstein_conviction_overturned` led to `weinstein_retrial_verdict_2025`
+- **Claims:** the importer dropped every claim in this delta, because it sent no topics.
+  - Evidence added to `claim_ferguson_effect_unsettled` (Gross & Mann) and `claim_riot_losses_record` (FEE, National Interest).
+  - New claims:
+    - `claim_wolfsfeld_politics_first` in `topic_arab_spring_social_media`. Its text is from the paper's abstract and title; it opposes `claim_social_media_central_arab_spring`.
+    - `claim_gertsberg_unintended_consequences` in `topic_metoo_effects`.
+    - `claim_merkin_metoo_misgivings` in `topic_metoo_backlash`. Its only evidence is her own op-ed, marked as not independent.
+- **Occupy sources:** `src_cbs_ows_social_media_2011` and `src_nation_schneider_ows_2011` were added to `adbusters_occupy_call` and `occupy_wall_street_begins`, because the CNN Money page could not be confirmed.

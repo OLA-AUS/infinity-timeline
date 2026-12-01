@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "chauvin_convicted",
+  "title": "Derek Chauvin convicted in the killing of George Floyd",
+  "summary": "A Hennepin County jury found former Minneapolis officer Derek Chauvin guilty of second-degree unintentional murder, third-degree murder and second-degree manslaughter, and his bail was revoked.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.29863,
+    "latest": 2021.30137,
+    "best": 2021.3,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wapo_chauvin_verdict_2021"
+    ]
+  },
+  "topicIds": [],
+  "place": "Hennepin County Government Center, Minneapolis, USA",
+  "tags": [
+    "blm",
+    "courts"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-02"
+  }
+}

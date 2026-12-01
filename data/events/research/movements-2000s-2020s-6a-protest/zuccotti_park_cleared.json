@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "zuccotti_park_cleared",
+  "title": "Police clear the Occupy Wall Street camp in Zuccotti Park",
+  "summary": "New York City police cleared the Zuccotti Park encampment where Occupy Wall Street had begun in mid-September; PBS's lead reported dozens of arrests, while CBS News (not opened in this run) cited NYPD Commissioner Ray Kelly for about 200.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.871233,
+    "latest": 2011.873973,
+    "best": 2011.872603,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pbs_zuccotti_2011"
+    ]
+  },
+  "topicIds": [],
+  "place": "Zuccotti Park, New York City, USA",
+  "tags": [
+    "occupy"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-02"
+  }
+}

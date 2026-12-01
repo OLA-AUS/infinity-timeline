@@ -37,6 +37,29 @@
           "note": "Effects similar across groups, 'in contrast to a common criticism' (abstract)"
         }
       ]
+    },
+    {
+      "id": "claim_gertsberg_unintended_consequences",
+      "text": "After #MeToo, junior female economists started fewer new research projects, mainly because they formed fewer new collaborations with male colleagues at their own institution.",
+      "claimant": {
+        "id": "claimant_marina_gertsberg",
+        "name": "Marina Gertsberg",
+        "kind": "person",
+        "description": "Economist, University of Melbourne (per the paper's author note)",
+        "source": "src_gertsberg_2022_metoo"
+      },
+      "madeAt": "2022-02",
+      "steelman": "Academic collaborations are voluntary and publicly listed on CVs, so changes in who works with whom can be observed. The drop is concentrated where perceived accusation risk for men was higher (vaguer harassment policies and more public cases), which fits a risk-avoidance mechanism rather than general trends.",
+      "falsifiableBy": "A replication with other fields, a longer post-2020 window, or a different control design that finds no relative decline in junior women's new collaborations with men after 2017.",
+      "evidence": [
+        {
+          "id": "claim_gertsberg_unintended_consequences_ev_b2_1",
+          "sourceId": "src_gertsberg_2022_metoo",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "CV data, 2015-2020; claimant's own working paper: 'junior female academics start 0.7 fewer projects per year than before'. (Introduction, p.2)"
+        }
+      ]
     }
   ]
 }

@@ -7,7 +7,8 @@
   "eventIds": [
     "lemonde_open_letter_2018",
     "weinstein_third_trial_mistrial_2026",
-    "weinstein_mann_count_dismissed_2026"
+    "weinstein_mann_count_dismissed_2026",
+    "weinstein_conviction_overturned"
   ],
   "claims": [
     {
@@ -44,6 +45,29 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "Historian Michelle Perrot cites signatories' 'absence de solidarite' (section 'antifeminisme')"
+        }
+      ]
+    },
+    {
+      "id": "claim_merkin_metoo_misgivings",
+      "text": "Many feminists privately have misgivings about #MeToo, which in their view casts women as fragile rather than as agents.",
+      "claimant": {
+        "id": "claimant_daphne_merkin",
+        "name": "Daphne Merkin",
+        "kind": "person",
+        "description": "Writer and critic; author of a January 5, 2018 New York Times op-ed",
+        "source": "src_rcp_merkin_link_2018"
+      },
+      "madeAt": "2018-01-05",
+      "steelman": "A movement that depends on public testimony can create social pressure to agree in public, hiding real disagreement among women about how to define and respond to misconduct.",
+      "falsifiableBy": "Representative surveys of women in 2018 showing no meaningful gap between public and private support for #MeToo, or no widespread concern that it framed women as fragile.",
+      "evidence": [
+        {
+          "id": "claim_merkin_metoo_misgivings_ev1",
+          "sourceId": "src_rcp_merkin_link_2018",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Claimant's own op-ed (title, byline and standfirst via the RealClearPolitics link page; the NYT original not opened). Not independent evidence."
         }
       ]
     }

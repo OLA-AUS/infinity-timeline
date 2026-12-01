@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ben_ali_flees",
+  "title": "Tunisian President Ben Ali flees the country",
+  "summary": "Amid weeks of deadly protests, President Zine El Abidine Ben Ali left Tunisia, ending 23 years in power.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.035616,
+    "latest": 2011.038356,
+    "best": 2011.036986,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_aljazeera_benali_profile_2011"
+    ]
+  },
+  "topicIds": [],
+  "place": "Tunisia",
+  "dateNote": "Al Jazeera's AFP profile, published 2011-01-15T01:38, reports the flight as already complete; the 14 January date is the one widely reported, and its body text was only partly readable in this run.",
+  "tags": [
+    "arab-spring",
+    "tunisia"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-02"
+  }
+}
