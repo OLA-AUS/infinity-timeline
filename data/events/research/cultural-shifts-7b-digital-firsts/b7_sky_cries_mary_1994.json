@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_sky_cries_mary_1994",
+  "title": "Sky Cries Mary live internet concert (Starwave)",
+  "summary": "Seattle band Sky Cries Mary performed a concert broadcast live on the internet with Paul Allen's Starwave, a week before the Rolling Stones' MBone show.",
+  "field": "culture",
+  "date": {
+    "earliest": 1994.832877,
+    "latest": 1994.915068,
+    "best": 1994.873973,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_sfgate_scm"
+    ]
+  },
+  "topicIds": [
+    "first_internet_stream"
+  ],
+  "place": "Seattle, Washington",
+  "dateNote": "SFGate gives November 1994, 'a week earlier' than the Stones; day (10 or 11 Nov) only in unopened sources.",
+  "tags": [
+    "livestream",
+    "concert"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-11-30",
+    "manualEdits": true
+  }
+}

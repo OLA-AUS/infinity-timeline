@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_nokia_sms_feature_1993",
+  "title": "Nokia introduces an SMS feature on its phones",
+  "summary": "Vodafone states that Nokia introduced an SMS feature with a distinctive incoming-message beep one year after the first text.",
+  "field": "technology",
+  "date": {
+    "earliest": 1993,
+    "latest": 1994,
+    "best": 1993.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_vodafone_25"
+    ]
+  },
+  "topicIds": [
+    "first_text_message"
+  ],
+  "dateNote": "Year only, per Vodafone; no Nokia page opened.",
+  "tags": [
+    "SMS",
+    "Nokia"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-11-30"
+  }
+}

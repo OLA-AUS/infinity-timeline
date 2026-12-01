@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_chatgpt_100m_users_2023",
+  "title": "ChatGPT estimated at 100 million monthly users",
+  "summary": "Reuters (Krystal Hu, 1 Feb 2023) reported a UBS estimate, based on Similarweb data, that ChatGPT reached 100 million monthly active users in January 2023, two months after launch.",
+  "field": "technology",
+  "date": {
+    "earliest": 2023,
+    "latest": 2023.084932,
+    "best": 2023.042466,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_itif_chatgpt",
+      "src_register_chatgpt"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Independent analyst estimate (UBS, per ITIF), not a company-reported figure.",
+  "tags": [
+    "AI",
+    "adoption"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-11-30"
+  }
+}

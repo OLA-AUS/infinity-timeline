@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_dancing_baby_ally_mcbeal",
+  "title": "Dancing Baby appears on TV series Ally McBeal",
+  "summary": "The animation appeared as a recurring hallucination on the TV series Ally McBeal, carrying it to a mass audience.",
+  "field": "culture",
+  "date": {
+    "earliest": 1997,
+    "latest": 1999,
+    "best": 1998,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_hivi_dancing_baby",
+      "src_cnn_dancing_baby"
+    ]
+  },
+  "topicIds": [
+    "first_viral_video"
+  ],
+  "place": "United States (television)",
+  "dateNote": "Opened sources do not date the episodes; unopened search texts give 5 Jan 1998.",
+  "tags": [
+    "viral video",
+    "television"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-11-30"
+  }
+}

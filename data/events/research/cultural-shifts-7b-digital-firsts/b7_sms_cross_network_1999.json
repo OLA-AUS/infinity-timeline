@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_sms_cross_network_1999",
+  "title": "Text messages exchangeable across networks",
+  "summary": "According to Vodafone, texts could be exchanged between different networks from 1999, boosting their popularity.",
+  "field": "technology",
+  "date": {
+    "earliest": 1999,
+    "latest": 2000,
+    "best": 1999.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_vodafone_25"
+    ]
+  },
+  "topicIds": [
+    "first_text_message"
+  ],
+  "dateNote": "Year only; Vodafone does not specify the country.",
+  "tags": [
+    "SMS",
+    "interoperability"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-11-30"
+  }
+}

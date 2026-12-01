@@ -3,13 +3,15 @@
   "id": "first_internet_stream",
   "title": "First internet radio or live stream",
   "question": "What was the first internet radio or live stream?",
-  "summary": "The competing claims use different definitions: a downloadable talk show, a live band on the MBone, a major band, or a full-time station simulcast.",
+  "summary": "The competing claims use different definitions: a downloadable talk show, a live band on the MBone, a major band, or a full-time station simulcast. Bundle 7b adds Sky Cries Mary's Starwave concert (Nov 1994, 'first band to perform live on the Internet' per the band) and the first MLB game streamed live (Mariners-Yankees, Aug or 5 Sep 1995, per RealNetworks and HistoryLink).",
   "eventIds": [
     "internet_talk_radio_geek_of_the_week_1993",
     "science_friday_live_internet_1993",
     "severe_tire_damage_mbone_1993",
     "wxyc_internet_simulcast_1994",
-    "rolling_stones_mbone_1994"
+    "rolling_stones_mbone_1994",
+    "b7_sky_cries_mary_1994",
+    "b7_mariners_webcast_1995"
   ],
   "claims": [
     {
@@ -128,6 +130,73 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Same-day rival: WREK 'connected to its first Internet client on Nov. 7, 1994'. (para on WREK)"
+        }
+      ]
+    },
+    {
+      "id": "claim_starwave_sky_cries_mary",
+      "text": "Sky Cries Mary, via Starwave, was the first band to perform live on the internet, a week before the Rolling Stones.",
+      "claimant": {
+        "id": "claimant_sky_cries_mary",
+        "name": "Sky Cries Mary",
+        "kind": "institution",
+        "description": "Seattle band; statements relayed by SF Gate",
+        "source": "src_sfgate_scm"
+      },
+      "madeAt": "1995-10-29",
+      "steelman": "It was a full live concert produced for internet audiences before the heavily publicised Stones broadcast.",
+      "falsifiableBy": "A documented live band performance streamed online before November 1994 (see 5a's severe_tire_damage_mbone_1993).",
+      "evidence": [
+        {
+          "id": "claim_starwave_sky_cries_mary_ev1",
+          "sourceId": "src_sfgate_scm",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Quote: \"first band to perform live on the Internet for 100,000 people\" (Paragraph 4)"
+        },
+        {
+          "id": "claim_starwave_sky_cries_mary_ev2",
+          "sourceId": "src_sfgate_scm",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Band member calls it a race: \"Fortunately, we beat the Stones.\" Self-interested framing. ('You're the Net band' section)"
+        }
+      ]
+    },
+    {
+      "id": "claim_mariners_first_mlb_stream",
+      "text": "The Mariners-Yankees game of 1995 was the first Major League Baseball game streamed live over the internet.",
+      "claimant": {
+        "id": "claimant_realnetworks_inc",
+        "name": "RealNetworks, Inc.",
+        "kind": "company",
+        "description": "Maker of RealAudio (then Progressive Networks)",
+        "source": "src_alben_testimony"
+      },
+      "madeAt": "2000-11-29",
+      "steelman": "Live RealAudio let remote fans hear a full MLB game in real time on a PC.",
+      "falsifiableBy": "A documented earlier live internet stream of an MLB game.",
+      "evidence": [
+        {
+          "id": "claim_mariners_first_mlb_stream_ev1",
+          "sourceId": "src_historylink_mariners",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Quote: \"the first Major League Baseball game streamed live over the internet\" (Opening paragraph)"
+        },
+        {
+          "id": "claim_mariners_first_mlb_stream_ev2",
+          "sourceId": "src_alben_testimony",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Company claim; dates it \"August of 1995\", conflicting with HistoryLink. (p. 1, Rapid Growth)"
+        },
+        {
+          "id": "claim_mariners_first_mlb_stream_ev3",
+          "sourceId": "src_historylink_mariners",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Audio-only; only a few hundred simultaneous listeners possible; first for MLB, not streaming. (Bringing Baseball to the Internet)"
         }
       ]
     }

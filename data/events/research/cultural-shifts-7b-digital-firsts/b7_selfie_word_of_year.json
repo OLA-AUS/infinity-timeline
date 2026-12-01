@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_selfie_word_of_year",
+  "title": "Oxford Dictionaries names 'selfie' Word of the Year 2013",
+  "summary": "Oxford Dictionaries selected 'selfie' as its Word of the Year for 2013.",
+  "field": "culture",
+  "date": {
+    "earliest": 2013.879452,
+    "latest": 2013.884932,
+    "best": 2013.882192,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_abc_selfie",
+      "src_cbs_selfie"
+    ]
+  },
+  "topicIds": [
+    "first_selfie"
+  ],
+  "place": "Oxford, United Kingdom",
+  "dateNote": "ABC story published 19 Nov 2013 02:36 UTC. The OUPblog announcement post is dated 18 Nov 2013 14:45 (seen via a Goodreads mirror, not opened). Deccan Chronicle says Oxford announced it on Tuesday 19 Nov.",
+  "tags": [
+    "selfie",
+    "word of the year"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-11-30"
+  }
+}

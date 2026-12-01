@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_dancing_baby",
+  "title": "'Dancing Baby' animation spreads online",
+  "summary": "A 3D-rendered dancing baby, made as a Character Studio sample file, spread by forwarded email and as a GIF.",
+  "field": "culture",
+  "date": {
+    "earliest": 1996,
+    "latest": 1997,
+    "best": 1996.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cnn_dancing_baby",
+      "src_hivi_dancing_baby"
+    ]
+  },
+  "topicIds": [
+    "first_viral_video"
+  ],
+  "links": [
+    {
+      "to": "b7_dancing_baby_ally_mcbeal",
+      "type": "led_to",
+      "note": "The online animation was adopted by the TV series.",
+      "sources": [
+        "src_hivi_dancing_baby"
+      ]
+    }
+  ],
+  "place": "United States (email, web)",
+  "dateNote": "Both opened sources give 1996.",
+  "tags": [
+    "viral video",
+    "meme"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-11-30"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_first_website_restored_2013",
+  "title": "CERN project to restore the first website",
+  "summary": "CERN launched a project to restore the first website at its original address, info.cern.ch.",
+  "field": "culture",
+  "date": {
+    "earliest": 2013,
+    "latest": 2014,
+    "best": 2013.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cern_birth_web",
+      "src_cern_web30"
+    ]
+  },
+  "topicIds": [
+    "first_website"
+  ],
+  "place": "CERN, Geneva",
+  "dateNote": "Opened CERN pages give only the year 2013.",
+  "tags": [
+    "digital preservation",
+    "first website"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-11-30"
+  }
+}

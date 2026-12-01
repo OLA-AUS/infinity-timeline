@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_selfie_word_first_use",
+  "title": "Earliest known use of the word 'selfie'",
+  "summary": "Oxford Dictionaries traced the earliest known use of 'selfie' to a 2002 post on an ABC Online forum in Australia.",
+  "field": "culture",
+  "date": {
+    "earliest": 2002,
+    "latest": 2003,
+    "best": 2002.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_abc_selfie"
+    ]
+  },
+  "topicIds": [
+    "first_selfie"
+  ],
+  "links": [
+    {
+      "to": "b7_selfie_word_of_year",
+      "type": "led_to",
+      "note": "Oxford cited the 2002 use when naming the word.",
+      "sources": [
+        "src_abc_selfie"
+      ]
+    }
+  ],
+  "place": "Australia (ABC Online forum)",
+  "dateNote": "The opened page confirms only 2002. CNN (19 Nov 2013) and the OUPblog citation (ABC Online forum posting, 13 Sept) both give 13 Sep 2002, but the lead did not open them.",
+  "tags": [
+    "selfie",
+    "language"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-11-30"
+  }
+}
