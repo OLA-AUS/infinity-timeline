@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "twitter_ranked_timeline_2016",
+  "title": "Twitter adds 'Show me the best Tweets first' ranked timeline",
+  "summary": "Twitter introduced a setting that placed algorithmically selected tweets at the top of the home timeline, above the reverse-chronological feed.",
+  "field": "technology",
+  "date": {
+    "earliest": 2016.10929,
+    "latest": 2016.112022,
+    "best": 2016.110656,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cnbc_twitter_timeline_2016"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Announced and rolled out from Wednesday 10 Feb 2016; CNBC reports Twitter describing it as opt-in. Whether and when it became default-on is unverified (see openQuestions).",
+  "tags": [
+    "feed-ranking",
+    "algorithmic-timeline"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-11-30"
+  }
+}

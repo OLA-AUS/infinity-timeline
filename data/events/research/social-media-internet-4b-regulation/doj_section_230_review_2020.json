@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "doj_section_230_review_2020",
+  "title": "DOJ publishes Section 230 review and reform proposals",
+  "summary": "The Department of Justice published its review of Section 230 and a legislative package to reform it, presented as part of the response to Executive Order 13925.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.415301,
+    "latest": 2020.497268,
+    "best": 2020.456284,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_doj_230_review"
+    ]
+  },
+  "topicIds": [
+    "section_230_fit_for_purpose"
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "DOJ page metadata gives 3 Jun 2020 publication; reports seen only in search text date the recommendations to 17 Jun 2020, so the month is used.",
+  "tags": [
+    "section-230",
+    "reform-proposal"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-11-30"
+  }
+}

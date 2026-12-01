@@ -2,7 +2,7 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "sixdegrees_launch_1997",
   "title": "SixDegrees.com launches",
-  "summary": "boyd and Ellison identify SixDegrees.com as the first recognizable social network site, combining profiles with lists of Friends.",
+  "summary": "SixDegrees.com combined profiles, Friends lists and (from 1998) browsable Friends lists, which boyd & Ellison treat as the first recognizable social network site; it closed in 2000.",
   "field": "technology",
   "date": {
     "earliest": 1997,
@@ -14,11 +14,31 @@
       "src_boyd_ellison_2007"
     ]
   },
+  "end": {
+    "earliest": 2000,
+    "latest": 2001,
+    "best": 2000.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_boyd_ellison_2007"
+    ]
+  },
   "topicIds": [],
-  "dateNote": "Year per boyd and Ellison (2007); month and founder not extracted this run.",
+  "links": [
+    {
+      "to": "friendster_launch_2002",
+      "type": "led_to",
+      "note": "boyd & Ellison place SixDegrees as the first site in the lineage leading to the 2001-2002 wave; a weak lineage link, not direct causation.",
+      "sources": [
+        "src_boyd_ellison_2007"
+      ]
+    }
+  ],
+  "dateNote": "Opened sources give the year only; no exact launch day found. The 'first' label applies boyd & Ellison's own definition; founder A. Weinreich is cited via personal communication.",
   "tags": [
-    "early_web",
-    "social_network_site"
+    "early-social-web",
+    "first-sns"
   ],
   "provenance": {
     "importedFrom": "research",
