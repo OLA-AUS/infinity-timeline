@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "plato_dnd_1975",
+  "title": "dnd (The Game of Dungeons) on PLATO",
+  "summary": "Gary Whisenhunt and Ray Wood's dnd, a dungeon-crawling role-playing game on the networked PLATO system, appeared in the mid-1970s; it was single-player but shared a networked platform with multiplayer games.",
+  "field": "technology",
+  "date": {
+    "earliest": 1974,
+    "latest": 1976,
+    "best": 1975,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_if50_dnd",
+      "src_massivelyop_plato"
+    ]
+  },
+  "topicIds": [],
+  "place": "PLATO network, United States",
+  "dateNote": "Massively Overpowered gives 1974; Reed gives likely Fall 1975. Range kept rather than picking one.",
+  "tags": [
+    "PLATO",
+    "CRPG",
+    "Dungeons & Dragons"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-12-01"
+  }
+}

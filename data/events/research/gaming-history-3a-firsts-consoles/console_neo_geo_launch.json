@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_neo_geo_launch",
+  "title": "SNK launches the Neo Geo (MVS arcade and AES home system)",
+  "summary": "SNK released its Neo Geo platform in Japan in 1990 as both the MVS cartridge-based arcade system and the AES home console. Company-reported lifetime shipments (sell-in): not disclosed in the SNK sources consulted.",
+  "field": "technology",
+  "date": {
+    "earliest": 1990.246575,
+    "latest": 1990.328767,
+    "best": 1990.287671,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_snk_history_site",
+      "src_snk_press_2020_neogeo30"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "dateNote": "SNK's history site dates MVS and NEO GEO release to April 1990; SNK's 2020 release says MVS and AES launched nearly simultaneously in 1990. The AES rental-only phase (1990) vs retail sale (1991) is not confirmed by sources opened here; see openQuestions.",
+  "tags": [
+    "console",
+    "arcade",
+    "SNK",
+    "fourth-generation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-12-01"
+  }
+}

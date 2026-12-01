@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "handheld_lynx_launch",
+  "title": "Atari Lynx handheld released",
+  "summary": "Atari released the Lynx, a colour-screen handheld originally developed by Epyx as the Handy, in limited quantities in North America late in 1989. Company-reported lifetime shipments (sell-in): not disclosed in sources consulted.",
+  "field": "technology",
+  "date": {
+    "earliest": 1989,
+    "latest": 1990,
+    "best": 1989.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_atariage_lynx_history"
+    ]
+  },
+  "topicIds": [],
+  "place": "North America",
+  "dateNote": "AtariAge says it came out in limited quantities towards the end of 1989; a 1 Sep 1989 launch date appears in secondary references not opened here (see openQuestions), so year precision is kept.",
+  "tags": [
+    "handheld",
+    "Atari",
+    "Epyx",
+    "colour LCD"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-12-01"
+  }
+}

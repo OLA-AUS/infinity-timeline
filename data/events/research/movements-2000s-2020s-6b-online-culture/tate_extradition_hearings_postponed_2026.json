@@ -17,7 +17,7 @@
   },
   "topicIds": [],
   "place": "Miami, Florida, US",
-  "dateNote": "Forbes reports the November setting; Brownstone Law (a law firm's news page, 28 Nov 2026) reports the postponement. ITV/PA reportedly gave new dates of 14 Jan 2027 (Andrew) and 15 Jan 2027 (Tristan); not confirmed at import.",
+  "dateNote": "Forbes reports the November setting; Brownstone Law (a law firm's news page, 28 Nov 2026) reports the postponement. The January 2027 rescheduling is now sourced to CBS Miami (see tate_extradition_hearing_2027); the exact 14 and 15 Jan dates rest on Reuters, not yet opened.",
   "tags": [
     "Tate",
     "legal",
@@ -28,5 +28,15 @@
     "bundle": "movements-2000s-2020s-6b-online-culture",
     "researchedAt": "2026-11-30",
     "manualEdits": true
-  }
+  },
+  "links": [
+    {
+      "to": "tate_extradition_hearing_2027",
+      "type": "led_to",
+      "note": "The postponed November hearings were reset for mid-January 2027 (CBS Miami).",
+      "sources": [
+        "src_cbs_miami_tate_bond_2026"
+      ]
+    }
+  ]
 }

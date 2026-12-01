@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "topic_atari_2600_lifetime_units",
+  "title": "Atari 2600 lifetime unit sales",
+  "question": "How many Atari 2600 (VCS) consoles were sold over the system's life?",
+  "summary": "Published figures differ; the only one verified here is a museum figure of 30 million, while a 40 million figure attributed to Atari marketing is unverified.",
+  "eventIds": [
+    "console_atari_2600_launch"
+  ],
+  "claims": [
+    {
+      "id": "claim_2600_30m_strong",
+      "text": "Atari sold 30 million Atari 2600 home consoles.",
+      "claimant": {
+        "id": "claimant_the_strong_national_museum_of_play",
+        "name": "The Strong National Museum of Play",
+        "kind": "institution",
+        "description": "US museum housing the International Center for the History of Electronic Games",
+        "source": "src_strong_wvghof_asteroids"
+      },
+      "madeAt": "2024",
+      "steelman": "A curated museum hall-of-fame text by a games-history archive, consistent with the widely repeated 30 million figure.",
+      "falsifiableBy": "Atari Inc./Atari Corp. internal shipment records or audited Warner Communications filings giving a different cumulative total.",
+      "evidence": [
+        {
+          "id": "claim_2600_30m_strong_ev1",
+          "sourceId": "src_strong_wvghof_asteroids",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Quote: helping the company sell 30 million home consoles. Console implied (2600), not named. (Asteroids entry, home-version paragraph)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "console_atari_2600_launch",
-  "title": "Atari VCS (2600) launch",
-  "summary": "Atari released its cartridge-based Video Computer System, renamed the 2600 in 1982. No sourced lifetime unit figure was found.",
+  "title": "Atari Video Computer System (Atari 2600) launches",
+  "summary": "Atari released its cartridge-based Video Computer System, renamed the Atari 2600 in 1982. The Strong museum credits Atari with selling 30 million home consoles (a museum figure, not company-reported; other figures differ).",
   "field": "technology",
   "date": {
     "earliest": 1977.665753,
@@ -12,19 +12,26 @@
     "method": "documented",
     "sources": [
       "src_strong_early_home",
-      "src_slu_lecture"
+      "src_slu_lecture",
+      "src_strong_wvghof_asteroids"
     ]
   },
-  "topicIds": [],
+  "topicIds": [
+    "topic_atari_2600_lifetime_units"
+  ],
   "place": "United States",
-  "dateNote": "From v1. Secondary sites give 11 Sep 1977, but no primary source was found. The earlier version gave 1977.",
+  "dateNote": "From v1. Secondary sites give 11 Sep 1977, but no primary source was found. The earlier version gave 1977. The Strong museum's 30 million figure was added in Run E (Dec 2026).",
   "tags": [
     "gaming",
-    "console"
+    "console",
+    "cartridge",
+    "Atari",
+    "second-generation"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "gaming-history-3a-firsts-consoles",
-    "researchedAt": "2026-11-29"
+    "researchedAt": "2026-12-01",
+    "manualEdits": true
   }
 }
