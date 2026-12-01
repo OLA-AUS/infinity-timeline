@@ -86,3 +86,11 @@ From `bundle-4b-social-media-regulation.debates.md` (80 footnote markers removed
   - Ferguson's meta-analysis and its reanalysis.
   - Stake notes for Twenge, Orben, Przybylski and Ferguson.
   - The Section 230 debate.
+
+## Run D (deltas to 4c and 4b, Dec 2026): hand changes at import
+Re-importing either delta rewrites these files, so re-apply the following.
+- **Groups:** the delta's groups listed only Run D ids, so `early_social_web`, `feed_changes` and `social_platform_launches` were merged with their earlier members.
+- **Gonzalez and Taamneh:** the delta replaced the earlier date sources of `gonzalez_v_google` and `twitter_v_taamneh`. `src_justia_gonzalez_2023` and `src_scotus_taamneh_2023` were added back next to the new ones.
+- **Section 230's enactment** (`section_230_enacted`): dated 8 Feb 1996 from `src_govinfo_plaw_104_104` and `src_clinton_signing_telecom_1996`. A link to `reno_v_aclu` was added.
+- **New event** `eo_14029_revokes_13925_2021` (`src_eo_14029`). The EO 13925 date note mentions EO 14148 (`src_eo_14148`) without claiming whether EO 13925 was revived.
+- **New links:** `musk_acquires_twitter_2022` led to `twitter_renamed_x_2023` (CNBC). The new Section 230 events were added to `platform_law_us`.

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "twitter_renamed_x_2023",
+  "title": "Twitter rebrands as X",
+  "summary": "Owner Elon Musk announced that Twitter would drop its brand and bird logo, and the X logo replaced the bird the next day, with x.com redirecting to the site.",
+  "field": "technology",
+  "date": {
+    "earliest": 2023.556164,
+    "latest": 2023.561644,
+    "best": 2023.558904,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cnbc_x_rebrand_2023"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Musk announced on Sunday 23 Jul 2023; the logo changed on Monday 24 Jul 2023 (CNBC). The corporate rename of Twitter, Inc. to X Corp. came earlier, in April 2023, per court filings cited by CNBC.",
+  "tags": [
+    "twitter",
+    "rebrand"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-11-30"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "section_230_fit_for_purpose",
+  "title": "Is Section 230 still fit for purpose?",
+  "question": "Should online platforms keep the liability shield of 47 U.S.C. 230, or should it be reformed or repealed?",
+  "summary": "Scholars, officials and legislators disagree on whether Section 230's immunity for third-party content should be kept, narrowed or repealed. The Supreme Court's 2023 decisions left the scope of the statute unresolved.",
+  "eventIds": [
+    "section_230_enacted",
+    "eo_13925_2020",
+    "doj_section_230_review_2020",
+    "eo_14029_revokes_13925_2021",
+    "twitter_v_taamneh",
+    "gonzalez_v_google",
+    "sunset_section_230_act_2025"
+  ],
+  "claims": [
+    {
+      "id": "claim_230_narrow",
+      "text": "Section 230 immunity, as courts have read it, is too broad and should be narrowed, for example by denying it to platforms that deliberately host illegality or by conditioning it on reasonable content moderation.",
+      "claimant": {
+        "id": "claimant_danielle_keats_citron",
+        "name": "Danielle Keats Citron",
+        "kind": "person",
+        "description": "Law professor; co-author with Benjamin Wittes; later Vice President of the Cyber Civil Rights Initiative per UChicago Legal Forum author note",
+        "source": "src_citron_wittes_2017"
+      },
+      "madeAt": "2017",
+      "steelman": "Broad immunity removes any legal incentive for sites built around abuse to respond to victims, and a modest reasonableness condition would keep protection for good-faith services.",
+      "falsifiableBy": "Evidence that a reasonableness condition caused services to remove large volumes of lawful speech or shut down, or gave victims no added remedies.",
+      "evidence": [
+        {
+          "id": "claim_230_narrow_ev1",
+          "sourceId": "src_citron_wittes_2017",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Claimant's own text: 'Section 230 is overdue for a rethinking.' (abstract)"
+        },
+        {
+          "id": "claim_230_narrow_ev2",
+          "sourceId": "src_doj_230_review",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "A government actor proposed a 'legislative package to reform Section 230' (claimant-side, not independent). (page introduction)"
+        },
+        {
+          "id": "claim_230_narrow_ev3",
+          "sourceId": "src_goldman_2019",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "'reductions to Section 230's scope pose serious risks to Internet speech.' (abstract)"
+        },
+        {
+          "id": "claim_230_narrow_ev4",
+          "sourceId": "src_gonzalez_2023",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Court declined to narrow by ruling: 'decline to address the application of §230'. (per curiam, final paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "claim_230_speech_machine",
+      "parentClaimId": "claim_230_narrow",
+      "stance": "supports",
+      "text": "Section 230 reform is hindered by myths, such as treating the internet purely as a speech machine, and platforms' responsibility for user content should be weighed directly.",
+      "claimant": {
+        "id": "claimant_mary_anne_franks",
+        "name": "Mary Anne Franks",
+        "kind": "person",
+        "description": "Law professor (University of Miami at publication) and President of the Cyber Civil Rights Initiative, per the article's author note",
+        "source": "src_citron_franks_speech_machine"
+      },
+      "steelman": "Online platforms host conduct as well as speech, so blanket immunity treats harassment and other unlawful activity as protected expression without examining it.",
+      "falsifiableBy": "Showing that most §230 dismissals involve protected expression rather than unlawful conduct.",
+      "evidence": [
+        {
+          "id": "claim_230_speech_machine_ev1",
+          "sourceId": "src_citron_franks_speech_machine",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Frames the debate: 'should platforms be responsible for user-generated content?' (introduction (page description))"
+        },
+        {
+          "id": "claim_230_speech_machine_ev2",
+          "sourceId": "src_goldman_2019",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Argues §230 gives 'more substantive and procedural benefits than the First Amendment'. (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_scotus_2023_unresolved",
+      "parentClaimId": "claim_230_narrow",
+      "stance": "refines",
+      "text": "The Supreme Court's 2023 decisions did not decide whether Section 230 covers algorithmic recommendations; they disposed of the cases under the Antiterrorism Act instead.",
+      "claimant": {
+        "id": "claimant_supreme_court_of_the_united_states",
+        "name": "Supreme Court of the United States",
+        "kind": "institution",
+        "description": "Decided Gonzalez v. Google and Twitter v. Taamneh on 18 May 2023",
+        "source": "src_gonzalez_2023"
+      },
+      "madeAt": "2023-05-18",
+      "steelman": "Because the complaints failed on aiding-and-abetting grounds, the Court had no need to rule on recommendation algorithms, leaving the question to Congress or later cases.",
+      "falsifiableBy": "A later Supreme Court ruling that squarely decides §230's application to recommendations.",
+      "evidence": [
+        {
+          "id": "claim_scotus_2023_unresolved_ev1",
+          "sourceId": "src_gonzalez_2023",
+          "direction": "for",
+          "relevance": 1,
+          "note": "'We therefore decline to address the application of §230'. (per curiam, final paragraph)"
+        },
+        {
+          "id": "claim_scotus_2023_unresolved_ev2",
+          "sourceId": "src_taamneh_2023",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Allegations 'fail to state a claim under 18 U. S. C. §2333(d)(2)'. (syllabus, Held)"
+        }
+      ]
+    },
+    {
+      "id": "claim_230_repeal",
+      "text": "Congress should repeal Section 230, with repeal taking effect two years after enactment, so that people harmed online can sue platforms.",
+      "claimant": {
+        "id": "claimant_lindsey_graham",
+        "name": "Lindsey Graham",
+        "kind": "person",
+        "description": "US Senator (R-SC), lead sponsor of S.3546 with Sen. Dick Durbin (D-IL) and eight bipartisan co-sponsors",
+        "source": "src_durbin_graham_2025"
+      },
+      "madeAt": "2025-12-18",
+      "steelman": "A dated sunset forces platforms and Congress to negotiate a replacement, and failing that it restores ordinary liability so victims can reach court.",
+      "falsifiableBy": "Evidence that, without §230, platforms would broadly remove lawful content or exit markets while victims' suits still failed on First Amendment or causation grounds.",
+      "evidence": [
+        {
+          "id": "claim_230_repeal_ev1",
+          "sourceId": "src_s3546",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Bill text: Section 230 of the Communications Act of 1934 'is repealed.' (Sec. 2(a))"
+        },
+        {
+          "id": "claim_230_repeal_ev2",
+          "sourceId": "src_durbin_graham_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'Sunsetting Section 230 will force Big Tech to come to the table' (Durbin statement)"
+        },
+        {
+          "id": "claim_230_repeal_ev3",
+          "sourceId": "src_goldman_2019",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "'reductions to Section 230's scope pose serious risks to Internet speech.' (abstract)"
+        },
+        {
+          "id": "claim_230_repeal_ev4",
+          "sourceId": "src_citron_wittes_2017",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Reform advocates still credit it: 'Section 230 immunity has enabled innovation and expression'. (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_230_keep",
+      "text": "Section 230 should be kept largely intact because it gives online services faster and more predictable protection than the First Amendment alone, and narrowing it would chill user speech.",
+      "claimant": {
+        "id": "claimant_eric_goldman",
+        "name": "Eric Goldman",
+        "kind": "person",
+        "description": "Law professor, Santa Clara University School of Law",
+        "source": "src_goldman_2019"
+      },
+      "madeAt": "2019",
+      "steelman": "Early, cheap dismissals let services host user content without fearing ruinous litigation, and the First Amendment does not provide those procedural benefits.",
+      "falsifiableBy": "Evidence that services in jurisdictions or areas without §230-style immunity host as much user content at similar cost.",
+      "evidence": [
+        {
+          "id": "claim_230_keep_ev1",
+          "sourceId": "src_goldman_2019",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Claimant's text: 'more substantive and procedural benefits than the First Amendment does'. (abstract)"
+        },
+        {
+          "id": "claim_230_keep_ev2",
+          "sourceId": "src_citron_wittes_2017",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Critics concede 'Section 230 immunity has enabled innovation and expression'. (abstract)"
+        },
+        {
+          "id": "claim_230_keep_ev3",
+          "sourceId": "src_citron_wittes_2017",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "'its overbroad interpretation has left victims of online abuse with no leverage' (abstract)"
+        },
+        {
+          "id": "claim_230_keep_ev4",
+          "sourceId": "src_doj_230_review",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "DOJ proposed a 'legislative package to reform Section 230'. (page introduction)"
+        }
+      ]
+    }
+  ]
+}

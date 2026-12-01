@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "classmates_launch_1995",
+  "title": "Classmates.com launches",
+  "summary": "Classmates.com launched as a directory of school affiliates; users could find fellow alumni but could not create profiles or list Friends until years later.",
+  "field": "technology",
+  "date": {
+    "earliest": 1995,
+    "latest": 1996,
+    "best": 1995.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_boyd_ellison_2007"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Year only in boyd & Ellison (2007). A United Online/Classmates press release ('Classmates Turns 18', Business Wire, 26 Feb 2014) says former engineer Randy Conrads founded Classmates in 1995. That release was found by a helper and not opened in this run. No opened primary source gives a launch month, so precision stays at year.",
+  "tags": [
+    "early-social-web",
+    "school-directory"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-11-30"
+  }
+}

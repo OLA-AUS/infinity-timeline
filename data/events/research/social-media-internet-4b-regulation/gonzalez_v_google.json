@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "gonzalez_v_google",
-  "title": "Gonzalez v. Google decided",
-  "summary": "The Supreme Court vacated and remanded the case in light of Twitter v. Taamneh without ruling on Section 230.",
+  "title": "Gonzalez v. Google LLC decided",
+  "summary": "In a per curiam opinion the Supreme Court declined to address Section 230's application to YouTube recommendations, vacating and remanding in light of Taamneh.",
   "field": "politics",
   "date": {
     "earliest": 2023.375342,
@@ -11,20 +11,23 @@
     "precision": "day",
     "method": "documented",
     "sources": [
+      "src_gonzalez_2023",
       "src_justia_gonzalez_2023"
     ]
   },
-  "topicIds": [],
-  "place": "United States",
-  "dateNote": "Per curiam, same day as Taamneh.",
+  "topicIds": [
+    "section_230_fit_for_purpose"
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "Decided the same day as Twitter v. Taamneh.",
   "tags": [
-    "section 230",
-    "supreme court",
-    "youtube"
+    "section-230",
+    "supreme-court",
+    "recommendation-algorithms"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "social-media-internet-4b-regulation",
-    "researchedAt": "2026-11-29"
+    "researchedAt": "2026-11-30"
   }
 }

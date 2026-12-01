@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "twitter_v_taamneh",
-  "title": "Twitter v. Taamneh decided",
-  "summary": "The Supreme Court unanimously held that claims that platforms aided and abetted ISIS failed to state a claim under the Antiterrorism Act.",
+  "title": "Twitter, Inc. v. Taamneh decided",
+  "summary": "The Supreme Court unanimously held that the plaintiffs' claims that Twitter, Facebook and Google aided and abetted the 2017 Reina nightclub attack failed to state a claim under the Antiterrorism Act.",
   "field": "politics",
   "date": {
     "earliest": 2023.375342,
@@ -11,18 +11,32 @@
     "precision": "day",
     "method": "documented",
     "sources": [
+      "src_taamneh_2023",
       "src_scotus_taamneh_2023"
     ]
   },
-  "topicIds": [],
-  "place": "United States",
+  "topicIds": [
+    "section_230_fit_for_purpose"
+  ],
+  "links": [
+    {
+      "to": "gonzalez_v_google",
+      "type": "led_to",
+      "note": "Gonzalez was vacated and remanded for reconsideration in light of the Taamneh holding.",
+      "sources": [
+        "src_gonzalez_2023"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "Argued 22 Feb 2023; decided 18 May 2023.",
   "tags": [
-    "antiterrorism act",
-    "supreme court"
+    "section-230",
+    "supreme-court"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "social-media-internet-4b-regulation",
-    "researchedAt": "2026-11-29"
+    "researchedAt": "2026-11-30"
   }
 }

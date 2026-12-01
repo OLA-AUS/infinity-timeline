@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "livejournal_launch_1999",
+  "title": "LiveJournal launches",
+  "summary": "LiveJournal launched in 1999 and soon showed one-directional Friends connections on user pages, a feature its creator (B. Fitzpatrick) linked to instant-messaging buddy lists.",
+  "field": "technology",
+  "date": {
+    "earliest": 1999,
+    "latest": 2000,
+    "best": 1999.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_boyd_ellison_2007"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Year only in boyd & Ellison (2007); exact launch day not found in opened sources.",
+  "tags": [
+    "early-social-web",
+    "blogging"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-11-30"
+  }
+}

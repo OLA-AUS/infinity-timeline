@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "friendster_launch_2002",
+  "title": "Friendster launches",
+  "summary": "Friendster launched as a social complement to Ryze, designed to help friends-of-friends meet as an alternative to dating sites such as Match.com.",
+  "field": "technology",
+  "date": {
+    "earliest": 2002,
+    "latest": 2003,
+    "best": 2002.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_boyd_ellison_2007"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "myspace_launch_2003",
+      "type": "led_to",
+      "note": "boyd & Ellison report that MySpace's founders aimed to attract estranged Friendster users.",
+      "sources": [
+        "src_boyd_ellison_2007"
+      ]
+    }
+  ],
+  "dateNote": "Year only in boyd & Ellison (2007); founder J. Abrams cited via personal communication.",
+  "tags": [
+    "early-social-web",
+    "2000s-networks"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-11-30"
+  }
+}

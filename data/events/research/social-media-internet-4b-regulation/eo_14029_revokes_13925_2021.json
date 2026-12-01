@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "eo_14029_revokes_13925_2021",
+  "title": "Executive Order 14029 revokes 'Preventing Online Censorship'",
+  "summary": "President Biden's Executive Order 14029 revoked a set of earlier orders, including EO 13925 on Section 230 and online moderation.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.364384,
+    "latest": 2021.367123,
+    "best": 2021.365753,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_eo_14029"
+    ]
+  },
+  "topicIds": [
+    "section_230_fit_for_purpose"
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "Signed 14 May 2021; published in the Federal Register 19 May 2021. On 20 Jan 2025 EO 14148 revoked EO 14029 itself (src_eo_14148); whether that revived EO 13925 is not stated in the text checked.",
+  "tags": [
+    "section-230",
+    "executive-order"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-12-01",
+    "manualEdits": true
+  }
+}
