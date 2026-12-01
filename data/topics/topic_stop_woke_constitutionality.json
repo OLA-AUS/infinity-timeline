@@ -7,7 +7,8 @@
   "eventIds": [
     "stop_woke_act_signed",
     "honeyfund_eleventh_circuit_2024",
-    "pernell_eleventh_circuit_2026"
+    "pernell_eleventh_circuit_2026",
+    "honeyfund_district_ruling_2022"
   ],
   "claims": [
     {
@@ -44,6 +45,13 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "Decision was 2-1; one judge dissented. (lead)"
+        },
+        {
+          "id": "claim_stop_woke_unconstitutional_ev_honeyfund_dc",
+          "sourceId": "src_honeyfund_pi_order_2022",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "District court (18 Aug 2022): \"naked viewpoint-based regulation on speech that does not pass strict scrutiny\". (ECF No. 55, pp. 1-2)"
         }
       ]
     },

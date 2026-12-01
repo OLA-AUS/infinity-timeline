@@ -1,31 +1,36 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "handheld_game_and_watch_launch",
-  "title": "Nintendo Game & Watch goes on sale",
-  "summary": "Nintendo began selling the Game & Watch line of LCD handheld games in Japan. Units are not listed on Nintendo's IR hardware page.",
+  "title": "Nintendo launches Game & Watch with Ball",
+  "summary": "Nintendo began selling its Game & Watch LCD handheld line in Japan in 1980, starting with Ball in April. Company-reported lifetime shipments (sell-in): not confirmed from a Nintendo page opened here; see openQuestions.",
   "field": "technology",
   "date": {
-    "earliest": 1980,
-    "latest": 1981,
-    "best": 1980.5,
-    "precision": "year",
+    "earliest": 1980.248634,
+    "latest": 1980.330601,
+    "best": 1980.289617,
+    "precision": "month",
     "method": "documented",
     "sources": [
+      "src_nintendo_iwata_gw",
       "src_nintendo_corp_history",
       "src_nintendo_eu_history"
     ]
   },
   "topicIds": [],
   "place": "Japan",
-  "dateNote": "Nintendo's history gives the year only; no primary source found for the day.",
+  "dateNote": "Nintendo's Iwata Asks dates Ball to April 1980 in Japan; the commonly cited 28 Apr 1980 day was not found on the Nintendo pages opened, so month precision is kept.",
   "tags": [
     "handheld",
     "nintendo",
-    "lcd"
+    "lcd",
+    "LCD",
+    "Nintendo",
+    "Gunpei Yokoi"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "gaming-history-3a-firsts-consoles",
-    "researchedAt": "2026-11-29"
+    "researchedAt": "2026-12-01",
+    "manualEdits": true
   }
 }

@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "topic_peterson_manosphere",
+  "title": "Is Jordan Peterson part of the manosphere?",
+  "question": "Do scholars' placements of Jordan Peterson within the online manosphere hold up, or are they a misreading of mainstream self-help and social-science views?",
+  "summary": "Communication scholar Erica Scharrer (UMass Amherst) and University of Michigan psychologists L. Monique Ward and Brenda L. Volling treat Peterson as a manosphere figure alongside Tate, though Scharrer says their study cannot show causality. Peterson rejects charges of misogyny as misreadings of established literature. This run verified one empirical source on each side and two academic placements only bibliographically.",
+  "eventIds": [
+    "peterson_enforced_monogamy_response_2018",
+    "us_boys_tate_survey_2026"
+  ],
+  "claims": [
+    {
+      "id": "claim_peterson_in_manosphere",
+      "text": "Jordan Peterson is a prominent figure of the online manosphere whose following is associated with traditional masculinity beliefs among boys.",
+      "claimant": {
+        "id": "claimant_erica_scharrer",
+        "name": "Erica Scharrer",
+        "kind": "person",
+        "description": "Professor of communication, University of Massachusetts Amherst; lead author with L. Monique Ward and Brenda Volling, as described by PsyPost",
+        "source": "src_psypost_scharrer_tate_2026"
+      },
+      "madeAt": "2026",
+      "steelman": "Peterson reaches a large young-male audience with themes of male decline and sex differences, and survey data link following him to rigid masculinity norms even after parental messages are controlled for.",
+      "falsifiableBy": "Audience-overlap or content studies showing that Peterson's followers and content do not overlap with manosphere communities or themes, or that the association disappears in longitudinal data.",
+      "evidence": [
+        {
+          "id": "claim_peterson_in_manosphere_ev1",
+          "sourceId": "src_psypost_scharrer_tate_2026",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Study groups Peterson with Tate as manosphere personalities: \"prominent online personalities associated with the 'manosphere'\". (paragraph 1)"
+        },
+        {
+          "id": "claim_peterson_in_manosphere_ev2",
+          "sourceId": "src_psypost_scharrer_tate_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Correlational association held after controls: \"this pattern held even after accounting for the gender messages boys hear at home\". (paragraph 1)"
+        },
+        {
+          "id": "claim_peterson_in_manosphere_ev3",
+          "sourceId": "src_peterson_enforced_monogamy_2018",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Peterson denies misogyny: \"does not equate to evidence of my totalitarian or misogynist leanings\". (paragraph 4)"
+        }
+      ]
+    },
+    {
+      "id": "claim_peterson_not_manosphere",
+      "parentClaimId": "claim_peterson_in_manosphere",
+      "stance": "opposes",
+      "text": "Peterson's statements on sex and relationships restate established social-science findings that critics misread; they are not misogyny.",
+      "claimant": {
+        "id": "claimant_jordan_b_peterson",
+        "name": "Jordan B. Peterson",
+        "kind": "person",
+        "description": "Canadian clinical psychologist and author, writing on his own blog",
+        "source": "src_peterson_enforced_monogamy_2018"
+      },
+      "madeAt": "2018-05-20",
+      "steelman": "He cites criminological and anthropological work holding that normative monogamy reduces male violence, and he explicitly rejects any coercive assignment of partners.",
+      "falsifiableBy": "Showing that his statements advocate coercive control over women, or that the literature he cites does not support his claims.",
+      "evidence": [
+        {
+          "id": "claim_peterson_not_manosphere_ev1",
+          "sourceId": "src_peterson_enforced_monogamy_2018",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Rejects state-assigned partners: \"No arbitrary dealing out of damsels to incels.\" (paragraphs 2-3 and summary list)"
+        },
+        {
+          "id": "claim_peterson_not_manosphere_ev2",
+          "sourceId": "src_psypost_scharrer_tate_2026",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Following Peterson was associated with traditional masculinity ideology in 601 boys; correlational only. (paragraph 1)"
+        }
+      ]
+    }
+  ]
+}

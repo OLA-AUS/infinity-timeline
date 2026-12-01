@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_home_pong_launch",
+  "title": "Atari's Home Pong sold by Sears as Tele-Games Pong",
+  "summary": "Atari's home version of Pong reached US shoppers through an exclusive Sears deal under the Tele-Games brand for the 1975 holiday season. Company-reported lifetime shipments (sell-in): not disclosed in sources consulted.",
+  "field": "technology",
+  "date": {
+    "earliest": 1975,
+    "latest": 1976,
+    "best": 1975.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_strong_gac_early_home"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "The Strong places the Sears exclusive in the 1975 holiday season; no exact on-sale day was found.",
+  "tags": [
+    "console",
+    "dedicated console",
+    "Atari",
+    "Sears",
+    "first-generation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-12-01"
+  }
+}

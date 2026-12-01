@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "plato_empire_1973",
+  "title": "Empire multiplayer space game appears on PLATO",
+  "summary": "John Daleske's Empire, a Star Trek-themed multiplayer strategy game for up to 30 players, appeared on the PLATO network in 1973.",
+  "field": "technology",
+  "date": {
+    "earliest": 1973,
+    "latest": 1974,
+    "best": 1973.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_massivelyop_plato",
+      "src_if50_dnd"
+    ]
+  },
+  "topicIds": [],
+  "place": "PLATO network (University of Illinois system), United States",
+  "dateNote": "Both opened sources give 1973; PLATO program dates are hard to pin down because programs were frequently rewritten.",
+  "tags": [
+    "PLATO",
+    "online multiplayer",
+    "networked game"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-12-01"
+  }
+}

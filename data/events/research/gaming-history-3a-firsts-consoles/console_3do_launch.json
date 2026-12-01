@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "console_3do_launch",
+  "title": "3DO Interactive Multiplayer launches (Panasonic FZ-1)",
+  "summary": "The first 3DO Interactive Multiplayer, built by Panasonic to The 3DO Company's specification, was released in North America in October 1993 and in Japan in March 1994. Company-reported lifetime shipments (sell-in): not disclosed in sources consulted.",
+  "field": "technology",
+  "date": {
+    "earliest": 1993.756164,
+    "latest": 1993.758904,
+    "best": 1993.757534,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cch_3do_fz1"
+    ]
+  },
+  "topicIds": [],
+  "place": "North America",
+  "dateNote": "North American release date per the Centre for Computing History; Japan followed on 20 Mar 1994.",
+  "tags": [
+    "console",
+    "CD-ROM",
+    "Panasonic",
+    "3DO",
+    "fifth-generation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-12-01"
+  }
+}

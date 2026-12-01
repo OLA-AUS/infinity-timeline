@@ -114,3 +114,9 @@ From `bundle-3e-gamergate.delta-3e-b.md` (101 pasted citation links removed). Pr
   - The ITU's revised release (12 Oct 2015) calls the UN report a "discussion paper". This bears on the withdrawal question.
   - MuckRock shows the FOIA requests behind the FBI file were filed in December 2016.
   - Breitbart reports SPJ organisers counted ten threats; Forbes relays six.
+
+## Run E part 1 (deltas to 3a and 3c, Dec 2026): hand changes at import
+- **Groups:** the delta re-sent `consoles`, `handheld_consoles` and `online_multiplayer_firsts` with ids that partly didn't exist. Each was merged with its earlier members, keeping only ids that exist.
+- **Atari 2600** (`console_atari_2600_launch`): the earlier Sep–Oct 1977 date and `src_slu_lecture` were restored, as the delta itself asked. The Strong's 30 million figure (`src_strong_wvghof_asteroids`) was added as a second source.
+- **Game & Watch** (`handheld_game_and_watch_launch`): the delta's April 1980 date was kept. The earlier sources (`src_nintendo_corp_history`, `src_nintendo_eu_history`) were kept with it. The delta's `src_nintendo_history_uk` duplicated `src_nintendo_eu_history` (same URL), so it was removed.
+- **League of Legends:** added to the `free_to_play` and `esports_history` groups.
