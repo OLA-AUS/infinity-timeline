@@ -77,6 +77,81 @@
           "note": "Following Peterson was associated with traditional masculinity ideology in 601 boys; correlational only. (paragraph 1)"
         }
       ]
+    },
+    {
+      "id": "claim_vdv_peterson_filter_bubbles",
+      "parentClaimId": "claim_peterson_in_manosphere",
+      "stance": "refines",
+      "text": "Jordan Peterson, as a public intellectual in the attention economy, can function as a creator of filter bubbles rather than furthering democracy, partly through misrepresenting 'postmodernist' thought and guru-like rhetoric.",
+      "claimant": {
+        "id": "claimant_van_de_ven_van_gemert",
+        "name": "Inge van de Ven and Ties van Gemert",
+        "kind": "person",
+        "description": "Literary and culture-studies scholars at Tilburg University, authors of a 2020/2022 Celebrity Studies article on Peterson",
+        "source": "src_vandeven_vangemert_abstract"
+      },
+      "madeAt": "2020-11-18",
+      "steelman": "Their reading of his writings and performances finds misreadings of postmodernist thought, affective staging, and an opaque style that earns him guru status. Together these could steer followers into a closed information world, which fits the 'gateway' worry without needing the word manosphere.",
+      "falsifiableBy": "Close readings showing that his accounts of postmodernist thinkers are accurate, or audience studies showing that his followers routinely consume diverse and opposing sources.",
+      "evidence": [
+        {
+          "id": "claim_vdv_peterson_filter_bubbles_ev1",
+          "sourceId": "src_vandeven_vangemert_abstract",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "The authors argue the public intellectual can act as 'a creator of filter bubbles instead of furthering democracy'. Only the abstract was read. It does not use 'manosphere', so it does not itself place Peterson in the manosphere. Later papers that attribute a 'guru of the manosphere' framing to this article were seen only in search snippets. (Abstract (Tilburg portal record))"
+        }
+      ]
+    },
+    {
+      "id": "claim_scharrer_peterson_following",
+      "parentClaimId": "claim_peterson_in_manosphere",
+      "stance": "supports",
+      "text": "Among US boys aged 13-17, following Jordan Peterson, studied alongside Andrew Tate as a prominent manosphere influencer, predicted stronger endorsement of male toughness, dominance and relationship-specific masculinity norms.",
+      "claimant": {
+        "id": "claimant_scharrer_ward_volling",
+        "name": "Erica Scharrer, L. Monique Ward and Brenda L. Volling",
+        "kind": "person",
+        "description": "Communication and psychology researchers (UMass Amherst; University of Michigan), authors of a 2026 Psychology of Men & Masculinities article",
+        "source": "src_psypost_scharrer_tate_2026"
+      },
+      "madeAt": "2026",
+      "steelman": "The survey had 601 boys and a sample balanced to national proportions. The association held after controlling for age, self-perceived masculinity and parental gender messages, so it is not just a proxy for family background.",
+      "falsifiableBy": "Longitudinal or experimental data showing that following Peterson does not precede shifts in masculinity beliefs, or replications that find no association once self-selection is modelled.",
+      "evidence": [
+        {
+          "id": "claim_scharrer_peterson_following_ev1",
+          "sourceId": "src_psypost_scharrer_tate_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "PsyPost reports that 11.6% of boys said they follow Peterson and 33.2% Tate (at least 'a little'). Peterson was a weaker predictor than Tate, and parental 'big and tough' messages were the strongest predictor. The design is cross-sectional; Scharrer: 'Our study cannot show causality'. Read through journalism only; the paper was not opened. (Paragraphs on results and statistical models)"
+        }
+      ]
+    },
+    {
+      "id": "claim_scharrer_peterson_not_antifeminine",
+      "parentClaimId": "claim_peterson_not_manosphere",
+      "stance": "refines",
+      "text": "Unlike following Andrew Tate, following Jordan Peterson did not predict anti-femininity beliefs among US teen boys, which may reflect Peterson's emphasis on self-improvement rather than overtly anti-women messaging.",
+      "claimant": {
+        "id": "claimant_scharrer_ward_volling",
+        "name": "Erica Scharrer, L. Monique Ward and Brenda L. Volling",
+        "kind": "person",
+        "description": "Authors of the 2026 Psychology of Men & Masculinities survey study of 601 US boys",
+        "source": "src_psypost_scharrer_tate_2026"
+      },
+      "madeAt": "2026",
+      "steelman": "Within the same models, Tate predicted every masculinity measure but Peterson did not predict anti-femininity. That separates Peterson's content from the overtly misogynist core of the manosphere.",
+      "falsifiableBy": "Studies with direct measures of misogyny or hostility to women finding that Peterson followers score as high as Tate followers.",
+      "evidence": [
+        {
+          "id": "claim_scharrer_peterson_not_antifeminine_ev1",
+          "sourceId": "src_psypost_scharrer_tate_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "The self-improvement explanation is the authors' suggestion as reported by PsyPost. The study did not measure hostility toward women directly. (Paragraph beginning 'When running statistical models')"
+        }
+      ]
     }
   ]
 }

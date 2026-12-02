@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "savanta_tate_poll_2023",
+  "title": "Savanta Youth Omnibus findings on views of Andrew Tate",
+  "summary": "Savanta reported that 20% of UK 16-25-year-olds viewed Tate positively and 61% negatively. Among young men, 32% were positive and 47% negative; among young women, 9% were positive and 74% negative. A majority of young men called him sexist (58%) or a misogynist (56%), and 31% called him a role model.",
+  "field": "culture",
+  "date": {
+    "earliest": 2023.432877,
+    "latest": 2023.435616,
+    "best": 2023.434247,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_savanta_tate_2023"
+    ]
+  },
+  "topicIds": [
+    "topic_manosphere_harm"
+  ],
+  "place": "United Kingdom",
+  "dateNote": "Publication date of Savanta's article. The page does not give fieldwork dates.",
+  "tags": [
+    "Andrew Tate",
+    "polling",
+    "Savanta",
+    "UK"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6b-online-culture",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  }
+}

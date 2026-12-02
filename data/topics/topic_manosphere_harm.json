@@ -7,7 +7,12 @@
   "eventIds": [
     "adolescence_netflix_2025",
     "adolescence_schools_initiative_2025",
-    "tate_romania_indictment_2023"
+    "tate_romania_indictment_2023",
+    "hnh_tate_poll_2023",
+    "mancave_tate_report_2023",
+    "savanta_tate_poll_2023",
+    "esafety_young_man_online_report_2024",
+    "myth_of_male_power_1993"
   ],
   "claims": [
     {
@@ -130,6 +135,134 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Frames manosphere grievance as 'aggrieved manhood'. (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_farrell_disposable_sex",
+      "parentClaimId": "claim_mra_grievances",
+      "stance": "supports",
+      "text": "Men are the 'disposable sex': societies train sons to be disposable in war and at work, 92 percent of workplace deaths occur to men, and very old men die by suicide far more often than very old women.",
+      "claimant": {
+        "id": "claimant_warren_farrell",
+        "name": "Warren Farrell",
+        "kind": "person",
+        "description": "US author of The Myth of Male Power (1993) and former board member of NOW New York City, described in the interview as a men's advocate",
+        "source": "src_farrell_pt_2014"
+      },
+      "madeAt": "2014-07-17",
+      "steelman": "Large and well-documented sex gaps in occupational deaths, suicide and life expectancy receive little targeted policy attention compared with gaps that disadvantage women. That asymmetry, Farrell argues, reflects indifference to male disposability.",
+      "falsifiableBy": "Official occupational-fatality and suicide statistics by sex showing no large male excess, or evidence that male-specific health and safety policy gets funding comparable to female-specific policy.",
+      "evidence": [
+        {
+          "id": "claim_farrell_disposable_sex_ev1",
+          "sourceId": "src_farrell_pt_2014",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Farrell's own figures: '92 percent of workplace deaths occur to men'; men die 5.2 years sooner; men over 85 die by suicide '1350 percent as frequently' as women over 85. These are Farrell's claims, not checked by the interviewer. (Answers to 'How are men the disposable sex?' and the follow-up on life expectancy)"
+        },
+        {
+          "id": "claim_farrell_disposable_sex_ev2",
+          "sourceId": "src_cdc_suicide_data",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Independent US data, in the CDC's own wording: the 2023 male suicide rate was 'approximately four times higher than the rate among females', and males are 50% of the population but 'nearly 80% of suicides'. The CDC also says 'People ages 85 and older had the highest rates of suicide in 2023', but gives no sex breakdown for that group, so the page does not check Farrell's 1350% over-85 figure or his 92% workplace-death figure. (Section 'Suicide rate disparities')"
+        }
+      ]
+    },
+    {
+      "id": "claim_hnh_tate_gateway",
+      "parentClaimId": "claim_manosphere_gateway",
+      "stance": "supports",
+      "text": "Consuming Andrew Tate's content often opens young men up to more extreme content, including his far-right associates and conspiracy theories.",
+      "claimant": {
+        "id": "claimant_hope_not_hate",
+        "name": "HOPE not hate",
+        "kind": "institution",
+        "description": "UK anti-fascism advocacy charity; statement by its Director of Policy, Rosie Carter",
+        "source": "src_hnh_poll_release_2023"
+      },
+      "madeAt": "2023-02-16",
+      "steelman": "Tate's reach among teenage boys is very large (79% of 16-17-year-old boys had consumed his content), and he has public links to far-right figures. Even a small rate of onward movement would therefore affect many boys.",
+      "falsifiableBy": "Platform or panel data tracking Tate viewers that show no greater later exposure to far-right or conspiracy content than matched non-viewers.",
+      "evidence": [
+        {
+          "id": "claim_hnh_tate_gateway_ev1",
+          "sourceId": "src_hnh_poll_release_2023",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Reach, not pathway: 79% of boys aged 16-17 had consumed Tate content vs 58% who had heard of Sunak; 45% of males aged 16-24 were positive and 26% negative. The poll measures exposure and attitudes, not movement to more extreme content. Advocacy source. (Bullet list 'The poll revealed' and Rosie Carter quotes)"
+        }
+      ]
+    },
+    {
+      "id": "claim_mancave_role_model_void",
+      "parentClaimId": "claim_mra_grievances",
+      "stance": "refines",
+      "text": "Tate resonates with many young men because they feel disconnected and lack healthy male role models; shutting down discussion of him will not address that root cause.",
+      "claimant": {
+        "id": "claimant_the_man_cave",
+        "name": "The Man Cave",
+        "kind": "institution",
+        "description": "Australian preventative mental-health and emotional-intelligence charity working with boys in schools",
+        "source": "src_mancave_tate_2023"
+      },
+      "madeAt": "2023-01",
+      "steelman": "Respondents' own reasons for relating to Tate (work ethic, confidence, 'defends men and traditional male values') point to unmet needs that a ban would not touch. Many respondents also gave split answers, accepting his motivation and rejecting his misogyny.",
+      "falsifiableBy": "Evidence that boys with strong offline male mentors are as likely to admire Tate as those without, or that deplatforming alone reduces his appeal.",
+      "evidence": [
+        {
+          "id": "claim_mancave_role_model_void_ev1",
+          "sourceId": "src_mancave_tate_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "92% knew of Tate; 35% agreed he is relatable; 25% agreed they look up to him as a role model (n=1,374, workshop attendees, Sept-Nov 2022). Root cause stated as 'young men lacking healthy male role models'. The charity's interpretation; Swinburne staff validated the data analysis. (Summary of Findings (p. 4), 'Digging deeper' (p. 5), Conclusion (p. 7))"
+        }
+      ]
+    },
+    {
+      "id": "claim_savanta_significant_minority",
+      "text": "Most young men see Andrew Tate's most controversial viewpoints as problematic, but there is still a significant minority that does not.",
+      "claimant": {
+        "id": "claimant_savanta",
+        "name": "Savanta",
+        "kind": "company",
+        "description": "UK market research company; article by its VP Youth, Josephine Hansom",
+        "source": "src_savanta_tate_2023"
+      },
+      "madeAt": "2023-06-08",
+      "steelman": "Clear majorities of young men call Tate sexist (58%) and his views on women problematic (64%), yet roughly a quarter to a third say his views on women (26%) or masculinity (34%) are not problematic.",
+      "falsifiableBy": "Larger or repeated youth polls showing that fewer than about one in ten young men find Tate's views on women unproblematic.",
+      "evidence": [
+        {
+          "id": "claim_savanta_significant_minority_ev1",
+          "sourceId": "src_savanta_tate_2023",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Positive view: 32% of young men, 9% of young women, 20% of all 16-25s. 31% of young men call him a role model. Sample size and fieldwork date not stated on the page. (Sections 'When we look at these results by demographic' and 'Young people may see Tate as sexist and misogynistic')"
+        }
+      ]
+    },
+    {
+      "id": "claim_esafety_tate_key_figure",
+      "text": "Andrew Tate is a key influencer figure in many young men's worlds; whether they embrace, reject or are ambivalent about him, engaging with his ideas is a central way some shape their identity as men online.",
+      "claimant": {
+        "id": "claimant_esafety_commissioner_australia",
+        "name": "eSafety Commissioner (Australia)",
+        "kind": "government",
+        "description": "Australian online-safety regulator; report written with Deakin University and QUT researchers",
+        "source": "src_esafety_young_man_online_2024"
+      },
+      "madeAt": "2024-06",
+      "steelman": "Tate came up across focus groups with a diverse sample, and the young men's responses ranged from enthusiasm to strong criticism. Engagement, not just exposure, is common.",
+      "falsifiableBy": "Representative surveys of Australian young men finding that only a small minority have engaged with Tate's content or discuss him.",
+      "evidence": [
+        {
+          "id": "claim_esafety_tate_key_figure_ev1",
+          "sourceId": "src_esafety_young_man_online_2024",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Qualitative study (117 young men, 16-21) that the report says is not representative. The data were gathered in 2023, during intense media coverage of Tate's Romanian charges, which the authors say likely coloured discussions. (Key findings, pp. 10-11; Limitations, p. 16)"
         }
       ]
     }

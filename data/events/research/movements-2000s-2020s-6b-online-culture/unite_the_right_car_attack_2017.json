@@ -2,7 +2,7 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "unite_the_right_car_attack_2017",
   "title": "Car attack on counter-protesters at Unite the Right, Charlottesville",
-  "summary": "James Alex Fields Jr. drove his car into a crowd of counter-protesters at the Unite the Right rally in Charlottesville, killing 32-year-old Heather Heyer. The DOJ's 28 Jun 2019 release quotes US Attorney Thomas T. Cullen as saying over 30 peaceful protesters were injured, while Britannica gives 19.",
+  "summary": "James Alex Fields Jr. drove his car into a crowd of counter-protesters at the Unite the Right rally in Charlottesville, killing 32-year-old Heather Heyer. Injury counts differ by source and are kept separate: the federal plea covered 28 people injured, the DOJ's sentencing release quotes over 30, NPR reported 35 and Britannica gives 19.",
   "field": "politics",
   "date": {
     "earliest": 2017.610959,
@@ -12,7 +12,9 @@
     "method": "documented",
     "sources": [
       "src_doj_fields_sentence_2019",
-      "src_britannica_alt_right"
+      "src_britannica_alt_right",
+      "src_doj_fields_plea_2019",
+      "src_npr_fields_life_2019"
     ]
   },
   "topicIds": [],
@@ -46,5 +48,6 @@
     "bundle": "movements-2000s-2020s-6b-online-culture",
     "researchedAt": "2026-12-02",
     "manualEdits": true
-  }
+  },
+  "dateNote": "Injury counts by source. DOJ plea release (27 Mar 2019): 28 counts of hate-crime acts causing bodily injury; U.S. Attorney Cullen refers to the 28 peaceful protestors injured at Fourth and Water Streets; the headline says dozens. DOJ sentencing release (28 Jun 2019): Cullen says over 30 were injured. NPR (28 Jun 2019): 35 injured. Britannica: 19. CNN and ABC snippets attribute an early '1 dead, 19 injured' to the City of Charlottesville on 12 Aug 2017, which may explain Britannica's figure (not yet opened)."
 }
