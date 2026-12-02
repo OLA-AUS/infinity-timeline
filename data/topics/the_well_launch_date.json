@@ -7,5 +7,29 @@
   "eventIds": [
     "the_well_online"
   ],
-  "claims": []
+  "claims": [
+    {
+      "id": "claim_well_founded_1985_04_01",
+      "text": "The WELL was founded on 1 April 1985 by Stewart Brand and Larry Brilliant.",
+      "claimant": {
+        "id": "claimant_the_well",
+        "name": "The WELL (then a division of Salon Media Group)",
+        "kind": "company",
+        "description": "The online community itself, in its 20th-anniversary press release",
+        "source": "src_well_pr_2005"
+      },
+      "madeAt": "2005-03-31",
+      "steelman": "An organisation's anniversary date normally comes from its own records, and marking '20 years online on April 1' implies the service went live to users that day.",
+      "falsifiableBy": "Contemporaneous 1985 evidence, such as the MicroTimes July 1985 article, Hafner's 1997 Wired reporting or Turner 2005, showing that public operation began earlier, for example in February 1985.",
+      "evidence": [
+        {
+          "id": "claim_well_founded_1985_04_01_ev1",
+          "sourceId": "src_well_pr_2005",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Organisation-reported; says it 'celebrates 20 years online on April 1' and was 'founded April 1, 1985'. (press release dated March 31, 2005, paragraphs 1 and 4)"
+        }
+      ]
+    }
+  ]
 }

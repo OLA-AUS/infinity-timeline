@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aol_ipo_1992",
+  "title": "America Online goes public",
+  "summary": "America Online completed its initial public offering on 19 March 1992, and its shares began trading on Nasdaq, according to Encyclopaedia Britannica.",
+  "field": "economics",
+  "date": {
+    "earliest": 1992.213115,
+    "latest": 1992.215847,
+    "best": 1992.214481,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_britannica_aol"
+    ]
+  },
+  "topicIds": [],
+  "place": "Vienna, Virginia, United States",
+  "dateNote": "Only one opened source (src_britannica_aol, tertiary). Two of its three statements agree on 1992: the dated sentence (March 19, 1992) and the milestone list (1992, Nasdaq). Its 'Corporate transitions' section says 'AOL went public in 1991'. An enrichment helper reports, but I did not open, a 1999 E-Commerce Times article giving the same IPO date at $11.50 a share; see openQuestions.",
+  "tags": [
+    "aol",
+    "ipo",
+    "nasdaq",
+    "online-services"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-12-02"
+  }
+}

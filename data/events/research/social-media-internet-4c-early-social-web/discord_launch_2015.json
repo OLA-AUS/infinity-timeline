@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "discord_launch_2015",
+  "title": "Discord launches",
+  "summary": "Discord, a voice and text chat app aimed at people playing games, launched on 13 May 2015 (company-reported in Discord's first-birthday blog post).",
+  "field": "technology",
+  "date": {
+    "earliest": 2015.361644,
+    "latest": 2015.364384,
+    "best": 2015.363014,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_discord_blog_2016_birthday"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Only source is Discord's own post (src_discord_blog_2016_birthday): 'Discord launched on May 13th of last year'. The post's 2016 date is inferred from its leap-year '366 days old' remark. Company-reported, with no independent confirmation opened.",
+  "tags": [
+    "discord",
+    "chat",
+    "gaming",
+    "launch",
+    "company-reported"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-12-02"
+  }
+}
