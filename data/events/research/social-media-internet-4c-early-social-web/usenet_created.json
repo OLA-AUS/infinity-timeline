@@ -1,31 +1,36 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "usenet_created",
-  "title": "Usenet created by Duke and UNC graduate students",
-  "summary": "Hauben and Hauben, drawing on Tom Truscott's own account, say the idea for Usenet came from a conversation between Truscott and Jim Ellis at Duke University in fall 1979. Steve Bellovin at UNC Chapel Hill wrote the first version as a shell script over UUCP, and Stephen Daniel later wrote A-News in C. The first sites were duke and unc, then phs at Duke's medical school; Bell Labs sites and, in summer 1980, Berkeley's ucbvax followed.",
+  "title": "Usenet (Netnews) announced to the public",
+  "summary": "Netnews, the software behind Usenet, was designed in fall 1979 by Duke graduate students Tom Truscott and Jim Ellis, with UNC graduate student Steven Bellovin writing the first implementation. It ran over UUCP on dial-up modems, with Duke as the central polling node. It was announced to the public at a Usenix meeting in Boulder, Colorado, in January 1980.",
   "field": "technology",
   "date": {
-    "earliest": 1979.665753,
-    "latest": 1981,
-    "best": 1980.332877,
-    "precision": "year",
+    "earliest": 1980,
+    "latest": 1980.084699,
+    "best": 1980.04235,
+    "precision": "month",
     "method": "documented",
     "sources": [
-      "src_hauben_netizens_usenet"
+      "src_hauben_netizens_usenet",
+      "src_bellovin_2025_netnews"
     ]
   },
   "topicIds": [],
-  "place": "Durham and Chapel Hill, North Carolina, United States",
-  "dateNote": "Hauben and Hauben say 'Usenet was born in 1979' and date the idea to fall 1979; the first links ran in early 1980 and Berkeley joined in summer 1980. The range covers 1979-80. The public announcement is placed at the January 1980 Usenix meeting in Boulder, Colorado, by Steven M. Bellovin's 'Netnews: The Origin Story' (cs.columbia.edu; seen only as search text, not opened by the lead), so it is not used as the event date (see openQuestions).",
+  "place": "Durham and Chapel Hill, North Carolina, United States (announced at Boulder, Colorado)",
+  "dateNote": "Bellovin (src_bellovin_2025_netnews), one of its designers, dates the design to fall 1979 and the public announcement to a Usenix meeting in Boulder, Colorado, in January 1980; he gives no day. Hauben and Hauben (src_hauben_netizens_usenet) say 'Usenet was born in 1979', with the first links in early 1980.",
   "tags": [
     "usenet",
     "uucp",
     "newsgroups",
-    "unix"
+    "unix",
+    "netnews",
+    "pre-web",
+    "online-community"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "social-media-internet-4c-early-social-web",
-    "researchedAt": "2026-12-02"
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
   }
 }

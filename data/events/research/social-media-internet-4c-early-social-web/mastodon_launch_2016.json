@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mastodon_launch_2016",
+  "title": "Mastodon publicly launched",
+  "summary": "Eugen Rochko started Mastodon, open-source decentralized microblogging software, in 2016 and had been developing it since March 2016. Rochko's 2018 blog retrospective says it was first announced to the public on Hacker News on 6 October 2016, when mastodon.social, then the only server, had 45 registered users. The project's About page dates the first public launch to October 2016.",
+  "field": "technology",
+  "date": {
+    "earliest": 2016.759563,
+    "latest": 2016.765027,
+    "best": 2016.762295,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_joinmastodon_about",
+      "src_mastodon_blog_2018_anniversary"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Development began in March 2016 and the public launch came in October 2016. The 6 Oct 2016 date comes from Rochko's 2018 blog retrospective (src_mastodon_blog_2018_anniversary), and the month from joinmastodon.org/about (src_joinmastodon_about); both are project-reported by the same organisation, so they count as one source. An enrichment helper reports, but I did not open, that the HN Show HN item 12646083 shows 'Oct 5, 2016'. The range covers both dates until that is verified. Rochko's Patreon post of 8 Oct 2016 ('Show HN and trending on Product Hunt, GitHub') says he had posted the Show HN in the last few days, consistent with 5–6 Oct (seen via web search at import).",
+  "tags": [
+    "mastodon",
+    "fediverse",
+    "decentralized",
+    "microblogging",
+    "open-source"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  }
+}
