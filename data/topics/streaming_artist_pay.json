@@ -13,7 +13,8 @@
     "living_wage_for_musicians_act_2025",
     "riaa_2024_streaming_84_percent",
     "spotify_q3_2026_306m_subscribers",
-    "riaa_2025_vinyl_cd_wholesale"
+    "riaa_2025_vinyl_cd_wholesale",
+    "spotify_launch_2008"
   ],
   "claims": [
     {
@@ -253,6 +254,48 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "CMA saw no competition fix; split of revenues left as 'a matter for Government'. (paras. 6–7)"
+        },
+        {
+          "id": "claim_dcms_streaming_reset_ev3",
+          "sourceId": "src_f_dcms_hc50_ch2",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Conclusion text: 'Streaming needs a complete reset.' (HC 50 para 41)"
+        },
+        {
+          "id": "claim_dcms_streaming_reset_ev4",
+          "sourceId": "src_f_dcms_hc50_ch2",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Revenue split after VAT: services about 30% (AIM: closer to 35%), master rightsholders about 55% and song rightsholders about 15% of the gross revenue pot. (HC 50 para 26)"
+        },
+        {
+          "id": "claim_dcms_streaming_reset_ev5",
+          "sourceId": "src_f_dcms_hc50_ch3",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Bolded conclusion. (HC 50 para 58)"
+        },
+        {
+          "id": "claim_dcms_streaming_reset_ev6",
+          "sourceId": "src_f_dcms_hc50_ch3",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Para 42: Ivors Academy/MU member survey, 82% of professional musicians made under GBP 200 from streaming in 2019. Para 44: royalty 20-24% for an emerging artist on a standard deal. (HC 50 paras 42, 44)"
+        },
+        {
+          "id": "claim_dcms_streaming_reset_ev7",
+          "sourceId": "src_f_dcms_hc50_ch3",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Recommendation text; para 69 also recommends exploring ER for digital consumption. (HC 50 paras 76-77)"
+        },
+        {
+          "id": "claim_dcms_streaming_reset_ev8",
+          "sourceId": "src_f_dcms_hc50_ch3",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Song rightsholders 'not effectively remunerated'; parity of song and recording. (HC 50 para 88)"
         }
       ]
     },
@@ -292,6 +335,134 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "Company-reported: 'more than 1,500 artists generated over $1 million' in 2025. (Takeaway 3)"
+        }
+      ]
+    },
+    {
+      "id": "claim_ipo_2021_per_stream_rates",
+      "parentClaimId": "claim_umaw_penny_per_stream",
+      "stance": "refines",
+      "text": "IPO-commissioned report (p. 17, finding 24): average UK per-stream revenue for 2012-2019 was stable at around GBP 0.011. About GBP 0.006 goes to recording rights-holders, about GBP 0.002 to publishing rights-holders and about GBP 0.004 is retained by DSPs. Finding 25 equates this to about GBP 6,000 per million streams for recording rights-holders; industry sources say GBP 4,000-5,000. Artists' shares depend on contracts.",
+      "claimant": {
+        "id": "claimant_hesmondhalgh_et_al",
+        "name": "David Hesmondhalgh, Richard Osborne, Hyojung Sun and Kenny Barr (for the UK Intellectual Property Office)",
+        "kind": "person",
+        "description": "Academic research team; report commissioned by the UK IPO, September 2021",
+        "source": "src_ipo_mce_2021"
+      },
+      "madeAt": "2021-09",
+      "steelman": "The authors stress (p. 25) that services do not actually pay a per-stream rate. Per-stream figures are retrospective calculations that fall as streams grow, even when total payments rise.",
+      "falsifiableBy": "Audited UK royalty statements showing materially different average per-stream payouts to recording rights-holders for 2012-2019.",
+      "evidence": [
+        {
+          "id": "claim_ipo_2021_per_stream_rates_ev1",
+          "sourceId": "src_ipo_mce_2021",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Calculated from published UK trade revenues. (p. 17, Executive Summary findings 24-25)"
+        },
+        {
+          "id": "claim_ipo_2021_per_stream_rates_ev2",
+          "sourceId": "src_ipo_mce_2021",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Per-stream rate is a retrospective calculation, not how DSPs pay. (p. 25, section 1.2)"
+        }
+      ]
+    },
+    {
+      "id": "claim_ipo_2021_creator_earnings_trends",
+      "parentClaimId": "claim_lwma_streaming_underpays",
+      "stance": "refines",
+      "text": "IPO-commissioned report, pp. 15-16: recording-side creator earnings were GBP 220m in 2008 (GBP 296m in 2019 terms) and GBP 300m in 2019, back to 2008 levels. Over the same period the record companies' remainder fell 19%. But featured artists' and producers' income from physical, download and streaming was GBP 205m in both 2000 and 2019, a 41% real-terms fall; record company revenue from these sources fell 51%.",
+      "claimant": {
+        "id": "claimant_hesmondhalgh_et_al",
+        "name": "David Hesmondhalgh, Richard Osborne, Hyojung Sun and Kenny Barr (for the UK Intellectual Property Office)",
+        "kind": "person",
+        "description": "Academic research team; IPO-commissioned report",
+        "source": "src_ipo_mce_2021"
+      },
+      "madeAt": "2021-09",
+      "steelman": "Measured from 2008, the streaming era has held creators' recording-rights earnings steady while labels' share fell. Measured from 2000, both creators and labels earn far less in real terms, so the shrinking pie, not only its division, matters.",
+      "falsifiableBy": "Contract-level royalty data showing average royalty rates differ materially from those the authors assume.",
+      "evidence": [
+        {
+          "id": "claim_ipo_2021_creator_earnings_trends_ev1",
+          "sourceId": "src_ipo_mce_2021",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Based on average royalty rates outlined in the report; inflation-adjusted to 2019. (pp. 15-16, findings 14-16 and 20-21)"
+        },
+        {
+          "id": "claim_ipo_2021_creator_earnings_trends_ev2",
+          "sourceId": "src_ipo_mce_2021",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "About 52% of total streaming revenues (after VAT) goes to recording rights-holders. (p. 14, finding 10)"
+        }
+      ]
+    },
+    {
+      "id": "claim_ipo_2021_survey_incomes",
+      "parentClaimId": "claim_spotify_streaming_sustains_careers",
+      "stance": "refines",
+      "text": "IPO-commissioned survey (pp. 18-19): 37% of UK musicians earned GBP 5,000 or less from music in 2019, 47% under GBP 10,000 and 62% GBP 20,000 or less. Median income was GBP 51,816 for current major-label artists and GBP 12,944 for self-releasers. About one million UK streams a month may be a rough minimum for a sustainable living; 1,723 artists reached one million UK streams in October 2020.",
+      "claimant": {
+        "id": "claimant_hesmondhalgh_et_al",
+        "name": "David Hesmondhalgh, Richard Osborne, Hyojung Sun and Kenny Barr (for the UK Intellectual Property Office)",
+        "kind": "person",
+        "description": "Academic research team; survey run by AudienceNet with over 700 valid responses",
+        "source": "src_ipo_mce_2021"
+      },
+      "madeAt": "2021-09",
+      "steelman": "The authors say (p. 18, finding 30) there is no evidence of a time when recorded music supported large numbers of musicians. They also note (p. 15, finding 11) that 52% now self-release, reaching audiences in ways not possible before.",
+      "falsifiableBy": "Tax or administrative earnings data contradicting the self-reported survey distribution; the authors call surveys the 'least worst' method.",
+      "evidence": [
+        {
+          "id": "claim_ipo_2021_survey_incomes_ev1",
+          "sourceId": "src_ipo_mce_2021",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Self-reported 2019 earnings; 720 UK artists estimated as a very rough translation of 1,723. (p. 18, findings 26-29; p. 19, findings 33-34)"
+        }
+      ]
+    },
+    {
+      "id": "claim_mira_2018_streaming_share",
+      "parentClaimId": "claim_spotify_streaming_sustains_careers",
+      "stance": "refines",
+      "text": "MIRA 2018 survey of 1,227 US musicians: 28.1% earned streaming royalties in 2017, but streaming was 1.5% of average music-related income (median $100 among earners). Live performance was 41.6%, earned by 80.8%. The median respondent earned $21,300 from music, and 61% said music income did not cover living expenses.",
+      "claimant": {
+        "id": "claimant_mira",
+        "name": "Music Industry Research Association (Alan B. Krueger and Ying Zhen)",
+        "kind": "institution",
+        "description": "MIRA, a nonprofit industry-research association, with the Princeton University Survey Research Center, in partnership with MusiCares",
+        "source": "src_f_mira_2018_report"
+      },
+      "madeAt": "2018-06-19",
+      "steelman": "The sample was drawn largely from MusiCares clients and skews older, more educated and higher-income than ACS musicians (pp. 2, 13-14). The 2017 data predate later US streaming growth, so streaming's share may now be higher.",
+      "falsifiableBy": "A representative (probability-sampled) survey of US musicians showing a materially larger streaming share of music income.",
+      "evidence": [
+        {
+          "id": "claim_mira_2018_streaming_share_ev1",
+          "sourceId": "src_f_mira_2018_report",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Table 1 covers up to 787 observations; p. 3 gives median $21,300 music-related income; p. 4 gives 61% insufficient. (Table 1 (unnumbered page after p. 17); pp. 3-4)"
+        },
+        {
+          "id": "claim_mira_2018_streaming_share_ev2",
+          "sourceId": "src_ipo_mce_2021",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "IPO report summarises MIRA (1.5% streaming; 28% earned from it) but its '$20,000-$25,000' median is the ACS 2012-16 benchmark per MIRA p. 3, not the MIRA sample. (pp. 32-33)"
+        },
+        {
+          "id": "claim_mira_2018_streaming_share_ev3",
+          "sourceId": "src_f_psrc_mira_2018_page",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Confirms sample size and field dates. (landing page)"
         }
       ]
     }
