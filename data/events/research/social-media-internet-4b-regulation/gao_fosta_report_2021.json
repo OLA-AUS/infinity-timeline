@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gao_fosta_report_2021",
+  "title": "GAO-21-385 finds FOSTA's new criminal provision used once",
+  "summary": "GAO reported that DOJ brought at least 11 criminal cases from 2014 through 2020 against those who control online commercial-sex platforms, but only one under FOSTA section 3. No criminal restitution had been sought under section 3. The one civil suit citing section 3, filed in November 2020, was dismissed in March 2021 without damages being awarded. DOJ officials said prosecutors had success using other statutes. GAO also found that after April 2018 platforms moved overseas and the market fragmented, making evidence harder to gather.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.413699,
+    "latest": 2021.49589,
+    "best": 2021.454795,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "pl115_164_fosta"
+    ]
+  },
+  "topicIds": [
+    "section_230_fit_for_purpose"
+  ],
+  "links": [
+    {
+      "to": "fosta_sesta_signed_2018",
+      "type": "response_to",
+      "note": "FOSTA itself required the GAO review of restitution and civil damages.",
+      "sources": [
+        "pl115_164_fosta"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "The opened Highlights PDF is dated June 2021; GAO's product page for GAO-21-385 gives 'Published: Jun 21, 2021. Publicly Released: Jun 21, 2021.'",
+  "tags": [
+    "section-230",
+    "fosta-sesta",
+    "evaluation",
+    "gao"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-12-02"
+  }
+}

@@ -104,3 +104,19 @@ Re-importing either delta rewrites these files, so re-apply the following.
 - **Groups:** LinkedIn, Reddit, Twitter's public opening, Tumblr and WhatsApp were also added to the existing `social_platform_launches` group, as well as the delta's own two groups.
 - **`the_well_launch_date`:** the topic has no claims yet. Neither February nor 1 April 1985 came from an opened page.
 - **After CI:** the Forbes India link answered 404 (also when percent-encoded), so `src_forbes_2014_whatsapp` now points to Forbes's own 19 Feb 2014 profile by Parmy Olson, which gives the 24 Feb 2009 incorporation in California.
+
+## Run D part 2 (4b Section 230, Dec 2026)
+- **Events already on file under other ids** were merged into the existing events (sources added, dateNote replaced by the fuller 2 Dec 2026 status) and the new copies removed:
+  - `eo_13925_signed_2020` → `eo_13925_2020`. It now has an end date (revoked 14 May 2021); revival after EO 14148 is still unresolved.
+  - `eo_14029_revokes_2021` → `eo_14029_revokes_13925_2021`. End date 20 Jan 2025.
+  - `sunset_section_230_act_introduced_2025` → `sunset_section_230_act_2025`. It got the BILLSTATUS status and the identical H.R.10332.
+  - `cda_section_230_enacted` → `section_230_enacted` (link target).
+- **Duplicate sources:** `fr_eo13925_2020` → `src_eo_13925` and `fr_eo14148_2025` → `src_eo_14148` (same URLs). Their notes were appended.
+- **Topic:** the delta's `section_230_reform` is `section_230_fit_for_purpose`. Six new events and five claims were added to it by hand:
+  - EFF (keep).
+  - Trump EO 13925 (narrow).
+  - Congress on FOSTA (carve-out), with GAO refining it.
+  - Hageman (sunset), as a child of Graham's repeal claim.
+  - The delta's combined Graham+Hageman claim was split. Graham's repeal claim already existed, so it got two new evidence items (BILLSTATUS for, GAO against).
+- **Links** to Section 230's enactment were added by hand (the importer drops links whose end isn't re-sent).
+- **`twitter_v_taamneh`** kept its earlier sources, topic and link to Gonzalez, and gained the slip-opinion PDF.

@@ -11,7 +11,13 @@
     "eo_14029_revokes_13925_2021",
     "twitter_v_taamneh",
     "gonzalez_v_google",
-    "sunset_section_230_act_2025"
+    "sunset_section_230_act_2025",
+    "eo_14148_rescissions_2025",
+    "eo_14149_free_speech_2025",
+    "fosta_sesta_signed_2018",
+    "gao_fosta_report_2021",
+    "earn_it_act_introduced_2020",
+    "hageman_sunset_to_reform_2025"
   ],
   "claims": [
     {
@@ -162,6 +168,20 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Reform advocates still credit it: 'Section 230 immunity has enabled innovation and expression'. (abstract)"
+        },
+        {
+          "id": "claim_230_repeal_ev_gao",
+          "sourceId": "pl115_164_fosta",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Indirect: the one enacted narrowing of 230 produced few prosecutions and pushed platforms offshore, suggesting liability changes may not deliver the intended accountability. (GAO-21-385 Highlights)"
+        },
+        {
+          "id": "claim_230_repeal_ev_billstatus",
+          "sourceId": "govinfo_billstatus_s3546",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Shows the position and its bipartisan sponsorship (10 senators), not evidence for its merits; the bill remains in committee. (Titles; sponsors)"
         }
       ]
     },
@@ -206,6 +226,146 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "DOJ proposed a 'legislative package to reform Section 230'. (page introduction)"
+        }
+      ]
+    },
+    {
+      "id": "claim_keep_230_eff",
+      "text": "Section 230 should be kept: it protects ordinary users' freedom of expression by shielding the intermediaries they rely on, and sunsetting or repealing it would hurt users and smaller services more than Big Tech.",
+      "claimant": {
+        "id": "claimant_electronic_frontier_foundation",
+        "name": "Electronic Frontier Foundation",
+        "kind": "institution",
+        "description": "US digital-rights nonprofit that litigates and lobbies to keep Section 230. Donor-funded; its funding was not checked on an opened page.",
+        "source": "eff_sunset_2024"
+      },
+      "madeAt": "2024-05-20",
+      "steelman": "Without immunity for third-party content, any host of user speech faces costly suits over what others post. Large incumbents can absorb those suits and heavy pre-screening; new and small services cannot, so liability would push removal of lawful speech and entrench the biggest firms.",
+      "falsifiableBy": "Evidence that a narrowing of 230 (e.g. the FOSTA carve-out) left lawful user speech and the number of small hosting services unchanged, or reduced the targeted harm without more over-removal.",
+      "evidence": [
+        {
+          "id": "claim_keep_230_eff_ev1",
+          "sourceId": "eff_sunset_2024",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Claimant's own statement; advocacy, not independent evidence. (Page description)"
+        },
+        {
+          "id": "claim_keep_230_eff_ev2",
+          "sourceId": "eff_cda230_issue",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Claimant's own issue page; advocacy. (Page description)"
+        },
+        {
+          "id": "claim_keep_230_eff_ev3",
+          "sourceId": "pl115_164_fosta",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Independent GAO evidence that the one enacted carve-out was little used (one section-3 case, no restitution, no civil damages by early 2021) while platforms moved overseas. (Highlights, What GAO Found)"
+        }
+      ]
+    },
+    {
+      "id": "claim_reform_230_eo13925",
+      "text": "Large platforms that censor viewpoints act as content creators rather than passive bulletin boards, so Section 230 protection should be read narrowly for them.",
+      "claimant": {
+        "id": "claimant_donald_j_trump",
+        "name": "Donald J. Trump",
+        "kind": "government",
+        "description": "US President; position stated in Executive Order 13925 (2020), revoked in 2021; its status after 2025 is unresolved.",
+        "source": "src_eo_13925"
+      },
+      "madeAt": "2020-05-28",
+      "steelman": "Section 230(c)(2) protects 'good faith' moderation of objectionable material. Moderation that is pretextual, or departs from a platform's stated terms, is arguably outside that protection; dominant platforms shape public debate, so a narrow reading would make them accountable for viewpoint-based removals.",
+      "falsifiableBy": "Systematic evidence that moderation by large platforms is not viewpoint-skewed, or courts consistently holding that 230(c)(1) protects removal decisions regardless of good faith.",
+      "evidence": [
+        {
+          "id": "claim_reform_230_eo13925_ev1",
+          "sourceId": "src_eo_13925",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Claimant's own text; a government position, not evidence of bias. (Sec. 1, Policy)"
+        }
+      ]
+    },
+    {
+      "id": "claim_reform_230_fosta_congress",
+      "text": "Section 230 was never intended to protect websites that facilitate prostitution or sex-trafficking ads, so a statutory carve-out is warranted.",
+      "claimant": {
+        "id": "claimant_united_states_congress",
+        "name": "United States Congress",
+        "kind": "government",
+        "description": "Sense of Congress enacted with FOSTA-SESTA (Pub. L. 115-164, sec. 2), 11 Apr 2018.",
+        "source": "lii_47usc230"
+      },
+      "madeAt": "2018-04-11",
+      "steelman": "Broad readings of 230 let sites that knowingly profited from trafficking ads avoid civil suits by victims and state prosecutions; a narrow carve-out tied to existing federal crimes restores accountability without touching ordinary user speech.",
+      "falsifiableBy": "Evidence that after 2018 victims recovered no more through civil claims and prosecutions did not rise, while ads simply moved overseas.",
+      "evidence": [
+        {
+          "id": "claim_reform_230_fosta_congress_ev1",
+          "sourceId": "lii_47usc230",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Claimant's own statutory finding. (Statutory Notes, Sense of Congress)"
+        },
+        {
+          "id": "claim_reform_230_fosta_congress_ev2",
+          "sourceId": "pl115_164_fosta",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Independent: one section-3 prosecution and no civil damages awarded by March 2021; DOJ preferred other statutes; platforms relocated overseas. (Highlights, What GAO Found)"
+        }
+      ]
+    },
+    {
+      "id": "claim_fosta_little_used_gao",
+      "parentClaimId": "claim_reform_230_fosta_congress",
+      "stance": "refines",
+      "text": "In its first three years FOSTA's new criminal provision was used in one federal case; no restitution was sought and no civil damages were awarded under it, and prosecutors relied on other statutes.",
+      "claimant": {
+        "id": "claimant_u_s_government_accountability_office",
+        "name": "U.S. Government Accountability Office",
+        "kind": "government",
+        "description": "Congressional audit agency; the review was required by FOSTA itself.",
+        "source": "pl115_164_fosta"
+      },
+      "madeAt": "2021-06-21",
+      "steelman": "The carve-out's main effect may have been to shut or move platforms rather than to produce prosecutions or recoveries; judging it only by case counts may understate deterrence.",
+      "falsifiableBy": "Later DOJ or court data showing substantial section-3 prosecutions, restitution or civil awards after 2021.",
+      "evidence": [
+        {
+          "id": "claim_fosta_little_used_gao_ev1",
+          "sourceId": "pl115_164_fosta",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Primary government finding; covers 2014-2020 and status to March 2021 only. (Highlights, What GAO Found)"
+        }
+      ]
+    },
+    {
+      "id": "claim_230_sunset_hageman",
+      "parentClaimId": "claim_230_repeal",
+      "stance": "refines",
+      "text": "Section 230 should be given a sunset date to force Congress to reform the broad authorities it has granted to Big Tech.",
+      "claimant": {
+        "id": "claimant_harriet_hageman",
+        "name": "Harriet Hageman",
+        "kind": "government",
+        "description": "US Representative (R-WY); introduced the Sunset to Reform Section 230 Act in Dec 2025.",
+        "source": "hageman_pr_2025"
+      },
+      "madeAt": "2025-12-16",
+      "steelman": "The 1996 shield was written for a young industry and now protects some of the world's most powerful firms; a deadline forces Congress to write rules for today's platforms instead of leaving it to judges.",
+      "falsifiableBy": "Congress again failing to pass any replacement once a deadline is set, or evidence that a lapse mainly increases removal of lawful speech and suits against small services.",
+      "evidence": [
+        {
+          "id": "claim_230_sunset_hageman_ev1",
+          "sourceId": "hageman_pr_2025",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Claimant's own statement. (Page description)"
         }
       ]
     }

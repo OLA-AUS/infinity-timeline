@@ -12,14 +12,15 @@
     "method": "documented",
     "sources": [
       "src_s3546",
-      "src_durbin_graham_2025"
+      "src_durbin_graham_2025",
+      "govinfo_billstatus_s3546"
     ]
   },
   "topicIds": [
     "section_230_fit_for_purpose"
   ],
   "place": "Washington, D.C., United States",
-  "dateNote": "Bill text dated 17 Dec 2025; sponsors' press release dated 18 Dec 2025. As introduced, not enacted; status after Dec 2025 not checked.",
+  "dateNote": "Bill text dated 17 Dec 2025; sponsors' press release dated 18 Dec 2025. As introduced, not enacted; status after Dec 2025 not checked. Status as of 2 Dec 2026 (govinfo BILLSTATUS, file updated 22 Sep 2026): read twice and referred to Senate Commerce, no other action; CRS lists H.R.10332 (referred to House Energy and Commerce, 10 Sep 2026) as an identical bill. Nine original cosponsors: Durbin, Grassley, Whitehouse, Hawley, Klobuchar, Blackburn, Blumenthal, Moody, Welch.",
   "tags": [
     "section-230",
     "repeal-proposal"
@@ -27,6 +28,17 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "social-media-internet-4b-regulation",
-    "researchedAt": "2026-11-30"
-  }
+    "researchedAt": "2026-11-30",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "section_230_enacted",
+      "type": "response_to",
+      "note": "Bill to repeal Section 230 outright.",
+      "sources": [
+        "govinfo_billstatus_s3546"
+      ]
+    }
+  ]
 }

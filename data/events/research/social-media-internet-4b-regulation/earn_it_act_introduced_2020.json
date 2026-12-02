@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "earn_it_act_introduced_2020",
+  "title": "EARN IT Act introduced in the Senate (S.3398); reintroduced 2022 and 2023, never passed",
+  "summary": "The EARN IT Act would limit Section 230 protection for claims under child sexual exploitation laws. The Senate Judiciary Committee advanced it in three Congresses: S.3398 (reported 20 Jul 2020), S.3538 (ordered reported 10 Feb 2022) and S.1207 (reported 15 May 2023). No version received a Senate floor vote, and the House companions never left committee.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.174863,
+    "latest": 2020.177596,
+    "best": 2020.17623,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "govinfo_billstatus_s3398",
+      "govinfo_billstatus_s3538",
+      "govinfo_billstatus_s1207"
+    ]
+  },
+  "topicIds": [
+    "section_230_fit_for_purpose"
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "Introduced 5 Mar 2020 (S.3398, 116th). S.3538 introduced 31 Jan 2022 with identical House bill H.R.6544. S.1207 introduced 19 Apr 2023, with related House bill H.R.2732 last referred 26 Apr 2024. All dates from govinfo BILLSTATUS files. A 119th-Congress version was not confirmed from an opened source.",
+  "tags": [
+    "section-230",
+    "earn-it-act",
+    "child-safety",
+    "bill"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "section_230_enacted",
+      "type": "response_to",
+      "note": "Proposed narrowing of Section 230 for child-exploitation claims.",
+      "sources": [
+        "govinfo_billstatus_s3398"
+      ]
+    }
+  ]
+}

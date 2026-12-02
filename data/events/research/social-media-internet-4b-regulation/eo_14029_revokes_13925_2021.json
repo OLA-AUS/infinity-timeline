@@ -11,14 +11,16 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_eo_14029"
+      "src_eo_14029",
+      "fr_eo14029_2021",
+      "src_eo_14148"
     ]
   },
   "topicIds": [
     "section_230_fit_for_purpose"
   ],
   "place": "Washington, D.C., United States",
-  "dateNote": "Signed 14 May 2021; published in the Federal Register 19 May 2021. On 20 Jan 2025 EO 14148 revoked EO 14029 itself (src_eo_14148); whether that revived EO 13925 is not stated in the text checked.",
+  "dateNote": "Signed 14 May 2021; published 19 May 2021 at 86 FR 27025. Itself revoked by EO 14148 Sec. 2(gg) on 20 Jan 2025 (end date). (Merged at the Run D part 2 import: the delta sent this event as eo_14029_revokes_2021.)",
   "tags": [
     "section-230",
     "executive-order"
@@ -28,5 +30,15 @@
     "bundle": "social-media-internet-4b-regulation",
     "researchedAt": "2026-12-01",
     "manualEdits": true
+  },
+  "end": {
+    "earliest": 2025.052055,
+    "latest": 2025.054795,
+    "best": 2025.053425,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_eo_14148"
+    ]
   }
 }

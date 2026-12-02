@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "eo_14148_rescissions_2025",
+  "title": "Trump's Executive Order 14148 rescinds Biden orders, including EO 14029",
+  "summary": "On his first day back in office Trump revoked a long list of Biden-era orders. Item (gg) is EO 14029, the order that had revoked EO 13925. EO 14148 contains no statement on whether orders revoked by the listed orders are restored.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.052055,
+    "latest": 2025.054795,
+    "best": 2025.053425,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_eo_14148",
+      "yalejreg_rosen_2025"
+    ]
+  },
+  "topicIds": [
+    "section_230_fit_for_purpose"
+  ],
+  "links": [
+    {
+      "to": "eo_14029_revokes_13925_2021",
+      "type": "response_to",
+      "note": "EO 14148 Sec. 2(gg) revokes EO 14029; whether this restores EO 13925 is unresolved.",
+      "sources": [
+        "src_eo_14148"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "Signed 20 Jan 2025; published 28 Jan 2025 at 90 FR 8237 (FederalRegister.gov).",
+  "tags": [
+    "executive-order",
+    "rescission"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-12-02"
+  }
+}
