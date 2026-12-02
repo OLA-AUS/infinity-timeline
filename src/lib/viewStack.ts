@@ -7,6 +7,8 @@
 // Choosing Years / Months / Weeks / Days on the scale bar puts a unit step on top
 // (replacing a unit step that's already there). Clicking a breadcrumb step goes back to
 // it; Collapse pops the top step; Continue slides the top window along by its own length.
+// Scrolling past either edge of the top window does the same on its own: the block of the
+// same size that the camera is heading into opens (1830s → 1840s, or → 1820s going back).
 //
 // Every change also says where the camera should end up — its *anchor*:
 //   • scale bar   → the selected event's date if one is selected, otherwise the start of
@@ -16,6 +18,7 @@
 //   • expand      → the first event of the cluster
 //   • back / collapse / Full river / Period → wherever the camera is now (it doesn't move in time)
 //   • Continue    → the same place in the next (or previous) window
+//   • scrolling past an edge → the moment the camera was heading for, in the new block
 // The animation itself is in src/lib/cameraAnchor.ts (transitionPose).
 // Everything here is plain data in, data out, so it's tested directly (viewStack.test.ts).
 import type { Year } from '../types';
@@ -153,6 +156,35 @@ export function continueWindow(stack: ViewStack, dir: 1 | -1): ViewChange | null
   const shift = dir * (w.end - w.start);
   const moved: TimeWindow = { ...w, start: w.start + shift, end: w.end + shift };
   return { stack: [...stack.slice(0, -1), { window: moved }], anchor: { camera: true, shift } };
+}
+
+/** How far past an edge (as a share of the window) the camera must head before the next block opens. */
+export const FOLLOW_MARGIN = 0.005;
+
+/**
+ * Scrolling past the open block: when the camera is heading for a moment outside the top
+ * window, open the block of the same kind that contains that moment and fly there. 1830s →
+ * 1840s going forward or → 1820s going back; at Months, 1941 → 1942; at Days, a real month
+ * (so March gets its 31 days). An expanded period, or a Days window made from a short period,
+ * slides by whole lengths of itself instead. Returns null while the moment is still inside
+ * the window (give or take FOLLOW_MARGIN), and on the full river.
+ */
+export function followTarget(stack: ViewStack, year: Year): ViewChange | null {
+  const w = currentWindow(stack);
+  if (!w) return null;
+  const len = w.end - w.start;
+  const margin = len * FOLLOW_MARGIN;
+  if (year >= w.start - margin && year <= w.end + margin) return null;
+  let moved: TimeWindow;
+  const calendar = w.level !== 'period' ? unitWindow(w.level as 'years' | 'months' | 'weeks' | 'days', w.start + len / 2) : null;
+  const near = (a: number, b: number) => Math.abs(a - b) < 1e-6;
+  if (calendar && near(calendar.start, w.start) && near(calendar.end, w.end)) {
+    moved = unitWindow(w.level as 'years' | 'months' | 'weeks' | 'days', year);
+  } else {
+    const shift = Math.floor((year - w.start) / len) * len;
+    moved = { ...w, start: w.start + shift, end: w.end + shift };
+  }
+  return { stack: [...stack.slice(0, -1), { window: moved }], anchor: { at: year } };
 }
 
 /** For "fly to" (search, jumps): the level a date's precision deserves, anchored on the date. */

@@ -47,12 +47,12 @@ Computed, never stored: `src/lib/importance.ts → eventImportance()` returns a 
 `src/lib/viewStack.ts` holds the breadcrumb, a stack of steps starting at the full river:
 - **Expanding a cluster** pushes a period from its first to last event with 5% padding each side, anchored on the first event. Expanding inside a period pushes another.
 - **Choosing a level** from the scale bar: Full river resets the stack; Period goes back to the innermost period; Years/Months/Weeks/Days replace any unit step on top. The anchor is the selected event's date if there is one, otherwise the start of the current unit (`unitStart`).
-- **Going back** (a breadcrumb step, Collapse) keeps the camera at the same moment. **Continue** slides the top window by its own length and moves the camera by the same amount.
+- **Going back** (a breadcrumb step, Collapse) keeps the camera at the same moment. **Continue** slides the top window by its own length and moves the camera by the same amount. **Scrolling past an edge** of the top window does the same on its own: the block the camera is heading into opens (1830s → 1840s going forward, → 1820s going back; a real month at Days, whole lengths for an expanded period) and the camera lands where it was heading (`followTarget`).
 
 `src/lib/cameraAnchor.ts` animates the camera between levels:
 - **No jumps:** the first frame is exactly where the camera already was; each frame the anchor moment slides towards its target and the distance between camera and anchor shrinks to nothing.
 - **Sideways:** the river's wiggle depends only on the year. The camera and the point it looks at carry small sideways corrections (`latC`, `latL`) from where they started, which ease to zero, so the camera ends centred on the river at its anchor.
-- **Tested:** cluster expansion lands on the first event; scale-bar levels land on their anchors; nested expand and collapse end at the right moment; Continue shifts by exactly the window's length.
+- **Tested:** cluster expansion lands on the first event; scale-bar levels land on their anchors; nested expand and collapse end at the right moment; Continue shifts by exactly the window's length; scrolling past an edge opens the right neighbouring block.
 
 ## Links between events
 **EventLink** — `{ id, from, to, type, note?, sources[], origin, claimantId?, wellSourced, agree, demo? }` in `Dataset.links`. Read it as *FROM type TO*:
