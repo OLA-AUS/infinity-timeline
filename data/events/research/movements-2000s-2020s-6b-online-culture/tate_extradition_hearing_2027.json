@@ -1,32 +1,37 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "tate_extradition_hearing_2027",
-  "title": "Tate brothers' final extradition hearings scheduled (January 2027)",
-  "summary": "Andrew and Tristan Tate's final extradition hearings in Miami are scheduled for mid-January 2027, CBS Miami reported. Reuters (Luc Cohen) puts Andrew's on 14 January and Tristan's on 15 January, before Magistrate Judge Lauren Louis. These hearings decide extradition certification, not guilt, and the UK charges remain untried.",
-  "field": "politics",
+  "title": "Final extradition hearings for Andrew and Tristan Tate scheduled",
+  "summary": "Final US extradition hearings on the UK's request are scheduled before Magistrate Judge Lauren Louis in Miami: Andrew Tate on 14 Jan 2027 and Tristan Tate on 15 Jan 2027. At these hearings the court decides whether the UK request meets the legal criteria for extradition. This is a scheduled future event, not an outcome. The brothers deny the UK charges.",
+  "field": "culture",
   "date": {
-    "earliest": 2027,
-    "latest": 2027.084932,
-    "best": 2027.042466,
-    "precision": "month",
+    "earliest": 2027.035616,
+    "latest": 2027.041096,
+    "best": 2027.038356,
+    "precision": "day",
     "method": "documented",
     "sources": [
-      "src_cbs_miami_tate_bond_2026"
+      "src_cbs_miami_tate_bond_2026",
+      "src_newdaily_tate_bail_2026_12_01"
     ]
   },
   "topicIds": [],
   "place": "Miami, Florida, United States",
-  "dateNote": "Scheduled, not yet held. CBS Miami says mid-January 2027; for the exact dates of 14 Jan (Andrew) and 15 Jan (Tristan), which came from a helper, see openQuestions.",
+  "dateNote": "Reuters copy (The New Daily, 1 Dec 2026) gives 14 Jan for Andrew and 15 Jan for Tristan. CBS News Miami (30 Nov 2026) says only 'mid-January 2027'. These dates are scheduled and could change.",
   "tags": [
     "manosphere",
     "tate",
     "court",
     "scheduled",
-    "charged_not_tried"
+    "charged_not_tried",
+    "andrew-tate",
+    "extradition",
+    "us-courts"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "movements-2000s-2020s-6b-online-culture",
-    "researchedAt": "2026-12-02"
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
   }
 }
