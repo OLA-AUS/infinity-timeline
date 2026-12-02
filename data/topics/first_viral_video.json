@@ -113,6 +113,31 @@
           "note": "Example of a mixed case: Lazy Sunday had a TV broadcast plus over 5 million YouTube views before NBC's takedown. ('Premium Online Video Content' section)"
         }
       ]
+    },
+    {
+      "id": "claim_berger_milkman_arousal_virality",
+      "parentClaimId": "claim_viral_requires_network_spread",
+      "stance": "refines",
+      "text": "Virality can be measured as how highly content is shared person-to-person, for example making the New York Times most e-mailed list. Content that evokes high-arousal emotions (awe, anger, anxiety) is more viral.",
+      "claimant": {
+        "id": "claimant_berger_milkman",
+        "name": "Jonah Berger and Katherine L. Milkman",
+        "kind": "person",
+        "description": "Wharton School marketing and operations researchers; co-authors of the JMR article",
+        "source": "src_berger_milkman_2012_jmr"
+      },
+      "madeAt": "2012-04",
+      "steelman": "Measuring virality through actual social transmission of nearly 7,000 articles, with experiments testing causality, gives an operational definition. That definition can be applied to early videos without relying on raw view counts.",
+      "falsifiableBy": "Studies showing that most-shared status is driven mainly by placement or promotion rather than by person-to-person transmission, or that arousal does not predict sharing outside news articles.",
+      "evidence": [
+        {
+          "id": "claim_berger_milkman_arousal_virality_ev1",
+          "sourceId": "src_berger_milkman_2012_jmr",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Analyses which NYT articles reach the 'most e-mailed list', controlling for prominence on the home page. 'Virality is partially driven by physiological arousal.' The study covers news articles, not videos, so applying it to the first-viral-video question is an extrapolation. (Abstract; 'The Current Research'; Study 1)"
+        }
+      ]
     }
   ]
 }
