@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_irish",
+  "title": "Irish statistical office reviews PULSE data quality",
+  "summary": "CSO explained that victim nationality or ethnicity was not widely collected on PULSE and was unsuitable for its statistical purposes. It lifted a broader quality warning on recorded crime after reviewing improvements.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.813699,
+    "latest": 2023.816438,
+    "best": 2023.815068,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_irec",
+      "src_mig_ire"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_record"
+  ],
+  "place": "Ireland",
+  "tags": [
+    "violent_crime_and_recording"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_den79",
+  "title": "Denmark narrows its statistical definition of violent crime",
+  "summary": "Statistics Denmark estimates that reclassification moved about 800 offences out of violent crime and into other crimes. The documented break concerns the offence definition.",
+  "field": "politics",
+  "date": {
+    "earliest": 1979,
+    "latest": 1980,
+    "best": 1979.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_dkrec"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_record"
+  ],
+  "place": "Denmark",
+  "tags": [
+    "violent_crime_and_recording"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

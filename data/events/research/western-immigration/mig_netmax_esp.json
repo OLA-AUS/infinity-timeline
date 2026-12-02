@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_netmax_esp",
+  "title": "Spain maximum in WDI annual net migration series",
+  "summary": "The highest value in this 1960–2025 WDI extraction was 772,317 net migrants in 2007. National statistical offices can report different figures or peak periods.",
+  "field": "economics",
+  "date": {
+    "earliest": 2007,
+    "latest": 2008,
+    "best": 2007.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_netwb"
+    ]
+  },
+  "topicIds": [],
+  "place": "Spain",
+  "dateNote": "Calendar-year comparative series only; values near the endpoint may be projections.",
+  "tags": [
+    "net_migration_records"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

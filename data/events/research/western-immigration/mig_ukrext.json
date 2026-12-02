@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_ukrext",
+  "title": "EU extends temporary protection until March 2028",
+  "summary": "The Council adopted a further extension for eligible people displaced from Ukraine until 4 March 2028.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.575342,
+    "latest": 2026.578082,
+    "best": 2026.576712,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_ukr"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "mig_ukraine",
+      "type": "part_of",
+      "note": "Extension explicitly refers to the 2022 decision.",
+      "sources": [
+        "src_mig_ukr"
+      ]
+    }
+  ],
+  "place": "European Union",
+  "tags": [
+    "migration_crises",
+    "immigration_laws_west"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

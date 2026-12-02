@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_ukraine",
+  "title": "EU activates temporary protection after invasion of Ukraine",
+  "summary": "The Council activated collective temporary protection for eligible people displaced from Ukraine. Recipients are counted separately from ordinary first-instance asylum applications.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.169863,
+    "latest": 2022.172603,
+    "best": 2022.171233,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_ukr"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_routes"
+  ],
+  "place": "European Union",
+  "tags": [
+    "migration_crises",
+    "immigration_laws_west"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

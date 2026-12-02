@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_stock_aus_1990",
+  "title": "Australia migrant stock and leading origins, 1990",
+  "summary": "International migrant stock was 23.3% of the resident population in the WDI series. In UN DESA’s bilateral estimates the three largest named origin populations were United Kingdom (1,119,737), New Zealand (263,301), Italy (256,923).",
+  "field": "economics",
+  "date": {
+    "earliest": 1990,
+    "latest": 1991,
+    "best": 1990.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_stockwb",
+      "src_mig_origins",
+      "src_mig_unstock"
+    ]
+  },
+  "topicIds": [],
+  "place": "Australia",
+  "dateNote": "Benchmark year; stock includes long-settled residents. Citizenship can substitute for birth country in some underlying records.",
+  "tags": [
+    "migration_measurement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

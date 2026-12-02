@@ -1,0 +1,77 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "mig_topic_housing",
+  "title": "Housing and rents",
+  "question": "How does migration change housing costs given local supply and internal mobility?",
+  "summary": "Households create demand, while construction, household size, internal mobility and credit conditions shape the response.",
+  "eventIds": [
+    "mig_canpop",
+    "mig_auspeak",
+    "mig_ukpeak",
+    "mig_onsfall"
+  ],
+  "claims": [
+    {
+      "id": "mig_claim_rent",
+      "text": "Across studies additional immigration generally raises local housing costs, particularly where supply adjusts slowly.",
+      "claimant": {
+        "id": "claimant_thomas_rabensteiner_navjot_sangwan_and_luca_tasciotti",
+        "name": "Thomas Rabensteiner, Navjot Sangwan and Luca Tasciotti",
+        "kind": "institution",
+        "description": "University of Greenwich housing review authors.",
+        "source": "src_mig_housing"
+      },
+      "madeAt": 2026,
+      "steelman": "A new household needs somewhere to live immediately, while homes take time to build and tight locations offer little room for expansion.",
+      "falsifiableBy": "Compare exogenous arrival changes across markets with different planning regimes, dwelling completions and vacancy rates.",
+      "evidence": [
+        {
+          "id": "mig_claim_rent_ev1",
+          "sourceId": "src_mig_housing",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Across studies a percentage-point rise in immigrant share generally corresponds to roughly 0–3% higher house prices; rent effects are similar. (Executive summary, contributions 1–3)"
+        },
+        {
+          "id": "mig_claim_rent_ev2",
+          "sourceId": "src_mig_gdp",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Capital and population adjust jointly; a simple national time correlation does not estimate the price effect. (Migration scenarios and capital)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_rentlimit",
+      "parentClaimId": "mig_claim_rent",
+      "stance": "refines",
+      "text": "Average housing effects in institutional settings similar to the UK are modest and variable.",
+      "claimant": {
+        "id": "claimant_thomas_rabensteiner_navjot_sangwan_and_luca_tasciotti",
+        "name": "Thomas Rabensteiner, Navjot Sangwan and Luca Tasciotti",
+        "kind": "institution",
+        "description": "Authors of the comparative review.",
+        "source": "src_mig_housing"
+      },
+      "madeAt": 2026,
+      "steelman": "People moving internally, changes in household size and additional building can redistribute local pressures.",
+      "falsifiableBy": "Use local rents and house prices, supply elasticities and comparable counterfactual areas to test the size and distribution.",
+      "evidence": [
+        {
+          "id": "mig_claim_rentlimit_ev1",
+          "sourceId": "src_mig_housing",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The review gives median and mean house-price estimates of 0.65% and 1% per percentage-point increase in immigrant share. (Institutionally comparable countries)"
+        },
+        {
+          "id": "mig_claim_rentlimit_ev2",
+          "sourceId": "src_mig_can23",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Large and rapid localised arrivals can exceed historical average exposure; the Canadian growth figure alone does not estimate rents. (Scale of population change)"
+        }
+      ]
+    }
+  ]
+}

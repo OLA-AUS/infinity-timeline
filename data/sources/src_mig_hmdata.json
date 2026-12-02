@@ -1,0 +1,15 @@
+{
+  "$schema": "../schema/source.schema.json",
+  "id": "src_mig_hmdata",
+  "title": "Intentional homicides per 100,000 people (VC.IHR.PSRC.P5)",
+  "type": "primary_document",
+  "publishedAt": 2026,
+  "authorIds": [],
+  "funderIds": [],
+  "authorNames": [
+    "World Bank, World Development Indicators; UNODC"
+  ],
+  "publisher": "World Bank, World Development Indicators; UNODC",
+  "url": "https://api.worldbank.org/v2/country/GBR;IRL;FRA;DEU;SWE;NLD;DNK;ITA;ESP;USA;CAN;AUS;NZL/indicator/VC.IHR.PSRC.P5?format=json&per_page=2000",
+  "notes": "Complete 13-country extract. Victims per total resident population; unknown years are empty in the source and omitted from the CSV. No offender-level information. Item-specific funding was not established in the opened document."
+}

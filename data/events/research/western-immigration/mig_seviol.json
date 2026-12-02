@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_seviol",
+  "title": "Sweden records fewer confirmed cases of lethal violence",
+  "summary": "Brå confirmed 84 cases of lethal violence in 2025 and 92 in 2024, within a range of 84–124 per year during 2016–2025. This series has no aggregate attribution of the change to an origin group.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025,
+    "latest": 2026,
+    "best": 2025.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_sel"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_record"
+  ],
+  "place": "Sweden",
+  "tags": [
+    "violent_crime_and_recording"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

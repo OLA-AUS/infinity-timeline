@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_murray",
+  "title": "Douglas Murray publishes The Strange Death of Europe",
+  "summary": "Murray argued that migration and European attitudes to identity threatened cultural continuity. The publisher describes this as the author’s interpretation.",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.336986,
+    "latest": 2017.339726,
+    "best": 2017.338356,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_murb"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_intent"
+  ],
+  "place": "United Kingdom",
+  "tags": [
+    "migration_evidence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_nibrs",
+  "title": "US changes national police crime estimation to NIBRS",
+  "summary": "In the first transition year participating NIBRS agencies covered 65.7% of the US population. The FBI estimated a 1% decline in violent-crime volume and a 4.3% increase in murders versus 2020 and reported that the trends were not statistically significant.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021,
+    "latest": 2022,
+    "best": 2021.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_usbjs",
+      "src_mig_usrec"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_record"
+  ],
+  "place": "United States",
+  "tags": [
+    "violent_crime_and_recording"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

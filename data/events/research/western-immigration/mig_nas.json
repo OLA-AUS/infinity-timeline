@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_nas",
+  "title": "National Academies reports on economic and fiscal effects",
+  "summary": "The panel distinguished generations, time horizons and levels of government. In its 1994–2013 accounts second-generation adults had a more favourable average contribution than either the first generation or other US-born adults.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.721311,
+    "latest": 2016.724044,
+    "best": 2016.722678,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_nas"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_demography",
+    "mig_topic_fiscal",
+    "mig_topic_labour"
+  ],
+  "place": "United States",
+  "tags": [
+    "migration_evidence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

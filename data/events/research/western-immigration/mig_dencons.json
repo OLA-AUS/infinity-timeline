@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_dencons",
+  "title": "Denmark changes rape registration after consent law",
+  "summary": "Statistics Denmark warns that the consent-based definition changed the way rape offences were registered and limits comparisons across the date.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021,
+    "latest": 2021.00274,
+    "best": 2021.00137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_dkrec"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_record"
+  ],
+  "place": "Denmark",
+  "tags": [
+    "violent_crime_and_recording"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

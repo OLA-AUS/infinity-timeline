@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_stock_irl_1990",
+  "title": "Ireland migrant stock and leading origins, 1990",
+  "summary": "International migrant stock was 6.5% of the resident population in the WDI series. In UN DESA’s bilateral estimates the three largest named origin populations were United Kingdom (174,509), United States of America (14,625), Germany (5,465).",
+  "field": "economics",
+  "date": {
+    "earliest": 1990,
+    "latest": 1991,
+    "best": 1990.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_stockwb",
+      "src_mig_origins",
+      "src_mig_unstock"
+    ]
+  },
+  "topicIds": [],
+  "place": "Ireland",
+  "dateNote": "Benchmark year; stock includes long-settled residents. Citizenship can substitute for birth country in some underlying records.",
+  "tags": [
+    "migration_measurement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

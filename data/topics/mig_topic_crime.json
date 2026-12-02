@@ -1,0 +1,147 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "mig_topic_crime",
+  "title": "Immigration and crime",
+  "question": "Which groups and justice outcomes differ, and what can those comparisons explain?",
+  "summary": "Suspects, convicted persons, detainees and homicide victims are four different populations. No result from one jurisdiction estimates an inherent characteristic.",
+  "eventIds": [
+    "mig_brastudy",
+    "mig_dkcrime",
+    "mig_gcrime",
+    "mig_escrime",
+    "mig_aucrime",
+    "mig_nltrend",
+    "mig_ukdata"
+  ],
+  "claims": [
+    {
+      "id": "mig_claim_swdis",
+      "text": "The probability of being registered as a suspect differed by individual and parental birthplace; measured demographic and socioeconomic characteristics explained part of the differences.",
+      "claimant": {
+        "id": "claimant_swedish_national_council_for_crime_prevention_bra",
+        "name": "Swedish National Council for Crime Prevention (Brå)",
+        "kind": "institution",
+        "description": "Swedish official crime research agency.",
+        "source": "src_mig_braeng"
+      },
+      "madeAt": 2021,
+      "steelman": "Register linkage provides resident denominators; age matters particularly for Sweden-born people with two foreign-born parents.",
+      "falsifiableBy": "Repeat with age, sex, income, education, municipality, exposure, reporting and policing intensity and compare to victimisation or self-report data.",
+      "evidence": [
+        {
+          "id": "mig_claim_swdis_ev1",
+          "sourceId": "src_mig_braeng",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Registered suspect risk ratio for Sweden-born people with two foreign-born parents fell from just over 3 to 1.7; for foreign-born residents from 2.5 to 1.8. Adjustments include age, sex, income, education and municipality type. (Sub-study 1, adjusted relative risks)"
+        },
+        {
+          "id": "mig_claim_swdis_ev2",
+          "sourceId": "src_mig_dk",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "An age-adjusted male conviction index in Denmark also differs by origin. Includes traffic and special laws and cannot isolate violent offending. (Summary and chapter on criminality)"
+        },
+        {
+          "id": "mig_claim_swdis_ev3",
+          "sourceId": "src_mig_uscrime",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "US male immigrant incarceration was lower than the relevant US-born comparison in the modern period. Country, measure and population differ. (Abstract; data and specification)"
+        },
+        {
+          "id": "mig_claim_swdis_ev4",
+          "sourceId": "src_mig_ukcrime",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Differences in group age, citizenship acquisition and enforcement complicate a general immigrant effect. (Age, nationality and conviction measurement)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_uslower",
+      "parentClaimId": "mig_claim_swdis",
+      "stance": "refines",
+      "text": "Their linked historical series finds lower incarceration of immigrant men than US-born men in recent decades.",
+      "claimant": {
+        "id": "claimant_ran_abramitzky_leah_platt_boustan_elisa_jacome_santiago_pere",
+        "name": "Ran Abramitzky, Leah Platt Boustan, Elisa Jácome, Santiago Pérez and Juan David Torres",
+        "kind": "institution",
+        "description": "US historical census researchers.",
+        "source": "src_mig_uscrime"
+      },
+      "madeAt": 2023,
+      "steelman": "The comparison holds sex constant and examines age, education, time since arrival and state variation in robustness checks, across many origins and years.",
+      "falsifiableBy": "Test with matched offence reports, arrests, sentencing, removal and comparable denominators including deportees. Census incarceration cannot distinguish all of these mechanisms.",
+      "evidence": [
+        {
+          "id": "mig_claim_uslower_ev1",
+          "sourceId": "src_mig_uscrime",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "US prison/institutional status from census and ACS, primarily men. State-level geography cannot capture earlier neighbourhood policing. (Data and empirical specifications, historical and contemporary comparisons)"
+        },
+        {
+          "id": "mig_claim_uslower_ev2",
+          "sourceId": "src_mig_ukcrime",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "English and Welsh citizenship-based results also become lower after age adjustment in the reviewed period; citizenship is not birthplace. (Main points and population comparisons)"
+        },
+        {
+          "id": "mig_claim_uslower_ev3",
+          "sourceId": "src_mig_braeng",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Swedish resident-linked suspect data find elevated rates for some origin groups even after measured characteristics are adjusted. (Sub-study 1)"
+        },
+        {
+          "id": "mig_claim_uslower_ev4",
+          "sourceId": "src_mig_esp",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Spanish all-offence conviction rates differed for foreign and Spanish nationals; unadjusted for age within adults, income, area and reporting. (Adults; nationality)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_ukwaves",
+      "parentClaimId": "mig_claim_swdis",
+      "stance": "refines",
+      "text": "UK studies of particular migration waves found different property-crime outcomes and little evidence that either wave increased violent crime.",
+      "claimant": {
+        "id": "claimant_migration_observatory_university_of_oxford",
+        "name": "Migration Observatory, University of Oxford",
+        "kind": "institution",
+        "description": "UK university research synthesis.",
+        "source": "src_mig_ukcrime"
+      },
+      "madeAt": 2026,
+      "steelman": "Differences in access to work for asylum seekers and EU accession migrants offer a testable mechanism; local exposure and time comparisons are preferable to national co-movement.",
+      "falsifiableBy": "Replicate across subsequent cohorts using route, employment rights, settlement allocation, area trends and comparable reporting.",
+      "evidence": [
+        {
+          "id": "mig_claim_ukwaves_ev1",
+          "sourceId": "src_mig_ukcrime",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The cited British area studies analyse police-recorded property and violent crime and exploit differences in location; unreported crime and offender identity remain unknown. (Discussion of asylum dispersal and post-enlargement studies)"
+        },
+        {
+          "id": "mig_claim_ukwaves_ev2",
+          "sourceId": "src_mig_de",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "German citizenship-based police statistics do show disproportionate representation in some categories, although they cannot identify the causal impact of a UK migration wave. (PKS chapter 7)"
+        },
+        {
+          "id": "mig_claim_ukwaves_ev3",
+          "sourceId": "src_mig_bell",
+          "direction": "for",
+          "relevance": 1,
+          "note": "The area-level study compares UK asylum dispersal and EU accession inflows, uses time and area differences and examines victimisation data. It finds no detectable increase in violent crime for either wave. Individual offender origin cannot be inferred. (Abstract, empirical strategy and robustness checks)"
+        }
+      ]
+    }
+  ]
+}

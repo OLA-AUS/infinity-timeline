@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_scheng",
+  "title": "Five states sign the Schengen Agreement",
+  "summary": "Belgium, France, West Germany, Luxembourg and the Netherlands signed the agreement on internal border controls.",
+  "field": "politics",
+  "date": {
+    "earliest": 1985.449315,
+    "latest": 1985.452055,
+    "best": 1985.450685,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_scheng"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "mig_schengimpl",
+      "type": "led_to",
+      "note": "Agreement followed by implementation in participating states.",
+      "sources": [
+        "src_mig_scheng"
+      ]
+    }
+  ],
+  "place": "Schengen, Luxembourg",
+  "tags": [
+    "immigration_laws_west"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30",
+    "qid": "Q2822795",
+    "manualEdits": true
+  }
+}

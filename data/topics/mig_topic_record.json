@@ -1,0 +1,148 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "mig_topic_record",
+  "title": "Publication, missing ethnicity and violent crime",
+  "question": "When did recording, disclosure or classifications change, why, and did violence rise or fall at the time?",
+  "summary": "Population homicide is tracked separately from group-specific offender rates. Published changes in recording may alter what can be observed about violence.",
+  "eventIds": [
+    "mig_sechange",
+    "mig_separl",
+    "mig_ncrs",
+    "mig_frlaw",
+    "mig_nlswitch",
+    "mig_nibrs",
+    "mig_den79",
+    "mig_dencons",
+    "mig_nzseries",
+    "mig_canid",
+    "mig_irish",
+    "mig_ukpub",
+    "mig_cacri",
+    "mig_seviol",
+    "mig_de25"
+  ],
+  "claims": [
+    {
+      "id": "mig_claim_transparent",
+      "text": "Danielsson argued that official statistics should make it possible to follow crime by nationality and that the publication gap deserved an explanation.",
+      "claimant": {
+        "id": "claimant_staffan_danielsson",
+        "name": "Staffan Danielsson",
+        "kind": "person",
+        "description": "Swedish MP questioning the justice minister.",
+        "source": "src_mig_swrec"
+      },
+      "madeAt": 2018,
+      "steelman": "If categories and denominators are clearly stated, annual reporting can expose real changes, incomplete records and errors in public claims.",
+      "falsifiableBy": "Check old and new statistical yearbooks, field definitions, publications and administrative instructions; test whether comparable linkage can be maintained without identification risks.",
+      "evidence": [
+        {
+          "id": "mig_claim_transparent_ev1",
+          "sourceId": "src_mig_swjr",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "An independent criminologist recalled routine citizenship tables that disappeared after statistical responsibilities changed. (Interview with Henrik Tham)"
+        },
+        {
+          "id": "mig_claim_transparent_ev2",
+          "sourceId": "src_mig_braeng",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Subsequent register linkage demonstrates a way to obtain interpretable group-specific comparisons. (Sub-study 1)"
+        },
+        {
+          "id": "mig_claim_transparent_ev3",
+          "sourceId": "src_mig_swrec",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The minister said Brå considered deeper studies more appropriate for origin, education and income than routine tables. (Minister Johansson’s reply, intervention 118 or heading §14)"
+        },
+        {
+          "id": "mig_claim_transparent_ev4",
+          "sourceId": "src_mig_usbjs",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "A change in system coverage can make apparent trends misleading even when publication continues. (Participation and estimation)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_context",
+      "parentClaimId": "mig_claim_transparent",
+      "stance": "opposes",
+      "text": "Johansson said research could publish origin data, and that Brå considered contextual studies a better vehicle for interpreting the information than routine tables.",
+      "claimant": {
+        "id": "claimant_morgan_johansson",
+        "name": "Morgan Johansson",
+        "kind": "person",
+        "description": "Swedish justice minister responding in Parliament.",
+        "source": "src_mig_swrec"
+      },
+      "madeAt": 2018,
+      "steelman": "Linkage can distinguish residents from non-residents and adjust for age and other attributes that raw totals omit.",
+      "falsifiableBy": "Compare the added accuracy of adjusted periodic studies with the loss of timeliness and transparency from gaps in annual reporting.",
+      "evidence": [
+        {
+          "id": "mig_claim_context_ev1",
+          "sourceId": "src_mig_braeng",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Adjustment materially altered the risk ratios while leaving some disparities. (Sub-study 1, raw and adjusted risks)"
+        },
+        {
+          "id": "mig_claim_context_ev2",
+          "sourceId": "src_mig_nlrec",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Dutch statisticians likewise explain why inherited broad labels can obscure differences. (Reasons for changing the classification)"
+        },
+        {
+          "id": "mig_claim_context_ev3",
+          "sourceId": "src_mig_swjr",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Long intervals leave public questions unresolved between detailed releases. (Account of the prior annual tables)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_publicity",
+      "parentClaimId": "mig_claim_transparent",
+      "stance": "refines",
+      "text": "The bodies said disclosing verified ethnicity or nationality in specified high-profile cases can serve confidence and public safety.",
+      "claimant": {
+        "id": "claimant_college_of_policing_and_national_police_chiefs_council",
+        "name": "College of Policing and National Police Chiefs’ Council",
+        "kind": "institution",
+        "description": "Authors of interim England and Wales police communications guidance.",
+        "source": "src_mig_gpdf"
+      },
+      "madeAt": 2025,
+      "steelman": "Providing verified information can limit rumours while stage-specific rules can protect fair proceedings.",
+      "falsifiableBy": "Evaluate compliance, corrections, mistaken identification, community trust and case outcomes before and after the guidance using comparable incidents.",
+      "evidence": [
+        {
+          "id": "mig_claim_publicity_ev1",
+          "sourceId": "src_mig_gpdf",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The guidance documents the purpose and conditions and distinguishes immigration status. (Change: on charge; risk and communications sections)"
+        },
+        {
+          "id": "mig_claim_publicity_ev2",
+          "sourceId": "src_mig_ukons",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Issuing information in individual cases still does not create a complete statistical denominator. (FOI answer, scope of available statistics)"
+        },
+        {
+          "id": "mig_claim_publicity_ev3",
+          "sourceId": "src_mig_braeng",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Meaningful group risks require registered populations, clear variables and contextual controls. (Statistical study design)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "mig_topic_opinion",
+  "title": "Public opinion and voting",
+  "question": "Are voters reacting to migration levels, perceived consequences, specific groups or issue salience?",
+  "summary": "The same respondent may favour immigration in principle while preferring a lower level. Votes and polls measure different decisions.",
+  "eventIds": [
+    "mig_gallup",
+    "mig_yougov",
+    "mig_eupoll",
+    "mig_scan",
+    "mig_euelect",
+    "mig_ipsospoll"
+  ],
+  "claims": [
+    {
+      "id": "mig_claim_level",
+      "text": "A large majority of surveyed Britons in both 2016 and 2026 judged immigration over the preceding decade too high.",
+      "claimant": {
+        "id": "claimant_yougov",
+        "name": "YouGov",
+        "kind": "company",
+        "description": "British polling company comparing repeated questions.",
+        "source": "src_mig_you"
+      },
+      "madeAt": 2026,
+      "steelman": "Repeating the same question reveals stability that an isolated headline could miss; judgments of the consequences can change separately.",
+      "falsifiableBy": "Replicate with identical sampling, fieldwork, question order and wording; test how responses vary with information, routes and time horizon.",
+      "evidence": [
+        {
+          "id": "mig_claim_level_ev1",
+          "sourceId": "src_mig_you",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "69% in 2026 versus 70% in 2016; separate question about overall effects changed. (Headline comparisons for 2016 and 2026)"
+        },
+        {
+          "id": "mig_claim_level_ev2",
+          "sourceId": "src_mig_resde",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Support for the AfD increased across the German elections, but these returns do not identify the motives of British respondents. (Final second votes)"
+        },
+        {
+          "id": "mig_claim_level_ev3",
+          "sourceId": "src_mig_gall2",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "US preferences for reductions changed substantially between survey waves, limiting any claim of a uniform Western trajectory. (June US trend)"
+        },
+        {
+          "id": "mig_claim_level_ev4",
+          "sourceId": "src_mig_ipstab",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "Ipsos independently found 66% judged overall immigration too high during February 2026. This is a level preference and the age range ends at 75. (QIMM1A, PDF p. 2, weighted total and age columns)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_multidim",
+      "parentClaimId": "mig_claim_level",
+      "stance": "refines",
+      "text": "The survey finds continuing majority support for multiculturalism alongside rising concern about adoption of Australian values.",
+      "claimant": {
+        "id": "claimant_scanlon_foundation_research_institute",
+        "name": "Scanlon Foundation Research Institute",
+        "kind": "institution",
+        "description": "Australian social-cohesion survey publisher.",
+        "source": "src_mig_scan"
+      },
+      "madeAt": 2026,
+      "steelman": "People can endorse diversity and simultaneously prefer a slower intake or different integration policies.",
+      "falsifiableBy": "Compare individual-level responses to separate questions across successive probability samples, preserving weighting and fieldwork mode.",
+      "evidence": [
+        {
+          "id": "mig_claim_multidim_ev1",
+          "sourceId": "src_mig_sfund",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Documents how the Australian answers were measured; same research project. (Questionnaire, sample and weighting)"
+        },
+        {
+          "id": "mig_claim_multidim_ev2",
+          "sourceId": "src_mig_gall2",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "US measures likewise show different results for levels versus overall benefits. (Immigration level and good/bad questions)"
+        },
+        {
+          "id": "mig_claim_multidim_ev3",
+          "sourceId": "src_mig_you",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Persistent British support for lower past levels limits generalisation from Australian attitudes to preferred migration levels elsewhere. (Origin-specific and ten-year questions)"
+        }
+      ]
+    }
+  ]
+}

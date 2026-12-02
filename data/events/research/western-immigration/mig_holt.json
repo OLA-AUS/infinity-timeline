@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_holt",
+  "title": "Australia relaxes discriminatory admissions criteria",
+  "summary": "The Holt government widened eligibility for non-European applicants. The National Museum treats this as one stage in dismantling the policy.",
+  "field": "politics",
+  "date": {
+    "earliest": 1966,
+    "latest": 1967,
+    "best": 1966.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_aus"
+    ]
+  },
+  "topicIds": [],
+  "place": "Australia",
+  "tags": [
+    "immigration_laws_west"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_points",
+  "title": "Canada adopts points selection for independent immigrants",
+  "summary": "Independent applicants were assessed on criteria including qualifications, skill, age and language. Family routes remained distinct.",
+  "field": "politics",
+  "date": {
+    "earliest": 1967,
+    "latest": 1968,
+    "best": 1967.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_c1967"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_work",
+    "mig_topic_demography"
+  ],
+  "place": "Canada",
+  "tags": [
+    "immigration_laws_west"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

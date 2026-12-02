@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_canpop",
+  "title": "Canada reports population growth in 2023",
+  "summary": "Canada’s population grew by 1,271,872 during the calendar year. Statistics Canada attributed 97.6% of the increase to international migration, including temporary migration.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023,
+    "latest": 2024,
+    "best": 2023.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_can23"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_students",
+    "mig_topic_housing"
+  ],
+  "place": "Canada",
+  "tags": [
+    "migration_measurement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

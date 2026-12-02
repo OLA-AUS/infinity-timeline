@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_projuk",
+  "title": "ONS revises its long-run migration assumption",
+  "summary": "The 2024-based principal projection uses 230,000 annual UK net migrants from mid-2027, compared with 340,000 in the earlier vintage. These are assumptions for projections.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026,
+    "latest": 2027,
+    "best": 2026.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_ukproj"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_demography",
+    "mig_topic_intent"
+  ],
+  "place": "United Kingdom",
+  "tags": [
+    "migration_evidence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

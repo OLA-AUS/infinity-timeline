@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_stock_nzl_2024",
+  "title": "New Zealand migrant stock and leading origins, 2024",
+  "summary": "International migrant stock was 28.2% of the resident population in the WDI series. In UN DESA’s bilateral estimates the three largest named origin populations were United Kingdom (254,524), India (149,677), China (145,906).",
+  "field": "economics",
+  "date": {
+    "earliest": 2024,
+    "latest": 2025,
+    "best": 2024.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_stockwb",
+      "src_mig_origins",
+      "src_mig_unstock"
+    ]
+  },
+  "topicIds": [],
+  "place": "New Zealand",
+  "dateNote": "Benchmark year; stock includes long-settled residents. Citizenship can substitute for birth country in some underlying records.",
+  "tags": [
+    "migration_measurement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

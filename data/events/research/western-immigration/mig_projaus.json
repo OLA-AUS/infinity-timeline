@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_projaus",
+  "title": "ABS publishes alternative population projections to 2071",
+  "summary": "The 2022-based projections give a 2071 Australian population range of 34.3–45.9 million under combinations of fertility, mortality and migration assumptions.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023,
+    "latest": 2024,
+    "best": 2023.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_ausproj"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_demography",
+    "mig_topic_intent"
+  ],
+  "place": "Australia",
+  "tags": [
+    "migration_evidence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

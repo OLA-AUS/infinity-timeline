@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_ess",
+  "title": "European Social Survey analysis examines religion across generations",
+  "summary": "Guveli and Platt analysed pooled waves in 29 European destinations and found variation by origin generation and religious affiliation, alongside a small overall decline in religiosity.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020,
+    "latest": 2021,
+    "best": 2020.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_ppe"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_integration"
+  ],
+  "place": "Europe",
+  "tags": [
+    "migration_evidence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

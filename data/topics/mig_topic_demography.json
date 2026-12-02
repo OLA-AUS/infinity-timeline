@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "mig_topic_demography",
+  "title": "Ageing, pensions and the working-age population",
+  "question": "Can immigration materially ease ageing and sustain public finances?",
+  "summary": "Increasing the number of workers and permanently stabilising the worker-to-retiree ratio are different goals.",
+  "eventIds": [
+    "mig_points",
+    "mig_nas",
+    "mig_mac",
+    "mig_projuk",
+    "mig_projaus"
+  ],
+  "claims": [
+    {
+      "id": "mig_claim_age",
+      "text": "Immigration can offset some population or working-age decline in ageing countries.",
+      "claimant": {
+        "id": "claimant_un_population_division",
+        "name": "UN Population Division",
+        "kind": "institution",
+        "description": "UN demographic modelling researchers.",
+        "source": "src_mig_lag"
+      },
+      "madeAt": 2000,
+      "steelman": "People arriving at working ages can enlarge the contribution base before reaching retirement, especially with high employment.",
+      "falsifiableBy": "Model realised age-specific entry, exit, employment and taxes against alternative labour participation and retirement assumptions.",
+      "evidence": [
+        {
+          "id": "mig_claim_age_ev1",
+          "sourceId": "src_mig_obr",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The immediate fiscal profile is particularly favourable for some working-age entrants. (Fiscal sustainability, migration profiles)"
+        },
+        {
+          "id": "mig_claim_age_ev2",
+          "sourceId": "src_mig_lag",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Holding total working-age population constant is easier than holding the support ratio unchanged. (Scenarios IV–VI)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_ratio",
+      "parentClaimId": "mig_claim_age",
+      "stance": "refines",
+      "text": "Keeping the old-age support ratio at earlier levels would require much higher migration than maintaining population size.",
+      "claimant": {
+        "id": "claimant_un_population_division",
+        "name": "UN Population Division",
+        "kind": "institution",
+        "description": "Demographers who modelled alternative support-ratio scenarios.",
+        "source": "src_mig_lag"
+      },
+      "madeAt": 2000,
+      "steelman": "Migrants also age; a once-only inflow has a different long-run effect from a permanently younger age structure.",
+      "falsifiableBy": "Use new fertility, longevity and retirement patterns to test whether significantly smaller flows would stabilise the ratio.",
+      "evidence": [
+        {
+          "id": "mig_claim_ratio_ev1",
+          "sourceId": "src_mig_ukproj",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Official projections explicitly vary migration rather than assuming it alone resolves ageing. (Principal and variant assumptions)"
+        },
+        {
+          "id": "mig_claim_ratio_ev2",
+          "sourceId": "src_mig_mac",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "A favourable near-term fiscal contribution is possible even if the ratio continues to decline. (Chapter 4, fiscal analysis)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_indo",
+  "title": "Displacement from Indochina",
+  "summary": "Conflict and regime change in Vietnam, Laos and Cambodia produced successive refugee movements by land and sea. The international response included resettlement in Western countries.",
+  "field": "politics",
+  "date": {
+    "earliest": 1975,
+    "latest": 1976,
+    "best": 1975.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_viet"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_routes"
+  ],
+  "place": "Southeast Asia",
+  "tags": [
+    "migration_crises"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

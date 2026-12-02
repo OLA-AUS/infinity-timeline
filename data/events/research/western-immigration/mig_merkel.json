@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_merkel",
+  "title": "Merkel publicly explains German refugee policy",
+  "summary": "Angela Merkel defended Germany’s response to displacement and invoked asylum and human dignity. A press-conference declaration does not specify the legal admission basis for each arrival.",
+  "field": "politics",
+  "date": {
+    "earliest": 2015.663014,
+    "latest": 2015.665753,
+    "best": 2015.664384,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_merkel"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_routes"
+  ],
+  "place": "Germany",
+  "tags": [
+    "migration_crises"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

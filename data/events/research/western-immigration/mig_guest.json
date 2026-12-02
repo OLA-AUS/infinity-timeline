@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_guest",
+  "title": "West Germany signs recruitment agreement with Italy",
+  "summary": "Bilateral recruitment supplied labour to West Germany during economic expansion. Additional agreements later included Turkey.",
+  "field": "politics",
+  "date": {
+    "earliest": 1955,
+    "latest": 1956,
+    "best": 1955.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_ger"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_work"
+  ],
+  "place": "West Germany and Italy",
+  "tags": [
+    "immigration_laws_west"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}
