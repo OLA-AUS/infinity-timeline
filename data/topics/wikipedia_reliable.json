@@ -180,6 +180,113 @@
           "note": "Op-ed by a critic with competing projects; examples chosen by the author. (Opening paragraphs)"
         }
       ]
+    },
+    {
+      "id": "claim_gz_wikipedia_more_slanted",
+      "parentClaimId": "claim_wikipedia_neutrality_abandoned",
+      "stance": "refines",
+      "text": "In matched articles on US politics, Wikipedia is more Democratic-slanted and more biased than Britannica. The gap narrows as articles are revised, and per-word bias hardly differs because Wikipedia articles are longer.",
+      "claimant": {
+        "id": "claimant_greenstein_zhu",
+        "name": "Shane Greenstein and Feng Zhu",
+        "kind": "person",
+        "description": "Harvard Business School economists; co-authors of the MIS Quarterly study",
+        "source": "src_greenstein_zhu_2018_misq"
+      },
+      "madeAt": "2018",
+      "steelman": "The study pairs articles on identical topics and uses a published slant measure based on code phrases, so it compares like with like. Finding more Wikipedia slant gives quantitative support to concerns about neutrality.",
+      "falsifiableBy": "Re-running the paired comparison on current article versions, or with a different slant measure, and finding no Democratic lean or no bias gap; or showing the gap disappears once article length is controlled.",
+      "evidence": [
+        {
+          "id": "claim_gz_wikipedia_more_slanted_ev1",
+          "sourceId": "src_greenstein_zhu_2018_misq",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Abstract: Wikipedia articles are 'more slanted towards Democratic views' and more biased. The difference decreases with more revisions, and per-word bias 'hardly differs'. The per-word result limits how strongly this supports the claim that Wikipedia abandoned neutrality. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_clauson_drug_omissions",
+      "parentClaimId": "claim_wikipedia_medical_errors",
+      "stance": "refines",
+      "text": "Wikipedia drug entries contained no factual errors in the sample, but were narrower and less complete than Medscape Drug Reference. The main risk is omission rather than error.",
+      "claimant": {
+        "id": "claimant_clauson_et_al",
+        "name": "Kevin A. Clauson, Hyla H. Polen, Maged N. Kamel Boulos, Joan H. Dzenowagis",
+        "kind": "person",
+        "description": "Authors of the 2008 Annals of Pharmacotherapy study",
+        "source": "src_clauson_2008_annpharm"
+      },
+      "madeAt": "2008-12",
+      "steelman": "Omitted warnings about dosing or interactions can harm patients as much as wrong facts. A comparison against a professionally edited database is directly relevant to consumers looking up medicines.",
+      "falsifiableBy": "A repeat study of the same 8 question categories showing that current Wikipedia drug entries match Medscape Drug Reference (or a similar database) for scope and completeness.",
+      "evidence": [
+        {
+          "id": "claim_clauson_drug_omissions_ev1",
+          "sourceId": "src_clauson_2008_annpharm",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "Wikipedia answered 40.0% of questions vs 82.5% for Medscape Drug Reference, and scored 0% on dosing vs 90.0%. Answers were 76.0% vs 95.5% complete. Wikipedia had no factual errors; Medscape Drug Reference had 4 answers conflicting with the answer key. Errors of omission: 48 vs 14. Current Wikipedia entries were better than those from 90 days earlier. (Abstract, Results)"
+        }
+      ]
+    },
+    {
+      "id": "claim_rector_history_80pct",
+      "parentClaimId": "claim_wikipedia_comparable_to_britannica",
+      "stance": "opposes",
+      "text": "For historical topics, Wikipedia is less accurate than established reference works: about 80% accuracy against 95-96% in a nine-article comparison.",
+      "claimant": {
+        "id": "claimant_lucy_holman_rector",
+        "name": "Lucy Holman Rector",
+        "kind": "person",
+        "description": "Librarian, Harford Community College; author of the 2008 Reference Services Review study",
+        "source": "src_rector_2008_rsr"
+      },
+      "madeAt": "2008-02-15",
+      "steelman": "The study compared each Wikipedia article against three respected references (Britannica, the Dictionary of American History and American National Biography Online). It found inaccuracies in eight of nine entries and unattributed copied text.",
+      "falsifiableBy": "A larger, randomly sampled study of Wikipedia history articles finding accuracy comparable to Britannica. The author herself notes that nine articles do not support generalisation.",
+      "evidence": [
+        {
+          "id": "claim_rector_history_80pct_ev1",
+          "sourceId": "src_rector_2008_rsr",
+          "direction": "for",
+          "relevance": 0.75,
+          "note": "Wikipedia's accuracy rate was 80 percent vs 95-96 percent in the other sources. There were inaccuracies in 8 of 9 entries and at least five unattributed direct quotations. The abstract says generalisations cannot be made from this paper alone. Small sample; abstract only. (Abstract, Findings and Originality/value)"
+        }
+      ]
+    },
+    {
+      "id": "claim_nature_stands_by_study",
+      "parentClaimId": "claim_britannica_study_flawed",
+      "stance": "opposes",
+      "text": "Nature's comparison was fair and unbiased: reviewers were blinded, so any reviewer mistakes would affect both encyclopedias equally. Britannica's objections do not overturn the result.",
+      "claimant": {
+        "id": "claimant_nature",
+        "name": "Nature",
+        "kind": "publication",
+        "description": "Journal that published the December 2005 comparison; interested party defending its own study",
+        "source": "src_nature_britannica_attacks_2006"
+      },
+      "madeAt": "2006-03-29",
+      "steelman": "Blinding means honest reviewer errors should not systematically favour one encyclopedia. Britannica disputed fewer than half of the 123 errors and has since corrected many of them.",
+      "falsifiableBy": "An independent re-review of the 2005 sample showing that the disputed items, or the inclusion of Book of the Year and combined Britannica texts, changed the relative error rates materially.",
+      "evidence": [
+        {
+          "id": "claim_nature_stands_by_study_ev1",
+          "sourceId": "src_nature_britannica_attacks_2006",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Entries were blinded. 'Of the 123 purported errors in question, Britannica takes issue with fewer than half.' Ends: 'We stand by the story.' Self-defence by an interested party. (Editorial, paragraphs 3-6)"
+        },
+        {
+          "id": "claim_nature_stands_by_study_ev2",
+          "sourceId": "src_nature_eb_advert_rebuttal_2006",
+          "direction": "for",
+          "relevance": 0.65,
+          "note": "Nature concedes that one aldol-reaction excerpt was combined confusingly. It says 8 serious errors out of 285 were reported, four from each source. Same interested party as the editorial, so the two count as one source. (Sections 'Britannica's complaints' and 'Further points')"
+        }
+      ]
     }
   ]
 }

@@ -268,6 +268,31 @@
           "note": "'August 23, 1994'; no citations; not contemporary. (Body)"
         }
       ]
+    },
+    {
+      "id": "claim_newsweek_deth_before_stones",
+      "parentClaimId": "claim_deth_specula_aug1994",
+      "stance": "refines",
+      "text": "Independent 1994 press confirms that Deth Specula broadcast on the MBone before the Rolling Stones' November 1994 Internet concert, but gives no date.",
+      "claimant": {
+        "id": "claimant_newsweek",
+        "name": "Newsweek",
+        "kind": "publication",
+        "description": "US news magazine; December 1994 feature on the MBone",
+        "source": "src_newsweek_mbone_1994"
+      },
+      "madeAt": "1994-12-05",
+      "steelman": "This is a contemporary national magazine with no stake in the band, written weeks after the Stones webcast. It independently places Deth Specula ahead of the Stones.",
+      "falsifiableBy": "A dated 1994 source placing Deth Specula's broadcast after 18 November 1994, or showing that the Newsweek reference concerned a different (non-concert) MBone appearance.",
+      "evidence": [
+        {
+          "id": "claim_newsweek_deth_before_stones_ev1",
+          "sourceId": "src_newsweek_mbone_1994",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Says Severe Tire Damage and Deth Specula were 'two lesser known rock bands who beat Mick to the MBone.' Gives no date and no SCO Forum detail. It also names Severe Tire Damage, so it does not establish that Deth Specula was first. (Paragraph beginning 'Since then, more than 100 events')"
+        }
+      ]
     }
   ]
 }

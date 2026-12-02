@@ -2,16 +2,18 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "nature_responds_britannica_2006",
   "title": "Nature rejects Britannica's objections",
-  "summary": "Nature published a formal response, an Editorial in its 30 March 2006 issue and a point-by-point rebuttal, defending its comparison.",
+  "summary": "Nature answered Encyclopaedia Britannica's statement and newspaper advertisements with an editorial, 'Britannica attacks', and a point-by-point rebuttal. It said reviewers were blinded, that Britannica disputed fewer than half of the 123 errors in question, and declined to retract: 'We stand by the story.'",
   "field": "science",
   "date": {
-    "earliest": 2006.161644,
+    "earliest": 2006.238356,
     "latest": 2006.243836,
-    "best": 2006.20274,
-    "precision": "month",
+    "best": 2006.241096,
+    "precision": "day",
     "method": "documented",
     "sources": [
-      "src_nature_britannica_responses"
+      "src_nature_britannica_responses",
+      "src_nature_britannica_attacks_2006",
+      "src_nature_eb_advert_rebuttal_2006"
     ]
   },
   "topicIds": [
@@ -28,7 +30,7 @@
     }
   ],
   "place": "London, UK (Nature)",
-  "dateNote": "src_nature_britannica_responses names the 30 March 2006 Editorial; the 23 Mar 2006 date of the formal response was seen only in snippets (see openQuestions).",
+  "dateNote": "The editorial was published online on 29 March 2006 and appeared in the 30 March 2006 issue (Nature 440, 582). Nature's rebuttal dates Britannica's own statement to 23 March 2006 and its first advert to four days later, so 23 March is Britannica's date, not Nature's.",
   "tags": [
     "wikipedia",
     "britannica",
@@ -37,6 +39,7 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "cultural-shifts-7b-digital-firsts",
-    "researchedAt": "2026-12-02"
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
   }
 }

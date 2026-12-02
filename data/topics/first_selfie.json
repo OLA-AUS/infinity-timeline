@@ -101,6 +101,63 @@
           "note": "Says 'first self-portrait taken in the United States', made 'as early as the fall of 1839'; date field 1839-11. US-only and hedged, not 'first in the world'. (Description and Date made fields, record nmah_694883)"
         }
       ]
+    },
+    {
+      "id": "claim_hope_not_coined",
+      "parentClaimId": "claim_selfie_word_2002",
+      "stance": "refines",
+      "text": "The 2002 forum poster did not coin 'selfie'; the word was already common slang for a picture of yourself.",
+      "claimant": {
+        "id": "claimant_nathan_hope",
+        "name": "Nathan Hope",
+        "kind": "person",
+        "description": "Author of the 13 Sept 2002 ABC Online forum post containing the earliest known written 'selfie'; only his public 2013 statement is used",
+        "source": "src_slate_zimmer_selfie_2013"
+      },
+      "madeAt": "2013-11-21",
+      "steelman": "The person best placed to know says he was using an existing word, not inventing one. This matches how Australian -ie hypocoristics usually spread through speech first.",
+      "falsifiableBy": "Finding no use of 'selfie' (spoken or written) before September 2002 despite thorough searches of Australian sources, or contemporaries recalling that he introduced the term.",
+      "evidence": [
+        {
+          "id": "claim_hope_not_coined_ev1",
+          "sourceId": "src_slate_zimmer_selfie_2013",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Quotes Hope: 'It was not a word I coined.' Says ABC News tracked him down. Hope's recollection is testimony; it does not prove earlier use. (Paragraphs on the ABC interview)"
+        },
+        {
+          "id": "claim_hope_not_coined_ev2",
+          "sourceId": "src_abc_hope_video_2013",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Confirms that ABC News interviewed Hope (21 Nov 2013). The video has expired, so the quote itself cannot be checked on this page. (Page summary)"
+        }
+      ]
+    },
+    {
+      "id": "claim_zimmer_first_citation_not_origin",
+      "parentClaimId": "claim_selfie_word_2002",
+      "stance": "refines",
+      "text": "The 2002 forum post is the earliest citation found so far, found by Hugo van Kemenade after Oxford's August 2013 update, not the birth of the word.",
+      "claimant": {
+        "id": "claimant_ben_zimmer",
+        "name": "Ben Zimmer",
+        "kind": "person",
+        "description": "Lexicographer; chair of the American Dialect Society New Words Committee; Slate columnist",
+        "source": "src_slate_zimmer_selfie_2013"
+      },
+      "madeAt": "2013-11-22",
+      "steelman": "Historical lexicography routinely antedates words. Slang usually circulates orally before anyone writes it down, so a first citation is a lower bound on age, not an origin.",
+      "falsifiableBy": "An antedating that still traces back to the same poster, or evidence that the term was demonstrably invented in that post.",
+      "evidence": [
+        {
+          "id": "claim_zimmer_first_citation_not_origin_ev1",
+          "sourceId": "src_slate_zimmer_selfie_2013",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Credits van Kemenade, an American Dialect Society list contributor, who 'set about finding the earliest known example' after Oxford Dictionaries' August 2013 update. The ADS list post itself was not opened. (Paragraphs crediting van Kemenade; closing paragraphs)"
+        }
+      ]
     }
   ]
 }
