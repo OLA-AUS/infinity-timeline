@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "meta_accounts_quest_login_2022",
+  "title": "Meta drops mandatory Facebook login for Quest headsets",
+  "summary": "Meta introduced Meta accounts, a login for its VR headsets that does not require a Facebook account, saying it took Quest community feedback into account. PC Gamer reported on 24 Aug 2022 that Quest 2 no longer required a Facebook login.",
+  "field": "technology",
+  "date": {
+    "earliest": 2022.580822,
+    "latest": 2022.646575,
+    "best": 2022.613699,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_meta_blog_meta_accounts",
+      "src_pcgamer_2022_quest_login",
+      "src_bkarta_2022_meta_vr_accounts"
+    ]
+  },
+  "topicIds": [
+    "vr_headset_privacy"
+  ],
+  "dateNote": "The Meta blog's date was not visible on the fetched copy. PC Gamer's report of 24 Aug 2022 sets the latest date. The Bundeskartellamt (23 Nov 2022) also says Meta offered the separate account.",
+  "tags": [
+    "privacy",
+    "meta",
+    "quest",
+    "accounts"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-12-02"
+  }
+}

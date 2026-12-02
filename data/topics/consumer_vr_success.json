@@ -9,7 +9,10 @@
     "psvr_launch",
     "quest_3_launch",
     "apple_vision_pro_launch",
-    "reality_labs_fy2025_results"
+    "reality_labs_fy2025_results",
+    "idc_xr_q2_2026_glasses_lead",
+    "idc_arvr_headsets_q2_2026",
+    "reality_labs_q3_2026_outlook"
   ],
   "claims": [
     {
@@ -111,6 +114,95 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "IDC: shipments grew 10% in 2024. (Paragraph 1)"
+        }
+      ]
+    },
+    {
+      "id": "claim_idc_glasses_drive_xr_growth",
+      "parentClaimId": "claim_ar_vr_not_replace_phones",
+      "stance": "refines",
+      "text": "XR growth now comes from glasses, not headsets. For headsets plus all glasses, IDC's blog estimates unit growth of 26.3% in 2026, 40.5% in 2027 and 26.4% in 2028. The narrower AR/VR tracker forecast is separate and lower.",
+      "claimant": {
+        "id": "claimant_idc",
+        "name": "IDC",
+        "kind": "institution",
+        "description": "Market-research firm (analyst estimates)",
+        "source": "src_idc_blog_q2_2026_glasses"
+      },
+      "madeAt": "2026-09-16",
+      "steelman": "Audio glasses rose to 70.3% of Q2 2026 shipments while the headset share fell to 15.4%. The category grows by changing form.",
+      "falsifiableBy": "Full-year 2026 IDC shipments well below +26.3%, or a headset-led rebound.",
+      "evidence": [
+        {
+          "id": "claim_idc_glasses_drive_xr_growth_ev1",
+          "sourceId": "src_idc_blog_q2_2026_glasses",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "IDC estimates; forecasts are predictions, not outcomes. (Forecast 2026-2028; Q2 shares)"
+        },
+        {
+          "id": "claim_idc_glasses_drive_xr_growth_ev2",
+          "sourceId": "src_idc_arvr_q2_2026",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "XR glasses +79.8% while MR -22.3% and VR -37.6% (IDC estimates). (Q2 2026 Performance table)"
+        }
+      ]
+    },
+    {
+      "id": "claim_idc_headset_demand_cools",
+      "parentClaimId": "claim_meta_long_term_bet",
+      "stance": "opposes",
+      "text": "Demand for VR and mixed-reality headsets is cooling: Meta's AR/VR tracker shipments fell 21.6% year on year in Q2 2026.",
+      "claimant": {
+        "id": "claimant_idc",
+        "name": "IDC",
+        "kind": "institution",
+        "description": "Market-research firm (analyst estimates)",
+        "source": "src_idc_arvr_q2_2026"
+      },
+      "madeAt": "2026-10-30",
+      "steelman": "MR fell 22.3% and VR 37.6% in Q2 2026. IDC says the US fell 24.1% and Western Europe 25.2%, and that Meta raised Quest 3 and Quest 3S prices in April to pass through higher memory chip costs.",
+      "falsifiableBy": "Sustained year-on-year growth in MR/VR headset shipments in later IDC quarters.",
+      "evidence": [
+        {
+          "id": "claim_idc_headset_demand_cools_ev1",
+          "sourceId": "src_idc_arvr_q2_2026",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "IDC estimates. IDC notes Meta's AI glasses offset lower Quest sales. (Q2 2026 Performance; Vendor Landscape)"
+        },
+        {
+          "id": "claim_idc_headset_demand_cools_ev2",
+          "sourceId": "src_idc_blog_q2_2026_glasses",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "IDC attributes the slowdown partly to a product-cycle pause, not softer interest. (Opening paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "claim_meta_rl_losses_narrow_ai_shift",
+      "parentClaimId": "claim_meta_long_term_bet",
+      "stance": "refines",
+      "text": "Meta expects Reality Labs losses of $18-19 billion in 2026, narrowing to around $15 billion in 2027 as it moves investment to 'other priority areas, primarily AI'.",
+      "claimant": {
+        "id": "claimant_meta_platforms",
+        "name": "Meta Platforms",
+        "kind": "company",
+        "description": "Parent of Reality Labs",
+        "source": "src_meta_q3_2026_release"
+      },
+      "madeAt": "2026-10-21",
+      "steelman": "Meta is keeping the long-term bet but shrinking its cost, so XR spending becomes more disciplined rather than ending.",
+      "falsifiableBy": "Full-year 2026 Reality Labs loss outside $18-19 billion, or 2027 loss well above $15 billion.",
+      "evidence": [
+        {
+          "id": "claim_meta_rl_losses_narrow_ai_shift_ev1",
+          "sourceId": "src_meta_q3_2026_release",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Company-reported guidance: 'reallocate investment toward other priority areas, primarily AI'. (CFO Outlook Commentary)"
         }
       ]
     }

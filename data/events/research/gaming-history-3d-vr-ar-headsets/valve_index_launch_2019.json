@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "valve_index_launch_2019",
+  "title": "Valve Index PC VR headset launches",
+  "summary": "Road to VR reported on 24 June 2019 that first shipments of Valve's high-end PC VR headset were due for a 28 June launch, with new orders backlogged until September.",
+  "field": "technology",
+  "date": {
+    "earliest": 2019.487671,
+    "latest": 2019.490411,
+    "best": 2019.489041,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_roadtovr_2019_index_launch"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "The launch date is as scheduled in Road to VR's report of 24 Jun 2019, written four days before launch.",
+  "tags": [
+    "vr",
+    "pc-vr",
+    "valve"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-12-02"
+  }
+}

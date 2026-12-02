@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "idc_xr_q2_2026_glasses_lead",
+  "title": "IDC: Q2 2026 XR shipments up 35.3%, glasses dominate",
+  "summary": "IDC estimates XR headset and glasses shipments rose 35.3% year on year in Q2 2026, down from 130.2% growth the quarter before. Shares: audio glasses 70.3%, display glasses 14.3%, headsets 15.4%, Meta 68.7%. IDC's blog forecasts 26.3% unit growth in 2026 for headsets plus all glasses. IDC's AR/VR tracker page (excluding audio glasses) gives a separate, lower 2026 forecast, reported as 9.5%, in a part of the page not received in this run.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.706849,
+    "latest": 2026.709589,
+    "best": 2026.708219,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_idc_blog_q2_2026_glasses"
+    ]
+  },
+  "topicIds": [
+    "vr_headset_privacy",
+    "consumer_vr_success"
+  ],
+  "dateNote": "Date of the IDC blog. Figures are IDC estimates, not company data.",
+  "tags": [
+    "idc",
+    "shipments",
+    "smart-glasses"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  }
+}

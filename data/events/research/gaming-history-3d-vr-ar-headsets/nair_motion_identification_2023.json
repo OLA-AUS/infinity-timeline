@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "nair_motion_identification_2023",
+  "title": "Preprint: 50,000+ VR users identified from head and hand motion",
+  "summary": "Nair et al. reported identifying users among 55,541 real VR users with 94.33% accuracy from 100 seconds of head and hand motion, and 73.20% from 10 seconds, after training on 5 minutes per person.",
+  "field": "science",
+  "date": {
+    "earliest": 2023.128767,
+    "latest": 2023.131507,
+    "best": 2023.130137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nair_2023_arxiv_motion_id"
+    ]
+  },
+  "topicIds": [
+    "vr_headset_privacy"
+  ],
+  "dateNote": "arXiv v1 submission date. The date of the USENIX Security 2023 publication was not checked.",
+  "tags": [
+    "privacy",
+    "biometrics",
+    "research"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  }
+}
