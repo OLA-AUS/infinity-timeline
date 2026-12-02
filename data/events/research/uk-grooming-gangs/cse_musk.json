@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_musk",
+  "title": "Prime minister responds to public allegations by Elon Musk",
+  "summary": "Keir Starmer defended his decisions as former Director of Public Prosecutions and disputed accusations following Musk’s criticism of the government.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.013699,
+    "latest": 2025.016438,
+    "best": 2025.015068,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cse_star",
+      "src_cse_vote2"
+    ]
+  },
+  "topicIds": [],
+  "place": "United Kingdom",
+  "tags": [
+    "uk_grooming_gang_inquiries"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-11-30"
+  }
+}

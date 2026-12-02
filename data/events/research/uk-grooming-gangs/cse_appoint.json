@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_appoint",
+  "title": "Chair and panel of the grooming gangs inquiry appointed",
+  "summary": "The Home Secretary appointed Baroness Anne Longfield as Chair, with Zoë Billingham and Eleanor Kelly as panellists, and published draft terms of reference for consultation.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.936986,
+    "latest": 2025.939726,
+    "best": 2025.938356,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gov_iigg_panel_letter"
+    ]
+  },
+  "topicIds": [
+    "cse_topic_response"
+  ],
+  "links": [
+    {
+      "to": "cse_terms",
+      "type": "led_to",
+      "note": "The draft terms were consulted on and the final terms agreed on 31 March 2026.",
+      "sources": [
+        "src_gov_iigg_panel_letter",
+        "src_cse_terms"
+      ]
+    }
+  ],
+  "place": "England and Wales",
+  "tags": [
+    "uk_grooming_gang_inquiries"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-11-30",
+    "manualEdits": true
+  }
+}

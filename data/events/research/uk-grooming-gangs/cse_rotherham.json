@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_rotherham",
+  "title": "Rotherham: Operation Central convictions",
+  "summary": "Five men were convicted of sexual offences. The subsequent Stovewood investigation has a wider remit and separate case totals.",
+  "field": "politics",
+  "date": {
+    "earliest": 2010.832877,
+    "latest": 2010.915068,
+    "best": 2010.873973,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cse_audit",
+      "src_cse_central"
+    ]
+  },
+  "topicIds": [],
+  "place": "Rotherham",
+  "tags": [
+    "uk_grooming_gang_cases"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-11-30"
+  }
+}

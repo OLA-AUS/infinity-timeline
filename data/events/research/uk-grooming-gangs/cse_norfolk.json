@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_norfolk",
+  "title": "The Times publishes Andrew Norfolk’s first series",
+  "summary": "Norfolk reported a pattern across selected prosecutions. The selection brought cases to public attention but supplied no national denominator.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.010959,
+    "latest": 2011.013699,
+    "best": 2011.012329,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cse_acad",
+      "src_cse_audit"
+    ]
+  },
+  "topicIds": [
+    "cse_topic_ethnic"
+  ],
+  "place": "England",
+  "tags": [
+    "uk_grooming_gang_inquiries"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-11-30"
+  }
+}

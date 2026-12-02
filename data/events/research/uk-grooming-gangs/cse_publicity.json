@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_publicity",
+  "title": "National policing issues interim disclosure guidance",
+  "summary": "The guidance addresses when forces should consider releasing verified ethnicity or nationality in high-profile cases involving public safety concerns. It assigns decisions to senior investigators and communication leads.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.608219,
+    "latest": 2025.610959,
+    "best": 2025.609589,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cse_gpdf"
+    ]
+  },
+  "topicIds": [
+    "cse_topic_ethnic"
+  ],
+  "place": "England and Wales",
+  "dateNote": "Document dated 11 August 2025. The guidance itself states that it took effect at 08:00 on 12 August.",
+  "tags": [
+    "uk_grooming_gang_inquiries"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-11-30"
+  }
+}

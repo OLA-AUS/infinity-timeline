@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_newcastle",
+  "title": "Newcastle: Operation Shelter verdicts within Operation Sanctuary",
+  "summary": "ITV reported 18 convictions across the operation, which included offences against children and adults and associated drug offences. The last defendant sentenced received 12 years for drug supply on 9 October.",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.60274,
+    "latest": 2017.605479,
+    "best": 2017.60411,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cse_newc",
+      "src_cse_newsent",
+      "src_cse_audit"
+    ]
+  },
+  "topicIds": [],
+  "place": "Newcastle upon Tyne",
+  "dateNote": "Date verdicts could be publicly reported. The count includes different offences.",
+  "tags": [
+    "uk_grooming_gang_cases"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-11-30"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_augusta",
+  "title": "Manchester: Operation Augusta review published",
+  "summary": "The first phase examined the abandoned Manchester investigation. The Rochdale review later recorded how access to police and council material affected the next phases.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020,
+    "latest": 2020.084699,
+    "best": 2020.04235,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cse_gmchr",
+      "src_cse_audit"
+    ]
+  },
+  "topicIds": [],
+  "place": "Manchester",
+  "tags": [
+    "uk_grooming_gang_inquiries"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-11-30"
+  }
+}

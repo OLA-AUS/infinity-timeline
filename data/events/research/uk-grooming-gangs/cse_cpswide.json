@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_cpswide",
+  "title": "Broader prosecution series for child sexual abuse offences",
+  "summary": "In the year ending December, 9,215 defendants were proceeded against for child sexual abuse offences in England and Wales and 7,371 were convicted, up 13% on the previous year for convictions. The source separately describes CPS-flagged prosecutions, which use a different scope.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023,
+    "latest": 2024,
+    "best": 2023.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cse_csa23"
+    ]
+  },
+  "topicIds": [
+    "cse_topic_response"
+  ],
+  "place": "England and Wales",
+  "dateNote": "Ministry of Justice data, summarised in chapter 4. Includes image offences and does not identify a grooming-network subset.",
+  "tags": [
+    "uk_grooming_gang_inquiries"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-11-30"
+  }
+}
