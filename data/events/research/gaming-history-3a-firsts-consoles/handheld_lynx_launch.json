@@ -2,21 +2,22 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "handheld_lynx_launch",
   "title": "Atari Lynx handheld released",
-  "summary": "Atari released the Lynx, a colour-screen handheld originally developed by Epyx as the Handy, in limited quantities in North America late in 1989. Company-reported lifetime shipments (sell-in): not disclosed in sources consulted.",
+  "summary": "The colour handheld was designed at Epyx as the 'Handy' and licensed to Atari in June 1989. Per a footnoted enthusiast history, 1 Sep 1989 was only a contractual ready-for-sale milestone, and press in September-October still described the Lynx as upcoming. The same history says Japan retail began on 20 Nov 1989 in 20 Tokyo/Yokohama stores, citing Famitsu issue 88. It dates the US launch event to 21 Nov 1989 in New York, with the first documented sales at FAO Schwarz on 24 Nov. Atari's 1989 annual report, as quoted there, says shipments began just before Christmas in New York City and Tokyo. No company-reported lifetime units were found.",
   "field": "technology",
   "date": {
-    "earliest": 1989,
-    "latest": 1990,
-    "best": 1989.5,
-    "precision": "year",
+    "earliest": 1989.665753,
+    "latest": 1989.890411,
+    "best": 1989.778082,
+    "precision": "day",
     "method": "documented",
     "sources": [
-      "src_atariage_lynx_history"
+      "src_atariage_lynx_history",
+      "src_nostalgianerd_lynx"
     ]
   },
   "topicIds": [],
   "place": "North America",
-  "dateNote": "AtariAge says it came out in limited quantities towards the end of 1989; a 1 Sep 1989 launch date appears in secondary references not opened here (see openQuestions), so year precision is kept.",
+  "dateNote": "Conflict: 1 Sep 1989 is the widely repeated US date. Nostalgia Nerd argues it was Atari's contractual milestone with Epyx, not an on-sale date, and dates the New York launch to 21 Nov 1989 (Japan 20 Nov 1989). That is a single enthusiast source relaying Famitsu and Atari documents not opened here, so the range is kept until a contemporary press item or Atari filing is opened.",
   "tags": [
     "handheld",
     "Atari",
@@ -26,6 +27,7 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "gaming-history-3a-firsts-consoles",
-    "researchedAt": "2026-12-01"
+    "researchedAt": "2026-12-01",
+    "manualEdits": true
   }
 }

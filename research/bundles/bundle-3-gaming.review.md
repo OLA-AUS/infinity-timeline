@@ -120,3 +120,19 @@ From `bundle-3e-gamergate.delta-3e-b.md` (101 pasted citation links removed). Pr
 - **Atari 2600** (`console_atari_2600_launch`): the earlier Sep–Oct 1977 date and `src_slu_lecture` were restored, as the delta itself asked. The Strong's 30 million figure (`src_strong_wvghof_asteroids`) was added as a second source.
 - **Game & Watch** (`handheld_game_and_watch_launch`): the delta's April 1980 date was kept. The earlier sources (`src_nintendo_corp_history`, `src_nintendo_eu_history`) were kept with it. The delta's `src_nintendo_history_uk` duplicated `src_nintendo_eu_history` (same URL), so it was removed.
 - **League of Legends:** added to the `free_to_play` and `esports_history` groups.
+
+## Run E part 2 (3a and 3c, Dec 2026)
+- **Draft ids** the delta used for events already on file were merged into the existing events (sources added; summary/date/dateNote as noted) and the drafts removed:
+  - `game_and_watch_jp_launch` → `handheld_game_and_watch_launch` (+43.4M units, Iwata Asks p4).
+  - `console_home_pong_na_launch` → `console_home_pong_launch` (+150,000 units, The Strong; the earlier 1975–76 year range kept).
+  - `atari_lynx_launch` → `handheld_lynx_launch` (date now the 1 Sep–21 Nov 1989 range).
+  - `meridian_59_launch` → `meridian_59_1996`.
+  - `ultima_online_launch` → `ultima_online_1997` (+EA's own 24 Sep 1997).
+  - `league_of_legends_launch` → `league_of_legends_launch_2009` (+Riot's July 2011 release). The importer had put this in a new folder, `gaming-history-3c-online-pc`, because the delta used a different bundle name; the folder was removed.
+- **Groups the importer overwrote** (`console_generation_1`, `_4`) were restored. Home Pong was added to gen 1, Neo Geo and Lynx to gen 4, and 3DO to gen 5.
+- **`src_kirmse_m59_history`:** kept on its meridian59.com copy. The delta's Google Sites copy of the same memoir is noted in it.
+- **Link** `pong_arcade_1972` → `console_home_pong_launch` added by hand.
+- **Topics:**
+  - Britannica's "more than 30 million" claim was added to the existing `topic_atari_2600_lifetime_units`. The delta's own `atari_2600_lifetime_units` topic was left out by the importer, and no source for 40 million was found.
+  - `lol_player_figures_2011` points to `league_of_legends_launch_2009`.
+- **New:** Microchess (18 Dec 1976), The Devil's Dungeon (1977–Feb 1978) and Adventureland (1978), in new group `home_computer_game_firsts`.
