@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "walkman_cumulative_shipments_fy1998",
+  "title": "Walkman company-reported cumulative shipments reach 186 million cassette units (FY1998)",
+  "summary": "Sony's FY1998 figures, quoted in a University of Michigan business case citing Sony's 1999 press release, put company-reported cumulative worldwide shipments (sell-in) at 186 million cassette, 46 million CD and 4.6 million MD Walkman units.",
+  "field": "technology",
+  "date": {
+    "earliest": 1998,
+    "latest": 2000,
+    "best": 1999,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_umich_afuah_walkman_case"
+    ]
+  },
+  "topicIds": [],
+  "place": "Worldwide",
+  "dateNote": "Sony fiscal year 1998 straddles 1998-1999, hence the range. Company-reported shipments (sell-in), not consumer sales, read at second hand in src_umich_afuah_walkman_case. The same case's Exhibit H timeline (50 million 1989, 100 million 1993, 150 million 1996) was seen only in a snippet, so b7_walkman_50m_1989 is not changed. Later totals (385 million by 2009; over 400 million by March 2010, 200.02 million of them cassette) were also seen only in snippets. CNN/Mashable (about 200 million cassette Walkmans) and NPR ('more than 200 million'), both 25 Oct 2010, are also snippet-only.",
+  "tags": [
+    "walkman",
+    "sony",
+    "company_reported",
+    "shipments_sell_in"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-12-02"
+  }
+}

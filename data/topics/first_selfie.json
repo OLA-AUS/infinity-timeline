@@ -12,7 +12,7 @@
   "claims": [
     {
       "id": "claim_selfie_word_2002",
-      "text": "The word 'selfie' was first used in 2002 on an ABC Online forum in Australia.",
+      "text": "The earliest known use of the word 'selfie' is an ABC Online (Australia) forum post dated 13 September 2002.",
       "claimant": {
         "id": "claimant_oxford_dictionaries_oxford_university_press",
         "name": "Oxford Dictionaries (Oxford University Press)",
@@ -21,9 +21,16 @@
         "source": "src_abc_selfie"
       },
       "madeAt": "2013-11-19",
-      "steelman": "Lexicographers searched corpora and archives and found no earlier instance.",
-      "falsifiableBy": "A dated use of 'selfie' (self-photograph sense) before 2002.",
+      "steelman": "Oxford's lexicographers searched corpora and archives and pushed the earliest evidence back to this 13 Sep 2002 post; the Australian fondness for -ie diminutives supports an Australian origin.",
+      "falsifiableBy": "Any dated, verifiable use of 'selfie' (or 'selfy') for a self-taken photograph before 13 September 2002, for example in archived forums, Usenet or print.",
       "evidence": [
+        {
+          "id": "claim_selfie_word_2002_ev_oxt",
+          "sourceId": "src_oxford_today_selfie_2013",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "Reproduces Oxford's own announcement with the citation 'ABC Online (forum posting), 13 Sepember 2002' [sic], so it is the claimant's text, not independent confirmation. (Citation block)"
+        },
         {
           "id": "claim_selfie_word_2002_ev1",
           "sourceId": "src_abc_selfie",
@@ -67,6 +74,31 @@
           "direction": "for",
           "relevance": 0.6,
           "note": "LoC catalogue record says more narrowly 'the earliest extant American portrait photograph' (Oct or Nov 1839)."
+        }
+      ]
+    },
+    {
+      "id": "claim_fitz_first_selfie",
+      "parentClaimId": "claim_cornelius_first_selfie",
+      "stance": "opposes",
+      "text": "Henry Fitz Jr.'s daguerreotype self-portrait, taken in Baltimore as early as fall 1839 (catalogued 1839-11), was the first self-portrait taken in the United States, rivalling Robert Cornelius's claim.",
+      "claimant": {
+        "id": "claimant_smithsonian_national_museum_of_american_history",
+        "name": "Smithsonian National Museum of American History",
+        "kind": "institution",
+        "description": "US national museum that holds the Fitz daguerreotype (PG.004114A), donated by the Fitz family.",
+        "source": "src_si_fitz_selfportrait_nmah"
+      },
+      "madeAt": null,
+      "steelman": "The Smithsonian holds the object and its provenance and dates it to November 1839, the same autumn as Cornelius's Philadelphia plate. Its own wording is narrower than 'world's first selfie': 'first self-portrait taken in the United States', 'as early as the fall of 1839', and a sibling record is dated 1839-1840, so priority over Cornelius rests on a hedged 'as early as'.",
+      "falsifiableBy": "Dated contemporary documentation placing Fitz's plate after Cornelius's October/November 1839 plate, a curatorial re-dating to 1840, or evidence that Wolcott or Johnson rather than Fitz made the exposure.",
+      "evidence": [
+        {
+          "id": "claim_fitz_first_selfie_ev1",
+          "sourceId": "src_si_fitz_selfportrait_nmah",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "Says 'first self-portrait taken in the United States', made 'as early as the fall of 1839'; date field 1839-11. US-only and hedged, not 'first in the world'. (Description and Date made fields, record nmah_694883)"
         }
       ]
     }

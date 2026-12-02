@@ -2,21 +2,36 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "b7_selfie_word_first_use",
   "title": "Earliest known use of the word 'selfie'",
-  "summary": "Oxford Dictionaries traced the earliest known use of 'selfie' to a 2002 post on an ABC Online forum in Australia.",
+  "summary": "A user called 'Hopey' posted a photo of his injured lip on an ABC Online science forum in Australia and wrote 'sorry about the focus, it was a selfie'. Oxford Dictionaries later cited this post as the earliest known use of the word.",
   "field": "culture",
   "date": {
-    "earliest": 2002,
-    "latest": 2003,
-    "best": 2002.5,
-    "precision": "year",
+    "earliest": 2002.69863,
+    "latest": 2002.70137,
+    "best": 2002.7,
+    "precision": "day",
     "method": "documented",
     "sources": [
+      "src_oxford_today_selfie_2013",
       "src_abc_selfie"
     ]
   },
   "topicIds": [
     "first_selfie"
   ],
+  "place": "Australia (ABC Online forum)",
+  "dateNote": "Corrected to day precision from opened text. Oxford Today reproduces the Oxford Dictionaries citation as 'ABC Online (forum posting), 13 Sepember 2002' [sic]. ABC News (19 Nov 2013) calls it the 'September 13 post' and its caption gives 13 September 2002. Neither the OUPblog original nor the archived forum post was opened. 'Earliest known' is Oxford's own framing; the poster's account of whether he coined the word was not opened.",
+  "tags": [
+    "selfie",
+    "word-origin",
+    "australia",
+    "oxford-dictionaries"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  },
   "links": [
     {
       "to": "b7_selfie_word_of_year",
@@ -26,16 +41,5 @@
         "src_abc_selfie"
       ]
     }
-  ],
-  "place": "Australia (ABC Online forum)",
-  "dateNote": "The opened page confirms only 2002. CNN (19 Nov 2013) and the OUPblog citation (ABC Online forum posting, 13 Sept) both give 13 Sep 2002, but the lead did not open them.",
-  "tags": [
-    "selfie",
-    "language"
-  ],
-  "provenance": {
-    "importedFrom": "research",
-    "bundle": "cultural-shifts-7b-digital-firsts",
-    "researchedAt": "2026-11-30"
-  }
+  ]
 }

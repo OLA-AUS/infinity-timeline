@@ -2,30 +2,35 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "b7_mosaic_release",
   "title": "NCSA Mosaic browser released",
-  "summary": "NCSA at the University of Illinois released Mosaic, a graphical browser that CERN and the university credit with spreading the web.",
+  "summary": "NCSA at the University of Illinois released Mosaic, a graphical web browser created by Marc Andreessen and Eric Bina. It first ran on the Unix X Window System and later on PC/Windows and Macintosh. CERN says it quickly became the browser of choice.",
   "field": "technology",
   "date": {
-    "earliest": 1993,
-    "latest": 1993.30411,
-    "best": 1993.152055,
+    "earliest": 1993.30137,
+    "latest": 1993.915068,
+    "best": 1993.608219,
     "precision": "month",
     "method": "documented",
     "sources": [
       "src_cern_web30",
+      "src_w3c_little_history",
+      "src_illinois_archives_mosaic",
       "src_cern_short_history",
       "src_illinois_mosaic"
     ]
   },
   "topicIds": [],
-  "place": "Urbana-Champaign, Illinois",
-  "dateNote": "Pre-releases from January 1993; first official release 21 Apr 1993 (CERN web30); PC and Mac versions followed later in 1993.",
+  "place": "NCSA, University of Illinois at Urbana-Champaign, Illinois, USA",
+  "dateNote": "Corrected in Run C; the sources disagree on which release counts. CERN Web@30: pre-releases for X from January 1993, 'first official release' 21 April 1993, PC and Mac versions later that year. W3C: first alpha of 'Mosaic for X' in February 1993, and in September 1993 working versions for X, PC/Windows and Macintosh. University of Illinois Archives: 'released in November 1993'. The range runs from CERN's first official release to the Illinois month. Day-level claims for November 1993 (X 2.0 on 10 Nov, Windows 1.0 on 11 Nov) were seen only in snippets.",
   "tags": [
+    "web",
     "browser",
-    "Mosaic"
+    "mosaic",
+    "date-contested"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "cultural-shifts-7b-digital-firsts",
-    "researchedAt": "2026-11-30"
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
   }
 }

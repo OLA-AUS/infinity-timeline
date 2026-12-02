@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "b7_cern_web_release_1993",
-  "title": "CERN releases the WWW software for anyone to use",
-  "summary": "CERN issued a statement making the WWW software freely usable, described by CERN as public domain and as royalty-free.",
+  "title": "CERN declares World Wide Web software free for anyone to use",
+  "summary": "CERN's directors signed a declaration that WWW technology could be used by anyone with no fees payable to CERN, putting the web software in the public domain. CERN's Web@30 history says the move had an immediate effect on the web's spread.",
   "field": "technology",
   "date": {
     "earliest": 1993.326027,
@@ -11,21 +11,25 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_cern_birth_web",
+      "src_w3c_little_history",
+      "src_cern_web30",
       "src_cern_short_history",
-      "src_cern_web30"
+      "src_cern_birth_web"
     ]
   },
   "topicIds": [],
-  "place": "CERN, Geneva",
-  "dateNote": "All opened CERN pages give 30 Apr 1993; CERN later moved to an open licence.",
+  "place": "CERN, Geneva, Switzerland",
+  "dateNote": "Corrected in Run C and pinned to day precision. W3C says 'April 30: Date on the declaration by CERN's directors'. CERN Web@30 says 'On 30 April 1993, CERN issued a statement'. The CERN Document Server record 1164399 (CERN-IT-9304003) was behind a bot check and could not be read; its snippet also gives 'Date: 30 Apr 1993'. No opened source says the decision was announced on 21 April 1993. That date belongs to Mosaic's first official release in CERN's own timeline, which may explain the mix-up.",
   "tags": [
-    "open standards",
-    "public domain"
+    "web",
+    "public-domain",
+    "cern",
+    "open-standard"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "cultural-shifts-7b-digital-firsts",
-    "researchedAt": "2026-11-30"
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
   }
 }
