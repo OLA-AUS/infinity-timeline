@@ -1,30 +1,34 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "philips_cd100_europe_1983",
-  "title": "Philips brings the Compact Disc to Europe",
-  "summary": "Philips, co-developer of the Compact Disc with Sony, launched the format in Europe in 1983, after the Japanese launch at the end of 1982. Secondary sources name its first European player as the top-loading Philips CD100.",
+  "title": "Philips CD100 and the European launch of the compact disc",
+  "summary": "Philips, co-developer of the Compact Disc with Sony, launched the format in Europe in March 1983, after the Japanese launch in October 1982. What Hi-Fi? gives the UK price of its first player, the top-loading CD100, as about GBP 450.",
   "field": "technology",
   "date": {
-    "earliest": 1983,
-    "latest": 1984,
-    "best": 1983.5,
-    "precision": "year",
+    "earliest": 1983.161644,
+    "latest": 1983.246575,
+    "best": 1983.204109,
+    "precision": "month",
     "method": "documented",
     "sources": [
-      "src_philips_cd_media_2019"
+      "src_philips_cd_media_2019",
+      "src_whathifi_cd30_2012"
     ]
   },
   "topicIds": [],
   "place": "Europe",
-  "dateNote": "src_philips_cd_media_2019 (company-reported) gives only '1983' for Europe, after Japan 'end 1982'. Hi-Fi News and What Hi-Fi? (seen only in search results) give March 1983, with UK sales from 1 March 1983. Radiomuseum (search results only) says the same Philips design sold in Japan from Oct 1982 as the Marantz CD-63. The CD100 model name comes from these secondary pages, not the opened Philips caption.",
+  "dateNote": "What Hi-Fi? (src_whathifi_cd30_2012) says the format was 'officially rolled out worldwide, in March 1983'. Philips' own account (src_philips_cd_media_2019, company-reported) gives only 1983. A 1 March 1983 UK launch day, and the same design sold in Japan from Oct 1982 as the Marantz CD-63, were seen only in snippets (Philips museum, Hi-Fi News, Radiomuseum).",
   "tags": [
     "compact disc",
     "Philips",
-    "music formats"
+    "music formats",
+    "CD100",
+    "music devices"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "cultural-shifts-7a-tv-pill-music-devices",
-    "researchedAt": "2026-12-02"
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
   }
 }

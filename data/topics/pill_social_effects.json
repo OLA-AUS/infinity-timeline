@@ -208,6 +208,81 @@
           "note": "Notes 'less than 50%' of GPs surveyed in 1961 saw contraceptive advice as their role. (Later developments)"
         }
       ]
+    },
+    {
+      "id": "claim_pill_bailey_2005_first_birth_labor",
+      "parentClaimId": "claim_pill_drove_gains",
+      "stance": "supports",
+      "text": "Legal access to the pill before age 21 significantly reduced the likelihood of a first birth before age 22. It also increased paid work, annual hours and weeks worked among women in their twenties.",
+      "claimant": {
+        "id": "claimant_martha_j_bailey",
+        "name": "Martha J. Bailey",
+        "kind": "person",
+        "description": "Economist (then Vanderbilt; later Michigan and UCLA)",
+        "source": "src_bailey_2005_ssrn_wp"
+      },
+      "madeAt": "2005-07",
+      "steelman": "State consent laws changed at different times for reasons unrelated to women's work plans. That makes early legal access a plausibly exogenous shock to pill availability, so the timing differences in first births and labor supply can be read causally.",
+      "falsifiableBy": "Re-estimation with corrected state legal coding, or with controls for abortion legalization, that finds no drop in first births before 22 or no labor-supply gain among early-access cohorts.",
+      "evidence": [
+        {
+          "id": "claim_pill_bailey_2005_first_birth_labor_ev1",
+          "sourceId": "src_bailey_2005_ssrn_wp",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Working-paper abstract; the published QJE 2006 version was not opened in this run. (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_pill_bgh_2013_ela_robust",
+      "parentClaimId": "claim_pill_other_causes_myers",
+      "stance": "opposes",
+      "text": "Estimates of the pill's effect on first births are statistically indistinguishable between Bailey's 2006 legal coding and Myers's 2012 revised coding. They are not weaker for women too old to have obtained a legal abortion before 21, so abortion's effects have not been misattributed to the pill.",
+      "claimant": {
+        "id": "claimant_bailey_guldi_hershbein",
+        "name": "Martha J. Bailey, Melanie Guldi and Brad J. Hershbein",
+        "kind": "person",
+        "description": "Economists replying in JPAM Point/Counterpoint (2013)",
+        "source": "src_bgh_2013_jpam"
+      },
+      "madeAt": "2013",
+      "steelman": "If abortion legalization drove the results, early-access effects should vanish among women who turned 21 before 1970. Instead they are slightly larger for those cohorts. Distance to New York, a proxy for abortion travel cost, is also uncorrelated with when unmarried women gained pill access.",
+      "falsifiableBy": "A coding or cohort analysis showing that early-access effects disappear once abortion access is controlled for, or that they are confined to cohorts exposed to legal abortion.",
+      "evidence": [
+        {
+          "id": "claim_pill_bgh_2013_ela_robust_ev1",
+          "sourceId": "src_bgh_2013_jpam",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "The reply is addressed to Joyce's critique; Myers (2012) IZA DP 6661 is the revised coding tested. (pp. 900-902, Figures 1-3)"
+        }
+      ]
+    },
+    {
+      "id": "claim_pill_bgh_2013_coding_difficulty",
+      "parentClaimId": "claim_pill_other_causes_myers",
+      "stance": "refines",
+      "text": "Dating state legal changes in young women's pill access is genuinely difficult. But modest misclassification would make studies understate, not overstate, the pill's effects.",
+      "claimant": {
+        "id": "claimant_bailey_guldi_hershbein",
+        "name": "Martha J. Bailey, Melanie Guldi and Brad J. Hershbein",
+        "kind": "person",
+        "description": "Economists replying in JPAM Point/Counterpoint (2013)",
+        "source": "src_bgh_2013_jpam"
+      },
+      "madeAt": "2013",
+      "steelman": "With a binary access indicator, random misclassification biases estimates toward zero. So coding disputes like those raised by Myers and Joyce cannot by themselves produce spurious positive effects.",
+      "falsifiableBy": "Evidence that coding errors are systematically correlated with state fertility trends, which would bias estimates upward.",
+      "evidence": [
+        {
+          "id": "claim_pill_bgh_2013_coding_difficulty_ev1",
+          "sourceId": "src_bgh_2013_jpam",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "The authors concede the coding difficulty, which partly supports the premise of the parent claim. (p. 900)"
+        }
+      ]
     }
   ]
 }
