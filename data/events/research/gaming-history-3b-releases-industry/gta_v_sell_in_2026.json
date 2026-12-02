@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gta_v_sell_in_2026",
+  "title": "Grand Theft Auto V reaches nearly 235 million units sold-in",
+  "summary": "Rockstar Games said Grand Theft Auto V had sold-in nearly 235 million units, the Grand Theft Auto series nearly 480 million units, and the Red Dead Redemption series nearly 118 million units. Company-reported sell-in (units shipped to retailers or sold digitally), not sell-through to consumers.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.884932,
+    "latest": 2026.887671,
+    "best": 2026.886301,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_rockstar_gta6_launch_8k_2026"
+    ]
+  },
+  "topicIds": [
+    "best_selling_games"
+  ],
+  "place": "New York, NY, USA",
+  "dateNote": "As-of date is the 20 Nov 2026 Rockstar release (8-K exhibit). Earlier Take-Two filings gave lower totals; see openQuestions.",
+  "tags": [
+    "company-reported",
+    "sell-in",
+    "best-seller"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "gta_v_release",
+      "type": "part_of",
+      "note": "Cumulative sell-in milestone of the 2013 release.",
+      "sources": [
+        "src_rockstar_gta6_launch_8k_2026"
+      ]
+    }
+  ]
+}

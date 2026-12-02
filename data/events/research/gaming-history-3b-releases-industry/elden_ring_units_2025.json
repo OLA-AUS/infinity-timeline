@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "elden_ring_units_2025",
+  "title": "Elden Ring passes 30 million units shipped",
+  "summary": "Bandai Namco Entertainment and FromSoftware say Elden Ring has shipped over 30 million units worldwide (digital and Steam included) as of March 2025. A June 2026 FromSoftware release still cites the same figure, plus over 10 million shipped for the Shadow of the Erdtree DLC (as of July 2025).",
+  "field": "economics",
+  "date": {
+    "earliest": 2025.161644,
+    "latest": 2025.246575,
+    "best": 2025.20411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_fromsoftware_nightreign_2025",
+      "src_fromsoftware_tarnished_2026"
+    ]
+  },
+  "topicIds": [
+    "best_selling_games"
+  ],
+  "place": "Tokyo, Japan",
+  "dateNote": "Both FromSoftware releases footnote the figure as of March 2025. It was published on 30 May 2025 and repeated on 4 Jun 2026.",
+  "tags": [
+    "Bandai Namco",
+    "FromSoftware",
+    "company-reported",
+    "shipped"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "elden_ring_release",
+      "type": "part_of",
+      "note": "Cumulative shipped milestone of the 2022 release.",
+      "sources": [
+        "src_fromsoftware_nightreign_2025"
+      ]
+    }
+  ]
+}

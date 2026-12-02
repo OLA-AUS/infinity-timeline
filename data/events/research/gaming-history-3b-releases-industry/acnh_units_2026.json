@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "acnh_units_2026",
+  "title": "Animal Crossing: New Horizons at 50.63 million units",
+  "summary": "Nintendo IR lists Animal Crossing: New Horizons at 50.63 million units as of 30 Sep 2026. Company-reported consolidated units, including bundles and downloads.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.745205,
+    "latest": 2026.747945,
+    "best": 2026.746575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nintendo_ir_switch_top_2026"
+    ]
+  },
+  "topicIds": [
+    "best_selling_games"
+  ],
+  "links": [
+    {
+      "to": "animal_crossing_new_horizons_release",
+      "type": "part_of",
+      "note": "Cumulative units milestone of the 2020 release.",
+      "sources": [
+        "src_nintendo_ir_switch_top_2026"
+      ]
+    }
+  ],
+  "dateNote": "As-of date stated on Nintendo's IR page.",
+  "tags": [
+    "Nintendo",
+    "company-reported",
+    "bundles included"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  }
+}

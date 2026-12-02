@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "animal_crossing_new_horizons_release",
+  "title": "Animal Crossing: New Horizons released",
+  "summary": "Nintendo released Animal Crossing: New Horizons (Atsumare Dobutsu no Mori) for Nintendo Switch on 20 March 2020. As of 30 Sep 2026 Nintendo listed it as the second-best-selling Switch title at 50.63 million units.",
+  "field": "culture",
+  "date": {
+    "earliest": 2020.215847,
+    "latest": 2020.218579,
+    "best": 2020.217213,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nintendo_jp_acnh_site",
+      "src_nintendo_ir_switch_top_2026"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan; worldwide",
+  "dateNote": "Release date from Nintendo's official Japanese product page. A worldwide same-day release is not shown on the opened page; see openQuestions.",
+  "tags": [
+    "Nintendo",
+    "Switch",
+    "life simulation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-12-02"
+  }
+}

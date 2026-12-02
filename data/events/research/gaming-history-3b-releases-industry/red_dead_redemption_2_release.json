@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "red_dead_redemption_2_release",
+  "title": "Red Dead Redemption 2 released",
+  "summary": "Rockstar Games released Red Dead Redemption 2 for PlayStation 4 and Xbox One on 26 October 2018. Rockstar later reported over $725 million in worldwide retail sell-through in its first three days. A PC version followed on 5 November 2019.",
+  "field": "culture",
+  "date": {
+    "earliest": 2018.816438,
+    "latest": 2018.819178,
+    "best": 2018.817808,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_rockstar_rdr2_pc_2019"
+    ]
+  },
+  "topicIds": [],
+  "place": "Worldwide",
+  "dateNote": "Console release date as stated in Rockstar's 5 Nov 2019 PC-launch press release.",
+  "tags": [
+    "Rockstar Games",
+    "Take-Two",
+    "open world"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-12-02"
+  }
+}

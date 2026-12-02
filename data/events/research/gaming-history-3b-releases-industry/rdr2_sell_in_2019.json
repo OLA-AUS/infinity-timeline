@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "rdr2_sell_in_2019",
+  "title": "Red Dead Redemption 2 at approximately 25 million units sold-in",
+  "summary": "When RDR2 launched on PC, Rockstar said the PS4/Xbox One versions had approximately 25 million copies sold-in worldwide. Company-reported sell-in. Later totals are in openQuestions.",
+  "field": "economics",
+  "date": {
+    "earliest": 2019.843836,
+    "latest": 2019.846575,
+    "best": 2019.845205,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_rockstar_rdr2_pc_2019"
+    ]
+  },
+  "topicIds": [
+    "best_selling_games"
+  ],
+  "links": [
+    {
+      "to": "red_dead_redemption_2_release",
+      "type": "part_of",
+      "note": "Cumulative sell-in milestone of the 2018 release.",
+      "sources": [
+        "src_rockstar_rdr2_pc_2019"
+      ]
+    }
+  ],
+  "place": "New York, NY, USA",
+  "dateNote": "Date of the press release giving the figure.",
+  "tags": [
+    "company-reported",
+    "sell-in",
+    "best-seller"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  }
+}
