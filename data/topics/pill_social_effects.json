@@ -8,7 +8,8 @@
     "b7_enovid_contraceptive_approval_1960",
     "b7_us_enovid_users_1965",
     "b7_eisenstadt",
-    "b7_pill_australia_1961"
+    "b7_pill_australia_1961",
+    "pill_nhs_uk_1961"
   ],
   "claims": [
     {
@@ -52,6 +53,13 @@
           "direction": "for",
           "relevance": 0.4,
           "note": "Bailey's 2009 erratum: early legal access still shows pronounced, albeit smaller, effects on birth timing; it corrects part of the 2006 attribution. Added at import."
+        },
+        {
+          "id": "claim_pill_drove_gains_ev_myers",
+          "sourceId": "src_myers_2017_jpe",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Myers (2017) finds neither trends nor difference-in-difference estimates support substantial pill effects on family formation once abortion access is separated. (abstract)"
         }
       ]
     },
@@ -89,6 +97,108 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Argues the pill's 'Power' over career and marriage decisions; full text not opened. (Title (Crossref record))"
+        }
+      ]
+    },
+    {
+      "id": "claim_pill_other_causes_myers",
+      "text": "Legal access to abortion, not to the pill, is what let large numbers of young US women delay marriage and motherhood in the 1960s and 1970s.",
+      "claimant": {
+        "id": "claimant_caitlin_knowles_myers",
+        "name": "Caitlin Knowles Myers",
+        "kind": "person",
+        "description": "Labor economist, Middlebury College; NBER research associate",
+        "source": "src_myers_2017_jpe"
+      },
+      "madeAt": "2017",
+      "steelman": "Earlier pill studies coded state laws on young women's access in ways that often bundled pill and abortion access. Recoding the laws and separating the two, the pill's effect on the timing of first marriage and first birth is small and fragile, while abortion legalisation sharply cut teen births and teen marriages.",
+      "falsifiableBy": "Re-estimates using Myers's recoded law dates that find large, robust effects of pill access on age at first marriage or first birth after controlling for abortion access; or evidence that her legal coding is wrong for key states.",
+      "evidence": [
+        {
+          "id": "claim_pill_other_causes_myers_ev1",
+          "sourceId": "src_myers_2017_jpe",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Abstract: abortion access 'allowed large numbers of women to delay marriage and motherhood'. Claimant's own paper. (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_pill_sexual_revolution_myers",
+      "parentClaimId": "claim_pill_other_causes_myers",
+      "stance": "refines",
+      "text": "Young women's wider access to the pill did fuel the sexual revolution, even though it did little to change the timing of marriage and births.",
+      "claimant": {
+        "id": "claimant_caitlin_knowles_myers",
+        "name": "Caitlin Knowles Myers",
+        "kind": "person",
+        "description": "Labor economist, Middlebury College; NBER research associate",
+        "source": "src_myers_2017_jpe"
+      },
+      "madeAt": "2017",
+      "steelman": "Trends in premarital sex among young women move with their access to the pill, so the pill changed sexual behaviour; the error is to assume this automatically became delayed family formation.",
+      "falsifiableBy": "State-level data showing premarital sexual activity rose just as fast where and when young single women lacked pill access.",
+      "evidence": [
+        {
+          "id": "claim_pill_sexual_revolution_myers_ev1",
+          "sourceId": "src_myers_2017_jpe",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Abstract: pill access 'fueled the sexual revolution' but not substantial changes in family formation. (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_pill_other_causes_bailey_beth",
+      "text": "The pill did not launch the American sexual revolution: most 1960s users were married, single women's access was restricted and fought over, and change came from wider shifts such as campus rules and youth culture.",
+      "claimant": {
+        "id": "claimant_beth_bailey",
+        "name": "Beth Bailey",
+        "kind": "person",
+        "description": "Historian of US gender and sexuality; author of 'Prescribing the Pill' (1997) and Sex in the Heartland (1999)",
+        "source": "src_bailey_1997_jsh"
+      },
+      "madeAt": "1997",
+      "steelman": "In Lawrence, Kansas, the university health service long refused to prescribe the pill to unmarried students, so the young women seen as icons of the sexual revolution often could not get it; reform of parietal rules and broader cultural change mattered more.",
+      "falsifiableBy": "Evidence that unmarried college women in the 1960s had easy prescription access and that changes in premarital sex closely followed local pill availability.",
+      "evidence": [
+        {
+          "id": "claim_pill_other_causes_bailey_beth_ev1",
+          "sourceId": "src_wood_review_bailey_1999",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Review: Bailey's pill chapter 'debunks the notion' that the pill launched the sexual revolution; most users were married and laws and physicians blocked unmarried women's access. A reviewer's summary, not the full text."
+        },
+        {
+          "id": "claim_pill_other_causes_bailey_beth_ev2",
+          "sourceId": "src_myers_2017_jpe",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Myers finds pill access did drive changes in young women's sexual behaviour. (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_pill_uk_doctor_gatekeeping",
+      "parentClaimId": "claim_pill_other_causes_bailey_beth",
+      "stance": "refines",
+      "text": "In Britain, NHS availability from December 1961 did not mean open access: prescribing was left to doctors, and unmarried women gained explicit clinic access only in 1967.",
+      "claimant": {
+        "id": "claimant_the_health_foundation",
+        "name": "The Health Foundation",
+        "kind": "institution",
+        "description": "UK health charity; Policy Navigator history timeline",
+        "source": "src_health_foundation_pill_nhs"
+      },
+      "steelman": "In one 1961 survey fewer than half of GPs thought contraceptive advice part of their services, only five of 21 medical schools lectured on it in the 1950s, and clinics were cleared to advise unmarried women only in 1967.",
+      "falsifiableBy": "Prescription or survey data showing large-scale pill use by unmarried UK women before 1967.",
+      "evidence": [
+        {
+          "id": "claim_pill_uk_doctor_gatekeeping_ev1",
+          "sourceId": "src_health_foundation_pill_nhs",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Notes 'less than 50%' of GPs surveyed in 1961 saw contraceptive advice as their role. (Later developments)"
         }
       ]
     }

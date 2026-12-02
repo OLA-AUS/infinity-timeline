@@ -130,6 +130,12 @@ describe('repairing a pasted bundle', () => {
     expect(b.sources[0].url).toBe('https://www.site.org/page');
     expect(fixes.join(' ')).toMatch(/4 pasted citation/);
   });
+  it('drops notes after a bare bundle (no ```json block)', () => {
+    const { bundles, fixes } = repairBundleText('{\n"bundle": "b",\n"note": "a } inside a string",\n"events": [{"id": "e"}]\n}\n\nCould not finish in part 1: Sony pages; {braces} too.');
+    expect(JSON.parse(bundles[0])).toEqual({ bundle: 'b', note: 'a } inside a string', events: [{ id: 'e' }] });
+    expect(fixes).toContain('skipped the notes after the bundle');
+  });
+
   it('removes escaped footnote markers pasted from a Markdown export', () => {
     const { bundles, fixes } = repairBundleText('{"bundle":"b","place":"Online\\[5\\]\\[11\\] (US)","events":[{"id":"e"},\\[7\\]\n{"id":"f"}]}');
     const b = JSON.parse(bundles[0]);

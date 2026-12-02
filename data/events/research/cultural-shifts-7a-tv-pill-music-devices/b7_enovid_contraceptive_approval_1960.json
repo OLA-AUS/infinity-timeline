@@ -1,33 +1,37 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "b7_enovid_contraceptive_approval_1960",
-  "title": "FDA approves Enovid for contraception",
-  "summary": "Enovid became the first oral contraceptive approved in the US, before the thalidomide revelations and the 1962 Drug Amendments.",
+  "title": "FDA approves Enovid as an oral contraceptive",
+  "summary": "The FDA approved G.D. Searle's Enovid (norethynodrel with mestranol), already sold since 1957 for menstrual disorders, for use as a contraceptive. It was the first drug approved to prevent pregnancy, and it was approved before thalidomide and the 1962 Drug Amendments tightened US drug review.",
   "field": "medicine",
   "date": {
     "earliest": 1960.352459,
     "latest": 1960.478142,
     "best": 1960.415301,
-    "precision": "day",
+    "precision": "month",
     "method": "documented",
     "sources": [
       "s_nma_pill",
-      "s_fda_junod_enovid"
+      "s_fda_junod_enovid",
+      "src_ppfa_pill_history"
     ]
   },
   "topicIds": [
     "pill_social_effects"
   ],
-  "place": "USA",
-  "dateNote": "NMA gives 9 May 1960; 11 May (announcement) and 23 Jun (approval) appear only in unopened sources; the FDA historian gives no day.",
+  "place": "Washington, D.C., United States",
+  "dateNote": "Sources disagree on the day. The FDA historian (s_fda_junod_enovid) gives 1960; Planned Parenthood (src_ppfa_pill_history, an advocacy source) gives 23 Jun 1960; 9 May 1960 is widely reported as the day the FDA announced it would approve, and PBS American Experience lists 11 May (not on file). No FDA primary record (Drugs@FDA, NDA 010976) has been opened yet.",
   "tags": [
     "pill",
     "FDA",
-    "Enovid"
+    "Enovid",
+    "Searle",
+    "contraception"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "cultural-shifts-7a-tv-pill-music-devices",
-    "researchedAt": "2026-11-30"
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
   }
 }

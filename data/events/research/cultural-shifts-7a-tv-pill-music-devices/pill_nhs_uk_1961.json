@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pill_nhs_uk_1961",
+  "title": "The pill can be prescribed on the NHS in the UK",
+  "summary": "The UK Minister of Health, Enoch Powell, told the Commons that 'birth control pills' could be prescribed under the National Health Service, leaving the decision to each doctor on medical grounds. In practice early NHS prescribing went mainly to married women; clinics were only explicitly allowed to advise unmarried women from 1967, and family planning became a formal NHS service in 1974.",
+  "field": "medicine",
+  "date": {
+    "earliest": 1961.923288,
+    "latest": 1961.926027,
+    "best": 1961.924658,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_hansard_pill_1961",
+      "src_health_foundation_pill_nhs"
+    ]
+  },
+  "topicIds": [
+    "pill_social_effects"
+  ],
+  "place": "London, United Kingdom",
+  "dateNote": "4 Dec 1961: Powell's Commons answer (src_hansard_pill_1961). The 'married women only' practice was clinic policy and doctors' choice, not law: Powell left prescribing to doctors.",
+  "tags": [
+    "pill",
+    "NHS",
+    "UK",
+    "contraception"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  }
+}

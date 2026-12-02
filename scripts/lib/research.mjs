@@ -32,7 +32,15 @@ export function repairBundleText(text) {
   // No ```json block: the bundle may still follow some notes, so start at the line that opens it.
   const start = text.search(/^\s*\{\s*"bundle"/m);
   if (!blocks.length && start > 0) fixes.push('skipped the notes before the bundle');
-  const parts = blocks.length ? blocks : [start > 0 ? text.slice(start) : text];
+  let parts = blocks.length ? blocks : [start > 0 ? text.slice(start) : text];
+  // No ```json block: notes may also follow the bundle, so stop where its outer braces close.
+  if (!blocks.length) {
+    const end = jsonObjectEnd(parts[0]);
+    if (end > 0 && parts[0].slice(end).trim()) {
+      fixes.push('skipped the notes after the bundle');
+      parts = [parts[0].slice(0, end)];
+    }
+  }
   return {
     bundles: parts.map((part) => {
       let t = part;
@@ -53,6 +61,22 @@ export function repairBundleText(text) {
     }),
     fixes,
   };
+}
+
+/** Index just after the brace that closes the first JSON object in `t` (strings respected), or -1. */
+function jsonObjectEnd(t) {
+  let depth = 0, inString = false, escaped = false, opened = false;
+  for (let i = 0; i < t.length; i++) {
+    const c = t[i];
+    if (inString) {
+      if (escaped) escaped = false;
+      else if (c === '\\') escaped = true;
+      else if (c === '"') inString = false;
+    } else if (c === '"') inString = true;
+    else if (c === '{') { depth++; opened = true; }
+    else if (c === '}' && opened && --depth === 0) return i + 1;
+  }
+  return -1;
 }
 
 /** Bundle ids are lower_snake_case already; folder names use dashes. */
