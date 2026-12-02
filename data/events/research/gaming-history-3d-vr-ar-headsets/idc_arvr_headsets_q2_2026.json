@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "idc_arvr_headsets_q2_2026",
+  "title": "IDC: AR/VR headset tracker up 5.1% in Q2 2026 as MR and VR fall",
+  "summary": "IDC estimates AR/VR headset-tracker shipments grew 5.1% year on year in Q2 2026 and fell 20.1% from the previous quarter. XR glasses rose 79.8% (46.0% share), mixed reality fell 22.3%, VR fell 37.6%. Meta's share was 45.7%, with its shipments down 21.6%.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.827397,
+    "latest": 2026.830137,
+    "best": 2026.828767,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_idc_arvr_q2_2026"
+    ]
+  },
+  "topicIds": [
+    "consumer_vr_success"
+  ],
+  "dateNote": "The page's 'Updated' date. These are IDC estimates. Meta's 45.7% here (AR/VR headset tracker, excluding audio glasses) differs from the 68.7% in IDC's 16 Sep blog (which includes audio glasses) because the scope differs. Do not average them.",
+  "tags": [
+    "idc",
+    "shipments",
+    "headsets"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  }
+}

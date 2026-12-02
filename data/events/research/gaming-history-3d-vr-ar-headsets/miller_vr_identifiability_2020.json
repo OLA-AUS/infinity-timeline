@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "miller_vr_identifiability_2020",
+  "title": "Study: VR tracking data identifies 95% of 511 users",
+  "summary": "Miller, Bailenson and colleagues at Stanford reported in Scientific Reports that 95% of 511 participants were identified correctly from under 5 minutes of tracking data per person while watching 360-degree video.",
+  "field": "science",
+  "date": {
+    "earliest": 2020.786885,
+    "latest": 2020.789617,
+    "best": 2020.788251,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_miller_2020_scirep_identifiability"
+    ]
+  },
+  "topicIds": [
+    "vr_headset_privacy"
+  ],
+  "place": "Stanford, USA",
+  "tags": [
+    "privacy",
+    "biometrics",
+    "research"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "nair_motion_identification_2023",
+      "type": "led_to",
+      "note": "Nair et al. scale motion-based identification from 511 users (Miller et al.) to 55,541 users.",
+      "sources": [
+        "src_nair_2023_arxiv_motion_id",
+        "src_miller_2020_scirep_identifiability"
+      ]
+    }
+  ]
+}

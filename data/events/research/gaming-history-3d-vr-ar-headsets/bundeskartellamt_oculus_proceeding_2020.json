@@ -1,0 +1,55 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "bundeskartellamt_oculus_proceeding_2020",
+  "title": "German cartel office opens proceeding on Oculus-Facebook account linkage",
+  "summary": "The Bundeskartellamt announced it was examining the linkage between Oculus VR products and the Facebook network.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.939891,
+    "latest": 2020.942623,
+    "best": 2020.941257,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_bkarta_2020_oculus_proceeding",
+      "src_bkarta_2022_meta_vr_accounts"
+    ]
+  },
+  "topicIds": [
+    "vr_headset_privacy"
+  ],
+  "links": [
+    {
+      "to": "meta_accounts_quest_login_2022",
+      "type": "led_to",
+      "note": "The Bundeskartellamt says Meta responded to its concerns by offering a separate Meta account.",
+      "sources": [
+        "src_bkarta_2022_meta_vr_accounts"
+      ]
+    }
+  ],
+  "place": "Germany",
+  "dateNote": "Start date from the press-release URL (10_12_2020). End date is the 23 Nov 2022 release saying Meta had met the office's concerns.",
+  "tags": [
+    "privacy",
+    "antitrust",
+    "meta",
+    "regulation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3d-vr-ar-headsets",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  },
+  "end": {
+    "earliest": 2022.893151,
+    "latest": 2022.89589,
+    "best": 2022.894521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_bkarta_2022_meta_vr_accounts"
+    ]
+  }
+}

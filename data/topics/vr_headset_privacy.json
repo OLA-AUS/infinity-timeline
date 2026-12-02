@@ -1,0 +1,202 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "vr_headset_privacy",
+  "title": "VR/AR headset privacy",
+  "question": "Do VR/AR headsets collect too much personal data?",
+  "summary": "Researchers show that head and hand motion can identify users. Germany's cartel office challenged Meta tying Quest headsets to Facebook accounts, which ended when Meta offered a separate account. Apple says its headset is designed to protect privacy. IDC reports growing concern over recording without notice or consent on smart glasses.",
+  "eventIds": [
+    "miller_vr_identifiability_2020",
+    "nair_motion_identification_2023",
+    "bundeskartellamt_oculus_proceeding_2020",
+    "meta_accounts_quest_login_2022",
+    "bundeskartellamt_meta_vr_resolution_2022",
+    "idc_xr_q2_2026_glasses_lead"
+  ],
+  "claims": [
+    {
+      "id": "claim_motion_data_is_biometric",
+      "text": "Head and hand motion captured by VR headsets can uniquely identify users, on par with fingerprints or face recognition.",
+      "claimant": {
+        "id": "claimant_vivek_nair_et_al",
+        "name": "Vivek Nair et al.",
+        "kind": "institution",
+        "description": "Authors of a 2023 study on identifying VR users from motion data",
+        "source": "src_nair_2023_arxiv_motion_id"
+      },
+      "madeAt": "2023-02-17",
+      "steelman": "With 55,541 real users, 100 seconds of motion identified a user with 94.33% accuracy, so headset telemetry should be handled like biometric data.",
+      "falsifiableBy": "Large-scale replication showing identification accuracy collapses across devices, apps or time, or with simple noise-based defences.",
+      "evidence": [
+        {
+          "id": "claim_motion_data_is_biometric_ev1",
+          "sourceId": "src_nair_2023_arxiv_motion_id",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "'on par with widely used biometrics such as facial or fingerprint recognition'. Preprint; the peer-reviewed USENIX version was not opened. (Abstract)"
+        },
+        {
+          "id": "claim_motion_data_is_biometric_ev2",
+          "sourceId": "src_miller_2020_scirep_identifiability",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "Independent team: 95% of 511 users identified from under 5 minutes of tracking data. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_nonverbal_data_personally_identifying",
+      "parentClaimId": "claim_motion_data_is_biometric",
+      "stance": "supports",
+      "text": "VR body-tracking data should be treated as personally identifying data.",
+      "claimant": {
+        "id": "claimant_mark_roman_miller_jeremy_n_bailenson_et_al",
+        "name": "Mark Roman Miller, Jeremy N. Bailenson et al.",
+        "kind": "institution",
+        "description": "Stanford researchers, authors of a 2020 Scientific Reports study",
+        "source": "src_miller_2020_scirep_identifiability"
+      },
+      "madeAt": "2020-10-15",
+      "steelman": "Even in ordinary 360-degree video viewing, with no special identifying task, 95% of 511 participants were identified.",
+      "falsifiableBy": "Evidence that identification fails outside lab conditions or on much larger populations.",
+      "evidence": [
+        {
+          "id": "claim_nonverbal_data_personally_identifying_ev1",
+          "sourceId": "src_miller_2020_scirep_identifiability",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Abstract argues nonverbal data is 'personally identifying data'. (Abstract)"
+        },
+        {
+          "id": "claim_nonverbal_data_personally_identifying_ev2",
+          "sourceId": "src_nair_2023_arxiv_motion_id",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Different team and method; still accurate at a scale of 55,541 users. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_facebook_tying_competition_concern",
+      "text": "Requiring a Facebook account to use Quest headsets raised competition concerns serious enough to warrant a formal proceeding.",
+      "claimant": {
+        "id": "claimant_bundeskartellamt",
+        "name": "Bundeskartellamt",
+        "kind": "government",
+        "description": "German Federal Cartel Office",
+        "source": "src_bkarta_2022_meta_vr_accounts"
+      },
+      "madeAt": "2020-12-10",
+      "steelman": "Linking headset use to a dominant social network can combine VR data with social-network data. The office pursued it until Meta changed the login requirement.",
+      "falsifiableBy": "A finding that the account link did not affect competition or data combination. The office's concern was competition law, not privacy law.",
+      "evidence": [
+        {
+          "id": "claim_facebook_tying_competition_concern_ev1",
+          "sourceId": "src_bkarta_2020_oculus_proceeding",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Office examined 'linkage between Oculus and the Facebook network'. (Title (body not received))"
+        },
+        {
+          "id": "claim_facebook_tying_competition_concern_ev2",
+          "sourceId": "src_bkarta_2022_meta_vr_accounts",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Meta 'responded to the Bundeskartellamt's competition concerns' with a separate account. (Lead paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "claim_glasses_recording_consent_gap",
+      "text": "Smart glasses raise growing privacy concern because they lack meaningful notice and consent when recording, and vendors have acted only after backlash.",
+      "claimant": {
+        "id": "claimant_idc_jitesh_ubrani",
+        "name": "IDC (Jitesh Ubrani)",
+        "kind": "institution",
+        "description": "Market-research firm; analyst leading IDC consumer device trackers",
+        "source": "src_idc_blog_q2_2026_glasses"
+      },
+      "madeAt": "2026-09-16",
+      "steelman": "The privacy risk is moving from headset motion data to bystander recording and AI data collection by everyday glasses.",
+      "falsifiableBy": "Survey data showing stable or falling privacy concern, or recording-notice features adopted before launch.",
+      "evidence": [
+        {
+          "id": "claim_glasses_recording_consent_gap_ev1",
+          "sourceId": "src_idc_blog_q2_2026_glasses",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Cites 'lack of meaningful notice and consent mechanisms while recording'. Analyst opinion, not survey data. (Growing pains: Privacy section)"
+        }
+      ]
+    },
+    {
+      "id": "claim_apple_privacy_by_design",
+      "parentClaimId": "claim_motion_data_is_biometric",
+      "stance": "opposes",
+      "text": "Apple Vision Pro is designed to help protect users' privacy and keep them in control of their data.",
+      "claimant": {
+        "id": "claimant_apple",
+        "name": "Apple",
+        "kind": "company",
+        "description": "Maker of Apple Vision Pro",
+        "source": "src_apple_vision_pro_page"
+      },
+      "steelman": "If sensor data is processed on the system and withheld from apps, the sensors' ability to identify users need not mean wide collection.",
+      "falsifiableBy": "Independent audits or attacks showing gaze or motion data reaching apps or third parties.",
+      "evidence": [
+        {
+          "id": "claim_apple_privacy_by_design_ev1",
+          "sourceId": "src_apple_vision_pro_page",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'designed to help protect your privacy and keep you in control'. Marketing claim by an interested party. (Values section)"
+        },
+        {
+          "id": "claim_apple_privacy_by_design_ev2",
+          "sourceId": "src_apple_vision_pro_page",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "The device can save a guest's 'eye and hand data', showing that such data is stored. (visionOS: Guest User)"
+        }
+      ]
+    },
+    {
+      "id": "claim_meta_accounts_user_control",
+      "parentClaimId": "claim_facebook_tying_competition_concern",
+      "stance": "opposes",
+      "text": "A separate Meta account lets people use VR headsets without Facebook, giving them flexibility and control.",
+      "claimant": {
+        "id": "claimant_meta",
+        "name": "Meta",
+        "kind": "company",
+        "description": "Maker of Quest headsets",
+        "source": "src_meta_blog_meta_accounts"
+      },
+      "madeAt": "2022",
+      "steelman": "Removing the Facebook requirement separates VR use from the social network, which answers the main account-linking objection.",
+      "falsifiableBy": "Evidence that Quest data is still combined with Facebook/Instagram data without consent.",
+      "evidence": [
+        {
+          "id": "claim_meta_accounts_user_control_ev1",
+          "sourceId": "src_meta_blog_meta_accounts",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Meta says the new account 'gives people flexibility and control'. Company claim. (Page description)"
+        },
+        {
+          "id": "claim_meta_accounts_user_control_ev2",
+          "sourceId": "src_bkarta_2022_meta_vr_accounts",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Regulator accepts headsets can now be used without a Facebook account. (Lead paragraph)"
+        },
+        {
+          "id": "claim_meta_accounts_user_control_ev3",
+          "sourceId": "src_pcgamer_2022_quest_login",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Quest 2 'no longer requires a Facebook login'. Still needs a Meta account. (Headline)"
+        }
+      ]
+    }
+  ]
+}
