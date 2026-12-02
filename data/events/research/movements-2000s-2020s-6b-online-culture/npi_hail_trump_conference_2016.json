@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "npi_hail_trump_conference_2016",
+  "title": "National Policy Institute conference after Trump's election ('Hail Trump' speech)",
+  "summary": "After Donald Trump won the 2016 US presidential election, the National Policy Institute (NPI), which the ADL calls Richard Spencer's white supremacist organisation, held its annual conference in Washington, D.C. The SPLC reports that Spencer yelled 'Hail Trump!' and 'Hail victory!' there and calls the latter an English translation of the Nazi chant 'Sieg Heil'. The ADL reports that some audience members gave Nazi salutes after Spencer 'hailed' Trump's victory, that Spencer refused to condemn the salutes, and that 200 to 300 people attended.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.882514,
+    "latest": 2016.885246,
+    "best": 2016.88388,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_adl_spencer_five_things_2018",
+      "src_splc_spencer_podcasts_2021",
+      "src_snopes_hail_trump_2016"
+    ]
+  },
+  "topicIds": [
+    "topic_alt_right_label"
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "Dated 19 Nov 2016 by Snopes (23 Nov 2016), opened at import; ADL and SPLC give only 2016, after Trump's election. Search snippets from CBC, the Irish Times, PBS and IBTimes UK place it at the Ronald Reagan Building; no page opened so far names the building.",
+  "tags": [
+    "alt-right",
+    "richard-spencer",
+    "national-policy-institute",
+    "2016-election"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6b-online-culture",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  }
+}

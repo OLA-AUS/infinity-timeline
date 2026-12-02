@@ -1,0 +1,132 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "topic_alt_right_coinage",
+  "title": "Who coined 'alternative right'?",
+  "question": "Was the term 'alternative right' coined by Richard Spencer, by Paul Gottfried, or by both together in 2008?",
+  "summary": "All the sources tie the term to 2008, to Paul Gottfried's address to the H.L. Mencken Club, and to Richard Spencer's editorship of Taki's Magazine. The ADL credits Spencer. Tablet says Gottfried invented it with Spencer. Britannica traces it to the title of Gottfried's speech but says the speech itself never uses the phrase and that Spencer may have written the title. The SPLC gives two different dates for when Taki's published the speech.",
+  "eventIds": [
+    "alternative_right_coined_2008",
+    "alternativeright_com_launch_2010"
+  ],
+  "claims": [
+    {
+      "id": "claim_spencer_coined_alt_right",
+      "text": "Richard Spencer coined the term 'alternative right' in 2008 in an article in Taki's Magazine.",
+      "claimant": {
+        "id": "claimant_anti_defamation_league",
+        "name": "Anti-Defamation League",
+        "kind": "institution",
+        "description": "US advocacy organisation against antisemitism and extremism.",
+        "source": "src_adl_spencer_five_things_2018"
+      },
+      "madeAt": "2018-03-29",
+      "steelman": "Spencer was the editor of Taki's Magazine who put the phrase into print, and he went on promoting it there. He named his 2010 website after it. Whatever inspired the idea, the coinage as a label came from him.",
+      "falsifiableBy": "A dated publication from before Spencer's 2008 Taki's usage in which Gottfried or someone else used 'alternative right' in this sense, or evidence that the 2008 speech title was Gottfried's own.",
+      "evidence": [
+        {
+          "id": "claim_spencer_coined_alt_right_ev1",
+          "sourceId": "src_adl_spencer_five_things_2018",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "States that Spencer coined the term in 2008 in a Taki's Magazine article; this page gives no month. (Section 1)"
+        },
+        {
+          "id": "claim_spencer_coined_alt_right_ev5",
+          "sourceId": "src_adl_alt_right_primer_2020",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "ADL's 2020 primer says Spencer coined the term 'in August 2008 in an article in Taki's Magazine'. That is earlier than the November 2008 Gottfried speech the other sources point to, a conflict none of the sources explains."
+        },
+        {
+          "id": "claim_spencer_coined_alt_right_ev2",
+          "sourceId": "src_splc_spencer_podcasts_2021",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "States that Spencer 'began promoting the term' in 2008 as an editor at Taki's Magazine. In an October 2009 podcast he described the movement he was calling the 'alternative right'. (Section 'Spencer's role in the white power movement')"
+        },
+        {
+          "id": "claim_spencer_coined_alt_right_ev3",
+          "sourceId": "src_britannica_alt_right",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Says the speech title 'may have been the invention' of Spencer, the magazine editor who reprinted the speech. (Paragraph on the origin of the term)"
+        },
+        {
+          "id": "claim_spencer_coined_alt_right_ev4",
+          "sourceId": "src_tablet_gottfried_godfather",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Says Gottfried 'invented the term in 2008, with his protégé Spencer', which makes it a joint coinage rather than Spencer's alone. (Opening section)"
+        }
+      ]
+    },
+    {
+      "id": "claim_gottfried_coined_alt_right",
+      "text": "Paul Gottfried invented the term 'alternative right' in 2008 together with his protégé Richard Spencer.",
+      "claimant": {
+        "id": "claimant_tablet_magazine",
+        "name": "Tablet Magazine",
+        "kind": "publication",
+        "description": "US online magazine of Jewish news and culture; profile of Paul Gottfried.",
+        "source": "src_tablet_gottfried_godfather"
+      },
+      "madeAt": "2016",
+      "steelman": "The phrase first appeared as the title of Gottfried's November 2008 address to the H.L. Mencken Club. Gottfried founded the club and supplied the idea of a rising alternative to the neoconservative right. Spencer published the speech. On this view the term grew out of the two men's joint project.",
+      "falsifiableBy": "Evidence that Spencer used 'alternative right' in print before Gottfried's speech, or that Gottfried played no part in choosing the title.",
+      "evidence": [
+        {
+          "id": "claim_gottfried_coined_alt_right_ev1",
+          "sourceId": "src_tablet_gottfried_godfather",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "States that Gottfried 'invented the term in 2008, with his protégé Spencer'. (Opening section)"
+        },
+        {
+          "id": "claim_gottfried_coined_alt_right_ev2",
+          "sourceId": "src_britannica_alt_right",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Traces the term to the title of Gottfried's November 2008 speech to the H.L. Mencken Club, which Britannica calls 'white nationalist'. (Paragraph on the origin of the term)"
+        },
+        {
+          "id": "claim_gottfried_coined_alt_right_ev3",
+          "sourceId": "src_splc_spencer_podcasts_2021",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Says the speech itself 'never used the term'. Gives the Taki's publication date as December 2008 in one passage and December 2009 in another. (Section 'Spencer's role in the white power movement')"
+        }
+      ]
+    },
+    {
+      "id": "claim_britannica_title_not_in_speech",
+      "parentClaimId": "claim_gottfried_coined_alt_right",
+      "stance": "refines",
+      "text": "The term is traceable to the title of Gottfried's November 2008 speech, but the speech body never uses the phrase and the title may have been Spencer's invention.",
+      "claimant": {
+        "id": "claimant_encyclopaedia_britannica",
+        "name": "Encyclopaedia Britannica",
+        "kind": "publication",
+        "description": "Reference encyclopaedia; article on the alt-right by Adam Volle.",
+        "source": "src_britannica_alt_right"
+      },
+      "steelman": "This reconciles the two attributions. The occasion and the idea were Gottfried's, while the label as printed was probably added by Spencer as editor. Both men can therefore plausibly claim a share.",
+      "falsifiableBy": "The original 2008 manuscript or an editorial record showing who wrote the headline 'The Decline and Rise of the Alternative Right'.",
+      "evidence": [
+        {
+          "id": "claim_britannica_title_not_in_speech_ev1",
+          "sourceId": "src_britannica_alt_right",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Says the body of the speech did not include the phrase and that the title 'may have been the invention' of Spencer. (Paragraph on the origin of the term)"
+        },
+        {
+          "id": "claim_britannica_title_not_in_speech_ev2",
+          "sourceId": "src_splc_spencer_podcasts_2021",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Independently states that 'the speech itself never used the term' and that Spencer published it under that title. (Section 'Spencer's role in the white power movement')"
+        }
+      ]
+    }
+  ]
+}

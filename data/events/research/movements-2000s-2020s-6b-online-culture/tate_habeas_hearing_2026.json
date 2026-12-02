@@ -1,9 +1,9 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "tate_habeas_hearing_2026",
-  "title": "Miami federal judge keeps Tate brothers in custody",
-  "summary": "At a 30 November 2026 hearing in Miami, US District Judge Melissa Damian refused bond for Andrew and Tristan Tate, who are fighting extradition to the UK on rape and human trafficking charges they deny, CBS Miami reported. The UK charges are untried (charged, not tried), and accounts differ on whether a formal written order has issued.",
-  "field": "politics",
+  "title": "Miami federal judge hears Tate brothers' habeas challenge to their detention",
+  "summary": "On 30 Nov 2026 US District Judge Melissa Damian (S.D. Fla.) heard the habeas lawsuit Andrew and Tristan Tate filed in October 2026. They argued that holding them without bond while they await extradition to the UK is unconstitutional. CBS News Miami reported that Damian denied bond and said from the bench she would not depart from 11th Circuit precedent setting a presumption against bond in extradition cases. CBS also reported she cited allegations of witness intimidation put to her by courts in the UK and Romania. Reuters copy (via The New Daily) reported that her statements 'were not a formal decision' and that it was unclear when she would rule. No written order had appeared on any page opened in this run as of 2 Dec 2026. The Tates deny all the allegations against them, and none has been proven in court.",
+  "field": "culture",
   "date": {
     "earliest": 2026.912329,
     "latest": 2026.915068,
@@ -11,21 +11,27 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_cbs_miami_tate_bond_2026"
+      "src_cbs_miami_tate_bond_2026",
+      "src_newdaily_tate_bail_2026_12_01"
     ]
   },
   "topicIds": [],
   "place": "Miami, Florida, United States",
-  "dateNote": "Hearing date per CBS Miami; for the bench-ruling versus written-order discrepancy, see openQuestions.",
+  "dateNote": "The hearing date comes from CBS News Miami (updated 30 Nov 2026) and from The New Daily's Reuters copy of 1 Dec 2026 ('on Monday'). The two disagree on status. CBS says Damian 'denied bond' and calls it 'the judges' ruling'. The Reuters copy says her statements were not a formal decision. The case number 1:26-cv-27049 comes from the handoff and was not shown on any page opened in this run.",
   "tags": [
     "manosphere",
     "tate",
     "court",
-    "charged_not_tried"
+    "charged_not_tried",
+    "andrew-tate",
+    "extradition",
+    "habeas",
+    "us-courts"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "movements-2000s-2020s-6b-online-culture",
-    "researchedAt": "2026-12-02"
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
   }
 }

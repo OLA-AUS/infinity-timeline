@@ -1,0 +1,132 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "topic_tate_influence",
+  "title": "Andrew Tate's influence on boys and the misogyny charge",
+  "question": "Does Andrew Tate's content reach large numbers of boys and shape their views of women, and is it misogynist?",
+  "summary": "Researchers who studied Tate's videos and talked with UK teenage boys describe his content as misogynist. They say it circulates among boys as humour and as 'homosocial currency' (bonding between boys), though their own sample was small. Experiments on 'manfluencers' in general find that exposure can increase misogynistic attitudes among young men. Tate says his old videos showed a comedic character and were taken out of context.",
+  "eventIds": [
+    "us_boys_tate_survey_2026"
+  ],
+  "claims": [
+    {
+      "id": "claim_tate_reach_boys",
+      "text": "Andrew Tate's misogynistic content became popular with young people, especially boys, and works among boys as a shared currency that normalises misogyny.",
+      "claimant": {
+        "id": "claimant_haslop_et_al",
+        "name": "Craig Haslop, Jessica Ringrose, Idil Cambazoglu and Betsy Milne",
+        "kind": "person",
+        "description": "Media and education researchers at the University of Liverpool and University College London; authors of Haslop et al. 2024.",
+        "source": "src_haslop_2024_tate_effect"
+      },
+      "madeAt": "2024",
+      "steelman": "Tate's videos circulated very widely on platforms young people use, and fan accounts kept them there after the 2022 bans. In two focus groups of 13-14-year-old London boys, about half supported his content and only two were highly critical. Separately, survey and experimental work on manfluencers finds that young men who follow or are shown such content report more misogynistic attitudes. That is consistent with exposure shaping views, not just reflecting them.",
+      "falsifiableBy": "Large representative surveys or panel studies of boys that show either low exposure to Tate's content, or no link between exposure and later attitudes toward women once prior attitudes are controlled for.",
+      "evidence": [
+        {
+          "id": "claim_tate_reach_boys_ev1",
+          "sourceId": "src_haslop_2024_tate_effect",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The abstract says Tate's content 'became popular with young people, especially boys' and that its tropes are 'potent homosocial currencies for boys'. In the focus groups about half the boys supported Tate's content and two were highly critical. (Abstract; Methodology)"
+        },
+        {
+          "id": "claim_tate_reach_boys_ev2",
+          "sourceId": "src_haslop_2024_tate_effect",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The authors call this a 'small focus group study': two groups of Year 9 boys from one North London school who had recently attended workshops on masculinity. A sample like this cannot show how far Tate reaches or how much he influences boys in general. (Abstract; Methodology)"
+        },
+        {
+          "id": "claim_tate_reach_boys_ev3",
+          "sourceId": "src_renstrom_manfluencers_2024",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "In a survey of 2,857 Swedish men, young men who followed more manfluencers were more likely to dehumanise women. In two experiments, young men shown content from a fictional manfluencer became more mistrustful of women and more misogynistic. The study is about manfluencers in general, not Tate. (Abstract)"
+        },
+        {
+          "id": "claim_tate_reach_boys_ev4",
+          "sourceId": "src_nbc_tate_platform_bans_2022",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Reports that parents and teachers were increasingly concerned about Tate's influence on his 'primarily young audience', and that he had 4.7 million Instagram followers before the ban. This shows reach, not effect. (Body)"
+        },
+        {
+          "id": "claim_tate_reach_boys_ev5",
+          "sourceId": "src_psypost_scharrer_tate_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "PsyPost reports a survey of 601 US boys aged 13-17 (Scharrer, Ward and Volling) in which 33.2% followed Tate at least a little, and following him was associated with more traditional masculinity beliefs. Correlational; parental messages were a stronger predictor."
+        }
+      ]
+    },
+    {
+      "id": "claim_tate_misogynist",
+      "text": "Andrew Tate's online content is sexist and misogynistic, promoting ideas such as women being men's property.",
+      "claimant": {
+        "id": "claimant_haslop_et_al",
+        "name": "Craig Haslop, Jessica Ringrose, Idil Cambazoglu and Betsy Milne",
+        "kind": "person",
+        "description": "Authors of Haslop et al. 2024, which includes a discourse and content analysis of Tate's videos.",
+        "source": "src_haslop_2024_tate_effect"
+      },
+      "madeAt": "2024",
+      "steelman": "The label rests on what Tate has said on the record and on how platforms responded. A peer-reviewed content analysis of his videos found they promote men's domination of women, women as property, and blaming women for rape. TikTok banned him and its spokesperson called misogyny 'a hateful ideology'. YouTube terminated his channels under its hate-speech policy.",
+      "falsifiableBy": "A systematic content analysis of a representative sample of Tate's output finding that the cited statements are unrepresentative, misquoted or clearly framed as satire.",
+      "evidence": [
+        {
+          "id": "claim_tate_misogynist_ev1",
+          "sourceId": "src_haslop_2024_tate_effect",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Describes 'Andrew Tate's misogynistic and sexist online content', including the ideas that women are men's property and bear responsibility for rape. The abstract says his content promotes men's domination of feminine 'others'. (Introduction; Abstract)"
+        },
+        {
+          "id": "claim_tate_misogynist_ev2",
+          "sourceId": "src_nbc_tate_platform_bans_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "A TikTok spokesperson said 'Misogyny is a hateful ideology that is not tolerated on TikTok' when confirming Tate's permanent ban. YouTube said it terminated his channels for violations including its hate-speech policy. (Body)"
+        },
+        {
+          "id": "claim_tate_misogynist_ev3",
+          "sourceId": "src_nbc_tate_platform_bans_2022",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Tate denied allegations of misogyny. He said his statements teach men to 'avoid toxic people as a whole' and blamed 'internet sensationalism' for portraying him as anti-women. (Body)"
+        }
+      ]
+    },
+    {
+      "id": "claim_tate_out_of_context",
+      "parentClaimId": "claim_tate_misogynist",
+      "stance": "opposes",
+      "text": "Old videos showing Tate playing a comedic character have been taken out of context and amplified, creating false narratives about him.",
+      "claimant": {
+        "id": "claimant_andrew_tate",
+        "name": "Andrew Tate",
+        "kind": "person",
+        "description": "Online influencer and former kickboxer; statement emailed to NBC News after the August 2022 platform bans.",
+        "source": "src_nbc_tate_platform_bans_2022"
+      },
+      "madeAt": "2022-08",
+      "steelman": "Short viral clips strip away tone, setting and follow-up, and much of Tate's reach came from re-uploads by third parties rather than from his own full-length material. A persona built for provocation and entertainment should be judged on its full context, not on its most shareable seconds.",
+      "falsifiableBy": "Full-length original recordings showing that the disputed statements were made sincerely, outside any comedic framing, and are consistent with his other material.",
+      "evidence": [
+        {
+          "id": "claim_tate_out_of_context_ev1",
+          "sourceId": "src_nbc_tate_platform_bans_2022",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Tate said old videos of him 'playing a comedic character' were 'taken out of context and amplified'. This is his own statement, not independent evidence. (Tate's emailed statement)"
+        },
+        {
+          "id": "claim_tate_out_of_context_ev2",
+          "sourceId": "src_haslop_2024_tate_effect",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "The researchers analysed Tate's own YouTube videos, not just third-party clips, and found misogynistic themes. They also found boys treated his content as humorous, which suggests the 'comedy' framing helps the misogyny spread rather than cancelling it out. (Abstract; Methodology)"
+        }
+      ]
+    }
+  ]
+}
