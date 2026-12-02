@@ -19,6 +19,6 @@ Imported from `delta-7b-c3.md` on 2 Dec 2026.
 - Named researchers' claimant kind is `person`.
 
 ## Still open
-- Greenstein & Zhu's MISQ DOI (10.25300/MISQ/2018/14084, helper-reported); Leithner 2010; Nahon & Hemsley.
+- Leithner 2010; Nahon & Hemsley.
 - Star Wars Kid; Bert is Evil's start date; Deth Specula's 23 Aug 1994.
 - Nokia/Radiolinja SMS, Google's 4 Sep 1998, CERN CDS 1164399, SLAC, 20 Dec 1990, Apollo 11 Nielsen base, ChatGPT's million users.
