@@ -3,7 +3,7 @@
   "id": "topic_alt_right_coinage",
   "title": "Who coined 'alternative right'?",
   "question": "Was the term 'alternative right' coined by Richard Spencer, by Paul Gottfried, or by both together in 2008?",
-  "summary": "All the sources tie the term to 2008, to Paul Gottfried's address to the H.L. Mencken Club, and to Richard Spencer's editorship of Taki's Magazine. The ADL credits Spencer. Tablet says Gottfried invented it with Spencer. Britannica traces it to the title of Gottfried's speech but says the speech itself never uses the phrase and that Spencer may have written the title. The SPLC gives two different dates for when Taki's published the speech.",
+  "summary": "All the sources tie the term to 2008, to Paul Gottfried's address to the H.L. Mencken Club, and to Richard Spencer's editorship of Taki's Magazine. The ADL credits Spencer. Tablet says Gottfried invented it with Spencer. Britannica traces it to the title of Gottfried's speech but says the speech itself never uses the phrase and that Spencer may have written the title. The SPLC gives two different dates for when Taki's published the speech. In their own words (Tablet, 2016), Spencer says he invented the name as the speech's headline; Gottfried says they co-created it.",
   "eventIds": [
     "alternative_right_coined_2008",
     "alternativeright_com_launch_2010"
@@ -125,6 +125,107 @@
           "direction": "for",
           "relevance": 0.5,
           "note": "Independently states that 'the speech itself never used the term' and that Spencer published it under that title. (Section 'Spencer's role in the white power movement')"
+        }
+      ]
+    },
+    {
+      "id": "claim_coinage_spencer_headline",
+      "text": "Richard Spencer says he invented the name 'alternative right' as the headline he gave Paul Gottfried's speech, which never uses the words, when he published it in Taki's Magazine as an editor.",
+      "claimant": {
+        "id": "claimant_richard_spencer",
+        "name": "Richard Spencer",
+        "kind": "person",
+        "description": "Former Taki's Magazine editor; founder of AlternativeRight.com (2010); described by ADL and SPLC as a white nationalist/white supremacist.",
+        "source": "src_tablet_gottfried_godfather"
+      },
+      "madeAt": "2016-09",
+      "steelman": "The speech text does not contain the phrase, so the headline was the first appearance tied to that speech; Spencer then used the label for his 2010 website, making him the person who fixed the name in circulation.",
+      "falsifiableBy": "A dated text by Gottfried, or by anyone else, that uses 'alternative right' in this political sense before the Taki's reprint, or archival evidence that someone other than Spencer chose the headline.",
+      "evidence": [
+        {
+          "id": "claim_coinage_spencer_headline_ev1",
+          "sourceId": "src_tablet_gottfried_godfather",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Records the claim and the speech's lack of the phrase as Spencer's account; Tablet itself frames the term as invented in 2008 by Gottfried with Spencer. (paragraph beginning 'When I spoke with Richard Spencer by telephone')"
+        },
+        {
+          "id": "claim_coinage_spencer_headline_ev2",
+          "sourceId": "src_britannica_alt_right",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Independent reference work: body of the speech lacked the phrase and the title 'may have been' Spencer's invention. Hedged, not confirmed. (third paragraph)"
+        },
+        {
+          "id": "claim_coinage_spencer_headline_ev3",
+          "sourceId": "src_splc_spencer_podcasts_2021",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Claimant source: says the speech itself never used the term and that Spencer began promoting it in 2008. (section 'Spencer's role in the white power movement')"
+        }
+      ]
+    },
+    {
+      "id": "claim_coinage_gottfried_cocreated",
+      "parentClaimId": "claim_coinage_spencer_headline",
+      "stance": "opposes",
+      "text": "Paul Gottfried insists that he and Spencer 'co-created' the name 'alternative right'.",
+      "claimant": {
+        "id": "claimant_paul_gottfried",
+        "name": "Paul Gottfried",
+        "kind": "person",
+        "description": "Paleoconservative historian; president of the H.L. Mencken Club; gave the November 2008 speech later titled 'The Decline and Rise of the Alternative Right'.",
+        "source": "src_tablet_gottfried_godfather"
+      },
+      "madeAt": "2016",
+      "steelman": "The concept (a new post-paleo right outside the conservative establishment) came from Gottfried's speech and network; the label summarised his idea, so authorship is shared even if Spencer wrote the headline.",
+      "falsifiableBy": "Contemporaneous 2008 correspondence or editorial records showing the label was chosen without reference to Gottfried's speech, or a verified earlier Spencer use independent of Gottfried.",
+      "evidence": [
+        {
+          "id": "claim_coinage_gottfried_cocreated_ev1",
+          "sourceId": "src_tablet_gottfried_godfather",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Primary record of Gottfried's 'co-created' claim; Tablet's own lede also credits Gottfried with Spencer. (same paragraph as Spencer's claim)"
+        },
+        {
+          "id": "claim_coinage_gottfried_cocreated_ev2",
+          "sourceId": "src_britannica_alt_right",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Says the speech body did not include the phrase and the title may have been Spencer's, which weakens a claim of joint wording though not of joint concept. (third paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "claim_coinage_splc_reprint_date",
+      "parentClaimId": "claim_coinage_spencer_headline",
+      "stance": "refines",
+      "text": "SPLC says Spencer began promoting 'alternative right' in 2008 at Taki's Magazine and that Taki's published Gottfried's speech, which never used the term, in December of that year; the same article later gives December 2009.",
+      "claimant": {
+        "id": "claimant_splc",
+        "name": "Southern Poverty Law Center (Megan Squire and Hannah Gais)",
+        "kind": "institution",
+        "description": "US advocacy organisation monitoring extremism; claimant, not neutral authority.",
+        "source": "src_splc_spencer_podcasts_2021"
+      },
+      "madeAt": "2021-09-29",
+      "steelman": "The first date (December 2008) fits the November 2008 speech and the article's own statement that Spencer's October 2009 podcast came less than a year after the speech; December 2009 is most likely a slip.",
+      "falsifiableBy": "The dateline of the Taki's reprint of 'The Decline and Rise of the Alternative Right'.",
+      "evidence": [
+        {
+          "id": "claim_coinage_splc_reprint_date_ev1",
+          "sourceId": "src_splc_spencer_podcasts_2021",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Both dates appear in the one article; record the conflict rather than pick silently. December 2008 is internally consistent with the article's other dates. (sections 'Spencer's role in the white power movement' and 'Spencer's breakthrough on The Political Cesspool')"
+        },
+        {
+          "id": "claim_coinage_splc_reprint_date_ev2",
+          "sourceId": "src_britannica_alt_right",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Speech delivered November 2008 and 'later' reprinted; consistent with a December 2008 reprint but gives no reprint date. (third paragraph)"
         }
       ]
     }
