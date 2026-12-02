@@ -199,6 +199,75 @@
           "note": "Audio-only; only a few hundred simultaneous listeners possible; first for MLB, not streaming. (Bringing Baseball to the Internet)"
         }
       ]
+    },
+    {
+      "id": "claim_skycriesmary_nov10_1994",
+      "parentClaimId": "claim_starwave_sky_cries_mary",
+      "stance": "refines",
+      "text": "The Sky Cries Mary MBone concert was on Thursday 10 November 1994 (7:00 pm PST, which is 03:00 UTC on 11 November).",
+      "claimant": {
+        "id": "claimant_billboard",
+        "name": "Billboard",
+        "kind": "publication",
+        "description": "US music trade magazine; front-page report of 26 Nov 1994.",
+        "source": "src_billboard_1994_11_26"
+      },
+      "madeAt": "1994-11-26",
+      "steelman": "Two 1990s sources (Billboard and the IUMA/Starwave press release quoted in the MBone book) give 10 November; the 11 November date some later accounts give comes from the evening Pacific start time in UTC.",
+      "falsifiableBy": "A contemporary log, archive page or report placing the broadcast on another day.",
+      "evidence": [
+        {
+          "id": "claim_skycriesmary_nov10_1994_ev1",
+          "sourceId": "src_savetz_mbone_ch7",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Press release: 'Thursday, November 10, at 7:00pm PST'; it calls the show 'one of the first ever'. (Live performance section)"
+        },
+        {
+          "id": "claim_skycriesmary_nov10_1994_ev2",
+          "sourceId": "src_billboard_1994_11_26",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'a Nov. 10 concert'; the headline's 'First Live Concert' overstates, since earlier MBone broadcasts exist. (Front page)"
+        },
+        {
+          "id": "claim_skycriesmary_nov10_1994_ev3",
+          "sourceId": "src_sfgate_scm",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Beat the Stones (18 Nov) by one week. Also says the broadcast was 'unannounced', which conflicts with the press release. (Body)"
+        },
+        {
+          "id": "claim_skycriesmary_nov10_1994_ev4",
+          "sourceId": "src_cross_2023_internet_concert",
+          "direction": "against",
+          "relevance": 0.2,
+          "note": "Gives 11 Nov 1994, consistent with the UTC date. (Body)"
+        }
+      ]
+    },
+    {
+      "id": "claim_deth_specula_aug1994",
+      "text": "Deth Specula broadcast a concert over the Internet on 23 August 1994, after Severe Tire Damage's MBone broadcast of June 1993 and before Sky Cries Mary.",
+      "claimant": {
+        "id": "claimant_alan_cross",
+        "name": "Alan Cross",
+        "kind": "person",
+        "description": "Canadian music historian and broadcaster; 2023 'Ongoing History Daily' item.",
+        "source": "src_cross_2023_internet_concert"
+      },
+      "madeAt": "2023-02-22",
+      "steelman": "Cross has no stake in any of the bands, and his order (Severe Tire Damage, Deth Specula, Sky Cries Mary) fits 1994 press reports that lesser-known bands beat the Rolling Stones.",
+      "falsifiableBy": "A contemporary 1994 IUMA or SCO record giving a different date (the band's own site also lists 'Feb 8 '94').",
+      "evidence": [
+        {
+          "id": "claim_deth_specula_aug1994_ev1",
+          "sourceId": "src_cross_2023_internet_concert",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "'August 23, 1994'; no citations; not contemporary. (Body)"
+        }
+      ]
     }
   ]
 }

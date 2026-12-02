@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "bert_is_evil_1998",
+  "title": "Bert is Evil satire site spreads via mirror sites and wins a Webby (1998)",
+  "summary": "Dino Ignacio's satirical Bert Is Evil site placed the Sesame Street muppet in doctored photos beside notorious figures. It became a cult favourite, won a Webby two years after its creation, and spread through fan and mirror sites, some of which paired Bert with Osama bin Laden after the 1998 US embassy bombings. A viral image meme, not a video.",
+  "field": "culture",
+  "date": {
+    "earliest": 1998,
+    "latest": 1999,
+    "best": 1998.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_rosenzweig_2003_ahr",
+      "src_snopes_bert"
+    ]
+  },
+  "topicIds": [
+    "first_viral_video"
+  ],
+  "links": [
+    {
+      "to": "bert_binladen_poster_2001",
+      "type": "led_to",
+      "note": "Mirror-site Bert/bin Laden image was copied from the web onto Dhaka protest posters.",
+      "sources": [
+        "src_rosenzweig_2003_ahr",
+        "src_snopes_bert"
+      ]
+    }
+  ],
+  "place": "World Wide Web (creator in the Philippines per Rosenzweig; San Francisco artist per Snopes)",
+  "dateNote": "1998 is the Webby year per src_rosenzweig_2003_ahr ('two years later' after creation in 1996). Rosenzweig also says Internet Archive copies date back to 30 Mar 1997; other web pages give 30 Mar 1997 as the founding date (snippets only, see openQuestions).",
+  "tags": [
+    "viral",
+    "meme",
+    "image",
+    "photoshop",
+    "pre-youtube"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-12-02"
+  }
+}

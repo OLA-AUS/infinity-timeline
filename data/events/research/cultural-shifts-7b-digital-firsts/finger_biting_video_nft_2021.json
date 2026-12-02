@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "finger_biting_video_nft_2021",
+  "title": "Viral 2007 finger-biting video sold as an NFT (May 2021)",
+  "summary": "The 2007 finger-biting home video was auctioned as an NFT for about $761,000 per NPR; Rolling Stone (23 May 2021, reported by the enrichment pass, not opened in this run) gives the exact winning bid as $760,999 by the bidder '3fmusic'. The sellers had said the original would be deleted from YouTube, but after the sale the buyer, Dubai-based studio 3F Music, chose to keep it online.",
+  "field": "culture",
+  "date": {
+    "earliest": 2021.328767,
+    "latest": 2021.410959,
+    "best": 2021.369863,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_npr_2021_finger_video_nft"
+    ]
+  },
+  "topicIds": [
+    "first_viral_video"
+  ],
+  "links": [
+    {
+      "to": "finger_biting_video_2007",
+      "type": "part_of",
+      "note": "Later monetisation of the 2007 video's fame.",
+      "sources": [
+        "src_npr_2021_finger_video_nft"
+      ]
+    }
+  ],
+  "place": "Online auction",
+  "dateNote": "src_npr_2021_finger_video_nft (30 May 2021) says the sale happened 'on Sunday'. Rolling Stone (23 May 2021, reported by the enrichment pass, not opened in this run) says the price rose in 'the auction's final hours Sunday', i.e. Sunday 23 May 2021; month precision kept because that page was not opened here.",
+  "tags": [
+    "nft",
+    "viral-video",
+    "youtube",
+    "minors-not-named"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-12-02"
+  }
+}

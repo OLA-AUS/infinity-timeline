@@ -1,0 +1,185 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "wikipedia_reliable",
+  "title": "Is Wikipedia reliable?",
+  "question": "How accurate and reliable is Wikipedia compared with traditionally edited references, and does the answer depend on subject, dimension of quality or time?",
+  "summary": "Nature's 2005 news investigation reported that Wikipedia's science entries came close to Britannica's; Britannica, an interested competitor, called the study fatally flawed and Nature stood by it. Later studies split by domain: a 2014 medical study found errors in 9 of 10 articles on costly conditions, while a 2014 pharmacology study found 99.7% accuracy but gaps in completeness. A systematic review of 110 studies finds quality must be judged per dimension (accuracy, completeness, currency, readability). Separate from factual accuracy, co-founder Larry Sanger argues Wikipedia has abandoned neutrality. Best-supported reading: Wikipedia is often accurate on settled facts but uneven in completeness and contested topics, and should be a starting point rather than a final authority.",
+  "eventIds": [
+    "b7_wikipedia_launch_2001",
+    "nature_wikipedia_britannica_2005",
+    "britannica_fatally_flawed_2006",
+    "nature_responds_britannica_2006",
+    "hasty_wikipedia_medical_2014",
+    "kraenbring_wikipedia_drugs_2014",
+    "mesgari_systematic_review_2015",
+    "sanger_badly_biased_2020"
+  ],
+  "claims": [
+    {
+      "id": "claim_wikipedia_comparable_to_britannica",
+      "text": "Wikipedia's science articles are close to Encyclopaedia Britannica's in accuracy.",
+      "claimant": {
+        "id": "claimant_nature_news_investigation_by_jim_giles",
+        "name": "Nature (news investigation by Jim Giles)",
+        "kind": "publication",
+        "description": "Scientific journal; December 2005 news investigation using expert reviewers.",
+        "source": "src_nature_giles_2005"
+      },
+      "madeAt": "2005-12-14",
+      "steelman": "Blind expert review of matched article pairs is a reasonable test; a small gap in error counts between a volunteer wiki and a professional encyclopaedia is itself the striking result, and later domain studies (e.g., pharmacology 99.7% accuracy) found high factual accuracy.",
+      "falsifiableBy": "A larger, pre-registered blind comparison with released reviewer data showing a substantially higher Wikipedia error rate.",
+      "evidence": [
+        {
+          "id": "claim_wikipedia_comparable_to_britannica_ev1",
+          "sourceId": "src_nature_giles_2005",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Wikipedia 'comes close to Britannica'; full text paywalled. (Standfirst)"
+        },
+        {
+          "id": "claim_wikipedia_comparable_to_britannica_ev2",
+          "sourceId": "src_kraenbring_2014_plosone",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Drug information accuracy 99.7% vs textbooks (different comparator). (Abstract)"
+        },
+        {
+          "id": "claim_wikipedia_comparable_to_britannica_ev3",
+          "sourceId": "src_britannica_fatally_flawed_2006",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Interested company says Wikipedia had 'a third more inaccuracies', consistent with Nature's counts of 162 vs 123 errors as quoted by historian Dan Cohen (dancohen.org, 14 Dec 2005; reported by the enrichment pass, not opened in this run). (pp. 1-3)"
+        }
+      ]
+    },
+    {
+      "id": "claim_britannica_study_flawed",
+      "parentClaimId": "claim_wikipedia_comparable_to_britannica",
+      "stance": "opposes",
+      "text": "Nature's comparison was methodologically invalid (non-encyclopaedia texts, excerpted and re-edited articles, unverified reviewer judgements, minor and major errors counted equally) and should be retracted.",
+      "claimant": {
+        "id": "claimant_encyclopaedia_britannica_inc",
+        "name": "Encyclopaedia Britannica, Inc.",
+        "kind": "company",
+        "description": "Publisher of Encyclopaedia Britannica; commercial competitor of Wikipedia (interested party).",
+        "source": "src_britannica_fatally_flawed_2006"
+      },
+      "madeAt": "2006-03",
+      "steelman": "Several specific problems (yearbook and student-encyclopedia texts, a 350-word excerpt of a 6,000-word article, unreleased reviewer reports) would bias a small 42-pair study, and Nature's own numbers showed more Wikipedia errors.",
+      "falsifiableBy": "Nature's released data or an independent re-analysis showing the flagged texts did not change the overall result.",
+      "evidence": [
+        {
+          "id": "claim_britannica_study_flawed_ev1",
+          "sourceId": "src_britannica_fatally_flawed_2006",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Company-issued; interested party; fetched copy truncated. (pp. 1-5)"
+        },
+        {
+          "id": "claim_britannica_study_flawed_ev2",
+          "sourceId": "src_nature_britannica_responses",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Nature published a formal response, editorial and point-by-point rebuttal (documents not opened). (Index page)"
+        }
+      ]
+    },
+    {
+      "id": "claim_wikipedia_medical_errors",
+      "text": "Most Wikipedia articles on the costliest medical conditions contain assertions that conflict with peer-reviewed sources, so clinicians and patients should not rely on Wikipedia as a primary medical reference.",
+      "claimant": {
+        "id": "claimant_robert_t_hasty_and_co_authors",
+        "name": "Robert T. Hasty and co-authors",
+        "kind": "institution",
+        "description": "Physician researchers (Campbell University and Florida residency programme), JAOA 2014.",
+        "source": "src_hasty_2014_jaoa"
+      },
+      "madeAt": "2014-05-01",
+      "steelman": "Blinded paired reviewers checked every assertion in 10 high-traffic articles against peer-reviewed evidence; even subtle errors (e.g., hypertension diagnosis criteria) can change care.",
+      "falsifiableBy": "Re-checking the same articles showing the flagged assertions were supported, or larger samples of medical articles with low error rates.",
+      "evidence": [
+        {
+          "id": "claim_wikipedia_medical_errors_ev1",
+          "sourceId": "src_hasty_2014_jaoa",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Design: 10 costliest conditions vs peer-reviewed sources. (Abstract/methods (page truncated))"
+        },
+        {
+          "id": "claim_wikipedia_medical_errors_ev2",
+          "sourceId": "src_campbell_wikitweaks_2014",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Institution-reported: errors in 9 of 10; lead author says most were 'relatively minor'. (Body)"
+        },
+        {
+          "id": "claim_wikipedia_medical_errors_ev3",
+          "sourceId": "src_kraenbring_2014_plosone",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Different domain (pharmacology) found 99.7% accuracy. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_wikipedia_reliable_enough_systematic",
+      "text": "Scholarly research does not support a single yes/no verdict on Wikipedia's reliability; quality must be assessed separately for accuracy, comprehensiveness, currency and readability, and by subject area.",
+      "claimant": {
+        "id": "claimant_mostafa_mesgari_chitu_okoli_mohamad_mehdi_finn_arup_nielsen_",
+        "name": "Mostafa Mesgari, Chitu Okoli, Mohamad Mehdi, Finn Arup Nielsen and Arto Lanamaki",
+        "kind": "institution",
+        "description": "Authors of the WikiLit systematic review (Concordia University, DTU, University of Oulu).",
+        "source": "src_mesgari_2015_jasist"
+      },
+      "madeAt": 2014,
+      "steelman": "A review of 110 peer-reviewed studies shows that results conflict largely because studies measure different quality dimensions in different domains, which explains why Nature, Hasty and Kraenbring disagree.",
+      "falsifiableBy": "A meta-analysis finding consistent accuracy effects across domains and dimensions.",
+      "evidence": [
+        {
+          "id": "claim_wikipedia_reliable_enough_systematic_ev1",
+          "sourceId": "src_mesgari_2015_jasist",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "110 studies; 30 on reliability; 'little consensus on many aspects'. (Abstract, Table 1)"
+        },
+        {
+          "id": "claim_wikipedia_reliable_enough_systematic_ev2",
+          "sourceId": "src_kraenbring_2014_plosone",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "High accuracy but completeness gaps illustrate dimension split. (Abstract)"
+        },
+        {
+          "id": "claim_wikipedia_reliable_enough_systematic_ev3",
+          "sourceId": "src_hasty_2014_jaoa",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Domain-specific error findings. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_wikipedia_neutrality_abandoned",
+      "text": "Wikipedia no longer has an effective neutrality policy and takes sides on controversial political, religious and scientific topics.",
+      "claimant": {
+        "id": "claimant_larry_sanger",
+        "name": "Larry Sanger",
+        "kind": "person",
+        "description": "Wikipedia co-founder who left the project and runs alternative knowledge projects.",
+        "source": "src_sanger_2020_badly_biased"
+      },
+      "madeAt": "2020-05-14",
+      "steelman": "Reliability includes balance, not only factual accuracy; an insider who drafted the original neutrality policy argues that the 'false balance' rule lets editors present one side of live disputes as settled.",
+      "falsifiableBy": "Systematic content analyses of political articles finding balance comparable to expert-edited references.",
+      "evidence": [
+        {
+          "id": "claim_wikipedia_neutrality_abandoned_ev1",
+          "sourceId": "src_sanger_2020_badly_biased",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Op-ed by a critic with competing projects; examples chosen by the author. (Opening paragraphs)"
+        }
+      ]
+    }
+  ]
+}
