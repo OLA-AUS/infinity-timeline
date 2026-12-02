@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "syria_protests_begin",
+  "title": "Protests in Daraa launch the Syrian uprising",
+  "summary": "After the detention and torture of 15 boys accused of anti-regime graffiti, several thousand protesters marched from al-Omari Mosque in Daraa, and security forces used water cannon and tear gas, then opened live fire, killing at least four. Human Rights Watch reports that protests then grew bigger every week as people from towns and villages outside Daraa city joined.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.208219,
+    "latest": 2011.210959,
+    "best": 2011.209589,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_hrw_syria_daraa_2011"
+    ]
+  },
+  "topicIds": [],
+  "place": "Daraa, Syria",
+  "dateNote": "HRW dates the first Daraa march to 18 March 2011, after Friday prayer; earlier, smaller protests elsewhere in Syria in mid-March were not sourced in this run (see openQuestions).",
+  "tags": [
+    "arab-spring",
+    "syria"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-02"
+  }
+}

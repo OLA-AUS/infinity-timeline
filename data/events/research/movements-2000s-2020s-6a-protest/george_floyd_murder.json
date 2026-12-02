@@ -24,6 +24,14 @@
         "s_nyt_portside_2020",
         "s_pew_2025"
       ]
+    },
+    {
+      "to": "chauvin_convicted",
+      "type": "led_to",
+      "note": "The trial concerned the 25 May 2020 arrest in which Floyd died.",
+      "sources": [
+        "src_wapo_chauvin_verdict_2021"
+      ]
     }
   ],
   "place": "Minneapolis, Minnesota, USA",
@@ -35,6 +43,7 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "movements-2000s-2020s-6a-protest",
-    "researchedAt": "2026-11-30"
+    "researchedAt": "2026-11-30",
+    "manualEdits": true
   }
 }

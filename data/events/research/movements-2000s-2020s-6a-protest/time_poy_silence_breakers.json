@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "time_poy_silence_breakers",
+  "title": "TIME names the Silence Breakers 2017 Person of the Year",
+  "summary": "TIME magazine named the Silence Breakers, people who spoke publicly about sexual harassment and assault, as its 2017 Person of the Year.",
+  "field": "culture",
+  "date": {
+    "earliest": 2017.928767,
+    "latest": 2017.931507,
+    "best": 2017.930137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_time_poy2017_editors_letter"
+    ]
+  },
+  "topicIds": [],
+  "place": "New York City, USA",
+  "dateNote": "Publication timestamp of TIME's editor's letter; the print issue is dated December 18, 2017.",
+  "tags": [
+    "metoo"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-02"
+  }
+}

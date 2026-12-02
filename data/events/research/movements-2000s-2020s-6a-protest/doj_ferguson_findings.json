@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "doj_ferguson_findings",
+  "title": "DOJ releases findings on the Ferguson Police Department",
+  "summary": "The Justice Department's Civil Rights Division reported a pattern or practice of unlawful conduct by the Ferguson Police Department, in violation of the First, Fourth and Fourteenth Amendments and federal law. The investigation had opened on 4 September 2014.",
+  "field": "politics",
+  "date": {
+    "earliest": 2015.169863,
+    "latest": 2015.172603,
+    "best": 2015.171233,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_doj_ferguson_report_2015"
+    ]
+  },
+  "topicIds": [],
+  "place": "Ferguson, Missouri, USA",
+  "tags": [
+    "blm",
+    "policing"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-02"
+  }
+}

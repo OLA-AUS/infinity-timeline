@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "weinstein_conviction_overturned",
+  "title": "New York Court of Appeals overturns Weinstein's 2020 conviction",
+  "summary": "In a 4-3 decision, New York's highest court overturned Harvey Weinstein's 2020 sex-crimes conviction. It held that the trial judge wrongly admitted testimony about uncharged prior acts, and the Manhattan DA said it would seek a retrial.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.314208,
+    "latest": 2024.31694,
+    "best": 2024.315574,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_abc_weinstein_overturned_2024"
+    ]
+  },
+  "topicIds": [
+    "topic_metoo_backlash"
+  ],
+  "place": "Albany, New York, USA",
+  "tags": [
+    "metoo",
+    "courts"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "weinstein_retrial_verdict_2025",
+      "type": "led_to",
+      "note": "ABC reports the Manhattan DA said it would retry the case after the ruling.",
+      "sources": [
+        "src_abc_weinstein_overturned_2024"
+      ]
+    }
+  ]
+}
