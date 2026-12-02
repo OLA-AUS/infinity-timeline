@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "britannica_fatally_flawed_2006",
+  "title": "Britannica publishes 'Fatally Flawed' rebuttal of Nature study",
+  "summary": "Encyclopaedia Britannica, Inc. issued a rebuttal calling Nature's study invalid, arguing that some reviewed texts were not from the encyclopaedia, that excerpts were patched together, and that Wikipedia had a third more inaccuracies by Nature's own figures. It demanded retraction. Company-issued; interested party.",
+  "field": "culture",
+  "date": {
+    "earliest": 2006.161644,
+    "latest": 2006.246575,
+    "best": 2006.20411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_britannica_fatally_flawed_2006",
+      "src_nature_giles_2005"
+    ]
+  },
+  "topicIds": [
+    "wikipedia_reliable"
+  ],
+  "links": [
+    {
+      "to": "nature_wikipedia_britannica_2005",
+      "type": "response_to",
+      "note": "Company rebuttal of Nature's comparison.",
+      "sources": [
+        "src_britannica_fatally_flawed_2006"
+      ]
+    }
+  ],
+  "place": "Chicago, USA (Encyclopaedia Britannica, Inc.)",
+  "dateNote": "Document dated 'March 2006' (src_britannica_fatally_flawed_2006). Nature's article page notes the dispute in an update dated 28 Mar 2006 (src_nature_giles_2005). A 22 Mar 2006 release date was seen only in snippets.",
+  "tags": [
+    "wikipedia",
+    "britannica",
+    "reliability-debate",
+    "company-statement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-12-02"
+  }
+}

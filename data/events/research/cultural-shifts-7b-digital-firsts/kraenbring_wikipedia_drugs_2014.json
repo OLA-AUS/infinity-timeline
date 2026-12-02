@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "kraenbring_wikipedia_drugs_2014",
+  "title": "Study finds Wikipedia drug information 99.7% accurate vs pharmacology textbooks",
+  "summary": "Kraenbring et al. compared Wikipedia entries for 100 curricular drugs with standard German pharmacology textbooks: accuracy 99.7%, completeness 83.8% (lowest for pharmacokinetics), with similar results for English Wikipedia.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2014.728767,
+    "latest": 2014.731507,
+    "best": 2014.730137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_kraenbring_2014_plosone"
+    ]
+  },
+  "topicIds": [
+    "wikipedia_reliable"
+  ],
+  "place": "Munich, Germany",
+  "dateNote": "Publication date from src_kraenbring_2014_plosone metadata.",
+  "tags": [
+    "wikipedia",
+    "pharmacology",
+    "accuracy",
+    "reliability-debate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-12-02"
+  }
+}

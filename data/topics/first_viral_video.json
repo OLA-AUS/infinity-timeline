@@ -6,7 +6,13 @@
   "summary": "Only the Dancing Baby claim is sourced; later candidates are listed in openQuestions.",
   "eventIds": [
     "b7_dancing_baby",
-    "b7_dancing_baby_ally_mcbeal"
+    "b7_dancing_baby_ally_mcbeal",
+    "bert_is_evil_1998",
+    "bert_binladen_poster_2001",
+    "lazy_sunday_snl_2005",
+    "nbc_lazy_sunday_takedown_2006",
+    "finger_biting_video_2007",
+    "finger_biting_video_nft_2021"
   ],
   "claims": [
     {
@@ -75,6 +81,36 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "Says email spread and news coverage preceded the TV appearance. (Paragraph 1)"
+        }
+      ]
+    },
+    {
+      "id": "claim_viral_requires_network_spread",
+      "text": "Popularity alone doesn't show that something went viral: online diffusion ranges from one large broadcast to multi-generation person-to-person spread, and much popularity is broadcast-driven. So which item was the 'first viral video' depends on the definition used.",
+      "claimant": {
+        "id": "claimant_sharad_goel_ashton_anderson_jake_hofman_and_duncan_j_watts",
+        "name": "Sharad Goel, Ashton Anderson, Jake Hofman and Duncan J. Watts",
+        "kind": "institution",
+        "description": "Researchers at Stanford University and Microsoft Research who proposed the 'structural virality' measure (Management Science, 2016).",
+        "source": "src_goel_2016_structural_virality"
+      },
+      "madeAt": "2015",
+      "steelman": "Mass reach can come from one big broadcast (a TV airing, a front page) rather than contagion, so calling a clip 'viral' without looking at how it spread mixes two different mechanisms. The last sentence applies their measure to this debate; the paper itself does not discuss 'first viral video'.",
+      "falsifiableBy": "Evidence that scholarship treats 'viral' purely as rapid popularity regardless of mechanism.",
+      "evidence": [
+        {
+          "id": "claim_viral_requires_network_spread_ev1",
+          "sourceId": "src_goel_2016_structural_virality",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Defines structural virality between 'a single, large broadcast' and multi-generation spread, and finds popularity is often broadcast-driven. (Abstract and section 1)"
+        },
+        {
+          "id": "claim_viral_requires_network_spread_ev2",
+          "sourceId": "src_media_critical_approaches_8_4",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Example of a mixed case: Lazy Sunday had a TV broadcast plus over 5 million YouTube views before NBC's takedown. ('Premium Online Video Content' section)"
         }
       ]
     }

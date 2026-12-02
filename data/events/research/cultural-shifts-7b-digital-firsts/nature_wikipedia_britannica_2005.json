@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "nature_wikipedia_britannica_2005",
+  "title": "Nature compares Wikipedia and Britannica science entries",
+  "summary": "A Nature news investigation by Jim Giles had experts review 42 pairs of science articles and reported that Wikipedia 'comes close to Britannica' in accuracy: 162 factual errors, omissions or misleading statements in Wikipedia vs 123 in Britannica, and four serious errors in each, per Nature's text as quoted by historian Dan Cohen (dancohen.org, 14 Dec 2005; reported by the enrichment pass, not opened in this run).",
+  "field": "science",
+  "date": {
+    "earliest": 2005.950685,
+    "latest": 2005.956164,
+    "best": 2005.953425,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nature_giles_2005",
+      "src_britannica_fatally_flawed_2006"
+    ]
+  },
+  "topicIds": [
+    "wikipedia_reliable"
+  ],
+  "place": "London, UK (Nature)",
+  "dateNote": "src_nature_giles_2005: published online 14 Dec 2005, issue date 15 Dec 2005. The 42-pair sample is stated in src_britannica_fatally_flawed_2006 (describing Nature's methods).",
+  "tags": [
+    "wikipedia",
+    "britannica",
+    "accuracy",
+    "reliability-debate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-12-02"
+  }
+}

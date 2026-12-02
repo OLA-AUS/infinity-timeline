@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "nature_responds_britannica_2006",
+  "title": "Nature rejects Britannica's objections",
+  "summary": "Nature published a formal response, an Editorial in its 30 March 2006 issue and a point-by-point rebuttal, defending its comparison.",
+  "field": "science",
+  "date": {
+    "earliest": 2006.161644,
+    "latest": 2006.243836,
+    "best": 2006.20274,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_nature_britannica_responses"
+    ]
+  },
+  "topicIds": [
+    "wikipedia_reliable"
+  ],
+  "links": [
+    {
+      "to": "britannica_fatally_flawed_2006",
+      "type": "response_to",
+      "note": "Nature's formal response, editorial and rebuttal.",
+      "sources": [
+        "src_nature_britannica_responses"
+      ]
+    }
+  ],
+  "place": "London, UK (Nature)",
+  "dateNote": "src_nature_britannica_responses names the 30 March 2006 Editorial; the 23 Mar 2006 date of the formal response was seen only in snippets (see openQuestions).",
+  "tags": [
+    "wikipedia",
+    "britannica",
+    "reliability-debate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-12-02"
+  }
+}

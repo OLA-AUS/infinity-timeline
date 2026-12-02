@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "hasty_wikipedia_medical_2014",
+  "title": "Study finds errors in 9 of 10 Wikipedia articles on costly medical conditions",
+  "summary": "Hasty and colleagues compared assertions in Wikipedia articles on the 10 costliest US medical conditions with peer-reviewed sources and reported discordant assertions in nine; the concussion article was the exception.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2014.328767,
+    "latest": 2014.331507,
+    "best": 2014.330137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_hasty_2014_jaoa",
+      "src_campbell_wikitweaks_2014"
+    ]
+  },
+  "topicIds": [
+    "wikipedia_reliable"
+  ],
+  "place": "USA",
+  "dateNote": "Publication date 1 May 2014 from src_hasty_2014_jaoa metadata; Campbell Magazine (src_campbell_wikitweaks_2014) reported the findings on 25 Apr 2014 ahead of publication.",
+  "tags": [
+    "wikipedia",
+    "medicine",
+    "accuracy",
+    "reliability-debate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-12-02"
+  }
+}

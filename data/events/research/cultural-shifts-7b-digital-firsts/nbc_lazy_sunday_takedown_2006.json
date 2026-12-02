@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "nbc_lazy_sunday_takedown_2006",
+  "title": "NBC asks YouTube to remove 'Lazy Sunday' (Feb 2006)",
+  "summary": "NBC asked YouTube to remove the 'Lazy Sunday' clip; YouTube complied and pointed users to NBC's own website. An early test of TV networks versus user-uploaded clips.",
+  "field": "culture",
+  "date": {
+    "earliest": 2006.084932,
+    "latest": 2006.128767,
+    "best": 2006.106849,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_youtube_blog_lazysunday_2006",
+      "src_media_critical_approaches_8_4"
+    ]
+  },
+  "topicIds": [
+    "first_viral_video"
+  ],
+  "links": [
+    {
+      "to": "lazy_sunday_snl_2005",
+      "type": "response_to",
+      "note": "NBC sought removal of the unauthorised uploads after the clip spread.",
+      "sources": [
+        "src_youtube_blog_lazysunday_2006",
+        "src_media_critical_approaches_8_4"
+      ]
+    }
+  ],
+  "place": "USA",
+  "dateNote": "YouTube's blog post of 16 Feb 2006 says NBC 'recently' asked for removal (company-reported); src_media_critical_approaches_8_4 dates the demand to February 2006.",
+  "tags": [
+    "youtube",
+    "copyright",
+    "takedown",
+    "nbc"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-12-02"
+  }
+}

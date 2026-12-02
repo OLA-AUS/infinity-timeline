@@ -57,3 +57,17 @@ Re-importing a bundle rewrites its files, so these hand changes must be re-appli
   - `claim_selfie_word_2002` was updated to day precision, with Oxford Today evidence.
   - Added `claim_fitz_first_selfie` (opposes Cornelius) and `claim_harris_test_sms` (refines Papworth) by hand.
 - **After CI:** Oxford Today's domain no longer resolves, so `src_oxford_today_selfie_2013` is linked through the Internet Archive. The Smithsonian Fitz record was hand-checked.
+
+## 7b Run C part 2 (Dec 2026)
+- **`src_savetz_mbone`:** the delta re-sent this id for a different chapter (7.3) of the same book. The old record (chapter 6.4, 1996, three authors) was restored, and chapter 7.3 is `src_savetz_mbone_ch7`.
+- **Duplicate source:** `src_sfgate_1995_skycriesmary` → `src_sfgate_scm` (same URL).
+- **Dropped unsent source:** `src_hoi_skycriesmary` was cited but not sent.
+- **`b7_sky_cries_mary_1994`:** now dated 10 Nov 1994 (day). It kept its topic and old sources.
+- **Wikipedia launch:** already on file as `b7_wikipedia_launch_2001`, so the new `wikipedia_launch_2001` was not kept. The topic and group point to the existing event.
+- **`group_7b_viral_part2_additions`:** this was a note to the importer, not a real group, so it wasn't kept. Its six events were added to topic `first_viral_video`. Bert is Evil, Lazy Sunday and the 2007 finger-biting video were also added to `firsts_in_digital_culture`.
+- **Claims added by hand** (their topics weren't re-sent), reworded to what each claimant actually said:
+  - `claim_viral_requires_network_spread` (Goel et al.).
+  - `claim_skycriesmary_nov10_1994` (Billboard; refines Starwave).
+  - `claim_deth_specula_aug1994` (Alan Cross). It was sent as a child of `claim_deth_specula_first_concert`, which doesn't exist, so it is a top-level claim.
+- **Not imported:** `claim_dancing_baby_viral_definition_refined`. It was the researchers' own reading, credited to Goel et al., who don't discuss the Dancing Baby.
+- **Minors:** the finger-biting video events don't name the children. Keep it that way.
