@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_system",
+  "title": "Post-Brexit UK immigration system takes effect",
+  "summary": "Free movement ended for new arrivals covered by the change and the government applied its points-based framework. Existing residence rights and the EU Settlement Scheme were separate.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021,
+    "latest": 2021.00274,
+    "best": 2021.00137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_ukgov",
+      "src_mig_brex"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_work",
+    "mig_topic_students",
+    "mig_topic_labour"
+  ],
+  "place": "United Kingdom",
+  "tags": [
+    "immigration_laws_west"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

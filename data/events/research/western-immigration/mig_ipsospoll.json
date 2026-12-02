@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_ipsospoll",
+  "title": "Ipsos publishes February 2026 attitudes to UK immigration levels",
+  "summary": "Of 1,071 Great Britain adults aged 18–75 interviewed online, 66% in the weighted table thought the number coming to the UK too high. The corresponding results were 49% at ages 18–34, 67% at 35–54 and 80% at 55–75.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.09863,
+    "latest": 2026.112329,
+    "best": 2026.105479,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_ips",
+      "src_mig_ipstab"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_opinion"
+  ],
+  "place": "Great Britain",
+  "dateNote": "Fieldwork interval. Ipsos’s release and tables were published later.",
+  "tags": [
+    "migration_evidence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

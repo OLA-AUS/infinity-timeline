@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_ausfall",
+  "title": "Australian net overseas migration declines",
+  "summary": "ABS reported 306,000 net migrants in FY2024–25, down from 429,000 in FY2023–24 in the same release.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.493151,
+    "latest": 2025.49589,
+    "best": 2025.494521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_abs"
+    ]
+  },
+  "topicIds": [],
+  "place": "Australia",
+  "tags": [
+    "migration_measurement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

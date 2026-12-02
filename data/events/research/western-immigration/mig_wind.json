@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_wind",
+  "title": "Empire Windrush reaches Tilbury",
+  "summary": "The ship docked on 21 June and passengers disembarked on 22 June. The passenger list recorded last residence rather than a common birthplace or nationality.",
+  "field": "politics",
+  "date": {
+    "earliest": 1948.469945,
+    "latest": 1948.472678,
+    "best": 1948.471311,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_wind"
+    ]
+  },
+  "topicIds": [],
+  "place": "Tilbury, England",
+  "tags": [
+    "immigration_laws_west"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

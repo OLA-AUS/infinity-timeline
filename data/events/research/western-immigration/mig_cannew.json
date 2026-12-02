@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_cannew",
+  "title": "Canada publishes 2027–29 immigration levels plan",
+  "summary": "The plan set permanent admissions targets of 380,000 for each of 2027, 2028 and 2029 and separate targets for new temporary arrivals.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.832877,
+    "latest": 2026.915068,
+    "best": 2026.873973,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_mig_cannew"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_students",
+    "mig_topic_routes",
+    "mig_topic_intent"
+  ],
+  "place": "Canada",
+  "tags": [
+    "immigration_laws_west"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

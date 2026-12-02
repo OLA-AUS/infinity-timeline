@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "mig_topic_labour",
+  "title": "Wages, employment and productivity",
+  "question": "Who gains and loses from a labour supply increase, and does GDP per person rise?",
+  "summary": "Local wages by occupation and education need not move together with national output, employment or output per person.",
+  "eventIds": [
+    "mig_mariel",
+    "mig_nas",
+    "mig_system",
+    "mig_mac"
+  ],
+  "claims": [
+    {
+      "id": "mig_claim_wageflat",
+      "text": "Card found little change in wages or unemployment for Miami’s non-Cuban workers relative to comparison cities.",
+      "claimant": {
+        "id": "claimant_david_card",
+        "name": "David Card",
+        "kind": "person",
+        "description": "Labour economist studying the 1980 Mariel boatlift.",
+        "source": "src_mig_card"
+      },
+      "madeAt": 1989,
+      "steelman": "Firms, consumers and internal migration may absorb labour supply changes, particularly in a city experienced in receiving immigrants.",
+      "falsifiableBy": "Compare larger stable low-skill samples and competing city controls around the shock.",
+      "evidence": [
+        {
+          "id": "mig_claim_wageflat_ev1",
+          "sourceId": "src_mig_peri",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Synthetic-control reanalysis finds no significant post-boatlift departure for broader non-Cuban low-skill samples. (Abstract and results)"
+        },
+        {
+          "id": "mig_claim_wageflat_ev2",
+          "sourceId": "src_mig_bor",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Borjas finds a decline among a narrower group with less than high-school education. (Abstract and March CPS regressions)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_wageloss",
+      "parentClaimId": "mig_claim_wageflat",
+      "stance": "opposes",
+      "text": "Borjas estimated a 10–30% relative wage decline among the least-educated Miami workers in his chosen sample.",
+      "claimant": {
+        "id": "claimant_george_j_borjas",
+        "name": "George J. Borjas",
+        "kind": "person",
+        "description": "Labour economist reanalysing the Mariel boatlift.",
+        "source": "src_mig_bor"
+      },
+      "madeAt": 2015,
+      "steelman": "A shock concentrated among close labour-market substitutes can harm a subgroup while leaving the citywide average almost unchanged.",
+      "falsifiableBy": "Prespecify education, age and survey subsamples, hold composition constant and replicate across datasets with adequate sample size.",
+      "evidence": [
+        {
+          "id": "mig_claim_wageloss_ev1",
+          "sourceId": "src_mig_obsw",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The UK review also finds reasons to distinguish lower-paid workers from the average, without validating the Miami magnitude. (Wage effects by position in the distribution)"
+        },
+        {
+          "id": "mig_claim_wageloss_ev2",
+          "sourceId": "src_mig_hunt",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "A change in the sampled composition of low-education workers can produce an apparent wage break. (Sample composition and divergent estimates)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_gdp",
+      "parentClaimId": "mig_claim_wageflat",
+      "stance": "refines",
+      "text": "Higher migration can raise total output while its effect on GDP per person depends on employment, productivity and capital.",
+      "claimant": {
+        "id": "claimant_office_for_budget_responsibility",
+        "name": "Office for Budget Responsibility",
+        "kind": "institution",
+        "description": "UK independent fiscal watchdog.",
+        "source": "src_mig_gdp"
+      },
+      "madeAt": 2024,
+      "steelman": "Adding working-age employees to a population changes output per head differently from adding the same number with average age and participation.",
+      "falsifiableBy": "Estimate working hours, output per hour, investment response and population across intake scenarios.",
+      "evidence": [
+        {
+          "id": "mig_claim_gdp_ev1",
+          "sourceId": "src_mig_nas",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The panel separates aggregate gains from the distribution of gains. (Long-run growth and aggregate labour supply)"
+        },
+        {
+          "id": "mig_claim_gdp_ev2",
+          "sourceId": "src_mig_obr",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Capital requirements and service use limit inferences from larger aggregate GDP to higher living standards. (Public capital stock and migration scenarios)"
+        }
+      ]
+    }
+  ]
+}

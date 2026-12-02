@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_canplan",
+  "title": "Canada publishes 2026–28 immigration levels plan",
+  "summary": "Ottawa set targets for new temporary arrivals as well as permanent residents and sought to reduce the temporary-resident share.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025,
+    "latest": 2026,
+    "best": 2025.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_can"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_work",
+    "mig_topic_students"
+  ],
+  "place": "Canada",
+  "tags": [
+    "immigration_laws_west"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

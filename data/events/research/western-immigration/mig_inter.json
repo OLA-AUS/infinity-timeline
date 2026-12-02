@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_inter",
+  "title": "ONS reports inter-ethnic relationships in the census",
+  "summary": "Among people living as part of a couple in England and Wales, 9% were in an inter-ethnic relationship in 2011, versus 7% in 2001. The denominator includes cohabitation and does not identify who migrated.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011,
+    "latest": 2012,
+    "best": 2011.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_mixed"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_integration"
+  ],
+  "place": "England and Wales",
+  "tags": [
+    "migration_evidence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

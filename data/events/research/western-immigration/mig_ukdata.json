@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_ukdata",
+  "title": "ONS replies to request about nationality and immigration status",
+  "summary": "ONS explained the limits of its data in response to a request for nationalities or immigration statuses cross-tabulated with offences, arrests, charges or convictions. The Ministry of Justice and police hold different records.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.079452,
+    "latest": 2026.082192,
+    "best": 2026.080822,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_ukons",
+      "src_mig_ukcrime"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_crime"
+  ],
+  "place": "England and Wales",
+  "tags": [
+    "violent_crime_and_recording"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

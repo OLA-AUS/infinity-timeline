@@ -1,0 +1,195 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "mig_topic_intent",
+  "title": "Demographic change, political intent and cultural values",
+  "question": "What do population models project, and what evidence bears on claims of coordination or cultural loss?",
+  "summary": "Population projections calculate conditional outcomes. Proof of a shared political plan would require independent evidence of decisions and coordination.",
+  "eventIds": [
+    "mig_murray",
+    "mig_camus",
+    "mig_pew17",
+    "mig_pew26",
+    "mig_projcan",
+    "mig_projuk",
+    "mig_projaus",
+    "mig_projeu",
+    "mig_cannew"
+  ],
+  "claims": [
+    {
+      "id": "mig_claim_culture",
+      "text": "Murray interprets migration and changes in European identity as threatening cultural continuity.",
+      "claimant": {
+        "id": "claimant_douglas_murray",
+        "name": "Douglas Murray",
+        "kind": "person",
+        "description": "Author of The Strange Death of Europe.",
+        "source": "src_mig_murb"
+      },
+      "madeAt": 2017,
+      "steelman": "Values, institutions and shared identity can matter to residents independently of aggregate economic gains.",
+      "falsifiableBy": "Specify which institutions, attitudes or practices should decline and where. The preference for a particular culture is a value judgment without a single empirical falsifier.",
+      "evidence": [
+        {
+          "id": "mig_claim_culture_ev1",
+          "sourceId": "src_mig_ppe",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Some differences in religiosity persist across generations, a limited empirical premise. (European Social Survey results)"
+        },
+        {
+          "id": "mig_claim_culture_ev2",
+          "sourceId": "src_mig_scan",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Public concern about cultural adaptation is measurable, although the Australian evidence is geographically distinct. (Australian attitudes to values)"
+        },
+        {
+          "id": "mig_claim_culture_ev3",
+          "sourceId": "src_mig_int",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Measurable gains on some integration outcomes run against a uniform decline. (Indicators by generation)"
+        },
+        {
+          "id": "mig_claim_culture_ev4",
+          "sourceId": "src_mig_mixed",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Mixed households demonstrate interconnection that a sharp division between populations obscures. (Census evidence)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_camus",
+      "parentClaimId": "mig_claim_culture",
+      "stance": "refines",
+      "text": "Camus describes population and cultural change as the replacement of one people by another.",
+      "claimant": {
+        "id": "claimant_renaud_camus",
+        "name": "Renaud Camus",
+        "kind": "person",
+        "description": "French author interviewed about his concept of the Great Replacement.",
+        "source": "src_mig_camus"
+      },
+      "madeAt": 2017,
+      "steelman": "His empirical premise is that immigration and natural increase can change population composition over generations; the claim that groups remain fixed adds an assumption.",
+      "falsifiableBy": "Compare fixed-category projections with intermarriage, naturalisation, switching identity and measured convergence. A compositional observation alone cannot establish deliberate orchestration.",
+      "evidence": [
+        {
+          "id": "mig_claim_camus_ev1",
+          "sourceId": "src_mig_pewproj",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Under explicit assumptions the percentage in a religious category can change substantially. (Historical estimate and future scenarios)"
+        },
+        {
+          "id": "mig_claim_camus_ev2",
+          "sourceId": "src_mig_mixed",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Inter-ethnic partnering complicates a model of mutually exclusive peoples. (2011 Census partnership results)"
+        },
+        {
+          "id": "mig_claim_camus_ev3",
+          "sourceId": "src_mig_pewnew",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The newer model treats fertility, migration, mortality and religious switching as distinct mechanisms. (Projection methodology)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_plot",
+      "parentClaimId": "mig_claim_camus",
+      "stance": "refines",
+      "text": "Carlson alleged that Democratic leaders used immigration to replace existing voters for partisan advantage.",
+      "claimant": {
+        "id": "claimant_tucker_carlson",
+        "name": "Tucker Carlson",
+        "kind": "person",
+        "description": "US political commentator who made the allegation on his Fox News programme.",
+        "source": "src_mig_carlson"
+      },
+      "madeAt": 2021,
+      "steelman": "Admission policy is chosen, and political parties sometimes anticipate demographic change. Establishing a coordinated electoral purpose would require more than evidence of either fact.",
+      "falsifiableBy": "Find authenticated decisions or communications connecting a coordinated admissions programme to electoral substitution, then test naturalisation, voting eligibility, turnout and actual political preferences.",
+      "evidence": [
+        {
+          "id": "mig_claim_plot_ev1",
+          "sourceId": "src_mig_carls",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The ADL campaigns against Carlson and calls the theory a conspiracy theory; it documents the broadcasts, so it confirms he made the claim, but it argues against it. The bundle had this as 'for'; changed at import. (Discussion of Carlson's broadcasts beginning in 2021)"
+        },
+        {
+          "id": "mig_claim_plot_ev2",
+          "sourceId": "src_mig_hart",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Proves deliberate changes in legal selection criteria, a necessary but insufficient premise for this allegation. (History of 1965 legislation)"
+        },
+        {
+          "id": "mig_claim_plot_ev3",
+          "sourceId": "src_mig_lag",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Published demographic exercises explicitly model different targets; they document calculations rather than electoral strategy. (Scenarios III–VI)"
+        },
+        {
+          "id": "mig_claim_plot_ev4",
+          "sourceId": "src_mig_cannew",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "A government publicly adjusted routes and caps in response to housing and population pressures; this weighs against treating disparate Western policies as one plan. (Targets and definitions)"
+        },
+        {
+          "id": "mig_claim_plot_ev5",
+          "sourceId": "src_mig_bump",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "Bump cites contemporary electoral and party-identification data against Carlson’s premise that Democrats needed to replace voters to win. Election results alone cannot establish the private motives of policymakers. (Analysis following the transcript, 13 April 2021)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_scenarios",
+      "parentClaimId": "mig_claim_camus",
+      "stance": "refines",
+      "text": "Europe’s future Muslim share varies materially with migration assumptions and also increases in the zero-migration scenario used in the study.",
+      "claimant": {
+        "id": "claimant_pew_research_center",
+        "name": "Pew Research Center",
+        "kind": "institution",
+        "description": "Demographers producing Europe’s religious projections.",
+        "source": "src_mig_pewproj"
+      },
+      "madeAt": 2017,
+      "steelman": "A younger starting population and different birth and death flows produce change even if future immigration is set to zero.",
+      "falsifiableBy": "Compare projected cohorts, fertility, migration, mortality and religious switching with later observations using the same territory and categories.",
+      "evidence": [
+        {
+          "id": "mig_claim_scenarios_ev1",
+          "sourceId": "src_mig_pewproj",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "For its 30-country universe, 7.4% is the zero-migration result and 14% is the high-migration result. (Three scenarios to 2050)"
+        },
+        {
+          "id": "mig_claim_scenarios_ev2",
+          "sourceId": "src_mig_eurproj",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Eurostat independently separates alternative migration assumptions for demographic totals; it makes no religious projection here. (Sensitivity tests)"
+        },
+        {
+          "id": "mig_claim_scenarios_ev3",
+          "sourceId": "src_mig_cannew",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Policy changes illustrate why carrying high flows forward indefinitely is conditional; this is not contrary evidence about the European population already observed. (Latest Canadian plan)"
+        }
+      ]
+    }
+  ]
+}

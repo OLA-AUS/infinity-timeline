@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "mig_topic_integration",
+  "title": "Integration and cultural change",
+  "question": "What converges across generations and where do gaps persist?",
+  "summary": "Measures include employment, education, language, housing, partnering and religious practice. Area and personal outcomes need separate denominators.",
+  "eventIds": [
+    "mig_inter",
+    "mig_ess",
+    "mig_integr",
+    "mig_parallel",
+    "mig_scan"
+  ],
+  "claims": [
+    {
+      "id": "mig_claim_housingintegr",
+      "text": "The Danish public housing legislation aims to change neighbourhood conditions in areas classified using socioeconomic indicators and the share of non-Western immigrants and descendants.",
+      "claimant": {
+        "id": "claimant_danish_government_as_described_by_the_court_of_justice_of_th",
+        "name": "Danish government, as described by the Court of Justice of the European Union",
+        "kind": "government",
+        "description": "Government responsible for Danish public housing law.",
+        "source": "src_mig_cjeu"
+      },
+      "madeAt": 2025,
+      "steelman": "Concentrated disadvantage can impede access to jobs and institutions. Targeting housing mix might improve long-term integration if it improves residents’ own outcomes.",
+      "falsifiableBy": "Track original residents after relocation, compare with similar areas, and distinguish improved neighbourhood averages from gains for displaced households.",
+      "evidence": [
+        {
+          "id": "mig_claim_housingintegr_ev1",
+          "sourceId": "src_mig_int",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Overcrowding and other housing disadvantages are concentrated among migrants in many destinations. (Housing and living conditions)"
+        },
+        {
+          "id": "mig_claim_housingintegr_ev2",
+          "sourceId": "src_mig_cjeu",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Documents the actual classification and interventions. (Summary of the Danish scheme)"
+        },
+        {
+          "id": "mig_claim_housingintegr_ev3",
+          "sourceId": "src_mig_cjeu",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The court explains how an origin-based threshold may result in direct or indirect discrimination. (Equal Treatment Directive and national court’s task)"
+        },
+        {
+          "id": "mig_claim_housingintegr_ev4",
+          "sourceId": "src_mig_mixed",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Inter-ethnic households illustrate why an area classification cannot establish personal isolation. (Census analysis of partnerships)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_converge",
+      "parentClaimId": "mig_claim_housingintegr",
+      "stance": "refines",
+      "text": "The indicators show progress on several labour-market and education measures alongside persistent gaps in housing and other outcomes.",
+      "claimant": {
+        "id": "claimant_oecd_and_european_commission",
+        "name": "OECD and European Commission",
+        "kind": "institution",
+        "description": "Authors of Settling In 2023.",
+        "source": "src_mig_int"
+      },
+      "madeAt": 2023,
+      "steelman": "Compare generation, education, origin and years of residence within destination countries rather than assuming a single integration trajectory.",
+      "falsifiableBy": "Use longitudinal measures of the same residents and descendants and account for selective return, changing admission routes and economic cycles.",
+      "evidence": [
+        {
+          "id": "mig_claim_converge_ev1",
+          "sourceId": "src_mig_mixed",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Inter-ethnic partnering among people living as a couple rose from 7% in 2001 to 9% in 2011. (England and Wales census, principal findings)"
+        },
+        {
+          "id": "mig_claim_converge_ev2",
+          "sourceId": "src_mig_int",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Employment of recent arrivals rose in more than two-thirds of reporting countries over 2011–2021; cohort composition changed. (Recent arrivals, language, employment and young people)"
+        },
+        {
+          "id": "mig_claim_converge_ev3",
+          "sourceId": "src_mig_ppe",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Religiosity did not converge uniformly; measures and trajectories varied by generation and affiliation. (Abstract and European Social Survey analysis)"
+        }
+      ]
+    }
+  ]
+}

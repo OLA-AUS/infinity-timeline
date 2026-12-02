@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_netmax_fra",
+  "title": "France maximum in WDI annual net migration series",
+  "summary": "The highest value in this 1960–2025 WDI extraction was 200,629 net migrants in 2004. National statistical offices can report different figures or peak periods.",
+  "field": "economics",
+  "date": {
+    "earliest": 2004,
+    "latest": 2005,
+    "best": 2004.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_netwb"
+    ]
+  },
+  "topicIds": [],
+  "place": "France",
+  "dateNote": "Calendar-year comparative series only; values near the endpoint may be projections.",
+  "tags": [
+    "net_migration_records"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

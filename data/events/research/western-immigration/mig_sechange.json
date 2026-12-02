@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_sechange",
+  "title": "Swedish regular tables on citizenship give way to periodic studies",
+  "summary": "Criminologist Henrik Tham dates the disappearance of previous prosecution tables to the early-1990s transfer of statistics responsibilities. In Parliament, Staffan Danielsson dated the reporting gap from 1994 and Morgan Johansson said Brå controlled its choice of variables.",
+  "field": "politics",
+  "date": {
+    "earliest": 1991,
+    "latest": 1995,
+    "best": 1993,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_swjr",
+      "src_mig_swrec"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_record"
+  ],
+  "place": "Sweden",
+  "dateNote": "1991 is Tham’s retrospective date for the administrative change. Danielsson described 1994 as the start of the publication gap; an exact last annual table was not verified.",
+  "tags": [
+    "violent_crime_and_recording"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

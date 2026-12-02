@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_mac",
+  "title": "UK committee publishes static Skilled Worker fiscal estimate",
+  "summary": "The MAC modelled a net contribution of £16,300 per Skilled Worker visa holder versus £800 for the average UK-born adult in the 2022/23 snapshot, at the prices of that fiscal year. Figures cover allocated tax receipts and public spending.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024,
+    "latest": 2025,
+    "best": 2024.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_mac"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_demography",
+    "mig_topic_fiscal",
+    "mig_topic_labour"
+  ],
+  "place": "United Kingdom",
+  "tags": [
+    "migration_evidence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

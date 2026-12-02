@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_cw62",
+  "title": "Commonwealth Immigrants Act restricts UK entry",
+  "summary": "The UK introduced controls that restricted entry for Commonwealth citizens previously able to enter under the shared nationality system.",
+  "field": "politics",
+  "date": {
+    "earliest": 1962,
+    "latest": 1963,
+    "best": 1962.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_uklaw"
+    ]
+  },
+  "topicIds": [],
+  "place": "United Kingdom",
+  "tags": [
+    "immigration_laws_west"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

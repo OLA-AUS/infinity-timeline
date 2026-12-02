@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_nzseries",
+  "title": "New Zealand changes its police statistics series",
+  "summary": "Police replaced offences and apprehensions with victimisations and offender proceedings, with the old twice-yearly releases ending in April 2015. The new offender framework includes ethnicity.",
+  "field": "politics",
+  "date": {
+    "earliest": 2014,
+    "latest": 2015,
+    "best": 2014.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_nzrec",
+      "src_mig_nzeth"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_record"
+  ],
+  "place": "New Zealand",
+  "tags": [
+    "violent_crime_and_recording"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

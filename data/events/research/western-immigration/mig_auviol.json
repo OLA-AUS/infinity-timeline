@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_auviol",
+  "title": "Australian Homicide Monitoring Program reports 2024–25",
+  "summary": "There were 0.96 homicide incidents per 100,000 people in 2024–25 compared with 1.00 in 2023–24. Birthplace of the victim was missing or unstated in 20% of 2024–25 cases as tabulated for victims.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.493151,
+    "latest": 2025.49589,
+    "best": 2025.494521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_auhom"
+    ]
+  },
+  "topicIds": [],
+  "place": "Australia",
+  "tags": [
+    "violent_crime_and_recording"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

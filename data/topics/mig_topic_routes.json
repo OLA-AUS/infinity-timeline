@@ -1,0 +1,147 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "mig_topic_routes",
+  "title": "Families, refuge, conflict and state control",
+  "question": "Which movements reflect discretionary recruitment, rights, displacement or implementation constraints?",
+  "summary": "Admission laws provide multiple routes while wars and family decisions also influence how many people use them.",
+  "eventIds": [
+    "mig_hart",
+    "mig_conv",
+    "mig_protocol",
+    "mig_hungary",
+    "mig_indo",
+    "mig_bosnia",
+    "mig_merkel",
+    "mig_ukraine",
+    "mig_usparole",
+    "mig_cannew"
+  ],
+  "claims": [
+    {
+      "id": "mig_claim_family",
+      "text": "Family migration remains a major independent component of permanent-type migration.",
+      "claimant": {
+        "id": "claimant_oecd",
+        "name": "OECD",
+        "kind": "institution",
+        "description": "Compiles internationally comparable migration categories.",
+        "source": "src_mig_family"
+      },
+      "madeAt": 2026,
+      "steelman": "Family links explain admission decisions even in an economy with no corresponding change in vacancies.",
+      "falsifiableBy": "Compare family entry by sponsor, waiting time and legal entitlement before and after family-policy changes.",
+      "evidence": [
+        {
+          "id": "mig_claim_family_ev1",
+          "sourceId": "src_mig_hart",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "A constitutive US law explicitly prioritised family ties. (Family preferences in the 1965 reform)"
+        },
+        {
+          "id": "mig_claim_family_ev2",
+          "sourceId": "src_mig_ger",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Earlier employment recruitment created some of the family links, so the drivers overlap. (Recruitment and family settlement)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_protection",
+      "parentClaimId": "mig_claim_family",
+      "stance": "refines",
+      "text": "Merkel defended receiving people seeking protection on grounds including asylum and human dignity.",
+      "claimant": {
+        "id": "claimant_angela_merkel",
+        "name": "Angela Merkel",
+        "kind": "person",
+        "description": "German federal chancellor speaking on 31 August 2015.",
+        "source": "src_mig_merkel"
+      },
+      "madeAt": 2015,
+      "steelman": "War explains the timing of displacement and binding duties constrain how governments treat individual claims.",
+      "falsifiableBy": "Separate origin-country flight, applications, eligibility decisions, safe routes and comparable states’ choices.",
+      "evidence": [
+        {
+          "id": "mig_claim_protection_ev1",
+          "sourceId": "src_mig_ref",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The treaty creates legal obligations for eligible refugees. (Article 1 and Article 33)"
+        },
+        {
+          "id": "mig_claim_protection_ev2",
+          "sourceId": "src_mig_ukr",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Collective temporary protection required a political decision and was designed for specified categories. (Recitals and operative provisions)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_wars",
+      "parentClaimId": "mig_claim_protection",
+      "stance": "supports",
+      "text": "Wars and regime changes produced large forced movements before destination governments decided how to allocate places.",
+      "claimant": {
+        "id": "claimant_unhcr",
+        "name": "UNHCR",
+        "kind": "institution",
+        "description": "Agency documenting refugee flight and resettlement.",
+        "source": "src_mig_viet"
+      },
+      "madeAt": 2000,
+      "steelman": "Refugee movements often begin in neighbouring countries; onward protection in the West depends on separate routes.",
+      "falsifiableBy": "Compare displacement timing, places of first asylum, onward movement and policy restrictions.",
+      "evidence": [
+        {
+          "id": "mig_claim_wars_ev1",
+          "sourceId": "src_mig_bos",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "A second conflict history documents flight in response to violence. (War in Bosnia and Herzegovina)"
+        },
+        {
+          "id": "mig_claim_wars_ev2",
+          "sourceId": "src_mig_ukgov",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The state retained substantial discretion over ordinary labour migration; conflict cannot explain that channel. (Policy announcement)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_control",
+      "parentClaimId": "mig_claim_family",
+      "stance": "refines",
+      "text": "The government presented the end of free movement as a means to regain control of entry and select on skill.",
+      "claimant": {
+        "id": "claimant_uk_home_office",
+        "name": "UK Home Office",
+        "kind": "government",
+        "description": "Ministers introducing the UK points-based system.",
+        "source": "src_mig_ukgov"
+      },
+      "madeAt": 2020,
+      "steelman": "Legal control can change which people enter even if numbers rise through other authorised channels.",
+      "falsifiableBy": "Compare route-specific entries, compliance, exits and granted exceptions before and after implementation.",
+      "evidence": [
+        {
+          "id": "mig_claim_control_ev1",
+          "sourceId": "src_mig_cannew",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Another government explicitly sets admission targets by route. (Permanent and temporary admissions categories)"
+        },
+        {
+          "id": "mig_claim_control_ev2",
+          "sourceId": "src_mig_onsreal",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The large post-reform UK peak shows that ending free movement did not itself guarantee low net migration. (Headline and time series)"
+        }
+      ]
+    }
+  ]
+}

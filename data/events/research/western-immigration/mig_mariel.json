@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_mariel",
+  "title": "Mariel refugee migration to Miami",
+  "summary": "A rapid inflow from Cuba provided a setting for studies comparing labour-market outcomes in Miami with other cities. Later analyses differed in their comparison groups and education criteria.",
+  "field": "politics",
+  "date": {
+    "earliest": 1980,
+    "latest": 1981,
+    "best": 1980.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_card",
+      "src_mig_bor",
+      "src_mig_peri"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_labour"
+  ],
+  "place": "Cuba and United States",
+  "tags": [
+    "migration_evidence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

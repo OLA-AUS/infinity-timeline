@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "mig_topic_fiscal",
+  "title": "Fiscal impact",
+  "question": "Which migrants contribute more or less to public finances, at which ages and over which horizon?",
+  "summary": "Static annual accounts and projected lifetime contributions answer different questions. Results also depend on the assignment of education, pensions, common costs and descendants.",
+  "eventIds": [
+    "mig_nas",
+    "mig_denfisc",
+    "mig_dutch",
+    "mig_mac"
+  ],
+  "claims": [
+    {
+      "id": "mig_claim_posf",
+      "text": "Skilled Worker visa holders averaged a positive net fiscal contribution in the committee’s 2022/23 snapshot.",
+      "claimant": {
+        "id": "claimant_uk_migration_advisory_committee",
+        "name": "UK Migration Advisory Committee",
+        "kind": "institution",
+        "description": "Independent advisory body to the UK government.",
+        "source": "src_mig_mac"
+      },
+      "madeAt": 2024,
+      "steelman": "Working-age entry and visa-linked employment concentrate taxpayers before many age-related costs arise.",
+      "falsifiableBy": "Re-estimate with linked earnings, dependants, subsequent departures, pensions, health costs and capital spending.",
+      "evidence": [
+        {
+          "id": "mig_claim_posf_ev1",
+          "sourceId": "src_mig_obr",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Higher earnings and working-age arrival materially improve modelled fiscal balances. (Migration fiscal profiles)"
+        },
+        {
+          "id": "mig_claim_posf_ev2",
+          "sourceId": "src_mig_dutch",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Channels and descendants differ in modelled lifetime contributions, limiting any extension to all migration. (Table 0.2 and method)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_negf",
+      "parentClaimId": "mig_claim_posf",
+      "stance": "refines",
+      "text": "Immigrants and descendants together had a negative average fiscal balance in Denmark in 2018, with substantial variation by origin grouping.",
+      "claimant": {
+        "id": "claimant_danish_ministry_of_finance",
+        "name": "Danish Ministry of Finance",
+        "kind": "government",
+        "description": "Producer of Denmark’s 2018 fiscal accounts by origin.",
+        "source": "src_mig_dan"
+      },
+      "madeAt": 2021,
+      "steelman": "Taxes and benefits at actual employment and earnings levels can generate a deficit even with some groups in surplus.",
+      "falsifiableBy": "Use repeated calendar years and matched age, employment, education, arrival channel and length of stay, with the same public-cost rules.",
+      "evidence": [
+        {
+          "id": "mig_claim_negf_ev1",
+          "sourceId": "src_mig_dutch",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "An independently produced Dutch model also finds losses for several channels, although its method and horizon differ. (Table 0.2)"
+        },
+        {
+          "id": "mig_claim_negf_ev2",
+          "sourceId": "src_mig_nas",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "US accounts find comparatively favourable second-generation adult contributions; Danish results cannot be transferred across states. (Generations and levels of government)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_lifetime",
+      "parentClaimId": "mig_claim_posf",
+      "stance": "refines",
+      "text": "The authors estimate that lifetime net contributions depend strongly on migration motive, with labour migration favourable and family and asylum categories costly on average.",
+      "claimant": {
+        "id": "claimant_jan_van_de_beek_hans_roodenburg_joop_hartog_and_gerrit_kreff",
+        "name": "Jan van de Beek, Hans Roodenburg, Joop Hartog and Gerrit Kreffer",
+        "kind": "institution",
+        "description": "Authors of the 2021 Dutch lifecycle study.",
+        "source": "src_mig_dutch"
+      },
+      "madeAt": 2021,
+      "steelman": "Age of entry, work, return migration and descendants’ outcomes can compound across an entire fiscal lifetime.",
+      "falsifiableBy": "Replicate independently from Dutch microdata with alternative discounting, public-good allocations, return rates and treatment of children.",
+      "evidence": [
+        {
+          "id": "mig_claim_lifetime_ev1",
+          "sourceId": "src_mig_dan",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "An official annual account finds substantive heterogeneity, without corroborating the Dutch lifetime amounts. (2018 fiscal results)"
+        },
+        {
+          "id": "mig_claim_lifetime_ev2",
+          "sourceId": "src_mig_obser",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "For the same population, allocation of public services and attribution of children’s costs can reverse conclusions. (Methodological discussion)"
+        }
+      ]
+    }
+  ]
+}

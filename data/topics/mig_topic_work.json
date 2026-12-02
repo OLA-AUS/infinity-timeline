@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "mig_topic_work",
+  "title": "Labour demand and business lobbying",
+  "question": "How much do vacancies and organised employers explain admission policy?",
+  "summary": "Employers have a direct stake in access to labour. Historical recruitment agreements show when governments adopted that objective.",
+  "eventIds": [
+    "mig_brac",
+    "mig_guest",
+    "mig_stop",
+    "mig_points",
+    "mig_system",
+    "mig_canplan"
+  ],
+  "claims": [
+    {
+      "id": "mig_claim_employ",
+      "text": "The Chamber argues that immigration reform would help small businesses fill vacancies.",
+      "claimant": {
+        "id": "claimant_us_chamber_of_commerce",
+        "name": "US Chamber of Commerce",
+        "kind": "institution",
+        "description": "US business membership and lobbying organisation.",
+        "source": "src_mig_biz"
+      },
+      "madeAt": 2023,
+      "steelman": "Employers unable to recruit in time may forego output or close, particularly in seasonal and location-specific work.",
+      "falsifiableBy": "Track comparable firms after visa access changes and measure wages, hiring, closures, domestic recruitment and investment.",
+      "evidence": [
+        {
+          "id": "mig_claim_employ_ev1",
+          "sourceId": "src_mig_brac",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Bilateral wartime recruitment is a documented instance of policy responding to labour demand. (Farm labour agreements)"
+        },
+        {
+          "id": "mig_claim_employ_ev2",
+          "sourceId": "src_mig_ukgov",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The UK government argued some employers should adjust away from low-paid recruitment, identifying an alternative policy response. (Government rationale, February 2020)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_domestic",
+      "parentClaimId": "mig_claim_employ",
+      "stance": "opposes",
+      "text": "Ministers argued that restricting access to lower-skilled overseas labour would encourage employers to adjust their business models.",
+      "claimant": {
+        "id": "claimant_uk_home_office",
+        "name": "UK Home Office",
+        "kind": "government",
+        "description": "Government announcing the post-Brexit points system.",
+        "source": "src_mig_ukgov"
+      },
+      "madeAt": 2020,
+      "steelman": "Wage rises, training and capital investment can help fill some vacancies if firms face durable incentives.",
+      "falsifiableBy": "Compare pay, retention, automation, unfilled posts and closures in newly restricted occupations with similar unaffected sectors.",
+      "evidence": [
+        {
+          "id": "mig_claim_domestic_ev1",
+          "sourceId": "src_mig_migout",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "OECD documents governments altering routes and balancing skills with control priorities. (Major migration-policy developments)"
+        },
+        {
+          "id": "mig_claim_domestic_ev2",
+          "sourceId": "src_mig_biz",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Some employers describe constraints that adjustment alone did not quickly resolve. (Interviews with employers)"
+        }
+      ]
+    }
+  ]
+}

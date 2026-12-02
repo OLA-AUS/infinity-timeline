@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_enlarge",
+  "title": "EU enlargement and transitional labour controls",
+  "summary": "Ten states joined the EU. Sweden, Ireland and the UK initially opened their labour markets to workers from the eight central and eastern European entrants while other existing members used transitional restrictions.",
+  "field": "politics",
+  "date": {
+    "earliest": 2004.330601,
+    "latest": 2004.333333,
+    "best": 2004.331967,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_scheng",
+      "src_mig_enl"
+    ]
+  },
+  "topicIds": [],
+  "place": "European Union",
+  "tags": [
+    "immigration_laws_west"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "mig_topic_students",
+  "title": "Student migration and university finance",
+  "question": "How strongly do fee-dependent institutions influence recruitment and policy?",
+  "summary": "Foreign enrolment can provide tuition income. Student arrivals, new visas and subsequent residence have different denominators.",
+  "eventIds": [
+    "mig_system",
+    "mig_canpop",
+    "mig_canplan",
+    "mig_cannew"
+  ],
+  "claims": [
+    {
+      "id": "mig_claim_fees",
+      "text": "The sector argues that international student surpluses help finance teaching and research that other income does not fully cover.",
+      "claimant": {
+        "id": "claimant_universities_and_colleges_employers_association_and_higher_e",
+        "name": "Universities and Colleges Employers Association and higher education bodies",
+        "kind": "institution",
+        "description": "UK higher education representatives submitting parliamentary evidence.",
+        "source": "src_mig_uni"
+      },
+      "steelman": "When regulated domestic fees lose purchasing power, an international fee margin affects institutional recruitment incentives.",
+      "falsifiableBy": "Compare audited course-level margins, recruitment spending, enrolment shocks and changes in deficits across universities.",
+      "evidence": [
+        {
+          "id": "mig_claim_fees_ev1",
+          "sourceId": "src_mig_ofs",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The regulator documents exposure to international recruitment and reliance on forecast growth. (Financial forecasts and tuition income)"
+        },
+        {
+          "id": "mig_claim_fees_ev2",
+          "sourceId": "src_mig_can",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Governments can constrain admissions despite financial incentives for institutions; this evidence is Canadian and does not establish British lobbying influence. (Temporary resident targets)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_limitstudent",
+      "parentClaimId": "mig_claim_fees",
+      "stance": "refines",
+      "text": "Canada’s government proposed controlling new temporary arrivals, including students, to return to its stated population objectives.",
+      "claimant": {
+        "id": "claimant_immigration_refugees_and_citizenship_canada",
+        "name": "Immigration, Refugees and Citizenship Canada",
+        "kind": "government",
+        "description": "Authority responsible for Canada’s admissions plans.",
+        "source": "src_mig_can"
+      },
+      "madeAt": 2025,
+      "steelman": "Admission targets can reduce new entrants, although the temporary stock also depends on renewals, departures and transitions.",
+      "falsifiableBy": "Compare admissions, departures and status transitions with plan targets over successive years.",
+      "evidence": [
+        {
+          "id": "mig_claim_limitstudent_ev1",
+          "sourceId": "src_mig_cannew",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Separate temporary targets persisted into the next plan. (2027–29 plan, new arrivals)"
+        },
+        {
+          "id": "mig_claim_limitstudent_ev2",
+          "sourceId": "src_mig_can23",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Earlier population growth was much faster than permanent admissions alone would suggest. (Permanent and temporary international migration)"
+        }
+      ]
+    }
+  ]
+}

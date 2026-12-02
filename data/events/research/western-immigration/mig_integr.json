@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_integr",
+  "title": "OECD and Commission publish Settling In indicators",
+  "summary": "The study compares language, labour markets, education, housing and living conditions. It reports 62% of immigrants in the EU had at least advanced skills in the host-country language by its self-reported measure.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023,
+    "latest": 2024,
+    "best": 2023.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_int"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_integration"
+  ],
+  "place": "OECD and European Union",
+  "tags": [
+    "migration_evidence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-11-30"
+  }
+}
