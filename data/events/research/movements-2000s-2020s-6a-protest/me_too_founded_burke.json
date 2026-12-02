@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "me_too_founded_burke",
+  "title": "Tarana Burke founds the 'me too.' Movement",
+  "summary": "According to the organisation's own history page, the 'me too.' Movement was founded in 2006 by survivor and activist Tarana Burke. Its aim was to bring resources, support and pathways to healing to survivors of sexual violence. The same page says that in 2017 the #metoo hashtag 'went viral', turning local grassroots work into a global movement.",
+  "field": "politics",
+  "date": {
+    "earliest": 2006,
+    "latest": 2007,
+    "best": 2006.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_metoo_history_inception"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "milano_metoo_tweet",
+      "type": "led_to",
+      "note": "The me too. Movement's own page says the 2017 #metoo hashtag took the 2006 grassroots work global. This is the organisation's own framing.",
+      "sources": [
+        "src_metoo_history_inception"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "The year 2006 comes from the organisation's own page. No month or day is given there.",
+  "tags": [
+    "metoo",
+    "tarana-burke",
+    "sexual-violence",
+    "founding",
+    "self-reported"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-02"
+  }
+}

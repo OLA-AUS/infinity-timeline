@@ -1,0 +1,89 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "topic_occupy_legacy",
+  "title": "Did Occupy Wall Street change anything?",
+  "question": "Did Occupy Wall Street have a lasting effect on politics and public debate about inequality, or did it fizzle out?",
+  "summary": "Labour scholars Milkman, Luce and Lewis argue that Occupy's effect on US discourse about inequality endured after the camps were cleared; the '99 percent' framing was taken up by politicians within weeks. Thomas Frank argues that its theory-laden, self-regarding protest culture doomed it.",
+  "eventIds": [
+    "occupy_wall_street_begins",
+    "we_are_the_99_percent_tumblr",
+    "occupy_global_day_oct_2011",
+    "zuccotti_park_cleared"
+  ],
+  "claims": [
+    {
+      "id": "claim_ows_shaped_inequality_discourse",
+      "text": "Occupy Wall Street's impact on US political discourse about inequality, and its formative influence on participants, endured after the movement faded, despite the early media verdict that it had failed.",
+      "claimant": {
+        "id": "claimant_milkman_luce_lewis",
+        "name": "Ruth Milkman, Stephanie Luce and Penny Lewis",
+        "kind": "person",
+        "description": "CUNY labour scholars; authors of the 2013 report Changing the Subject",
+        "source": "src_jacobin_milkman_2014"
+      },
+      "madeAt": "2014-06-01",
+      "steelman": "Within weeks the '99 percent' framing was echoed by Vice President Biden, Mitt Romney and a White House spokesman, and the slogan was carried at protests worldwide on 15 October 2011; the authors cite a 2013 Business Insider reassessment calling Occupy a case of 'delayed success'.",
+      "falsifiableBy": "Media-content or polling data showing no lasting rise in attention to income inequality after autumn 2011 relative to pre-Occupy trends, or that any rise is better explained by other events.",
+      "evidence": [
+        {
+          "id": "claim_ows_shaped_inequality_discourse_ev1",
+          "sourceId": "src_jacobin_milkman_2014",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Claimants' own statement that Occupy's impact 'endures to this day'. (opening paragraphs (rest paywalled))"
+        },
+        {
+          "id": "claim_ows_shaped_inequality_discourse_ev2",
+          "sourceId": "src_motherjones_99_timeline_2012",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Biden, Romney and the White House used '99 percent' language within a month of Zuccotti. (entries for 6, 10 and 16 October 2011)"
+        },
+        {
+          "id": "claim_ows_shaped_inequality_discourse_ev3",
+          "sourceId": "src_cnn_occupy_global_2011",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "'we are the 99%' signs at rallies worldwide on 15 October 2011. (body)"
+        }
+      ]
+    },
+    {
+      "id": "claim_ows_fizzled",
+      "text": "Occupy Wall Street was doomed by a theory-laden, self-regarding protest culture, and the books celebrating it were 'deeply, hopelessly in love with this protest'.",
+      "claimant": {
+        "id": "claimant_thomas_frank",
+        "name": "Thomas Frank",
+        "kind": "person",
+        "description": "US writer; author of 'To the Precinct Station' in The Baffler No. 21 (November 2012)",
+        "source": "src_baffler_frank_2012"
+      },
+      "madeAt": "2012-11",
+      "steelman": "Frank was initially exhilarated by Occupy, yet argues that jargon-heavy self-celebration replaced strategy; he echoes Slavoj Zizek's warning to the Zuccotti encampment, 'Don't fall in love with yourselves'.",
+      "falsifiableBy": "Evidence that Occupy produced durable organisations, policy changes or sustained discourse shifts attributable to it.",
+      "evidence": [
+        {
+          "id": "claim_ows_fizzled_ev1",
+          "sourceId": "src_baffler_frank_2012",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'I knew instantly that this thing was doomed'. (opening section)"
+        },
+        {
+          "id": "claim_ows_fizzled_ev2",
+          "sourceId": "src_jacobin_milkman_2014",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Reject the early 'failure' consensus as premature. (opening paragraphs)"
+        },
+        {
+          "id": "claim_ows_fizzled_ev3",
+          "sourceId": "src_tufekci_2017_twitter_tear_gas",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "'it is not correct to label any of these movements as failures'. (Preface, p. xiv)"
+        }
+      ]
+    }
+  ]
+}

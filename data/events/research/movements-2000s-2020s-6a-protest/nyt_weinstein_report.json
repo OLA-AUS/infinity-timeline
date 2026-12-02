@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "nyt_weinstein_report",
+  "title": "New York Times publishes Kantor and Twohey investigation into allegations against Harvey Weinstein",
+  "summary": "On 5 Oct 2017 The New York Times reported allegations of sexual harassment and unwanted physical contact against producer Harvey Weinstein. CNBC reported the same day that the allegations spanned nearly three decades and that Weinstein had reached at least eight settlements. Weinstein issued an apology and said he would take a leave of absence. One of his lawyers said he denied many of the accusations, and another called the story 'saturated with false and defamatory statements'.",
+  "field": "culture",
+  "date": {
+    "earliest": 2017.758904,
+    "latest": 2017.761644,
+    "best": 2017.760274,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cnbc_nyt_weinstein_2017"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "milano_metoo_tweet",
+      "type": "led_to",
+      "note": "CNN reported that the #MeToo social-media wave 'started in response to the Harvey Weinstein scandal'. This link is the broader scandal as framed by CNN, not specifically the NYT article.",
+      "sources": [
+        "src_cnn_milano_2017",
+        "src_cnbc_nyt_weinstein_2017"
+      ]
+    }
+  ],
+  "place": "New York, United States",
+  "dateNote": "The date comes from CNBC's same-day report. The NYT original was not opened.",
+  "tags": [
+    "metoo",
+    "journalism",
+    "weinstein",
+    "allegations"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-02"
+  }
+}

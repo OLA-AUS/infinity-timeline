@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mubarak_resigns",
+  "title": "Hosni Mubarak resigns as president of Egypt",
+  "summary": "On state television, Vice President Omar Suleiman announced that President Hosni Mubarak 'has decided to leave his position as president' and had mandated the Armed Forces Supreme Council to run the state, ending 30 years in power. The announcement came on the day of the largest anti-government demonstrations yet (CBS News/AP).",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.112329,
+    "latest": 2011.115068,
+    "best": 2011.113699,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbs_ap_mubarak_resigns_2011"
+    ]
+  },
+  "topicIds": [
+    "topic_arab_spring_social_media"
+  ],
+  "place": "Cairo, Egypt",
+  "dateNote": "CBS News/AP report of 11 February 2011.",
+  "tags": [
+    "arab_spring",
+    "egypt",
+    "mubarak",
+    "2011"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  }
+}

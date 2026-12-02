@@ -5,7 +5,8 @@
   "question": "Did #MeToo change the reporting of sexual offences?",
   "summary": "A cross-country study finds about a 10% rise in reported sex crimes; workplace-cost studies were not opened in this run.",
   "eventIds": [
-    "lemonde_open_letter_2018"
+    "lemonde_open_letter_2018",
+    "milano_metoo_tweet"
   ],
   "claims": [
     {
@@ -35,6 +36,13 @@
           "direction": "for",
           "relevance": 0.6,
           "note": "Effects similar across groups, 'in contrast to a common criticism' (abstract)"
+        },
+        {
+          "id": "claim_metoo_increased_reporting_ev3",
+          "sourceId": "src_levy_mattsson_2025",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "The estimates have different bases. The abstract gives 'approximately 10%' (difference-in-differences, persisting 15-27 months). US sexual assaults reported rose 11% (persisting to 27 months). Reported sex crimes across 31 OECD countries rose about 8% (to 15 months). The triple-difference estimate is 10% in the first six months. These are separate estimates and should not be averaged. (Abstract; Introduction pp. 2-3)"
         }
       ]
     },
@@ -58,6 +66,61 @@
           "direction": "for",
           "relevance": 0.8,
           "note": "CV data, 2015-2020; claimant's own working paper: 'junior female academics start 0.7 fewer projects per year than before'. (Introduction, p.2)"
+        }
+      ]
+    },
+    {
+      "id": "claim_eeoc_metoo_charge_impact",
+      "parentClaimId": "claim_metoo_increased_reporting",
+      "stance": "supports",
+      "text": "The EEOC's Acting Chair said the #MeToo movement had a significant impact on the number of sexual-harassment and retaliation charges filed with the agency in FY2018.",
+      "claimant": {
+        "id": "claimant_eeoc_lipnic",
+        "name": "Victoria A. Lipnic (Acting Chair, U.S. Equal Employment Opportunity Commission)",
+        "kind": "government",
+        "description": "Federal agency head, speaking in an official news release",
+        "source": "src_eeoc_fy2018_release"
+      },
+      "madeAt": "2019-04-10",
+      "steelman": "The EEOC receives the charges directly, so its own count of sexual-harassment charges is a primary administrative measure. The FY2018 fiscal year (Oct 2017-Sep 2018) began exactly when the MeToo wave started.",
+      "falsifiableBy": "Charge data showing no rise in sexual-harassment charges in FY2018 relative to trend, or a rise explained by changes in intake procedures or outreach rather than by the movement.",
+      "evidence": [
+        {
+          "id": "claim_eeoc_metoo_charge_impact_ev1",
+          "sourceId": "src_eeoc_fy2018_release",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "The agency attributes the rise to #MeToo, but the release gives no causal analysis. (Lipnic quotation, paragraph 3)"
+        },
+        {
+          "id": "claim_eeoc_metoo_charge_impact_ev2",
+          "sourceId": "src_eeoc_sh_workplaces_data",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "EEOC's own charge data: 7,609 sexual-harassment charges in FY2018 against 6,696 in FY2017 (+13.6%), after four flat years (6,862, 6,822, 6,758, 6,696); the count fell back to 5,581 by FY2021. A rise, not proof of cause."
+        }
+      ]
+    },
+    {
+      "id": "claim_taub_metoo_limited_reach",
+      "text": "A New York Times columnist argued in 2019 that the MeToo movement had little effect on sexual abuse and harassment by men who were neither famous nor powerful.",
+      "claimant": {
+        "id": "claimant_amanda_taub",
+        "name": "Amanda Taub (cited as 'Taub, 2019' by Levy and Mattsson)",
+        "kind": "person",
+        "description": "New York Times columnist",
+        "source": "src_levy_mattsson_2025"
+      },
+      "madeAt": "2019",
+      "steelman": "Coverage of #MeToo centred on celebrities and executives. Levy and Mattsson also cite an Ipsos (2018) finding that a plurality of Americans said the movement 'only changed things for famous people'. Changing institutions for low-wage and marginalised workers is slower and less visible.",
+      "falsifiableBy": "Population-wide evidence such as police reporting, arrests or workplace charge data showing behaviour changed among ordinary victims and offenders after October 2017.",
+      "evidence": [
+        {
+          "id": "claim_taub_metoo_limited_reach_ev1",
+          "sourceId": "src_levy_mattsson_2025",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The quotation is known only through Levy and Mattsson, and the original 2019 NYT column was not opened. Their results (more reports and arrests, similar across racial and socioeconomic groups) are presented as a test of this criticism and run against it. madeAt is year-only. (Introduction pp. 1-2)"
         }
       ]
     }

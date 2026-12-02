@@ -114,6 +114,31 @@
           "note": "Lists a 'so-called Ferguson effect' among likely mechanisms (abstract)"
         }
       ]
+    },
+    {
+      "id": "claim_gross_mann_concern_predicts_crime",
+      "parentClaimId": "claim_ferguson_effect_unsettled",
+      "stance": "refines",
+      "text": "In 43 large US cities from 2014 to 2016, Gross and Mann find that violent crime was higher, and rose more, where public concern about police violence (measured by Google searches) was greatest. They also find that measures of social inequality predict crime rates.",
+      "claimant": {
+        "id": "claimant_gross_mann",
+        "name": "Neil Gross and Marcus Mann",
+        "kind": "person",
+        "description": "Sociologists (the study was funded by Colby College)",
+        "source": "src_gross_mann_2017"
+      },
+      "madeAt": "2017",
+      "steelman": "The study measures the 'public concern' step of the Ferguson-effect hypothesis directly at city level, a step that earlier national-trend arguments could only assume. The association is consistent with a mechanism in which police pull back or the public cooperates less.",
+      "falsifiableBy": "City-level police-activity data showing no de-policing where concern was high. Evidence that crime drove the searches rather than the reverse, or that segregation and poverty drive both, would also count against it.",
+      "evidence": [
+        {
+          "id": "claim_gross_mann_concern_predicts_crime_ev1",
+          "sourceId": "src_gross_mann_2017",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Only the abstract was read. The authors frame the result as evidence on one link of the hypothesis and 'discuss implications for future research'. Their detailed caveats were not opened by me (see openQuestions). madeAt is the volume year. (Abstract (Crossref record))"
+        }
+      ]
     }
   ]
 }

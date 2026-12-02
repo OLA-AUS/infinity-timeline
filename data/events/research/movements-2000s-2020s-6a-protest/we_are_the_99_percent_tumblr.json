@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "we_are_the_99_percent_tumblr",
+  "title": "'We Are the 99 Percent' Tumblr launches",
+  "summary": "A Tumblr blog titled We Are the 99 Percent was launched as a way to promote the Occupy Wall Street protest scheduled for 17 September 2011 and became a touchstone for the movement (Mother Jones, 7 Oct 2011). Mother Jones' timeline places an OWS supporters' meeting for 'We, the 99%' on 9 August 2011 and the Tumblr's launch on 8 September.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.684932,
+    "latest": 2011.687671,
+    "best": 2011.686301,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_motherjones_99_timeline_2012",
+      "src_motherjones_99_creators_2011"
+    ]
+  },
+  "topicIds": [
+    "topic_occupy_legacy"
+  ],
+  "place": "New York, United States (online)",
+  "dateNote": "8 September 2011 per Mother Jones' January 2012 timeline. A 23 August 2011 date for when the creator 'put the idea in motion' appears in reprints of Mother Jones' 7 Oct 2011 interview but was not read on the opened copy, so the date stays 8 September.",
+  "tags": [
+    "occupy",
+    "99_percent",
+    "tumblr",
+    "2011"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "occupy_wall_street_begins",
+      "type": "part_of",
+      "note": "Mother Jones: launched to promote the 17 September Occupy Wall Street protest.",
+      "sources": [
+        "src_motherjones_99_creators_2011"
+      ]
+    }
+  ]
+}

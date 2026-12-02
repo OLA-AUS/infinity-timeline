@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "milano_metoo_tweet",
+  "title": "Alyssa Milano's 'me too' tweet goes viral",
+  "summary": "On 15 Oct 2017 actress Alyssa Milano tweeted a note credited to a friend. It asked people who had been sexually harassed or assaulted to 'write 'me too' as a reply to this tweet'. CNN reported that #MeToo began trending and that the movement 'started in response to the Harvey Weinstein scandal'.",
+  "field": "culture",
+  "date": {
+    "earliest": 2017.786301,
+    "latest": 2017.789041,
+    "best": 2017.787671,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cnn_milano_2017"
+    ]
+  },
+  "topicIds": [
+    "topic_metoo_effects"
+  ],
+  "place": "United States (online)",
+  "dateNote": "The date comes from CNN's report of 15 Oct 2017 ('On Sunday'). The tweet itself was not opened.",
+  "tags": [
+    "metoo",
+    "social-media",
+    "hashtag"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  }
+}

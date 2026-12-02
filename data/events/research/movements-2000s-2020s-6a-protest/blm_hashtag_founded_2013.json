@@ -2,7 +2,7 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "blm_hashtag_founded_2013",
   "title": "Black Lives Matter emerges after the Zimmerman acquittal",
-  "summary": "Black Lives Matter first rose to prominence in 2013 after George Zimmerman was acquitted in the shooting death of Trayvon Martin.",
+  "summary": "Black Lives Matter first rose to prominence in 2013 after George Zimmerman was acquitted in the shooting death of Trayvon Martin. In her own account, co-founder Alicia Garza writes that she created #BlackLivesMatter with Patrisse Cullors and Opal Tometi as a call to action, and that the three then built infrastructure to move the hashtag 'from social media to the streets'.",
   "field": "politics",
   "date": {
     "earliest": 2013,
@@ -12,18 +12,25 @@
     "method": "documented",
     "sources": [
       "s_pew_2025",
-      "s_nyt_portside_2020"
+      "s_nyt_portside_2020",
+      "src_garza_herstory_newpol",
+      "s_acled_2020"
     ]
   },
   "topicIds": [],
   "place": "United States (online)",
-  "dateNote": "The opened sources give the year only. The July 2013 timing and the founders Garza, Cullors and Tometi were not confirmed in opened text (see openQuestions).",
+  "dateNote": "The opened sources give the year only. Garza's essay ties the founding to Zimmerman's acquittal (July 2013) but gives no date; BLM's Herstory page and dated reports of the verdict (13 Jul 2013) were seen only in search snippets.",
   "tags": [
-    "blm"
+    "blm",
+    "black-lives-matter",
+    "founding",
+    "hashtag",
+    "self-reported"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "movements-2000s-2020s-6a-protest",
-    "researchedAt": "2026-11-30"
+    "researchedAt": "2026-11-30",
+    "manualEdits": true
   }
 }

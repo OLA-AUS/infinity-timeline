@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gaddafi_killed",
+  "title": "Muammar Gaddafi captured and killed near Sirte",
+  "summary": "According to Human Rights Watch, on 20 October 2011 Gaddafi's convoy fleeing District 2 of Sirte was hit by NATO strikes, and Misrata-based militias captured him; he was beaten and appeared lifeless when loaded into an ambulance, and HRW says it remains unclear whether he died of that violence, shrapnel wounds or being shot later. HRW reports that more than 100 convoy members died at the scene and that at least 53 and possibly as many as 66 captured people were found dead the next day at the Mahari Hotel, apparently executed in custody (HRW, 16 Oct 2012).",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.8,
+    "latest": 2011.80274,
+    "best": 2011.80137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_hrw_death_of_dictator_2012"
+    ]
+  },
+  "topicIds": [],
+  "place": "Sirte, Libya",
+  "dateNote": "Date per HRW's Death of a Dictator (16 October 2012). Casualty figures are HRW's, as of that report.",
+  "tags": [
+    "arab_spring",
+    "libya",
+    "gaddafi",
+    "2011"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-02"
+  }
+}
