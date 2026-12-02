@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "neo_geo_aes_retail_1991",
+  "title": "Neo Geo AES home console goes on public sale (Japan)",
+  "summary": "SNK's AES home version of the Neo Geo was first supplied only to rental shops and went on sale to the public in 1991. SNK's own title catalogue dates the first home (ROM-cart) releases in Japan to 1 July 1991.",
+  "field": "technology",
+  "date": {
+    "earliest": 1991.49589,
+    "latest": 1991.49863,
+    "best": 1991.49726,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_snk_neogeo_museum_whats",
+      "src_snk_neogeo_museum_catalogue"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "dateNote": "SNK's 'What's NEOGEO?' page says the AES was 'initially sold exclusively to rental video shops' and 'not sold to the public until 1991'. SNK's Title Catalogue lists the first NEOGEO ROM-cart (home) releases on 1991/07/01, against MVS cartridge dates of 1990/04/26. The day is inferred from these software dates; neither SNK page states a hardware retail date. Japan only; the North American date was not checked.",
+  "tags": [
+    "neo-geo",
+    "snk",
+    "aes",
+    "home-console",
+    "rental"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-12-02"
+  }
+}

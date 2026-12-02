@@ -5,19 +5,21 @@
   "summary": "SNK released its Neo Geo platform in Japan in 1990 as both the MVS cartridge-based arcade system and the AES home console. Company-reported lifetime shipments (sell-in): not disclosed in the SNK sources consulted.",
   "field": "technology",
   "date": {
-    "earliest": 1990.246575,
-    "latest": 1990.328767,
-    "best": 1990.287671,
-    "precision": "month",
+    "earliest": 1990.315068,
+    "latest": 1990.317808,
+    "best": 1990.316438,
+    "precision": "day",
     "method": "documented",
     "sources": [
       "src_snk_history_site",
-      "src_snk_press_2020_neogeo30"
+      "src_snk_press_2020_neogeo30",
+      "src_snk_neogeo_museum_catalogue",
+      "src_snk_neogeo_museum_whats"
     ]
   },
   "topicIds": [],
   "place": "Japan",
-  "dateNote": "SNK's history site dates MVS and NEO GEO release to April 1990; SNK's 2020 release says MVS and AES launched nearly simultaneously in 1990. The AES rental-only phase (1990) vs retail sale (1991) is not confirmed by sources opened here; see openQuestions.",
+  "dateNote": "26 Apr 1990: SNK's Title Catalogue dates the MVS launch titles (NAM-1975, Magician Lord, Baseball Stars Professional, Mahjong Kyoretsuden) to that day; these are software dates. SNK's history site gives April 1990, and its 2020 release says MVS and AES launched nearly simultaneously. SNK's 'What's NEOGEO?' page says the AES home unit was at first supplied only to rental shops; public sale came in 1991 (neo_geo_aes_retail_1991).",
   "tags": [
     "console",
     "arcade",
@@ -27,6 +29,18 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "gaming-history-3a-firsts-consoles",
-    "researchedAt": "2026-12-01"
-  }
+    "researchedAt": "2026-12-01",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "neo_geo_aes_retail_1991",
+      "type": "led_to",
+      "note": "SNK: the AES was rental-only after the 1990 launch, then sold to the public from 1991.",
+      "sources": [
+        "src_snk_neogeo_museum_whats",
+        "src_snk_neogeo_museum_catalogue"
+      ]
+    }
+  ]
 }
