@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_bbc_tv_service_1936",
+  "title": "BBC television service opens at Alexandra Palace",
+  "summary": "The BBC launched its television service from Alexandra Palace in London, alternating week by week between Baird's system (Studio B) and Marconi-EMI's all-electronic system with the Emitron camera (Studio A).",
+  "field": "technology",
+  "date": {
+    "earliest": 1936.836066,
+    "latest": 1936.838798,
+    "best": 1936.837432,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_alexandra_palace_bbc_2018",
+      "src_ieee_marsh_2024"
+    ]
+  },
+  "dateNote": "2 November 1936 from Alexandra Palace's history (src_alexandra_palace_bbc_2018). Added at the 7a Run C part 2 import because the delta linked to this event but it was not on file. BBC's own history pages were not opened.",
+  "place": "Alexandra Palace, London, United Kingdom",
+  "links": [
+    {
+      "to": "bbc_drops_baird_system_1937",
+      "type": "led_to",
+      "note": "The alternating Baird and Marconi-EMI trial that opened the service ended with Baird's system being dropped in 1937.",
+      "sources": [
+        "src_ieee_marsh_2024",
+        "src_alexandra_palace_bbc_2018"
+      ]
+    }
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  }
+}

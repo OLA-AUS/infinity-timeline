@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "b7_enovid_discontinued_1988",
-  "title": "High-dose pills, including Searle's Enovid E-21, leave the US market",
-  "summary": "After an FDA advisory committee concluded that pills with more than 50 micrograms of estrogen were no more effective than low-dose pills and carried higher risks of heart attack, clots and stroke, Searle, Ortho and Syntex agreed to stop selling them. Searle's Enovid E-21 and Ovulen were among the products phased out.",
+  "title": "Original high-dose pills, including Enovid, leave the US market",
+  "summary": "At the FDA's urging, manufacturers removed the original high-dose oral contraceptives from the US market in 1988; FDA formally withdrew approval of the Enovid new drug application only in 2009.",
   "field": "medicine",
   "date": {
     "earliest": 1988.284153,
@@ -11,21 +11,24 @@
     "precision": "month",
     "method": "documented",
     "sources": [
-      "src_upi_1988_highdose_pills"
+      "src_pbs_pill_timeline",
+      "src_upi_1988_highdose_pills",
+      "src_govinfo_fr_2009_e9_11628"
     ]
   },
   "topicIds": [],
   "place": "United States",
-  "dateNote": "Correction: date given as a range from announcement to end of sales. src_upi_1988_highdose_pills (14 Apr 1988): the three firms told FDA they would stop selling these pills after 31 Oct 1988, following the FDA Fertility and Maternal Health Drugs Advisory Committee's recommendation of January 1988 (15 Jan per the Pink Sheet, seen only in search results). Marketing ended in 1988, but the Enovid NDA (010976) was formally withdrawn only in 2009 (Federal Register notice of 19 May 2009, effective 18 June 2009, per FDA documents seen only in search results).",
+  "dateNote": "Event year 1988 from the PBS timeline (src_pbs_pill_timeline: high-dose pills removed 'At the FDA's urging') and UPI 1988 (src_upi_1988_highdose_pills, on file). New fact added this delta: Federal Register Vol. 74 No. 95, 19 May 2009, FR Doc E9-11628 (src_govinfo_fr_2009_e9_11628) lists NDA 10-976, Enovid/Enovid-E/Enovid-E 21 (G.D. Searle LLC, c/o Pfizer), among applications whose approval FDA withdrew, effective 18 June 2009, because the holder said the products were no longer marketed. The 1988 market exit and the 2009 formal withdrawal are different events; 1988 remains the event date. At import the earlier month range (from UPI, 14 Apr 1988) was kept rather than widening to the whole year.",
   "tags": [
     "pill",
-    "FDA",
-    "Enovid",
-    "drug safety"
+    "enovid",
+    "fda",
+    "withdrawal"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "cultural-shifts-7a-tv-pill-music-devices",
-    "researchedAt": "2026-12-02"
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
   }
 }

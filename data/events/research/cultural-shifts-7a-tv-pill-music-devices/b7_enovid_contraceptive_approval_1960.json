@@ -1,32 +1,33 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "b7_enovid_contraceptive_approval_1960",
-  "title": "FDA approves Enovid as an oral contraceptive",
-  "summary": "The FDA approved G.D. Searle's Enovid (norethynodrel with mestranol), already sold since 1957 for menstrual disorders, for use as a contraceptive. It was the first drug approved to prevent pregnancy, and it was approved before thalidomide and the 1962 Drug Amendments tightened US drug review.",
+  "title": "FDA approves Enovid as the first oral contraceptive (US)",
+  "summary": "The US FDA approved G.D. Searle's Enovid, already sold since 1957 for menstrual disorders, for use as a contraceptive, on the basis of an application covering 897 women.",
   "field": "medicine",
   "date": {
     "earliest": 1960.352459,
     "latest": 1960.478142,
-    "best": 1960.415301,
+    "best": 1960.4153004999998,
     "precision": "month",
     "method": "documented",
     "sources": [
+      "src_pbs_pill_timeline",
+      "src_ppfa_pill_history",
       "s_nma_pill",
-      "s_fda_junod_enovid",
-      "src_ppfa_pill_history"
+      "s_fda_junod_enovid"
     ]
   },
   "topicIds": [
     "pill_social_effects"
   ],
-  "place": "Washington, D.C., United States",
-  "dateNote": "Sources disagree on the day. The FDA historian (s_fda_junod_enovid) gives 1960; Planned Parenthood (src_ppfa_pill_history, an advocacy source) gives 23 Jun 1960; 9 May 1960 is widely reported as the day the FDA announced it would approve, and PBS American Experience lists 11 May (not on file). No FDA primary record (Drugs@FDA, NDA 010976) has been opened yet.",
+  "place": "United States",
+  "dateNote": "Corrected from opened pages only. The two opened sources disagree. PBS American Experience timeline (src_pbs_pill_timeline): 'May 11: Searle receives FDA approval to sell Enovid as a birth control pill.' Planned Parenthood fact sheet (src_ppfa_pill_history): 'On June 23, 1960, the FDA approved the sale of Enovid'. A common reconciliation, not confirmed from an FDA primary record, is that FDA announced on 9 May 1960 that it would approve Enovid for contraception and formally signed approval on 23 June 1960. For 9 May: ABA Journal (Allen Pusey, May 2019) says 'the FDA announced with absolutely no fanfare that it would approve', and the PPFA fact sheet cites a source titled 'Food and Drug Administration Approves Birth Control Pill on May 9, 1960'; both are secondary. Drugs@FDA (NDA 010976), FDA History Office pages and the Harvard Countway exhibit could not be opened. Until an FDA record is opened, treat 23 June 1960 as the formal approval and 9-11 May 1960 as the announcement. At import the range was kept from 9 May (the announcement date the earlier version had, from the FDA historian's account s_fda_junod_enovid) to 23 June 1960, at month precision, until an FDA record settles the day.",
   "tags": [
     "pill",
-    "FDA",
-    "Enovid",
-    "Searle",
-    "contraception"
+    "enovid",
+    "fda",
+    "searle",
+    "date_conflict"
   ],
   "provenance": {
     "importedFrom": "research",

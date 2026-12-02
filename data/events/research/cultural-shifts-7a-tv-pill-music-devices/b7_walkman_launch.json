@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7_walkman_launch",
+  "title": "Sony launches the Walkman (TPS-L2)",
+  "summary": "Sony introduced the first Walkman, the TPS-L2 portable cassette player, in Japan.",
+  "field": "technology",
+  "date": {
+    "earliest": 1979.49589,
+    "latest": 1979.49863,
+    "best": 1979.49726,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_umich_afuah_walkman_case"
+    ]
+  },
+  "dateNote": "1 July 1979 from a University of Michigan business case quoting Sony (src_umich_afuah_walkman_case: 'Sony introduced the first Walkman, TPS-L2, on July 1st, 1979'). Company-reported at second hand; Sony's own history pages could not be opened. Added at the 7a Run C part 2 import because the delta linked to this event but it was not on file.",
+  "place": "Japan",
+  "links": [
+    {
+      "to": "walkman_cumulative_shipments_fy1998",
+      "type": "led_to",
+      "note": "Cumulative company-reported shipments (sell-in) two decades after the TPS-L2 launch.",
+      "sources": [
+        "src_umich_afuah_walkman_case"
+      ]
+    }
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  }
+}

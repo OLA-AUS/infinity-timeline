@@ -29,3 +29,31 @@ Re-importing a bundle rewrites its files, so these hand changes must be re-appli
   - `claim_pill_power_goldin_katz_contested` duplicated `claim_pill_drove_gains`, so its Myers evidence went onto `claim_pill_drove_gains` instead.
 - **Hansard:** `src_hansard_pill_1961` (historic Hansard, found by search) added to `pill_nhs_uk_1961`.
 - **Dropped link:** `b7_cd_launch` → `philips_cd100_europe_1983`. There is no Sony CD launch event yet.
+
+## 7a Run C part 2 and 7b Run C part 1 (Dec 2026)
+- **Duplicate sources** mapped to the ids already on file:
+  - `src_abc_selfie_woty_2013` → `src_abc_selfie`.
+  - `src_cern_web30_history` → `src_cern_web30`.
+  - `src_goldin_katz_2002_jpe` → `s_goldin_katz_2002` (the DASH link was added to its notes).
+  - `src_census_history_2023` → `s_census_farnsworth_tv`.
+- **Dropped unsent sources:** `src_census_1950_table13` and `src_vocab_selfie` were cited but not sent.
+- **Resent events** kept their earlier sources, topics and links: Enovid 1960, Enovid 1988, US TV 1950, first web server, CERN 1993, Mosaic and the selfie word.
+  - **Enovid 1960:** kept the 9 May–23 Jun range at month precision.
+  - **Enovid 1988:** kept its UPI month range.
+- **Links the importer dropped** (their start event wasn't resent) were re-added:
+  - `b7_first_sms` → `vodafone_sms_commercial_1994`.
+  - `b7_web_announced_newsgroups` → `b7_mosaic_release`.
+- **New events** for the two link starts the delta assumed existed:
+  - `b7_bbc_tv_service_1936`: 2 Nov 1936, from Alexandra Palace's history and IEEE Spectrum.
+  - `b7_walkman_launch`: 1 Jul 1979, from the Michigan business case quoting Sony.
+- **Groups:**
+  - `television_history`: + BBC 1936, Baird dropped 1937.
+  - `personal_music_devices`: + Walkman launch, FY1998 shipments.
+  - `world_wide_web`: + SLAC.
+  - `firsts_in_digital_culture`: + Vodafone 1994.
+  - `b7_web_spread_1990_1993`: newsgroups announcement put back.
+- **Claims:**
+  - The Goldin & Katz "claim" became evidence on `claim_pill_drove_gains`, which is already theirs.
+  - `claim_selfie_word_2002` was updated to day precision, with Oxford Today evidence.
+  - Added `claim_fitz_first_selfie` (opposes Cornelius) and `claim_harris_test_sms` (refines Papworth) by hand.
+- **After CI:** Oxford Today's domain no longer resolves, so `src_oxford_today_selfie_2013` is linked through the Internet Archive. The Smithsonian Fitz record was hand-checked.

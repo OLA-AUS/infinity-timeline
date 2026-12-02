@@ -71,6 +71,31 @@
           "note": "Quote: \"One year later in 1993, Nokia introduced an SMS feature\" (Paragraphs 3 and 5)"
         }
       ]
+    },
+    {
+      "id": "claim_harris_test_sms",
+      "parentClaimId": "claim_papworth_first_sms",
+      "stance": "refines",
+      "text": "Before or alongside the official 'Merry Christmas' message, Vodafone engineer Ian Harris sent a test text reading 'test' during SMS development; it was the first text Vodafone's SMS product manager ever saw.",
+      "claimant": {
+        "id": "claimant_dave_pearce",
+        "name": "Dave Pearce",
+        "kind": "person",
+        "description": "Vodafone's SMS product manager at the time; his recollection was published in Vodafone UK's 2022 newsroom article.",
+        "source": "src_vodafone_uk_sms30_2022"
+      },
+      "madeAt": "2022-12-03",
+      "steelman": "Systems are tested many times before a showcase message. Vodafone itself calls 'Merry Christmas' 'the official version' and acknowledges testing behind the scenes, so unrecorded tests such as Harris's may have come first, making 'first SMS' mean first publicised SMS.",
+      "falsifiableBy": "Dated SMSC logs, Sema Group or Vodafone engineering records, or Harris's own account showing his test came after 3 Dec 1992 or was not a phone-delivered SMS.",
+      "evidence": [
+        {
+          "id": "claim_harris_test_sms_ev1",
+          "sourceId": "src_vodafone_uk_sms30_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Company-published recollection; undated, and does not say the test came before 3 Dec 1992, only 'during the development phase'. (Paragraphs after 'The text is far from dead')"
+        }
+      ]
     }
   ]
 }

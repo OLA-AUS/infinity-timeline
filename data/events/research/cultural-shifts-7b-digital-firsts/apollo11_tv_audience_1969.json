@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "apollo11_tv_audience_1969",
+  "title": "Apollo 11 moonwalk draws most US televisions",
+  "summary": "During Neil Armstrong's first steps on the Moon, the Smithsonian National Air and Space Museum says '93% of televisions' in the United States were tuned in. It estimates 650 million viewers worldwide.",
+  "field": "culture",
+  "date": {
+    "earliest": 1969.547945,
+    "latest": 1969.550685,
+    "best": 1969.549315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nasm_apollo11_story"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Date is 20 July 1969 (US time) per NASM. NASM's wording, 'In the United States, 93% of televisions tuned in', does not say whether the base is sets in use, TV households or all sets, and it cites no ratings source. Television Obscurities (Robert Jay, 20 Jul 2009), citing Broadcasting's 1 Sep 1969 article 'Apollo 11 turns out as biggest show on earth', says 93.9% of US television households (53.5 million) watched an average of 15 hours 35 minutes of network coverage between 14 and 27 July. It also says about 125 million US viewers watched the moonwalk. That base is TV households across the whole two-week mission, not the moonwalk alone, and the page is secondary. An NBC News op-ed gives a '93 percent share of households'. Treat 93% as a share-of-viewing figure from 1969 ratings, not a census count.",
+  "tags": [
+    "television",
+    "audience",
+    "apollo-11",
+    "turning-point"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-12-02"
+  }
+}

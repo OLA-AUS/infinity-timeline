@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "bbc_drops_baird_system_1937",
+  "title": "BBC drops Baird's 240-line system for Marconi-EMI's 405-line system",
+  "summary": "After the alternating-week trial at Alexandra Palace that began with the service's launch on 2 November 1936, the BBC abandoned John Logie Baird's mechanical system and continued with Marconi-EMI's all-electronic 405-line system.",
+  "field": "technology",
+  "date": {
+    "earliest": 1937,
+    "latest": 1938,
+    "best": 1937.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ieee_marsh_2024",
+      "src_alexandra_palace_bbc_2018"
+    ]
+  },
+  "topicIds": [],
+  "place": "Alexandra Palace, London, United Kingdom",
+  "dateNote": "Opened sources give only the year. IEEE Spectrum (src_ieee_marsh_2024): the BBC used Baird's systems 'from 1929 to 1937'. Alexandra Palace (src_alexandra_palace_bbc_2018): Marconi-EMI won the alternating-week competition, no date given. Historian John Wyver (Illuminations blog, 30 Jan 2025) says 'Saturday 30 January 1937 was the last day' the Baird 240-line system was used, after which Alexandra Palace relied solely on Marconi-EMI's 405-line system. He adds that the Baird contract 'was cancelled in mid-January'. Wyver's post is secondary and has not been added as a source in this delta. The decision or first all-Marconi-EMI day usually given as 6 February 1937 (other sources say early February) is still unconfirmed. The BBC's own history pages could not be opened, so the event is kept at year precision.",
+  "tags": [
+    "television",
+    "bbc",
+    "baird",
+    "marconi-emi",
+    "standards"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-12-02"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "google_founding_1998",
+  "title": "Google Inc. incorporated",
+  "summary": "After Sun co-founder Andy Bechtolsheim wrote Larry Page and Sergey Brin a $100,000 check, Google Inc. was formally created, and the newly incorporated team moved into a garage in Menlo Park, California (company-reported).",
+  "field": "technology",
+  "date": {
+    "earliest": 1998.665753,
+    "latest": 1998.747945,
+    "best": 1998.706849,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_google_our_story",
+      "src_google_s1_2004"
+    ]
+  },
+  "topicIds": [],
+  "place": "Menlo Park, California, USA",
+  "dateNote": "Google's own 'Our story' page (opened by the run's subagent) says that in August 1998, after the check, 'Google Inc. was officially born'. It gives no day and does not mention a 27 September birthday. The widely cited incorporation date of 4 September 1998 was seen only in search snippets and on a Google UK page that was not opened. The 2004 S-1 on sec.gov was opened but cut off before the incorporation passage. Google's Form 10-Q for the quarter ending 30 Sep 2015 (Note 1, sec.gov) says 'We were incorporated in California in September 1998', which narrows the date to September 1998 and rules out August as the incorporation month. The 4 September day is still unconfirmed on any opened primary page.",
+  "tags": [
+    "google",
+    "search",
+    "founding",
+    "company-reported",
+    "turning-point"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7b-digital-firsts",
+    "researchedAt": "2026-12-02"
+  }
+}
