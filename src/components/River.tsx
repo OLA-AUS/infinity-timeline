@@ -17,7 +17,8 @@
 // river shows a *window* of time stretched evenly along the river. Inside the window the
 // river is brighter and wider, with ticks; outside it everything is faded, unlabelled and
 // squeezed. Each edge has an end cap with "Continue" (slide the window along by its own
-// length) and "Collapse" (go back a step).
+// length) and "Collapse" (go back a step). Scrolling past an edge opens the next block on its
+// own (followTarget in src/lib/viewStack.ts, run by App.tsx).
 //
 // Clicking a bubble selects it (a small menu opens its claim map). Clicking where several
 // bubbles overlap dims the scene and fans them out in a ring, in date order clockwise from

@@ -45,6 +45,7 @@ import {
   chooseLevel,
   collapse,
   continueWindow,
+  followTarget,
   crumbs,
   currentLevel,
   currentWindow,
@@ -179,6 +180,15 @@ export default function App() {
     const a = change.anchor;
     setTargetS(sFor(next, 'at' in a ? a.at : yearRef.current + (a.shift ?? 0)));
   }, [sFor]);
+
+  // Scrolling past the open block opens the next (or previous) one, like Continue does:
+  // 1830s → 1840s going forward, → 1820s going back. It goes by where the camera is heading
+  // (not where it is), so a tap on the overview bar opens the block around the tapped time.
+  // Not while a claim map is open: the main river isn't being travelled then.
+  useEffect(() => {
+    if (path || !window_) return;
+    apply(followTarget(stack, scale.toYear(targetS)));
+  }, [targetS, stack, scale, window_, path, apply]);
 
   const selectedYear = () => {
     const ev = selected ? data.events.find((e) => e.id === selected) : undefined;

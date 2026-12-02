@@ -8,6 +8,7 @@ import {
   crumbs,
   currentLevel,
   expandCluster,
+  followTarget,
   FULL_RIVER,
   goToStep,
   periodAvailable,
@@ -130,5 +131,55 @@ describe('Continue', () => {
     const back = continueWindow(fwd.stack, -1)!;
     expect(back.stack[1].window!.start).toBeCloseTo(w.start);
     expect(continueWindow(FULL_RIVER, 1)).toBeNull();
+  });
+});
+
+describe('scrolling past the open block', () => {
+  const years = chooseLevel(FULL_RIVER, 'years', ymd(1835, 6, 1))!.stack; // the 1830s
+
+  it('stays put while the camera is heading somewhere inside the block', () => {
+    expect(followTarget(years, 1834.2)).toBeNull();
+    expect(followTarget(years, 1839.99)).toBeNull();
+    expect(followTarget(years, 1840.01)).toBeNull(); // within the small margin past the edge
+    expect(followTarget(FULL_RIVER, 1500)).toBeNull();
+  });
+
+  it('opens the next decade going forward and the previous one going back, landing where the camera was heading', () => {
+    const fwd = followTarget(years, 1840.3)!;
+    expect(fwd.stack[1].window).toMatchObject({ level: 'years', start: 1840, end: 1850 });
+    expect(fwd.anchor).toEqual({ at: 1840.3 });
+    const back = followTarget(years, 1829.4)!;
+    expect(back.stack[1].window).toMatchObject({ level: 'years', start: 1820, end: 1830 });
+    expect(back.anchor).toEqual({ at: 1829.4 });
+  });
+
+  it('opens the block the camera is heading into, even several blocks away', () => {
+    expect(followTarget(years, 2003.5)!.stack[1].window).toMatchObject({ start: 2000, end: 2010 });
+  });
+
+  it('uses real calendar blocks: a year at Months, a quarter at Weeks, a month at Days', () => {
+    const months = chooseLevel(FULL_RIVER, 'months', camera)!.stack; // 1941
+    expect(followTarget(months, ymd(1942, 2, 10))!.stack[1].window).toMatchObject({ level: 'months', start: 1942, end: 1943 });
+    const weeks = chooseLevel(FULL_RIVER, 'weeks', camera)!.stack; // Jul–Sep 1941
+    const q = followTarget(weeks, ymd(1941, 10, 3))!.stack[1].window!;
+    expect(day(q.start)).toEqual({ y: 1941, m: 10, d: 1 });
+    expect(day(q.end)).toEqual({ y: 1942, m: 1, d: 1 });
+    const days = chooseLevel(FULL_RIVER, 'days', ymd(1941, 2, 14))!.stack; // February 1941
+    const mar = followTarget(days, ymd(1941, 3, 2))!.stack[1].window!;
+    expect(day(mar.start)).toEqual({ y: 1941, m: 3, d: 1 });
+    expect(day(mar.end)).toEqual({ y: 1941, m: 4, d: 1 }); // all 31 days of March
+  });
+
+  it('slides an expanded period by whole lengths of itself, keeping the steps under it', () => {
+    const stack = expandCluster(FULL_RIVER, [1939.4, 1943.4]).stack;
+    const w = stack[1].window!;
+    const len = w.end - w.start;
+    const next = followTarget(stack, w.end + len * 0.2)!;
+    expect(next.stack).toHaveLength(2);
+    expect(next.stack[0]).toEqual(stack[0]);
+    expect(next.stack[1].window!.start).toBeCloseTo(w.start + len);
+    expect(next.stack[1].window!.level).toBe('period');
+    const twoBack = followTarget(stack, w.start - len * 1.5)!;
+    expect(twoBack.stack[1].window!.start).toBeCloseTo(w.start - 2 * len);
   });
 });
