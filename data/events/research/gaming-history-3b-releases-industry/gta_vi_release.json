@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gta_vi_release",
+  "title": "Grand Theft Auto VI released",
+  "summary": "Rockstar Games released Grand Theft Auto VI for PlayStation 5 and Xbox Series X|S. Take-Two's lineup gave the release date as November 19, 2026. The next day Rockstar announced day-one retail sales of $3.79 billion (company estimates through end of 19 November) and 32.5 million units sold before release.",
+  "field": "culture",
+  "date": {
+    "earliest": 2026.882192,
+    "latest": 2026.884932,
+    "best": 2026.883562,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ttwo_q2fy27_8k_2026",
+      "src_rockstar_gta6_launch_8k_2026"
+    ]
+  },
+  "topicIds": [],
+  "place": "Worldwide",
+  "dateNote": "Release date from Take-Two's 9 Nov 2026 Q2 FY2027 8-K lineup table. Rockstar's 20 Nov 2026 8-K release counts day-one sales through end of day 19 November worldwide, which is consistent with a 19 November launch.",
+  "tags": [
+    "Rockstar Games",
+    "Take-Two",
+    "Grand Theft Auto",
+    "open world"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-12-02"
+  }
+}

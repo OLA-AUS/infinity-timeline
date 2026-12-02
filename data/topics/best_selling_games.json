@@ -1,0 +1,279 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "best_selling_games",
+  "title": "Best-selling video games",
+  "question": "Which video games have sold the most copies?",
+  "summary": "Almost all best-seller figures are self-reported by publishers, on different bases: sell-in (Take-Two), consolidated units including bundles and downloads (Nintendo), shipped units including digital (Bandai Namco/FromSoftware), copies sold (CD PROJEKT RED), and brand-wide totals across many separate versions (The Tetris Company). On single-title figures opened in this run, Minecraft (reported 425M+, Sept 2026) leads GTA V (nearly 235M sold-in, Nov 2026). Tetris's 520M+ is not a single-release figure, and Wii Sports's 82.79M mostly reflects console bundling. No figures are averaged or ranked across bases here.",
+  "eventIds": [
+    "minecraft_units_2026",
+    "gta_v_sell_in_2026",
+    "tetris_units_2026",
+    "wii_sports_units_2016",
+    "mario_kart_8_deluxe_units_2026",
+    "acnh_units_2026",
+    "witcher_3_units_2026",
+    "elden_ring_units_2025",
+    "rdr2_sell_in_2019",
+    "gta_vi_launch_sales_2026",
+    "minecraft_release",
+    "gta_v_release",
+    "tetris_created"
+  ],
+  "claims": [
+    {
+      "id": "claim_minecraft_425m",
+      "text": "Minecraft has sold over 425 million copies across all platforms, as reported in September 2026.",
+      "claimant": {
+        "id": "claimant_gamesradar",
+        "name": "GamesRadar+",
+        "kind": "publication",
+        "description": "Video game news outlet reporting a figure revealed around Minecraft Live 2026",
+        "source": "src_gamesradar_steam_minecraft_425m_2026"
+      },
+      "madeAt": "2026-09-27",
+      "steelman": "Microsoft/Mojang control the sales data, and the figure continues a series of company milestones.",
+      "falsifiableBy": "A Microsoft or Mojang statement giving a different lifetime copies-sold total for the same date.",
+      "evidence": [
+        {
+          "id": "claim_minecraft_425m_ev1",
+          "sourceId": "src_gamesradar_steam_minecraft_425m_2026",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Only the metadata loaded; the article body and the original company statement were not read. (page meta description)"
+        }
+      ]
+    },
+    {
+      "id": "claim_gta_v_235m",
+      "text": "Grand Theft Auto V has sold-in nearly 235 million units (as of 20 Nov 2026).",
+      "claimant": {
+        "id": "claimant_rockstar_games_take_two_interactive",
+        "name": "Rockstar Games (Take-Two Interactive)",
+        "kind": "company",
+        "description": "Developer/publisher of Grand Theft Auto; release filed with the SEC",
+        "source": "src_rockstar_gta6_launch_8k_2026"
+      },
+      "madeAt": "2026-11-20",
+      "steelman": "Filed with the SEC as an 8-K exhibit, so the company faces legal exposure if the figure is materially misleading.",
+      "falsifiableBy": "A later Take-Two 10-Q/10-K giving a lower cumulative sell-in for the same period.",
+      "evidence": [
+        {
+          "id": "claim_gta_v_235m_ev1",
+          "sourceId": "src_rockstar_gta6_launch_8k_2026",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "Company-reported sell-in. (About Rockstar Games paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "claim_gta_sell_in_basis",
+      "parentClaimId": "claim_gta_v_235m",
+      "stance": "refines",
+      "text": "Take-Two reports its unit totals as 'sold-in': products sold digitally or sold-in physically to retailers.",
+      "claimant": {
+        "id": "claimant_take_two_interactive_software_inc",
+        "name": "Take-Two Interactive Software, Inc.",
+        "kind": "company",
+        "description": "Publisher's own definition in its results release",
+        "source": "src_ttwo_q2fy27_8k_2026"
+      },
+      "madeAt": "2026-11-09",
+      "steelman": "Sell-in is the standard publisher-side metric and is auditable through revenue recognition.",
+      "falsifiableBy": "A Take-Two statement that its unit figures are sell-through.",
+      "evidence": [
+        {
+          "id": "claim_gta_sell_in_basis_ev1",
+          "sourceId": "src_ttwo_q2fy27_8k_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Defines Net Bookings as products 'sold digitally or sold-in physically'; the unit releases use 'sold-in'. (Net Bookings footnote)"
+        },
+        {
+          "id": "claim_gta_sell_in_basis_ev2",
+          "sourceId": "src_rockstar_gta6_launch_8k_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Uses 'sold-in' for GTA V and the RDR series. (About Rockstar Games)"
+        }
+      ]
+    },
+    {
+      "id": "claim_tetris_520m",
+      "text": "Over 520 million Tetris units have been sold worldwide.",
+      "claimant": {
+        "id": "claimant_the_tetris_company",
+        "name": "The Tetris Company",
+        "kind": "company",
+        "description": "Exclusive licensee of Tetris rights",
+        "source": "src_tetris_2026_pr"
+      },
+      "madeAt": "2026-01-05",
+      "steelman": "As central licensor, the company can aggregate royalty-reported units across licensees.",
+      "falsifiableBy": "Licensee-level data summing to materially less, or a Tetris Company breakdown.",
+      "evidence": [
+        {
+          "id": "claim_tetris_520m_ev1",
+          "sourceId": "src_tetris_2026_pr",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Boilerplate figure; no as-of date or basis. (About the Tetris brand)"
+        }
+      ]
+    },
+    {
+      "id": "claim_nintendo_switch_units",
+      "text": "As of 30 Sep 2026, Mario Kart 8 Deluxe had sold 72.00 million units, Animal Crossing: New Horizons 50.63 million and The Legend of Zelda: Breath of the Wild 34.28 million.",
+      "claimant": {
+        "id": "claimant_nintendo_co_ltd",
+        "name": "Nintendo Co., Ltd.",
+        "kind": "company",
+        "description": "Publisher, IR sales data page",
+        "source": "src_nintendo_ir_switch_top_2026"
+      },
+      "madeAt": "2026-11-01",
+      "steelman": "Consolidated IR data that feeds audited financial statements.",
+      "falsifiableBy": "Nintendo's next IR update restating these figures.",
+      "evidence": [
+        {
+          "id": "claim_nintendo_switch_units_ev1",
+          "sourceId": "src_nintendo_ir_switch_top_2026",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "madeAt approximate: page undated, data as of 30 Sep 2026. (Nintendo Switch software list)"
+        }
+      ]
+    },
+    {
+      "id": "claim_nintendo_bundles_basis",
+      "parentClaimId": "claim_nintendo_switch_units",
+      "stance": "refines",
+      "text": "Nintendo's title totals are worldwide consolidated life-to-date units, including units bundled with hardware or other products and downloadable versions (Wii Sports: 82.79 million as of 30 Sep 2016).",
+      "claimant": {
+        "id": "claimant_nintendo_co_ltd",
+        "name": "Nintendo Co., Ltd.",
+        "kind": "company",
+        "description": "Footnotes on Nintendo's IR top-sellers pages",
+        "source": "src_nintendo_ir_switch_top_2026"
+      },
+      "madeAt": "2026-11-01",
+      "steelman": "A bundled copy is still a copy placed with a player.",
+      "falsifiableBy": "Nintendo footnotes stating bundles are excluded.",
+      "evidence": [
+        {
+          "id": "claim_nintendo_bundles_basis_ev1",
+          "sourceId": "src_nintendo_ir_switch_top_2026",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Bundled and downloadable units included. (footnotes)"
+        },
+        {
+          "id": "claim_nintendo_bundles_basis_ev2",
+          "sourceId": "src_nintendo_ir_wii_top_2016",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "82.79M including bundled quantity. (Wii Sports entry and footnotes)"
+        }
+      ]
+    },
+    {
+      "id": "claim_witcher3_65m",
+      "text": "The Witcher 3: Wild Hunt has sold over 65 million copies (as of 2 Sep 2026).",
+      "claimant": {
+        "id": "claimant_cd_projekt_red_s_a",
+        "name": "CD PROJEKT RED S.A.",
+        "kind": "company",
+        "description": "Developer/publisher; Warsaw-listed",
+        "source": "src_cdpr_h1_2026"
+      },
+      "madeAt": "2026-09-02",
+      "steelman": "Released alongside listed-company financial results.",
+      "falsifiableBy": "A later CD PROJEKT statement giving a lower figure for the same date.",
+      "evidence": [
+        {
+          "id": "claim_witcher3_65m_ev1",
+          "sourceId": "src_cdpr_h1_2026",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Basis ('copies sold') not defined. (lead section)"
+        }
+      ]
+    },
+    {
+      "id": "claim_elden_ring_30m",
+      "text": "Elden Ring has shipped over 30 million units worldwide (as of March 2025).",
+      "claimant": {
+        "id": "claimant_bandai_namco_entertainment_inc_and_fromsoftware_inc",
+        "name": "Bandai Namco Entertainment Inc. and FromSoftware, Inc.",
+        "kind": "company",
+        "description": "Co-developers/publishers",
+        "source": "src_fromsoftware_nightreign_2025"
+      },
+      "madeAt": "2025-05-30",
+      "steelman": "Joint release by both rights holders.",
+      "falsifiableBy": "A company figure for March 2025 below 30 million.",
+      "evidence": [
+        {
+          "id": "claim_elden_ring_30m_ev1",
+          "sourceId": "src_fromsoftware_nightreign_2025",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Shipped, includes digital and Steam. (What is ELDEN RING, footnote 2)"
+        },
+        {
+          "id": "claim_elden_ring_30m_ev2",
+          "sourceId": "src_fromsoftware_tarnished_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Same figure repeated June 2026; no newer total given. (game overview, footnote 1)"
+        }
+      ]
+    },
+    {
+      "id": "claim_rdr2_25m_2019",
+      "text": "Red Dead Redemption 2 for PS4 and Xbox One had approximately 25 million copies sold-in worldwide by November 2019.",
+      "claimant": {
+        "id": "claimant_rockstar_games_take_two_interactive",
+        "name": "Rockstar Games (Take-Two Interactive)",
+        "kind": "company",
+        "description": "Developer/publisher",
+        "source": "src_rockstar_rdr2_pc_2019"
+      },
+      "madeAt": "2019-11-05",
+      "steelman": "Published through the listed parent's IR channel.",
+      "falsifiableBy": "A Take-Two filing for the same period with a materially different figure.",
+      "evidence": [
+        {
+          "id": "claim_rdr2_25m_2019_ev1",
+          "sourceId": "src_rockstar_rdr2_pc_2019",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Company-reported sell-in; superseded by later totals (openQuestions). (first paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "claim_gta_vi_launch",
+      "text": "Grand Theft Auto VI reached $3.79 billion in day-one retail sales and sold 32.5 million units pre-release.",
+      "claimant": {
+        "id": "claimant_rockstar_games_take_two_interactive",
+        "name": "Rockstar Games (Take-Two Interactive)",
+        "kind": "company",
+        "description": "Developer/publisher",
+        "source": "src_rockstar_gta6_launch_8k_2026"
+      },
+      "madeAt": "2026-11-20",
+      "steelman": "Filed with the SEC as an 8-K exhibit.",
+      "falsifiableBy": "Take-Two's fiscal Q3 2027 results or independent retail tracking (e.g. Circana) showing materially lower launch sales.",
+      "evidence": [
+        {
+          "id": "claim_gta_vi_launch_ev1",
+          "sourceId": "src_rockstar_gta6_launch_8k_2026",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Footnote: based on company estimates through end of day Nov 19 worldwide; the 'record' framing is the company's own claim. (headline and first paragraphs)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gta_vi_launch_sales_2026",
+  "title": "GTA VI reports $3.79 billion day-one retail sales",
+  "summary": "Rockstar said Grand Theft Auto VI's day-one retail sales reached $3.79 billion and called it the biggest entertainment launch across any medium. The game sold 32.5 million units pre-release. Company-reported, based on company estimates through end of day 19 Nov 2026; not independently verified.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.884932,
+    "latest": 2026.887671,
+    "best": 2026.886301,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_rockstar_gta6_launch_8k_2026"
+    ]
+  },
+  "topicIds": [
+    "best_selling_games"
+  ],
+  "links": [
+    {
+      "to": "gta_vi_release",
+      "type": "part_of",
+      "note": "Launch-day sales announcement for the release.",
+      "sources": [
+        "src_rockstar_gta6_launch_8k_2026"
+      ]
+    }
+  ],
+  "place": "New York, NY, USA",
+  "dateNote": "Date of the Rockstar/Take-Two release filed as an 8-K exhibit; figures cover sales through end of 19 Nov 2026.",
+  "tags": [
+    "company-reported",
+    "launch sales",
+    "Rockstar Games"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  }
+}

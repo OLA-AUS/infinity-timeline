@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wii_sports_units_2016",
+  "title": "Wii Sports at 82.79 million units",
+  "summary": "Nintendo's Wii top-sellers IR page lists Wii Sports at 82.79 million units as of 30 Sep 2016, with bundled units included. Most copies shipped bundled with Wii consoles, so this is not comparable with stand-alone purchases.",
+  "field": "economics",
+  "date": {
+    "earliest": 2016.745902,
+    "latest": 2016.748634,
+    "best": 2016.747268,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_nintendo_ir_wii_top_2016"
+    ]
+  },
+  "topicIds": [
+    "best_selling_games"
+  ],
+  "dateNote": "As-of date stated on Nintendo's legacy IR page. The brief's '82.9M' does not match this page's 82.79M; a later Nintendo update is in openQuestions.",
+  "tags": [
+    "Nintendo",
+    "company-reported",
+    "bundles included"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "wii_sports_release",
+      "type": "part_of",
+      "note": "Cumulative units milestone of the 2006 release.",
+      "sources": [
+        "src_nintendo_ir_wii_top_2016"
+      ]
+    }
+  ]
+}

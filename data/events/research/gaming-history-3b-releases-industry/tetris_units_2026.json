@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "tetris_units_2026",
+  "title": "The Tetris Company cites over 520 million Tetris units sold",
+  "summary": "The Tetris Company's January 2026 press release says over 520 million Tetris units have been sold worldwide. This brand-level figure combines decades of separately released versions from many licensees; the company gives no breakdown.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.010959,
+    "latest": 2026.013699,
+    "best": 2026.012329,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_tetris_2026_pr"
+    ]
+  },
+  "topicIds": [
+    "best_selling_games"
+  ],
+  "place": "Las Vegas, NV, USA",
+  "dateNote": "Date of the press release; the figure has no separate as-of date.",
+  "tags": [
+    "company-reported",
+    "all versions combined",
+    "best-seller"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "tetris_created",
+      "type": "part_of",
+      "note": "Brand-wide unit total for all Tetris versions since 1984.",
+      "sources": [
+        "src_tetris_2026_pr"
+      ]
+    }
+  ]
+}

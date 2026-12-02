@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "minecraft_units_2026",
+  "title": "Minecraft reported at over 425 million copies sold",
+  "summary": "GamesRadar reported that Minecraft had sold 425 million copies, revealed around Minecraft Live in September 2026. It is the highest single-title copies-sold figure in this bundle; it counts paid copies across all editions and platforms.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.665753,
+    "latest": 2026.739726,
+    "best": 2026.70274,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_gamesradar_steam_minecraft_425m_2026"
+    ]
+  },
+  "topicIds": [
+    "best_selling_games"
+  ],
+  "dateNote": "GamesRadar piece published 27 Sep 2026 (Steam syndication metadata). The exact announcement date and the original company statement were not opened; see openQuestions.",
+  "tags": [
+    "Mojang",
+    "Microsoft",
+    "best-seller",
+    "company figure reported by press"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "minecraft_release",
+      "type": "part_of",
+      "note": "Cumulative copies milestone.",
+      "sources": [
+        "src_gamesradar_steam_minecraft_425m_2026"
+      ]
+    }
+  ]
+}

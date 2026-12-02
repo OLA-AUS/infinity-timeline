@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "baldurs_gate_3_release",
+  "title": "Baldur's Gate 3 full release on PC",
+  "summary": "Larian Studios moved Baldur's Gate 3's PC release forward to 3 August 2023 and its PS5 release back to 6 September 2023. The game had been in Early Access on PC since 6 October 2020.",
+  "field": "culture",
+  "date": {
+    "earliest": 2023.586301,
+    "latest": 2023.589041,
+    "best": 2023.587671,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gematsu_bg3_date_2023"
+    ]
+  },
+  "topicIds": [],
+  "place": "Worldwide (PC)",
+  "dateNote": "Date from Gematsu's 29 Jun 2023 report of Larian's announcement (scheduled date). PS5: 6 Sep 2023. Early Access: 6 Oct 2020. Confirmation that the launch happened on that day is still open.",
+  "tags": [
+    "Larian Studios",
+    "RPG",
+    "Dungeons & Dragons",
+    "early access"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-12-02"
+  }
+}
