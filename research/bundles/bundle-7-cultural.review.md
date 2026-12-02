@@ -56,3 +56,4 @@ Re-importing a bundle rewrites its files, so these hand changes must be re-appli
   - The Goldin & Katz "claim" became evidence on `claim_pill_drove_gains`, which is already theirs.
   - `claim_selfie_word_2002` was updated to day precision, with Oxford Today evidence.
   - Added `claim_fitz_first_selfie` (opposes Cornelius) and `claim_harris_test_sms` (refines Papworth) by hand.
+- **After CI:** Oxford Today's domain no longer resolves, so `src_oxford_today_selfie_2013` is linked through the Internet Archive. The Smithsonian Fitz record was hand-checked.
