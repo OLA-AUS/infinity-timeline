@@ -17,7 +17,8 @@
     "fosta_sesta_signed_2018",
     "gao_fosta_report_2021",
     "earn_it_act_introduced_2020",
-    "hageman_sunset_to_reform_2025"
+    "hageman_sunset_to_reform_2025",
+    "hr10332_sunset_section_230_act_2026"
   ],
   "claims": [
     {
@@ -27,7 +28,7 @@
         "id": "claimant_danielle_keats_citron",
         "name": "Danielle Keats Citron",
         "kind": "person",
-        "description": "Law professor; co-author with Benjamin Wittes; later Vice President of the Cyber Civil Rights Initiative per UChicago Legal Forum author note",
+        "description": "Law professor; co-author with Benjamin Wittes; later Vice President of the Cyber Civil Rights Initiative per UChicago Legal Forum author note. Funding context: Jefferson Scholars Foundation Schenck Distinguished Professor in Law at UVA, a Foundation-endowed chair (jsf_citron_2020); a $75,000 Knight Foundation grant for a sexual-privacy project co-led with Jonathon Penney (citron_cv_2021, self-reported CV)",
         "source": "src_citron_wittes_2017"
       },
       "madeAt": "2017",
@@ -73,7 +74,7 @@
         "id": "claimant_mary_anne_franks",
         "name": "Mary Anne Franks",
         "kind": "person",
-        "description": "Law professor (University of Miami at publication) and President of the Cyber Civil Rights Initiative, per the article's author note",
+        "description": "Law professor (University of Miami at publication) and President of the Cyber Civil Rights Initiative, per the article's author note. CCRI (EIN 46-3513193) 2025 figures per ProPublica: revenue $568k, expenses $612k (propublica_ccri)",
         "source": "src_citron_franks_speech_machine"
       },
       "steelman": "Online platforms host conduct as well as speech, so blanket immunity treats harassment and other unlawful activity as protected expression without examining it.",
@@ -124,6 +125,13 @@
           "direction": "for",
           "relevance": 0.9,
           "note": "Allegations 'fail to state a claim under 18 U. S. C. §2333(d)(2)'. (syllabus, Held)"
+        },
+        {
+          "id": "claim_scotus_2023_unresolved_ev_slip",
+          "sourceId": "scotus_gonzalez_2023_slip",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "The per curiam declined to address the application of section 230 and vacated and remanded in light of Twitter v. Taamneh. (slip opinion, pp. 2-3)"
         }
       ]
     },
@@ -182,6 +190,13 @@
           "direction": "for",
           "relevance": 0.3,
           "note": "Shows the position and its bipartisan sponsorship (10 senators), not evidence for its merits; the bill remains in committee. (Titles; sponsors)"
+        },
+        {
+          "id": "claim_230_repeal_ev_graham_pr",
+          "sourceId": "graham_pr_sunset_2025",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Graham: 'It is past time to allow those who have been harmed' to sue. (release of 18 Dec 2025)"
         }
       ]
     },
@@ -366,6 +381,81 @@
           "direction": "for",
           "relevance": 0.3,
           "note": "Claimant's own statement. (Page description)"
+        }
+      ]
+    },
+    {
+      "id": "claim_kosseff_230_enabled_platforms",
+      "parentClaimId": "claim_230_keep",
+      "stance": "supports",
+      "text": "Section 230 was never conditioned on platform neutrality. It let services moderate without taking on publisher liability, and US platforms 'were able to develop in the way that they currently are' because of it. Without it, the common law would likely have produced a notice-and-takedown system.",
+      "claimant": {
+        "id": "claimant_jeff_kosseff",
+        "name": "Jeff Kosseff",
+        "kind": "person",
+        "description": "Legal scholar. At the 2019 AEI panel he was assistant professor of cyber security law at the US Naval Academy, speaking only on his own behalf. Per his own site (jeffkosseff.com/about) he is now Silha Professor of Media Ethics and Law at the University of Minnesota, wrote The Twenty-Six Words That Created the Internet (Cornell, 2019), was a 2019 Andrew Carnegie Fellow (Carnegie Corporation of New York) and formerly practised at Covington & Burling. No industry funding is disclosed there.",
+        "source": "aei_should_we_reform_230_2019"
+      },
+      "madeAt": "2019-09-06",
+      "steelman": "Distributors are liable once they know of unlawful content. Without section 230, a rational platform that gets a complaint would remove the user's post rather than defend it in court. That chills lawful speech and pushes the internet toward one-way media.",
+      "falsifiableBy": "Comparative evidence that notice-and-takedown regimes such as the EU's sustain user-generated platforms of similar scale and openness, or evidence that targeted carve-outs such as FOSTA did not lead to over-removal of lawful content.",
+      "evidence": [
+        {
+          "id": "claim_kosseff_230_enabled_platforms_ev1",
+          "sourceId": "aei_should_we_reform_230_2019",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Claimant's own words. This is expert opinion and history, not outcome data. (Kosseff's answers on congressional intent, the 'neutrality' myth and the no-230 counterfactual (early part of transcript))"
+        }
+      ]
+    },
+    {
+      "id": "claim_netchoice_230_firewall",
+      "parentClaimId": "claim_230_keep",
+      "stance": "supports",
+      "text": "Section 230 is the 'firewall' against censorship by lawsuit. Weakening, repealing or 'sunsetting' it would let governments and litigants weaponize liability to pressure websites into removing lawful speech.",
+      "claimant": {
+        "id": "claimant_netchoice",
+        "name": "NetChoice",
+        "kind": "institution",
+        "description": "Washington, DC trade association of technology companies that litigates against state platform laws (e.g. NetChoice & CCIA v. Moody and v. Paxton). Statement by Robert Winterton, Vice President of Public Affairs. Its member list and funding were not opened; news reports name large platforms among its members. Advocacy claimant whose members have a direct commercial stake.",
+        "source": "netchoice_30yrs_230_2026"
+      },
+      "madeAt": "2026-02-12",
+      "steelman": "Liability for vaguely defined harms makes it cheaper for a platform to delete borderline lawful posts than to host them. Section 230 removes that lever from domestic litigants and from regulators, including foreign ones, who might otherwise use it to coerce takedowns.",
+      "falsifiableBy": "Evidence that platforms newly exposed to liability (under FOSTA, the EU DSA or the UK OSA) did not increase removals of lawful speech, or that government-pressured takedowns are no less common where section 230 applies.",
+      "evidence": [
+        {
+          "id": "claim_netchoice_230_firewall_ev1",
+          "sourceId": "netchoice_30yrs_230_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Advocacy source with an industry stake. Its factual premises need independent scholarly support before they are relied on. (Opening paragraphs on 'weaponized liability')"
+        }
+      ]
+    },
+    {
+      "id": "claim_sunset_forces_negotiation",
+      "parentClaimId": "claim_230_repeal",
+      "stance": "refines",
+      "text": "A delayed sunset of Section 230 works as a forcing mechanism. It would make Big Tech 'either negotiate sensible reforms now or lose your absolute immunity forever.'",
+      "claimant": {
+        "id": "claimant_richard_blumenthal",
+        "name": "Richard Blumenthal",
+        "kind": "person",
+        "description": "US Senator (D-Connecticut). One of the ten bipartisan sponsors of the Sunset Section 230 Act named in Graham's 18 Dec 2025 release.",
+        "source": "graham_pr_sunset_2025"
+      },
+      "madeAt": "2025-12-18",
+      "steelman": "Platforms have publicly endorsed reform while their lobbyists resist it. A credible deadline changes their incentives without Congress first having to agree on replacement text, and courts can fill the gap if no deal emerges.",
+      "falsifiableBy": "If sunset bills advance or pass and tech companies still do not negotiate replacement terms, or if the lapse leads to the over-removal and litigation flood that opponents predict.",
+      "evidence": [
+        {
+          "id": "claim_sunset_forces_negotiation_ev1",
+          "sourceId": "graham_pr_sunset_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Primary statement of the sponsor's rationale; not evidence that the mechanism works. (Blumenthal quote; background section ('two years after the date of enactment'))"
         }
       ]
     }
