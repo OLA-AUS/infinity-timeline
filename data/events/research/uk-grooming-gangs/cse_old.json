@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_old",
+  "title": "Oldham assurance review published",
+  "summary": "The review found safeguarding failures and reported that it had found no evidence of an institutional cover-up in Oldham.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.465753,
+    "latest": 2022.468493,
+    "best": 2022.467123,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cse_old",
+      "src_cse_audit"
+    ]
+  },
+  "topicIds": [
+    "cse_topic_failure"
+  ],
+  "place": "Oldham",
+  "tags": [
+    "uk_grooming_gang_inquiries"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-11-30"
+  }
+}

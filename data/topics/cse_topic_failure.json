@@ -1,0 +1,217 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cse_topic_failure",
+  "title": "Why agencies failed to act",
+  "question": "Which failures are documented and which motives remain disputed?",
+  "summary": "The record distinguishes a climate of silence, inconsistent casework, deliberate decisions and claims of electoral coordination.",
+  "eventIds": [
+    "cse_warn",
+    "cse_jay",
+    "cse_inspection",
+    "cse_old",
+    "cse_telfrep",
+    "cse_gm"
+  ],
+  "claims": [
+    {
+      "id": "cse_claim_silence",
+      "text": "Some staff feared being thought racist if they identified ethnicity, contributing to a reluctance to discuss the problem.",
+      "claimant": {
+        "id": "claimant_alexis_jay",
+        "name": "Alexis Jay",
+        "kind": "person",
+        "description": "Chair of the independent Rotherham inquiry.",
+        "source": "src_cse_jay"
+      },
+      "madeAt": 2014,
+      "steelman": "Staff recollections and reports of instructions to downplay ethnicity can explain missed opportunities to confront identifiable networks.",
+      "falsifiableBy": "Compare warnings, recipients, minutes and resulting decisions across otherwise comparable files, including cases in which ethnicity was discussed openly.",
+      "evidence": [
+        {
+          "id": "cse_claim_silence_ev1",
+          "sourceId": "src_cse_jay",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Multiple accounts of reluctance and anxiety; no universal motive established. (Executive summary and §§11.6–11.12)"
+        },
+        {
+          "id": "cse_claim_silence_ev2",
+          "sourceId": "src_cse_telf",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Separate inquiry found concerns about community tension in another locality. (Volume I, §§613–618)"
+        },
+        {
+          "id": "cse_claim_silence_ev3",
+          "sourceId": "src_cse_disc",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Poor investigations and victim blaming also occurred without evidence of any racial motive. (Annex B, themes across investigations)"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_class",
+      "parentClaimId": "cse_claim_silence",
+      "stance": "refines",
+      "text": "Professionals’ attitudes towards the children contributed to agencies dismissing reports and treating some children as responsible for their own exploitation.",
+      "claimant": {
+        "id": "claimant_louise_casey",
+        "name": "Louise Casey",
+        "kind": "person",
+        "description": "Government-appointed inspector and national auditor.",
+        "source": "src_cse_audit"
+      },
+      "madeAt": 2025,
+      "steelman": "If professionals accord less credibility to children they regard as troublesome or making choices, repeated disclosures can fail to trigger protection.",
+      "falsifiableBy": "Compare how comparable disclosures were recorded, escalated and resourced by social circumstances, controlling for age, agency and referral pathway.",
+      "evidence": [
+        {
+          "id": "cse_claim_class_ev1",
+          "sourceId": "src_cse_disc",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Independent complaint investigations documented victim blaming and missed safeguarding referrals. (Annex B, police handling and complainants’ experiences)"
+        },
+        {
+          "id": "cse_claim_class_ev2",
+          "sourceId": "src_cse_jay",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Case records demonstrate disbelief and low priority. (Executive summary and chapters on social care and police)"
+        },
+        {
+          "id": "cse_claim_class_ev3",
+          "sourceId": "src_cse_gmchr",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Organisational decisions, record access and failures of coordination offer additional explanations; the evidence does not isolate social class. (Chapter 1 and findings on institutions)"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_system",
+      "parentClaimId": "cse_claim_silence",
+      "stance": "refines",
+      "text": "South Yorkshire Police repeatedly failed in its handling of reports, evidence and safeguarding.",
+      "claimant": {
+        "id": "claimant_independent_office_for_police_conduct",
+        "name": "Independent Office for Police Conduct",
+        "kind": "institution",
+        "description": "Independent police complaints investigator.",
+        "source": "src_cse_disc"
+      },
+      "madeAt": 2022,
+      "steelman": "Repeated failures of basic practice across cases can explain some outcomes without assuming instructions from a single source.",
+      "falsifiableBy": "Case reconstruction showing that reports were promptly linked, investigated and escalated under the standards of the time would limit this explanation.",
+      "evidence": [
+        {
+          "id": "cse_claim_system_ev1",
+          "sourceId": "src_cse_iopcf",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "91 investigations examined 265 allegations; complaints were not equivalent to proven misconduct. (Introduction and findings)"
+        },
+        {
+          "id": "cse_claim_system_ev2",
+          "sourceId": "src_cse_jay",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Separate inquiry identified lost opportunities. (Chapters on police and inter-agency arrangements)"
+        },
+        {
+          "id": "cse_claim_system_ev3",
+          "sourceId": "src_cse_insp",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Suppression of challenge and bullying indicate that some failures involved choices as well as incapacity. (Executive summary and council culture)"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_electoral",
+      "parentClaimId": "cse_claim_silence",
+      "stance": "refines",
+      "text": "Danczuk said political colleagues discouraged his focus on ethnicity because they feared losing support among Pakistani voters.",
+      "claimant": {
+        "id": "claimant_simon_danczuk",
+        "name": "Simon Danczuk",
+        "kind": "person",
+        "description": "Former MP for Rochdale, speaking publicly in 2025.",
+        "source": "src_cse_danc"
+      },
+      "madeAt": 2025,
+      "steelman": "A politician may have experienced pressure about public messaging even if there was no instruction to police or social workers to drop individual cases.",
+      "falsifiableBy": "Contemporaneous correspondence explicitly tying intervention in a case or a warning to votes, with corroborated dates and recipients, would test the stronger allegation.",
+      "evidence": [
+        {
+          "id": "cse_claim_electoral_ev1",
+          "sourceId": "src_cse_danc",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "First-person political allegation; no independent electoral directive is produced. (Interview, discussion of pressure after 2012)"
+        },
+        {
+          "id": "cse_claim_electoral_ev2",
+          "sourceId": "src_cse_jay",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Interviewed practitioners in Rotherham did not report personal experience of political interference in individual CSE decisions; geography differs. (§§11.6–11.12)"
+        },
+        {
+          "id": "cse_claim_electoral_ev3",
+          "sourceId": "src_cse_old",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The Oldham review found serious failures but no evidence of an institutional cover-up there. (Findings, read with the national audit chronology)"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_classprejudice",
+      "parentClaimId": "cse_claim_class",
+      "stance": "supports",
+      "text": "Gohir argues that class prejudice led agencies to discount working-class children’s reports and lowered the perceived risk to offenders.",
+      "claimant": {
+        "id": "claimant_shaista_gohir",
+        "name": "Shaista Gohir",
+        "kind": "person",
+        "description": "Member of the House of Lords and author of the signed commentary.",
+        "source": "src_cse_gohir"
+      },
+      "madeAt": 2025,
+      "steelman": "If people who seek help are repeatedly treated as culpable because of perceived social status, an offender can expect fewer interventions. Case records can test which beliefs officials actually expressed.",
+      "falsifiableBy": "Compare responses to equivalent reports by socioeconomic background, care status and investigative stage, checking decision logs for class-based reasoning and for competing explanations.",
+      "evidence": [
+        {
+          "id": "cse_claim_classprejudice_ev1",
+          "sourceId": "src_cse_disc",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Independent complaint investigations documented victim blaming and missed safeguarding referrals. (Annex B, police handling and complainants’ experiences)"
+        },
+        {
+          "id": "cse_claim_classprejudice_ev2",
+          "sourceId": "src_cse_jay",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Case records demonstrate disbelief and low priority. (Executive summary and chapters on social care and police)"
+        },
+        {
+          "id": "cse_claim_classprejudice_ev3",
+          "sourceId": "src_cse_gmchr",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Organisational decisions, record access and failures of coordination offer additional explanations; the evidence does not isolate social class. (Chapter 1 and findings on institutions)"
+        },
+        {
+          "id": "cse_claim_classprejudice_ev4",
+          "sourceId": "src_cse_gohir",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Gohir explicitly connects the professional treatment of working-class children to offenders’ perceptions. The article provides no matched comparison across classes. (Passages on class prejudice and the author’s 2013 research)"
+        }
+      ]
+    }
+  ]
+}

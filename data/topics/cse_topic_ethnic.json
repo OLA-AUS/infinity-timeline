@@ -1,0 +1,204 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cse_topic_ethnic",
+  "title": "Ethnicity, culture and the limits of the data",
+  "question": "What do local case files, national police statistics and publication categories establish?",
+  "summary": "Ethnicity, nationality, ancestry, birthplace and religion are distinct. Group-based contact abuse includes a wider range of cases than local organised adult exploitation.",
+  "eventIds": [
+    "cse_norfolk",
+    "cse_nso",
+    "cse_jay",
+    "cse_home",
+    "cse_iics",
+    "cse_audit",
+    "cse_allcsa",
+    "cse_stowcohort",
+    "cse_publicity",
+    "cse_gmcomparison",
+    "cse_pressclarification"
+  ],
+  "claims": [
+    {
+      "id": "cse_claim_local",
+      "text": "Police operational records showed local overrepresentation of men recorded as Asian, including Pakistani heritage in some investigations.",
+      "claimant": {
+        "id": "claimant_louise_casey",
+        "name": "Louise Casey",
+        "kind": "person",
+        "description": "Author of the 2025 national audit.",
+        "source": "src_cse_audit"
+      },
+      "madeAt": 2025,
+      "steelman": "Greater Manchester had ethnicity recorded for all suspects in the two selected local sets. The Stovewood breakdown separately identifies Pakistani ethnicity within a known South Yorkshire investigation.",
+      "falsifiableBy": "Replicate with exhaustive local case identification, age- and sex-matched denominators, consistent case definitions and independently checked detailed ethnicity.",
+      "evidence": [
+        {
+          "id": "cse_claim_local_ev1",
+          "sourceId": "src_cse_audit",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Of suspects in two selected Greater Manchester Police cohorts, 52% and 54% were recorded as Asian. The audit labels 20.9% as the Greater Manchester census share. (§4.4, Greater Manchester, West Yorkshire and Operation Stovewood tables)"
+        },
+        {
+          "id": "cse_claim_local_ev2",
+          "sourceId": "src_cse_jay",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Local accounts identified a Pakistani-heritage pattern among known offenders. No national sampling frame. (Executive summary and chapter 11)"
+        },
+        {
+          "id": "cse_claim_local_ev3",
+          "sourceId": "src_cse_home",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Different definitions and ascertainment make national extrapolation unreliable. (Executive summary, ethnicity and sample selection)"
+        },
+        {
+          "id": "cse_claim_local_ev4",
+          "sourceId": "src_cse_acad",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Selected prosecutions can concentrate particular networks. (Discussion of high-profile prosecutions and sampling)"
+        },
+        {
+          "id": "cse_claim_local_ev5",
+          "sourceId": "src_cse_atlas",
+          "direction": "against",
+          "relevance": 1,
+          "note": "The census table gives 20.9% Asian and 56.8% White for Manchester city, against 13.6% and 76.4% for Greater Manchester. This challenges the audit’s geography; neither all-age figure is a matched risk denominator. (Ethnic Group 2021, Manchester and Greater Manchester rows, TS021)"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_national",
+      "parentClaimId": "cse_claim_local",
+      "stance": "refines",
+      "text": "Several studies identified White offenders most frequently, but the review could not establish the distribution for all group-based CSE.",
+      "claimant": {
+        "id": "claimant_home_office",
+        "name": "Home Office",
+        "kind": "government",
+        "description": "Department responsible for the 2020 evidence review.",
+        "source": "src_cse_home"
+      },
+      "madeAt": 2020,
+      "steelman": "A national numerical majority and a local excess relative to population share can coexist, and selection and missingness can prevent either being measured.",
+      "falsifiableBy": "Complete and comparable national and local records with missingness tests and age- and sex-specific denominators would test each proposition.",
+      "evidence": [
+        {
+          "id": "cse_claim_national_ev1",
+          "sourceId": "src_cse_poldata",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The 2024 police analysis separates all recorded CSAE from its group-based component and includes unknowns. (Ethnicity tables and group-based contact section)"
+        },
+        {
+          "id": "cse_claim_national_ev2",
+          "sourceId": "src_cse_iics",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The inquiry reports limitations in information about groups and ethnicity. (Parts B.5 and H.4–5)"
+        },
+        {
+          "id": "cse_claim_national_ev3",
+          "sourceId": "src_cse_audit",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "National caution does not invalidate local evidence for overrepresentation in identified networks. (§4, local operational data)"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_categories",
+      "parentClaimId": "cse_claim_local",
+      "stance": "refines",
+      "text": "The organisation argued that using Asian alone when more precise information is established unfairly implicates unrelated communities.",
+      "claimant": {
+        "id": "claimant_network_of_sikh_organisations",
+        "name": "Network of Sikh Organisations",
+        "kind": "institution",
+        "description": "British Sikh representative organisation.",
+        "source": "src_cse_ascom"
+      },
+      "madeAt": 2013,
+      "steelman": "A category spanning many heritages conceals real local patterns and can associate others with offences without evidential grounds.",
+      "falsifiableBy": "Compare reports with self-identified or verified case-level data and test whether editorial choices remove detail that was actually available.",
+      "evidence": [
+        {
+          "id": "cse_claim_categories_ev1",
+          "sourceId": "src_cse_asian",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Different recording schemes really do produce different levels of detail. (Appendix I, self-reported and officer-identified ethnicity)"
+        },
+        {
+          "id": "cse_claim_categories_ev2",
+          "sourceId": "src_cse_audit",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Some investigations published Pakistani ethnicity while another published broad Asian categories. (§4.4, Stovewood versus West Yorkshire tables)"
+        },
+        {
+          "id": "cse_claim_categories_ev3",
+          "sourceId": "src_cse_acad",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Inferring faith or Pakistani heritage from broad ethnicity, names or appearance introduces a second error. (Discussion of ethnicity, race and religion)"
+        },
+        {
+          "id": "cse_claim_categories_ev4",
+          "sourceId": "src_cse_presscode",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "The Codebook records the Sikh and Hindu objections and advises more precise descriptions when possible. (Printed p. 26, Clause 1, accuracy)"
+        },
+        {
+          "id": "cse_claim_categories_ev5",
+          "sourceId": "src_cse_presscourt",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The regulator advises that an individual’s racial or religious details should be germane to the story. This limits mandatory publication of finer descriptions. (Printed p. 8, discrimination, Clause 12)"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_selection",
+      "parentClaimId": "cse_claim_local",
+      "stance": "refines",
+      "text": "The authors argue that the selection and framing of prominent cases can distort conclusions about ethnicity, faith and exploitation.",
+      "claimant": {
+        "id": "claimant_ella_cockbain_and_waqas_tufail",
+        "name": "Ella Cockbain and Waqas Tufail",
+        "kind": "institution",
+        "description": "Researchers in crime science and criminology.",
+        "source": "src_cse_acad"
+      },
+      "madeAt": 2020,
+      "steelman": "Sampling by press coverage or by a stereotyped definition can systematically miss both offenders and victims outside the selected pattern.",
+      "falsifiableBy": "Equivalent case identification and denominators across forces that reproduced the same pattern in unselected cases would narrow the selection explanation.",
+      "evidence": [
+        {
+          "id": "cse_claim_selection_ev1",
+          "sourceId": "src_cse_home",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The Home Office identified selection and measurement limitations. (Executive summary, study selection)"
+        },
+        {
+          "id": "cse_claim_selection_ev2",
+          "sourceId": "src_cse_iics",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Barriers to identification and incomplete information constrain inference. (Parts D.5 and H.4)"
+        },
+        {
+          "id": "cse_claim_selection_ev3",
+          "sourceId": "src_cse_audit",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Local findings with complete ethnicity recording remain material even when national claims are unsupported. (§4.4, Greater Manchester operational data)"
+        }
+      ]
+    }
+  ]
+}

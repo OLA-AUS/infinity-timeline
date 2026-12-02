@@ -1,0 +1,148 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cse_topic_response",
+  "title": "Adequacy and independence of the response",
+  "question": "What have prosecution, discipline, support and the statutory inquiry delivered?",
+  "summary": "Successive reviews examined different institutions. The present inquiry and police investigations have different powers and outcomes.",
+  "eventIds": [
+    "cse_linden",
+    "cse_final",
+    "cse_vote",
+    "cse_panel",
+    "cse_appoint",
+    "cse_terms",
+    "cse_setup",
+    "cse_beacon",
+    "cse_local",
+    "cse_localmore",
+    "cse_novverdict",
+    "cse_schedule",
+    "cse_scotland",
+    "cse_cpswide",
+    "cse_contact"
+  ],
+  "claims": [
+    {
+      "id": "cse_claim_statute",
+      "text": "Cooper supported a targeted national statutory inquiry alongside police reviews of previously closed cases.",
+      "claimant": {
+        "id": "claimant_yvette_cooper",
+        "name": "Yvette Cooper",
+        "kind": "person",
+        "description": "UK Home Secretary when the audit was published.",
+        "source": "src_cse_cl"
+      },
+      "madeAt": 2025,
+      "steelman": "An inquiry can demand institutional evidence while operational teams pursue criminal cases under separate safeguards.",
+      "falsifiableBy": "Track timely evidence production, case outcomes, public implementation milestones and independent measures of support received.",
+      "evidence": [
+        {
+          "id": "cse_claim_statute_ev1",
+          "sourceId": "src_cse_terms",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The terms assign separate roles to local investigations, national hearings and police cooperation. (Sections 4–6)"
+        },
+        {
+          "id": "cse_claim_statute_ev2",
+          "sourceId": "src_cse_beck",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The NCA identified viable new lines for review in eight force areas. (Referral criteria and reopening decisions)"
+        },
+        {
+          "id": "cse_claim_statute_ev3",
+          "sourceId": "src_cse_surv",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "A public participant described serious problems with involvement while the inquiry was being designed. (Signed letter, 20 October 2025)"
+        },
+        {
+          "id": "cse_claim_statute_ev4",
+          "sourceId": "src_cse_disc",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Past accountability mechanisms produced limited disciplinary outcomes. (Annex C)"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_tory",
+      "parentClaimId": "cse_claim_statute",
+      "stance": "supports",
+      "text": "The opposition sought a national inquiry to investigate institutional decisions across areas.",
+      "claimant": {
+        "id": "claimant_conservative_parliamentary_opposition",
+        "name": "Conservative parliamentary opposition",
+        "kind": "institution",
+        "description": "Sponsor of the January 2025 reasoned amendment.",
+        "source": "src_cse_vote2"
+      },
+      "madeAt": 2025,
+      "steelman": "Compulsory national evidence could reveal recurring failures and allow comparison across authorities with different local incentives.",
+      "falsifiableBy": "Compare new documentary findings and implementation attributable to national powers with the stock of unimplemented local and IICSA recommendations.",
+      "evidence": [
+        {
+          "id": "cse_claim_tory_ev1",
+          "sourceId": "src_cse_gmchr",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "A non-statutory review encountered disputes and delays in obtaining records. (Chapter 1, access to records)"
+        },
+        {
+          "id": "cse_claim_tory_ev2",
+          "sourceId": "src_cse_audit",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The later national audit supported targeted statutory investigation. (Recommendation 2)"
+        },
+        {
+          "id": "cse_claim_tory_ev3",
+          "sourceId": "src_cse_fin",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Existing national recommendations already provided measures capable of implementation before another inquiry reported. (Final report and 20 recommendations)"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_participation",
+      "parentClaimId": "cse_claim_statute",
+      "stance": "refines",
+      "text": "Goddard said the arrangements during inquiry preparations did not give participants sufficient openness, independence and choice.",
+      "claimant": {
+        "id": "claimant_fiona_goddard",
+        "name": "Fiona Goddard",
+        "kind": "person",
+        "description": "Adult public advocate who published her own resignation letter.",
+        "source": "src_cse_surv"
+      },
+      "madeAt": 2025,
+      "steelman": "A process may promise privacy and still constrain an adult participant’s choice about whether and how to speak publicly.",
+      "falsifiableBy": "Review participant feedback, independent complaints, consent procedures and whether changes after October 2025 addressed those specific concerns.",
+      "evidence": [
+        {
+          "id": "cse_claim_participation_ev1",
+          "sourceId": "src_cse_surv",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "First-person testimony about her own participation. (Resignation letter, paragraphs on panel process)"
+        },
+        {
+          "id": "cse_claim_participation_ev2",
+          "sourceId": "src_cse_local",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The later panel published a charter; its existence is evidence of a response rather than proof of participants’ experience. (Survivor Charter announcement)"
+        },
+        {
+          "id": "cse_claim_participation_ev3",
+          "sourceId": "src_cse_setting",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Reports engagement before the final terms, without independently measuring its quality. (Ministerial account of consultation)"
+        }
+      ]
+    }
+  ]
+}

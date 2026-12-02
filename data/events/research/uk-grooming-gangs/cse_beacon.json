@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_beacon",
+  "title": "NCA issues Operation Beaconport update",
+  "summary": "A review of previously closed cases had identified potentially viable lines of inquiry in eight force areas. Reopening a case is distinct from a charge or conviction.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.452055,
+    "latest": 2026.454795,
+    "best": 2026.453425,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cse_beck"
+    ]
+  },
+  "topicIds": [
+    "cse_topic_response"
+  ],
+  "place": "England and Wales",
+  "tags": [
+    "uk_grooming_gang_inquiries"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-11-30"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_allcsa",
+  "title": "Police report the wider child sexual abuse and exploitation series",
+  "summary": "Police recorded 122,768 CSAE offences during 2024, 6% above 2023. For the much wider category of perpetrators with self-defined ethnicity recorded, the report describes 88% as White or White British.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024,
+    "latest": 2025,
+    "best": 2024.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cse_poldata"
+    ]
+  },
+  "topicIds": [
+    "cse_topic_ethnic"
+  ],
+  "place": "England and Wales",
+  "dateNote": "Observation year. Includes contact, non-contact and online offences; ethnicity percentage is conditional on an entry.",
+  "tags": [
+    "uk_grooming_gang_inquiries"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-11-30"
+  }
+}

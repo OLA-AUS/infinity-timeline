@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_setup",
+  "title": "Statutory inquiry formally established",
+  "summary": "The setting-up date under section 5 of the Inquiries Act 2005 was 13 April. The remit extends from 1 January 1996 through 31 March 2029 and the panel may consider evidence outside that period.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.279452,
+    "latest": 2026.282192,
+    "best": 2026.280822,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cse_setting",
+      "src_cse_terms"
+    ]
+  },
+  "topicIds": [
+    "cse_topic_response"
+  ],
+  "links": [
+    {
+      "to": "cse_audit",
+      "type": "response_to",
+      "note": "The operative terms specifically respond to audit recommendation 2.",
+      "sources": [
+        "src_cse_terms"
+      ]
+    }
+  ],
+  "place": "England and Wales",
+  "tags": [
+    "uk_grooming_gang_inquiries"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-11-30"
+  }
+}

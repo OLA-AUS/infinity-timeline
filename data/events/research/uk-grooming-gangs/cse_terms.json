@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_terms",
+  "title": "Chair announces agreed inquiry remit",
+  "summary": "Baroness Anne Longfield chaired the panel with Zoë Billingham and Eleanor Kelly. The agreed terms cover England and Wales and provide a maximum three-year duration and a nominal £65 million budget.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.243836,
+    "latest": 2026.246575,
+    "best": 2026.245205,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cse_terms",
+      "src_cse_termrel"
+    ]
+  },
+  "topicIds": [
+    "cse_topic_response"
+  ],
+  "place": "England and Wales",
+  "tags": [
+    "uk_grooming_gang_inquiries"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-11-30"
+  }
+}
