@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_contact",
+  "title": "Police compare group-based contact offences in 2023 and 2024",
+  "summary": "Police recorded 4,450 group-based contact child sexual abuse and exploitation offences in 2024 against 4,228 in 2023. The grouping includes familial and child-on-child abuse.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024,
+    "latest": 2025,
+    "best": 2024.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cse_poldata"
+    ]
+  },
+  "topicIds": [
+    "cse_topic_response"
+  ],
+  "place": "England and Wales",
+  "dateNote": "Recorded offences, not distinct suspects, prosecutions or people convicted.",
+  "tags": [
+    "uk_grooming_gang_inquiries"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-11-30"
+  }
+}

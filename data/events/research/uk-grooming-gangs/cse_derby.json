@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_derby",
+  "title": "Derby: Operation Retriever verdicts",
+  "summary": "Nine men were convicted across the proceedings. On 7 January 2011 two received indeterminate sentences with minimum terms of eleven and eight years.",
+  "field": "politics",
+  "date": {
+    "earliest": 2010.832877,
+    "latest": 2010.915068,
+    "best": 2010.873973,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cse_ders",
+      "src_cse_audit",
+      "src_cse_der"
+    ]
+  },
+  "topicIds": [],
+  "place": "Derby",
+  "dateNote": "The sentencing date covers the two principal defendants.",
+  "tags": [
+    "uk_grooming_gang_cases"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-11-30"
+  }
+}

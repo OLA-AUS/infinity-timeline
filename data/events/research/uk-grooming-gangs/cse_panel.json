@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_panel",
+  "title": "Fiona Goddard publishes her resignation from a liaison panel",
+  "summary": "Goddard publicly explained her concerns about confidentiality, communication and independence in the preparations for an inquiry.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.8,
+    "latest": 2025.80274,
+    "best": 2025.80137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cse_surv"
+    ]
+  },
+  "topicIds": [
+    "cse_topic_response"
+  ],
+  "dateNote": "Her letter concerned the preparatory liaison panel.",
+  "tags": [
+    "uk_grooming_gang_inquiries"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-11-30"
+  }
+}

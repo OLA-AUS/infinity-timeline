@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_vote",
+  "title": "Commons rejects reasoned amendment at second reading",
+  "summary": "MPs divided 111 for and 364 against a Conservative amendment seeking a national inquiry while declining to give the Children’s Wellbeing and Schools Bill a second reading. The division cannot distinguish every MP’s view of a standalone inquiry.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.019178,
+    "latest": 2025.021918,
+    "best": 2025.020548,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cse_vote",
+      "src_cse_vote2"
+    ]
+  },
+  "topicIds": [
+    "cse_topic_response"
+  ],
+  "place": "Westminster",
+  "tags": [
+    "uk_grooming_gang_inquiries"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-11-30"
+  }
+}

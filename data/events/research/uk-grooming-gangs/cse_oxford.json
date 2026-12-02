@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_oxford",
+  "title": "Oxford: Operation Bullfinch verdicts",
+  "summary": "Seven men were convicted on 59 counts, including sexual offences and other offences. Five received life sentences.",
+  "field": "politics",
+  "date": {
+    "earliest": 2013.328767,
+    "latest": 2013.413699,
+    "best": 2013.371233,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cse_oxalt",
+      "src_cse_audit"
+    ]
+  },
+  "topicIds": [],
+  "place": "Oxford",
+  "tags": [
+    "uk_grooming_gang_cases"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-11-30"
+  }
+}

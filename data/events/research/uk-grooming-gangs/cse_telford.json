@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_telford",
+  "title": "Telford: Operation Chalice trials",
+  "summary": "Seven men received custodial sentences in the 2012 proceedings. The independent inquiry distinguishes earlier and later trials, including two convictions with sentences of 18 and 14 years.",
+  "field": "politics",
+  "date": {
+    "earliest": 2012,
+    "latest": 2013,
+    "best": 2012.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cse_telf",
+      "src_cse_audit",
+      "src_cse_tels"
+    ]
+  },
+  "topicIds": [],
+  "place": "Telford",
+  "dateNote": "Selected prosecution cohort, separate from the inquiry estimate.",
+  "tags": [
+    "uk_grooming_gang_cases"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-11-30"
+  }
+}

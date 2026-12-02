@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_verdict",
+  "title": "Stovewood prosecution results in three convictions",
+  "summary": "The CPS reported three convictions in a Rotherham investigation. Operation totals overlap with individual cases.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.161644,
+    "latest": 2025.246575,
+    "best": 2025.20411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cse_stow"
+    ]
+  },
+  "topicIds": [],
+  "place": "South Yorkshire",
+  "tags": [
+    "uk_grooming_gang_inquiries"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-11-30"
+  }
+}
