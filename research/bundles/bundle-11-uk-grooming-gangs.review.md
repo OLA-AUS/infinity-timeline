@@ -14,3 +14,14 @@ Re-importing the bundle rewrites its files, so re-apply these after any re-impor
 ## Not changed
 - **The comparator dispute:** the claim and open question (20.9% matches Manchester city, 13.6% is Greater Manchester in TS021) are kept as sent. The census figure comes from a housing provider's copy of the table (`src_cse_atlas`) and the ONS Manchester profile. ONS/Nomis TS021 opened directly is on the research list.
 - **Open questions:** kept in the bundle file (they include the bundle's own evidence counts).
+
+## After the first CI run
+- **Jay report** (`src_cse_jay`): moved from a copy on Perth & Kinross Council's site to Rotherham council's own download page.
+- **Drew Review** (`src_cse_central`): dated 23 March 2016, author John Drew (it had the checked year).
+- **Hand-checked links** added to `research/link-checks.json`: Drew Review PDF, ITV Huddersfield and Newcastle pages, HCWS1492.
+- **Still to open by hand:**
+  - The Hansard debate of 16 Jun 2025.
+  - Two Sky News pages.
+  - The Commons Library CBP-10208 PDF.
+  - Oxfordshire's cabinet pack of 26 Nov 2013.
+  - Peterborough's overview PDF.
