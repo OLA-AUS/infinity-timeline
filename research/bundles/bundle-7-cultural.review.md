@@ -27,4 +27,5 @@ Re-importing a bundle rewrites its files, so these hand changes must be re-appli
   - Beth Bailey, with `src_wood_review_bailey_1999` added as evidence.
   - The Health Foundation's UK gatekeeping claim.
   - `claim_pill_power_goldin_katz_contested` duplicated `claim_pill_drove_gains`, so its Myers evidence went onto `claim_pill_drove_gains` instead.
+- **Hansard:** `src_hansard_pill_1961` (historic Hansard, found by search) added to `pill_nhs_uk_1961`.
 - **Dropped link:** `b7_cd_launch` → `philips_cd100_europe_1983`. There is no Sony CD launch event yet.
