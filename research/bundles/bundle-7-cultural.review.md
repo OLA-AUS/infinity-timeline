@@ -15,3 +15,16 @@ Re-importing a bundle rewrites its files, so these hand changes must be re-appli
 - **First selfie:** a new event, `b7_cornelius_selfportrait_1839`, sourced to the Library of Congress record and blog. A new claim, `claim_cornelius_first_selfie`, was added to `first_selfie`, and the topic summary was rewritten.
 - **Apollo 11:** NASA's 650 million estimate was added next to Britannica's 600 million.
 - **ChatGPT:** OpenAI's announcement was added as a source; the day comes from HISTORY.com and ITIF.
+
+## 7a Run C part 1 (delta, Dec 2026)
+- **Importer:** the file was bare JSON followed by notes. `repairBundleText` now stops at the bundle's closing brace (new test).
+- **Existing events:**
+  - `b7_enovid_contraceptive_approval_1960`: its topic and earlier sources were restored. `src_fda_junod_1998` was mapped to the existing `s_fda_junod_enovid`. `src_pbs_amex_pill` is not on file, so it was dropped.
+  - `b7_rca_nbc_worlds_fair_1939`: now dated 30 Apr 1939 from `src_rca_quarter_century_1944`. `s_census_farnsworth_tv` was kept. `src_ntia_its_1939` is not on file, so it was dropped.
+- **Farnsworth 1934** (`b7_farnsworth_public_demo_1934`, new): `src_ieee_marsh_2024` is not on file, so it was replaced by `src_fi_franklin_firsts_1934` (the Franklin Institute's own page). Dated 24–25 Aug 1934, ending in Sep 1934. The summary was limited to what the opened sources say.
+- **Pill debate:** the delta's claims were dropped by the importer and added by hand to `pill_social_effects`:
+  - Myers's two claims.
+  - Beth Bailey, with `src_wood_review_bailey_1999` added as evidence.
+  - The Health Foundation's UK gatekeeping claim.
+  - `claim_pill_power_goldin_katz_contested` duplicated `claim_pill_drove_gains`, so its Myers evidence went onto `claim_pill_drove_gains` instead.
+- **Dropped link:** `b7_cd_launch` → `philips_cd100_europe_1983`. There is no Sony CD launch event yet.

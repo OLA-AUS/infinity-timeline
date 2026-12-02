@@ -1,30 +1,34 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "b7_rca_nbc_worlds_fair_1939",
-  "title": "RCA televises the New York World's Fair opening",
-  "summary": "RCA sponsored the Television Pavilion at the New York World's Fair and broadcast the fair's opening ceremony.",
+  "title": "NBC televises the opening of the New York World's Fair and Roosevelt's address",
+  "summary": "RCA's NBC televised the opening of the 1939 New York World's Fair, including President Franklin D. Roosevelt's speech, making him the first US president seen on television. RCA used the fair to launch television as a consumer service in the New York area.",
   "field": "technology",
   "date": {
-    "earliest": 1939,
-    "latest": 1940,
-    "best": 1939.5,
-    "precision": "year",
+    "earliest": 1939.326027,
+    "latest": 1939.328767,
+    "best": 1939.327397,
+    "precision": "day",
     "method": "documented",
     "sources": [
+      "src_rca_quarter_century_1944",
       "s_census_farnsworth_tv"
     ]
   },
   "topicIds": [],
-  "place": "New York, USA",
-  "dateNote": "Year only in the opened Census page; 30 Apr 1939 is not confirmed in an opened source.",
+  "place": "Flushing Meadows, Queens, New York, United States",
+  "dateNote": "30 Apr 1939 per RCA's own 1944 history (src_rca_quarter_century_1944, company-reported). David Sarnoff's dedication of the RCA pavilion was reportedly telecast earlier, on 20 Apr 1939 (secondary accounts, not on file), so 30 Apr is the first televised presidential address and NBC's announced start of regular service rather than RCA's first World's Fair telecast. The earlier version gave 1939.",
   "tags": [
     "television",
     "RCA",
-    "broadcast"
+    "NBC",
+    "World's Fair",
+    "Roosevelt"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "cultural-shifts-7a-tv-pill-music-devices",
-    "researchedAt": "2026-11-30"
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
   }
 }
