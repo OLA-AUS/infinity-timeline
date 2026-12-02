@@ -11,7 +11,10 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_eo_13925"
+      "src_eo_13925",
+      "lii_47usc230",
+      "src_eo_14148",
+      "yalejreg_rosen_2025"
     ]
   },
   "topicIds": [
@@ -33,10 +36,18 @@
       "sources": [
         "src_eo_14029"
       ]
+    },
+    {
+      "to": "section_230_enacted",
+      "type": "response_to",
+      "note": "EO 13925 sought a narrower executive reading of Section 230(c).",
+      "sources": [
+        "src_eo_13925"
+      ]
     }
   ],
   "place": "Washington, D.C., United States",
-  "dateNote": "Signed 28 May 2020; published in the Federal Register on 2 Jun 2020 (85 FR 34079). Revoked by EO 14029 on 14 May 2021; EO 14148 (20 Jan 2025) later revoked EO 14029, and the effect on EO 13925 is not stated in the text checked.",
+  "dateNote": "Signed 28 May 2020; published in the Federal Register 2 June 2020 (FederalRegister.gov). Status as of 2 Dec 2026: revoked by EO 14029 on 14 May 2021. EO 14148 (20 Jan 2025) revoked EO 14029 at Sec. 2(gg), but neither EO 14148 nor EO 14149 mentions EO 13925, and the OFR's EO Notes for EO 13925 and the LII U.S. Code note still record only 'Revoked by EO 14029' with no reinstatement. The one legal analysis opened (Jeff Rosen, Yale JREG, June 2025) argues that revoking the Biden revocation orders 'presumably revived' first-term Trump regulatory EOs, but it does not discuss EO 13925. No later order or White House statement reinstating EO 13925 was found in this run. Revival is therefore unresolved; the end date records the 2021 revocation only. (Merged at the Run D part 2 import: the delta sent this event as eo_13925_signed_2020.)",
   "tags": [
     "section-230",
     "executive-order"
@@ -46,5 +57,15 @@
     "bundle": "social-media-internet-4b-regulation",
     "researchedAt": "2026-11-30",
     "manualEdits": true
+  },
+  "end": {
+    "earliest": 2021.364384,
+    "latest": 2021.367123,
+    "best": 2021.365753,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "fr_eo14029_2021"
+    ]
   }
 }

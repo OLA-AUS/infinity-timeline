@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "fosta_sesta_signed_2018",
+  "title": "FOSTA-SESTA enacted, adding the sex-trafficking carve-out at 47 U.S.C. 230(e)(5)",
+  "summary": "Pub. L. 115-164 added subsection (e)(5) to Section 230, so the law no longer limits federal civil claims under 18 U.S.C. 1595 for conduct violating section 1591, or certain state criminal charges. Its sense of Congress said Section 230 was never meant to protect websites that facilitate prostitution or sex trafficking. Section 3 created new federal crimes for those who control platforms promoting prostitution.",
+  "field": "politics",
+  "date": {
+    "earliest": 2018.273973,
+    "latest": 2018.276712,
+    "best": 2018.275342,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "lii_47usc230",
+      "pl115_164_fosta"
+    ]
+  },
+  "topicIds": [
+    "section_230_fit_for_purpose"
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "Enactment date 11 Apr 2018 per the LII U.S. Code amendment notes (132 Stat. 1253-1255). GAO calls the statute the Allow States and Victims to Fight Online Sex Trafficking Act of 2017 and dates its enactment to April 2018. The House bill number was not confirmed from an opened page.",
+  "tags": [
+    "section-230",
+    "fosta-sesta",
+    "sex-trafficking",
+    "carve-out"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "section_230_enacted",
+      "type": "response_to",
+      "note": "Pub. L. 115-164 sec. 4(a) amended Section 230 by adding (e)(5).",
+      "sources": [
+        "lii_47usc230"
+      ]
+    }
+  ]
+}

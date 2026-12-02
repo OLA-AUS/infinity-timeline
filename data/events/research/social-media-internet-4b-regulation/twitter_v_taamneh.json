@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "twitter_v_taamneh",
-  "title": "Twitter, Inc. v. Taamneh decided",
-  "summary": "The Supreme Court unanimously held that the plaintiffs' claims that Twitter, Facebook and Google aided and abetted the 2017 Reina nightclub attack failed to state a claim under the Antiterrorism Act.",
+  "title": "Twitter, Inc. v. Taamneh",
+  "summary": "The Supreme Court held that the families' claims that Twitter, Facebook and Google aided and abetted ISIS in the 2017 Reina nightclub attack failed to state a claim under the Justice Against Sponsors of Terrorism Act, 18 U.S.C. 2333(d)(2). Because the claims failed on the merits, the Court did not need to reach Section 230. The decision was issued the same day as Gonzalez v. Google.",
   "field": "politics",
   "date": {
     "earliest": 2023.375342,
@@ -12,12 +12,27 @@
     "method": "documented",
     "sources": [
       "src_taamneh_2023",
-      "src_scotus_taamneh_2023"
+      "src_scotus_taamneh_2023",
+      "scotus_taamneh_2023_pdf"
     ]
   },
   "topicIds": [
     "section_230_fit_for_purpose"
   ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "Corrected in Run D part 2: added the supremecourt.gov slip-opinion PDF (scotus_taamneh_2023_pdf) as a primary source, to pair with the existing LII copy; it confirms argued 22 Feb 2023, decided 18 May 2023. No other field changed in substance.",
+  "tags": [
+    "section-230",
+    "supreme-court",
+    "terrorism",
+    "aiding-and-abetting"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  },
   "links": [
     {
       "to": "gonzalez_v_google",
@@ -27,16 +42,5 @@
         "src_gonzalez_2023"
       ]
     }
-  ],
-  "place": "Washington, D.C., United States",
-  "dateNote": "Argued 22 Feb 2023; decided 18 May 2023.",
-  "tags": [
-    "section-230",
-    "supreme-court"
-  ],
-  "provenance": {
-    "importedFrom": "research",
-    "bundle": "social-media-internet-4b-regulation",
-    "researchedAt": "2026-11-30"
-  }
+  ]
 }

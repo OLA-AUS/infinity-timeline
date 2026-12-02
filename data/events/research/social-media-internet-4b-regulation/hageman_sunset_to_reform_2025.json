@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "hageman_sunset_to_reform_2025",
+  "title": "Rep. Hageman introduces the Sunset to Reform Section 230 Act",
+  "summary": "Rep. Harriet Hageman (R-WY) introduced a House bill to put a sunset on Section 230. She said the aim was to force Congress to reform the authorities it had granted to Big Tech. It is a separate bill from the identical House companion to S.3546.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.956164,
+    "latest": 2025.958904,
+    "best": 2025.957534,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "hageman_pr_2025"
+    ]
+  },
+  "topicIds": [
+    "section_230_fit_for_purpose"
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "Date from the press release metadata (16 Dec 2025). Per the govinfo bill text, the bill is H.R.6746 (119th Congress), introduced by Ms. Hageman and referred to the Committee on Energy and Commerce. Its operative text says Section 230 'shall have no force or effect after December 31, 2026.'",
+  "tags": [
+    "section-230",
+    "sunset",
+    "bill",
+    "119th-congress"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "section_230_enacted",
+      "type": "response_to",
+      "note": "House bill to add a sunset to Section 230.",
+      "sources": [
+        "hageman_pr_2025"
+      ]
+    }
+  ]
+}
