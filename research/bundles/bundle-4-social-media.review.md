@@ -94,3 +94,13 @@ Re-importing either delta rewrites these files, so re-apply the following.
 - **Section 230's enactment** (`section_230_enacted`): dated 8 Feb 1996 from `src_govinfo_plaw_104_104` and `src_clinton_signing_telecom_1996`. A link to `reno_v_aclu` was added.
 - **New event** `eo_14029_revokes_13925_2021` (`src_eo_14029`). The EO 13925 date note mentions EO 14148 (`src_eo_14148`) without claiming whether EO 13925 was revived.
 - **New links:** `musk_acquires_twitter_2022` led to `twitter_renamed_x_2023` (CNBC). The new Section 230 events were added to `platform_law_us`.
+
+## Run D part 1 (4c launches, Dec 2026)
+- **All 12 events are new.** Nothing on file was overwritten except `src_linkedin_s1_2011`, which kept its earlier author and note.
+- **`twitter_algorithmic_timeline`:** the delta used this id for the February 2016 opt-in timeline, which is on file as `twitter_ranked_timeline_2016`.
+  - The topic `twitter_ranked_timeline_default` points to the existing event.
+  - The link to `twitter_ranked_timeline_default_2016` was added by hand (the importer drops links whose start isn't re-sent).
+  - That event's "default-on unverified" note now points to the March 2016 event.
+- **Groups:** LinkedIn, Reddit, Twitter's public opening, Tumblr and WhatsApp were also added to the existing `social_platform_launches` group, as well as the delta's own two groups.
+- **`the_well_launch_date`:** the topic has no claims yet. Neither February nor 1 April 1985 came from an opened page.
+- **After CI:** the Forbes India link answered 404 (also when percent-encoded), so `src_forbes_2014_whatsapp` now points to Forbes's own 19 Feb 2014 profile by Parmy Olson, which gives the 24 Feb 2009 incorporation in California.

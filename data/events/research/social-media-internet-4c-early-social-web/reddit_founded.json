@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "reddit_founded",
+  "title": "Reddit goes online",
+  "summary": "In the letter opening Reddit's 2024 S-1, co-founder Steve Huffman writes that by 13 August 2005 the site 'had been online for a couple of months'. He calls that the day Reddit 'really came to life' because user posts filled the front page for the first time. The prospectus dates Reddit's archive from 2005.",
+  "field": "technology",
+  "date": {
+    "earliest": 2005.413699,
+    "latest": 2005.49589,
+    "best": 2005.454795,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_reddit_s1_2024"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Company-reported, and the month is inferred: the S-1 letter says Reddit had been online 'a couple of months' before 13 Aug 2005, which points to about June 2005. The S-1 section read gives no exact day; 23 June 2005 was not confirmed (see openQuestions).",
+  "tags": [
+    "reddit",
+    "s-1",
+    "company-reported",
+    "link aggregator"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-12-02"
+  }
+}

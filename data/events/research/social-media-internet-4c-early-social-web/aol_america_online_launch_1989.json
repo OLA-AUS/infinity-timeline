@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aol_america_online_launch_1989",
+  "title": "Quantum Computer Services launches the 'America Online' service",
+  "summary": "Quantum Computer Services, founded in 1985 and running the Q-Link service for Commodore owners, had added a service for IBM-compatible PCs in November 1988 and one for Apple computers in September 1989. In October 1989 it introduced a new nationwide network under the name 'America Online'.",
+  "field": "technology",
+  "date": {
+    "earliest": 1989.747945,
+    "latest": 1989.832877,
+    "best": 1989.790411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_gale_aol"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "aol_renamed_1991",
+      "type": "led_to",
+      "note": "Gale: two years after the launch the company took the name of its main offering.",
+      "sources": [
+        "src_gale_aol"
+      ]
+    }
+  ],
+  "place": "Vienna, Virginia, United States",
+  "dateNote": "Month from Gale's company history. Gale dates the Apple service to September 1989, after a dispute about whether its name would include 'Apple'; the 1988 AppleLink Personal Edition was not covered in the opened text (see openQuestions).",
+  "tags": [
+    "aol",
+    "online service",
+    "quantum computer services"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-12-02"
+  }
+}

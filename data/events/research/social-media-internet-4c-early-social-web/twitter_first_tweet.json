@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "twitter_first_tweet",
+  "title": "Jack Dorsey posts the first twttr message",
+  "summary": "Jack Dorsey's post 'just setting up my twttr' on 21 March 2006 is the first post on the service that became Twitter. CNBC times it at 4:50 p.m. PT, a minute ahead of Biz Stone. Dorsey sold it as an NFT in March 2021 for just over $2.9m.",
+  "field": "technology",
+  "date": {
+    "earliest": 2006.216438,
+    "latest": 2006.219178,
+    "best": 2006.217808,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_aljazeera_2021_first_tweet",
+      "src_cnbc_2014_140_things"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "twitter_public_release",
+      "type": "led_to",
+      "note": "The March 2006 internal prototype preceded the July 2006 public opening.",
+      "sources": [
+        "src_cnbc_2014_140_things"
+      ]
+    }
+  ],
+  "place": "San Francisco, California, United States",
+  "dateNote": "21 March 2006 in both Al Jazeera (2021, news-agency copy) and CNBC (2014). The post itself was not opened.",
+  "tags": [
+    "twitter",
+    "twttr",
+    "first post",
+    "odeo"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-12-02"
+  }
+}

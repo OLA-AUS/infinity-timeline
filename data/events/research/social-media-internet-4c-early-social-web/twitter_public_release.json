@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "twitter_public_release",
+  "title": "Twttr opens to the public",
+  "summary": "The service, then spelled Twttr and run as a side project of the podcasting startup Odeo, opened to the public in July 2006. Om Malik's GigaOm post that month, perhaps the first coverage on a notable tech blog, described it as SMS short-code messaging combined with social groups.",
+  "field": "technology",
+  "date": {
+    "earliest": 2006.534247,
+    "latest": 2006.536986,
+    "best": 2006.535616,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cnbc_2014_140_things",
+      "src_slate_2013_malik"
+    ]
+  },
+  "topicIds": [],
+  "place": "San Francisco, California, United States",
+  "dateNote": "CNBC (2014) says 'The site opened to the public on July 15, 2006.' Slate (2013) confirms the month only, dating Malik's post to July 2006. Twitter's 2013 S-1 was not opened.",
+  "tags": [
+    "twitter",
+    "twttr",
+    "launch",
+    "odeo"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-12-02"
+  }
+}
