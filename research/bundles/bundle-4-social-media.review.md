@@ -103,3 +103,4 @@ Re-importing either delta rewrites these files, so re-apply the following.
   - That event's "default-on unverified" note now points to the March 2016 event.
 - **Groups:** LinkedIn, Reddit, Twitter's public opening, Tumblr and WhatsApp were also added to the existing `social_platform_launches` group, as well as the delta's own two groups.
 - **`the_well_launch_date`:** the topic has no claims yet. Neither February nor 1 April 1985 came from an opened page.
+- **After CI:** the Forbes India link answered 404 (also when percent-encoded), so `src_forbes_2014_whatsapp` now points to Forbes's own 19 Feb 2014 profile by Parmy Olson, which gives the 24 Feb 2009 incorporation in California.
