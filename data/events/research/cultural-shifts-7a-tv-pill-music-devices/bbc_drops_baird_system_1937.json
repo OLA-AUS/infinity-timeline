@@ -1,33 +1,49 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "bbc_drops_baird_system_1937",
-  "title": "BBC drops Baird's 240-line system for Marconi-EMI's 405-line system",
-  "summary": "After the alternating-week trial at Alexandra Palace that began with the service's launch on 2 November 1936, the BBC abandoned John Logie Baird's mechanical system and continued with Marconi-EMI's all-electronic 405-line system.",
+  "title": "BBC stops using the Baird 240-line system at Alexandra Palace",
+  "summary": "Saturday 30 January 1937 was the last day the Baird Television Ltd 240-line system was used for the BBC's 'high definition' service at Alexandra Palace. From then on the service relied solely on the Marconi-EMI 405-line system. John Wyver writes that the Baird contract was cancelled in mid-January 1937, after director of television Gerald Cock reported poor and inconsistent transmission quality. Baird's studio B was then largely moth-balled until autumn 1938.",
   "field": "technology",
   "date": {
-    "earliest": 1937,
-    "latest": 1938,
-    "best": 1937.5,
-    "precision": "year",
+    "earliest": 1937.079452,
+    "latest": 1937.082192,
+    "best": 1937.080822,
+    "precision": "day",
     "method": "documented",
     "sources": [
       "src_ieee_marsh_2024",
-      "src_alexandra_palace_bbc_2018"
+      "src_alexandra_palace_bbc_2018",
+      "src_wyver_illuminations_2025_01_30"
     ]
   },
   "topicIds": [],
   "place": "Alexandra Palace, London, United Kingdom",
-  "dateNote": "Opened sources give only the year. IEEE Spectrum (src_ieee_marsh_2024): the BBC used Baird's systems 'from 1929 to 1937'. Alexandra Palace (src_alexandra_palace_bbc_2018): Marconi-EMI won the alternating-week competition, no date given. Historian John Wyver (Illuminations blog, 30 Jan 2025) says 'Saturday 30 January 1937 was the last day' the Baird 240-line system was used, after which Alexandra Palace relied solely on Marconi-EMI's 405-line system. He adds that the Baird contract 'was cancelled in mid-January'. Wyver's post is secondary and has not been added as a source in this delta. The decision or first all-Marconi-EMI day usually given as 6 February 1937 (other sources say early February) is still unconfirmed. The BBC's own history pages could not be opened, so the event is kept at year precision.",
+  "dateNote": "30 January 1937 was the last day the Baird 240-line system was used, per John Wyver (src_wyver_illuminations_2025_01_30), who says the Baird contract was cancelled in mid-January. A formal abandonment on the Television Advisory Committee's advice on 6 February 1937 is reported by the National Science and Media Museum's timeline (not yet opened); snippets give 5, 8 and 13 February for related steps. IEEE Spectrum (src_ieee_marsh_2024) gives only 1937.",
   "tags": [
     "television",
     "bbc",
     "baird",
     "marconi-emi",
-    "standards"
+    "standards",
+    "BBC",
+    "Baird",
+    "Marconi-EMI",
+    "405-line"
   ],
   "provenance": {
     "importedFrom": "research",
     "bundle": "cultural-shifts-7a-tv-pill-music-devices",
-    "researchedAt": "2026-12-02"
-  }
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "b7_bbc_tv_service_1936",
+      "type": "part_of",
+      "note": "The 1936 service ran the two systems in alternate weeks; dropping Baird ended that arrangement.",
+      "sources": [
+        "src_wyver_illuminations_2025_01_30"
+      ]
+    }
+  ]
 }

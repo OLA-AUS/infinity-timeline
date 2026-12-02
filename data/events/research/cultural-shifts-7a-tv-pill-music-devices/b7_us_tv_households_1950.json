@@ -1,9 +1,9 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "b7_us_tv_households_1950",
-  "title": "About one in ten US homes has a television (1950)",
-  "summary": "The 1950 census, taken as of 1 April 1950, was the first to ask Americans about television; Census Bureau history pages give 12 percent of dwelling units and 9 percent of households with a set.",
-  "field": "technology",
+  "title": "About 12% of US homes had a television set (1950 Census of Housing)",
+  "summary": "The 1950 census, taken as of 1 April 1950, was the first to ask Americans about television. The census counted about five million homes with a set, mostly in cities, out of 42,826,281 occupied dwelling units; Census Bureau history pages give 12 percent of dwelling units and 9 percent of households.",
+  "field": "culture",
   "date": {
     "earliest": 1950,
     "latest": 1951,
@@ -13,17 +13,19 @@
     "sources": [
       "src_census_history_2022_1950",
       "src_census_history_2019_thanksgiving",
-      "s_census_farnsworth_tv"
+      "s_census_farnsworth_tv",
+      "src_census_1950_housing_v1p1_ch1"
     ]
   },
   "topicIds": [],
   "place": "United States",
-  "dateNote": "Corrected: both figures now read on opened census.gov pages. src_census_history_2022_1950 (Census Bureau, April 2022): 45,983,398 dwelling units in 1950, '12 percent owned a television', listed among 1950 Census of Housing dwelling-unit items (Census Day 1 April 1950). src_census_history_2019_thanksgiving (Census Bureau, November 2019): 'just 9 percent of households owned a television' in 1950. Neither page explains the gap. Most likely, not confirmed on an opened page: the 12 percent is the April 1950 census-of-housing count (src_census_1950_table13, vol. I part 1 table 13), while 9 percent comes from a different series, probably the industry estimate in Historical Statistics series R 98 ('Families with television sets', sourced to NBC records; seen only in a snippet). That series may refer to an earlier point in 1950. The 2019 page's later figures (65 percent 1960, 87 percent 1970) also look inconsistent with the census series. Use 12 percent (April 1950 census count) as the primary figure and 9 percent as the alternative.",
+  "dateNote": "The census summary (src_census_1950_housing_v1p1_ch1) says 'approximately five million sets were reported' against 42,826,281 occupied units (about 11.7%); its published percentages divide by units answering the question, which gives the 12 percent in src_census_history_2022_1950. The 9 percent (src_census_history_2019_thanksgiving) probably comes from NBC's industry estimate in Historical Statistics series R 98 ('Families with television sets', 3,875 thousand for 1950), but that table has not been read on an opened copy. Use 12 percent (April 1950 census count) as the primary figure and 9 percent as the alternative.",
   "tags": [
     "television",
     "adoption",
     "census",
-    "date_conflict"
+    "date_conflict",
+    "household adoption"
   ],
   "provenance": {
     "importedFrom": "research",
