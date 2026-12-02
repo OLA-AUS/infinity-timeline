@@ -1,0 +1,67 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "lol_player_figures_2011",
+  "title": "League of Legends player figures, July 2011",
+  "question": "How many players did League of Legends have when Riot first published user numbers in July 2011?",
+  "summary": "Riot's first public user numbers (26 Jul 2011, company-reported): more than 15 million registered players, more than 1.4 million daily players, peak concurrency over 500,000 on the North American and European servers. The monthly figure conflicts: the release text says 'over four million' (also Game Developer: 4 million), while Engadget/Joystiq's lead says 3.6 million. All figures come from Riot; no independent measurement exists.",
+  "eventIds": [
+    "league_of_legends_launch_2009"
+  ],
+  "claims": [
+    {
+      "id": "c_lol_2011_riot_release",
+      "text": "In July 2011 League of Legends had over 15 million registered players, over 1.4 million daily players and over four million monthly active players (company-reported).",
+      "claimant": {
+        "id": "claimant_riot_games",
+        "name": "Riot Games",
+        "kind": "company",
+        "description": "Developer and operator of League of Legends",
+        "source": "src_engadget_lol_2011"
+      },
+      "madeAt": "2011-07-26",
+      "steelman": "Riot operates the servers and has direct account data; the figures were published as an official press release.",
+      "falsifiableBy": "Audited or independently measured player counts for 2011, or a later Riot restatement.",
+      "evidence": [
+        {
+          "id": "c_lol_2011_riot_release_ev1",
+          "sourceId": "src_engadget_lol_2011",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Release: monthly actives 'grown to over four million' ('Show full PR text' - release headline and first paragraph)"
+        },
+        {
+          "id": "c_lol_2011_riot_release_ev2",
+          "sourceId": "src_gamedev_lol_2011",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Relays '4 million playing monthly'; derived from the same Riot release, so not independent (page description (body cut off))"
+        }
+      ]
+    },
+    {
+      "id": "c_lol_2011_monthly_3_6m",
+      "parentClaimId": "c_lol_2011_riot_release",
+      "stance": "refines",
+      "text": "Engadget/Joystiq reported Riot's July 2011 monthly active users as 3.6 million, below the release's 'over four million'.",
+      "claimant": {
+        "id": "claimant_engadget_joystiq",
+        "name": "Engadget (Joystiq)",
+        "kind": "publication",
+        "description": "Technology and games news site; article by Alexander Sliwinski",
+        "source": "src_engadget_lol_2011"
+      },
+      "madeAt": "2011-07-26",
+      "steelman": "The 3.6 million may come from a briefing or interview with Riot (Joystiq also interviewed CEO Brandon Beck that day), perhaps under a stricter definition of monthly actives.",
+      "falsifiableBy": "The Business Wire copy of the release or a Riot statement defining the July 2011 monthly-active figure.",
+      "evidence": [
+        {
+          "id": "c_lol_2011_monthly_3_6m_ev1",
+          "sourceId": "src_engadget_lol_2011",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Lead: 'with 3.6 million monthly active users'; the embedded release says over four million (article lead paragraph)"
+        }
+      ]
+    }
+  ]
+}

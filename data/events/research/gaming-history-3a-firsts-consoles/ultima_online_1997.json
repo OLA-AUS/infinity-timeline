@@ -2,7 +2,7 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "ultima_online_1997",
   "title": "Ultima Online released",
-  "summary": "Origin Systems' Ultima Online, published by Electronic Arts, was released as a subscription online role-playing game on 24 September 1997.",
+  "summary": "Origin Systems' Ultima Online, published by Electronic Arts, was released on 24 Sep 1997, according to EA's own 15th-anniversary press release, which calls it the longest-running MMO.",
   "field": "technology",
   "date": {
     "earliest": 1997.728767,
@@ -11,12 +11,13 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_mmos_uo_18"
+      "src_mmos_uo_18",
+      "src_ea_uo_15th_press"
     ]
   },
   "topicIds": [],
   "place": "United States (internet)",
-  "dateNote": "Date per MMOs.com; a stronger contemporary or EA source is requested in openQuestions.",
+  "dateNote": "Company source: EA/Mythic press release (2012) reproduced on uo.com: 'Originally released on September 24, 1997'.",
   "tags": [
     "MMORPG",
     "Origin Systems",
@@ -25,6 +26,7 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "gaming-history-3a-firsts-consoles",
-    "researchedAt": "2026-12-01"
+    "researchedAt": "2026-12-01",
+    "manualEdits": true
   }
 }

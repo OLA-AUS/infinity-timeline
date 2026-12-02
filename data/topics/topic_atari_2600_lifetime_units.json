@@ -3,7 +3,7 @@
   "id": "topic_atari_2600_lifetime_units",
   "title": "Atari 2600 lifetime unit sales",
   "question": "How many Atari 2600 (VCS) consoles were sold over the system's life?",
-  "summary": "Published figures differ; the only one verified here is a museum figure of 30 million, while a 40 million figure attributed to Atari marketing is unverified.",
+  "summary": "Published figures differ; the only one verified here is a museum figure of 30 million, while a 40 million figure attributed to Atari marketing is unverified. Run E part 2 found no opened source for the often-repeated 40 million; Britannica gives more than 30 million.",
   "eventIds": [
     "console_atari_2600_launch"
   ],
@@ -28,6 +28,29 @@
           "direction": "for",
           "relevance": 0.7,
           "note": "Quote: helping the company sell 30 million home consoles. Console implied (2600), not named. (Asteroids entry, home-version paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "c_2600_units_britannica_30m",
+      "text": "The Atari 2600 sold more than 30 million units over about three decades of production.",
+      "claimant": {
+        "id": "claimant_encyclopaedia_britannica",
+        "name": "Encyclopaedia Britannica",
+        "kind": "publication",
+        "description": "General reference encyclopedia.",
+        "source": "src_britannica_atari_console"
+      },
+      "madeAt": null,
+      "steelman": "Matches The Strong's 30 million figure; Britannica is an edited reference work with no commercial stake in Atari sales.",
+      "falsifiableBy": "Atari or Warner Communications records, annual reports or filings giving cumulative worldwide 2600 shipments.",
+      "evidence": [
+        {
+          "id": "c_2600_units_britannica_30m_ev1",
+          "sourceId": "src_britannica_atari_console",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'With sales of more than 30 million over a span of three decades' (final paragraph)"
         }
       ]
     }

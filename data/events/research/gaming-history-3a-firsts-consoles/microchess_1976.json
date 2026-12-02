@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "microchess_1976",
+  "title": "Peter Jennings ships Microchess for the KIM-1",
+  "summary": "Peter Jennings's Microchess, a chess program for the MOS Technology KIM-1 single-board computer (1K of memory, $245), shipped its first copy on 18 Dec 1976 after six months of development in Toronto. Jennings calls it 'the first game program sold for home computers' (a creator's claim) and says several million copies sold over the next ten years (creator-reported).",
+  "field": "technology",
+  "date": {
+    "earliest": 1976.961749,
+    "latest": 1976.964481,
+    "best": 1976.963115,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_benlo_microchess",
+      "src_gaah_devils_dungeon"
+    ]
+  },
+  "topicIds": [],
+  "place": "Toronto, Canada",
+  "dateNote": "Jennings (2006): 'the first copy was shipped on December 18, 1976.' The 'first' status is the creator's claim; an independent historian treats the first commercial microcomputer game as an open question (src_gaah_devils_dungeon).",
+  "tags": [
+    "home-computer",
+    "kim-1",
+    "chess",
+    "first-claim",
+    "creator-reported"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3a-firsts-consoles",
+    "researchedAt": "2026-12-02"
+  }
+}
