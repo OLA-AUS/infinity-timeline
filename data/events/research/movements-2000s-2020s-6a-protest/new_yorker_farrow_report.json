@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "new_yorker_farrow_report",
+  "title": "The New Yorker publishes Ronan Farrow's report on allegations against Harvey Weinstein",
+  "summary": "On 10 Oct 2017 The New Yorker published Ronan Farrow's report, which CBC said was the product of 10 months of work. According to CBC, 13 women said in the report that Weinstein had sexually harassed or assaulted them between 1990 and 2015, and the allegations included three of rape. A Weinstein representative said 'any allegations of non-consensual sex are unequivocally denied'.",
+  "field": "culture",
+  "date": {
+    "earliest": 2017.772603,
+    "latest": 2017.775342,
+    "best": 2017.773973,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_newyorker_2017"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "milano_metoo_tweet",
+      "type": "led_to",
+      "note": "Milano's tweet came five days after the New Yorker report, and CNN ties the tweet to the Weinstein scandal.",
+      "sources": [
+        "src_cnn_milano_2017",
+        "src_cbc_newyorker_2017"
+      ]
+    }
+  ],
+  "place": "New York, United States",
+  "dateNote": "CBC's report is dated 10 Oct 2017 and says the piece appeared 'Tuesday morning'. The New Yorker original was not opened.",
+  "tags": [
+    "metoo",
+    "journalism",
+    "weinstein",
+    "allegations"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-02"
+  }
+}

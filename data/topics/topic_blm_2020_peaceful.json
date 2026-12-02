@@ -42,6 +42,13 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "'at least $1 billion to $2 billion of paid insurance claims' (para 6)"
+        },
+        {
+          "id": "claim_acled_mostly_peaceful_ev4",
+          "sourceId": "s_acled_2020",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "ACLED counted over 7,750 BLM-linked demonstrations from 26 May to 22 Aug 2020; in more than 93% demonstrators did not engage in violence or destructive activity. (PDF p. 3)"
         }
       ]
     },
@@ -93,6 +100,102 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Silver traces the figure to Property Claim Services via Axios: a $1-2 billion paid-insurance-claims range, with PCS withholding exact totals to sell to clients. The 1992 Los Angeles riots cost $775 million, or $1.42 billion in 2020 dollars: 'not necessarily a false claim, but it is thin'. (Paragraphs 6-9)"
+        }
+      ]
+    },
+    {
+      "id": "claim_ccc_blm_overwhelmingly_peaceful",
+      "parentClaimId": "claim_acled_mostly_peaceful",
+      "stance": "supports",
+      "text": "Using their own protest-event data, Chenoweth and Pressman conclude that the summer 2020 Black Lives Matter protests were overwhelmingly peaceful, with property damage or vandalism in only 3.7% of events. They add that much of the violence that did occur was directed at the protesters.",
+      "claimant": {
+        "id": "claimant_chenoweth_pressman",
+        "name": "Erica Chenoweth and Jeremy Pressman (Crowd Counting Consortium)",
+        "kind": "person",
+        "description": "Political scientists who run the Crowd Counting Consortium",
+        "source": "src_chenoweth_pressman_2020"
+      },
+      "madeAt": "2020-10-16",
+      "steelman": "The data are independent of ACLED and separate property destruction, protester injuries and police injuries instead of using one 'violence' label. The base is 7,305 events in all 50 states and DC, mostly from May-June 2020.",
+      "falsifiableBy": "Systematic evidence that event-level media coding missed many destructive incidents, or that the small share of destructive events produced most of the harm. The PCS-reported insured losses of the same weeks would be relevant here.",
+      "evidence": [
+        {
+          "id": "claim_ccc_blm_overwhelmingly_peaceful_ev1",
+          "sourceId": "src_chenoweth_pressman_2020",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Base: 7,305 events, May-June 2020, with collection almost complete. Property damage or vandalism occurred at 3.7% of events, arrests at 5% (over 8,500 arrests) and tear gas at 2.5%. Protesters or bystanders were injured at 1.6% of events and police at 1%. 96.3% of events had no property damage or police injuries, and 97.7% had no reported injuries. (Sections 'Here's how we did our research' and 'The data on those protests shows very little violence')"
+        },
+        {
+          "id": "claim_ccc_blm_overwhelmingly_peaceful_ev2",
+          "sourceId": "s_acled_2020",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "This is a different dataset with a different base: ACLED counted over 7,750 BLM-linked demonstrations from 26 May to 22 Aug 2020, and in more than 93% demonstrators did not engage in violence or destructive activity. The two datasets share a method (media-based event coding) and are related only in that respect. They should not be averaged. (p. 3, 'An Overwhelmingly Peaceful Movement')"
+        }
+      ]
+    },
+    {
+      "id": "claim_rantz_acled_data_incomplete",
+      "parentClaimId": "claim_acled_mostly_peaceful",
+      "stance": "opposes",
+      "text": "Rantz argues that ACLED's 93% 'peaceful' figure rests on spotty data that ignores violent acts. He says its peaceful-or-riot coding is too simplistic, it misses incidents such as those in Seattle's CHOP zone, and it was used as propaganda.",
+      "claimant": {
+        "id": "claimant_jason_rantz",
+        "name": "Jason Rantz",
+        "kind": "person",
+        "description": "Seattle talk-radio host, writing an opinion column for Newsweek",
+        "source": "src_rantz_newsweek_2020"
+      },
+      "madeAt": "2020-09-08",
+      "steelman": "Event counts weight a small peaceful vigil the same as a night of arson. Where police stood down, riots may not have been declared or reported. ACLED's own report notes that some cities had sustained unrest. A low share of violent events is compatible with severe concentrated damage.",
+      "falsifiableBy": "An audit of ACLED's Seattle and other city records against police and local-news logs showing that destructive incidents were captured. Independent datasets with similar violent shares would also count against it, and the CCC's 3.7% property-damage figure is partly such a dataset.",
+      "evidence": [
+        {
+          "id": "claim_rantz_acled_data_incomplete_ev1",
+          "sourceId": "src_rantz_newsweek_2020",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "This is an opinion piece. The CHOP auto-shop incident and the 21 Aug Seattle march are the author's own examples, offered as missing from ACLED's dashboard. They have not been independently checked. (Paragraphs 5-9)"
+        },
+        {
+          "id": "claim_rantz_acled_data_incomplete_ev2",
+          "sourceId": "s_acled_2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "ACLED itself reports that violent demonstrations were confined to fewer than 220 locations and that in cities such as Portland they were limited to specific blocks. This is consistent with the 'concentrated' reading on both sides. (Refines the claim rather than simply supporting or opposing it.) (p. 3)"
+        },
+        {
+          "id": "claim_rantz_acled_data_incomplete_ev3",
+          "sourceId": "src_chenoweth_pressman_2020",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "The separately collected CCC data put property damage at 3.7% of events, which is close to ACLED's share. ('The data on those protests shows very little violence')"
+        }
+      ]
+    },
+    {
+      "id": "claim_acled_disproportionate_force",
+      "parentClaimId": "claim_acled_mostly_peaceful",
+      "stance": "refines",
+      "text": "ACLED reports that authorities intervened in and used force at BLM-linked demonstrations disproportionately compared with other demonstrations in summer 2020.",
+      "claimant": {
+        "id": "claimant_acled_with_princeton_s_bridging_divides_initiative",
+        "name": "Armed Conflict Location & Event Data Project (ACLED)",
+        "kind": "institution",
+        "description": "Conflict and protest event-data project. This report was supported by Princeton's Bridging Divides Initiative",
+        "source": "s_acled_2020"
+      },
+      "madeAt": "2020-09-03",
+      "steelman": "Intervention rates can be compared within the same dataset under the same coding rules. More than 9% of BLM-linked events met government intervention, against 3% of others, and more than 5% met force, against under 1%.",
+      "falsifiableBy": "Evidence that BLM events differed systematically (size, timing, curfews, prior destruction) in ways that justify higher intervention rates, or that intervention was under-recorded at non-BLM events.",
+      "evidence": [
+        {
+          "id": "claim_acled_disproportionate_force_ev1",
+          "sourceId": "s_acled_2020",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Authorities used force in more than 54% of the demonstrations in which they engaged. Interventions rose from under 2% of demonstrations in July 2019 to 9% in July 2020. ACLED is a stakeholder in its own framing. The madeAt date of 3 Sep 2020 is from a snippet; the PDF says only 'September 2020'. (p. 4, 'A Violent Government Response')"
         }
       ]
     }

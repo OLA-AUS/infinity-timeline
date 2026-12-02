@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "egypt_internet_shutdown",
+  "title": "Egypt cuts the country off from the internet",
+  "summary": "During the uprising against Hosni Mubarak, the Egyptian authorities shut down internet access nationwide until 2 February 2011. Aouragh and Alexander (2011), drawing on activist interviews, report that the blackout badly hampered citizen journalism and protest coordination but 'did not have dramatic consequences in terms of mobilization'; it angered some people into joining street protests and signalled that the regime felt threatened.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.071233,
+    "latest": 2011.076712,
+    "best": 2011.073973,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_aouragh_alexander_2011_ijoc",
+      "src_nanog_renesys_egypt_2011"
+    ]
+  },
+  "topicIds": [
+    "topic_arab_spring_social_media"
+  ],
+  "place": "Egypt",
+  "dateNote": "Renesys saw all routes to Egyptian networks withdrawn at 22:34 UTC on 27 January 2011, which was 00:34 on 28 January in Cairo (Renesys as quoted on the NANOG list, 28 Jan 2011). Aouragh and Alexander (IJOC 2011) give 27 January for the cut and 2 February for the return, citing Renesys.",
+  "tags": [
+    "arab_spring",
+    "egypt",
+    "internet_shutdown",
+    "censorship",
+    "2011"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  },
+  "end": {
+    "earliest": 2011.087671,
+    "latest": 2011.090411,
+    "best": 2011.089041,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_aouragh_alexander_2011_ijoc"
+    ]
+  },
+  "links": [
+    {
+      "to": "egypt_jan25_protests",
+      "type": "part_of",
+      "note": "The shutdown came during the uprising that began on 25 January.",
+      "sources": [
+        "src_aouragh_alexander_2011_ijoc"
+      ]
+    }
+  ]
+}

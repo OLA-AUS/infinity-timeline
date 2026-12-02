@@ -6,7 +6,9 @@
   "summary": "Howard et al. argue that social media were central. Shirky argues their main effect is long-run, and he summarises the Gladwell and Morozov critiques.",
   "eventIds": [
     "bouazizi_self_immolation",
-    "egypt_jan25_protests"
+    "egypt_jan25_protests",
+    "egypt_internet_shutdown",
+    "mubarak_resigns"
   ],
   "claims": [
     {
@@ -36,6 +38,27 @@
           "direction": "against",
           "relevance": 0.3,
           "note": "Pre-uprising hedge: tools 'probably do not hurt in the short run' (p.2)"
+        },
+        {
+          "id": "claim_social_media_central_arab_spring_ev3",
+          "sourceId": "src_howard_2011_opening_closed_regimes",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "States 'Social media played a central role in shaping political debates'; tweets 'ballooned from 2,300 a day to 230,000 a day'. (pp. 2-4 (Summary and Main Findings))"
+        },
+        {
+          "id": "claim_social_media_central_arab_spring_ev4",
+          "sourceId": "src_aouragh_alexander_2011_ijoc",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Internet was a sphere of dissidence and a tool, but 'Most of the organizing was done offline'. (Refines the claim rather than simply supporting or opposing it.) (pp. 1348-1351)"
+        },
+        {
+          "id": "claim_social_media_central_arab_spring_ev5",
+          "sourceId": "src_tufekci_2017_twitter_tear_gas",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Tufekci describes the new abilities the internet gave dissidents in 2011 but argues the resulting movements were fragile. (Refines the claim rather than simply supporting or opposing it.) (Preface, pp. ix-xiii)"
         }
       ]
     },
@@ -134,6 +157,98 @@
           "direction": "for",
           "relevance": 0.9,
           "note": "Data from 20 Arab countries plus the Palestinian Authority; the authors say the findings strongly support them: 'much more likely to follow a significant amount of protest activity'. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_aouragh_alexander_spaces_tools",
+      "parentClaimId": "claim_social_media_central_arab_spring",
+      "stance": "refines",
+      "text": "In Egypt the internet served both as a space of dissent and as a protest tool, but most organising happened offline and the internet shutdown did not stop mobilisation; online and offline action have to be understood together.",
+      "claimant": {
+        "id": "claimant_aouragh_alexander",
+        "name": "Miriyam Aouragh and Anne Alexander",
+        "kind": "person",
+        "description": "Researchers at Oxford and Cambridge; authors of a 2011 IJOC study of the Egyptian uprising",
+        "source": "src_aouragh_alexander_2011_ijoc"
+      },
+      "madeAt": "2011",
+      "steelman": "Based on fieldwork in Cairo between February and May 2011: activists switched between digital and non-digital tools, gathered camera-phone footage physically during the blackout, and organisers met face to face, while the shutdown itself angered people and signalled regime weakness.",
+      "falsifiableBy": "Evidence that protest turnout fell markedly while the internet was cut and recovered only after it returned, or that core organising relied mainly on online channels.",
+      "evidence": [
+        {
+          "id": "claim_aouragh_alexander_spaces_tools_ev1",
+          "sourceId": "src_aouragh_alexander_2011_ijoc",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Shutdown 'did not have dramatic consequences in terms of mobilization'. (pp. 1344-1353)"
+        }
+      ]
+    },
+    {
+      "id": "claim_morozov_twitter_revolution_fantasy",
+      "text": "Western media and technology pundits overstated the internet's role in protest movements; the 2009 'Twitter Revolution' in Iran 'was nothing more than a wild fantasy'.",
+      "claimant": {
+        "id": "claimant_evgeny_morozov",
+        "name": "Evgeny Morozov",
+        "kind": "person",
+        "description": "Writer and researcher; author of The Net Delusion (PublicAffairs, 2011)",
+        "source": "src_morozov_net_delusion_npr_excerpt_2011"
+      },
+      "madeAt": "2011-01-04",
+      "steelman": "Commentators declared Twitter the critical organising tool in Iran within hours of the 2009 protests and without evidence; the Green Movement then lost momentum despite intense online attention, and regimes can cut networks outright, as Egypt later did.",
+      "falsifiableBy": "Systematic evidence that online platforms were the main organising channel for street protest in Iran in 2009 or in the 2011 uprisings, and that regimes could not neutralise them.",
+      "evidence": [
+        {
+          "id": "claim_morozov_twitter_revolution_fantasy_ev1",
+          "sourceId": "src_morozov_net_delusion_npr_excerpt_2011",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Primary statement of the claim. (Introduction (NPR excerpt))"
+        },
+        {
+          "id": "claim_morozov_twitter_revolution_fantasy_ev2",
+          "sourceId": "src_aouragh_alexander_2011_ijoc",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Say Morozov's contention that an embattled government would pull the plug proved correct, but the shutdown neither stopped the protests nor cut protesters off. (Refines the claim rather than simply supporting or opposing it.) (p. 1344)"
+        },
+        {
+          "id": "claim_morozov_twitter_revolution_fantasy_ev3",
+          "sourceId": "src_howard_2011_opening_closed_regimes",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Claims 'for the first time we have evidence confirming' social media's critical role. (p. 2)"
+        }
+      ]
+    },
+    {
+      "id": "claim_tufekci_power_fragility",
+      "text": "The internet lets networked movements grow dramatically and rapidly without prior building of organisational and collective capacities, so they often face greatest peril in their infancy and struggle to change tactics after their first large protests.",
+      "claimant": {
+        "id": "claimant_zeynep_tufekci",
+        "name": "Zeynep Tufekci",
+        "kind": "person",
+        "description": "Sociologist; author of Twitter and Tear Gas (Yale University Press, 2017)",
+        "source": "src_tufekci_2017_twitter_tear_gas"
+      },
+      "madeAt": "2017",
+      "steelman": "Slow pre-internet organising built habits of collective decision-making and resilience; the civil rights movement moved through several tactical innovations between 1955 and 1964, whereas post-2011 networked movements pulled off spectacular actions but could not adapt, in her account.",
+      "falsifiableBy": "Comparative evidence that digitally mobilised movements sustain tactical innovation and organisational capacity as often as movements built through slower offline organising.",
+      "evidence": [
+        {
+          "id": "claim_tufekci_power_fragility_ev1",
+          "sourceId": "src_tufekci_2017_twitter_tear_gas",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'without prior building of formal or informal organizational and other collective capacities'. (Preface, pp. xi-xiv)"
+        },
+        {
+          "id": "claim_tufekci_power_fragility_ev2",
+          "sourceId": "src_baffler_frank_2012",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Frank's account of Occupy being doomed by its process culture fits the fragility argument as applied to Occupy. (opening section)"
         }
       ]
     }

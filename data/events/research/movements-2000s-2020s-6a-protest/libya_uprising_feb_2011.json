@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "libya_uprising_feb_2011",
+  "title": "Uprising against Muammar Qaddafi begins in Benghazi",
+  "summary": "According to the International Crisis Group, Libyans in Benghazi took to the streets to demand the end of Qaddafi's regime, and within days the uprising had spread across the east and to parts of the west. Crisis Group says the confrontation followed 'the logic of civil war from a very early stage'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.123288,
+    "latest": 2011.131507,
+    "best": 2011.127397,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_icg_report107_2011"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "gaddafi_killed",
+      "type": "led_to",
+      "note": "HRW describes the February 2011 protests turning into an armed uprising and eight months of conflict ending in Sirte.",
+      "sources": [
+        "src_hrw_death_of_dictator_2012"
+      ]
+    }
+  ],
+  "place": "Benghazi, Libya",
+  "dateNote": "Crisis Group Report No. 107 (6 June 2011) dates the first Benghazi street protest to 15 February 2011, and its executive summary says the confrontation began in mid-February. The 17 February date in the run brief was not found on any page opened in this run and is kept as the latest bound only pending verification. Crisis Group is an advocacy organisation; independent confirmation is still needed (see openQuestions).",
+  "tags": [
+    "arab_spring",
+    "libya",
+    "benghazi",
+    "2011"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-02"
+  }
+}
