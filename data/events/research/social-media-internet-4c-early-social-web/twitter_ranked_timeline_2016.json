@@ -14,8 +14,10 @@
       "src_cnbc_twitter_timeline_2016"
     ]
   },
-  "topicIds": [],
-  "dateNote": "Announced and rolled out from Wednesday 10 Feb 2016; CNBC reports Twitter describing it as opt-in. Whether and when it became default-on is unverified (see openQuestions).",
+  "topicIds": [
+    "twitter_ranked_timeline_default"
+  ],
+  "dateNote": "Announced and rolled out from Wednesday 10 Feb 2016; CNBC reports Twitter describing it as opt-in. It became default-on (opt-out) on 17-18 March 2016: see twitter_ranked_timeline_default_2016.",
   "tags": [
     "feed-ranking",
     "algorithmic-timeline"
@@ -23,6 +25,17 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "social-media-internet-4c-early-social-web",
-    "researchedAt": "2026-11-30"
-  }
+    "researchedAt": "2026-11-30",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "twitter_ranked_timeline_default_2016",
+      "type": "led_to",
+      "note": "VentureBeat: an opt-in period after the February 2016 announcement preceded the March default; Twitter had always said it meant to make it the default.",
+      "sources": [
+        "src_venturebeat_2016_timeline"
+      ]
+    }
+  ]
 }

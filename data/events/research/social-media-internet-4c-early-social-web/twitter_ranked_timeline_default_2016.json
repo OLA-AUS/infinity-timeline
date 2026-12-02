@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "twitter_ranked_timeline_default_2016",
+  "title": "Twitter switches its ranked timeline on by default",
+  "summary": "On 17 March 2016 VentureBeat reported that Twitter was changing its algorithmic timeline from opt-in to opt-out. VentureBeat dates the announcement to a little over a month earlier, and Twitter's own blog post 'Never miss important Tweets from people you follow' is reportedly dated 10 February 2016 (seen only as search text, not opened by the lead). The feature shows the most interesting tweets first rather than in reverse-chronological order. Users could still opt out by unticking 'Show me the best Tweets first'. TechCrunch reported on 18 March that the rollout had only then reached all users, and that Twitter put the opt-out rate in the 'low single digits' (company-reported).",
+  "field": "technology",
+  "date": {
+    "earliest": 2016.20765,
+    "latest": 2016.213115,
+    "best": 2016.210383,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_venturebeat_2016_timeline",
+      "src_techcrunch_2016_timeline"
+    ]
+  },
+  "topicIds": [
+    "twitter_ranked_timeline_default"
+  ],
+  "dateNote": "VentureBeat (17 Mar 2016) describes the switch as under way; TechCrunch (18 Mar 2016) says the rollout had only then reached Twitter's whole user base. Answer to the brief: yes, the February 2016 opt-in ranked timeline became default-on with opt-out in mid-March 2016. New event; it complements rather than replaces twitter_ranked_timeline_2016.",
+  "tags": [
+    "twitter",
+    "algorithmic timeline",
+    "feed ranking",
+    "default settings"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
+  }
+}

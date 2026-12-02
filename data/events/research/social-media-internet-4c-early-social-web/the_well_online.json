@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "the_well_online",
+  "title": "The WELL (Whole Earth 'Lectronic Link) goes online in Sausalito",
+  "summary": "Stewart Brand and Larry Brilliant started the WELL as a dial-up bulletin-board system tied to the Whole Earth Review. Turner says it ran on PicoSpan conferencing software on one computer in the Review's Sausalito office. It charged $8 a month plus $2 an hour, and its log-in screen told users 'You own your own words.'",
+  "field": "technology",
+  "date": {
+    "earliest": 1985,
+    "latest": 1985.665753,
+    "best": 1985.332877,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_turner_2005",
+      "src_well_about"
+    ]
+  },
+  "topicIds": [
+    "the_well_launch_date"
+  ],
+  "place": "Sausalito, California, United States",
+  "dateNote": "Neither opened source settles February vs 1 April 1985. Turner (2005) says only that the WELL 'first went on-line in 1985', and cites Rheingold's estimate of about 600 users when he joined in summer 1985, so it was live by then. The WELL's own about page says only 'founded in 1985'. The February 1985 and 1 April 1985 dates were seen only in search snippets (see openQuestions).",
+  "tags": [
+    "the well",
+    "virtual community",
+    "bbs",
+    "whole earth"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-12-02"
+  }
+}

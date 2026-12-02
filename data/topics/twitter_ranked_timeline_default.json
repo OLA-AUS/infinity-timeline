@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "twitter_ranked_timeline_default",
+  "title": "Did Twitter's 2016 ranked timeline become default-on?",
+  "question": "Did the opt-in 'Show me the best Tweets first' timeline of February 2016 become the default setting, and when?",
+  "summary": "Yes. Contemporary reports from 17-18 March 2016 say Twitter switched the ranked timeline to opt-out and that the rollout reached all users by 18 March, with an opt-out setting kept.",
+  "eventIds": [
+    "twitter_ranked_timeline_default_2016"
+  ],
+  "claims": [
+    {
+      "id": "claim_vb_default_march_2016",
+      "text": "Twitter began making its algorithmic timeline opt-out rather than opt-in on 17 March 2016, while keeping an opt-out setting.",
+      "claimant": {
+        "id": "claimant_venturebeat",
+        "name": "VentureBeat",
+        "kind": "publication",
+        "description": "Technology news site; article by Paul Sawers",
+        "source": "src_venturebeat_2016_timeline"
+      },
+      "madeAt": "2016-03-17",
+      "steelman": "Users saw 'Show me the best Tweets first' switched on, and Twitter told VentureBeat that every settings change should come with a timeline notice.",
+      "falsifiableBy": "Twitter help-centre or blog records showing the default changed at a different date, or never for all users.",
+      "evidence": [
+        {
+          "id": "claim_vb_default_march_2016_ev1",
+          "sourceId": "src_venturebeat_2016_timeline",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Says Twitter is 'in the process of making its algorithmic timeline opt-out'. (paras 1-3)"
+        }
+      ]
+    },
+    {
+      "id": "claim_tc_rollout_complete",
+      "parentClaimId": "claim_vb_default_march_2016",
+      "stance": "refines",
+      "text": "The new timeline only reached Twitter's whole user base around 18 March 2016, and Twitter said few users opted out.",
+      "claimant": {
+        "id": "claimant_techcrunch",
+        "name": "TechCrunch",
+        "kind": "publication",
+        "description": "Technology news site; article by Sarah Perez",
+        "source": "src_techcrunch_2016_timeline"
+      },
+      "madeAt": "2016-03-18",
+      "steelman": "Earlier reports had people seeing the change before it reached everyone; TechCrunch dates when the rollout was complete.",
+      "falsifiableBy": "Evidence of users still on the opt-in setting after 18 March 2016.",
+      "evidence": [
+        {
+          "id": "claim_tc_rollout_complete_ev1",
+          "sourceId": "src_techcrunch_2016_timeline",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Opt-out rate 'low single digits' is a company-reported figure. (article description field)"
+        }
+      ]
+    }
+  ]
+}

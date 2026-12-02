@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbbs_first_bbs",
+  "title": "CBBS, the first dial-up bulletin board system, goes online in Chicago",
+  "summary": "Ward Christensen and Randy Suess, members of the Chicago Area Computer Hobbyists' Exchange (CACHE), built the Computerized Bulletin Board System after a January 1978 blizzard. Users dialled in by modem to read and reply to messages left by others. ETHW says the CBBS software then spread across the United States and shaped later BBS software.",
+  "field": "technology",
+  "date": {
+    "earliest": 1978.126027,
+    "latest": 1978.128767,
+    "best": 1978.127397,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ethw_bbs_2013",
+      "src_driscoll_spectrum_2016"
+    ]
+  },
+  "topicIds": [],
+  "place": "Chicago, Illinois, United States",
+  "dateNote": "ETHW gives the launch as 16 February 1978. IEEE Spectrum (Driscoll 2016) places the build in the 'snowy winter of 1978' without a day. The founders' own account in Byte (November 1978) describes the system after the fact; that article was not opened in this run, so the November 1978 publication date is not used as an event date (see openQuestions).",
+  "tags": [
+    "bbs",
+    "dial-up",
+    "hobbyist computing",
+    "online community"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-12-02"
+  }
+}

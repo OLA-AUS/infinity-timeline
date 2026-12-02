@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "linkedin_launch",
+  "title": "LinkedIn launches as a professional network",
+  "summary": "LinkedIn's 2011 S-1 (company-reported) says the company was incorporated in Delaware in March 2003 as LinkedIn, Ltd., renaming itself LinkedIn Corporation in January 2005. It adds that LinkedIn took 'nearly 500 days' to reach its first million members and had more than 90 million members by early 2011.",
+  "field": "technology",
+  "date": {
+    "earliest": 2003.161644,
+    "latest": 2004,
+    "best": 2003.580822,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_linkedin_s1_2011"
+    ]
+  },
+  "topicIds": [],
+  "place": "Mountain View, California, United States",
+  "dateNote": "Company-reported. The opened part of the S-1 gives March 2003 for incorporation but not the site's launch day. LinkedIn's own About page (about.linkedin.com) reportedly says the company 'was officially launched on May 5, 2003'; a helper opened that page but the lead did not (see openQuestions), so the event is held at year precision.",
+  "tags": [
+    "linkedin",
+    "professional network",
+    "s-1",
+    "company-reported"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4c-early-social-web",
+    "researchedAt": "2026-12-02"
+  }
+}
