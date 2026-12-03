@@ -2,7 +2,7 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "mig_onsfall",
   "title": "ONS publishes provisional year-to-June-2026 estimate",
-  "summary": "ONS estimated UK long-term net migration at 77,000 for the year ending June 2026, against an updated 204,000 a year earlier.",
+  "summary": "ONS's provisional estimate (published 26 Nov 2026): UK long-term net migration was 77,000 in the year ending June 2026 (immigration 738,000; emigration 661,000), down from an updated 204,000 a year earlier. By nationality: non-EU+ +258,000, British −137,000, EU+ −45,000. ONS labels these official statistics in development; the British figures are a projection and less certain.",
   "field": "politics",
   "date": {
     "earliest": 2026.90137,
@@ -24,6 +24,7 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "western-immigration",
-    "researchedAt": "2026-11-30"
+    "researchedAt": "2026-11-30",
+    "manualEdits": true
   }
 }
