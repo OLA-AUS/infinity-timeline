@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_clover_stovewood_series",
+  "title": "Rotherham prosecutions: Operation Clover (2016) and Operation Stovewood trials, series to 3 Dec 2026 cutoff",
+  "summary": "Operation Clover was a South Yorkshire Police investigation. On 26 Feb 2016 at Sheffield Crown Court, ringleader Arshid Hussain was jailed for 35 years and his brothers Basharat Hussain and Bannaras Hussain for 25 and 19 years; ITV reported combined terms of 102 years for the gang. Judge Sarah Wright said the harm was of 'unimaginable proportions'. Operation Stovewood is the NCA's investigation into abuse in Rotherham between 1997 and 2013. It began in 2014 at the request of South Yorkshire Police's Chief Constable, after the Jay review. Later Stovewood trials were also held at Sheffield Crown Court. On 22 Dec 2025 the CPS reported that Kessur Ajaib (8.5 years) and Mohammed Makhmood (7 years) were jailed for rape. It also reported that Sageer Hussain, already serving a 19-year sentence, got three more years for rape. At the 3 Dec 2026 cutoff, the NCA hub page lists a 12 Nov 2026 sentencing of three men to 58 years in total (cse_novverdict). The page's own headline count (39 convicted) is stale; the NCA reported in February 2026 that Riyasth Hussain, the 50th person convicted under Stovewood, was jailed for 20 years for rape, with custodial sentences across the operation totalling more than 1,500 years. This event gives no ethnicity figures; see cse_stowcohort.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.153005,
+    "latest": 2016.155738,
+    "best": 2016.154372,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_h_itv_clover_2016",
+      "s_h_nca_stovewood_hub",
+      "s_h_cps_stovewood_dec2025"
+    ]
+  },
+  "topicIds": [
+    "cse_topic_failure"
+  ],
+  "place": "Sheffield Crown Court; Rotherham, South Yorkshire, England",
+  "dateNote": "Start is the first Clover sentencing reported on an opened page (26 Feb 2016). The end date is the research cutoff, not the end of the operation: Stovewood trials and related NCA investigations were still active on 18 Nov 2026. The NCA hub headline (39 convicted) is stale; the NCA reported 50 convictions by 17 Feb 2026.",
+  "tags": [
+    "Rotherham",
+    "Operation Clover",
+    "Operation Stovewood",
+    "NCA",
+    "convictions"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  },
+  "end": {
+    "earliest": 2026.920548,
+    "latest": 2026.923288,
+    "best": 2026.921918,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_h_nca_stovewood_hub",
+      "s_h_nca_stovewood_50th_2026",
+      "s_h_cps_stovewood_dec2025"
+    ]
+  },
+  "links": [
+    {
+      "to": "cse_jay",
+      "type": "response_to",
+      "note": "Stovewood began in 2014 at SYP's request after the Jay review.",
+      "sources": [
+        "s_h_nca_stovewood_hub"
+      ]
+    }
+  ]
+}

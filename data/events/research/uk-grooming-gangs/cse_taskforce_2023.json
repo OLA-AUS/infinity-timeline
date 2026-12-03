@@ -1,0 +1,47 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_taskforce_2023",
+  "title": "Sunak government launches Grooming Gangs Taskforce; Braverman's Mail on Sunday article",
+  "summary": "A 10 Downing Street press release announced a police-led Grooming Gangs Taskforce supported by the National Crime Agency, to be launched on Monday 3 Apr 2023 in Leeds and Greater Manchester. It came with data analysts using 'police recorded ethnicity data' and a planned statutory aggravating factor in sentencing for leading or taking part in a grooming gang. Rishi Sunak said 'political correctness' had stopped authorities weeding out offenders. Home Secretary Suella Braverman announced a mandatory reporting duty. In an April 2023 Mail on Sunday opinion piece, Braverman wrote that perpetrators were 'almost all British-Pakistani'. Press Gazette reports that the Mail on Sunday later published a clarification, and that IPSO found no Code breach because the paper had checked the claim and promptly offered a correction (cse_pressclarification). The release does not define how ethnicity is recorded: officer-observed or self-defined.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.252055,
+    "latest": 2023.254795,
+    "best": 2023.253425,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_h_gov_taskforce_2023",
+      "s_h_pg_ipso_2023"
+    ]
+  },
+  "topicIds": [
+    "cse_topic_response",
+    "cse_topic_ethnic"
+  ],
+  "place": "Leeds and Greater Manchester, England",
+  "dateNote": "The press release was published at 22:30 on 2 Apr 2023 for launch on 3 Apr. Hacked Off (Nathan Sparkes, 3 Oct 2023), a press-regulation campaign group, dates the article 2 Apr 2023 from IPSO's ruling; seen only in its snippet.",
+  "tags": [
+    "taskforce",
+    "Sunak",
+    "Braverman",
+    "IPSO",
+    "ethnicity data"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "cse_pressclarification",
+      "type": "led_to",
+      "note": "The Braverman article published with the launch was the subject of the IPSO complaint.",
+      "sources": [
+        "s_h_pg_ipso_2023"
+      ]
+    }
+  ]
+}

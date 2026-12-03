@@ -19,7 +19,13 @@
     "cse_schedule",
     "cse_scotland",
     "cse_cpswide",
-    "cse_contact"
+    "cse_contact",
+    "cse_taskforce_2023",
+    "cse_oldham_letter_2024",
+    "cse_audit_announced_2025",
+    "cse_local_inquiries_change_2025",
+    "cse_panel_resignations_2025",
+    "cse_chairs_withdraw_2025"
   ],
   "claims": [
     {
@@ -141,6 +147,77 @@
           "direction": "against",
           "relevance": 0.8,
           "note": "Reports engagement before the final terms, without independently measuring its quality. (Ministerial account of consultation)"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_h_localpolitics",
+      "parentClaimId": "cse_claim_statute",
+      "stance": "opposes",
+      "text": "The April 2025 move away from prescribed local inquiries was politically motivated: it avoided offending Pakistani-heritage Muslim voters and Labour-held councils.",
+      "claimant": {
+        "id": "claimant_trevor_phillips",
+        "name": "Trevor Phillips",
+        "kind": "person",
+        "description": "Broadcaster; former chair of the Equality and Human Rights Commission; former Labour candidate for London mayor",
+        "source": "s_h_pa_apr2025"
+      },
+      "madeAt": "2025-04-09",
+      "steelman": "The change was announced just before recess, swapped five inquiries for a discretionary fund, and let councils that had failed victims shape their own reviews. Read with earlier resistance to a national inquiry, it fits a pattern of avoiding scrutiny in politically sensitive areas.",
+      "falsifiableBy": "Documents showing the change followed specific local-authority feedback on practicality, or the prescribed local inquiries going ahead in full afterwards.",
+      "evidence": [
+        {
+          "id": "cse_claim_h_localpolitics_ev1",
+          "sourceId": "s_h_pa_apr2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "The claimant's own words; no documentary evidence of motive is cited. The same article records the minister's stated reason ('feedback from local authorities'). (Trevor Phillips quotes)"
+        },
+        {
+          "id": "cse_claim_h_localpolitics_ev2",
+          "sourceId": "s_h_tel_apr2025",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The Home Secretary called the charge 'total nonsense' and said local inquiries continue. She is a party to the dispute; Home Office sources were unnamed. (Cooper quotes)"
+        },
+        {
+          "id": "cse_claim_h_localpolitics_ev3",
+          "sourceId": "s_h_indy_jan2025",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Establishes the January baseline (five inquiries, £5m) that the April change departed from. It does not speak to motive. (Jan 2025 plan)"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_h_scope",
+      "parentClaimId": "cse_claim_participation",
+      "stance": "supports",
+      "text": "Moves to widen the national inquiry beyond grooming gangs would downplay the racial and religious motivations behind the abuse and the institutional failures.",
+      "claimant": {
+        "id": "claimant_ellie_ann_reynolds",
+        "name": "Ellie-Ann Reynolds",
+        "kind": "person",
+        "description": "Survivor who resigned from the inquiry's victims and survivors liaison panel on 20 Oct 2025 and spoke publicly under her own name",
+        "source": "s_h_itv_panel_2025"
+      },
+      "madeAt": "2025-10-21",
+      "steelman": "Casey recommended a tightly focused inquiry. A broad remit like IICSA's could fold group-based exploitation into general child abuse and lose the specific questions about why agencies failed these victims.",
+      "falsifiableBy": "Final terms of reference and inquiry outputs that address offender ethnicity and religion and group-based exploitation specifically.",
+      "evidence": [
+        {
+          "id": "cse_claim_h_scope_ev1",
+          "sourceId": "s_h_itv_panel_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "The claimant's own statement. The same article reports Jess Phillips calling claims of dilution false. (Reynolds quotes)"
+        },
+        {
+          "id": "cse_claim_h_scope_ev2",
+          "sourceId": "s_h_bbc_gamble_2025",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Starmer said the scope 'will not change' and the inquiry will examine offenders' ethnicity and religion. Gamble denied any talk of diluting the remit. Survivor Samantha Walker-Roberts argued for a wider scope. Survivors disagree among themselves. (Starmer, Gamble and Walker-Roberts quotes)"
         }
       ]
     }

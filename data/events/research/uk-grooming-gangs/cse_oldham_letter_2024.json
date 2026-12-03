@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_oldham_letter_2024",
+  "title": "Jess Phillips declines Oldham's request for a Home Office-led inquiry and backs a council-commissioned one",
+  "summary": "Oldham Council had voted to ask the Home Secretary for a Home Office-led public inquiry into child sexual exploitation in the borough. It also voted to commission an independent inquiry itself if the request was refused. In her reply of 29 Oct 2024, safeguarding minister Jess Phillips wrote that it was 'for Oldham Council alone to decide' to commission a local inquiry 'rather than for the Government to intervene', and welcomed the council's resolution to do so (quoted by GB News). Her follow-up of 16 Dec 2024 declined a meeting and suggested Oldham learn from Telford's inquiry. GB News made the letter public on 1 Jan 2025, and Elon Musk posted that evening that Phillips 'deserves to be in prison'; the Prime Minister responded on 6 Jan (cse_musk). A survivor quoted by GB News said only a government inquiry could hold Oldham Council and GMP accountable.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.825137,
+    "latest": 2024.827869,
+    "best": 2024.826503,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_h_oldham_letter_dec2024",
+      "s_h_gbnews_oldham_2025",
+      "s_h_gbnews_musk_2025",
+      "s_h_itv_musk_2025"
+    ]
+  },
+  "topicIds": [
+    "cse_topic_response"
+  ],
+  "place": "Oldham, Greater Manchester, England",
+  "dateNote": "The 29 Oct 2024 date comes from Phillips's own 16 Dec 2024 letter. The date of Oldham's council vote (reportedly 10 Jul 2024) is not yet confirmed on an opened page.",
+  "tags": [
+    "Oldham",
+    "Jess Phillips",
+    "local inquiry",
+    "Home Office"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "cse_musk",
+      "type": "led_to",
+      "note": "GB News published the letter on 1 Jan 2025 and Musk posted the same evening that Phillips 'deserves to be in prison'; ministers and then the Prime Minister (6 Jan) responded.",
+      "sources": [
+        "s_h_gbnews_musk_2025",
+        "s_h_itv_musk_2025"
+      ]
+    }
+  ]
+}

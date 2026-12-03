@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_local_inquiries_change_2025",
+  "title": "Government switches £5m local-inquiry plan to a 'flexible approach'",
+  "summary": "In a Commons statement on 8 Apr 2025, Jess Phillips said that, 'following feedback from local authorities', the £5m fund would support full independent local inquiries and also 'local victims' panels or locally-led audits'. The Telegraph described this as a shift from prescribing up to five inquiries. Conservative frontbencher Katie Lam said the government was 'watering them down even further'. Trevor Phillips called the approach 'utterly shameful'. On 10 Apr 2025 Yvette Cooper called the watering-down charge 'total nonsense' and said Oldham would be supported to hold a local inquiry. The same day Phillips announced a child protection authority.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.265753,
+    "latest": 2025.268493,
+    "best": 2025.267123,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_h_pa_apr2025",
+      "s_h_tel_apr2025"
+    ]
+  },
+  "topicIds": [
+    "cse_topic_response"
+  ],
+  "links": [
+    {
+      "to": "cse_audit_announced_2025",
+      "type": "response_to",
+      "note": "Revises the Jan 2025 local-inquiry plan.",
+      "sources": [
+        "s_h_tel_apr2025",
+        "s_h_pa_apr2025"
+      ]
+    }
+  ],
+  "place": "House of Commons, London",
+  "dateNote": "PA copy dated 9 Apr 2025 places the statement on 'Tuesday', i.e. 8 Apr. The Hansard text was not opened.",
+  "tags": [
+    "local inquiries",
+    "Jess Phillips",
+    "funding"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  }
+}
