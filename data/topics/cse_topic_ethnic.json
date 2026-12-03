@@ -221,6 +221,84 @@
           "note": "Local findings with complete ethnicity recording remain material even when national claims are unsupported. (§4.4, Greater Manchester operational data)"
         }
       ]
+    },
+    {
+      "id": "cse_claim_afzalissue",
+      "parentClaimId": "cse_claim_local",
+      "stance": "refines",
+      "text": "Ethnicity is an issue but not the main issue in the Rochdale case; the main issue is predators targeting the most vulnerable, and most such abuse involves white men.",
+      "claimant": {
+        "id": "claimant_nazir_afzal",
+        "name": "Nazir Afzal",
+        "kind": "person",
+        "description": "Chief Crown Prosecutor, CPS North West, who brought the Rochdale prosecution",
+        "source": "cse_src_hac494_20121113"
+      },
+      "madeAt": "2012-11-13",
+      "steelman": "Rochdale involved offenders and victims of several ethnicities, so focusing on one group risks missing other patterns while the common factor is victim vulnerability.",
+      "falsifiableBy": "Complete, consistently recorded offender ethnicity data for group-based child sexual exploitation showing a different distribution from that stated.",
+      "evidence": [
+        {
+          "id": "cse_claim_afzalissue_ev1",
+          "sourceId": "cse_src_hac494_20121113",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Afzal: 'it is an issue but not the issue'; 'The vast majority of it takes place with white males being involved'. (Q202, Q213)"
+        },
+        {
+          "id": "cse_claim_afzalissue_ev2",
+          "sourceId": "s_h_pg_ipso_2023",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Reports Home Office 2020 research found child sexual exploitation offenders 'most commonly white'. (body)"
+        },
+        {
+          "id": "cse_claim_afzalissue_ev3",
+          "sourceId": "src_cse_gbnews_braverman_2025",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Paraphrases Casey audit: Greater Manchester case study found '52 per cent of perpetrators were from Asian backgrounds' (audit counts suspects). (body, audit figures)"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_braverman",
+      "parentClaimId": "cse_claim_local",
+      "stance": "supports",
+      "text": "Perpetrators of group-based child sexual exploitation are almost all British-Pakistani men, and the Casey audit has confirmed this.",
+      "claimant": {
+        "id": "claimant_suella_braverman",
+        "name": "Suella Braverman",
+        "kind": "person",
+        "description": "Home Secretary 2022-2023; Conservative MP at the time of her 2025 letter",
+        "source": "src_cse_gbnews_braverman_2025"
+      },
+      "madeAt": "2023-04",
+      "steelman": "Police data from several forces cited by the Casey audit show suspects of Asian or Pakistani heritage over-represented relative to local populations, and Casey questioned the 2020 Home Office conclusion.",
+      "falsifiableBy": "Complete national data showing group-based CSE offenders are not predominantly British-Pakistani, or audit data showing the cited local over-representation does not hold.",
+      "evidence": [
+        {
+          "id": "cse_claim_braverman_ev1",
+          "sourceId": "src_cse_gbnews_braverman_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Braverman: 'Baroness Casey's report confirms that the assertions that I made in the article were true.' (Braverman letter to IPSO)"
+        },
+        {
+          "id": "cse_claim_braverman_ev2",
+          "sourceId": "src_cse_gbnews_braverman_2025",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "IPSO: the Committee 'was not asked to, and did not, make a finding on the general issue'. (IPSO spokesman statement)"
+        },
+        {
+          "id": "cse_claim_braverman_ev3",
+          "sourceId": "s_h_pg_ipso_2023",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Mail on Sunday clarified the claim referred to Rotherham, Rochdale and Telford; Home Office 2020 found offenders 'most commonly white'. (body)"
+        }
+      ]
     }
   ]
 }

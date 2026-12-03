@@ -174,6 +174,27 @@
           "direction": "for",
           "relevance": 0.5,
           "note": "BLS: 5,070 US fatal work injuries in 2024, of which women were 8.1% (413), so men about 91.9%; BLS regional releases for 2024 say males were 92 percent nationally. Close to Farrell's 92%, though for a different year than his book."
+        },
+        {
+          "id": "claim_farrell_disposable_sex_ev4",
+          "sourceId": "src_cdc_mmwr_suicide_older_1996",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Table 1 (85+ row), suicide rates per 100,000, all races: men 50.1 vs women 5.4 (1980) and 62.6 vs 6.0 (1992). Farrell's '1350%' is not reproduced by these all-race figures; he may have used white men only or another year (his endnote not yet checked)."
+        },
+        {
+          "id": "claim_farrell_disposable_sex_ev5",
+          "sourceId": "src_bls_cfoi_1992_release",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Table 2, Men 5,657 (93%) of 6,083 traumatic fatal work injuries in 1992; men were 55% of employment. Injuries only, no illnesses."
+        },
+        {
+          "id": "claim_farrell_disposable_sex_ev6",
+          "sourceId": "src_bls_cfoi_1993_release",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'Highlights of worker characteristics', \"Ninety-two percent of the fatally injured workers were men, well above their 55 percent share\". BLS attributes the gap to differences in jobs men and women hold."
         }
       ]
     },
@@ -199,6 +220,13 @@
           "direction": "for",
           "relevance": 0.4,
           "note": "Reach, not pathway: 79% of boys aged 16-17 had consumed Tate content vs 58% who had heard of Sunak; 45% of males aged 16-24 were positive and 26% negative. The poll measures exposure and attitudes, not movement to more extreme content. Advocacy source. (Bullet list 'The poll revealed' and Rosie Carter quotes)"
+        },
+        {
+          "id": "claim_hnh_tate_gateway_ev2",
+          "sourceId": "src_hnh_state_of_hate_2023",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "p. 7 executive summary, \"Amongst 16-17 year-old males, 52% had a positive image of Tate\"; also 28% of all 16-24s and 47% of males. Advocacy group poll (Focaldata, about 1,200 16-24s)."
         }
       ]
     },
@@ -270,6 +298,31 @@
           "direction": "for",
           "relevance": 0.6,
           "note": "Qualitative study (117 young men, 16-21) that the report says is not representative. The data were gathered in 2023, during intense media coverage of Tate's Romanian charges, which the authors say likely coloured discussions. (Key findings, pp. 10-11; Limitations, p. 16)"
+        }
+      ]
+    },
+    {
+      "id": "claim_ofcom_manosphere_overestimated_risk",
+      "parentClaimId": "claim_manosphere_gateway",
+      "stance": "opposes",
+      "text": "Ofcom-commissioned qualitative research with 39 people who engage with manosphere content found most engaged selectively with varied content and only a minority reported encountering extremely misogynistic material.",
+      "claimant": {
+        "id": "claimant_ofcom_research_by_revealing_reality",
+        "name": "Ofcom (research by Revealing Reality)",
+        "kind": "government",
+        "description": "UK communications regulator, funded largely by fees on regulated companies; report fieldwork by Revealing Reality",
+        "source": "src_ofcom_manosphere_landing_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "First-hand accounts from people who use these spaces challenge pathway-to-radicalisation narratives built mainly from content analysis.",
+      "falsifiableBy": "Representative or behavioural data showing most manosphere users encounter extremely misogynistic content, or that the self-selected sample excluded the most engaged users (the report itself flags this risk).",
+      "evidence": [
+        {
+          "id": "claim_ofcom_manosphere_overestimated_risk_ev1",
+          "sourceId": "src_ofcom_manosphere_landing_2025",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Describes \"first-hand experiences of 38 men and 1 woman engaging with the online manosphere\". Qualitative and self-selected; not a measure of prevalence. (landing page)"
         }
       ]
     }

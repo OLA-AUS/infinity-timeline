@@ -67,6 +67,20 @@
           "direction": "against",
           "relevance": 0.7,
           "note": "Myers (2017) finds neither trends nor difference-in-difference estimates support substantial pill effects on family formation once abortion access is separated. (abstract)"
+        },
+        {
+          "id": "claim_pill_drove_gains_ev7",
+          "sourceId": "src_bgh_2013_jpam",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "p. 900 and Figure 1, 'Access to the Pill between 18 and 21 affects the likelihood of giving birth at precisely those ages' (CPS 1979-1995 June, cohorts 1935-1959)."
+        },
+        {
+          "id": "claim_pill_drove_gains_ev8",
+          "sourceId": "src_b7_bailey_more_power_qje_2006",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "p. 295 (Section I, Introduction), note: early legal pill access before 21 raised paid work among women aged 26–30. Quote: \"they are consistent with the notion that the pill catalyzed changes in labor-force participation through the mechanism of birth timing\" (p. 295)."
         }
       ]
     },
@@ -127,6 +141,13 @@
           "direction": "for",
           "relevance": 0.9,
           "note": "Abstract: abortion access 'allowed large numbers of women to delay marriage and motherhood'. Claimant's own paper. (abstract)"
+        },
+        {
+          "id": "claim_pill_other_causes_myers_ev2",
+          "sourceId": "src_bgh_2013_jpam",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "p. 900 and Figure 1, ELA effects 'statistically indistinguishable between Bailey's legal coding (2006)... and the most recent revision in Myers (2012)'. Note: formally a reply to Ted Joyce, not Myers."
         }
       ]
     },
@@ -281,6 +302,36 @@
           "direction": "for",
           "relevance": 0.7,
           "note": "The authors concede the coding difficulty, which partly supports the premise of the parent claim. (p. 900)"
+        }
+      ]
+    },
+    {
+      "id": "claim_pill_marks_not_panacea",
+      "text": "The pill did not become the social panacea its inventors envisioned: religious opposition, rejection by some governments, cost in poor countries and later cardiovascular concerns limited its reach.",
+      "claimant": {
+        "id": "claimant_lara_marks",
+        "name": "Lara Marks",
+        "kind": "person",
+        "description": "Historian of medicine; author of Sexual Chemistry: A History of the Contraceptive Pill (Yale University Press, 2001)",
+        "source": "src_b7_marks_sexual_chemistry_2001"
+      },
+      "madeAt": 2001,
+      "steelman": "Popular accounts treat the pill as the single cause of sexual and demographic change. An international history shows its uptake depended on churches, states, doctors and price, so its effects varied widely by country.",
+      "falsifiableBy": "Cross-national data showing pill uptake and its fertility and social effects were similar regardless of religious, governmental and price barriers.",
+      "evidence": [
+        {
+          "id": "claim_pill_marks_not_panacea_ev1",
+          "sourceId": "src_b7_marks_sexual_chemistry_2001",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Publisher description: 'explains why it did not prove to be the social panacea envisioned by its inventors.' Located to description and chapter level only. (Publisher description (Google Books); chapter 'A Dream Come True: The Reception of the Pill', p. 183)"
+        },
+        {
+          "id": "claim_pill_marks_not_panacea_ev2",
+          "sourceId": "src_bgh_2013_jpam",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "US-only evidence that legal pill access before 21 shifted first-birth timing. It shows measurable effects in one country, so it only partly bears on Marks's international claim. (pp. 900-902, Figures 1 and 3)"
         }
       ]
     }

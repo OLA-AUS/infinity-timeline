@@ -2,7 +2,7 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "cse_gmcomparison",
   "title": "Audit publishes Greater Manchester Police suspect cohorts and census comparator",
-  "summary": "The audit reports 52% and 54% Asian suspects across two police cohorts, with ethnicity recorded for all. Its comparator of 20.9% matches the city of Manchester, while census table TS021 gives 13.6% across Greater Manchester.",
+  "summary": "The audit reports 52% and 54% Asian suspects across two police cohorts, with ethnicity recorded for all. Its comparator of 20.9% matches the city of Manchester, while census table TS021 gives 13.6% across Greater Manchester. A later check found that the audit's census comparator labelled 'Greater Manchester' (20.9% Asian) matches Manchester local authority rather than the ten-borough city-region; the cohort figures count suspects, not convicted offenders.",
   "field": "politics",
   "date": {
     "earliest": 2025.454795,

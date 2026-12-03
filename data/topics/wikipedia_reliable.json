@@ -178,6 +178,13 @@
           "direction": "for",
           "relevance": 0.5,
           "note": "Op-ed by a critic with competing projects; examples chosen by the author. (Opening paragraphs)"
+        },
+        {
+          "id": "claim_wikipedia_neutrality_abandoned_ev2",
+          "sourceId": "src_b7_gz_2012_aer",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Abstract, the paper found slant diminished over Wikipedia's first decade, mainly through new articles with opposite slant; data predate Sanger's 2020 claim."
         }
       ]
     },
@@ -203,6 +210,13 @@
           "direction": "for",
           "relevance": 0.9,
           "note": "Abstract: Wikipedia articles are 'more slanted towards Democratic views' and more biased. The difference decreases with more revisions, and per-word bias 'hardly differs'. The per-word result limits how strongly this supports the claim that Wikipedia abandoned neutrality. (Abstract)"
+        },
+        {
+          "id": "claim_gz_wikipedia_more_slanted_ev2",
+          "sourceId": "src_b7_gz_2012_aer",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Abstract, per the AEA abstract the paper measures 'the slant of 28 thousand articles about US politics' and finds 'In its earliest years, Wikipedia's political entries lean Democrat on average'; this 2012 paper measures change over time and does NOT compare Wikipedia with Britannica (that is the later paper)."
         }
       ]
     },
@@ -285,6 +299,45 @@
           "direction": "for",
           "relevance": 0.65,
           "note": "Nature concedes that one aldol-reaction excerpt was combined confusingly. It says 8 serious errors out of 285 were reported, four from each source. Same interested party as the editorial, so the two count as one source. (Sections 'Britannica's complaints' and 'Further points')"
+        },
+        {
+          "id": "claim_nature_stands_by_study_ev3",
+          "sourceId": "src_b7_nature_response_mirror",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "para. 1 and final line, Nature rejects Britannica's accusations and says it will not retract; the document is a party to the dispute."
+        }
+      ]
+    },
+    {
+      "id": "claim_b7_leithner_osteosarcoma_good_but_inferior",
+      "parentClaimId": "claim_wikipedia_medical_errors",
+      "stance": "refines",
+      "text": "English Wikipedia's osteosarcoma article gave good but less complete information than the US National Cancer Institute's pages, and lacked clinical-trial information.",
+      "claimant": {
+        "id": "claimant_andreas_leithner_et_al",
+        "name": "Andreas Leithner et al.",
+        "kind": "institution",
+        "description": "Orthopaedic surgeons and a medical student at the Medical University of Graz, Austria",
+        "source": "src_b7_leithner_2010_jamia"
+      },
+      "madeAt": 2010,
+      "steelman": "Three raters scored a 20-question checklist on the same day, checked against WHO guidelines. That gives a transparent, reproducible benchmark: Wikipedia covered core facts but missed staging, follow-up and trial information that patients need.",
+      "falsifiableBy": "A larger blinded comparison of Wikipedia bone and soft-tissue tumour articles against NCI or equivalent sources finding no completeness gap, or finding Wikipedia equal or better.",
+      "evidence": [
+        {
+          "id": "claim_b7_leithner_osteosarcoma_good_but_inferior_ev1",
+          "sourceId": "src_b7_leithner_2010_jamia",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "\"the quality of osteosarcoma-related information found in the English Wikipedia is good but inferior to the patient information provided by the NCI\" (Abstract). (Abstract; Table 1 (totals: Wikipedia 33, NCI patient 40, NCI professional 50 of 60))"
+        },
+        {
+          "id": "claim_b7_leithner_osteosarcoma_good_but_inferior_ev2",
+          "sourceId": "src_b7_leithner_2010_jamia",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "\"Only the difference between the NCI professional version and Wikipedia was significant (p=0.039).\" The gap to the NCI patient version was not statistically significant; one article was tested on 3 April 2009. (Section 'Testing wikipedia')"
         }
       ]
     }

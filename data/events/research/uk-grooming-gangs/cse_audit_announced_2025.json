@@ -13,7 +13,9 @@
     "sources": [
       "s_h_indy_jan2025",
       "s_h_tel_apr2025",
-      "cse_src_commons_20250116_cse_statement"
+      "cse_src_commons_20250116_cse_statement",
+      "src_cse_itv_localinq_2025",
+      "cse_src_h2_govuk_audit_page"
     ]
   },
   "topicIds": [
@@ -39,6 +41,14 @@
       "note": "The Casey audit announced in Jan 2025 reported in Jun 2025.",
       "sources": [
         "s_h_indy_jan2025"
+      ]
+    },
+    {
+      "to": "cse_local_inquiries_change_2025",
+      "type": "led_to",
+      "note": "April statement revised how the January £5m local fund would be used.",
+      "sources": [
+        "s_h_tel_apr2025"
       ]
     }
   ]
