@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_it_alb_protocol",
+  "title": "Italy-Albania protocol concluded",
+  "summary": "Italy and Albania concluded a protocol in Rome on 6 Nov 2023, ratified by Italian Law No 14 of 21 Feb 2024. It establishes a detention and repatriation centre on Albanian territory under Italian jurisdiction, intended for international protection applicants and allowing an accelerated border procedure for nationals of countries considered safe.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.846575,
+    "latest": 2023.849315,
+    "best": 2023.847945,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "mig_s_cjeu_pr103_25"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_routes"
+  ],
+  "place": "Rome, Italy",
+  "dateNote": "Dates from the CJEU press release footnote. Signatories, centre opening (Oct 2024) and the 2025 repurposing as a repatriation centre are reported but unverified; see openQuestions.",
+  "tags": [
+    "italy",
+    "albania",
+    "externalisation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  }
+}

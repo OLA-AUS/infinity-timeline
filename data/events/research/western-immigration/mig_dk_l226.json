@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_dk_l226",
+  "title": "Denmark adopts L 226 allowing asylum processing in third countries",
+  "summary": "On 3 Jun 2021 the Folketing passed amendments to the Aliens Act providing for the transfer of asylum seekers to a country outside the EU, for processing and possible protection there. The vote was 70 for and 24 against. No partner country agreement existed at the time. Government MP Rasmus Stoklund said: 'we hope that people will stop seeking asylum in Denmark'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.419178,
+    "latest": 2021.421918,
+    "best": 2021.420548,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "mig_s_ecre_dk2021"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_routes"
+  ],
+  "place": "Copenhagen, Denmark",
+  "dateNote": "Vote date and tally per ECRE. ft.dk and retsinformation.dk were not opened (ft.dk blocked).",
+  "tags": [
+    "denmark",
+    "externalisation",
+    "asylum"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  }
+}

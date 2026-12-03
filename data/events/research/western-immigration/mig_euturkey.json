@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_euturkey",
+  "title": "EU-Turkey statement",
+  "summary": "On 18 Mar 2016 the European Council and Turkey agreed a statement aimed at stopping irregular migration from Turkey to the EU. New irregular migrants crossing to the Greek islands from 20 Mar 2016 would be returned to Turkey. For every Syrian returned, another Syrian would be resettled to the EU. Turkey would prevent new routes. Visa liberalisation for Turkish citizens would be accelerated. Disbursement of the initial EUR 3 billion Facility for Refugees in Turkey would be sped up.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.210383,
+    "latest": 2016.213115,
+    "best": 2016.211749,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "mig_s_ep_euturkey"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_routes"
+  ],
+  "place": "Brussels, Belgium",
+  "dateNote": "The European Parliament lists it as a non-legislative act, status Adopted/Completed. Its legal nature (EU act or statement by member states) was litigated; see openQuestions.",
+  "tags": [
+    "eu",
+    "turkey",
+    "greece",
+    "asylum",
+    "returns"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "mig_merkel",
+      "type": "response_to",
+      "note": "Response to the 2015-16 migration crisis of which mig_merkel is part; no claim here that Merkel's statement caused the deal.",
+      "sources": [
+        "mig_s_ep_euturkey"
+      ]
+    }
+  ]
+}

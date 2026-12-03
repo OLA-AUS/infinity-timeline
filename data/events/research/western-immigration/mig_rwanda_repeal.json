@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_rwanda_repeal",
+  "title": "Border Security, Asylum and Immigration Act 2025 repeals the Safety of Rwanda Act",
+  "summary": "The Border Security, Asylum and Immigration Act 2025 received Royal Assent on 2 Dec 2025. Sections 40 to 42 repeal certain sections of the Illegal Migration Act 2023 and the whole of the Safety of Rwanda (Asylum and Immigration) Act 2024. The Act also makes the Border Security Commander a statutory office, creates new organised-immigration-crime offences, and redefines 'particularly serious crime' for Refugee Convention Article 33(2) purposes.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.917808,
+    "latest": 2025.920548,
+    "best": 2025.919178,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "mig_s_bsaia_en"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_routes"
+  ],
+  "links": [
+    {
+      "to": "mig_rwanda_medp",
+      "type": "response_to",
+      "note": "Statutory end of the Rwanda framework.",
+      "sources": [
+        "mig_s_bsaia_en"
+      ]
+    }
+  ],
+  "place": "United Kingdom",
+  "dateNote": "Royal Assent 2 Dec 2025 per the Explanatory Notes. Commencement of s.40 not confirmed on an opened page (see openQuestions).",
+  "tags": [
+    "uk",
+    "rwanda",
+    "repeal",
+    "legislation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  }
+}

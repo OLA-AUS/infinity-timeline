@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_rwanda_medp",
+  "title": "UK-Rwanda Migration and Economic Development Partnership announced",
+  "summary": "On 14 Apr 2022 the UK and Rwanda announced a partnership to relocate to Rwanda some people who had arrived in the UK by an 'illegal and dangerous route' on or after 1 Jan 2022, for their asylum claims to be decided there. The Home Office said the aim was to 'redress the imbalance between illegal and legal migration routes'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.282192,
+    "latest": 2022.284932,
+    "best": 2022.283562,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "mig_s_gov_medp"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_routes"
+  ],
+  "place": "London, United Kingdom; Kigali, Rwanda",
+  "dateNote": "End date is Royal Assent of the repealing Act (mig_rwanda_repeal).",
+  "tags": [
+    "uk",
+    "rwanda",
+    "externalisation",
+    "asylum"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  },
+  "end": {
+    "earliest": 2025.917808,
+    "latest": 2025.920548,
+    "best": 2025.919178,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "mig_s_bsaia_en"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_jgg",
+  "title": "Supreme Court decides Trump v. J.G.G. (Alien Enemies Act removals)",
+  "summary": "On 7 Apr 2025 the Court granted the government's application and vacated the D.C. district court's temporary restraining orders. These had blocked removals of Venezuelan nationals alleged to be Tren de Aragua members under Proclamation No. 10903, which invoked the Alien Enemies Act. The Court held that such challenges must be brought in habeas, where venue 'lies in the district of confinement'. It also held that detainees are 'entitled to notice and an opportunity to challenge their removal'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.263014,
+    "latest": 2025.265753,
+    "best": 2025.264384,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "mig_s_scotus_jgg"
+    ]
+  },
+  "topicIds": [],
+  "place": "Washington, D.C., United States",
+  "dateNote": "The proclamation date (Mar 2025) and later AEA litigation are not confirmed on opened pages (see openQuestions).",
+  "tags": [
+    "us",
+    "supreme-court",
+    "alien-enemies-act",
+    "due-process"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-03"
+  }
+}

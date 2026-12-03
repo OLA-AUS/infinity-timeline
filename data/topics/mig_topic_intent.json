@@ -190,6 +190,109 @@
           "note": "Policy changes illustrate why carrying high flows forward indefinitely is conditional; this is not contrary evidence about the European population already observed. (Latest Canadian plan)"
         }
       ]
+    },
+    {
+      "id": "mig_claim_edm_premise",
+      "parentClaimId": "mig_claim_plot",
+      "stance": "refines",
+      "text": "Judis and Teixeira (2002) forecast an emerging Democratic majority from demographic, occupational and geographic change, drawing on voters 'whose ranks have typically increased through birth, immigration, and economic change'.",
+      "claimant": {
+        "id": "claimant_john_b_judis_and_ruy_teixeira",
+        "name": "John B. Judis and Ruy Teixeira",
+        "kind": "person",
+        "description": "Authors of The Emerging Democratic Majority (2002); Democratic-aligned analysts.",
+        "source": "mig_s_judis2002"
+      },
+      "madeAt": "2002",
+      "steelman": "Supporters of the replacement claim (as they frame it) argue that mainstream analysts openly linked electoral advantage to the growth of populations enlarged by immigration, so the premise that demographic change was expected to help one party is documented. The book says new majorities draw on voters 'whose ranks have typically increased through birth, immigration, and economic change.'",
+      "falsifiableBy": "A forecast becomes evidence of a plan only with documents showing policymakers set immigration levels in order to secure this electoral outcome. Absent such documents, it remains a forecast. The forecast itself is tested by whether the groups named kept voting Democratic.",
+      "evidence": [
+        {
+          "id": "mig_claim_edm_premise_ev1",
+          "sourceId": "mig_s_judis2002",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Documents the premise: the authors say 'We are witnessing the end of Republican hegemony' and expected a Democratic majority to emerge 'sometime in this decade'. The excerpt frames this as realignment analysis covering professionals, women, minorities and 'ideopolises'. It does not discuss immigration policy as a lever. (Chapter One excerpt)"
+        },
+        {
+          "id": "mig_claim_edm_premise_ev2",
+          "sourceId": "mig_s_teixeira_klein2024",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Teixeira (2024) describes the 2002 premise as the 'inevitable rise of the nonwhite population, which was heavily Democratic'. Claimant's own retrospective; partisan repost site. (Teixeira's first answer)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_edm_revised",
+      "parentClaimId": "mig_claim_edm_premise",
+      "stance": "refines",
+      "text": "One author of the forecast says the Democratic majority did not hold. The coalition required keeping white working-class support, and Democrats instead lost ground with the white working class and with some nonwhite working-class voters, particularly Hispanics.",
+      "claimant": {
+        "id": "claimant_ruy_teixeira",
+        "name": "Ruy Teixeira",
+        "kind": "person",
+        "description": "Co-author of The Emerging Democratic Majority; AEI senior fellow and Liberal Patriot politics editor (per the 2024 source).",
+        "source": "mig_s_teixeira_klein2024"
+      },
+      "madeAt": "2024-02",
+      "steelman": "If an author of the thesis says minority voting shifted away from the predicted pattern, demographic change does not lock in electoral outcomes. That weakens both the 'demographic destiny' assumption and the inference that immigration reliably delivers votes to one party.",
+      "falsifiableBy": "Validated-voter or official data showing nonwhite or Hispanic working-class support for Democrats held at or above 2012 levels in 2020-24.",
+      "evidence": [
+        {
+          "id": "mig_claim_edm_revised_ev1",
+          "sourceId": "mig_s_teixeira_klein2024",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Teixeira says the book warned Democrats 'really needed to stop the bleeding there' among white working-class voters. Klein summarises evidence of Democrats 'losing at least some working-class Black and Hispanic voters'. (Klein introduction; Teixeira answer on caveats)"
+        },
+        {
+          "id": "mig_claim_edm_revised_ev2",
+          "sourceId": "mig_s_pew_vv2024_ch2",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Pew (independent of the claimant) says 2024 patterns were similar to 2020 and 2016 'but Trump made gains among several key groups'. The same page gives (checked by search) Hispanic validated voters at 51% Harris / 48% Trump in 2024, against 61% Biden / 36% Trump in 2020. (page summary)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_vote_not_uniform",
+      "parentClaimId": "mig_claim_plot",
+      "stance": "opposes",
+      "text": "Trump won in 2024 with a voter coalition more racially and ethnically diverse than in 2020 or 2016: Hispanic validated voters split 51% Harris to 48% Trump, against 61% to 36% for Biden in 2020, a change Pew says was primarily driven by changing turnout patterns.",
+      "claimant": {
+        "id": "claimant_pew_research_center",
+        "name": "Pew Research Center",
+        "kind": "institution",
+        "description": "Nonpartisan US survey research organisation; author of the validated-voter studies. Pew makes no claim about immigration policy: placing this finding against the replacement claim is this bundle's framing.",
+        "source": "mig_s_pew_vv2024"
+      },
+      "madeAt": "2025-06-26",
+      "steelman": "If parties could reliably harvest new voters through immigration, the groups' vote shares would be stable. Panel data verified against voter files show they move, and that turnout differences, not only switching, shape outcomes.",
+      "falsifiableBy": "Validated data showing stable partisan shares among naturalised citizens and Hispanic voters across 2016, 2020 and 2024. A caveat: vote shifts do not show anyone's intentions, so this evidence bears on the premise rather than directly disproving a plan.",
+      "evidence": [
+        {
+          "id": "mig_claim_vote_not_uniform_ev1",
+          "sourceId": "mig_s_pew_vv2024",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Method: same panel respondents surveyed over time, with turnout verified against commercial voter files. This allows the study to measure vote switching and differential turnout. It is a survey: subject to sampling error and voter-file matching limits. Group figures not read before cut-off. (How we did this)"
+        },
+        {
+          "id": "mig_claim_vote_not_uniform_ev2",
+          "sourceId": "mig_s_pew_vv2024_ch2",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'Trump made gains among several key groups' in 2024. (page summary)"
+        },
+        {
+          "id": "mig_claim_vote_not_uniform_ev3",
+          "sourceId": "mig_s_teixeira_klein2024",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "A co-author of the premise source concedes that minority working-class voting moved. (Klein introduction)"
+        }
+      ]
     }
   ]
 }

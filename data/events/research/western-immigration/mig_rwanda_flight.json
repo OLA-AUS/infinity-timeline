@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_rwanda_flight",
+  "title": "First attempted Rwanda removals halted",
+  "summary": "According to the Home Office, it attempted to remove individuals to Rwanda in June 2022. Those individuals brought judicial review proceedings. The Divisional Court found for the Home Office on 19 Dec 2022, and the Court of Appeal reversed that on 29 Jun 2023 on refoulement grounds.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.413699,
+    "latest": 2022.49589,
+    "best": 2022.454795,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "mig_s_gov_medp"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "mig_rwanda_medp",
+      "type": "part_of",
+      "note": "First attempted removals under the partnership.",
+      "sources": [
+        "mig_s_gov_medp"
+      ]
+    }
+  ],
+  "place": "United Kingdom",
+  "dateNote": "The opened source gives June 2022 only. The 14 Jun 2022 date and the ECtHR interim measure were not confirmed on an opened page (see openQuestions).",
+  "tags": [
+    "uk",
+    "rwanda",
+    "courts"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  }
+}
