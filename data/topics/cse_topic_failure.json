@@ -10,7 +10,9 @@
     "cse_inspection",
     "cse_old",
     "cse_telfrep",
-    "cse_gm"
+    "cse_gm",
+    "cse_rochdale_cps_2009",
+    "cse_afzal_reversal_2011"
   ],
   "claims": [
     {
@@ -210,6 +212,45 @@
           "direction": "for",
           "relevance": 0.8,
           "note": "Gohir explicitly connects the professional treatment of working-class children to offenders’ perceptions. The article provides no matched comparison across classes. (Passages on class prejudice and the author’s 2013 research)"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_h_incompetence",
+      "parentClaimId": "cse_claim_silence",
+      "stance": "refines",
+      "text": "In Rochdale, victims were failed mainly through incompetence: police and prosecutors judged the victim's credibility instead of investigating suspects. Political correctness was a lesser factor.",
+      "claimant": {
+        "id": "claimant_nazir_afzal",
+        "name": "Nazir Afzal",
+        "kind": "person",
+        "description": "Former CPS Chief Crown Prosecutor for North West England (2011-2015), who reversed the 2009 Rochdale decision",
+        "source": "s_h_afzal_bc_2025"
+      },
+      "madeAt": "2025-06-10",
+      "steelman": "The 2009 file failed on a credibility test that would have failed any troubled child victim, whatever the suspects' ethnicity. The independent review found under-resourcing and poor investigation, not proven racial deference, so the fix is how victims' evidence is assessed.",
+      "falsifiableBy": "Contemporaneous CPS or GMP records showing the 2009 decision was influenced by concern about the suspects' ethnicity or community tensions.",
+      "evidence": [
+        {
+          "id": "cse_claim_h_incompetence_ev1",
+          "sourceId": "s_h_afzal_bc_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "The claimant's own account; first-hand but self-interested. (Rochdale section)"
+        },
+        {
+          "id": "cse_claim_h_incompetence_ev2",
+          "sourceId": "s_h_gmca_span_2024",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Independent review: no extra resources were provided; the CPS judged the victim unreliable and the forensics problematic; a second child's evidence was not pursued with rigour. The press release does not address ethnicity as a cause either way. (paragraphs on Aug 2008 to Jul 2009 investigation)"
+        },
+        {
+          "id": "cse_claim_h_incompetence_ev3",
+          "sourceId": "s_h_gov_taskforce_2023",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Competing assertion by a government claimant that 'political correctness' stopped action. It is a claim, not evidence about the 2009 Rochdale file. (Sunak quote)"
         }
       ]
     }

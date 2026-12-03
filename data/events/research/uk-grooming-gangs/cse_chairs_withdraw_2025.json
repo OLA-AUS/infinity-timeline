@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_chairs_withdraw_2025",
+  "title": "Shortlisted chair candidates Annie Hudson and Jim Gamble withdraw from national inquiry",
+  "summary": "Resigning survivors objected that candidates to chair the inquiry had policing or social-work backgrounds. The BBC reported that Annie Hudson, who has a social-work background, withdrew. Jim Gamble, former head of the CEOP command, then withdrew too. He said that although most panel members supported him, some lacked confidence 'due to my previous occupation'. He blamed political 'point-scoring' and denied anyone had asked him to dilute the terms of reference. A Home Office spokesperson blamed the intensity around the process for both withdrawals. No official appointment notice names either person; the names come from BBC reporting and Gamble's own statement.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.8,
+    "latest": 2025.832877,
+    "best": 2025.816438,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "s_h_bbc_gamble_2025",
+      "s_h_itv_panel_2025"
+    ]
+  },
+  "topicIds": [
+    "cse_topic_response"
+  ],
+  "links": [
+    {
+      "to": "cse_panel_resignations_2025",
+      "type": "response_to",
+      "note": "Gamble cited some survivors' lack of confidence; the Home Office cited the process's intensity.",
+      "sources": [
+        "s_h_bbc_gamble_2025"
+      ]
+    }
+  ],
+  "place": "England and Wales",
+  "dateNote": "Both withdrawals came in the same week as the resignations; exact days are not shown on the opened copy.",
+  "tags": [
+    "national inquiry",
+    "chair",
+    "appointments"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  }
+}

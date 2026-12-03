@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_audit_announced_2025",
+  "title": "Yvette Cooper announces Casey 'rapid national audit' and government-backed local inquiries",
+  "summary": "In a Commons statement on 16 Jan 2025, Home Secretary Yvette Cooper announced a 'rapid national audit' of the scale and nature of grooming gangs. Crossbench peer Louise Casey would lead it and report within three months, examining ethnicity data and the demographics of offenders and victims. Cooper also pledged five local inquiries backed by £5m, and asked police to reopen closed cases. The Independent called it a partial climb-down after three Labour MPs and Andy Burnham demanded a rethink. Shadow home secretary Chris Philp called it 'wholly inadequate'. Rotherham MP Sarah Champion said the inquiries needed statutory powers. The audit reported in June 2025 (cse_audit).",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.041096,
+    "latest": 2025.043836,
+    "best": 2025.042466,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "s_h_indy_jan2025",
+      "s_h_tel_apr2025"
+    ]
+  },
+  "topicIds": [
+    "cse_topic_response"
+  ],
+  "place": "House of Commons, London",
+  "dateNote": "The Independent says 'five' local inquiries; the Telegraph later describes the plan as 'up to five'.",
+  "tags": [
+    "Casey audit",
+    "local inquiries",
+    "Yvette Cooper"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "cse_audit",
+      "type": "led_to",
+      "note": "The Casey audit announced in Jan 2025 reported in Jun 2025.",
+      "sources": [
+        "s_h_indy_jan2025"
+      ]
+    }
+  ]
+}
