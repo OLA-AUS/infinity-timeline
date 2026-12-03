@@ -103,6 +103,8 @@ interface Props {
 const TICKS = [-3000, -2000, -1000, 0, 500, 1000, 1500, 1700, 1800, 1900, 1950, 1980, 2000, 2010, 2020, 2025];
 /** How far ahead you can see (matches the fog). Events further away aren't planned. */
 const VIEW_DISTANCE = 95;
+/** How often (ms) the camera's time is reported to the page while moving. */
+const REPORT_MS = 120;
 /** Bubbles within this many pixels of the cursor swell up (desktop only). */
 const MAGNIFY_RADIUS = 90;
 
@@ -951,6 +953,7 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void; do
   const trans = useRef<{ from: TimeScale; to: TimeScale; start: CameraPose; aFrom: number; aTo: number; t0: number } | null>(null);
   const lastSeq = useRef(view.seq);
   const lastReported = useRef(Number.NaN);
+  const lastReportAt = useRef(0);
   const sideways = useRef(0);
   const targetRef = useRef(props.targetS);
   targetRef.current = props.targetS;
@@ -977,9 +980,14 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void; do
     camera.position.set(...f.position);
     camera.lookAt(...f.look);
     camera.updateMatrixWorld(); // so labels placed this frame use the new camera too
+    // Tell the page the camera's time at most every REPORT_MS: each report re-renders the whole
+    // page (header, overview bar and this river), and doing that every frame made scrolling
+    // jolt on phones. Applied every frame, so the last position is always reported once it settles.
     const s = pose.current.s;
-    if (!(Math.abs(s - lastReported.current) < 0.02)) {
+    const now = performance.now();
+    if (!(Math.abs(s - lastReported.current) < 0.02) && now - lastReportAt.current >= REPORT_MS) {
       lastReported.current = s;
+      lastReportAt.current = now;
       props.onCameraTime(cameraTime(pose.current, displayRef.current));
     }
   };
@@ -1288,7 +1296,7 @@ export function River(props: Props) {
 
   return (
     <div ref={wrap} className="river" style={{ touchAction: 'none' }}>
-      <Canvas camera={{ fov: mobile ? 70 : 60, near: 0.1, far: 400 }} dpr={[1, 2]} onPointerMissed={(e) => dotTap.current?.(e)}>
+      <Canvas camera={{ fov: mobile ? 70 : 60, near: 0.1, far: 400 }} dpr={mobile ? [1, 1.5] : [1, 2]} onPointerMissed={(e) => dotTap.current?.(e)}>
         {props.topic ? <TopicScene {...props.topic} /> : <Scene {...props} fan={fan} setFan={setFan} dotTap={dotTap} />}
       </Canvas>
       {/* While a cluster is fanned out, dim everything else; a click on the dim closes the ring. */}

@@ -39,6 +39,8 @@ export type SearchRow = [string, string, string, Field, number, number];
 
 /** Load a tier's tiles once the years on screen span at most this many. */
 export const TIER_SPAN: Record<1 | 2, number> = { 1: 300, 2: 40 };
+/** A tile already on the river is kept as if it were this much nearer (see tilesFor). */
+export const KEEP_BIAS = 0.7;
 /** Never keep more than this many tiles active at once (each holds up to ~500 items). */
 export const MAX_ACTIVE_TILES = 16;
 
@@ -73,13 +75,18 @@ export function visibleRange(scale: TimeScale, cameraS: number, window: TimeWind
  * (a very busy period), keep the finer tier's tiles nearest the point you're looking at
  * (`range.focus`). The range runs far ahead of the camera, so sorting by its middle used to drop
  * the tiles right in front of you and leave the near end of the lanes empty; now the ones dropped
- * are far up the river, in the fog.
+ * are far up the river, in the fog. Tiles in `current` (already on the river) get a head start so
+ * the set doesn't churn as you scroll.
  */
-export function tilesFor(manifest: BulkManifest | null, range: YearRange): number[] {
+export function tilesFor(manifest: BulkManifest | null, range: YearRange, current: Iterable<number> = []): number[] {
   if (!manifest) return [];
   const span = range.to - range.from;
   const overlaps = (t: BulkTileInfo) => t.to >= range.from && t.from <= range.to;
   const mid = range.focus ?? (range.from + range.to) / 2;
+  // Tiles already on the river count as a little nearer, so small moves don't swap tiles in and
+  // out at the edge of the cap (each swap rebuilds the river's data).
+  const have = new Set(current);
+  const dist = (t: BulkTileInfo) => Math.abs((t.from + t.to) / 2 - mid) * (have.has(t.index) ? KEEP_BIAS : 1);
   const out = manifest.tiles.filter((t) => t.tier === 0).map((t) => t.index);
   for (const tier of [1, 2] as const) {
     if (span > TIER_SPAN[tier]) break;
@@ -87,7 +94,7 @@ export function tilesFor(manifest: BulkManifest | null, range: YearRange): numbe
     if (room <= 0) break;
     const tiles = manifest.tiles
       .filter((t) => t.tier === tier && overlaps(t))
-      .sort((a, b) => Math.abs((a.from + a.to) / 2 - mid) - Math.abs((b.from + b.to) / 2 - mid));
+      .sort((a, b) => dist(a) - dist(b));
     out.push(...tiles.slice(0, room).map((t) => t.index));
   }
   return out.sort((a, b) => a - b);
