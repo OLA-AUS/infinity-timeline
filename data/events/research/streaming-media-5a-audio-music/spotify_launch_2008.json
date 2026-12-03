@@ -5,18 +5,21 @@
   "summary": "Spotify launched its music streaming service in Europe in 2008, according to its own SEC registration statement.",
   "field": "technology",
   "date": {
-    "earliest": 2008,
-    "latest": 2009,
-    "best": 2008.5,
-    "precision": "year",
+    "earliest": 2008.765027,
+    "latest": 2008.76776,
+    "best": 2008.766393,
+    "precision": "day",
     "method": "documented",
     "sources": [
-      "src_spotify_f1_2018"
+      "src_spotify_f1_2018",
+      "src_f_rsms_spotify_2008"
     ]
   },
-  "topicIds": [],
+  "topicIds": [
+    "streaming_artist_pay"
+  ],
   "place": "Sweden and other European markets",
-  "dateNote": "F-1 (p. 1) says 'When we launched our Service in 2008', which settles the year against Britannica's 2009. October 2008 (7 Oct) comes from secondary sources not opened here, so precision is kept at year.",
+  "dateNote": "7 Oct 2008: a Spotify engineer's blog post of that day quotes the company's press release ('Spotify will launch on October 7th 2008' in eight European countries; src_f_rsms_spotify_2008, company-sourced). The F-1 (src_spotify_f1_2018) gives only 2008, against Britannica's 2009. Contemporary headlines called the launch a public beta.",
   "tags": [
     "music",
     "streaming"
@@ -24,6 +27,7 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "streaming-media-5a-audio-music",
-    "researchedAt": "2026-11-30"
+    "researchedAt": "2026-11-30",
+    "manualEdits": true
   }
 }

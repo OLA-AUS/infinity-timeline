@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_cd_shipments_peak_2000",
+  "title": "US CD album shipments reach their high point in 2000 (RIAA)",
+  "summary": "RIAA's 2005 year-end table puts US CD album shipments at 942.5 million units, worth $13,214.5 million at retail list value, in 2000. That is the highest year in the table's 1995-2005 run; 1999 reads about 939 million units. These are industry-reported manufacturer shipments net of returns, valued at recommended or estimated list price, not consumer sales. The 1999-to-2000 gain is under 1%, so 2000 is a narrow peak over 1999 in units.",
+  "field": "economics",
+  "date": {
+    "earliest": 2000,
+    "latest": 2001,
+    "best": 2000.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_f_riaa_2005_yearend_crb"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Calendar-year RIAA shipment data. Basis: units and retail list value of manufacturers' shipments, net after returns; RIAA later moved to a wholesale basis for physical formats (see riaa_2025_vinyl_cd_wholesale). The DCMS Committee (HC 50 para 15, citing ERA evidence) and the IPO report (p. 23, citing IFPI) date the global CD/recorded-music peak to 2001. That is a different geography and measure, not a contradiction of the US unit peak in 2000.",
+  "tags": [
+    "CD",
+    "RIAA",
+    "industry-reported",
+    "shipments",
+    "retail-value-basis",
+    "physical media"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "streaming-media-5a-audio-music",
+    "researchedAt": "2026-12-02"
+  }
+}
