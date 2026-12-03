@@ -17,7 +17,7 @@ Imported 3 Dec 2026: 12 new sources (+3 added by review), 20 events, 3 topics, 1
 - No opened source says the Christchurch or El Paso attackers cited the "great replacement"; Buffalo's federal complaint (rifle inscription) is snippet-only. Event texts don't claim it.
 - Carlson's 8 Apr 2021 words, the ADL letter, Lachlan Murdoch's reply, the NYT "American Nationalist" counts: snippet-only.
 - Biden 2015 exact words (C-SPAN, 17 Feb 2015 summit).
-- US Census 2020 57.8%, ONS 74.4%/81.7%, Eurostat 9.9%, Zemmour 7.07%, UN document symbol: held back.
+- US Census 2020 57.8%, ONS 74.4%/81.7%, Eurostat 9.9%, Zemmour 7.07%: held back. (UN report: the un.org PDF now 404s; source repointed to the UN Digital Library record, which gives ESA/P/WP.160, 21 Mar 2000, so the event date is now day-precise.)
 - Scholarship for `gr_topic_orchestrated` (Obaidi 2022, Ekman 2022, Freeman 1995, de Haas 2023) left for 13c.
 - `gr_claim_deliberate` (gr_topic_orchestrated) and `mig_claim_plot` (mig_topic_intent) are both Carlson's deliberate-change claim. Keep both for now; a later PR can merge the topics or cross-link the claims.
 - Wikidata Q-ids for the three attacks not set yet, so bulk copies may show twice until Run G adds them.
