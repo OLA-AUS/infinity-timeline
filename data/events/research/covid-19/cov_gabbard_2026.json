@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_gabbard_2026",
+  "title": "DNI Gabbard declassifies COVID-origins/Fauci files",
+  "summary": "On 18 June 2026 outgoing DNI Tulsi Gabbard released a tranche of declassified COVID-origins documents, titled by ODNI 'Fauci Funded Wuhan Lab Research That Sparked COVID'. Reporting noted the characterizations were ODNI's and not independently verified.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.460274,
+    "latest": 2026.463014,
+    "best": 2026.461644,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_gabbard_2026",
+      "src_cov_odni_pr_11_26"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "United States",
+  "dateNote": "18 June 2026.",
+  "tags": [
+    "odni",
+    "gabbard",
+    "declassification"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

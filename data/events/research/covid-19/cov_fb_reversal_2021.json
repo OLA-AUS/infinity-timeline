@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_fb_reversal_2021",
+  "title": "Facebook reverses the man-made-claim ban",
+  "summary": "On 26 May 2021 Facebook said that, in light of ongoing origin investigations and in consultation with public-health experts, it would no longer remove the claim that COVID-19 is man-made or manufactured.",
+  "field": "technology",
+  "date": {
+    "earliest": 2021.39726,
+    "latest": 2021.4,
+    "best": 2021.39863,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_meta_policy",
+      "src_cov_cnn_fb"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "links": [
+    {
+      "to": "cov_biden_90day_2021",
+      "type": "response_to",
+      "note": "The reversal came amid the reopened origins debate.",
+      "sources": [
+        "src_cov_cnn_fb"
+      ]
+    }
+  ],
+  "place": "United States (platform policy)",
+  "dateNote": "26 May 2021.",
+  "tags": [
+    "facebook",
+    "moderation",
+    "reversal"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

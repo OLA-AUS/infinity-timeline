@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_provincetown_mmwr_2021",
+  "title": "CDC MMWR on Provincetown outbreak",
+  "summary": "346 of 469 cases (74%) were fully vaccinated, with similar Ct values whatever the vaccination status.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2021.575342,
+    "latest": 2021.59726,
+    "best": 2021.586301,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_mmwr_provincetown"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_vax_efficacy"
+  ],
+  "place": "Massachusetts",
+  "dateNote": "Early release 30 Jul; issue 6 Aug.",
+  "tags": [
+    "transmission"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

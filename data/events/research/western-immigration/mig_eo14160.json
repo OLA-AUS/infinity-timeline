@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_eo14160",
+  "title": "Executive Order 14160 on birthright citizenship",
+  "summary": "The order directed federal agencies not to issue or accept citizenship documents for US-born children whose mother was unlawfully or temporarily present and whose father was neither a citizen nor a permanent resident. It applied only to births more than 30 days after the order.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.052055,
+    "latest": 2025.054795,
+    "best": 2025.053425,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_eo14160"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "mig_casa",
+      "type": "led_to",
+      "note": "The CASA syllabus states the suits sought to enjoin EO 14160.",
+      "sources": [
+        "src_mig_casa",
+        "src_mig_eo14160"
+      ]
+    },
+    {
+      "to": "mig_barbara",
+      "type": "led_to",
+      "note": "Trump v. Barbara (No. 25-365) reviewed EO 14160's constitutionality; the Barbara slip opinion was not opened in this part, so this link rests on the EO and the CASA opinion's account of the litigation; verify against the slip opinion in part 3.",
+      "sources": [
+        "src_mig_eo14160",
+        "src_mig_casa"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "Signed 20 Jan 2025; published in the Federal Register 29 Jan 2025 (90 FR 8449). Enjoined by lower courts and held unconstitutional in Trump v. Barbara (part 1, mig_barbara).",
+  "tags": [
+    "usa",
+    "birthright citizenship",
+    "executive order",
+    "fourteenth amendment"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-02"
+  }
+}

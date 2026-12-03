@@ -11,7 +11,8 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "mig_s_gov_medp"
+      "mig_s_gov_medp",
+      "src_mig_uksc_aaa"
     ]
   },
   "topicIds": [
@@ -24,6 +25,14 @@
       "note": "Final appeal in the judicial review brought by those facing removal.",
       "sources": [
         "mig_s_gov_medp"
+      ]
+    },
+    {
+      "to": "mig_rwanda_medp",
+      "type": "part_of",
+      "note": "Milestone in the UK–Rwanda scheme series (part 1).",
+      "sources": [
+        "src_mig_uksc_aaa"
       ]
     }
   ],

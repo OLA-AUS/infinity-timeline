@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_joint_statement_2021",
+  "title": "14-government joint statement on the WHO-convened study",
+  "summary": "On 30 March 2021 fourteen governments issued a statement expressing shared concerns about the study and calling for transparent, independent evaluation with full data access.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.241096,
+    "latest": 2021.243836,
+    "best": 2021.242466,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_joint_statement"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "links": [
+    {
+      "to": "cov_who_china_report_2021",
+      "type": "response_to",
+      "note": "Governments reacted to the joint study.",
+      "sources": [
+        "src_cov_joint_statement"
+      ]
+    }
+  ],
+  "place": "Washington / multilateral",
+  "dateNote": "30 March 2021.",
+  "tags": [
+    "governments",
+    "transparency",
+    "china"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

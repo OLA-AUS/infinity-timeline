@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_proximal_slack_2023",
+  "title": "Release of Proximal Origin authors' Slack messages and testimony",
+  "summary": "On 11 July 2023 the House Select Subcommittee released internal Slack messages and emails and heard Andersen and Garry, who defended the paper. Critics argued the private messages conflicted with the published conclusion.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.523288,
+    "latest": 2023.526027,
+    "best": 2023.524658,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_proximal_hearing",
+      "src_cov_pielke_slack"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "links": [
+    {
+      "to": "cov_proximal_origin_2020",
+      "type": "response_to",
+      "note": "The hearing examined the drafting of the 2020 paper.",
+      "sources": [
+        "src_cov_proximal_hearing"
+      ]
+    }
+  ],
+  "place": "Washington, D.C.",
+  "dateNote": "11 July 2023.",
+  "tags": [
+    "proximal_origin",
+    "congress",
+    "slack"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

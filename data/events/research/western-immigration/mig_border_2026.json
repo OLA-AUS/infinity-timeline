@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_border_2026",
+  "title": "DHS reports FY2026 Border Patrol apprehensions and CBP encounters",
+  "summary": "DHS reported preliminary FY2026 totals of 98,708 Border Patrol apprehensions between ports of entry at the Southwest border and 379,243 CBP encounters nationwide (apprehensions plus port-of-entry inadmissibles at all borders). DHS described both as historic lows; the figures are preliminary and government-reported.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.747945,
+    "latest": 2025.750685,
+    "best": 2025.749315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_menafn_ians_fy26"
+    ]
+  },
+  "end": {
+    "earliest": 2026.745205,
+    "latest": 2026.747945,
+    "best": 2026.746575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_menafn_ians_fy26"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Fiscal year 1 Oct 2025 – 30 Sep 2026; preliminary data announced by DHS/CBP on 16 Oct 2026. Primary release (dhs.gov) blocked; figures from syndicated IANS copy. 98,708 counts Southwest-border USBP apprehensions only; 379,243 counts all CBP encounters nationwide; the two must not be compared or summed. DHS's 'lowest in history' framing is contradicted by CBP's own Southwest Border Sectors series (FY1960–FY2018) and Pew Research Center (2 Feb 2026), which both list FY1968 at 96,641 (search text of cbp.gov and pewresearch.org; CBP PDF bot-blocked).",
+  "tags": [
+    "united_states",
+    "border",
+    "apprehensions",
+    "encounters",
+    "measurement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-03"
+  }
+}

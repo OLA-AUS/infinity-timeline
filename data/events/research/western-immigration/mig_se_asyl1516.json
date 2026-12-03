@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_se_asyl1516",
+  "title": "Migrationsverket reports asylum applications fell from 162,877 (2015) to 28,939 (2016)",
+  "summary": "Sweden's Migration Agency recorded 162,877 asylum applications in 2015 and 28,939 in 2016. These count applications lodged in Sweden, not arrivals or grants.",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.142466,
+    "latest": 2017.145205,
+    "best": 2017.143836,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_migv_ar2016"
+    ]
+  },
+  "topicIds": [],
+  "place": "Sweden",
+  "dateNote": "Date is the signing of the 2016 annual report. The figures cover calendar years 2015 and 2016. The agency attributes the fall to political measures, without separating the effect of Swedish measures from EU-level changes such as the March 2016 EU–Turkey statement.",
+  "tags": [
+    "sweden",
+    "asylum-applications",
+    "measurement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-03"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_patone_2022",
+  "title": "Patone et al. on myocarditis by age and sex",
+  "summary": "Overall risk was higher after infection, but in men under 40 more excess events followed Moderna dose 2.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2022.638356,
+    "latest": 2022.682192,
+    "best": 2022.660274,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_patone_circ"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_vax_safety"
+  ],
+  "place": "England",
+  "dateNote": "Online 22 Aug; issue 6 Sep.",
+  "tags": [
+    "myocarditis"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

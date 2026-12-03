@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_aea",
+  "title": "Proclamation 10903 invokes the Alien Enemies Act against Tren de Aragua",
+  "summary": "The President invoked the Alien Enemies Act of 1798 against Venezuelan nationals aged 14 or over found to be Tren de Aragua members who are not US citizens or permanent residents, directing their apprehension and removal. The proclamation frames the gang's activity in its own words as an 'invasion'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.19726,
+    "latest": 2025.2,
+    "best": 2025.19863,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_procl10903",
+      "src_mig_aarp"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "mig_aarp",
+      "type": "led_to",
+      "note": "A.A.R.P. opens by citing Proclamation 10903, 90 Fed. Reg. 13033, as the basis for the challenged removals.",
+      "sources": [
+        "src_mig_aarp",
+        "src_mig_procl10903"
+      ]
+    },
+    {
+      "to": "mig_jgg",
+      "type": "led_to",
+      "note": "The per curiam concerns removals under Proclamation 10903 invoking the Alien Enemies Act.",
+      "sources": [
+        "mig_s_scotus_jgg"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "Signed 14 Mar 2025; published 20 Mar 2025 (90 FR 13033).",
+  "tags": [
+    "usa",
+    "alien enemies act",
+    "venezuela",
+    "removal",
+    "proclamation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-02"
+  }
+}

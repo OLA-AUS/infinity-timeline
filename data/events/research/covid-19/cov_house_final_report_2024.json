@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_house_final_report_2024",
+  "title": "House Select Subcommittee final report",
+  "summary": "The Select Subcommittee's majority final report, released in December 2024, concluded that COVID-19 most likely emerged from a laboratory-related incident in Wuhan. The Democratic minority issued a response report describing both hypotheses as plausible.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.918033,
+    "latest": 2024.920765,
+    "best": 2024.919399,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_gabbard_2026"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "Washington, D.C.",
+  "dateNote": "Majority report released 2 Dec 2024 (markup 4 Dec 2024). Primary PDF and the minority report were surfaced by a research subagent but not independently opened — see manual check.",
+  "tags": [
+    "congress",
+    "final_report",
+    "lab_origin"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

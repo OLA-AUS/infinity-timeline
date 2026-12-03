@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_who_china_report_2021",
+  "title": "Joint WHO–China study report published",
+  "summary": "The WHO-convened joint study with China, published 30 March 2021, rated a laboratory incident the least likely of four scenarios and favoured zoonotic introduction, directly or via an intermediate host.",
+  "field": "science",
+  "date": {
+    "earliest": 2021.241096,
+    "latest": 2021.243836,
+    "best": 2021.242466,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_who_china_report_tedros",
+      "src_cov_science_sago"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "Wuhan / Geneva",
+  "dateNote": "30 March 2021.",
+  "tags": [
+    "who",
+    "china",
+    "origins_report"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

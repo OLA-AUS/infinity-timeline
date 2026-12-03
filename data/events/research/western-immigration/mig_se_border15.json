@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_se_border15",
+  "title": "Sweden reintroduces temporary internal border controls",
+  "summary": "On 12 Nov 2015 the Swedish government reintroduced border control at internal Schengen borders from 12:00, initially until 21 Nov 2015, after a request from Migrationsverket during record asylum arrivals. The controls were repeatedly extended; Xinhua and Reuters (5 Nov 2026), citing the Swedish government, report a further six-month period from 12 Nov 2026 to 11 May 2027, now justified by Russia-related hybrid threats rather than migration.",
+  "field": "politics",
+  "date": {
+    "earliest": 2015.863014,
+    "latest": 2015.865753,
+    "best": 2015.864384,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_rir2016_26"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "mig_se_idcheck16",
+      "type": "led_to",
+      "note": "Spot checks at the border from Nov 2015 were followed by mandatory carrier ID checks from 4 Jan 2016.",
+      "sources": [
+        "src_mig_rir2016_26",
+        "src_mig_thelocal_idcheck16"
+      ]
+    }
+  ],
+  "place": "Sweden (Öresund crossings and southern/western ports)",
+  "dateNote": "The government decision and start were on the same day, 12 Nov 2015. As of 3 Dec 2026 the controls are reported in force until 11 May 2027 (Xinhua and Reuters, 5 Nov 2026, citing a Swedish government statement); this was not verified from a primary source in this run (see openQuestions).",
+  "tags": [
+    "sweden",
+    "schengen",
+    "border-control",
+    "2015-asylum-crisis"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-03"
+  }
+}

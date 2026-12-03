@@ -1,0 +1,376 @@
+{
+  "bundle": "western-immigration",
+  "researchedAt": "2026-12-03",
+  "scope": "delta: Run I part 5 (final) — US border proclamation and AEA venue ruling, Barbara line-up correction, FY2026 border figures, UK–Rwanda treaty, Immigration Skills Charge rise, Italy–Albania opening and AG opinion, Denmark EU shift, Rwanda claimants, MSF claim, census evidence; consolidated manual-check list for Run I",
+  "sources": [
+    {
+      "id": "src_mig_procl10886",
+      "title": "Proclamation 10886 of January 20, 2025: Declaring a National Emergency at the Southern Border of the United States (90 FR 8327–8329, FR Doc. 2025-01948)",
+      "type": "primary_document",
+      "authors": [
+        "Donald J. Trump"
+      ],
+      "publisher": "Office of the Federal Register (GovInfo)",
+      "publishedAt": 2025,
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-29/pdf/2025-01948.pdf",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Official Federal Register text, opened in full. Executive branch document; states the President's own characterisation (uses the word 'invasion'). Does not mention Executive Order 14159. Revokes Proclamation 10142 (2021)."
+    },
+    {
+      "id": "src_mig_menafn_ians_fy26",
+      "title": "US Reports Record-Low Border Apprehensions (IANS wire, Washington, Oct 17)",
+      "type": "journalism",
+      "authors": [
+        "IANS"
+      ],
+      "publisher": "MENAFN (syndicating Indo-Asian News Service)",
+      "publishedAt": 2026,
+      "url": "https://menafn.com/1111822655/US-Reports-Record-Low-Border-Apprehensions",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Syndicated wire rewrite of the DHS/CBP release of 16 Oct 2026; used because dhs.gov blocked automated fetches. Page opened but only metadata extracted; the figures 98,708 and 379,243 were read from the search-result text of this same URL and match five other copies. Reports DHS's claims, not an independent count."
+    },
+    {
+      "id": "src_mig_ts20_2024_rwanda",
+      "title": "Agreement between the UK and Rwanda for the Provision of an Asylum Partnership (Kigali, 5 December 2023), Treaty Series No. 20 (2024), CP 1078",
+      "type": "primary_document",
+      "authors": [
+        "Government of the United Kingdom",
+        "Government of the Republic of Rwanda"
+      ],
+      "publisher": "Foreign, Commonwealth and Development Office (GOV.UK)",
+      "publishedAt": 2024,
+      "url": "https://assets.publishing.service.gov.uk/media/662f6eb4ce557c60ed19ad14/TS_20.2024_UK_Rwanda_Agreement_Provision_Asylum_Partnership_Shared_International_Commitments_Protection_Refugees_Migrants.pdf",
+      "isbn": "978-1-5286-4864-6",
+      "doi": null,
+      "funders": [],
+      "notes": "Official treaty text, cover and preamble opened. States entry into force 25 April 2024 and prior publication as Rwanda No.1 (2023) 'CP 944'; the Home Office statutory statement and Lords Library cite CP 994 — discrepancy unresolved. Government document; states the parties' aims, not effects."
+    },
+    {
+      "id": "src_mig_isc_regs25",
+      "title": "The Immigration Skills Charge (Amendment) Regulations 2025 (draft SI, ISBN 978-0-348-27558-2)",
+      "type": "primary_document",
+      "authors": [
+        "Home Office"
+      ],
+      "publisher": "legislation.gov.uk (King's Printer)",
+      "publishedAt": 2025,
+      "url": "https://www.legislation.gov.uk/ukdsi/2025/9780348275582",
+      "isbn": "978-0-348-27558-2",
+      "doi": null,
+      "funders": [],
+      "notes": "Draft SI page opened (metadata and navigation extracted). Explanatory note in search-result text of the same page: regulation 2(3) raises sponsor charges by 32%, in force 16 December 2025. Made SI number 2025/1078 appears only in secondary sources."
+    },
+    {
+      "id": "src_mig_curia_cp260064",
+      "title": "Press Release No 64/26: Advocate General Emiliou — the Italy-Albania Protocol is compatible with EU legislation on return and asylum procedures, provided that migrants' rights are fully protected (Case C-414/25)",
+      "type": "primary_document",
+      "authors": [
+        "Court of Justice of the European Union, Press and Information Unit"
+      ],
+      "publisher": "Court of Justice of the European Union",
+      "publishedAt": 2026,
+      "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-04/cp260064en.pdf",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened in full. Unofficial press document; the AG opinion is non-binding and the release states judgment will be given later. Independent judicial body, not a party."
+    },
+    {
+      "id": "src_mig_rferl_albania24",
+      "title": "Migrants Return From Albania To Italy After Court Ruling",
+      "type": "journalism",
+      "authors": [
+        "RFE/RL's Kosovo Service"
+      ],
+      "publisher": "Radio Free Europe/Radio Liberty",
+      "publishedAt": 2024,
+      "url": "https://www.rferl.org/a/italy-albania-migrants-asylum-return/33164744.html",
+      "isbn": null,
+      "doi": null,
+      "funders": [
+        "United States Agency for Global Media (US Congress appropriation)"
+      ],
+      "notes": "Page opened; description confirms 12 migrants returned to Italy on 19 Oct 2024 after a Rome court ruling. Detail (16 transferred on 16 Oct; 4 returned earlier for health or as minors; ruling of 18 Oct) read from search-result text of the same URL. RFE/RL is US-government funded."
+    },
+    {
+      "id": "src_mig_ktpress_dk23",
+      "title": "Denmark Postpones Talks On Asylum Centers In Africa",
+      "type": "journalism",
+      "authors": [
+        "Daniel Sabiiti"
+      ],
+      "publisher": "KT Press (Kigali)",
+      "publishedAt": 2023,
+      "url": "https://www.ktpress.rw/2023/01/denmark-postpones-talks-on-asylum-centers-in-africa/",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Rwandan private news outlet; page opened (metadata, dated 26 Jan 2023). Relays Dybvad's Altinget interview; Rwanda was the counterparty, so the outlet has a national stake in the story."
+    },
+    {
+      "id": "src_mig_gdp_dk23",
+      "title": "Denmark Pauses Plans to Outsource Asylum Processing to Rwanda (30 January 2023)",
+      "type": "journalism",
+      "authors": [
+        "Global Detention Project"
+      ],
+      "publisher": "Global Detention Project (Geneva)",
+      "publishedAt": 2023,
+      "url": "https://www.globaldetentionproject.org/30-january-2023-denmark",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Geneva-based non-profit research centre critical of immigration detention; funders not checked this run. Page opened (metadata); cites Altinget, 25 Jan 2023, and refers to the 9 Sep 2022 Denmark–Rwanda joint statement."
+    },
+    {
+      "id": "src_mig_msf_17jun16",
+      "title": "EU States' dangerous approach to migration places asylum in jeopardy worldwide (press release, 17 June 2016)",
+      "type": "primary_document",
+      "authors": [
+        "Médecins Sans Frontières"
+      ],
+      "publisher": "MSF International",
+      "publishedAt": 2016,
+      "url": "https://msf.org/eu-states-dangerous-approach-migration-places-asylum-jeopardy-worldwide",
+      "isbn": null,
+      "doi": null,
+      "funders": [
+        "Private donors (92% of MSF activities per the release)"
+      ],
+      "notes": "Advocacy/humanitarian organisation statement; page opened (metadata and lead quote). Funding per the release (search-result text of same URL): 2015 funds of EUR 19m from EU institutions and EUR 37m from member states, about 8%, now refused. Claimant, not independent evidence."
+    },
+    {
+      "id": "src_mig_lawsoc_bsaib08",
+      "title": "Written evidence submitted by the Law Society of England and Wales to the Border Security, Asylum and Immigration Bill Committee (BSAIB08)",
+      "type": "primary_document",
+      "authors": [
+        "The Law Society of England and Wales"
+      ],
+      "publisher": "UK Parliament, House of Commons Public Bill Committee",
+      "publishedAt": 2025,
+      "url": "https://publications.parliament.uk/pa/cm5901/cmpublic/BorderSecurityAsylumImmigration/memo/BSAIB08.htm",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened in full. Professional body with more than 200,000 members across England and Wales (Law Society Governance Handbook, search text; BSAIB08 para 1 says it represents 200,000 solicitors); funding (largely members' fees) not verified this run. Opposed the Safety of Rwanda Act throughout its passage; claimant with a professional stake in legal-aid and rule-of-law questions."
+    },
+    {
+      "id": "src_mig_aj_starmer24",
+      "title": "Keir Starmer says scrapping UK's Rwanda migrant deportation plan",
+      "type": "journalism",
+      "authors": [
+        "Al Jazeera and news agencies"
+      ],
+      "publisher": "Al Jazeera",
+      "publishedAt": 2024,
+      "url": "https://www.aljazeera.com/news/2024/7/6/keir-starmer-says-scrapping-uks-rwanda-migrant-deportation-plan",
+      "isbn": null,
+      "doi": null,
+      "funders": [
+        "State of Qatar (Al Jazeera Media Network)"
+      ],
+      "notes": "Agency-based report dated 6 Jul 2024; page opened (metadata). Braverman quote read from search-result text of the same URL and matches AP copies (US News, Medicine Hat News). Al Jazeera is Qatari state-funded."
+    },
+    {
+      "id": "src_mig_census_cb23189",
+      "title": "U.S. Population Projected to Begin Declining in Second Half of Century (CB23-189)",
+      "type": "primary_document",
+      "authors": [
+        "U.S. Census Bureau"
+      ],
+      "publisher": "U.S. Census Bureau",
+      "publishedAt": 2023,
+      "url": "https://www.census.gov/newsroom/press-releases/2023/population-projections.html",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; metadata confirms title and 9 Nov 2023 date, and the official meta-description states the population is projected to reach a high of nearly 370 million in 2080 before edging down to 366 million in 2100. Search text of the same release adds a low-immigration scenario peaking around 346 million in 2043 (319 million in 2100) and a zero-immigration scenario of 226 million in 2100. Body text did not extract, so the absence of a majority-minority crossover year is unverified."
+    },
+    {
+      "id": "src_mig_census_p251144",
+      "title": "Demographic Turning Points for the United States: Population Projections for 2020 to 2060 (P25-1144)",
+      "type": "primary_document",
+      "authors": [
+        "Jonathan Vespa",
+        "Lauren Medina",
+        "David M. Armstrong"
+      ],
+      "publisher": "U.S. Census Bureau",
+      "publishedAt": 2020,
+      "url": "https://www.census.gov/content/dam/Census/library/publications/2020/demo/p25-1144.pdf",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Issued March 2018, revised February 2020; pp. 1–5 opened. Based on 2017 National Population Projections (cohort-component method). Page 7 (reported 2045 crossover) was not reached in extraction."
+    }
+  ],
+  "events": [
+    {
+      "id": "mig_procl10886",
+      "title": "Proclamation 10886 declares a national emergency at the US southern border",
+      "summary": "President Trump declared a national emergency at the southern border under the National Emergencies Act, ordering military support to DHS, additional barriers and a review of possible Insurrection Act use. It revoked the 2021 proclamation that had ended the previous border emergency.",
+      "field": "politics",
+      "kind": "law",
+      "date": {
+        "earliest": "2025-01-20",
+        "latest": "2025-01-20",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "Signed 20 January 2025; published in the Federal Register on 29 January 2025 (90 FR 8327). The 'invasion' framing is the proclamation's own wording. A January 2026 continuation notice was seen only in search results.",
+      "place": "United States",
+      "wikidata": null,
+      "sources": [
+        "src_mig_procl10886"
+      ],
+      "tags": [
+        "united_states",
+        "border",
+        "national_emergency",
+        "executive_action"
+      ]
+    },
+    {
+      "id": "mig_border_2026",
+      "title": "DHS reports FY2026 Border Patrol apprehensions and CBP encounters",
+      "summary": "DHS reported preliminary FY2026 totals of 98,708 Border Patrol apprehensions between ports of entry at the Southwest border and 379,243 CBP encounters nationwide (apprehensions plus port-of-entry inadmissibles at all borders). DHS described both as historic lows; the figures are preliminary and government-reported.",
+      "field": "politics",
+      "kind": "milestone",
+      "date": {
+        "earliest": "2025-10-01",
+        "latest": "2025-10-01",
+        "precision": "day"
+      },
+      "end": {
+        "earliest": "2026-09-30",
+        "latest": "2026-09-30",
+        "precision": "day"
+      },
+      "dateNote": "Fiscal year 1 Oct 2025 – 30 Sep 2026; preliminary data announced by DHS/CBP on 16 Oct 2026. Primary release (dhs.gov) blocked; figures from syndicated IANS copy. 98,708 counts Southwest-border USBP apprehensions only; 379,243 counts all CBP encounters nationwide; the two must not be compared or summed. DHS's 'lowest in history' framing is contradicted by CBP's own Southwest Border Sectors series (FY1960–FY2018) and Pew Research Center (2 Feb 2026), which both list FY1968 at 96,641 (search text of cbp.gov and pewresearch.org; CBP PDF bot-blocked).",
+      "place": "United States",
+      "wikidata": null,
+      "sources": [
+        "src_mig_menafn_ians_fy26"
+      ],
+      "tags": [
+        "united_states",
+        "border",
+        "apprehensions",
+        "encounters",
+        "measurement"
+      ]
+    },
+    {
+      "id": "mig_rwanda_treaty",
+      "title": "UK and Rwanda sign asylum partnership treaty in Kigali",
+      "summary": "The UK and Rwanda signed a treaty putting the 2022 asylum partnership on a binding legal footing, responding to the UK Supreme Court's judgment of 15 November 2023. It entered into force on 25 April 2024.",
+      "field": "politics",
+      "kind": "law",
+      "date": {
+        "earliest": "2023-12-05",
+        "latest": "2023-12-05",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "Signed 5 Dec 2023; laid before Parliament 6 Dec 2023 as Rwanda No. 1 (2023); in force 25 Apr 2024 (Treaty Series No. 20 (2024), CP 1078). The TS PDF gives the earlier Command Paper as CP 944; other official sources give CP 994.",
+      "place": "Kigali, Rwanda",
+      "wikidata": null,
+      "sources": [
+        "src_mig_ts20_2024_rwanda"
+      ],
+      "tags": [
+        "united_kingdom",
+        "rwanda",
+        "asylum",
+        "treaty",
+        "offshoring"
+      ]
+    },
+    {
+      "id": "mig_uk_isc25",
+      "title": "UK Immigration Skills Charge raised by 32%",
+      "summary": "Regulations amending the 2017 Immigration Skills Charge Regulations raised the charges paid by employers sponsoring skilled workers by 32%, the first increase since the charge began in 2017. The rise implemented a commitment in the May 2025 immigration White Paper.",
+      "field": "economics",
+      "kind": "law",
+      "date": {
+        "earliest": "2025-12-16",
+        "latest": "2025-12-16",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "In force 16 December 2025 per the draft SI's commencement provision; draft laid 15 October 2025. Made SI number (2025/1078) from secondary sources only.",
+      "place": "United Kingdom",
+      "wikidata": null,
+      "sources": [
+        "src_mig_isc_regs25"
+      ],
+      "tags": [
+        "united_kingdom",
+        "work_visas",
+        "employer_levy",
+        "skills"
+      ]
+    },
+    {
+      "id": "mig_italb_open",
+      "title": "First migrants taken to Italy's centres in Albania; Rome court refuses to validate detentions",
+      "summary": "Italy's centres at Shengjin and Gjader began operating in October 2024, and an Italian navy ship brought the first 16 men there on 16 October. On 18 October a Rome court declined to validate the detention of the remaining 12, citing an October 2024 EU Court of Justice ruling on safe countries of origin, and they were returned to Italy on 19 October.",
+      "field": "politics",
+      "kind": "milestone",
+      "date": {
+        "earliest": "2024-10-11",
+        "latest": "2024-10-16",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "Range: centres declared ready around 11 Oct 2024 (AP report, search text only); first arrivals 16 Oct 2024; Rome ruling 18 Oct; return 19 Oct. Four of the 16 had already been sent to Italy (two minors, two health cases).",
+      "place": "Shengjin and Gjader, Albania",
+      "wikidata": null,
+      "sources": [
+        "src_mig_rferl_albania24"
+      ],
+      "tags": [
+        "italy",
+        "albania",
+        "offshore_processing",
+        "courts"
+      ]
+    },
+    {
+      "id": "mig_dk_eushift",
+      "title": "Denmark pauses bilateral Rwanda talks in favour of an EU-level approach",
+      "summary": "Denmark's new government said it was not negotiating a Danish reception centre in Rwanda and would instead pursue external processing with other EU states. Minister Kaare Dybvad Bek said the ambition was unchanged and Rwanda remained a fallback.",
+      "field": "politics",
+      "kind": "other",
+      "date": {
+        "earliest": "2023-01-25",
+        "latest": "2023-01-25",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "Interview published by Altinget on 25 Jan 2023; reported by KT Press on 26 Jan and Global Detention Project on 30 Jan 2023.",
+      "place": "Denmark",
+      "wikidata": null,
+      "sources": [
+        "src_mig_ktpress_dk23",
+        "src_mig_gdp_dk23"
+      ],
+      "tags": [
+        "denmark",
+        "rwanda",
+        "asylum",
+        "externalisation",
+        "eu"
+      ]
+    }
+  ],
+  "links": [],
+  "groups": [],
+  "topics": [],
+  "claims": [],
+  "openQuestions": []
+}

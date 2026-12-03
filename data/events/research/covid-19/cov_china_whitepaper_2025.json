@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_china_whitepaper_2025",
+  "title": "China's State Council white paper on COVID-19 origins",
+  "summary": "On 30 April 2025 China's State Council Information Office issued a white paper that argued substantial evidence pointed to a possible US origin and criticised the US response, responding to the White House page. It restated the 2021 WHO–China 'extremely unlikely' finding on a lab leak.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.326027,
+    "latest": 2025.328767,
+    "best": 2025.327397,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_gulf_merkel",
+      "src_cov_china_whitepaper",
+      "src_cov_malaymail_whitepaper"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "links": [
+    {
+      "to": "cov_whitehouse_lableak_2025",
+      "type": "response_to",
+      "note": "The white paper explicitly responds to the 18 Apr 2025 White House page.",
+      "sources": [
+        "src_cov_gulf_merkel"
+      ]
+    }
+  ],
+  "place": "China",
+  "dateNote": "30 April 2025. White paper text surfaced by a research subagent but not independently opened — see manual check.",
+  "tags": [
+    "china",
+    "white_paper",
+    "us_origin"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

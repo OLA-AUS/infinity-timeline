@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_small_ep_2022",
+  "title": "Pfizer's Janine Small answers European Parliament on transmission",
+  "summary": "Asked by MEP Rob Roos whether transmission was tested before market entry, Small said no. Fact-checkers noted the trials were never designed to test it.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2022.772603,
+    "latest": 2022.775342,
+    "best": 2022.773973,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_politifact_small",
+      "src_cov_fullfact_small",
+      "src_cov_rmit_small"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_vax_efficacy"
+  ],
+  "place": "European Parliament",
+  "tags": [
+    "transmission"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

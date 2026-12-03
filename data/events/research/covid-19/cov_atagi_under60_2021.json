@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_atagi_under60_2021",
+  "title": "ATAGI prefers Pfizer for under-60s",
+  "summary": "ATAGI raised the age to under 60, citing higher observed TTS risk and severity in 50-59 year-olds.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2021.457534,
+    "latest": 2021.460274,
+    "best": 2021.458904,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_atagi_jun2021"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_vax_safety"
+  ],
+  "place": "Australia",
+  "tags": [
+    "tts"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

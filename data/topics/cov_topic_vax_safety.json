@@ -1,0 +1,215 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cov_topic_vax_safety",
+  "title": "Vaccine safety",
+  "question": "How safe were they?",
+  "summary": "Regulators confirmed rare serious harms and adjusted labels and age advice. Critics dispute the size of the risks for young people.",
+  "eventIds": [
+    "cov_acip_myocarditis_2021",
+    "cov_fda_myocarditis_warning_2021",
+    "cov_nordic_moderna_2021",
+    "cov_mevorach_nejm_2021",
+    "cov_patone_2022",
+    "cov_ema_az_tts_2021",
+    "cov_jcvi_under30_2021",
+    "cov_atagi_under50_2021",
+    "cov_jcvi_under40_2021",
+    "cov_atagi_under60_2021",
+    "cov_tga_tts_total_2022"
+  ],
+  "claims": [
+    {
+      "id": "cov_claim_safe_root",
+      "text": "Serious adverse effects are very rare and benefits outweigh risks.",
+      "claimant": {
+        "id": "claimant_european_medicines_agency",
+        "name": "European Medicines Agency",
+        "kind": "government",
+        "description": "EU regulator",
+        "source": "src_cov_stat_ema_az"
+      },
+      "madeAt": 2021,
+      "steelman": "Surveillance caught and labelled rare harms, and advice was adjusted where the balance shifted.",
+      "falsifiableBy": "Vaccine harm exceeding prevented severe COVID-19 in an age group.",
+      "evidence": [
+        {
+          "id": "cov_claim_safe_root_ev1",
+          "sourceId": "src_cov_who_di_tts",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "TTS listed as 'very rare'. (EU section)"
+        },
+        {
+          "id": "cov_claim_safe_root_ev2",
+          "sourceId": "src_cov_patone_circ",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Myocarditis risk 'is greater after SARS-CoV-2 infection than after COVID-19 vaccination' (Conclusions)"
+        },
+        {
+          "id": "cov_claim_safe_root_ev3",
+          "sourceId": "src_cov_atagi_jun2021",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "'a higher risk and observed severity' of TTS in 50-59 year-olds. (Summary)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_safe_myocarditis",
+      "parentClaimId": "cov_claim_safe_root",
+      "stance": "refines",
+      "text": "mRNA vaccines cause myocarditis, concentrated in young males after dose 2 and higher with Moderna.",
+      "claimant": {
+        "id": "claimant_u_s_food_and_drug_administration",
+        "name": "U.S. Food and Drug Administration",
+        "kind": "government",
+        "description": "US regulator",
+        "source": "src_cov_fda_jun25"
+      },
+      "madeAt": 2021,
+      "steelman": "Passive reports, Israeli and Nordic surveillance and English data all show the same pattern.",
+      "falsifiableBy": "Controlled studies showing no excess myocarditis.",
+      "evidence": [
+        {
+          "id": "cov_claim_safe_myocarditis_ev1",
+          "sourceId": "src_cov_fda_jun25",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'increased risks of myocarditis and pericarditis, particularly following the second dose' (bullet 1)"
+        },
+        {
+          "id": "cov_claim_safe_myocarditis_ev2",
+          "sourceId": "src_cov_mevorach_nejm",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'approximately 1 of 6637 male recipients' (16-19, dose 2). (Discussion)"
+        },
+        {
+          "id": "cov_claim_safe_myocarditis_ev3",
+          "sourceId": "src_cov_aljazeera_nordic",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Sweden: link 'especially clear when it comes to Moderna's vaccine Spikevax' (para 3)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_safe_youngmen",
+      "parentClaimId": "cov_claim_safe_myocarditis",
+      "stance": "opposes",
+      "text": "For young men, myocarditis risk after some mRNA doses exceeded the risk from infection.",
+      "claimant": {
+        "id": "claimant_martina_patone_et_al",
+        "name": "Martina Patone et al.",
+        "kind": "institution",
+        "description": "Circulation 2022 authors",
+        "source": "src_cov_patone_circ"
+      },
+      "madeAt": 2022,
+      "steelman": "In men under 40, excess myocarditis after Moderna dose 2 was about six times that after a positive test.",
+      "falsifiableBy": "Infection-associated risk exceeding vaccine risk in men under 40 for all doses.",
+      "evidence": [
+        {
+          "id": "cov_claim_safe_youngmen_ev1",
+          "sourceId": "src_cov_patone_circ",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'97 [95% CI, 91-99] versus 16 [95% CI, 12-18]' per million. (Results)"
+        },
+        {
+          "id": "cov_claim_safe_youngmen_ev2",
+          "sourceId": "src_cov_arxiv_patone_critique",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Preprint: 'the use of “infection” is misleading' (Limitations)"
+        },
+        {
+          "id": "cov_claim_safe_youngmen_ev3",
+          "sourceId": "src_cov_malaymail_moderna",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Moderna: risk 'substantially increased for those who contract Covid-19' (statement)"
+        },
+        {
+          "id": "cov_claim_safe_youngmen_ev4",
+          "sourceId": "src_cov_reuters_fi",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Regulators: benefits 'continue to outweigh the risks'. (final para)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_safe_vaers",
+      "parentClaimId": "cov_claim_safe_root",
+      "stance": "opposes",
+      "text": "VAERS reports show the mRNA vaccines were more dangerous than officials acknowledged.",
+      "claimant": {
+        "id": "claimant_children_s_health_defense",
+        "name": "Children's Health Defense",
+        "kind": "institution",
+        "description": "US vaccine-sceptic advocacy group",
+        "source": "src_cov_chd_myocarditis"
+      },
+      "madeAt": 2021,
+      "steelman": "Over 1,300 reports accumulated within six months, and regulators did then add warnings and age limits.",
+      "falsifiableBy": "Verified incidence at background levels.",
+      "evidence": [
+        {
+          "id": "cov_claim_safe_vaers_ev1",
+          "sourceId": "src_cov_chd_myocarditis",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "'Of the 1,342 cases reported, 835 cases were attributed to Pfizer' (reports). (para 6)"
+        },
+        {
+          "id": "cov_claim_safe_vaers_ev2",
+          "sourceId": "src_cov_cnn_myocarditis",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "'CDC has confirmed about 300 of those cases' (para 4)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_safe_tts",
+      "parentClaimId": "cov_claim_safe_root",
+      "stance": "refines",
+      "text": "The AstraZeneca vaccine causes TTS, very rare but sometimes fatal, which justified age limits where alternatives existed.",
+      "claimant": {
+        "id": "claimant_australian_technical_advisory_group_on_immunisation",
+        "name": "Australian Technical Advisory Group on Immunisation",
+        "kind": "government",
+        "description": "Australian advisory body",
+        "source": "src_cov_atagi_jun2021"
+      },
+      "madeAt": 2021,
+      "steelman": "EMA listed TTS, and the UK and Australia counted cases and deaths. The balance shifted for younger people where case rates were low.",
+      "falsifiableBy": "TTS rates no higher than background.",
+      "evidence": [
+        {
+          "id": "cov_claim_safe_tts_ev1",
+          "sourceId": "src_cov_stat_ema_az",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'should be listed as very rare side effects' (para 2)"
+        },
+        {
+          "id": "cov_claim_safe_tts_ev2",
+          "sourceId": "src_cov_tga_oct2022",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'The total number of TTS cases reported in Australia is 173.' (Vaxzevria)"
+        },
+        {
+          "id": "cov_claim_safe_tts_ev3",
+          "sourceId": "src_cov_who_di_tts",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "GACVS: 'plausible but is not confirmed'. (WHO)"
+        }
+      ]
+    }
+  ]
+}

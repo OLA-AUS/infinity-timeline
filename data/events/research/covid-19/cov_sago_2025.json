@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_sago_2025",
+  "title": "WHO SAGO independent assessment published",
+  "summary": "On 27 June 2025 WHO's SAGO concluded the weight of available evidence suggests zoonotic spillover but could not rule out a laboratory-associated incident, and recorded data China had not shared, including 508 early patient sequences and upstream market-animal data.",
+  "field": "science",
+  "date": {
+    "earliest": 2025.484932,
+    "latest": 2025.487671,
+    "best": 2025.486301,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_sago",
+      "src_cov_science_sago"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "Geneva",
+  "dateNote": "27 June 2025.",
+  "tags": [
+    "who",
+    "sago",
+    "zoonosis",
+    "data_gaps"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

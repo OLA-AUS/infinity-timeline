@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_rwanda_treaty",
+  "title": "UK and Rwanda sign asylum partnership treaty in Kigali",
+  "summary": "The UK and Rwanda signed a treaty putting the 2022 asylum partnership on a binding legal footing, responding to the UK Supreme Court's judgment of 15 November 2023. It entered into force on 25 April 2024.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.926027,
+    "latest": 2023.928767,
+    "best": 2023.927397,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_ts20_2024_rwanda"
+    ]
+  },
+  "topicIds": [],
+  "place": "Kigali, Rwanda",
+  "dateNote": "Signed 5 Dec 2023; laid before Parliament 6 Dec 2023 as Rwanda No. 1 (2023); in force 25 Apr 2024 (Treaty Series No. 20 (2024), CP 1078). The TS PDF gives the earlier Command Paper as CP 944; other official sources give CP 994.",
+  "tags": [
+    "united_kingdom",
+    "rwanda",
+    "asylum",
+    "treaty",
+    "offshoring"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-03"
+  },
+  "links": [
+    {
+      "to": "mig_rwanda_medp",
+      "type": "part_of",
+      "note": "Treaty put the 2022 UK–Rwanda asylum partnership into binding form.",
+      "sources": [
+        "src_mig_ts20_2024_rwanda"
+      ]
+    }
+  ]
+}

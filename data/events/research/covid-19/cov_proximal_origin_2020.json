@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_proximal_origin_2020",
+  "title": "'The proximal origin of SARS-CoV-2' published",
+  "summary": "Andersen, Rambaut, Lipkin, Holmes and Garry published in Nature Medicine on 17 March 2020, arguing the virus was not a laboratory construct or deliberately manipulated. It became one of the most-cited origins papers.",
+  "field": "science",
+  "date": {
+    "earliest": 2020.20765,
+    "latest": 2020.210383,
+    "best": 2020.209016,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_proximal_origin"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "United States / journal",
+  "dateNote": "17 March 2020.",
+  "tags": [
+    "proximal_origin",
+    "andersen",
+    "natural_origin"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}
