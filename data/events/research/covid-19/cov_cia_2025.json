@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cia_2025",
+  "title": "CIA assesses a research-related origin more likely (low confidence)",
+  "summary": "On 25 January 2025 the CIA, having declassified an assessment under Director John Ratcliffe, judged with low confidence that a research-related origin was more likely than a natural origin, while stating both remain plausible.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.065753,
+    "latest": 2025.068493,
+    "best": 2025.067123,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cnn_cia",
+      "src_cov_wapo_cia"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "United States",
+  "dateNote": "25 January 2025; analysis reportedly ordered under the Biden administration.",
+  "tags": [
+    "cia",
+    "assessment",
+    "low_confidence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

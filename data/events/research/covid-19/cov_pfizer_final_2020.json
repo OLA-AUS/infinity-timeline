@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_pfizer_final_2020",
+  "title": "Pfizer/BioNTech final efficacy analysis",
+  "summary": "The companies reported 95% efficacy from 170 cases (162 placebo, 8 vaccine).",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.879781,
+    "latest": 2020.882514,
+    "best": 2020.881148,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_pfizer_final_pr"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_vax_efficacy"
+  ],
+  "links": [
+    {
+      "to": "cov_fda_eua_pfizer_2020",
+      "type": "led_to",
+      "note": "Data supported the EUA.",
+      "sources": [
+        "src_cov_fda_eua_pfizer"
+      ]
+    }
+  ],
+  "place": "USA",
+  "tags": [
+    "trial"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

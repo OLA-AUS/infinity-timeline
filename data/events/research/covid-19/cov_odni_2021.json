@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_odni_2021",
+  "title": "ODNI updated assessment (summary 27 Aug, full 29 Oct 2021)",
+  "summary": "The declassified assessment found both natural and lab-associated origins plausible. Four IC elements and the NIC assessed natural origin with low confidence; one element assessed a lab incident with moderate confidence; all judged it was not a bioweapon.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.652055,
+    "latest": 2021.654795,
+    "best": 2021.653425,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_odni_2021"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "United States",
+  "dateNote": "Summary released 27 Aug 2021; fuller declassified version 29 Oct 2021 (information through Aug 2021).",
+  "tags": [
+    "odni",
+    "assessment",
+    "confidence_levels"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

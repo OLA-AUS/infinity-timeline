@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_who_notification_2019",
+  "title": "WHO China Country Office informed of Wuhan pneumonia cluster",
+  "summary": "On 31 December 2019 the WHO China Country Office was informed of cases of pneumonia of unknown etiology in Wuhan. The causal agent was not yet identified.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2019.99726,
+    "latest": 2020,
+    "best": 2019.99863,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_who_don",
+      "src_cov_cdc_timeline"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "links": [
+    {
+      "to": "cov_wuhan_first_cases",
+      "type": "response_to",
+      "note": "WHO was notified after the Wuhan clusters appeared.",
+      "sources": [
+        "src_cov_who_don"
+      ]
+    }
+  ],
+  "place": "Wuhan, China",
+  "dateNote": "31 December 2019 per WHO.",
+  "tags": [
+    "who",
+    "notification"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

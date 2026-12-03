@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_market_closure_2020",
+  "title": "Huanan Seafood Wholesale Market closed",
+  "summary": "The Huanan market in Wuhan was closed on 1 January 2020 for environmental sanitation and disinfection. Some early patients were vendors or dealers at the market.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020,
+    "latest": 2020.002732,
+    "best": 2020.001366,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_who_sitrep1",
+      "src_cov_who_don",
+      "src_cov_cdc_timeline"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "links": [
+    {
+      "to": "cov_wuhan_first_cases",
+      "type": "response_to",
+      "note": "Market closed amid the outbreak.",
+      "sources": [
+        "src_cov_who_sitrep1"
+      ]
+    }
+  ],
+  "place": "Wuhan, China",
+  "dateNote": "1 January 2020 per WHO situation report 1 and WHO DON.",
+  "tags": [
+    "huanan_market",
+    "closure"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

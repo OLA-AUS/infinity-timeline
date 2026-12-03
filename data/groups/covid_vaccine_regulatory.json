@@ -1,0 +1,21 @@
+{
+  "$schema": "../schema/group.schema.json",
+  "id": "covid_vaccine_regulatory",
+  "title": "COVID-19 vaccine regulatory actions",
+  "description": "Authorisations, warnings, age restrictions and safety reports.",
+  "eventIds": [
+    "cov_mhra_pfizer_2020",
+    "cov_fda_eua_pfizer_2020",
+    "cov_fda_eua_moderna_2020",
+    "cov_comirnaty_approval_2021",
+    "cov_ema_az_tts_2021",
+    "cov_jcvi_under30_2021",
+    "cov_atagi_under50_2021",
+    "cov_jcvi_under40_2021",
+    "cov_atagi_under60_2021",
+    "cov_acip_myocarditis_2021",
+    "cov_fda_myocarditis_warning_2021",
+    "cov_nordic_moderna_2021",
+    "cov_tga_tts_total_2022"
+  ]
+}

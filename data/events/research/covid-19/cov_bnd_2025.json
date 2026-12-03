@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_bnd_2025",
+  "title": "Germany's BND 2020 assessment reported (80–95% lab)",
+  "summary": "In March 2025 Die Zeit and Süddeutsche Zeitung reported that Germany's BND had assessed in 2020, via 'Project Saaremaa', an 80–95% probability of a Wuhan lab origin. Former Chancellor Merkel denied covering up the finding.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.191781,
+    "latest": 2025.194521,
+    "best": 2025.193151,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_jtn_bnd",
+      "src_cov_wsws_bnd",
+      "src_cov_gulf_merkel"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "Germany",
+  "dateNote": "Underlying BND assessment dated 2020; media reporting 12 Mar 2025.",
+  "tags": [
+    "bnd",
+    "germany",
+    "assessment"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

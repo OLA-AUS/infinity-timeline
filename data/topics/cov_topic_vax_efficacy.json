@@ -1,0 +1,254 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cov_topic_vax_efficacy",
+  "title": "Vaccine efficacy",
+  "question": "How well did the vaccines work, and for whom?",
+  "summary": "Trials showed high short-term efficacy against symptomatic disease. Later data showed breakthrough infection and waning, while protection against severe disease held up better.",
+  "eventIds": [
+    "cov_pfizer_interim_2020",
+    "cov_pfizer_final_2020",
+    "cov_polack_nejm_2020",
+    "cov_baden_nejm_2020",
+    "cov_walensky_msnbc_2021",
+    "cov_cdc_walkback_2021",
+    "cov_provincetown_mmwr_2021",
+    "cov_andrews_nejm_2022",
+    "cov_small_ep_2022",
+    "cov_gazit_cid_2022",
+    "cov_lancet_reinfection_2023"
+  ],
+  "claims": [
+    {
+      "id": "cov_claim_eff_root",
+      "text": "The authorised vaccines were highly effective at preventing symptomatic COVID-19 and severe disease.",
+      "claimant": {
+        "id": "claimant_u_s_food_and_drug_administration",
+        "name": "U.S. Food and Drug Administration",
+        "kind": "government",
+        "description": "US regulator",
+        "source": "src_cov_prn_comirnaty"
+      },
+      "madeAt": 2021,
+      "steelman": "Two large placebo-controlled RCTs found about 94-95% efficacy, with nearly all severe cases in the placebo arms.",
+      "falsifiableBy": "Controlled data showing no reduction in severe disease or death.",
+      "evidence": [
+        {
+          "id": "cov_claim_eff_root_ev1",
+          "sourceId": "src_cov_pho_polack",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'95% protection against symptomatic COVID-19' (p.1)"
+        },
+        {
+          "id": "cov_claim_eff_root_ev2",
+          "sourceId": "src_cov_baden_nejm",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'94.1% efficacy at preventing Covid-19 illness, including severe disease.' (Abstract)"
+        },
+        {
+          "id": "cov_claim_eff_root_ev3",
+          "sourceId": "src_cov_arxiv_priors",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Preprint: interval for 75 or older ran from -13.1% to 100.0%. (Sec 4.2)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_eff_endpoint",
+      "parentClaimId": "cov_claim_eff_root",
+      "stance": "refines",
+      "text": "The pivotal trials measured symptomatic COVID-19, not transmission.",
+      "claimant": {
+        "id": "claimant_politifact",
+        "name": "PolitiFact",
+        "kind": "publication",
+        "description": "US fact-checker",
+        "source": "src_cov_politifact_small"
+      },
+      "madeAt": 2022,
+      "steelman": "Protocols counted symptomatic, confirmed cases, and transmission was left to later studies.",
+      "falsifiableBy": "A pre-authorisation protocol with a transmission endpoint.",
+      "evidence": [
+        {
+          "id": "cov_claim_eff_endpoint_ev1",
+          "sourceId": "src_cov_baden_nejm",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'primary end point was prevention of Covid-19 illness with onset at least 14 days after the second injection' (Abstract, Methods)"
+        },
+        {
+          "id": "cov_claim_eff_endpoint_ev2",
+          "sourceId": "src_cov_fullfact_small",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "EMA called transmission 'uncertain at approval'. (body)"
+        },
+        {
+          "id": "cov_claim_eff_endpoint_ev3",
+          "sourceId": "src_cov_rmit_small",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Trials 'never designed to measure the vaccine's effect on viral transmission' (verdict)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_eff_transmission_lie",
+      "parentClaimId": "cov_claim_eff_endpoint",
+      "stance": "opposes",
+      "text": "Because transmission was not tested before rollout, 'get vaccinated for others' and COVID passports lacked an evidential basis.",
+      "claimant": {
+        "id": "claimant_rob_roos",
+        "name": "Rob Roos",
+        "kind": "person",
+        "description": "Dutch MEP 2019-2024",
+        "source": "src_cov_fullfact_small"
+      },
+      "madeAt": 2022,
+      "steelman": "Passports rested on reduced transmission, which was unstudied at rollout, and Provincetown showed similar viral loads in vaccinated cases.",
+      "falsifiableBy": "Evidence of substantial transmission reduction that governments relied on when adopting passports.",
+      "evidence": [
+        {
+          "id": "cov_claim_eff_transmission_lie_ev1",
+          "sourceId": "src_cov_fullfact_small",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'an assumption by governments for which no evidence had been provided.' (Roos email)"
+        },
+        {
+          "id": "cov_claim_eff_transmission_lie_ev2",
+          "sourceId": "src_cov_politifact_small",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Small: 'did we know about stopping immunization before it entered the market … no' (body)"
+        },
+        {
+          "id": "cov_claim_eff_transmission_lie_ev3",
+          "sourceId": "src_cov_fullfact_small",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "'some protection against transmission of early variants' (summary)"
+        },
+        {
+          "id": "cov_claim_eff_transmission_lie_ev4",
+          "sourceId": "src_cov_rmit_small",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "'did reduce transmission in earlier variants' (verdict)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_eff_nocarry",
+      "parentClaimId": "cov_claim_eff_root",
+      "stance": "supports",
+      "text": "Vaccinated people do not carry the virus or get sick.",
+      "claimant": {
+        "id": "claimant_rochelle_walensky",
+        "name": "Rochelle Walensky",
+        "kind": "person",
+        "description": "CDC Director 2021-2023",
+        "source": "src_cov_cnn_walensky"
+      },
+      "madeAt": 2021,
+      "steelman": "A CDC frontline-worker cohort tested weekly showed the vaccines sharply cut both symptomatic and asymptomatic infection.",
+      "falsifiableBy": "Infections in vaccinated people with comparable viral loads.",
+      "evidence": [
+        {
+          "id": "cov_claim_eff_nocarry_ev1",
+          "sourceId": "src_cov_theweek_walensky",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Vaccines 'can reduce both asymptomatic and symptomatic SARS-CoV-2 infections.' (para 3)"
+        },
+        {
+          "id": "cov_claim_eff_nocarry_ev2",
+          "sourceId": "src_cov_bloomberg_walensky",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "'Dr. Walensky spoke broadly during this interview.' (para 2)"
+        },
+        {
+          "id": "cov_claim_eff_nocarry_ev3",
+          "sourceId": "src_cov_mmwr_provincetown",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "'346 (74%) occurred in fully vaccinated persons' (Summary)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_eff_waning",
+      "parentClaimId": "cov_claim_eff_root",
+      "stance": "refines",
+      "text": "Protection against infection waned within months and was much lower against Omicron, while protection against severe disease held up better.",
+      "claimant": {
+        "id": "claimant_uk_health_security_agency_andrews_n_et_al",
+        "name": "UK Health Security Agency (Andrews N et al.)",
+        "kind": "institution",
+        "description": "UK agency authors",
+        "source": "src_cov_andrews_nejm"
+      },
+      "madeAt": 2022,
+      "steelman": "English data show steep two-dose declines against symptomatic Omicron, with boosters giving only temporary restoration.",
+      "falsifiableBy": "Stable two-dose protection beyond 20 weeks.",
+      "evidence": [
+        {
+          "id": "cov_claim_eff_waning_ev1",
+          "sourceId": "src_cov_andrews_nejm",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Two doses 'provided limited protection against symptomatic disease caused by the omicron variant.' (Conclusions)"
+        },
+        {
+          "id": "cov_claim_eff_waning_ev2",
+          "sourceId": "src_cov_who_omicron_severe",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Effectiveness 'against severe omicron disease, on average, is higher' (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_eff_natural",
+      "parentClaimId": "cov_claim_eff_root",
+      "stance": "refines",
+      "text": "Prior infection protected against reinfection as well as or better than two doses, at least before Omicron.",
+      "claimant": {
+        "id": "claimant_sivan_gazit_et_al",
+        "name": "Sivan Gazit et al.",
+        "kind": "institution",
+        "description": "Maccabi Healthcare Services researchers",
+        "source": "src_cov_gazit_cid"
+      },
+      "madeAt": 2021,
+      "steelman": "In 124,500 Israelis during Delta, previously infected unvaccinated people had fewer infections than vaccinated infection-naive people.",
+      "falsifiableBy": "Matched comparisons showing higher reinfection than breakthrough rates.",
+      "evidence": [
+        {
+          "id": "cov_claim_eff_natural_ev1",
+          "sourceId": "src_cov_gazit_cid",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'Naturally acquired immunity confers stronger protection against infection and symptomatic disease caused by the Delta variant' (Conclusions)"
+        },
+        {
+          "id": "cov_claim_eff_natural_ev2",
+          "sourceId": "src_cov_lancet_reinfection",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Pre-Omicron protection 'was very high and remained high even after 40 weeks.' (Interpretation)"
+        },
+        {
+          "id": "cov_claim_eff_natural_ev3",
+          "sourceId": "src_cov_ihme_reinfection",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "BA.1 re-infection protection 45·3% (UI 17·3–76·1). (Findings)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_whitehouse_lableak_2025",
+  "title": "White House covid.gov 'Lab Leak' page",
+  "summary": "On 18 April 2025 the White House replaced covid.gov with a 'Lab Leak: The True Origins of COVID-19' page stating a lab-related incident involving gain-of-function research is the most likely origin.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.293151,
+    "latest": 2025.29589,
+    "best": 2025.294521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_gabbard_2026",
+      "src_cov_malaymail_whitepaper"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "United States",
+  "dateNote": "18 April 2025. Page surfaced by a research subagent but not independently opened — see manual check.",
+  "tags": [
+    "white_house",
+    "covid_gov",
+    "lab_leak"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

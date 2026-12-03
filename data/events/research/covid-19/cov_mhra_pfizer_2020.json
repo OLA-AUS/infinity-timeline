@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_mhra_pfizer_2020",
+  "title": "UK MHRA authorises Pfizer/BioNTech vaccine",
+  "summary": "The UK regulator announced the first authorisation for use of this vaccine.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.918033,
+    "latest": 2020.920765,
+    "best": 2020.919399,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_mhra_2020"
+    ]
+  },
+  "topicIds": [],
+  "place": "UK",
+  "dateNote": "Release says 'approval'; temporary-authorisation basis unverified.",
+  "tags": [
+    "regulator"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_lancet_addendum_2021",
+  "title": "The Lancet publishes competing-interests addendum",
+  "summary": "On 21 June 2021 The Lancet published an addendum inviting the 27 authors to re-evaluate competing interests after questions about Daszak. Daszak expanded his disclosure and later recused himself from the journal's origins inquiry.",
+  "field": "science",
+  "date": {
+    "earliest": 2021.468493,
+    "latest": 2021.471233,
+    "best": 2021.469863,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_lancet_addendum"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "links": [
+    {
+      "to": "cov_usrtk_daszak_2020",
+      "type": "response_to",
+      "note": "The addendum followed disclosure of Daszak's role and conflicts.",
+      "sources": [
+        "src_cov_lancet_addendum"
+      ]
+    }
+  ],
+  "place": "London (journal)",
+  "dateNote": "21 June 2021 (issue dated 26 Jun 2021).",
+  "tags": [
+    "lancet",
+    "addendum",
+    "daszak"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

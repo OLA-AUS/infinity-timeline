@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_erdman_2026",
+  "title": "CIA officer Erdman testifies to Senate on origins analysis",
+  "summary": "On 13 May 2026 CIA officer James Erdman III told the Senate Homeland Security Committee that CIA management overruled analysts who favoured a lab leak and retaliated against them. The CIA called the hearing dishonest political theater.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.361644,
+    "latest": 2026.364384,
+    "best": 2026.363014,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_reason_erdman",
+      "src_cov_hsgac_erdman"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "Washington, D.C.",
+  "dateNote": "13 May 2026. Allegations under oath, not established findings.",
+  "tags": [
+    "cia",
+    "whistleblower",
+    "senate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

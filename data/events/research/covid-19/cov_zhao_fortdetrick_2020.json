@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_zhao_fortdetrick_2020",
+  "title": "Chinese Foreign Ministry pushes a US/Fort Detrick origin claim",
+  "summary": "On 12 March 2020 Foreign Ministry spokesman Zhao Lijian suggested on Twitter that the US Army might have brought the virus to Wuhan; China's Foreign Ministry later repeatedly called for inspection of Fort Detrick.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.193989,
+    "latest": 2020.196721,
+    "best": 2020.195355,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_gulf_merkel"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "China",
+  "dateNote": "Zhao tweet 12 Mar 2020; later Foreign Ministry statements through 2021–2024. Primary tweet and fmprc.gov.cn pages surfaced by a research subagent but not independently opened — see manual check.",
+  "tags": [
+    "china",
+    "fort_detrick",
+    "us_origin"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

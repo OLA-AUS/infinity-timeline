@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_biden_90day_2021",
+  "title": "President Biden orders a 90-day intelligence review",
+  "summary": "On 26 May 2021 President Biden directed the US Intelligence Community to redouble efforts and report within 90 days on COVID-19's origins. The order reopened official scrutiny of a lab origin.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.39726,
+    "latest": 2021.4,
+    "best": 2021.39863,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_odni_2021"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "links": [
+    {
+      "to": "cov_odni_2021",
+      "type": "led_to",
+      "note": "The 90-day review ordered on 26 May 2021 produced the August 2021 assessment.",
+      "sources": [
+        "src_cov_odni_2021"
+      ]
+    }
+  ],
+  "place": "Washington, D.C.",
+  "dateNote": "26 May 2021.",
+  "tags": [
+    "biden",
+    "intelligence",
+    "review"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

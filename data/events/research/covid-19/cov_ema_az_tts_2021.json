@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ema_az_tts_2021",
+  "title": "EMA lists TTS as very rare AstraZeneca side effect",
+  "summary": "EMA's safety committee listed unusual clots with low platelets as very rare side effects and said benefits still outweighed risks.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2021.263014,
+    "latest": 2021.265753,
+    "best": 2021.264384,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_stat_ema_az",
+      "src_cov_who_di_tts"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_vax_safety"
+  ],
+  "place": "Amsterdam",
+  "tags": [
+    "tts"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}
