@@ -51,6 +51,14 @@ describe('which tiles to load', () => {
     expect(t).not.toContain(20); // 2020s, far up the river
   });
 
+  it('prefers tiles already on the river, so a small move does not swap them', () => {
+    const busy: BulkManifest = { ...manifest, tiles: [manifest.tiles[0], ...Array.from({ length: 20 }, (_, i) => ({ index: 1 + i, tier: 1 as const, from: 1830 + i * 10, to: 1839.9 + i * 10, count: 500, file: '' }))] };
+    const before = tilesFor(busy, { from: 1830, to: 2030, focus: 1919 });
+    // Moving the focus a little would normally swap an edge tile; with the current set it stays put.
+    expect(tilesFor(busy, { from: 1830, to: 2030, focus: 1922 }, before)).toEqual(before);
+    expect(tilesFor(busy, { from: 1830, to: 2030, focus: 1922 })).not.toEqual(before);
+  });
+
   it('needs a manifest', () => {
     expect(tilesFor(null, { from: 0, to: 1 })).toEqual([]);
   });

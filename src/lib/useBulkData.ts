@@ -24,7 +24,6 @@ export function useBulkData(range: YearRange, known: Set<string>) {
   const inFlight = useRef(new Map<number, Promise<void>>());
   const [active, setActive] = useState<number[]>([]); // tiles whose items are on the river
   const pinned = useRef<number[]>([]); // tiles opened from search, kept on the river
-  const [version, setVersion] = useState(0); // bumps when tiles arrive
   const [searchRows, setSearchRows] = useState<SearchRow[] | null>(null);
   const [loading, setLoading] = useState(false);
 
@@ -49,8 +48,7 @@ export function useBulkData(range: YearRange, known: Set<string>) {
         const p = fetch(BASE + info.file)
           .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
           .then((tile: BulkTileFile) => {
-            cache.current.set(index, tile);
-            setVersion((v) => v + 1);
+            cache.current.set(index, tile); // shown when the set it belongs to goes active, all at once
           })
           .catch(() => {})
           .finally(() => inFlight.current.delete(index));
@@ -62,7 +60,7 @@ export function useBulkData(range: YearRange, known: Set<string>) {
   );
 
   // Work out which tiles the view needs once it settles, fetch them, then trim the cache.
-  const wanted = useMemo(() => tilesFor(manifest, range), [manifest, range]);
+  const wanted = useMemo(() => tilesFor(manifest, range, active), [manifest, range, active]);
   const wantedKey = wanted.join(',');
   useEffect(() => {
     if (!manifest) return;
@@ -71,7 +69,7 @@ export function useBulkData(range: YearRange, known: Set<string>) {
       setLoading(need.some((i) => !cache.current.has(i)));
       Promise.all(need.map(fetchTile)).then(() => {
         setLoading(false);
-        setActive(need);
+        setActive((prev) => (prev.join(',') === need.join(',') ? prev : need)); // same set: no rebuild
         // Trim: drop least recently used tiles that aren't needed now.
         const keep = new Set(need);
         for (const i of cache.current.keys()) {
@@ -106,7 +104,7 @@ export function useBulkData(range: YearRange, known: Set<string>) {
   const data = useMemo(() => {
     const files = active.map((i) => cache.current.get(i)).filter((f): f is BulkTileFile => !!f);
     return files.length ? tilesToData(files, known) : EMPTY;
-  }, [activeKey, version, known]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [activeKey, known]); // eslint-disable-line react-hooks/exhaustive-deps
 
   return { data, manifest, loading, searchRows, loadSearch, ensureTile };
 }
