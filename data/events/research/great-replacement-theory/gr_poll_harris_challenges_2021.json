@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_poll_harris_challenges_2021",
+  "title": "Harris Interactive / Challenges poll",
+  "summary": "In an online poll of 2,544 adults, 15–18 Oct 2021, 61% said a 'grand remplacement', as defined in the question, would happen and 67% were worried by it.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.786301,
+    "latest": 2021.80274,
+    "best": 2021.794521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gr_harris_2021"
+    ]
+  },
+  "topicIds": [
+    "gr_topic_belief"
+  ],
+  "place": "France",
+  "dateNote": "Published 20 Oct 2021.",
+  "tags": [
+    "poll"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}

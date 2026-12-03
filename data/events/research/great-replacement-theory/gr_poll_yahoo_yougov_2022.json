@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_poll_yahoo_yougov_2022",
+  "title": "Yahoo News/YouGov poll on a replacement statement",
+  "summary": "A YouGov online poll of 1,573 U.S. adults (19–22 May 2022), commissioned by Yahoo News, asked whether respondents agreed that a group of people were trying to replace native-born Americans with immigrants and people of colour who share their political views. 61% of Trump voters and 54% of Republicans agreed; agreement among all adults was reported as 34%.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.378082,
+    "latest": 2022.389041,
+    "best": 2022.383562,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gr_yahoo_yougov_2022"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Fieldwork began 5 days after the Buffalo attack; results published 24 May 2022.",
+  "tags": [
+    "poll",
+    "belief",
+    "United States"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_correctiv_potsdam_2024",
+  "title": "Correctiv publishes 'Geheimplan gegen Deutschland' on the Potsdam meeting",
+  "summary": "Correctiv published a report on a private meeting in Potsdam at which Martin Sellner presented 'remigration' proposals to an audience that included some AfD and CDU members. The report's 'Masterplan' characterisation later became the subject of court cases.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.02459,
+    "latest": 2024.027322,
+    "best": 2024.025956,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gr_hamburg_lg_correctiv_2025",
+      "src_gr_lto_berlin_2026"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "gr_potsdam_protests_2024",
+      "type": "led_to",
+      "note": "AP/VOA report the protests as following the report; this records the sequence only and does not measure how much the report caused them.",
+      "sources": [
+        "src_gr_voa_sellner_2024"
+      ]
+    },
+    {
+      "to": "gr_sellner_potsdam_ban_2024",
+      "type": "led_to",
+      "note": "The ban was imposed after his talk at the Potsdam meeting became public.",
+      "sources": [
+        "src_gr_tsp_sellner_vg_2024"
+      ]
+    }
+  ],
+  "place": "Potsdam, Germany",
+  "dateNote": "Publication date confirmed by the Hamburg court press release. Correctiv's own report places the meeting on Saturday 25 November 2023 at the Landhaus Adlon, Potsdam (read from a search extract).",
+  "tags": [
+    "Correctiv",
+    "Potsdam",
+    "remigration",
+    "AfD"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}

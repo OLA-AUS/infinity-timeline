@@ -10,7 +10,18 @@
     "gr_ev_statcan_2041",
     "gr_ev_abs_2025",
     "gr_ev_alba_illusion",
-    "gr_ev_un_replacement_migration"
+    "gr_ev_un_replacement_migration",
+    "gr_census2020_race_release",
+    "gr_abs_census_release_2022",
+    "gr_statcan_census_release_2022",
+    "gr_ons_ethnic_release_2022",
+    "gr_insee_immigres_2023",
+    "gr_eurostat_foreignborn_2025",
+    "mig_frlaw",
+    "mig_projcan",
+    "mig_projaus",
+    "mig_pew17",
+    "mig_pew26"
   ],
   "claims": [
     {
@@ -47,6 +58,55 @@
           "direction": "for",
           "relevance": 0.8,
           "note": "32.0% (2025); 32.4% in 1891, so a high share has occurred before. (Key statistics)"
+        },
+        {
+          "id": "gr_claim_composition_changing_ev4",
+          "sourceId": "src_gr_ons_ethnic_2022",
+          "direction": "for",
+          "relevance": 1,
+          "note": "\"81.7% (48.7 million) of usual residents identified this way in 2021, a decrease from 86.0% (48.2 million) in 2011.\" (High-level ethnic groups)"
+        },
+        {
+          "id": "gr_claim_composition_changing_ev5",
+          "sourceId": "src_gr_insee_portrait_2024",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "\"8,0 millions de descendants d'immigrés (soit 12,1 % de la population vivant dans un logement ordinaire\" (Figure 3 text)"
+        },
+        {
+          "id": "gr_claim_composition_changing_ev6",
+          "sourceId": "src_gr_eurostat_2024",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "\"44.7 million persons born outside the EU were residing in an EU country, representing 9.9% of the EU population.\" (44.7 million persons)"
+        },
+        {
+          "id": "gr_claim_composition_changing_ev7",
+          "sourceId": "src_gr_census_diversity_2021",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "\"White alone non-Hispanic population at 57.8%. This decreased from 63.7% in 2010.\" (Prevalence Rankings)"
+        },
+        {
+          "id": "gr_claim_composition_changing_ev8",
+          "sourceId": "src_gr_statcan_imm_2022",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "\"almost one-quarter (23.0%) of the population, were, or had ever been, a landed immigrant or permanent resident\" (Opening)"
+        },
+        {
+          "id": "gr_claim_composition_changing_ev9",
+          "sourceId": "src_gr_abs_2022",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "\"almost half of Australians have a parent born overseas (48.2 per cent)… with 27.6 per cent reporting a birthplace overseas.\" (Release body)"
+        },
+        {
+          "id": "gr_claim_composition_changing_ev10",
+          "sourceId": "src_gr_census_2020_story",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "2020–2010 race comparisons \"should be made with caution\". (Background)"
         }
       ]
     },
@@ -134,6 +194,52 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "AP-NORC (9 May 2022): two-thirds say the diverse population makes the US stronger; less than 10% say diversity weakens it (opinion only). (p. 1)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_demo_definitions",
+      "parentClaimId": "gr_claim_composition_changing",
+      "stance": "refines",
+      "text": "Measured pace depends on definitions: race-question redesigns, birthplace-based immigrant counts, and foreign-born versus foreign-citizen counts give different pictures.",
+      "claimant": {
+        "id": "claimant_u_s_census_bureau",
+        "name": "U.S. Census Bureau",
+        "kind": "government",
+        "description": "US federal statistical agency",
+        "source": "src_gr_census_2020_story"
+      },
+      "madeAt": 2021,
+      "steelman": "The Bureau warned that part of the 2010–2020 fall in White-alone counts reflects improved questions and coding.",
+      "falsifiableBy": "Re-coding both censuses with one method and finding the same decline.",
+      "evidence": [
+        {
+          "id": "gr_claim_demo_definitions_ev1",
+          "sourceId": "src_gr_census_2020_story",
+          "direction": "for",
+          "relevance": 1,
+          "note": "\"the White in combination population saw a 316% increase during the same period.\" (White Population)"
+        },
+        {
+          "id": "gr_claim_demo_definitions_ev2",
+          "sourceId": "src_gr_eurostat_2024",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Non-EU citizens \"representing 6.4% of the EU population\" versus 9.9% born outside the EU. (Non-EU citizens)"
+        },
+        {
+          "id": "gr_claim_demo_definitions_ev3",
+          "sourceId": "src_mig_canproj",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Racialized \"is derived directly from the 'visible minority group' variable.\" (Note to readers)"
+        },
+        {
+          "id": "gr_claim_demo_definitions_ev4",
+          "sourceId": "src_gr_insee_portrait_2024",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Under one fixed definition immigrants grew \"de 2,1 % par an en moyenne contre 0,3 % pour l'ensemble de la population\". (Figure 1 text)"
         }
       ]
     }

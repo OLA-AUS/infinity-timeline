@@ -11,7 +11,9 @@
     "precision": "year",
     "method": "documented",
     "sources": [
-      "src_gr_aljazeera_gi_2021"
+      "src_gr_aljazeera_gi_2021",
+      "src_gr_an_qe8630",
+      "src_gr_france3_poitiers"
     ]
   },
   "topicIds": [
@@ -28,5 +30,15 @@
     "importedFrom": "research",
     "bundle": "great-replacement-theory",
     "researchedAt": "2026-12-03"
-  }
+  },
+  "links": [
+    {
+      "to": "gr_gi_poitiers_conviction_2017",
+      "type": "led_to",
+      "note": "Prosecution.",
+      "sources": [
+        "src_gr_france3_poitiers"
+      ]
+    }
+  ]
 }

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_census2020_race_release",
+  "title": "US 2020 Census race results",
+  "summary": "The non-Hispanic White-alone share fell to 57.8% from 63.7% in 2010; the Bureau cautioned that question changes affect the comparison.",
+  "field": "science",
+  "date": {
+    "earliest": 2021.580822,
+    "latest": 2021.665753,
+    "best": 2021.623288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_gr_census_2020_story",
+      "src_gr_census_diversity_2021"
+    ]
+  },
+  "topicIds": [],
+  "place": "USA",
+  "tags": [
+    "statistics"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}

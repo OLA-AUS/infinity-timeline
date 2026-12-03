@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_camus_auch_2020",
+  "title": "Auch court convicts Camus over tweets and a speech",
+  "summary": "On 16 January 2020 the Auch tribunal correctionnel gave Camus a two-month suspended sentence for public provocation to racial hatred and ordered €1,800 paid to the civil parties LICRA and SOS Racisme.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.040984,
+    "latest": 2020.043716,
+    "best": 2020.04235,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gr_ouestfrance_2022"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "gr_camus_agen_2022",
+      "type": "led_to",
+      "note": "Appeal.",
+      "sources": [
+        "src_gr_bvoltaire_2022"
+      ]
+    }
+  ],
+  "place": "Auch",
+  "dateNote": "Day and amount per Camus's own X post of 17 January 2020 (URL not captured).",
+  "tags": [
+    "camus",
+    "prosecution"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}

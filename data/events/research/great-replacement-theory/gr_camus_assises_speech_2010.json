@@ -11,7 +11,8 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_gr_yabiladi_2014"
+      "src_gr_yabiladi_2014",
+      "src_gr_cnews_2014"
     ]
   },
   "topicIds": [
@@ -26,5 +27,15 @@
     "importedFrom": "research",
     "bundle": "great-replacement-theory",
     "researchedAt": "2026-12-03"
-  }
+  },
+  "links": [
+    {
+      "to": "gr_camus_conviction_2014",
+      "type": "led_to",
+      "note": "Prosecuted speech.",
+      "sources": [
+        "src_gr_cnews_2014"
+      ]
+    }
+  ]
 }

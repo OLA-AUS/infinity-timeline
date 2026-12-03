@@ -11,7 +11,8 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_gr13b_lapresse_pecresse"
+      "src_gr13b_lapresse_pecresse",
+      "src_gr_france24_pecresse_2022"
     ]
   },
   "topicIds": [
@@ -26,5 +27,15 @@
     "importedFrom": "research",
     "bundle": "great-replacement-theory",
     "researchedAt": "2026-12-03"
-  }
+  },
+  "links": [
+    {
+      "to": "gr_ev_pecresse_zenith",
+      "type": "response_to",
+      "note": "Clarification.",
+      "sources": [
+        "src_gr_france24_pecresse_2022"
+      ]
+    }
+  ]
 }
