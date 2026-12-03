@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_rotherham_sentencing_20161104",
+  "title": "Eight men sentenced at Sheffield Crown Court for sexual exploitation of girls in Rotherham",
+  "summary": "ITV News reported that eight men were jailed for up to 19 years at Sheffield Crown Court (Judge Sarah Wright), naming among them Sageer Hussain, 19 years for four rapes and one indecent assault, and Ishtiaq Khaliq, 17 years for one rape and three indecent assaults. South Yorkshire Police led the investigation. ITV said Hussain's brothers had been jailed in April 2016 in an earlier Rotherham prosecution.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.84153,
+    "latest": 2016.844262,
+    "best": 2016.842896,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "cse_src_itv_20161104"
+    ]
+  },
+  "topicIds": [],
+  "place": "Sheffield Crown Court, Sheffield",
+  "dateNote": "Sentencing date per ITV (published Friday 4 Nov 2016). Verdict date and the operation name ('Clover') are not on the opened page; see openQuestions. ITV says Hussain's brothers were jailed in April 2016; the ITV live page on file dates the brothers' sentencing to 26 Feb 2016 (cse_clover_stovewood_series). The conflict is unresolved.",
+  "tags": [
+    "Rotherham",
+    "convictions",
+    "Sheffield Crown Court"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "cse_clover_stovewood_series",
+      "type": "part_of",
+      "note": "A South Yorkshire Police prosecution in the same Rotherham series; the operation name is not on the opened page.",
+      "sources": [
+        "cse_src_itv_20161104"
+      ]
+    }
+  ]
+}

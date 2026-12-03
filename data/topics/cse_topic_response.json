@@ -25,7 +25,8 @@
     "cse_audit_announced_2025",
     "cse_local_inquiries_change_2025",
     "cse_panel_resignations_2025",
-    "cse_chairs_withdraw_2025"
+    "cse_chairs_withdraw_2025",
+    "cse_oldham_council_motion_20240710"
   ],
   "claims": [
     {
@@ -218,6 +219,63 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "Starmer said the scope 'will not change' and the inquiry will examine offenders' ethnicity and religion. Gamble denied any talk of diluting the remit. Survivor Samantha Walker-Roberts argued for a wider scope. Survivors disagree among themselves. (Starmer, Gamble and Walker-Roberts quotes)"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_lam_national_inquiry_2025",
+      "parentClaimId": "cse_claim_statute",
+      "stance": "supports",
+      "text": "Shadow minister Katie Lam argued in the Commons that local, opt-in inquiries covering five towns cannot explain why abusers operated with 'effective immunity'. She called for a national inquiry, saying at least 45 more towns were affected. She also described the perpetrators in the cases she cited as 'predominantly Muslim'; that characterisation is hers and is not an official statistic.",
+      "claimant": {
+        "id": "claimant_katie_lam",
+        "name": "Katie Lam",
+        "kind": "person",
+        "description": "Conservative MP; Opposition Assistant Whip, responding as shadow minister (8 Apr 2025)",
+        "source": "cse_src_commons_20250408_tcsa_statement"
+      },
+      "madeAt": "2025-04-08",
+      "steelman": "Lam's case is that opt-in local inquiries let the councils that failed decide whether they are examined, and lack compulsion powers. In her view, only a national statutory inquiry can test whether race, religion or institutional fear shaped failures across many areas.",
+      "falsifiableBy": "Evidence that local inquiries (e.g. Telford, Rotherham) obtained full disclosure without statutory powers, or that non-participating areas were nonetheless examined through the national audit or inspectorates.",
+      "evidence": [
+        {
+          "id": "cse_claim_lam_national_inquiry_2025_ev1",
+          "sourceId": "cse_src_commons_20250408_tcsa_statement",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Party-political stake: Opposition front bench. The ethnic/religious characterisation is the claimant's, not drawn from official counts. (HC Deb 8 Apr 2025 c731)"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_govt_local_plus_audit_2025",
+      "parentClaimId": "cse_claim_statute",
+      "stance": "opposes",
+      "text": "The Government (Home Secretary, 16 Jan 2025; Jess Phillips, 8 Apr 2025) argued that the IICSA inquiry and its two-year grooming investigation already existed. On that view, the gaps are data and action, so it chose a rapid national audit by Baroness Casey, a GBP 5 million fund for locally led inquiries and more police re-investigation, rather than a new national inquiry.",
+      "claimant": {
+        "id": "claimant_uk_government_home_office",
+        "name": "UK Government (Home Office)",
+        "kind": "government",
+        "description": "Home Secretary statement 16 Jan 2025; Safeguarding Minister Jess Phillips statement 8 Apr 2025",
+        "source": "cse_src_commons_20250116_cse_statement"
+      },
+      "madeAt": "2025-01-16",
+      "steelman": "The Government's case is that a new multi-year national inquiry would rerun questions without the missing data. Local inquiries such as Telford produced faster, locally relevant change, and the urgent priority is prosecuting abusers and fixing the evidence gaps that IICSA itself identified.",
+      "falsifiableBy": "The Casey audit or later events showing that local/opt-in mechanisms failed to obtain evidence or that a national statutory inquiry was in fact required (current status: later events, e.g. cse_audit 16 Jun 2025, are on file).",
+      "evidence": [
+        {
+          "id": "cse_claim_govt_local_plus_audit_2025_ev1",
+          "sourceId": "cse_src_commons_20250116_cse_statement",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Government is a party with an interest in defending its own policy. (Home Secretary's opening statement)"
+        },
+        {
+          "id": "cse_claim_govt_local_plus_audit_2025_ev2",
+          "sourceId": "cse_src_commons_20250408_tcsa_statement",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Phillips: fund made flexible after feedback from local authorities. (HC Deb 8 Apr 2025 c728)"
         }
       ]
     }

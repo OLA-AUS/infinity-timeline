@@ -12,7 +12,8 @@
     "cse_telfrep",
     "cse_gm",
     "cse_rochdale_cps_2009",
-    "cse_afzal_reversal_2011"
+    "cse_afzal_reversal_2011",
+    "cse_hac_cps_evidence_20121113"
   ],
   "claims": [
     {
@@ -350,6 +351,38 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "A survivor quoted from the IOPC report says she was told 'more than a dozen times' she was responsible, at age 13. Repeated blaming of a 13-year-old is hard to explain by unfamiliarity with grooming alone. The IOPC's own finding was 'systemic problems'. ('I was told I was responsible' section)"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_starmer_credibility_tests_2012",
+      "parentClaimId": "cse_claim_system",
+      "stance": "refines",
+      "text": "Keir Starmer, then DPP, told MPs that the standard tests prosecutors used for witness reliability and credibility (late complaint, inconsistency, returning to the perpetrator, drink or drugs) 'almost invariably' gave the wrong result for groomed children. In his account, this failure was shared by the police, the CPS and the courts.",
+      "claimant": {
+        "id": "claimant_keir_starmer",
+        "name": "Keir Starmer",
+        "kind": "person",
+        "description": "Director of Public Prosecutions 2008-2013 (as introduced in HC 494)",
+        "source": "cse_src_hac494_20121113"
+      },
+      "madeAt": "2012-11-13",
+      "steelman": "Starmer argued that the failure was methodological rather than motivational: prosecutors applied evidential tests that were reasonable in general but systematically excluded exactly the victims that grooming produces. That explains decisions like Rochdale 2009 without needing to assume cover-up.",
+      "falsifiableBy": "Case-file reviews showing that declined grooming cases were refused mainly for reasons other than credibility tests (e.g. explicit concern about community tensions), or that comparable non-grooming cases with similar credibility issues were charged.",
+      "evidence": [
+        {
+          "id": "cse_claim_starmer_credibility_tests_2012_ev1",
+          "sourceId": "cse_src_hac494_20121113",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Starmer's own account; the claimant headed the institution being assessed (stake). (Q193-Q196)"
+        },
+        {
+          "id": "cse_claim_starmer_credibility_tests_2012_ev2",
+          "sourceId": "src_cse_gmchr",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Refines rather than simply supports: Review accepts the CPS judged the main victim unreliable, but places primary blame on GMP under-resourcing and premature closure. (paras 1.3, 2.14, 5.4, 5.9)"
         }
       ]
     }

@@ -1,0 +1,53 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_oldham_council_motion_20240710",
+  "title": "Oldham Council Motion 1: request for a Home Office-led public inquiry into CSE in Oldham",
+  "summary": "At full Council on 10 July 2024, Motion 1 ('A voice for those affected by Child Sexual Exploitation in Oldham') proposed writing to the Home Secretary to request a Home Office-led public inquiry, and commissioning an independent inquiry if the Home Office refused. The motion said survivors and campaigners believed the June 2022 assurance review's terms of reference were too restricted. The motion was carried unanimously (Local Democracy Reporting Service).",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.521858,
+    "latest": 2024.52459,
+    "best": 2024.523224,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "cse_src_oldham_council_20240710",
+      "cse_src_ldrs_oldham_20240710"
+    ]
+  },
+  "topicIds": [
+    "cse_topic_response"
+  ],
+  "place": "Oldham Civic Centre, Oldham",
+  "dateNote": "Meeting date and motion text from the Council agenda page; the unanimous result from the LDRS report of the meeting.",
+  "tags": [
+    "Oldham",
+    "local inquiry",
+    "council motion"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "cse_old",
+      "type": "response_to",
+      "note": "Motion cites the June 2022 Greater Manchester assurance review of Oldham as its starting point.",
+      "sources": [
+        "cse_src_oldham_council_20240710"
+      ]
+    },
+    {
+      "to": "cse_oldham_letter_2024",
+      "type": "led_to",
+      "note": "The motion asked the Chief Executive to write to the Home Secretary; Jess Phillips's 29 Oct 2024 reply refused a Home Office-led inquiry.",
+      "sources": [
+        "cse_src_oldham_council_20240710",
+        "s_h_oldham_letter_dec2024"
+      ]
+    }
+  ]
+}
