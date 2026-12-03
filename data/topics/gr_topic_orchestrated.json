@@ -1,0 +1,103 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "gr_topic_orchestrated",
+  "title": "Is the change deliberately orchestrated?",
+  "question": "Is demographic change deliberately orchestrated by elites or a group?",
+  "summary": "Proponents cite the UN study, politicians' welcoming statements and client-politics theory. The UN called its scenarios non-recommendations, and its medium variant assumed far less migration than its replacement scenarios. PolitiFact found a Biden clip used out of context. Belief in a plot correlates with conspiratorial thinking. Scholarship on policymaking is left for 13c. See mig_claim_plot and mig_claim_camus.",
+  "eventIds": [
+    "gr_ev_un_replacement_migration",
+    "gr_ev_biden_2015_remarks",
+    "gr_ev_carlson_apr2021",
+    "gr_ev_apnorc_poll",
+    "gr_ev_zemmour_campaign_2022"
+  ],
+  "claims": [
+    {
+      "id": "gr_claim_deliberate",
+      "text": "Immigration-driven change is deliberately brought about by a political group or elite to change the electorate or population.",
+      "claimant": {
+        "id": "claimant_tucker_carlson",
+        "name": "Tucker Carlson",
+        "kind": "person",
+        "description": "Then a Fox News host. AP says his April 2021 segment defended the theory; he framed it as about voting (see openQuestions).",
+        "source": "src_gr13b_ap_fox_2021"
+      },
+      "madeAt": "2021-04-08",
+      "steelman": "Proponents say leaders have openly welcomed demographic change, citing the 2015 Biden remarks. A UN body published a study titled 'Replacement Migration' computing the migrants needed to offset decline. Client-politics theory (Freeman 1995) explains why immigration continues despite opposition. Parties gaining voters have a motive, and no secret plot is required.",
+      "falsifiableBy": "Policy records showing levels set for labour, family, humanitarian or legal reasons without replacement aims; full-context readings of the cited statements.",
+      "evidence": [
+        {
+          "id": "gr_claim_deliberate_ev1",
+          "sourceId": "src_gr13b_un_rm_es",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "'Not meant to be recommendations'. The EU medium variant assumed 13 million migrants vs 47 million needed to hold population. (pp. 1-3)"
+        },
+        {
+          "id": "gr_claim_deliberate_ev2",
+          "sourceId": "src_gr13b_politifact_biden",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Rated False; the clip was taken out of context. (ruling header)"
+        },
+        {
+          "id": "gr_claim_deliberate_ev3",
+          "sourceId": "src_gr13b_ap_fox_2021",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Shows reach on prime-time TV, not truth. (summary line)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_un_not_a_plan",
+      "parentClaimId": "gr_claim_deliberate",
+      "stance": "opposes",
+      "text": "The UN study is a hypothetical modelling exercise, not a plan.",
+      "claimant": {
+        "id": "claimant_united_nations_population_division",
+        "name": "United Nations Population Division",
+        "kind": "institution",
+        "description": "UN DESA population unit",
+        "source": "src_gr13b_un_rm_es"
+      },
+      "madeAt": "2000",
+      "steelman": "It ran six what-if scenarios, including zero migration. It concluded that offsetting ageing by migration 'seems out of reach' and pointed to retirement age and labour participation as the levers.",
+      "falsifiableBy": "Evidence that governments adopted its scenarios as targets.",
+      "evidence": [
+        {
+          "id": "gr_claim_un_not_a_plan_ev1",
+          "sourceId": "src_gr13b_un_rm_es",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Raising the working-age limit to about 75 would hold support ratios. (findings 9-13)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_belief_conspiratorial",
+      "parentClaimId": "gr_claim_deliberate",
+      "stance": "refines",
+      "text": "Per AP-NORC's 9 May 2022 page, roughly one in three (32%) US adults agree a group is trying to replace native-born Americans with immigrants for electoral gains; belief is 64% among high conspiratorial thinkers vs 32% overall.",
+      "claimant": {
+        "id": "claimant_ap_norc_center_for_public_affairs_research",
+        "name": "AP-NORC Center for Public Affairs Research",
+        "kind": "institution",
+        "description": "AP and NORC polling partnership",
+        "source": "src_gr13b_apnorc_2022"
+      },
+      "madeAt": "2022-05",
+      "steelman": "Item 1: 'There is a group of people in this country who are trying to replace native-born Americans with immigrants who agree with their political views.' Item 2: 'How concerned are you that native-born Americans are losing their economic, political, and cultural influence in this country because of the growing population of immigrants?' n=4,173, 1-23 Dec 2021.",
+      "falsifiableBy": "Probability-only replications showing no association.",
+      "evidence": [
+        {
+          "id": "gr_claim_belief_conspiratorial_ev1",
+          "sourceId": "src_gr13b_apnorc_2022",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "Correlational. Both tenets: OANN/Newsmax viewers 45%, Fox 31%, CNN 13%, MSNBC 11%. (pp. 1-3, 9, 13)"
+        }
+      ]
+    }
+  ]
+}

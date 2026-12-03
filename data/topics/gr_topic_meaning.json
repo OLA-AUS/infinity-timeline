@@ -1,0 +1,96 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "gr_topic_meaning",
+  "title": "What do people mean when they use the term 'Great Replacement'?",
+  "question": "Is the term used as a conspiracy claim, a description of change, or both?",
+  "summary": "AP-NORC separated a plot item (32%) from an influence concern (29%); only 17% held both. Zemmour made stopping it a campaign goal. Pécresse used the phrase, then said she rejected Zemmour's 'theories'. Critics said she copied the far right.",
+  "eventIds": [
+    "gr_ev_pecresse_zenith",
+    "gr_ev_pecresse_explains",
+    "gr_ev_zemmour_campaign_2022",
+    "gr_ev_carlson_apr2021",
+    "gr_ev_apnorc_poll"
+  ],
+  "claims": [
+    {
+      "id": "gr_claim_term_two_meanings",
+      "text": "The term bundles a demographic or influence concern and a plot claim, and most who hold one do not hold both.",
+      "claimant": {
+        "id": "claimant_ap_norc_center_for_public_affairs_research",
+        "name": "AP-NORC Center for Public Affairs Research",
+        "kind": "institution",
+        "description": "AP and NORC polling partnership",
+        "source": "src_gr13b_apnorc_2022"
+      },
+      "madeAt": "2022-05",
+      "steelman": "32% agree with the plot item and 29% share the concern, but only 17% hold both.",
+      "falsifiableBy": "Surveys showing near-total overlap.",
+      "evidence": [
+        {
+          "id": "gr_claim_term_two_meanings_ev1",
+          "sourceId": "src_gr13b_apnorc_2022",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "US data. (p. 1)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_pecresse_descriptive",
+      "parentClaimId": "gr_claim_term_two_meanings",
+      "stance": "supports",
+      "text": "Using the phrase need not mean endorsing the theory.",
+      "claimant": {
+        "id": "claimant_valerie_pecresse",
+        "name": "Valérie Pécresse",
+        "kind": "person",
+        "description": "LR presidential candidate 2022",
+        "source": "src_gr13b_lapresse_pecresse"
+      },
+      "madeAt": "2022-02-14",
+      "steelman": "She said she rejected 'les théories d'Éric Zemmour'. Political scientist Pascal Perrineau said she never rallied to the theory.",
+      "falsifiableBy": "Statements by her adopting the claim of an elite-organised replacement.",
+      "evidence": [
+        {
+          "id": "gr_claim_pecresse_descriptive_ev1",
+          "sourceId": "src_gr13b_lapresse_pecresse",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Her 'zones de non-France' remark was read by critics as descriptive adoption. (Nuances section)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_term_mainstreams",
+      "parentClaimId": "gr_claim_term_two_meanings",
+      "stance": "opposes",
+      "text": "Mainstream use of the phrase lends the far-right theory legitimacy whatever the speaker intends.",
+      "claimant": {
+        "id": "claimant_anne_hidalgo",
+        "name": "Anne Hidalgo",
+        "kind": "person",
+        "description": "Socialist candidate 2022; mayor of Paris",
+        "source": "src_gr13b_lapresse_pecresse"
+      },
+      "madeAt": "2022-02-14",
+      "steelman": "Hidalgo said it was 'un Rubicon de plus qui est franchi par la droite'. Elsa Faucillon accused Pécresse of choosing to 'plagier l'extrême droite'.",
+      "falsifiableBy": "Stable polling on the plot item after mainstream uses.",
+      "evidence": [
+        {
+          "id": "gr_claim_term_mainstreams_ev1",
+          "sourceId": "src_gr13b_lapresse_pecresse",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Critics' statements. (paras 2-4)"
+        },
+        {
+          "id": "gr_claim_term_mainstreams_ev2",
+          "sourceId": "src_gr13b_apnorc_2022",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Limited overlap (17%); US data. (p. 1)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_ev_insee_2021",
+  "title": "INSEE: immigrants 10.3% and descendants 11.4% of France's population",
+  "summary": "In 2021, 7.0 million immigrants lived in France (10.3%); 8.7 million residents (12.8%) were born abroad. The immigrant share was 5.0% in 1946 and 7.4% in 1975. In 2020 there were 7.6 million descendants of immigrants (11.4%). In 2010 there was no fertility gap between descendant women and other women (1.85 vs 1.86).",
+  "field": "science",
+  "date": {
+    "earliest": 2022.161644,
+    "latest": 2022.164384,
+    "best": 2022.163014,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gr13b_insee_2022"
+    ]
+  },
+  "topicIds": [
+    "gr_topic_demographic_change"
+  ],
+  "place": "France",
+  "dateNote": "France publishes no ethnic statistics; see mig_frlaw.",
+  "tags": [
+    "official-statistics",
+    "foreign-born",
+    "second-generation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  },
+  "links": [
+    {
+      "to": "mig_frlaw",
+      "type": "part_of",
+      "note": "French limits on ethnic statistics explain why INSEE counts immigrants and descendants rather than ethnicity.",
+      "sources": [
+        "src_gr13b_insee_2022"
+      ]
+    }
+  ]
+}

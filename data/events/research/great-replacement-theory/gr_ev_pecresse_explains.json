@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_ev_pecresse_explains",
+  "title": "Pécresse explains her use of the term",
+  "summary": "On RTL on 14 Feb 2022, Pécresse said her line meant refusing 'les théories d'Éric Zemmour'. She also said France has 'des zones de non-France'. Her spokeswoman Agnès Evren said she 'a réfuté cette théorie'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.120548,
+    "latest": 2022.123288,
+    "best": 2022.121918,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gr13b_lapresse_pecresse"
+    ]
+  },
+  "topicIds": [
+    "gr_topic_meaning"
+  ],
+  "place": "Paris, France",
+  "dateNote": "A dated clarification the day after the rally.",
+  "tags": [
+    "clarification"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}

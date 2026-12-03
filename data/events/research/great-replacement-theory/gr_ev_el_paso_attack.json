@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_ev_el_paso_attack",
+  "title": "El Paso Walmart shooting",
+  "summary": "A gunman killed 23 people and wounded 22 at an El Paso Walmart on 3 August 2019. Authorities said he meant to kill Mexican people and immigrants. CNN reports he is 'believed to have posted a hate-filled screed' expressing xenophobic and white supremacist beliefs. The CNN piece does not use the phrase 'great replacement'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019.586301,
+    "latest": 2019.589041,
+    "best": 2019.587671,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gr13b_cnn_elpaso_2023"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "gr_ev_crusius_federal_sentence",
+      "type": "led_to",
+      "note": "Federal case; the state case is separate.",
+      "sources": [
+        "src_gr13b_cnn_elpaso_2023"
+      ]
+    }
+  ],
+  "place": "El Paso, Texas, US",
+  "dateNote": "Day from the brief; CNN gives 2019.",
+  "tags": [
+    "attack",
+    "hate-crime",
+    "spread"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}

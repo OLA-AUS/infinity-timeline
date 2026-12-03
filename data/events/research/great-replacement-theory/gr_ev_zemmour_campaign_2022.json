@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_ev_zemmour_campaign_2022",
+  "title": "Zemmour campaigns to 'stop the great replacement'",
+  "summary": "On 14 Feb 2022 Reconquête candidate Éric Zemmour tweeted: 'Je suis candidat à la présidentielle pour arrêter le grand remplacement'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.120548,
+    "latest": 2022.123288,
+    "best": 2022.121918,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gr13b_lapresse_pecresse"
+    ]
+  },
+  "topicIds": [
+    "gr_topic_orchestrated",
+    "gr_topic_meaning"
+  ],
+  "place": "France",
+  "dateNote": "His first-round result is in openQuestions.",
+  "tags": [
+    "france",
+    "election-2022",
+    "spread"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}
