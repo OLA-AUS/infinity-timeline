@@ -1,0 +1,18 @@
+{
+  "$schema": "../schema/source.schema.json",
+  "id": "cse_src_h2_ons_ts021_manchester",
+  "title": "Census 2021 observations: Ethnic group (20 categories), Manchester (E08000003), usual residents",
+  "type": "primary_document",
+  "publishedAt": 2026,
+  "authorIds": [],
+  "funderIds": [],
+  "authorNames": [
+    "Office for National Statistics"
+  ],
+  "publisher": "Office for National Statistics (ONS census API)",
+  "funderNames": [
+    "UK government (ONS is funded by HM Treasury vote; not stated on page)"
+  ],
+  "url": "https://api.beta.ons.gov.uk/v1/population-types/UR/census-observations?area-type=ltla,E08000003&dimensions=ethnic_group_tb_20b",
+  "notes": "Opened directly. Machine-readable JSON with the 19 categories used in TS021 (ethnic_group_tb_20b) for Manchester local authority, population type usual residents (UR), Census Day 21 March 2021. Category counts read on page: Pakistani 65,875; Bangladeshi 9,673; Chinese 12,644; Indian 14,857; Other Asian 12,060; African 47,858; Caribbean 10,472; Other Black 7,563; White and Asian 6,149; White and Black African 5,992; White and Black Caribbean 9,987; Other Mixed 6,898; White: English, Welsh, Scottish, Northern Irish or British 268,572; White: Irish 9,442; Gypsy or Irish Traveller 597; Roma 883; Other White 34,138; Arab 15,028; Any other ethnic group 13,250. Sum = 551,938. Totals and percentages are this run's arithmetic from those counts. The API page does not give a release date. Self-identified ethnic group, not nationality or religion. Undated page; the year shown is when it was accessed (2026-12-03)."
+}
