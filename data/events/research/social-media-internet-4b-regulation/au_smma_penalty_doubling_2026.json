@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_smma_penalty_doubling_2026",
+  "title": "Parliament passes law doubling the maximum penalty under the social media minimum age (A$99m) and widening eSafety's powers",
+  "summary": "On 28 June 2026 the Prime Minister and Communications Minister announced legislation to strengthen eSafety's information-gathering powers, including demands for documents from third parties such as age-assurance and app-store providers, and to double the maximum penalty for systematic breaches from $49.5 million to $99 million, which the government said brings it in line with competition and consumer law. The Online Safety Amendment (Strengthening Enforcement for the Social Media Minimum Age) Bill 2026 was introduced on 29 June, passed the House on 1 July and received assent on 11 September 2026 (Act No. 83 of 2026). MLex reported the new maximum as A$109.2 million. The two figures fit the Commonwealth penalty unit rising from $330 to $364 on 1 July 2026: $99m is 300,000 units at $330 and $109.2m is 300,000 units at $364.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.693151,
+    "latest": 2026.69589,
+    "best": 2026.694521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_dpa_smma_bill_2026",
+      "src_f_biometricupdate_passed_2026",
+      "src_f_gavinma_penalty_unit_2026",
+      "src_f_pm_double_penalties_2026",
+      "src_legislation_c2026a00083",
+      "src_mlex_smma_passed_2026",
+      "src_wells_doubles_down_2026"
+    ]
+  },
+  "topicIds": [
+    "under16_social_media_ban"
+  ],
+  "place": "Australia",
+  "dateNote": "Date is assent, 11 Sep 2026 (Biometric Update; Act No. 83 of 2026 on legislation.gov.au). Announced 28 Jun 2026 (PM release); introduced 29 Jun and passed by the House 1 Jul 2026 (Digital Policy Alert). The day of final Senate passage (10 or 11 Sep) and commencement were not read on an opened page.",
+  "tags": [
+    "penalties",
+    "eSafety powers",
+    "Online Safety Act 2021",
+    "Part 4A",
+    "legislation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "social-media-internet-4b-regulation",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "au_under16_rule_starts",
+      "type": "response_to",
+      "note": "Government says platforms are doing the bare minimum six months in; eSafety investigating five platforms.",
+      "sources": [
+        "src_f_pm_double_penalties_2026"
+      ]
+    }
+  ]
+}
