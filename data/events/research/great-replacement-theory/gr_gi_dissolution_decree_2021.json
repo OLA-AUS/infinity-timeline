@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_gi_dissolution_decree_2021",
+  "title": "French government dissolves Génération identitaire by decree",
+  "summary": "By decree of 3 Mar 2021 the President of the Republic dissolved Génération identitaire under articles L.212-1 2° (private militia) and 6° (provocation to discrimination, hatred or violence) of the Code de la sécurité intérieure. This was government action, not a platform or court decision. Interior Minister Gérald Darmanin said the group incited 'discrimination, hatred and violence'. A ministry letter of 11 Feb 2021 cited Al Jazeera's 2018 undercover film 'Generation Hate'. GI supporters protested on 20 Feb 2021. The group distanced itself from its Lille leader Aurélien Verhassel, who insisted he was still a member.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.167123,
+    "latest": 2021.169863,
+    "best": 2021.168493,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gr_conseil_etat_451741",
+      "src_gr_aljazeera_gi_2021"
+    ]
+  },
+  "topicIds": [
+    "gr_topic_origins"
+  ],
+  "place": "France",
+  "tags": [
+    "dissolution",
+    "government action",
+    "Génération identitaire"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}

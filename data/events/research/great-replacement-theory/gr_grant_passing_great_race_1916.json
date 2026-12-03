@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_grant_passing_great_race_1916",
+  "title": "Madison Grant publishes The Passing of the Great Race",
+  "summary": "Conservationist Madison Grant published The Passing of the Great Race (1916). It claimed a 'Nordic race' at the top of a racial hierarchy was in danger of going extinct, and blamed immigration and intermarriage. The NPS says these theories 'have no basis in evidence'. Grant was vice president of the Immigration Restriction League. He lobbied for the Immigration Act of 1924, whose national-origin quotas the NPS says drew on 'statistics provided by Grant'. The NPS also notes Nazi interest in Grant's work, citing historian Jonathan Spiro.",
+  "field": "politics",
+  "date": {
+    "earliest": 1916,
+    "latest": 1917,
+    "best": 1916.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_gr_nps_grant",
+      "src_gr_gonzalez_2022"
+    ]
+  },
+  "topicIds": [
+    "gr_topic_origins"
+  ],
+  "place": "New York, United States",
+  "tags": [
+    "Madison Grant",
+    "Nordicism",
+    "scientific racism",
+    "precursor"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "mig_quota",
+      "type": "led_to",
+      "note": "Cross-bundle: mig_quota is in bundle western-immigration. The NPS says Grant lobbied for the 1924 Act, whose quotas drew on statistics he provided.",
+      "sources": [
+        "src_gr_nps_grant"
+      ]
+    }
+  ]
+}

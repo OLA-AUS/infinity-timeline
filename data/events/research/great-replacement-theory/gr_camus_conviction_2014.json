@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_camus_conviction_2014",
+  "title": "Renaud Camus convicted of provocation to hatred or violence (Paris)",
+  "summary": "On Thursday 10 Apr 2014 the 17th chamber of the Paris tribunal correctionnel found Renaud Camus guilty of 'provocation à la haine ou à la violence' over his 18 Dec 2010 speech. It fined him EUR 4,000 and ordered EUR 500 in damages to the anti-racist group MRAP, which had brought the complaint. The court called the remarks a 'très violente stigmatisation des musulmans'. Camus's own account in court: he denied being 'particularly Islamophobic' and denied calling for violence, advocating 'political action'. A 2026 law-firm explainer states that the conviction became final in 2016 and that Camus was acquitted (relaxé) of racial insult in 2021.",
+  "field": "politics",
+  "date": {
+    "earliest": 2014.271233,
+    "latest": 2014.273973,
+    "best": 2014.272603,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gr_yabiladi_2014",
+      "src_gr_kohen_2026"
+    ]
+  },
+  "topicIds": [
+    "gr_topic_origins"
+  ],
+  "links": [
+    {
+      "to": "gr_camus_assises_speech_2010",
+      "type": "response_to",
+      "note": "The conviction concerned the 18 Dec 2010 speech.",
+      "sources": [
+        "src_gr_yabiladi_2014"
+      ]
+    }
+  ],
+  "place": "Paris, France",
+  "dateNote": "Yabiladi, published Fri 11 Apr 2014, says 'jeudi', i.e. 10 Apr 2014. The 2016 and 2021 dates come only from a law-firm page description.",
+  "tags": [
+    "Renaud Camus",
+    "court decision",
+    "hate speech law"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}
