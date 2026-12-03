@@ -11,7 +11,10 @@
     "reddit_high_court_challenge_filed",
     "esafety_47m_accounts_update",
     "au_amendment_rules_2026",
-    "esafety_compliance_update_2026"
+    "esafety_compliance_update_2026",
+    "esafety_early_insights_evaluation_2026",
+    "high_court_under16_hearing_2026",
+    "au_smma_penalty_doubling_2026"
   ],
   "claims": [
     {
@@ -159,7 +162,7 @@
         "id": "claimant_open_letter_signatories_organised_by_faith_gordon_rhys_farth",
         "name": "Open-letter signatories (organised by Faith Gordon, Rhys Farthing and James McDougall)",
         "kind": "institution",
-        "description": "Academics and organisations, including the advocacy group Reset Tech, writing to the Prime Minister in October 2024.",
+        "description": "Academics and organisations, including the advocacy group Reset Tech, in an open letter of 9 October 2024 to the Prime Minister. The letter itself gives no total; on the same day Western Sydney University said 'over 140' Australian and international experts signed and ANU Reporter said 'more than 150 academics and organisations'.",
         "source": "src_deb_anu_open_letter_2024"
       },
       "madeAt": "2024-10",
@@ -186,6 +189,20 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Large numbers of accounts were removed: '4.7 million age-restricted accounts were removed or restricted from platforms'. (p.11)"
+        },
+        {
+          "id": "claim_academics_blunt_instrument_ev_letter",
+          "sourceId": "src_f_acrt_open_letter_pdf",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The letter itself (Australian Child Rights Taskforce copy, uploaded July 2025): lists Australian signatories, international experts and international organisations, with no total."
+        },
+        {
+          "id": "claim_academics_blunt_instrument_ev_wsu",
+          "sourceId": "src_f_wsu_letter_2024",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Signatory centre's release (interested party): 'over 140' experts (the page address says 'nearly 150')."
         }
       ]
     },
@@ -225,6 +242,95 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Government response: Government is 'on the side of Australian parents and kids, not platforms'. (para 7)"
+        }
+      ]
+    },
+    {
+      "id": "claim_esafety_early_days_implementation_gap",
+      "parentClaimId": "claim_au_minimum_age_protects",
+      "stance": "refines",
+      "text": "Three months in, the under-16 rule has modestly reduced account ownership and shifted norms. Platforms' ineffective age assurance means the conditions for longer-term benefits are not yet met, so it is too early to judge outcomes.",
+      "claimant": {
+        "id": "claimant_office_of_the_esafety_commissioner",
+        "name": "Office of the eSafety Commissioner",
+        "kind": "government",
+        "description": "Australian online safety regulator evaluating its own policy, in partnership with Stanford University's Social Media Lab and an Academic Advisory Group.",
+        "source": "src_f_esafety_early_days_landing"
+      },
+      "madeAt": "2026-07-31",
+      "steelman": "A two-year longitudinal panel of 4,000+ families with a pre-commencement baseline is the strongest design available for a national rule. It shows the policy is moving in the intended direction and that the bottleneck is platform compliance, not the policy's logic.",
+      "falsifiableBy": "Later waves showing no further fall in account ownership after platforms implement age checks, or showing no change in sleep, wellbeing or online harms once accounts are removed.",
+      "evidence": [
+        {
+          "id": "claim_esafety_early_days_implementation_gap_ev1",
+          "sourceId": "src_f_esafety_early_days_landing",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Ownership about 52% to 42%; over 81% still using platforms; about half of account-keepers not yet age-checked; key assumption 'does not yet appear to be met'. Regulator self-assessment. (Landing page and recap transcript)"
+        },
+        {
+          "id": "claim_esafety_early_days_implementation_gap_ev2",
+          "sourceId": "src_esafety_early_insights_release_2026",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Media release: ownership fell from 52.4% to 42.1%, 'a modest but statistically significant decline'; most under-16s who had accounts kept them or made new ones. Regulator self-assessment."
+        }
+      ]
+    },
+    {
+      "id": "claim_bursztyn_collective_trap",
+      "parentClaimId": "claim_au_minimum_age_protects",
+      "stance": "supports",
+      "text": "Social media can be a product-market trap: many active users would prefer the platform not to exist, but they use it because others do.",
+      "claimant": {
+        "id": "claimant_bursztyn_handel_jimenez_duran_and_roth",
+        "name": "Leonardo Bursztyn, Benjamin Handel, Rafael Jimenez-Duran and Christopher Roth",
+        "kind": "person",
+        "description": "Economists (University of Chicago, UC Berkeley, Bocconi, University of Cologne); authors of NBER w31771 / AER 2025. Applying the finding to Australia's under-16 rule is this bundle's framing, not the authors' claim.",
+        "source": "src_f_nber_w31771_pdf"
+      },
+      "madeAt": "2023-10",
+      "steelman": "In pre-registered, incentivized experiments with over 1,000 US college students, users needed $55 (TikTok) and $47 (Instagram) to deactivate alone. Yet 60% and 46% of active users had negative product-market welfare and would pay $24 and $6 to have everyone, including themselves, deactivate. FOMO was the most cited motive. A maps-app control stayed strongly positive, so the result is not mere anti-tech framing.",
+      "falsifiableBy": "Replications in representative samples, or among adolescents, finding positive product-market welfare. Evidence that the large-scale deactivation was not seen as credible enough to elicit true preferences. Or evidence that coordinated removal (such as a national age rule) does not raise welfare for those affected.",
+      "evidence": [
+        {
+          "id": "claim_bursztyn_collective_trap_ev1",
+          "sourceId": "src_f_nber_w31771_pdf",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "July 2024 revision: 60%/46% negative welfare; WTP $24/$6; 92%/86% positive under standard measure. Limits: college students, summer-break timing, selection into the deactivation study (57% TikTok, 46% Instagram users willing), four-week horizon, not children. (pp. 2-4 (Introduction))"
+        },
+        {
+          "id": "claim_bursztyn_collective_trap_ev2",
+          "sourceId": "src_f_aer_bursztyn_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Peer-reviewed version: 'active users of a platform prefer it not to exist'; full published figures not read. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_commonwealth_hca_burden_justified",
+      "parentClaimId": "claim_reddit_better_ways",
+      "stance": "opposes",
+      "text": "Any burden on political communication from the under-16 rule is justified by credible risks from platform features. Platforms could avoid the rule by offering services free of those harmful features.",
+      "claimant": {
+        "id": "claimant_commonwealth_of_australia",
+        "name": "Commonwealth of Australia (counsel in the High Court)",
+        "kind": "government",
+        "description": "Defendant in S163/2025 and S166/2025; argued through counsel on 3-4 Nov 2026; supported by all states and territories as interveners.",
+        "source": "src_f_politico_hca_day2_2026"
+      },
+      "madeAt": "2026-11-04",
+      "steelman": "The rule targets engagement-driven design features (endless feeds, time-limited content) rather than speech. Platforms already excluded under-13s. Children can still reach audiences by other means, so the incremental burden is modest.",
+      "falsifiableBy": "A High Court judgment holding Part 4A invalid, or evidence that compliant child versions cannot carry political communication of comparable reach.",
+      "evidence": [
+        {
+          "id": "claim_commonwealth_hca_burden_justified_ev1",
+          "sourceId": "src_f_politico_hca_day2_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Journalism report of argument, not a finding; Reddit's counsel disputed the child-version point. Judgment reserved. (Report of day two)"
         }
       ]
     }

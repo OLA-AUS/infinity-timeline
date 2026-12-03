@@ -176,6 +176,102 @@
           "note": "Randomised experiment: 'deactivating Facebook for the four weeks before the 2018 US midterm election'. (abstract)"
         }
       ]
+    },
+    {
+      "id": "claim_ferguson_experiments_null",
+      "parentClaimId": "claim_haidt_causal",
+      "stance": "opposes",
+      "text": "Experiments that reduce social media time do not show causal mental-health benefits distinguishable from zero. Their designs are also vulnerable to demand characteristics, so they cannot support causal claims about adolescent harm.",
+      "claimant": {
+        "id": "claimant_christopher_j_ferguson",
+        "name": "Christopher J. Ferguson",
+        "kind": "person",
+        "description": "Psychologist, Stetson University; author of the meta-analysis in Psychology of Popular Media (DOI 10.1037/ppm0000541) and of the 2026 reply defending it.",
+        "source": "src_f_ferguson_reply_2026"
+      },
+      "madeAt": "2024",
+      "steelman": "The meta-analysis was pre-registered with a smallest effect size of interest of d = .21 and publicly posted data. Pooled effects fell below that threshold. Ferguson says two later independent meta-analyses (Burnell et al. 2025; Lemahieu et al. 2025) reach similar small or null conclusions, with no duration effect.",
+      "falsifiableBy": "Well-powered, pre-registered, blinded or active-control reduction trials in adolescents showing depression or anxiety improvements at or above d = .21; or a corrected meta-analysis showing a robust duration moderator.",
+      "evidence": [
+        {
+          "id": "claim_ferguson_experiments_null_ev1",
+          "sourceId": "src_f_ferguson_reply_2026",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Author defending own work. Says removing one disputed study gives d = .108, below the pre-registered SESOI of .21. (Abstract; 'Independent Replications' section (proof pp. 8-9))"
+        },
+        {
+          "id": "claim_ferguson_experiments_null_ev2",
+          "sourceId": "src_f_afterbabel_part1_2024",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Critics' description: 27 studies, pooled d = .088 with CI including zero 'just barely'. Original article not opened. (Section 'The Ferguson Meta-Analysis')"
+        }
+      ]
+    },
+    {
+      "id": "claim_rausch_haidt_reanalysis",
+      "parentClaimId": "claim_ferguson_experiments_null",
+      "stance": "opposes",
+      "text": "Ferguson's null result comes from pooling unlike studies. Separated out, multi-week reduction experiments show consistent mental-health benefits, and error corrections make his meta-analysis invalid for policy or litigation.",
+      "claimant": {
+        "id": "claimant_zach_rausch_and_jonathan_haidt",
+        "name": "Zach Rausch and Jonathan Haidt",
+        "kind": "person",
+        "description": "NYU researchers; Haidt is author of The Anxious Generation (interested party promoting the book's causal thesis); analysis drew heavily on independent writer David Stein.",
+        "source": "src_f_afterbabel_part1_2024"
+      },
+      "madeAt": "2024-08-29",
+      "steelman": "Using only Ferguson's own studies and effect sizes, the 10 multi-week field experiments give weighted d = +0.16 (CI 0.06 to 0.26). Studies under one week give d = -0.17, consistent with short-term withdrawal. Mixing 5-minute lab exposures with 3-week reductions hides a duration moderator.",
+      "falsifiableBy": "Ferguson's or independent analyses showing no duration moderator when time is treated continuously, or showing that multi-week effects vanish after correcting errors and selecting depression and anxiety outcomes.",
+      "evidence": [
+        {
+          "id": "claim_rausch_haidt_reanalysis_ev1",
+          "sourceId": "src_f_afterbabel_part1_2024",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Op-ed by interested parties; uncorrected averages using Ferguson's data; authors say the set cannot support a fully valid random-effects analysis. (Tables 1-3 and Conclusion)"
+        },
+        {
+          "id": "claim_rausch_haidt_reanalysis_ev2",
+          "sourceId": "src_f_ssrn_rausch_haidt_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Six concerns: data extraction, two inclusion errors, blending, statistical reasoning, transparency, inadequate corrections. (Abstract)"
+        },
+        {
+          "id": "claim_rausch_haidt_reanalysis_ev3",
+          "sourceId": "src_f_ferguson_reply_2026",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Ferguson calls the exclusions post hoc; says Jane (2024) and his reply to Thrul et al. found no duration effect when time is continuous. ('Post Hoc Study and Effect Size Exclusions' section)"
+        }
+      ]
+    },
+    {
+      "id": "claim_ferguson_reply_replicated",
+      "parentClaimId": "claim_rausch_haidt_reanalysis",
+      "stance": "opposes",
+      "text": "The Rausch-Haidt critique is mistaken. Outcomes share a single distress dimension, corrections were trivial, duration is confounded with expectancy effects, and two independent meta-analyses replicate the original small-or-null conclusion.",
+      "claimant": {
+        "id": "claimant_christopher_j_ferguson",
+        "name": "Christopher J. Ferguson",
+        "kind": "person",
+        "description": "Psychologist, Stetson University; replying to the critique of his own meta-analysis.",
+        "source": "src_f_ferguson_reply_2026"
+      },
+      "madeAt": "2026-08",
+      "steelman": "Burnell et al. (2025), with inclusion criteria closer to the critics' preferences, still found only small pooled effects, below the pre-registered threshold, and no duration effect. Lemahieu et al. (2025) found no significant abstinence effects on affect or life satisfaction.",
+      "falsifiableBy": "The replications cited being shown to report clinically meaningful depression or anxiety effects, or a robust duration moderator, contrary to Ferguson's description.",
+      "evidence": [
+        {
+          "id": "claim_ferguson_reply_replicated_ev1",
+          "sourceId": "src_f_ferguson_reply_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Self-defence by author; the cited replications were not opened in this run. ('Independent Replications' and 'Conclusions' (proof pp. 8-10))"
+        }
+      ]
     }
   ]
 }
