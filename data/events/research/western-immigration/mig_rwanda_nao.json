@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_rwanda_nao",
+  "title": "NAO publishes the costs of the UK–Rwanda Partnership",
+  "summary": "The National Audit Office reported that the Home Office would pay Rwanda £370 million in fixed payments, plus £20,000 per person relocated, £120 million once 300 people had been relocated, and up to £150,874 per person for processing and operational costs. It did not conclude on value for money.",
+  "field": "economics",
+  "date": {
+    "earliest": 2024.163934,
+    "latest": 2024.166667,
+    "best": 2024.165301,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_nao_rwanda"
+    ]
+  },
+  "topicIds": [],
+  "place": "United Kingdom",
+  "tags": [
+    "asylum",
+    "costs",
+    "UK",
+    "Rwanda"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-02"
+  },
+  "links": [
+    {
+      "to": "mig_rwanda_medp",
+      "type": "part_of",
+      "note": "NAO cost investigation of the partnership.",
+      "sources": [
+        "src_mig_nao_rwanda"
+      ]
+    }
+  ]
+}

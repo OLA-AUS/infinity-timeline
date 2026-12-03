@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_rwanda_cancel",
+  "title": "Starmer announces cancellation of the Rwanda scheme",
+  "summary": "On his first full day in office, Prime Minister Keir Starmer said the Conservative policy of sending asylum seekers to Rwanda was 'dead and buried' and would be scrapped. AP noted that no removal flight had taken off under the scheme.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.510929,
+    "latest": 2024.513661,
+    "best": 2024.512295,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_cbs_starmer24"
+    ]
+  },
+  "topicIds": [],
+  "place": "London, United Kingdom",
+  "dateNote": "Announced 6 Jul 2024 at Starmer's first press conference after his first Cabinet meeting; formal repeal of the Safety of Rwanda Act is part 1's mig_rwanda_repeal.",
+  "tags": [
+    "UK",
+    "Rwanda",
+    "Labour",
+    "policy reversal"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-02"
+  },
+  "links": [
+    {
+      "to": "mig_rwanda_medp",
+      "type": "part_of",
+      "note": "New Labour government announces the scheme's end.",
+      "sources": [
+        "src_mig_cbs_starmer24"
+      ]
+    }
+  ]
+}

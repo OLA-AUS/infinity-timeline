@@ -235,6 +235,379 @@
           "note": "Mixed evidence: Reports criticism by UNHCR and others, and 18 deaths among transferees since 2012. (Summary)"
         }
       ]
+    },
+    {
+      "id": "mig_claim_euturkey_success",
+      "parentClaimId": "mig_claim_control",
+      "stance": "supports",
+      "text": "The EU–Turkey Statement sharply and durably reduced irregular crossings from Turkey to the Greek islands and deaths in the Aegean.",
+      "claimant": {
+        "id": "claimant_european_commission",
+        "name": "European Commission",
+        "kind": "institution",
+        "description": "EU executive; responsible for implementing and reporting on the statement and managing the Facility for Refugees in Turkey, so it has an institutional stake in the policy's success. Funded from the EU budget.",
+        "source": "src_mig_reslow19"
+      },
+      "madeAt": 2018,
+      "steelman": "Daily arrivals to the islands fell from thousands in early 2016 to dozens within weeks of 20 March 2016 and stayed low for years; making returns credible removed the reason to pay smugglers for the Aegean crossing, and absolute deaths at sea fell.",
+      "falsifiableBy": "An interrupted time-series of daily Aegean arrivals that controls for the Western Balkans route closures (Nov 2015–Mar 2016), seasonality and Syrian outflows, and finds no break at 20 March 2016 beyond the existing downward trend.",
+      "evidence": [
+        {
+          "id": "mig_claim_euturkey_success_ev1",
+          "sourceId": "src_mig_reslow19",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Reports the Commission's claim of 'a substantial reduction of the number of migrants arriving in the Greek islands: a decrease of 97% by 2018' (Commission data, Figure 1). (section 3.1, p. 4)"
+        },
+        {
+          "id": "mig_claim_euturkey_success_ev2",
+          "sourceId": "src_mig_reslow19",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Summarises scholars arguing 'the decrease in arrivals had started already before the Statement was agreed'; it also points to winter timing, the Balkan route closure and the relative fatality rate rising. (p. 2; section 3.1, p. 4)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_euturkey_rights",
+      "parentClaimId": "mig_claim_euturkey_success",
+      "stance": "opposes",
+      "text": "Whatever its effect on numbers, the EU–Turkey Statement shifted Europe's protection duties onto Turkey, which is not a safe third country, and left asylum seekers stranded in poor conditions on the Greek islands.",
+      "claimant": {
+        "id": "claimant_amnesty_international",
+        "name": "Amnesty International",
+        "kind": "institution",
+        "description": "International human-rights NGO; called the statement a 'blueprint for despair' (2017). Says it is funded mainly by members and individual donors and does not take government funds for research (self-reported, not verified in this run).",
+        "source": "src_mig_reslow19"
+      },
+      "madeAt": 2017,
+      "steelman": "Turkey applies the 1951 Refugee Convention only to people from Council of Europe states, so Syrians get only temporary protection and returned non-Syrians are detained; a deal judged by arrival numbers hides these costs and the overcrowding on the islands.",
+      "falsifiableBy": "Systematic monitoring showing that people returned from Greece to Turkey got effective access to protection and were not refouled, and that island reception conditions met EU standards throughout.",
+      "evidence": [
+        {
+          "id": "mig_claim_euturkey_rights_ev1",
+          "sourceId": "src_mig_reslow19",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Reports academic and NGO findings: 'Turkey cannot be considered a safe country they contend'; it also notes the geographic restriction and detention of returned non-Syrians. (section 3.1, pp. 5–6)"
+        },
+        {
+          "id": "mig_claim_euturkey_rights_ev2",
+          "sourceId": "src_mig_reslow19",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Returns stayed low because Greece examined claims individually: 'Greece was bound to grant access to asylum [procedures] to the 400,000 persons who reached its shores' (Walter-Franke). (section 3.1, p. 5)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_rwanda_deter",
+      "parentClaimId": "mig_claim_control",
+      "stance": "supports",
+      "text": "Sending people who arrive irregularly to Rwanda under the Safety of Rwanda Act will deter dangerous Channel crossings and break the smuggling gangs' business model.",
+      "claimant": {
+        "id": "claimant_rishi_sunak",
+        "name": "Rishi Sunak",
+        "kind": "person",
+        "description": "UK Prime Minister (Conservative) Oct 2022–Jul 2024; made the scheme a central pledge before the 2024 general election.",
+        "source": "src_mig_pm_rwanda24"
+      },
+      "madeAt": 2024,
+      "steelman": "If arriving by small boat reliably leads to removal to a third country rather than a UK asylum claim, the expected benefit of paying smugglers falls, as Australia's offshore processing is argued to show.",
+      "falsifiableBy": "After regular removals to Rwanda begin, small-boat arrivals show no fall relative to comparable periods and routes, after controlling for French enforcement, weather and source-country conditions.",
+      "evidence": [
+        {
+          "id": "mig_claim_rwanda_deter_ev1",
+          "sourceId": "src_mig_pm_rwanda24",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Claimant's own rationale: 'We introduced the Rwanda Bill to deter vulnerable migrants from making perilous crossings and break the business model of the criminal gangs'. (press release, para 2)"
+        },
+        {
+          "id": "mig_claim_rwanda_deter_ev2",
+          "sourceId": "src_mig_cbs_flight22",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "The first flight was cancelled and no one was removed, so a removal-based deterrent was never put to a real test. (lede)"
+        },
+        {
+          "id": "mig_claim_rwanda_deter_ev3",
+          "sourceId": "src_mig_cbs_starmer24",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "AP (Lawless/Melley) reports the plan 'cost hundreds of millions of dollars but never taken flight'; the new PM said it never deterred anyone. (paras 1–4)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_rwanda_nodeter",
+      "parentClaimId": "mig_claim_rwanda_deter",
+      "stance": "opposes",
+      "text": "The Rwanda scheme never worked as a deterrent and was a costly gimmick.",
+      "claimant": {
+        "id": "claimant_keir_starmer",
+        "name": "Keir Starmer",
+        "kind": "person",
+        "description": "UK Prime Minister (Labour) from 5 Jul 2024; opposed the scheme in the 2024 campaign and cancelled it on taking office.",
+        "source": "src_mig_cbs_starmer24"
+      },
+      "madeAt": 2024,
+      "steelman": "No removals took place, so there was nothing to deter anyone, while small-boat arrivals stayed high after the Safety of Rwanda Act passed; the money could have gone to enforcement against smuggling networks and faster asylum decisions.",
+      "falsifiableBy": "Home Office or independent analysis showing a measurable fall in small-boat arrivals linked to the Rwanda announcement or Act, compared with a credible counterfactual.",
+      "evidence": [
+        {
+          "id": "mig_claim_rwanda_nodeter_ev1",
+          "sourceId": "src_mig_cbs_starmer24",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "'It's never acted as a deterrent. Almost the opposite.' This is an assertion by the claimant, not a measurement. (para 3 (Starmer quote))"
+        },
+        {
+          "id": "mig_claim_rwanda_nodeter_ev2",
+          "sourceId": "src_mig_pm_rwanda24",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "The previous government argued the Act would change 'the global equation on migration' once flights began, i.e. the deterrent depended on flights that never ran. (press release)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_osb_stopped",
+      "parentClaimId": "mig_claim_control",
+      "stance": "supports",
+      "text": "Operation Sovereign Borders caused a fall of more than 80% in asylum-seeker boat arrivals compared with the period after the PNG arrangement but before OSB.",
+      "claimant": {
+        "id": "claimant_scott_morrison",
+        "name": "Scott Morrison",
+        "kind": "person",
+        "description": "Australian Minister for Immigration and Border Protection (Liberal Party), 2013–2014",
+        "source": "src_mig_abc_fc13"
+      },
+      "madeAt": 2013,
+      "steelman": "The weekly numbers fell sharply once OSB began, and boat arrivals remained very low in the following years. A policy combining offshore processing with turnbacks removed the chance of reaching Australia at all, which deterrence theory predicts should cut departures.",
+      "falsifiableBy": "An interrupted time-series of weekly or monthly arrivals showing no additional break in trend at 18 Sep 2013 beyond the decline under way since July 2013, including with later data.",
+      "evidence": [
+        {
+          "id": "mig_claim_osb_stopped_ev1",
+          "sourceId": "src_mig_abc_fc13",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Arrivals fell from 3,753 people on 55 boats (19 Jul–17 Sep 2013) to 751 people on 15 boats (18 Sep–29 Nov 2013); people exclude crew. (section 'What the numbers show')"
+        },
+        {
+          "id": "mig_claim_osb_stopped_ev2",
+          "sourceId": "src_mig_abc_fc13",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "UQ analysts: 'no evidence to suggest that the new Government's policies have had any additional impact on arrivals over and above the trend'. (section 'What the analysts say')"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_osb_trend",
+      "parentClaimId": "mig_claim_osb_stopped",
+      "stance": "refines",
+      "text": "The 80% figure is accurate for the chosen periods, but the decline in boat arrivals began after the 19 Jul 2013 PNG arrangement, and no further change in trend was detectable after OSB started (data to 29 Nov 2013).",
+      "claimant": {
+        "id": "claimant_abc_fact_check_with_angela_higginson_and_jason_ferris_univer",
+        "name": "ABC Fact Check (with Angela Higginson and Jason Ferris, University of Queensland)",
+        "kind": "publication",
+        "description": "Fact-checking unit of the publicly funded Australian Broadcasting Corporation",
+        "source": "src_mig_abc_fc13"
+      },
+      "madeAt": 2013,
+      "steelman": "Monthly arrivals peaked at 4,236 people in July 2013 and fell to 1,585 in August, before the election. A segmented model found the trend break in July with no new slope after September, so attributing the fall to OSB ignores the pre-existing trend.",
+      "falsifiableBy": "Re-estimation with post-November 2013 data that shows a statistically significant additional decline beginning at or after 18 Sep 2013, or evidence that July–August declines were driven by factors that later reversed.",
+      "evidence": [
+        {
+          "id": "mig_claim_osb_trend_ev1",
+          "sourceId": "src_mig_abc_fc13",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Data show a peak in July 2013 of 4,236 arrivals and 1,585 the next month, a 60 per cent reduction. (section 'Longer term data')"
+        },
+        {
+          "id": "mig_claim_osb_trend_ev2",
+          "sourceId": "src_mig_pmt_rra13",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Rudd expected 'the number of boats will decline over time' as the message went 'back up the pipeline'. This shows intent, not effect. (Rudd opening statement)"
+        },
+        {
+          "id": "mig_claim_osb_trend_ev3",
+          "sourceId": "src_mig_abc_fc13",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Higginson: 'as time goes on and there's more post-election data, we might see a shift in trend that isn't apparent'. (section 'What the analysts say')"
+        },
+        {
+          "id": "mig_claim_osb_trend_ev4",
+          "sourceId": "src_mig_abc_fc13",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Indonesia's decree ending visas on arrival for Iranians was signed 18 Jul 2013 and took effect 20 Aug 2013 (SBS/AAP), a confounder for the PNG attribution. (section 'Other factors to consider')"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_osb_drivers",
+      "parentClaimId": "mig_claim_osb_stopped",
+      "stance": "refines",
+      "text": "Australian policy is one factor among several in asylum-seeker movements; the key drivers are war, conflict and persecution, along with geography and diaspora links.",
+      "claimant": {
+        "id": "claimant_unhcr",
+        "name": "UNHCR",
+        "kind": "institution",
+        "description": "UN Refugee Agency, funded by voluntary state contributions (Australia among donors); supervises the Refugee Convention",
+        "source": "src_mig_abc_fc13"
+      },
+      "madeAt": 2013,
+      "steelman": "Arrivals rose from 2009 to 2013 and fell in 2013 alongside changes in conflicts, transit-country visa rules and policy. Single-policy attribution ignores this, and once in transit asylum seekers have few alternative destinations, which limits how far deterrence can work.",
+      "falsifiableBy": "Evidence that boat arrivals tracked Australian policy changes closely while conflict intensity and transit conditions in source regions were held constant.",
+      "evidence": [
+        {
+          "id": "mig_claim_osb_drivers_ev1",
+          "sourceId": "src_mig_abc_fc13",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "UNHCR: 'The key drivers of refugee movement... remain war, conflict and persecution in their homelands.' (section 'Other factors to consider', UNHCR statement)"
+        },
+        {
+          "id": "mig_claim_osb_drivers_ev2",
+          "sourceId": "src_mig_abc_fc13",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Arrivals fell 60 per cent within one month of the July 2013 policy change, faster than conflict conditions would change. (section 'Longer term data')"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_osb_cost",
+      "parentClaimId": "mig_claim_osb_stopped",
+      "stance": "refines",
+      "text": "Offshore processing, a core part of Australia's border regime, consistently costs more than budgeted and far more than processing asylum seekers in the community.",
+      "claimant": {
+        "id": "claimant_andrew_renata_kaldor_centre_for_international_refugee_law_un",
+        "name": "Andrew & Renata Kaldor Centre for International Refugee Law (UNSW)",
+        "kind": "institution",
+        "description": "University research centre, founded with a philanthropic gift from Andrew and Renata Kaldor; critic of offshore processing",
+        "source": "src_mig_kaldor_cost24"
+      },
+      "madeAt": 2024,
+      "steelman": "Government budget papers show final 2022–23 offshore processing spending of A$611 million against a projected A$483 million. Per-person estimates for offshore holding are many times those for community-based processing, so even granting deterrence, the price is high.",
+      "falsifiableBy": "Audited government figures showing offshore processing outturns at or below budget, or a full cost comparison (including the cost of arrivals deterred) that favours offshore processing.",
+      "evidence": [
+        {
+          "id": "mig_claim_osb_cost_ev1",
+          "sourceId": "src_mig_kaldor_cost24",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Final 2022–23 expenditure on offshore processing 'was A$611 million (up from a projected cost of $483 million)'. (p. 1, 'Other resources')"
+        },
+        {
+          "id": "mig_claim_osb_cost_ev2",
+          "sourceId": "src_mig_kaldor_cost24",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "The factsheet concedes the exact financial cost 'can be very difficult to establish' because spending spans many programmes. (p. 1, opening)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_msf_euturkey",
+      "parentClaimId": "mig_claim_euturkey_success",
+      "stance": "opposes",
+      "text": "The EU–Turkey deal is a deterrence policy that harms people in need and endangers the concept of refugee protection, so MSF will refuse EU and member-state funding.",
+      "claimant": {
+        "id": "claimant_medecins_sans_frontieres_msf_international",
+        "name": "Médecins Sans Frontières (MSF International)",
+        "kind": "institution",
+        "description": "International medical humanitarian organisation; says 92% of its activities are privately funded and in 2015 received EUR 19m from EU institutions and EUR 37m from member states, which it renounced.",
+        "source": "src_mig_msf_17jun16"
+      },
+      "madeAt": 2016,
+      "steelman": "A fall in Aegean crossings does not show the deal succeeded if it was achieved by trapping thousands on Greek islands and diverting people to more dangerous routes; outsourcing protection to Turkey sets a precedent other states can copy.",
+      "falsifiableBy": "Evidence that the deal reduced total irregular crossings and deaths across all Mediterranean routes, with returned Syrians receiving effective protection in Turkey, and no lasting overcrowding on the islands.",
+      "evidence": [
+        {
+          "id": "mig_claim_msf_euturkey_ev1",
+          "sourceId": "src_mig_msf_17jun16",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Claimant's own statement: 'Deterrence policies sold to the public as humanitarian solutions have only exacerbated the suffering of people in need.' (Press release lead quote, 17 June 2016)"
+        },
+        {
+          "id": "mig_claim_msf_euturkey_ev2",
+          "sourceId": "src_mig_curia_cp260064",
+          "direction": "against",
+          "relevance": 0.2,
+          "note": "Indirect: an EU Advocate General finds extraterritorial return arrangements can be lawful if rights are kept; concerns Italy–Albania, not EU–Turkey. (Press release No 64/26, para on AG view)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_braverman_rwanda",
+      "parentClaimId": "mig_claim_rwanda_nodeter",
+      "stance": "opposes",
+      "text": "The Rwanda scheme would have worked as a deterrent had it been delivered properly; cancelling it wasted years of work and spending.",
+      "claimant": {
+        "id": "claimant_suella_braverman",
+        "name": "Suella Braverman",
+        "kind": "person",
+        "description": "Conservative MP and former Home Secretary (2022–2023) who championed the Rwanda policy; a political stakeholder.",
+        "source": "src_mig_aj_starmer24"
+      },
+      "madeAt": 2024,
+      "steelman": "Deterrence depends on credible, sustained removals; because no enforced flights ever ran, the absence of a measured deterrent effect reflects non-implementation, not proof the policy could not work.",
+      "falsifiableBy": "A period of regular enforced relocations to Rwanda with no measurable fall in small-boat arrivals relative to comparable periods and routes.",
+      "evidence": [
+        {
+          "id": "mig_claim_braverman_rwanda_ev1",
+          "sourceId": "src_mig_aj_starmer24",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Claimant statement only: 'Years of hard work, acts of Parliament, millions of pounds been spent on a scheme which had it been delivered properly would have worked.' (Report of 6 July 2024, Braverman quotation)"
+        },
+        {
+          "id": "mig_claim_braverman_rwanda_ev2",
+          "sourceId": "src_mig_cbs_starmer24",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Counter-claim by the opposing claimant (Starmer: scheme 'never acted as a deterrent'); not independent evidence. (Starmer press conference, 6 July 2024)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_lawsoc_rwanda",
+      "parentClaimId": "mig_claim_rwanda_deter",
+      "stance": "opposes",
+      "text": "The Safety of Rwanda Act should be repealed because legislating to overturn a court's evidence-based finding that Rwanda was unsafe set a dangerous constitutional precedent and harmed the rule of law.",
+      "claimant": {
+        "id": "claimant_the_law_society_of_england_and_wales",
+        "name": "The Law Society of England and Wales",
+        "kind": "institution",
+        "description": "Professional body with more than 200,000 members across England and Wales (Law Society Governance Handbook); opposed the Rwanda Act throughout its passage.",
+        "source": "src_mig_lawsoc_bsaib08"
+      },
+      "madeAt": 2025,
+      "steelman": "Whatever its deterrent value, a policy that requires Parliament to declare a country safe contrary to judicial fact-finding undermines legal certainty and invites further litigation, which itself defeats deterrence.",
+      "falsifiableBy": "Evidence that the treaty's new safeguards removed the risks found by the Supreme Court in November 2023, such that a court applying ordinary fact-finding would have reached the same 'safe' conclusion.",
+      "evidence": [
+        {
+          "id": "mig_claim_lawsoc_rwanda_ev1",
+          "sourceId": "src_mig_lawsoc_bsaib08",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'It set a dangerous legal and constitutional precedent by legislating to overturn an evidence-based finding of fact by UK courts.' Targets legality, not deterrent effect. (BSAIB08, para 6)"
+        },
+        {
+          "id": "mig_claim_lawsoc_rwanda_ev2",
+          "sourceId": "src_mig_ts20_2024_rwanda",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Government position: 'Rwanda has willingly been hosting and giving shelter to hundreds of thousands of refugees.' A party's statement, not independent proof. (Treaty preamble (TS No. 20 (2024)))"
+        }
+      ]
     }
   ]
 }
