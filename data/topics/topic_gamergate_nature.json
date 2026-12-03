@@ -349,6 +349,13 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "response: Mia Consalvo: 'It's hard to ascribe motive to a hashtag'. (DiGRA president quote)"
+        },
+        {
+          "id": "claim_gamergate_digra_conspiracy_ev_massanari",
+          "sourceId": "src_massanari_2018",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Massanari reports that Gamergate supporters' videos presented DiGRA fishbowl notes as 'proof' of a broad feminist conspiracy between DiGRA (and academia) and gaming, and that their 'peer reviews' showed 'a deep lack of understanding' of research. (p. 3)"
         }
       ]
     },
@@ -381,6 +388,13 @@
           "direction": "against",
           "relevance": 0.3,
           "note": "Same author notes tactics were 'often borrowed from subcultural trolling communities'. (Footnotes)"
+        },
+        {
+          "id": "claim_altright_massanari_ev3",
+          "sourceId": "src_massanari_2018",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'#Gamergate (2014–2015) signaled the mainstreaming of the ideology and tactics of the \"alt-right\"'. (p. 2)"
         }
       ]
     },
@@ -516,6 +530,141 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "scope limitation: Dataset seeded by the hashtag (340k users) mixes participants and others; workshop paper, not journal-reviewed. (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "claim_altright_bezio",
+      "parentClaimId": "claim_gamergate_altright_catalyst",
+      "stance": "supports",
+      "text": "GamerGate was a precursor to the alt-right: the online movement connects to the subsequent rise of the alt-right, whose adherents cast themselves as an aggrieved party victimised by the mainstream and by progressive change.",
+      "claimant": {
+        "id": "claimant_kristin_bezio",
+        "name": "Kristin M. S. Bezio",
+        "kind": "person",
+        "description": "Leadership-studies scholar, Jepson School of Leadership Studies, University of Richmond",
+        "source": "src_runf_bezio2018_richmond"
+      },
+      "madeAt": "2018-08-21",
+      "steelman": "GamerGate's tactics, vocabulary and media sponsors (including Breitbart) were later reused in alt-right mobilisation, so studying GamerGate explains how a small online subculture gained mainstream reach.",
+      "falsifiableBy": "Network or account-level studies showing little overlap between 2014-15 GamerGate participants and later alt-right accounts or audiences, or showing that alt-right growth came from sources unrelated to gaming communities.",
+      "evidence": [
+        {
+          "id": "claim_altright_bezio_ev1",
+          "sourceId": "src_runf_bezio2018_richmond",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Bezio's abstract says she examines GamerGate and 'how it connects to the subsequent rise of the alt-right'. Only the abstract was read; the full text is campus-only. (abstract (article p. 556))"
+        },
+        {
+          "id": "claim_altright_bezio_ev2",
+          "sourceId": "src_runf_lauritano2023_digra",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Secondary: quotes Bezio p. 557, 'view themselves as the aggrieved party in an historic trajectory'. On p. 4 the authors say Bezio demonstrates that the alt-right's rise online is linked to gaming communities. The subject of the p. 557 sentence in Bezio's original is unverified. (p. 3 (quoting Bezio 2018, p. 557); p. 4)"
+        }
+      ]
+    },
+    {
+      "id": "claim_sommers_moderation",
+      "parentClaimId": "claim_gamergate_ethics",
+      "stance": "supports",
+      "text": "GamerGate is mostly gamers who think games journalism has too much cronyism, or who are tired of social-justice criticism of games; the movement is a moderating voice in gender debates.",
+      "claimant": {
+        "id": "claimant_christina_hoff_sommers",
+        "name": "Christina Hoff Sommers",
+        "kind": "person",
+        "description": "American Enterprise Institute resident scholar and host of the AEI video series 'The Factual Feminist'",
+        "source": "src_runf_rawstory_sommers_2014"
+      },
+      "madeAt": "2014-10",
+      "steelman": "Many people who used the hashtag described their motive as press ethics or opposition to moralising criticism of games, and media coverage that treated every participant as a harasser misrepresented them.",
+      "falsifiableBy": "Content analyses of #GamerGate tweets showing that ethics or criticism-of-criticism themes were a small share compared with harassment or attacks on individual women (cf. claim_gamergate_tweet_targets, claim_gamergate_measured_hate).",
+      "evidence": [
+        {
+          "id": "claim_sommers_moderation_ev1",
+          "sourceId": "src_runf_rawstory_sommers_2014",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Quotes Sommers: GamerGate is 'a voice for moderation in today's fevered debates over sex and gender', and its members 'believe there is too much corruption and cronyism in gaming journalism'. This is evidence of what she said, not that it is true. (paras 1-2)"
+        },
+        {
+          "id": "claim_sommers_moderation_ev2",
+          "sourceId": "src_runf_salon_jilani_2014",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Zaid Jilani (Salon) counts Sommers among the 'highly suspect heroes' the movement anointed and says she has no real history with video games. 'Far-right anti-feminist writers' is Jilani's label. (para 5)"
+        }
+      ]
+    },
+    {
+      "id": "claim_yiannopoulos_feminist_bullies",
+      "parentClaimId": "claim_gamergate_ethics",
+      "stance": "refines",
+      "text": "The games scandal is a revolt against feminist programmers and campaigners, abetted by politically correct American tech bloggers, who are bullying the gaming community.",
+      "claimant": {
+        "id": "claimant_milo_yiannopoulos",
+        "name": "Milo Yiannopoulos",
+        "kind": "person",
+        "description": "British commentator who wrote about GamerGate for Breitbart from September 2014; Massanari (2018, p. 1) calls him one of the 'far-right figures'. His column is quoted here as reproduced by Salon.",
+        "source": "src_runf_salon_jilani_2014"
+      },
+      "madeAt": "2014-09-01",
+      "steelman": "Gamers saw a small, interconnected group of activists and journalists shaping coverage and criticism, and a high-profile writer gave that grievance a mainstream platform.",
+      "falsifiableBy": "Evidence that the developers and critics he attacked were not coordinating coverage, or that his own earlier writing shows the stance was opportunistic rather than held on the merits.",
+      "evidence": [
+        {
+          "id": "claim_yiannopoulos_feminist_bullies_ev1",
+          "sourceId": "src_runf_salon_jilani_2014",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Salon reproduces the column, which says 'an army of sociopathic feminist programmers and campaigners' were 'abetted by achingly politically correct American tech bloggers'. This documents that he made the claim. (paras 10-11 (block quote of Breitbart column of 1 Sep 2014))"
+        },
+        {
+          "id": "claim_yiannopoulos_feminist_bullies_ev2",
+          "sourceId": "src_runf_salon_jilani_2014",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Jilani cites Yiannopoulos's 2013 Kernel column calling adult gamers 'unemployed saddos' and argues his conversion was opportunism. Jilani's verdict: 'Gamergate, you've been used.' (paras 6-9, 13)"
+        },
+        {
+          "id": "claim_yiannopoulos_feminist_bullies_ev3",
+          "sourceId": "src_runf_lauritano2023_digra",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Quotes Matt Lees (2022): Yiannopoulos 'built his fame and Twitter following by supporting and cheerleading GamerGate'. (p. 4 (quoting Lees 2022))"
+        }
+      ]
+    },
+    {
+      "id": "claim_koretzky_press_handling",
+      "parentClaimId": "claim_gamergate_ethics",
+      "stance": "refines",
+      "text": "The gaming press handled GamerGate poorly: it ignored the face-to-face SPJ AirPlay debate except for the bomb threats, and roughly half of GamerGate supporters are reasonable rather than extremists.",
+      "claimant": {
+        "id": "claimant_michael_koretzky",
+        "name": "Michael Koretzky",
+        "kind": "person",
+        "description": "Society of Professional Journalists regional director who organised and moderated SPJ AirPlay (Miami, 15 Aug 2015)",
+        "source": "src_runf_adviceline_koretzky_2015"
+      },
+      "madeAt": "2015-08-19",
+      "steelman": "Journalism ethics calls for engaging all sides of a story, and an organised, livestreamed debate on games-press standards was newsworthy whatever one thought of the movement.",
+      "falsifiableBy": "A survey of games-press and mainstream coverage of SPJ AirPlay showing substantive reporting on the panel content, or editors explaining non-coverage on news-value grounds unrelated to GamerGate.",
+      "evidence": [
+        {
+          "id": "claim_koretzky_press_handling_ev1",
+          "sourceId": "src_runf_adviceline_koretzky_2015",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Koretzky said the goal was to 'make a good gaming press better, or a bad gaming press good'. On GamerGate supporters he said 'I'd say it's 50-50'. On the lack of coverage: 'It says more in defense of GG than anything else to date.' These are his own statements, not independent findings. (paras 3, 9-10, 13-14, 18)"
+        },
+        {
+          "id": "claim_koretzky_press_handling_ev2",
+          "sourceId": "src_runf_adviceline_koretzky_2015",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Casey Bukro (AdviceLine) frames GamerGate as 'touched by lunacy' and lists the earlier bomb threat in Washington DC and the Utah State University threat as part of a pattern, without endorsing Koretzky's 50-50 estimate. (paras 1, 12)"
         }
       ]
     }
