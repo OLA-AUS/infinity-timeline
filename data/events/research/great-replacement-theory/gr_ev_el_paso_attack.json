@@ -11,7 +11,9 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_gr13b_cnn_elpaso_2023"
+      "src_gr13b_cnn_elpaso_2023",
+      "src_gr_axios_elpaso_2023",
+      "src_gr_globe_nyt_elpaso_2023"
     ]
   },
   "topicIds": [],
@@ -22,6 +24,14 @@
       "note": "Federal case; the state case is separate.",
       "sources": [
         "src_gr13b_cnn_elpaso_2023"
+      ]
+    },
+    {
+      "to": "gr_elpaso_state_plea_2025",
+      "type": "led_to",
+      "note": "State case.",
+      "sources": [
+        "src_gr_npr_elpaso_2025"
       ]
     }
   ],

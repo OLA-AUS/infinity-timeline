@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_nz_royal_commission_2020",
+  "title": "NZ Royal Commission report",
+  "summary": "The inquiry reviewed the attack and state agencies. It found the individual arrived with a fully formed ideology based on the Great Replacement theory.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.901639,
+    "latest": 2020.937158,
+    "best": 2020.919399,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gr_rc_vol1",
+      "src_gr_rc_vol2"
+    ]
+  },
+  "topicIds": [],
+  "place": "Wellington",
+  "dateNote": "Dated 26 Nov; public 8 Dec 2020.",
+  "tags": [
+    "inquiry"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}

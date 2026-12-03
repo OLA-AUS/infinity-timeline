@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_ross_race_suicide_1901",
+  "title": "E. A. Ross coins 'race suicide'",
+  "summary": "Ross argued that native-born Americans limiting family size could be outnumbered by higher-fertility immigrants, calling it 'race suicide'.",
+  "field": "science",
+  "date": {
+    "earliest": 1901.49589,
+    "latest": 1901.580822,
+    "best": 1901.538356,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_gr_ross_1901",
+      "src_gr_iu_eugenics"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "tags": [
+    "race_suicide",
+    "precursor"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  },
+  "links": [
+    {
+      "to": "gr_roosevelt_race_suicide_1902",
+      "type": "led_to",
+      "note": "Roosevelt popularised Ross's term.",
+      "sources": [
+        "src_gr_iu_eugenics"
+      ]
+    }
+  ]
+}

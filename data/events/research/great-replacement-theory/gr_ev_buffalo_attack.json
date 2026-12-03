@@ -2,7 +2,7 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "gr_ev_buffalo_attack",
   "title": "Buffalo Tops supermarket shooting",
-  "summary": "A gunman killed 10 Black people and injured three at a Buffalo supermarket in 2022. AP/Spectrum report that he 'absorbed racist conspiracy theories online'. In 2023 he told a court he 'believed what I read online and acted out of hate'.",
+  "summary": "On 14 May 2022 Payton Gendron, later convicted, killed 10 Black people and wounded 3 others at a Tops supermarket in Buffalo, New York. An FBI affidavit in the federal complaint (June 2022) gave his motive as stopping Black people from replacing white people and noted the theory's name written on his rifle, and the NY Attorney General's October 2022 report identified the 'Great Replacement' theory as part of his ideology. In 2023 he told a court he 'believed what I read online and acted out of hate'.",
   "field": "politics",
   "date": {
     "earliest": 2022.364384,
@@ -11,7 +11,11 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_gr13b_spectrum_buffalo_2026"
+      "src_gr13b_spectrum_buffalo_2026",
+      "src_gr_spectrum_gendron_2026",
+      "src_gr_stripes_gendron_2022",
+      "src_gr_doj_gendron_complaint_2022",
+      "src_gr_nyag_buffalo_2022"
     ]
   },
   "topicIds": [],
@@ -39,10 +43,26 @@
       "sources": [
         "src_gr13b_spectrum_buffalo_2026"
       ]
+    },
+    {
+      "to": "gr_buffalo_federal_complaint_2022",
+      "type": "led_to",
+      "note": "Federal charges followed the attack.",
+      "sources": [
+        "src_gr_doj_gendron_complaint_2022"
+      ]
+    },
+    {
+      "to": "gr_poll_yahoo_yougov_2022",
+      "type": "led_to",
+      "note": "Yahoo News commissioned the poll in the days after the attack; this is sequence and motivation for polling, not opinion change caused by the attack.",
+      "sources": [
+        "src_gr_yahoo_yougov_2022"
+      ]
     }
   ],
   "place": "Buffalo, New York, US",
-  "dateNote": "Day from the brief; the source gives 2022.",
+  "dateNote": "Attack date 14 May 2022 (federal complaint; NY AG report).",
   "tags": [
     "attack",
     "hate-crime",

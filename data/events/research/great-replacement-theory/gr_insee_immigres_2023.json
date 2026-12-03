@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_insee_immigres_2023",
+  "title": "Insee: immigrants 10.7% of France's population (2023)",
+  "summary": "Insee counted 7.3 million immigrants in 2023 (10.7%), with a provisional 11.6% for 2025.",
+  "field": "science",
+  "date": {
+    "earliest": 2024,
+    "latest": 2026,
+    "best": 2025,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_gr13b_insee_2022"
+    ]
+  },
+  "topicIds": [],
+  "place": "France",
+  "dateNote": "Series page updated through 2025.",
+  "tags": [
+    "statistics"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}

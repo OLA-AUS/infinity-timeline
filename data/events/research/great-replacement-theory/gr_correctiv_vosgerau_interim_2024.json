@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_correctiv_vosgerau_interim_2024",
+  "title": "Hamburg courts rule on Vosgerau's urgent application against Correctiv",
+  "summary": "In February 2024 the Hamburg Regional Court granted Ulrich Vosgerau an injunction on one passage, about his remarks on electoral-review complaints, and rejected the rest of his application. The Hanseatic Higher Regional Court dismissed his appeal on the remaining passages on 26 March 2024.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.084699,
+    "latest": 2024.234973,
+    "best": 2024.159836,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_gr_hamburg_lg_correctiv_2025"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "gr_correctiv_potsdam_2024",
+      "type": "response_to",
+      "note": "Press-law challenge to passages of the report.",
+      "sources": [
+        "src_gr_hamburg_lg_correctiv_2025"
+      ]
+    }
+  ],
+  "place": "Hamburg, Germany",
+  "dateNote": "The exact February date of the injunction was not read on an opened source.",
+  "tags": [
+    "Correctiv",
+    "court",
+    "press law"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}
