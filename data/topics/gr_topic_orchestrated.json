@@ -9,7 +9,8 @@
     "gr_ev_biden_2015_remarks",
     "gr_ev_carlson_apr2021",
     "gr_ev_apnorc_poll",
-    "gr_ev_zemmour_campaign_2022"
+    "gr_ev_zemmour_campaign_2022",
+    "gr_camus_grand_remplacement_2011"
   ],
   "claims": [
     {
@@ -71,6 +72,13 @@
           "direction": "for",
           "relevance": 0.9,
           "note": "Raising the working-age limit to about 75 would hold support ratios. (findings 9-13)"
+        },
+        {
+          "id": "gr_claim_un_not_a_plan_ev2",
+          "sourceId": "src_gr_un_press_2000",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "'Some immigration is needed to prevent population decline in all countries and regions examined.' (major findings)"
         }
       ]
     },
@@ -96,6 +104,129 @@
           "direction": "for",
           "relevance": 0.85,
           "note": "Correlational. Both tenets: OANN/Newsmax viewers 45%, Fox 31%, CNN 13%, MSNBC 11%. (pp. 1-3, 9, 13)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_elite_agency",
+      "stance": "refines",
+      "text": "Camus: replacement is promoted by a governing 'replacist' order (finance, technology, 'Davocracy'), though not a secret conspiracy.",
+      "claimant": {
+        "id": "claimant_renaud_camus",
+        "name": "Renaud Camus",
+        "kind": "person",
+        "description": "French writer (b. 1946) who coined the term; self-publishes later editions.",
+        "source": "src_gr_nation_2019"
+      },
+      "madeAt": 2011,
+      "steelman": "Immigration results from open policy choices by governments and supranational bodies, which even computed 'replacement migration'; no secret plot is needed when an ideology of interchangeability openly guides policy.",
+      "falsifiableBy": "Evidence that immigration levels track electoral preferences, or that no official body treated replacement as a goal rather than a modelled scenario.",
+      "evidence": [
+        {
+          "id": "gr_claim_elite_agency_ev1",
+          "sourceId": "src_gr_nation_2019",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'Let's say the Davocracy… the managerial governance of the world by Davos, by technology and by finance.' (quoting Camus)"
+        },
+        {
+          "id": "gr_claim_elite_agency_ev2",
+          "sourceId": "src_gr_camus_journal_2026",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "'Si le remplacisme est un complot, alors le capitalisme est un complot.' (2 Dec 2026)"
+        },
+        {
+          "id": "gr_claim_elite_agency_ev3",
+          "sourceId": "src_gr13b_un_rm_es",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Migration is 'the only option in the short to medium term to reduce declines in the potential support ratio'. (p.4, finding 8)"
+        },
+        {
+          "id": "gr_claim_elite_agency_ev4",
+          "sourceId": "src_gr13b_un_rm_es",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Scenarios 'are not meant to be recommendations in any way, but illustrations of hypothetical scenarios.' (p.1)"
+        },
+        {
+          "id": "gr_claim_elite_agency_ev5",
+          "sourceId": "src_gr_ekman_2022",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "The narrative 'negatively politicises demographic change' via 'pseudoscientific sources' and 'threat frames'. (p.1127)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_client_politics",
+      "parentClaimId": "gr_claim_elite_agency",
+      "stance": "refines",
+      "text": "Freeman: immigration politics in liberal democracies is expansionist because organised beneficiaries outweigh diffuse costs – interest-group politics, not a plan.",
+      "claimant": {
+        "id": "claimant_gary_p_freeman",
+        "name": "Gary P. Freeman",
+        "kind": "person",
+        "description": "US political scientist; client-politics model.",
+        "source": "src_gr_freeman_1995"
+      },
+      "madeAt": 1995,
+      "steelman": "Policy can diverge from majority opinion without conspiracy because concentrated benefits organise lobbying while dispersed costs do not.",
+      "falsifiableBy": "Evidence that policy follows public opinion or that business lobbying has no effect on admissions.",
+      "evidence": [
+        {
+          "id": "gr_claim_client_politics_ev1",
+          "sourceId": "src_gr_freeman_1995",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Immigration politics is, 'contrary to the scholarly consensus, broadly expansionist and inclusive.' (abstract)"
+        },
+        {
+          "id": "gr_claim_client_politics_ev2",
+          "sourceId": "src_gr_cms_2018",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The client-politics hypothesis 'does not neatly apply' to regimes without electoral and interest-group balancing. (Regime-specific processes)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_conspiracy_discourse",
+      "parentClaimId": "gr_claim_elite_agency",
+      "stance": "opposes",
+      "text": "Ekman: the 'Great Replacement' is a flexible far-right conspiracy discourse politicising demographic change.",
+      "claimant": {
+        "id": "claimant_mattias_ekman",
+        "name": "Mattias Ekman",
+        "kind": "person",
+        "description": "Media scholar, Stockholm University; Swedish Research Council-funded.",
+        "source": "src_gr_ekman_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "The thesis joins a true observation (changing composition) to an unproven attribution of intent.",
+      "falsifiableBy": "Documentary evidence of coordinated intent to change a population's ethnic composition.",
+      "evidence": [
+        {
+          "id": "gr_claim_conspiracy_discourse_ev1",
+          "sourceId": "src_gr_ekman_2022",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'The idea that ethnically homogenous populations in European nations are being replaced' by non-Europeans. (p.1127)"
+        },
+        {
+          "id": "gr_claim_conspiracy_discourse_ev2",
+          "sourceId": "src_gr_obaidi_2022",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Scholars 'dismissed the demographic projections propagated by the Great Replacement as erroneous and nonscientific'. (literature review)"
+        },
+        {
+          "id": "gr_claim_conspiracy_discourse_ev3",
+          "sourceId": "src_gr_spectator_2023",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "'Throughout, Camus emphasises that he does not believe in a conspiracy.' (review)"
         }
       ]
     }

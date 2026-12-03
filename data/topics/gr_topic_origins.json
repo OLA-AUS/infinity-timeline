@@ -18,7 +18,10 @@
     "gr_camus_conviction_2014",
     "gr_gi_dissolution_decree_2021",
     "gr_gi_conseil_etat_2021",
-    "gr_obaidi_study_2021"
+    "gr_obaidi_study_2021",
+    "gr_ross_race_suicide_1901",
+    "gr_barres_1893_1900",
+    "gr_raspail_1973"
   ],
   "claims": [
     {
@@ -358,6 +361,290 @@
           "direction": "against",
           "relevance": 0.8,
           "note": "The arguments are recorded in the judgment, which rejected them except on the two grounds noted. (paras 5-7, 9-12)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_continuity",
+      "text": "The theory continues a lineage from 'race suicide' (Ross, Grant) through 'white genocide' (Lane, Duke) to replacement theory.",
+      "claimant": {
+        "id": "claimant_program_on_extremism_george_washington_university",
+        "name": "Program on Extremism, George Washington University",
+        "kind": "institution",
+        "description": "University extremism research centre; funders not captured.",
+        "source": "src_gr_gwu_poe"
+      },
+      "madeAt": 2025,
+      "steelman": "Each stage reuses one structure – a valued group declining relative to newcomers – and later figures drew on earlier race scientists.",
+      "falsifiableBy": "Evidence that Camus developed the idea without exposure to these texts.",
+      "evidence": [
+        {
+          "id": "gr_claim_continuity_ev1",
+          "sourceId": "src_gr_gwu_poe",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Lane and Duke 'transformed race suicide into the explicitly anti-semitic conspiracy theory of white genocide.' (introduction)"
+        },
+        {
+          "id": "gr_claim_continuity_ev2",
+          "sourceId": "src_gr_nilsson_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Lane (1999, p.4): 'all Western nations are ruled by a Zionist conspiracy to mix, overrun and exterminate the White race.' (White genocide)"
+        },
+        {
+          "id": "gr_claim_continuity_ev3",
+          "sourceId": "src_gr_eugenicsarchive",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'No external violence was thought to cause race suicide.' (entry)"
+        },
+        {
+          "id": "gr_claim_continuity_ev4",
+          "sourceId": "src_gr_ross_1901",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "'There is no bloodshed, no violence, no assault of the race that waxes upon the race that wanes.' (p.88)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_french_lineage",
+      "parentClaimId": "gr_claim_continuity",
+      "stance": "refines",
+      "text": "Jean-Yves Camus: the term is Renaud Camus's, but the idea appears earlier, e.g. in Barrès.",
+      "claimant": {
+        "id": "claimant_jean_yves_camus",
+        "name": "Jean-Yves Camus",
+        "kind": "person",
+        "description": "French political scientist (Fondation Jean-Jaurès observatory); unrelated to Renaud Camus.",
+        "source": "src_gr_publicsenat_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "French nationalism from the 1890s framed immigration as submersion of a native people.",
+      "falsifiableBy": "Textual analysis showing Barrès's framing differs materially.",
+      "evidence": [
+        {
+          "id": "gr_claim_french_lineage_ev1",
+          "sourceId": "src_gr_publicsenat_2022",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Barrès, 'sans utiliser le terme remplacement', foresaw 'une submersion migratoire.' (interview)"
+        },
+        {
+          "id": "gr_claim_french_lineage_ev2",
+          "sourceId": "src_gr_franceinfo_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Barrès (1900): 'l'envahissement de notre territoire et de notre sang par des éléments étrangers'. (origins section)"
+        },
+        {
+          "id": "gr_claim_french_lineage_ev3",
+          "sourceId": "src_gr_afp_heran",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Héran: in 1893 Barrès evoked 'la submersion, la disparition de notre civilisation'. (dispatch)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_binet",
+      "parentClaimId": "gr_claim_french_lineage",
+      "stance": "refines",
+      "text": "Lebourg: the theory's origin lies in post-1945 neo-Nazi circles (René Binet), and it matured on the radical-right margins.",
+      "claimant": {
+        "id": "claimant_nicolas_lebourg",
+        "name": "Nicolas Lebourg",
+        "kind": "person",
+        "description": "French historian of the far right.",
+        "source": "src_gr_publicsenat_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "The idea of an engineered population swap is documented in post-war neo-Nazi texts before Camus.",
+      "falsifiableBy": "Evidence those texts did not circulate where Camus's thesis developed.",
+      "evidence": [
+        {
+          "id": "gr_claim_binet_ev1",
+          "sourceId": "src_gr_publicsenat_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Origin 'au lendemain de la Seconde Guerre mondiale, chez le militant néonazi René Binet.' (interview)"
+        },
+        {
+          "id": "gr_claim_binet_ev2",
+          "sourceId": "src_gr_afp_heran",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Matured 'des décennies dans les marges des radicalités de droite'. (dispatch)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_eurabia_variant",
+      "parentClaimId": "gr_claim_continuity",
+      "stance": "refines",
+      "text": "Bergmann: Eurabia, the fear of Muslims replacing Europe's Christians, is the European variant, with roots in Raspail.",
+      "claimant": {
+        "id": "claimant_eirikur_bergmann",
+        "name": "Eirikur Bergmann",
+        "kind": "person",
+        "description": "Professor of politics, Bifröst University.",
+        "source": "src_gr_bergmann_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "The Islam-centred Eurabia narrative predates Camus and supplied the thesis's anti-Muslim focus.",
+      "falsifiableBy": "Evidence Camus developed the thesis without Eurabia literature.",
+      "evidence": [
+        {
+          "id": "gr_claim_eurabia_variant_ev1",
+          "sourceId": "src_gr_bergmann_2021",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'The fear of Muslims replacing the Christian population with Islam.' (chapter opening)"
+        },
+        {
+          "id": "gr_claim_eurabia_variant_ev2",
+          "sourceId": "src_gr_bischof",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Eurabia 'is 10 years older than the replacement conspiracism'. (The Great Replacement et al.)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_french_to_us",
+      "parentClaimId": "gr_claim_continuity",
+      "stance": "refines",
+      "text": "Williams: the US chant 'You will not replace us' has French origins, chiefly Camus.",
+      "claimant": {
+        "id": "claimant_thomas_chatterton_williams",
+        "name": "Thomas Chatterton Williams",
+        "kind": "person",
+        "description": "American essayist; New Yorker contributor.",
+        "source": "src_mig_camus"
+      },
+      "madeAt": 2017,
+      "steelman": "Camus's literary respectability let the thesis cross into Anglophone movements.",
+      "falsifiableBy": "US replacement slogans predating and independent of 2011.",
+      "evidence": [
+        {
+          "id": "gr_claim_french_to_us_ev1",
+          "sourceId": "src_mig_camus",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Camus: 'You have one people, and in the space of a generation you have a different people.' (main text)"
+        },
+        {
+          "id": "gr_claim_french_to_us_ev2",
+          "sourceId": "src_gr_debruin_2022",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Not invented 'by Alt-Rightists, but by the French writer… Renaud Camus.' (p.53)"
+        },
+        {
+          "id": "gr_claim_french_to_us_ev3",
+          "sourceId": "src_gr_gwu_poe",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Locates US roots in Ross, Grant, Lane and Duke. (introduction)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_mainstreaming",
+      "text": "ISD: replacement narratives were mainstreamed across social media and by mainstream politicians, with violent consequences.",
+      "claimant": {
+        "id": "claimant_institute_for_strategic_dialogue_jacob_davey_julia_ebner",
+        "name": "Institute for Strategic Dialogue (Jacob Davey, Julia Ebner)",
+        "kind": "institution",
+        "description": "Counter-extremism advocacy-research organisation funded by governments, UN bodies, foundations and tech firms.",
+        "source": "src_gr_isd_2019"
+      },
+      "madeAt": 2019,
+      "steelman": "Online amplification and adoption by politicians moved a fringe idea into mainstream debate.",
+      "falsifiableBy": "No growth in mainstream channels, or no link between exposure and hostility.",
+      "evidence": [
+        {
+          "id": "gr_claim_mainstreaming_ev1",
+          "sourceId": "src_gr_isd_2019",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'Significant mainstreaming of extreme-right narratives across social media platforms'. (summary)"
+        },
+        {
+          "id": "gr_claim_mainstreaming_ev2",
+          "sourceId": "src_gr_obaidi_2022",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Perceived replacement correlated with violent intentions, mediated by symbolic threat. (Studies 1–3)"
+        },
+        {
+          "id": "gr_claim_mainstreaming_ev3",
+          "sourceId": "src_gr_obaidi_2022",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "'Only symbolic threat was associated with violent intentions'; mostly correlational. (results)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_kalergi_plan",
+      "text": "'Kalergi plan' (attributed to proponents): Coudenhove-Kalergi designed European integration to blend and replace Europe's white population.",
+      "claimant": {
+        "id": "claimant_gerd_honsik",
+        "name": "Gerd Honsik",
+        "kind": "person",
+        "description": "Austrian writer described by De Bruin as a neo-Nazi poet who invented the claim; not quoted directly.",
+        "source": "src_gr_debruin_2022"
+      },
+      "steelman": "Coudenhove-Kalergi did write in 1925 that races and classes would disappear, and founded the Paneuropean movement.",
+      "falsifiableBy": "A full reading showing prediction rather than programme.",
+      "evidence": [
+        {
+          "id": "gr_claim_kalergi_plan_ev1",
+          "sourceId": "src_gr_debruin_2022",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "He wrote 'that racial groups, like the Jews, and social classes would gradually disappear in the future.' (Coudenhove-Kalergi section)"
+        },
+        {
+          "id": "gr_claim_kalergi_plan_ev2",
+          "sourceId": "src_gr_debruin_2022",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Believers 'do not care that their historical claims are evidently false.' (abstract, p.52)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_kalergi_misreading",
+      "parentClaimId": "gr_claim_kalergi_plan",
+      "stance": "opposes",
+      "text": "De Bruin: the 'Kalergi plan' twists speculative predictions into a plot and is an invention.",
+      "claimant": {
+        "id": "claimant_robin_de_bruin",
+        "name": "Robin De Bruin",
+        "kind": "person",
+        "description": "Historian, University of Amsterdam.",
+        "source": "src_gr_debruin_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "Quotations are stripped from a speculative treatise and joined to an antisemitic frame.",
+      "falsifiableBy": "Passages setting out a programme for deliberate population replacement.",
+      "evidence": [
+        {
+          "id": "gr_claim_kalergi_misreading_ev1",
+          "sourceId": "src_gr_debruin_2022",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Proponents 'mix up these phrases about these various expectations for the future'. (Alt-Right narrative section)"
+        },
+        {
+          "id": "gr_claim_kalergi_misreading_ev2",
+          "sourceId": "src_gr_debruin_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'An invention of the neo-Nazi Austrian poet Gerd Honsik.' (Alt-Right narrative section)"
         }
       ]
     }

@@ -11,7 +11,9 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_gr13b_nzhc_tarrant"
+      "src_gr13b_nzhc_tarrant",
+      "src_gr_rc_vol1",
+      "src_gr_rc_vol2"
     ]
   },
   "topicIds": [],
@@ -22,6 +24,14 @@
       "note": "Prosecution.",
       "sources": [
         "src_gr13b_nzhc_tarrant"
+      ]
+    },
+    {
+      "to": "gr_nz_royal_commission_2020",
+      "type": "led_to",
+      "note": "Inquiry.",
+      "sources": [
+        "src_gr_rc_vol1"
       ]
     }
   ],

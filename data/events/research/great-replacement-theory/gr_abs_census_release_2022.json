@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_abs_census_release_2022",
+  "title": "ABS 2021 Census birthplace data",
+  "summary": "27.6% of Australians were born overseas and 48.2% had at least one parent born overseas.",
+  "field": "science",
+  "date": {
+    "earliest": 2022.487671,
+    "latest": 2022.490411,
+    "best": 2022.489041,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gr_abs_2022"
+    ]
+  },
+  "topicIds": [],
+  "place": "Australia",
+  "tags": [
+    "statistics"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}

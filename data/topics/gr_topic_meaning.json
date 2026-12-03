@@ -9,7 +9,12 @@
     "gr_ev_pecresse_explains",
     "gr_ev_zemmour_campaign_2022",
     "gr_ev_carlson_apr2021",
-    "gr_ev_apnorc_poll"
+    "gr_ev_apnorc_poll",
+    "gr_zemmour_programme_2021",
+    "gr_orban_tusvanyos_2022",
+    "gr_lollobrigida_2023",
+    "gr_zemmour_first_round_2022",
+    "gr_zemmour_cassation_2025"
   ],
   "claims": [
     {
@@ -89,6 +94,184 @@
           "direction": "against",
           "relevance": 0.3,
           "note": "Limited overlap (17%); US data. (p. 1)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_usage_descriptive",
+      "text": "'Grand Remplacement' names an observable demographic change, the same phenomenon others call 'créolisation' or 'transition démographique'.",
+      "claimant": {
+        "id": "claimant_eric_zemmour",
+        "name": "Éric Zemmour",
+        "kind": "person",
+        "description": "French politician; Reconquête founder",
+        "source": "src_gr_zemmour_feed_sep2022"
+      },
+      "madeAt": 2022,
+      "steelman": "Official data show rising immigrant shares; Zemmour argues opponents describe the same trend with gentler words.",
+      "falsifiableBy": "Evidence that users of the term attach claims of orchestration or extinction beyond measured change.",
+      "evidence": [
+        {
+          "id": "gr_claim_usage_descriptive_ev1",
+          "sourceId": "src_gr_zemmour_feed_sep2022",
+          "direction": "for",
+          "relevance": 1,
+          "note": "\"Emmanuel Macron l'appelle « la transition démographique ». Je l'appelle le Grand Remplacement.\" (Post of 22 Sep 2022)"
+        },
+        {
+          "id": "gr_claim_usage_descriptive_ev2",
+          "sourceId": "src_gr_camus_gr_blurb",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Camus: \"Le Grand Remplacement n'est ni une théorie ni un complot.\" (Book description)"
+        },
+        {
+          "id": "gr_claim_usage_descriptive_ev3",
+          "sourceId": "src_gr13b_insee_2022",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Immigrant share 7,3 % (1999) to 11,6 % (2025). (Évolution)"
+        },
+        {
+          "id": "gr_claim_usage_descriptive_ev4",
+          "sourceId": "src_gr_deadline_carlson_2021",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Carlson names an actor: \"the Democratic Party is trying to 'replace' the current electorate\" (Transcript)"
+        },
+        {
+          "id": "gr_claim_usage_descriptive_ev5",
+          "sourceId": "src_gr_franceinfo_pecresse_2022",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Theory \"assure qu'un complot piloté par des élites viserait à remplacer \"le peuple\" français\" (Definition)"
+        },
+        {
+          "id": "gr_claim_usage_descriptive_ev6",
+          "sourceId": "src_gr_apnorc_ap_2022",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "AP: \"a false claim that native-born populations are being overrun by nonwhite immigrants\" (Paragraph 4)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_usage_cover",
+      "parentClaimId": "gr_claim_usage_descriptive",
+      "stance": "opposes",
+      "text": "Presenting 'replacement' as demography or a voting-rights issue gives cover to a white-supremacist trope.",
+      "claimant": {
+        "id": "claimant_anti_defamation_league_jonathan_greenblatt",
+        "name": "Anti-Defamation League (Jonathan Greenblatt)",
+        "kind": "institution",
+        "description": "US advocacy organisation",
+        "source": "src_gr_adl_reply_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "ADL argues the speaker disclaims the theory, then restates its core under a neutral label.",
+      "falsifiableBy": "Users of the term consistently rejecting, in context, any claim of deliberate replacement.",
+      "evidence": [
+        {
+          "id": "gr_claim_usage_cover_ev1",
+          "sourceId": "src_gr_deadline_carlson_2021",
+          "direction": "for",
+          "relevance": 1,
+          "note": "\"using a straw man – voting rights – to give an underhanded endorsement of white supremacist beliefs\" (Greenblatt letter)"
+        },
+        {
+          "id": "gr_claim_usage_cover_ev2",
+          "sourceId": "src_gr_fp_meloni_2023",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Matthew Feldman: \"ethnic substitution\" was merely \"a synonym for great replacement.\" (Feldman quote)"
+        },
+        {
+          "id": "gr_claim_usage_cover_ev3",
+          "sourceId": "src_gr_italianinsider_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Elly Schlein called the remarks \"disgusting\" and \"white supremacist\". (Opening)"
+        },
+        {
+          "id": "gr_claim_usage_cover_ev4",
+          "sourceId": "src_gr_deadline_carlson_2021",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "\"A full review of the guest interview indicates that Mr. Carlson decried and rejected replacement theory.\" (Murdoch letter)"
+        },
+        {
+          "id": "gr_claim_usage_cover_ev5",
+          "sourceId": "src_gr_deadline_carlson_2021",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Carlson: \"the white replacement theory? No, no, no. This is a voting-rights question.\" (Transcript)"
+        },
+        {
+          "id": "gr_claim_usage_cover_ev6",
+          "sourceId": "src_gr_italianinsider_2023",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "\"I consider immigration a natural physiological fact, I am the grandson of an emigrant\" (Lollobrigida quote)"
+        },
+        {
+          "id": "gr_claim_usage_cover_ev7",
+          "sourceId": "src_gr_france24_pecresse_2022",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "AFP: Pécresse \"s'est défendue sur RTL de reprendre à son compte le \"grand remplacement\"\" (RTL paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_usage_mainstream",
+      "parentClaimId": "gr_claim_usage_descriptive",
+      "stance": "refines",
+      "text": "Governing and mainstream European politicians have used replacement vocabulary, sometimes repeatedly and sometimes later dropping it.",
+      "claimant": {
+        "id": "claimant_david_broder",
+        "name": "David Broder",
+        "kind": "person",
+        "description": "Historian quoted by Foreign Policy",
+        "source": "src_gr_fp_meloni_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "The vocabulary appears from a Hungarian PM, an Italian minister and a French centre-right candidate.",
+      "falsifiableBy": "Primary records showing the statements were misquoted.",
+      "evidence": [
+        {
+          "id": "gr_claim_usage_mainstream_ev1",
+          "sourceId": "src_gr_fp_meloni_2023",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Meloni \"on at least 15-20 occasions\" referenced a \"plan for ethnic substitution\". (Broder quote)"
+        },
+        {
+          "id": "gr_claim_usage_mainstream_ev2",
+          "sourceId": "src_gr_orban_2022",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "\"The second challenge is migration, which you could call population replacement or inundation.\" (Migration section)"
+        },
+        {
+          "id": "gr_claim_usage_mainstream_ev3",
+          "sourceId": "src_gr_italianinsider_2023",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "\"We cannot give in to the idea of ethnic replacement\" (Lollobrigida quote)"
+        },
+        {
+          "id": "gr_claim_usage_mainstream_ev4",
+          "sourceId": "src_gr_franceinfo_pecresse_2022",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "\"Pas de fatalité. Ni au grand déclassement, ni au grand remplacement.\" (Section 1)"
+        },
+        {
+          "id": "gr_claim_usage_mainstream_ev5",
+          "sourceId": "src_gr_fp_meloni_2023",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "\"Even if she has stopped talking about 'ethnic replacement'\" (Zúquete quote)"
         }
       ]
     }

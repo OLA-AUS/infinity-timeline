@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "gr_topic_belief",
+  "title": "How many believe it, and what were they asked?",
+  "question": "How widespread is belief in a 'great replacement', and how does wording shape answers?",
+  "summary": "Results range from about one in six to six in ten, depending on country and how the question defines the idea.",
+  "eventIds": [
+    "gr_poll_harris_challenges_2021",
+    "gr_ev_apnorc_poll"
+  ],
+  "claims": [
+    {
+      "id": "gr_claim_belief_fr",
+      "text": "In October 2021, 61% of French adults polled said a 'grand remplacement', as defined in the question, would happen in France.",
+      "claimant": {
+        "id": "claimant_harris_interactive_for_challenges",
+        "name": "Harris Interactive (for Challenges)",
+        "kind": "company",
+        "description": "Commercial pollster",
+        "source": "src_gr_harris_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "A large sample shows majority agreement across most electorates.",
+      "falsifiableBy": "Polls with different wording finding a much lower share.",
+      "evidence": [
+        {
+          "id": "gr_claim_belief_fr_ev1",
+          "sourceId": "src_gr_harris_2021",
+          "direction": "for",
+          "relevance": 1,
+          "note": "\"populations européennes, blanches et chrétiennes étant menacées d'extinction suite à l'immigration musulmane, provenant du Maghreb et d'Afrique noire\" (Slide on 'grand remplacement')"
+        },
+        {
+          "id": "gr_claim_belief_fr_ev2",
+          "sourceId": "src_gr_harris_2021",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "\"Va se produire en France : 61%\"; online 15–18 Oct 2021, n=2,544. (Same slide; Méthodologie)"
+        },
+        {
+          "id": "gr_claim_belief_fr_ev3",
+          "sourceId": "src_gr_actionfr_2021",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "\"n'avait pas pour but de déterminer la réalité de ce phénomène mais la réaction des Français à cet intitulé\" (Quoting Harris)"
+        }
+      ]
+    }
+  ]
+}

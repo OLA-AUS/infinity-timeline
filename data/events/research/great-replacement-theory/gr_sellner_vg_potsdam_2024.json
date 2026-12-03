@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_sellner_vg_potsdam_2024",
+  "title": "Potsdam Administrative Court suspends Sellner entry ban",
+  "summary": "On an urgent application, the Verwaltungsgericht Potsdam held the ban likely unlawful because the city had not shown an actual and sufficiently serious threat to public order or security, so it could not be enforced for the time being. Sellner welcomed the ruling and said he would return to Germany to call for remigration.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.412568,
+    "latest": 2024.415301,
+    "best": 2024.413934,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gr_tsp_sellner_vg_2024"
+    ]
+  },
+  "topicIds": [
+    "gr_topic_value"
+  ],
+  "links": [
+    {
+      "to": "gr_sellner_potsdam_ban_2024",
+      "type": "response_to",
+      "note": "Interim ruling on Sellner's urgent application.",
+      "sources": [
+        "src_gr_tsp_sellner_vg_2024"
+      ]
+    }
+  ],
+  "place": "Potsdam, Germany",
+  "dateNote": "Interim ruling; the city could have appealed to the OVG Berlin-Brandenburg. Later reports (seen in search only) say it did not; the main proceedings need a manual check.",
+  "tags": [
+    "Sellner",
+    "court",
+    "Germany"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}

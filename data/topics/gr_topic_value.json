@@ -1,0 +1,166 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "gr_topic_value",
+  "title": "Is demographic change good or bad?",
+  "question": "Setting aside whether it is happening and whether anyone is orchestrating it, is large-scale ethnic and immigrant-driven demographic change in Western countries a good thing, a loss, or neither?",
+  "summary": "Value claims only, kept apart from demographic facts (gr_topic_demography) and conspiracy claims (gr_topic_orchestrated). They range from welcoming diversity as a strength (Biden, Legrain), through treating majority decline as a legitimate loss (Kaufmann; see also Douglas Murray, mig_claim_culture, Bundle 12), to calls for 'remigration' (Sellner), a label the Unwort jury called a euphemism.",
+  "eventIds": [
+    "gr_unwort_remigration_2024",
+    "gr_sellner_vg_potsdam_2024",
+    "gr_ev_biden_2015_remarks"
+  ],
+  "claims": [
+    {
+      "id": "gr_claim_value_strength",
+      "text": "Continuous large-scale immigration, including the end of a white majority, is not a loss but a source of national strength.",
+      "claimant": {
+        "id": "claimant_joe_biden",
+        "name": "Joe Biden",
+        "kind": "person",
+        "description": "Then U.S. Vice President (later President), speaking at a White House summit, 17 Feb 2015",
+        "source": "src_gr13b_politifact_biden"
+      },
+      "madeAt": 2015,
+      "steelman": "The U.S. has absorbed immigrants since the 18th century and renewed itself each time. Inclusion rather than ethnic composition has defined the nation, so a change in the white share is a continuation of national identity, not its end.",
+      "falsifiableBy": "Partly empirical: long-run evidence that ethnic diversification lowers social trust, cohesion or economic performance would undercut the 'strength' claim; evidence of gains in innovation and growth would support it. The value judgement itself is not falsifiable.",
+      "evidence": [
+        {
+          "id": "gr_claim_value_strength_ev1",
+          "sourceId": "src_gr13b_politifact_biden",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Biden: 'Folks like me who are Caucasian of European descent for the first time in 2017 will be in an absolute minority'. PolitiFact says the clip omits his framing of immigration as historic. (quoted 2015 remarks, paragraphs 2–3)"
+        },
+        {
+          "id": "gr_claim_value_strength_ev2",
+          "sourceId": "src_gr_legrain_2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Legrain: 'The beauty of diversity is that innovation often comes about by serendipity.' An independent economist's argument for the same value position. (publisher description (Everand listing))"
+        },
+        {
+          "id": "gr_claim_value_strength_ev3",
+          "sourceId": "src_gr_kaufmann_quillette_2019",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Kaufmann: the shift 'is replacing the self-confidence of white majorities with an existential insecurity channelled by the lightning rod of immigration.' (paragraph on the 'second, more immediate, connotation')"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_value_diversity_gain",
+      "parentClaimId": "gr_claim_value_strength",
+      "stance": "supports",
+      "text": "Immigrants are neither a burden nor a threat; diverse societies gain economically and culturally, and immigrants and locals can thrive together.",
+      "claimant": {
+        "id": "claimant_philippe_legrain",
+        "name": "Philippe Legrain",
+        "kind": "person",
+        "description": "Economist and author; former economic adviser to the President of the European Commission",
+        "source": "src_gr_legrain_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Diversity brings together different knowledge and perspectives, which raises the odds of innovation. Immigrants fill labour gaps, start businesses and pay taxes, so well-managed diversity enlarges the pie rather than dividing it.",
+      "falsifiableBy": "Robust evidence that higher immigrant shares cut native wages, fiscal balances or productivity over the long run, or that diversity lowers innovation.",
+      "evidence": [
+        {
+          "id": "gr_claim_value_diversity_gain_ev1",
+          "sourceId": "src_gr_legrain_2020",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Legrain: 'The beauty of diversity is that innovation often comes about by serendipity.' (publisher description (Everand listing); opening chapter 'Them and Us?')"
+        },
+        {
+          "id": "gr_claim_value_diversity_gain_ev2",
+          "sourceId": "src_gr_kaufmann_quillette_2019",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Kaufmann: 'Many people desire roots, value tradition and wish to maintain continuity with ancestors who have occupied a historic territory.' Economic gains do not address this attachment. (opening paragraphs)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_value_majority_loss",
+      "parentClaimId": "gr_claim_value_strength",
+      "stance": "opposes",
+      "text": "The relative decline of white ethnic majorities is a real loss for many people, and attachment to the majority's ethnic tradition is a legitimate view that supports slower immigration and assimilation.",
+      "claimant": {
+        "id": "claimant_eric_kaufmann",
+        "name": "Eric Kaufmann",
+        "kind": "person",
+        "description": "Political scientist; author of Whiteshift (Allen Lane, 2018)",
+        "source": "src_gr_kaufmann_quillette_2019"
+      },
+      "madeAt": 2019,
+      "steelman": "National majorities are attached to myths, symbols and continuity with ancestors, as minorities are. Dismissing that attachment as racism pushes it toward populism, whereas slower immigration that allows voluntary assimilation respects both cosmopolitan and ethno-traditional outlooks.",
+      "falsifiableBy": "Partly empirical: if majority attachment to ethnic tradition did not predict anti-immigration and populist voting, or if assimilation did not slow when immigration rose, the policy side would weaken. The value judgement itself is not falsifiable.",
+      "evidence": [
+        {
+          "id": "gr_claim_value_majority_loss_ev1",
+          "sourceId": "src_gr_kaufmann_quillette_2019",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Kaufmann: 'Cosmopolitanism and what I term ethno-traditional nationalism are both valid worldviews, but each suits a different psychological type.' (middle section)"
+        },
+        {
+          "id": "gr_claim_value_majority_loss_ev2",
+          "sourceId": "src_gr13b_politifact_biden",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Biden framed a white minority as part of a constant historical stream of immigration that strengthens the country. (quoted 2015 remarks)"
+        },
+        {
+          "id": "gr_claim_value_majority_loss_ev3",
+          "sourceId": "src_gr_legrain_2020",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Legrain argues immigrants are neither burden nor threat, which cuts against treating diversification mainly as loss. (opening chapter 'Them and Us?')"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_remigration",
+      "text": "European countries should pursue 'remigration', meaning the return of non-assimilated migrants, as the answer to demographic change.",
+      "claimant": {
+        "id": "claimant_martin_sellner",
+        "name": "Martin Sellner",
+        "kind": "person",
+        "description": "Austrian activist, co-founder and former leader of the Identitarian Movement in Austria",
+        "source": "src_gr_tsp_sellner_vg_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Proponents say that if immigration has changed the population without voters' consent, lawful incentives and enforcement can reverse part of it, as deportation of people with no right to stay already does. They present this as a democratic choice, not a crime.",
+      "falsifiableBy": "Not falsifiable as a value claim. Its legal premise (that it can be done within constitutional limits for citizens) is tested by courts and constitutions; its empirical premise (non-assimilation) is tested by integration data.",
+      "evidence": [
+        {
+          "id": "gr_claim_remigration_ev1",
+          "sourceId": "src_gr_tsp_sellner_vg_2024",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Sellner: 'Bald komme ich wieder nach Deutschland und werde mehr denn je Remigration und Deislamisierung fordern.' (final paragraph (Telegram reaction, 31 May 2024))"
+        },
+        {
+          "id": "gr_claim_remigration_ev2",
+          "sourceId": "src_gr_voa_sellner_2024",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Sellner said he was invited to 'talk about remigration and the ethnic vote'. (article description)"
+        },
+        {
+          "id": "gr_claim_remigration_ev3",
+          "sourceId": "src_gr_frnrw_unwort_2024",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Unwort jury: 'Remigration' serves as a 'rechter Kampfbegriff' and 'beschönigende Tarnvokabel'. (paragraph 2 (relaying jury statement of 15 Jan 2024))"
+        },
+        {
+          "id": "gr_claim_remigration_ev4",
+          "sourceId": "src_gr_lto_berlin_2026",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Context only: courts disagree on whether Potsdam plans covered citizens, so the scope of 'remigration' as presented there is contested. (summary paragraph)"
+        }
+      ]
+    }
+  ]
+}

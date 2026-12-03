@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_buffalo_federal_complaint_2022",
+  "title": "Federal hate-crime complaint against the Buffalo attacker",
+  "summary": "The U.S. Attorney's Office for the Western District of New York filed a criminal complaint charging the Buffalo attacker with federal hate crimes and firearms offences. The FBI affidavit states a replacement-based motive and cites his writings and a handwritten note.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.413699,
+    "latest": 2022.49589,
+    "best": 2022.454795,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_gr_doj_gendron_complaint_2022"
+    ]
+  },
+  "topicIds": [],
+  "place": "Buffalo, New York, USA",
+  "dateNote": "The complaint PDF leaves the day blank ('June , 2022'); the DOJ USAO-WDNY victim-notification page lists the complaint as filed 15 June 2022 (read from the search extract). A grand jury indictment followed on 14 July 2022 (DOJ victim-notification page, seen in search only).",
+  "tags": [
+    "Buffalo",
+    "court",
+    "hate crime",
+    "DOJ"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  },
+  "links": [
+    {
+      "to": "gr_ev_gendron_federal_trial",
+      "type": "led_to",
+      "note": "The complaint was followed by the July 2022 indictment and the 2026 capital trial.",
+      "sources": [
+        "src_gr_doj_gendron_complaint_2022"
+      ]
+    }
+  ]
+}
