@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_ev_un_replacement_migration",
+  "title": "UN publishes 'Replacement Migration'",
+  "summary": "The UN Population Division modelled six scenarios, 1995-2050, for eight countries (France, Germany, Italy, Japan, Korea, Russia, UK, US) plus Europe and the EU. Its question was whether migration could offset decline and ageing. It said the scenarios were 'not meant to be recommendations in any way'. It found holding support ratios through migration 'seems out of reach', and called scenario VI 'totally unrealistic'.",
+  "field": "science",
+  "date": {
+    "earliest": 2000,
+    "latest": 2001,
+    "best": 2000.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_gr13b_un_rm_es"
+    ]
+  },
+  "topicIds": [
+    "gr_topic_demographic_change",
+    "gr_topic_orchestrated"
+  ],
+  "place": "New York, US",
+  "dateNote": "Exact date and symbol are in openQuestions.",
+  "tags": [
+    "un",
+    "cited-document"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}

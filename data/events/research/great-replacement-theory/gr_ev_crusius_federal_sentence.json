@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_ev_crusius_federal_sentence",
+  "title": "Patrick Crusius: 90 consecutive federal life terms",
+  "summary": "Crusius pleaded guilty in February 2023 to 90 federal charges, including hate crimes, after prosecutors dropped the death penalty. CNN reported 90 consecutive life terms were imposed on 7 July 2023. On 21 Apr 2025 he pleaded guilty in Texas to capital murder and 22 aggravated-assault counts, and Judge Sam Medrano sentenced him to life without parole after DA James Montoya dropped the death penalty (Texas Tribune, 21 Apr 2025).",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.512329,
+    "latest": 2023.515068,
+    "best": 2023.513699,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gr13b_cnn_elpaso_2023",
+      "src_gr13b_texastribune_crusius_2025"
+    ]
+  },
+  "topicIds": [],
+  "place": "El Paso, Texas, US",
+  "dateNote": "The imposed sentence is from the CNN headline; the fetched body is the pre-sentence version.",
+  "tags": [
+    "court",
+    "sentence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}

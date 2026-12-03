@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_ev_pecresse_zenith",
+  "title": "Pécresse uses 'grand remplacement' at Zénith rally",
+  "summary": "At the Zénith in Paris on 13 Feb 2022, LR candidate Valérie Pécresse said: 'pas de fatalité, ni au grand déclassement ni au grand remplacement'. Left-wing rivals and SOS Racisme criticised her. She had used the expression in November 2021.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.117808,
+    "latest": 2022.120548,
+    "best": 2022.119178,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gr13b_lapresse_pecresse"
+    ]
+  },
+  "topicIds": [
+    "gr_topic_meaning"
+  ],
+  "links": [
+    {
+      "to": "gr_ev_pecresse_explains",
+      "type": "led_to",
+      "note": "Criticism prompted her explanation.",
+      "sources": [
+        "src_gr13b_lapresse_pecresse"
+      ]
+    },
+    {
+      "to": "gr_ev_zemmour_campaign_2022",
+      "type": "part_of",
+      "note": "Same 2022 race. Ipsos's Brice Teinturier says she tried to hold both wings of the right (his interpretation).",
+      "sources": [
+        "src_gr13b_lapresse_pecresse"
+      ]
+    }
+  ],
+  "place": "Paris, France",
+  "dateNote": "Sunday rally.",
+  "tags": [
+    "france",
+    "election-2022",
+    "spread"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}

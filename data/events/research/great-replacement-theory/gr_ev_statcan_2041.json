@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_ev_statcan_2041",
+  "title": "StatCan projections to 2041",
+  "summary": "Reference scenario: 47.7 million people in 2041, of whom 52.4% would be immigrants or their Canadian-born children (40.0% in 2016). Immigrants would be 29.1%-34.0% (21.9% in 2016) and the racialized population 38.2%-43.0% (22.2% in 2016).",
+  "field": "science",
+  "date": {
+    "earliest": 2022.684932,
+    "latest": 2022.687671,
+    "best": 2022.686301,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_canproj"
+    ]
+  },
+  "topicIds": [
+    "gr_topic_demographic_change"
+  ],
+  "place": "Canada",
+  "dateNote": "Conditional on 2022-2024 immigration targets.",
+  "tags": [
+    "official-statistics",
+    "projection"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  },
+  "links": [
+    {
+      "to": "mig_projcan",
+      "type": "part_of",
+      "note": "The same Statistics Canada release, recorded in western-immigration.",
+      "sources": [
+        "src_mig_canproj"
+      ]
+    }
+  ]
+}

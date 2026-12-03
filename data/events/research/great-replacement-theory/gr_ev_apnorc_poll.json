@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_ev_apnorc_poll",
+  "title": "AP-NORC poll on 'Replacement Theory'",
+  "summary": "32% of US adults agreed a group is trying to replace native-born Americans with politically like-minded immigrants. 29% were concerned about native-born Americans losing influence, and 17% held both views. On the replace item: Republicans 47%, Democrats 22%, independents 22%. AP-NORC's 9 May 2022 project page says two-thirds feel the country's diverse population makes the US stronger, and less than 10% say diversity weakens it.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.328767,
+    "latest": 2022.413699,
+    "best": 2022.371233,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_gr13b_apnorc_2022"
+    ]
+  },
+  "topicIds": [
+    "gr_topic_orchestrated",
+    "gr_topic_meaning"
+  ],
+  "place": "United States",
+  "dateNote": "Fieldwork 1-23 Dec 2021.",
+  "tags": [
+    "poll"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}

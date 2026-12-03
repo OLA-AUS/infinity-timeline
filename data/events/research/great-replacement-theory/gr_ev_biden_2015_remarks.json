@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_ev_biden_2015_remarks",
+  "title": "Biden's 2015 immigration remarks, later circulated as a clip",
+  "summary": "Vice President Biden spoke about immigration at a 2015 White House summit on violent extremism. On 13 Dec 2023 PolitiFact rated False a claim that a clip of these remarks proves he intentionally opened US borders. PolitiFact said a short clip from lengthy remarks was used to imply this.",
+  "field": "politics",
+  "date": {
+    "earliest": 2015,
+    "latest": 2016,
+    "best": 2015.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_gr13b_politifact_biden"
+    ]
+  },
+  "topicIds": [
+    "gr_topic_orchestrated"
+  ],
+  "place": "Washington, DC, US",
+  "dateNote": "Exact words and day are in openQuestions.",
+  "tags": [
+    "politician-statement",
+    "cited-document"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "gr_topic_demographic_change",
+  "title": "Is the demographic composition of Western countries changing, and how fast?",
+  "question": "Is the demographic composition of Western countries changing, and how fast? Official data and projections only.",
+  "summary": "Official series show rising foreign-born and immigrant-origin shares. France's immigrant share went from 5.0% in 1946 to 10.3% in 2021. Australia's overseas-born share is 32.0% (2025). Canada projects 38.2%-43.0% racialized by 2041. The measures differ (birthplace, parentage, self-identified ethnicity, visible minority) and must not be merged. Alba disputes the US majority-minority framing. The value question is a separate claim.",
+  "eventIds": [
+    "gr_ev_insee_2021",
+    "gr_ev_ons_census2021_ethnicity",
+    "gr_ev_statcan_2041",
+    "gr_ev_abs_2025",
+    "gr_ev_alba_illusion",
+    "gr_ev_un_replacement_migration"
+  ],
+  "claims": [
+    {
+      "id": "gr_claim_composition_changing",
+      "text": "Foreign-born and second-generation shares are rising in several Western countries, and projections show further rises.",
+      "claimant": {
+        "id": "claimant_statistics_canada",
+        "name": "Statistics Canada",
+        "kind": "government",
+        "description": "Canada's national statistical agency",
+        "source": "src_mig_canproj"
+      },
+      "madeAt": "2022-09-08",
+      "steelman": "These are official counts and projections, not activists' estimates: France's immigrant share roughly doubled from 1946 to 2021, and Canada projects immigrants and their children above half the population by 2041.",
+      "falsifiableBy": "Official series showing stable or falling shares, or projections revised down.",
+      "evidence": [
+        {
+          "id": "gr_claim_composition_changing_ev1",
+          "sourceId": "src_mig_canproj",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "52.4% immigrants or their children in 2041. (sections 1-3)"
+        },
+        {
+          "id": "gr_claim_composition_changing_ev2",
+          "sourceId": "src_gr13b_insee_2022",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "10.3% immigrants (2021); 11.4% descendants (2020). (Q1, Q4, descendants section)"
+        },
+        {
+          "id": "gr_claim_composition_changing_ev3",
+          "sourceId": "src_gr13b_abs_2026",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "32.0% (2025); 32.4% in 1891, so a high share has occurred before. (Key statistics)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_pace_gradual",
+      "parentClaimId": "gr_claim_composition_changing",
+      "stance": "refines",
+      "text": "In France the immigrant share rose gradually: 5.0% (1946), 7.4% (1975), 7.3% (1990, 1999), 8.5% (2010), 10.3% (2021).",
+      "claimant": {
+        "id": "claimant_insee",
+        "name": "Insee",
+        "kind": "government",
+        "description": "French statistics institute",
+        "source": "src_gr13b_insee_2022"
+      },
+      "madeAt": "2022-03-01",
+      "steelman": "The series shows the pace: flat in the 1980s-90s, then about three points over two decades.",
+      "falsifiableBy": "Revised census estimates.",
+      "evidence": [
+        {
+          "id": "gr_claim_pace_gradual_ev1",
+          "sourceId": "src_gr13b_insee_2022",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "The geographic field changes over time (Mayotte). (Q4 table)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_majority_minority_illusion",
+      "parentClaimId": "gr_claim_composition_changing",
+      "stance": "refines",
+      "text": "US 'majority-minority' projections are largely an artefact of classification rules counting mixed-parentage people as minority.",
+      "claimant": {
+        "id": "claimant_richard_alba",
+        "name": "Richard Alba",
+        "kind": "person",
+        "description": "Sociologist, CUNY Graduate Center",
+        "source": "src_gr13b_prospect_alba"
+      },
+      "madeAt": "2020",
+      "steelman": "OMB rules magnify minority counts. Many mixed-parentage Americans join the mainstream, so a crossover date misleads both those who welcome it and those who fear it.",
+      "falsifiableBy": "Evidence that mixed-parentage people mostly identify and are treated as minority.",
+      "evidence": [
+        {
+          "id": "gr_claim_majority_minority_illusion_ev1",
+          "sourceId": "src_gr13b_prospect_alba",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "A review; the book itself was not opened. (opening paragraphs)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_value_harm",
+      "text": "The change harms the nation and politics should stop it (value claim).",
+      "claimant": {
+        "id": "claimant_eric_zemmour",
+        "name": "Éric Zemmour",
+        "kind": "person",
+        "description": "French politician; founder of Reconquête",
+        "source": "src_gr13b_lapresse_pecresse"
+      },
+      "madeAt": "2022-02-14",
+      "steelman": "He ran 'pour arrêter le grand remplacement et lutter contre l'immigration'. On his view, a democracy may decide how much immigration it accepts in order to preserve national continuity.",
+      "falsifiableBy": "Not falsifiable as a value claim; its premises can be tested against data.",
+      "evidence": [
+        {
+          "id": "gr_claim_value_harm_ev1",
+          "sourceId": "src_gr13b_lapresse_pecresse",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Tweet as reported. (final paragraphs)"
+        },
+        {
+          "id": "gr_claim_value_harm_ev2",
+          "sourceId": "src_gr13b_lapresse_pecresse",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Agnès Evren: being French is about values, not being 'blanc, noir ou métissé'. (Nuances section)"
+        },
+        {
+          "id": "gr_claim_value_harm_ev3",
+          "sourceId": "src_gr13b_apnorc_2022",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "AP-NORC (9 May 2022): two-thirds say the diverse population makes the US stronger; less than 10% say diversity weakens it (opinion only). (p. 1)"
+        }
+      ]
+    }
+  ]
+}

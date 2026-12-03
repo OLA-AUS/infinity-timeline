@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_ev_ons_census2021_ethnicity",
+  "title": "ONS: Census 2021 ethnic group question design",
+  "summary": "The 2021 England and Wales ethnicity question had two stages: five high-level groups, then 19 options with write-ins. 18.6% of the population was aged 65 or over.",
+  "field": "science",
+  "date": {
+    "earliest": 2023.060274,
+    "latest": 2023.063014,
+    "best": 2023.061644,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gr13b_ons_2023"
+    ]
+  },
+  "topicIds": [
+    "gr_topic_demographic_change"
+  ],
+  "place": "England and Wales",
+  "dateNote": "Headline shares are in openQuestions.",
+  "tags": [
+    "official-statistics",
+    "ethnicity"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}
