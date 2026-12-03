@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_usrtk_daszak_2020",
+  "title": "FOIA emails show Daszak organised the Lancet statement",
+  "summary": "In November 2020 U.S. Right to Know published FOIA emails indicating EcoHealth Alliance president Peter Daszak drafted and organised the Lancet statement and sought to avoid it appearing to come from one organisation.",
+  "field": "science",
+  "date": {
+    "earliest": 2020.879781,
+    "latest": 2020.882514,
+    "best": 2020.881148,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_usrtk_lancet"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "links": [
+    {
+      "to": "cov_lancet_statement_2020",
+      "type": "response_to",
+      "note": "FOIA disclosures concerned the organising of the statement.",
+      "sources": [
+        "src_cov_usrtk_lancet"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "18 Nov 2020.",
+  "tags": [
+    "daszak",
+    "ecohealth",
+    "conflict_of_interest",
+    "disclosure"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

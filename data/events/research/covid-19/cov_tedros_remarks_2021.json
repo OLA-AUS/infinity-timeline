@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_tedros_remarks_2021",
+  "title": "Director-General Tedros says the lab hypothesis needs more study",
+  "summary": "On the same day, 30 March 2021, Tedros told member states the laboratory-incident assessment was not extensive enough and required further investigation, and that he was ready to deploy specialists.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.241096,
+    "latest": 2021.243836,
+    "best": 2021.242466,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_who_china_report_tedros"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "links": [
+    {
+      "to": "cov_who_china_report_2021",
+      "type": "response_to",
+      "note": "Tedros responded to his own agency's report the same day.",
+      "sources": [
+        "src_cov_who_china_report_tedros"
+      ]
+    }
+  ],
+  "place": "Geneva",
+  "dateNote": "30 March 2021.",
+  "tags": [
+    "who",
+    "tedros",
+    "lab_hypothesis"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

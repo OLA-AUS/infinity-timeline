@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_wuhan_first_cases",
+  "title": "First known COVID-19 cases and the Huanan market cluster, Wuhan",
+  "summary": "27 (66%) of the first 41 laboratory-confirmed patients had direct Huanan market exposure, per Huang et al., The Lancet (24 Jan 2020): '27 (66%) of 41 patients had been exposed to Huanan seafood market.' Huang et al. also reported 'The symptom onset date of the first patient identified was Dec 1, 2019' (patient had no market link), whereas Chinese authorities and the WHO had put the first onset at 8 December 2019 (Science, 'Wuhan seafood market may not be source of novel virus,' 26 Jan 2020).",
+  "field": "medicine",
+  "date": {
+    "earliest": 2019.915068,
+    "latest": 2020,
+    "best": 2019.957534,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_who_don",
+      "src_cov_cdc_timeline"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "Wuhan, Hubei, China",
+  "dateNote": "Sources give differing 'earliest case' dates (1 Dec 2019 per Huang et al.; 8 Dec 2019 per Chinese authorities/WHO); WHO's DON records 44 patients as of 3 Jan 2020. Exact earliest date not resolved.",
+  "tags": [
+    "origin",
+    "outbreak",
+    "huanan_market"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_doe_fbi_2023",
+  "title": "DOE (low confidence) and FBI (moderate confidence) favour a lab origin",
+  "summary": "DOE's shift to 'low confidence' that a lab-associated incident was 'most likely' was first reported by The Wall Street Journal (26 Feb 2023); the same reporting identified the FBI as the element assessing a lab-associated incident with 'moderate confidence,' which FBI Director Christopher Wray confirmed on Fox News (28 Feb 2023): the origins are 'most likely a potential lab incident in Wuhan.'",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.153425,
+    "latest": 2023.161644,
+    "best": 2023.157534,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_odni_2023",
+      "src_cov_odni_2021"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "United States",
+  "dateNote": "DOE reported by Wall Street Journal 26 Feb 2023; Wray's public comment 28 Feb 2023. The ODNI declassified report (23 Jun 2023) confirms DOE and FBI both assess a lab-associated incident most likely 'for different reasons'. DOE's 'low confidence' and Wray's remark are from media not opened — see manual check.",
+  "tags": [
+    "doe",
+    "fbi",
+    "assessment"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

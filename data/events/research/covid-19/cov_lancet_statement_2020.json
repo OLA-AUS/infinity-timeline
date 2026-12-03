@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_lancet_statement_2020",
+  "title": "The Lancet 'Statement in support of the scientists ... of China'",
+  "summary": "A 19 February 2020 Lancet correspondence by 27 scientists condemned what it called conspiracy theories suggesting a non-natural origin. The signatories declared no competing interests.",
+  "field": "science",
+  "date": {
+    "earliest": 2020.131148,
+    "latest": 2020.136612,
+    "best": 2020.13388,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_lancet_statement"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "London (journal)",
+  "dateNote": "Online 18 Feb 2020; dated 19 Feb 2020.",
+  "tags": [
+    "lancet",
+    "statement",
+    "daszak"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_gazit_cid_2022",
+  "title": "Gazit et al. natural-immunity study published",
+  "summary": "The study concluded that prior infection protected more strongly than two Pfizer doses against Delta. It first appeared as an August 2021 preprint.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2022.257534,
+    "latest": 2022.260274,
+    "best": 2022.258904,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_gazit_cid",
+      "src_cov_gazit_preprint"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_vax_efficacy"
+  ],
+  "place": "Israel",
+  "dateNote": "Preprint Aug 2021.",
+  "tags": [
+    "natural-immunity"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_who_don_2020",
+  "title": "WHO Disease Outbreak News: 'Pneumonia of unknown cause – China'",
+  "summary": "WHO published its first public notice on 5 January 2020, recording 44 patients and the market's closure. WHO described the information as limited and flagged a possible animal-exposure link.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.010929,
+    "latest": 2020.013661,
+    "best": 2020.012295,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_who_don"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "Geneva / Wuhan",
+  "dateNote": "5 January 2020.",
+  "tags": [
+    "who",
+    "disease_outbreak_news"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

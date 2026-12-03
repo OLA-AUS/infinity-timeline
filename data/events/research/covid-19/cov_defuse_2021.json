@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_defuse_2021",
+  "title": "DEFUSE proposal to DARPA released by DRASTIC/USRTK",
+  "summary": "In September 2021 the 2018 DEFUSE proposal (EcoHealth Alliance with WIV, UNC and others) was released, showing plans including inserting a furin cleavage site into SARS-related bat coronaviruses. DARPA had rejected the proposal.",
+  "field": "science",
+  "date": {
+    "earliest": 2021.717808,
+    "latest": 2021.728767,
+    "best": 2021.723288,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_defuse_rejection",
+      "src_cov_intercept_defuse"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "United States",
+  "dateNote": "Documents dated 2018; released Sep 2021 (The Intercept 23 Sep; DRASTIC 20 Sep).",
+  "tags": [
+    "defuse",
+    "darpa",
+    "furin",
+    "ecohealth"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

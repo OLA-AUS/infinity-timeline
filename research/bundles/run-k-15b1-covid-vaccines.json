@@ -1,0 +1,1778 @@
+{
+ "bundle": "covid-19",
+ "researchedAt": "2026-12-03",
+ "scope": "15b-1: vaccine efficacy and safety (trials, authorisations, transmission, waning, natural immunity, myocarditis, AstraZeneca/TTS). Mandates and the rest of 15b move to 15b-2.",
+ "sources": [
+  {
+   "id": "src_cov_pfizer_interim_pr",
+   "title": "Pfizer and BioNTech Announce Vaccine Candidate Against COVID-19 Achieved Success in First Interim Analysis from Phase 3 Study",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "BioNTech / Pfizer",
+   "publishedAt": 2020,
+   "url": "https://www.biontech.com/us/en/home/mediaroom/news/press-releases/2020/11/pfizer-and-biontech-announce-vaccine-candidate-against-covid-19.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Pfizer",
+    "BioNTech"
+   ],
+   "notes": "Sponsor release; read by subagent."
+  },
+  {
+   "id": "src_cov_pfizer_final_pr",
+   "title": "Pfizer and BioNTech Conclude Phase 3 Study of COVID-19 Vaccine Candidate, Meeting All Primary Efficacy Endpoints",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Pfizer",
+   "publishedAt": 2020,
+   "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-and-biontech-conclude-phase-3-study-covid-19-vaccine",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Pfizer",
+    "BioNTech"
+   ],
+   "notes": "Sponsor release; read by subagent."
+  },
+  {
+   "id": "src_cov_mhra_2020",
+   "title": "UK medicines regulator gives approval for first UK COVID-19 vaccine",
+   "type": "primary_document",
+   "authors": [
+    "MHRA"
+   ],
+   "publisher": "GOV.UK",
+   "publishedAt": 2020,
+   "url": "https://www.gov.uk/government/news/uk-medicines-regulator-gives-approval-for-first-uk-covid-19-vaccine",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "UK Government"
+   ],
+   "notes": "Confirmed by subagent via the GOV.UK collection page; did not load directly."
+  },
+  {
+   "id": "src_cov_fda_eua_pfizer",
+   "title": "FDA Takes Key Action in Fight Against COVID-19 By Issuing Emergency Use Authorization for First COVID-19 Vaccine",
+   "type": "primary_document",
+   "authors": [
+    "FDA"
+   ],
+   "publisher": "FDA",
+   "publishedAt": 2020,
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-takes-key-action-fight-against-covid-19-issuing-emergency-use-authorization-first-covid-19",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "US Government"
+   ],
+   "notes": "Read by subagent via a mirror."
+  },
+  {
+   "id": "src_cov_fda_eua_moderna",
+   "title": "FDA Takes Additional Action in Fight Against COVID-19 By Issuing Emergency Use Authorization for Second COVID-19 Vaccine",
+   "type": "primary_document",
+   "authors": [
+    "FDA"
+   ],
+   "publisher": "FDA",
+   "publishedAt": 2020,
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-takes-additional-action-fight-against-covid-19-issuing-emergency-use-authorization-second-covid",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "US Government"
+   ],
+   "notes": "Read by subagent via a mirror."
+  },
+  {
+   "id": "src_cov_pho_polack",
+   "title": "Review of 'Safety and efficacy of the BNT162b2 mRNA COVID-19 vaccine'",
+   "type": "journalism",
+   "authors": [
+    "Public Health Ontario"
+   ],
+   "publisher": "Public Health Ontario",
+   "publishedAt": 2020,
+   "url": "https://www.publichealthontario.ca/-/media/documents/ncov/research/2020/12/research-polack-nejm-safety-efficacy-bnt162b2.pdf?la=en",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Government of Ontario"
+   ],
+   "notes": "Summary of Polack et al., NEJM 2020, doi:10.1056/NEJMoa2034577 (Pfizer/BioNTech-sponsored). Article page not opened."
+  },
+  {
+   "id": "src_cov_baden_nejm",
+   "title": "Efficacy and Safety of the mRNA-1273 SARS-CoV-2 Vaccine",
+   "type": "rct",
+   "authors": [
+    "Baden LR",
+    "El Sahly HM",
+    "Essink B",
+    "et al."
+   ],
+   "publisher": "New England Journal of Medicine",
+   "publishedAt": 2021,
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2035389",
+   "isbn": null,
+   "doi": "10.1056/NEJMoa2035389",
+   "funders": [],
+   "notes": "Moderna phase 3 RCT; read by subagent; funding not verified."
+  },
+  {
+   "id": "src_cov_arxiv_priors",
+   "title": "Causally Sound Priors for Binary Experiments",
+   "type": "preprint",
+   "authors": [],
+   "publisher": "arXiv",
+   "publishedAt": 2023,
+   "url": "https://arxiv.org/pdf/2308.13713",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Preprint re-examining Polack subgroups."
+  },
+  {
+   "id": "src_cov_prn_comirnaty",
+   "title": "FDA Approves First COVID-19 Vaccine",
+   "type": "primary_document",
+   "authors": [
+    "FDA"
+   ],
+   "publisher": "PR Newswire (FDA release)",
+   "publishedAt": 2021,
+   "url": "https://www.prnewswire.com/news-releases/fda-approves-first-covid-19-vaccine-301360624.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "US Government"
+   ],
+   "notes": "Wire copy of FDA release."
+  },
+  {
+   "id": "src_cov_mmwr_provincetown",
+   "title": "Outbreak of SARS-CoV-2 Infections, Including COVID-19 Vaccine Breakthrough Infections, Associated with Large Public Gatherings - Barnstable County, Massachusetts, July 2021",
+   "type": "primary_document",
+   "authors": [
+    "Brown CM",
+    "Vostok J",
+    "Johnson H",
+    "et al."
+   ],
+   "publisher": "CDC MMWR",
+   "publishedAt": 2021,
+   "url": "https://www.cdc.gov/mmwr/volumes/70/wr/mm7031e2.htm",
+   "isbn": null,
+   "doi": "10.15585/mmwr.mm7031e2",
+   "funders": [
+    "US Government"
+   ],
+   "notes": "Fetched. Outbreak report, not an effectiveness estimate."
+  },
+  {
+   "id": "src_cov_andrews_nejm",
+   "title": "Covid-19 Vaccine Effectiveness against the Omicron (B.1.1.529) Variant",
+   "type": "peer_reviewed",
+   "authors": [
+    "Andrews N",
+    "Stowe J",
+    "Kirsebom F",
+    "et al."
+   ],
+   "publisher": "New England Journal of Medicine",
+   "publishedAt": 2022,
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2119451",
+   "isbn": null,
+   "doi": "10.1056/NEJMoa2119451",
+   "funders": [
+    "UK Health Security Agency"
+   ],
+   "notes": "UKHSA test-negative study."
+  },
+  {
+   "id": "src_cov_who_omicron_severe",
+   "title": "Assessing vaccine effectiveness against severe COVID-19 disease caused by omicron variant. Report from a meeting of the World Health Organization",
+   "type": "peer_reviewed",
+   "authors": [],
+   "publisher": "Vaccine",
+   "publishedAt": 2022,
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9058052/",
+   "isbn": null,
+   "doi": "10.1016/j.vaccine.2022.04.069",
+   "funders": [
+    "World Health Organization"
+   ],
+   "notes": "WHO methods meeting report."
+  },
+  {
+   "id": "src_cov_cnn_walensky",
+   "title": "Fact check: Four times Walensky's comments were out of step with CDC guidance",
+   "type": "journalism",
+   "authors": [
+    "CNN"
+   ],
+   "publisher": "CNN",
+   "publishedAt": 2021,
+   "url": "https://www.cnn.com/2021/05/21/politics/walensky-comments-cdc-guidance-fact-check",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Search extract."
+  },
+  {
+   "id": "src_cov_bloomberg_walensky",
+   "title": "Fauci and Walensky Can Start Being Candid",
+   "type": "op_ed",
+   "authors": [
+    "Bloomberg Opinion"
+   ],
+   "publisher": "Bloomberg",
+   "publishedAt": 2021,
+   "url": "https://www.bloomberg.com/opinion/articles/2021-04-08/fauci-and-cdc-s-walensky-should-be-candid-about-vaccines-now",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Opinion; quotes the CDC correction."
+  },
+  {
+   "id": "src_cov_theweek_walensky",
+   "title": "CDC director: Data suggests vaccinated people largely 'do not carry the virus'",
+   "type": "journalism",
+   "authors": [
+    "Brendan Morrow"
+   ],
+   "publisher": "The Week",
+   "publishedAt": 2021,
+   "url": "https://theweek.com/speedreads/974785/cdc-director-data-suggests-vaccinated-people-largely-not-carry-virus",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "News brief."
+  },
+  {
+   "id": "src_cov_politifact_small",
+   "title": "Alleged revelation about Pfizer vaccine trial is nothing new",
+   "type": "journalism",
+   "authors": [
+    "Jeff Cercone"
+   ],
+   "publisher": "PolitiFact",
+   "publishedAt": 2022,
+   "url": "https://politifact.com/factchecks/2022/oct/13/instagram-posts/alleged-revelation-about-pfizer-vaccine-trial-noth/",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Poynter Institute"
+   ],
+   "notes": "Fetched. Rated the claim 'False'. Has been a Meta fact-checking partner; its neutrality is disputed by critics."
+  },
+  {
+   "id": "src_cov_fullfact_small",
+   "title": "Claims that Pfizer vaccine wasn't tested on preventing transmission need context",
+   "type": "journalism",
+   "authors": [
+    "Tony Thompson"
+   ],
+   "publisher": "Full Fact",
+   "publishedAt": 2022,
+   "url": "https://fullfact.org/health/coronavirus-vaccine-pfizer-transmission-test/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Fetched. UK fact-check charity; includes Roos's email."
+  },
+  {
+   "id": "src_cov_rmit_small",
+   "title": "Viral Pfizer 'admission' not what it seems",
+   "type": "journalism",
+   "authors": [
+    "RMIT FactLab"
+   ],
+   "publisher": "RMIT University",
+   "publishedAt": 2022,
+   "url": "https://www.rmit.edu.au/news/factlab-meta/viral-pfizer--admission--not-what-it-seems",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Meta"
+   ],
+   "notes": "FactLab Meta partnership; search extract."
+  },
+  {
+   "id": "src_cov_fda_jun25",
+   "title": "Coronavirus (COVID-19) Update: June 25, 2021",
+   "type": "primary_document",
+   "authors": [
+    "FDA"
+   ],
+   "publisher": "FDA (GovDelivery)",
+   "publishedAt": 2021,
+   "url": "https://content.govdelivery.com/accounts/USFDA/bulletins/2e5995e",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "US Government"
+   ],
+   "notes": "FDA bulletin; fda.gov page returned an error."
+  },
+  {
+   "id": "src_cov_cnn_myocarditis",
+   "title": "FDA adds a warning to Covid-19 mRNA vaccines about risk of myocarditis and pericarditis",
+   "type": "journalism",
+   "authors": [
+    "CNN"
+   ],
+   "publisher": "CNN",
+   "publishedAt": 2021,
+   "url": "https://www.cnn.com/2021/06/25/health/fda-covid-vaccine-heart-warning",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Confirmed vs reported cases."
+  },
+  {
+   "id": "src_cov_pharmtech_acip",
+   "title": "FDA Adds Warning to mRNA Vaccine Fact Sheets",
+   "type": "journalism",
+   "authors": [
+    "PharmTech"
+   ],
+   "publisher": "Pharmaceutical Technology",
+   "publishedAt": 2021,
+   "url": "https://www.pharmtech.com/view/fda-adds-warning-to-mrna-vaccine-fact-sheets",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Secondary source for the ACIP review."
+  },
+  {
+   "id": "src_cov_chd_myocarditis",
+   "title": "FDA Adds Heart Inflammation Warning to Pfizer, Moderna COVID Vaccines as Some Experts Call for Full Approval",
+   "type": "journalism",
+   "authors": [
+    "Children's Health Defense"
+   ],
+   "publisher": "The Defender",
+   "publishedAt": 2021,
+   "url": "https://childrenshealthdefense.org/defender/fda-heart-inflammation-warning-pfizer-moderna-covid-vaccines/",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Children's Health Defense"
+   ],
+   "notes": "Advocacy group founded by Robert F. Kennedy Jr.; reliability widely disputed. Claimant only."
+  },
+  {
+   "id": "src_cov_reuters_fi",
+   "title": "UPDATE 2-Finland joins Sweden and Denmark in limiting Moderna COVID-19 vaccine",
+   "type": "journalism",
+   "authors": [
+    "Reuters"
+   ],
+   "publisher": "Reuters (Yahoo Finance)",
+   "publishedAt": 2021,
+   "url": "https://finance.yahoo.com/news/1-finland-pauses-moderna-covid-081129824.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Wire, 7 Oct 2021."
+  },
+  {
+   "id": "src_cov_aljazeera_nordic",
+   "title": "Sweden, Denmark pause Moderna COVID jabs for younger age groups",
+   "type": "journalism",
+   "authors": [
+    "Al Jazeera"
+   ],
+   "publisher": "Al Jazeera",
+   "publishedAt": 2021,
+   "url": "https://www.aljazeera.com/news/2021/10/6/sweden-denmark-pause-moderna-covid-jabs-for-younger-age-groups",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Government of Qatar"
+   ],
+   "notes": "State-funded broadcaster."
+  },
+  {
+   "id": "src_cov_malaymail_moderna",
+   "title": "Finland pauses use of Moderna Covid-19 vaccine in young men",
+   "type": "journalism",
+   "authors": [
+    "Reuters"
+   ],
+   "publisher": "Malay Mail",
+   "publishedAt": 2021,
+   "url": "https://www.malaymail.com/news/world/2021/10/07/finland-pauses-use-of-moderna-covid-19-vaccine-in-young-men/2011549",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Carries Moderna's statement."
+  },
+  {
+   "id": "src_cov_mevorach_nejm",
+   "title": "Myocarditis after BNT162b2 mRNA Vaccine against Covid-19 in Israel",
+   "type": "peer_reviewed",
+   "authors": [
+    "Mevorach D",
+    "et al."
+   ],
+   "publisher": "New England Journal of Medicine",
+   "publishedAt": 2021,
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2109730",
+   "isbn": null,
+   "doi": "10.1056/NEJMoa2109730",
+   "funders": [],
+   "notes": "Read by subagent; funding and online date not verified."
+  },
+  {
+   "id": "src_cov_patone_circ",
+   "title": "Risk of Myocarditis After Sequential Doses of COVID-19 Vaccine and SARS-CoV-2 Infection by Age and Sex",
+   "type": "peer_reviewed",
+   "authors": [
+    "Patone M",
+    "Mei XW",
+    "Handunnetthi L",
+    "et al."
+   ],
+   "publisher": "Circulation",
+   "publishedAt": 2022,
+   "url": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.122.059970",
+   "isbn": null,
+   "doi": "10.1161/CIRCULATIONAHA.122.059970",
+   "funders": [],
+   "notes": "Figures via repository extract; funding not verified."
+  },
+  {
+   "id": "src_cov_arxiv_patone_critique",
+   "title": "Misleading assertions, unjustified assumptions, and additional limitations of a study by Patone et al.",
+   "type": "preprint",
+   "authors": [],
+   "publisher": "arXiv",
+   "publishedAt": 2022,
+   "url": "https://arxiv.org/html/2210.14955v2",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Critical preprint; authors not captured."
+  },
+  {
+   "id": "src_cov_stat_ema_az",
+   "title": "In rare instances, AstraZeneca's Covid-19 vaccine linked to blood clots, regulators say",
+   "type": "journalism",
+   "authors": [
+    "STAT"
+   ],
+   "publisher": "STAT News",
+   "publishedAt": 2021,
+   "url": "https://www.statnews.com/2021/04/07/astrazeneca-covid-19-vaccine-linked-to-blood-clots/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "EMA page not opened."
+  },
+  {
+   "id": "src_cov_who_di_tts",
+   "title": "AstraZeneca COVID-19 vaccine: thrombosis with thrombocytopenia",
+   "type": "primary_document",
+   "authors": [
+    "WHO"
+   ],
+   "publisher": "WHO Drug Information (PMC)",
+   "publishedAt": 2021,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8050478/",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "WHO"
+   ],
+   "notes": "Summarises PRAC, MHRA and GACVS."
+  },
+  {
+   "id": "src_cov_aljazeera_az",
+   "title": "AstraZeneca vaccine comes under further pressure in EU, UK",
+   "type": "journalism",
+   "authors": [
+    "Al Jazeera"
+   ],
+   "publisher": "Al Jazeera",
+   "publishedAt": 2021,
+   "url": "https://www.aljazeera.com/news/2021/4/7/ema-says-possible-link-between-astrazeneca-shot-and-blood-clots",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Government of Qatar"
+   ],
+   "notes": "MHRA briefing; UK under-30 advice."
+  },
+  {
+   "id": "src_cov_atagi_jun2021",
+   "title": "ATAGI statement on revised recommendations on the use of COVID-19 Vaccine AstraZeneca, 17 June 2021",
+   "type": "primary_document",
+   "authors": [
+    "ATAGI"
+   ],
+   "publisher": "Australian Government Department of Health",
+   "publishedAt": 2021,
+   "url": "https://www.health.gov.au/news/atagi-statement-on-revised-recommendations-on-the-use-of-covid-19-vaccine-astrazeneca-17-june-2021",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Australian Government"
+   ],
+   "notes": "Fetched; also records 8 Apr 2021 advice."
+  },
+  {
+   "id": "src_cov_reuters_jcvi",
+   "title": "UK advises under-40s to take alternative to AstraZeneca COVID-19 shot",
+   "type": "journalism",
+   "authors": [
+    "Reuters"
+   ],
+   "publisher": "Reuters (Nasdaq)",
+   "publishedAt": 2021,
+   "url": "https://www.nasdaq.com/articles/uk-advises-under-40s-to-take-alternative-to-astrazeneca-covid-19-shot-2021-05-07",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Quotes JCVI chair; gov.uk not opened."
+  },
+  {
+   "id": "src_cov_tga_oct2022",
+   "title": "COVID-19 vaccine safety report - 06-10-2022",
+   "type": "primary_document",
+   "authors": [
+    "TGA"
+   ],
+   "publisher": "Therapeutic Goods Administration",
+   "publishedAt": 2022,
+   "url": "https://www.tga.gov.au/news/covid-19-vaccine-safety-reports/covid-19-vaccine-safety-report-06-10-2022",
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Australian Government"
+   ],
+   "notes": "Fetched by subagent."
+  },
+  {
+   "id": "src_cov_gazit_preprint",
+   "title": "Comparing SARS-CoV-2 natural immunity to vaccine-induced immunity: reinfections versus breakthrough infections",
+   "type": "preprint",
+   "authors": [
+    "Gazit S",
+    "et al."
+   ],
+   "publisher": "medRxiv",
+   "publishedAt": 2021,
+   "url": "https://www.medrxiv.org/content/10.1101/2021.08.24.21262415.full.pdf",
+   "isbn": null,
+   "doi": "10.1101/2021.08.24.21262415",
+   "funders": [
+    "Maccabi Healthcare Services"
+   ],
+   "notes": "Preprint."
+  },
+  {
+   "id": "src_cov_gazit_cid",
+   "title": "SARS-CoV-2 Naturally Acquired Immunity versus Vaccine-induced Immunity, Reinfections versus Breakthrough Infections: A Retrospective Cohort Study",
+   "type": "peer_reviewed",
+   "authors": [
+    "Gazit S",
+    "et al."
+   ],
+   "publisher": "Clinical Infectious Diseases",
+   "publishedAt": 2022,
+   "url": "https://academic.oup.com/cid/advance-article/doi/10.1093/cid/ciac262/6563799",
+   "isbn": null,
+   "doi": "10.1093/cid/ciac262",
+   "funders": [
+    "Maccabi Healthcare Services"
+   ],
+   "notes": "Cohort of 124,500 people, Delta period."
+  },
+  {
+   "id": "src_cov_lancet_reinfection",
+   "title": "Past SARS-CoV-2 infection protection against re-infection: a systematic review and meta-analysis",
+   "type": "meta_analysis",
+   "authors": [
+    "COVID-19 Forecasting Team"
+   ],
+   "publisher": "The Lancet",
+   "publishedAt": 2023,
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9998097/",
+   "isbn": null,
+   "doi": "10.1016/S0140-6736(22)02465-5",
+   "funders": [],
+   "notes": "Fetched; IHME-led; funding not captured."
+  },
+  {
+   "id": "src_cov_ihme_reinfection",
+   "title": "Past SARS-CoV-2 infection protection against re-infection (IHME summary)",
+   "type": "primary_document",
+   "authors": [
+    "IHME"
+   ],
+   "publisher": "IHME",
+   "publishedAt": 2023,
+   "url": "https://www.healthdata.org/research-analysis/library/past-sars-cov-2-infection-protection-against-re-infection-systematic",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Author institution summary."
+  }
+ ],
+ "events": [
+  {
+   "id": "cov_pfizer_interim_2020",
+   "title": "Pfizer/BioNTech interim efficacy announced",
+   "summary": "Press release reported efficacy above 90% from 94 cases, before peer review.",
+   "field": "medicine",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2020-11-09",
+    "latest": "2020-11-09",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "USA/Germany",
+   "wikidata": null,
+   "sources": [
+    "src_cov_pfizer_interim_pr"
+   ],
+   "tags": [
+    "trial"
+   ]
+  },
+  {
+   "id": "cov_pfizer_final_2020",
+   "title": "Pfizer/BioNTech final efficacy analysis",
+   "summary": "The companies reported 95% efficacy from 170 cases (162 placebo, 8 vaccine).",
+   "field": "medicine",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2020-11-18",
+    "latest": "2020-11-18",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "USA",
+   "wikidata": null,
+   "sources": [
+    "src_cov_pfizer_final_pr"
+   ],
+   "tags": [
+    "trial"
+   ]
+  },
+  {
+   "id": "cov_mhra_pfizer_2020",
+   "title": "UK MHRA authorises Pfizer/BioNTech vaccine",
+   "summary": "The UK regulator announced the first authorisation for use of this vaccine.",
+   "field": "medicine",
+   "kind": "adoption",
+   "date": {
+    "earliest": "2020-12-02",
+    "latest": "2020-12-02",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Release says 'approval'; temporary-authorisation basis unverified.",
+   "place": "UK",
+   "wikidata": null,
+   "sources": [
+    "src_cov_mhra_2020"
+   ],
+   "tags": [
+    "regulator"
+   ]
+  },
+  {
+   "id": "cov_polack_nejm_2020",
+   "title": "Polack et al. trial published in NEJM",
+   "summary": "The trial reported 95% efficacy against symptomatic COVID-19 at 16 and older, with wide intervals in the oldest subgroups.",
+   "field": "medicine",
+   "kind": "release",
+   "date": {
+    "earliest": "2020-12-10",
+    "latest": "2020-12-31",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Online 10 Dec; print 31 Dec.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_cov_pho_polack",
+    "src_cov_arxiv_priors"
+   ],
+   "tags": [
+    "rct"
+   ]
+  },
+  {
+   "id": "cov_fda_eua_pfizer_2020",
+   "title": "FDA EUA for Pfizer-BioNTech vaccine",
+   "summary": "First US emergency use authorisation, for people aged 16 and over; the FDA said it was not an approval.",
+   "field": "medicine",
+   "kind": "adoption",
+   "date": {
+    "earliest": "2020-12-11",
+    "latest": "2020-12-11",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "USA",
+   "wikidata": null,
+   "sources": [
+    "src_cov_fda_eua_pfizer"
+   ],
+   "tags": [
+    "fda"
+   ]
+  },
+  {
+   "id": "cov_fda_eua_moderna_2020",
+   "title": "FDA EUA for Moderna vaccine",
+   "summary": "Emergency use authorisation for people aged 18 and over, on data from 28,207 participants.",
+   "field": "medicine",
+   "kind": "adoption",
+   "date": {
+    "earliest": "2020-12-18",
+    "latest": "2020-12-18",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "USA",
+   "wikidata": null,
+   "sources": [
+    "src_cov_fda_eua_moderna"
+   ],
+   "tags": [
+    "fda"
+   ]
+  },
+  {
+   "id": "cov_baden_nejm_2020",
+   "title": "Baden et al. trial published in NEJM",
+   "summary": "The trial reported 94.1% efficacy (185 vs 11 cases), with all 30 severe cases in the placebo group.",
+   "field": "medicine",
+   "kind": "release",
+   "date": {
+    "earliest": "2020-12-30",
+    "latest": "2021-02-04",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Online 30 Dec 2020; print 4 Feb 2021.",
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_cov_baden_nejm"
+   ],
+   "tags": [
+    "rct"
+   ]
+  },
+  {
+   "id": "cov_walensky_msnbc_2021",
+   "title": "Walensky: vaccinated people 'do not carry the virus'",
+   "summary": "On MSNBC, the CDC Director said CDC data suggested vaccinated people do not carry the virus or get sick.",
+   "field": "medicine",
+   "kind": "other",
+   "date": {
+    "earliest": "2021-03-29",
+    "latest": "2021-03-29",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "USA",
+   "wikidata": null,
+   "sources": [
+    "src_cov_cnn_walensky",
+    "src_cov_theweek_walensky"
+   ],
+   "tags": [
+    "transmission"
+   ]
+  },
+  {
+   "id": "cov_cdc_walkback_2021",
+   "title": "CDC clarifies Walensky remark",
+   "summary": "A CDC spokesman said she 'spoke broadly' and that it was unclear whether vaccinated people could spread the virus.",
+   "field": "medicine",
+   "kind": "other",
+   "date": {
+    "earliest": "2021-03-30",
+    "latest": "2021-04-02",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "'Three days later' per Bloomberg; the enricher reports the CDC statement to The New York Times on 1 Apr 2021 (NYT via Baltimore Sun, 2 Apr 2021).",
+   "place": "USA",
+   "wikidata": null,
+   "sources": [
+    "src_cov_bloomberg_walensky"
+   ],
+   "tags": [
+    "correction"
+   ]
+  },
+  {
+   "id": "cov_ema_az_tts_2021",
+   "title": "EMA lists TTS as very rare AstraZeneca side effect",
+   "summary": "EMA's safety committee listed unusual clots with low platelets as very rare side effects and said benefits still outweighed risks.",
+   "field": "medicine",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2021-04-07",
+    "latest": "2021-04-07",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Amsterdam",
+   "wikidata": null,
+   "sources": [
+    "src_cov_stat_ema_az",
+    "src_cov_who_di_tts"
+   ],
+   "tags": [
+    "tts"
+   ]
+  },
+  {
+   "id": "cov_jcvi_under30_2021",
+   "title": "UK offers under-30s an AstraZeneca alternative",
+   "summary": "UK advisers recommended an alternative for under-30s. The MHRA reported 79 cases and 19 deaths to the end of March.",
+   "field": "medicine",
+   "kind": "other",
+   "date": {
+    "earliest": "2021-04-07",
+    "latest": "2021-04-07",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "UK",
+   "wikidata": null,
+   "sources": [
+    "src_cov_aljazeera_az"
+   ],
+   "tags": [
+    "tts"
+   ]
+  },
+  {
+   "id": "cov_atagi_under50_2021",
+   "title": "ATAGI prefers Pfizer for under-50s",
+   "summary": "Australia's advisers preferred Comirnaty for under-50s after TTS reports.",
+   "field": "medicine",
+   "kind": "other",
+   "date": {
+    "earliest": "2021-04-08",
+    "latest": "2021-04-08",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Australia",
+   "wikidata": null,
+   "sources": [
+    "src_cov_atagi_jun2021"
+   ],
+   "tags": [
+    "tts"
+   ]
+  },
+  {
+   "id": "cov_jcvi_under40_2021",
+   "title": "JCVI extends alternative to under-40s",
+   "summary": "The JCVI advised offering healthy 18-39 year-olds an alternative where available, citing low case rates.",
+   "field": "medicine",
+   "kind": "other",
+   "date": {
+    "earliest": "2021-05-07",
+    "latest": "2021-05-07",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "UK",
+   "wikidata": null,
+   "sources": [
+    "src_cov_reuters_jcvi"
+   ],
+   "tags": [
+    "tts"
+   ]
+  },
+  {
+   "id": "cov_atagi_under60_2021",
+   "title": "ATAGI prefers Pfizer for under-60s",
+   "summary": "ATAGI raised the age to under 60, citing higher observed TTS risk and severity in 50-59 year-olds.",
+   "field": "medicine",
+   "kind": "other",
+   "date": {
+    "earliest": "2021-06-17",
+    "latest": "2021-06-17",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Australia",
+   "wikidata": null,
+   "sources": [
+    "src_cov_atagi_jun2021"
+   ],
+   "tags": [
+    "tts"
+   ]
+  },
+  {
+   "id": "cov_acip_myocarditis_2021",
+   "title": "CDC/ACIP reviews myocarditis reports",
+   "summary": "The CDC presented more than 1,000 VAERS reports of myocarditis or pericarditis, mainly in young males after dose 2.",
+   "field": "medicine",
+   "kind": "other",
+   "date": {
+    "earliest": "2021-06-23",
+    "latest": "2021-06-23",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Secondary source.",
+   "place": "USA",
+   "wikidata": null,
+   "sources": [
+    "src_cov_pharmtech_acip"
+   ],
+   "tags": [
+    "myocarditis"
+   ]
+  },
+  {
+   "id": "cov_fda_myocarditis_warning_2021",
+   "title": "FDA adds myocarditis warning to mRNA fact sheets",
+   "summary": "The FDA warned of increased myocarditis and pericarditis risk, especially after dose 2.",
+   "field": "medicine",
+   "kind": "other",
+   "date": {
+    "earliest": "2021-06-25",
+    "latest": "2021-06-25",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "USA",
+   "wikidata": null,
+   "sources": [
+    "src_cov_fda_jun25",
+    "src_cov_cnn_myocarditis"
+   ],
+   "tags": [
+    "myocarditis"
+   ]
+  },
+  {
+   "id": "cov_provincetown_mmwr_2021",
+   "title": "CDC MMWR on Provincetown outbreak",
+   "summary": "346 of 469 cases (74%) were fully vaccinated, with similar Ct values whatever the vaccination status.",
+   "field": "medicine",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2021-07-30",
+    "latest": "2021-08-06",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Early release 30 Jul; issue 6 Aug.",
+   "place": "Massachusetts",
+   "wikidata": null,
+   "sources": [
+    "src_cov_mmwr_provincetown"
+   ],
+   "tags": [
+    "transmission"
+   ]
+  },
+  {
+   "id": "cov_comirnaty_approval_2021",
+   "title": "FDA approves Comirnaty",
+   "summary": "Full approval for people aged 16 and over, with postmarketing myocarditis studies required.",
+   "field": "medicine",
+   "kind": "adoption",
+   "date": {
+    "earliest": "2021-08-23",
+    "latest": "2021-08-23",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "USA",
+   "wikidata": null,
+   "sources": [
+    "src_cov_prn_comirnaty"
+   ],
+   "tags": [
+    "fda"
+   ]
+  },
+  {
+   "id": "cov_nordic_moderna_2021",
+   "title": "Nordic restrictions on Moderna for young people",
+   "summary": "Sweden and Denmark paused Moderna for younger groups, citing an unpublished Nordic study, and Finland followed for young men.",
+   "field": "medicine",
+   "kind": "other",
+   "date": {
+    "earliest": "2021-10-06",
+    "latest": "2021-10-07",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Iceland unverified.",
+   "place": "Nordic countries",
+   "wikidata": null,
+   "sources": [
+    "src_cov_aljazeera_nordic",
+    "src_cov_reuters_fi"
+   ],
+   "tags": [
+    "myocarditis"
+   ]
+  },
+  {
+   "id": "cov_mevorach_nejm_2021",
+   "title": "Mevorach et al. on myocarditis in Israel",
+   "summary": "Estimated about 1 in 6,637 males aged 16-19 after dose 2.",
+   "field": "medicine",
+   "kind": "release",
+   "date": {
+    "earliest": "2021-10-06",
+    "latest": "2021-10-06",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Online date unverified.",
+   "place": "Israel",
+   "wikidata": null,
+   "sources": [
+    "src_cov_mevorach_nejm"
+   ],
+   "tags": [
+    "myocarditis"
+   ]
+  },
+  {
+   "id": "cov_andrews_nejm_2022",
+   "title": "Andrews et al. on Omicron vaccine effectiveness",
+   "summary": "Two doses gave limited, fast-waning protection against symptomatic Omicron, and booster protection also waned.",
+   "field": "medicine",
+   "kind": "release",
+   "date": {
+    "earliest": "2022-03-02",
+    "latest": "2022-03-02",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "England",
+   "wikidata": null,
+   "sources": [
+    "src_cov_andrews_nejm"
+   ],
+   "tags": [
+    "waning"
+   ]
+  },
+  {
+   "id": "cov_gazit_cid_2022",
+   "title": "Gazit et al. natural-immunity study published",
+   "summary": "The study concluded that prior infection protected more strongly than two Pfizer doses against Delta. It first appeared as an August 2021 preprint.",
+   "field": "medicine",
+   "kind": "release",
+   "date": {
+    "earliest": "2022-04-05",
+    "latest": "2022-04-05",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Preprint Aug 2021.",
+   "place": "Israel",
+   "wikidata": null,
+   "sources": [
+    "src_cov_gazit_cid",
+    "src_cov_gazit_preprint"
+   ],
+   "tags": [
+    "natural-immunity"
+   ]
+  },
+  {
+   "id": "cov_patone_2022",
+   "title": "Patone et al. on myocarditis by age and sex",
+   "summary": "Overall risk was higher after infection, but in men under 40 more excess events followed Moderna dose 2.",
+   "field": "medicine",
+   "kind": "release",
+   "date": {
+    "earliest": "2022-08-22",
+    "latest": "2022-09-06",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Online 22 Aug; issue 6 Sep.",
+   "place": "England",
+   "wikidata": null,
+   "sources": [
+    "src_cov_patone_circ"
+   ],
+   "tags": [
+    "myocarditis"
+   ]
+  },
+  {
+   "id": "cov_tga_tts_total_2022",
+   "title": "TGA reports 173 TTS cases and 8 deaths",
+   "summary": "Australia's regulator reported 173 TTS cases after AstraZeneca from about 13.8 million doses: 149 after a first dose (83 confirmed, 66 probable) and 24 after a second. Of 14 deaths linked to vaccination, 8 were associated with TTS.",
+   "field": "medicine",
+   "kind": "other",
+   "date": {
+    "earliest": "2022-10-06",
+    "latest": "2022-10-06",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "Australia",
+   "wikidata": null,
+   "sources": [
+    "src_cov_tga_oct2022"
+   ],
+   "tags": [
+    "tts"
+   ]
+  },
+  {
+   "id": "cov_small_ep_2022",
+   "title": "Pfizer's Janine Small answers European Parliament on transmission",
+   "summary": "Asked by MEP Rob Roos whether transmission was tested before market entry, Small said no. Fact-checkers noted the trials were never designed to test it.",
+   "field": "medicine",
+   "kind": "other",
+   "date": {
+    "earliest": "2022-10-10",
+    "latest": "2022-10-10",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": "European Parliament",
+   "wikidata": null,
+   "sources": [
+    "src_cov_politifact_small",
+    "src_cov_fullfact_small",
+    "src_cov_rmit_small"
+   ],
+   "tags": [
+    "transmission"
+   ]
+  },
+  {
+   "id": "cov_lancet_reinfection_2023",
+   "title": "Lancet meta-analysis on past infection",
+   "summary": "Pre-Omicron infection gave high, durable protection, and protection was lower against BA.1.",
+   "field": "medicine",
+   "kind": "release",
+   "date": {
+    "earliest": "2023-02-16",
+    "latest": "2023-02-16",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": null,
+   "place": null,
+   "wikidata": null,
+   "sources": [
+    "src_cov_lancet_reinfection",
+    "src_cov_ihme_reinfection"
+   ],
+   "tags": [
+    "natural-immunity"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "cov_pfizer_interim_2020",
+   "to": "cov_pfizer_final_2020",
+   "type": "led_to",
+   "note": "Interim preceded final.",
+   "sources": [
+    "src_cov_pfizer_final_pr"
+   ]
+  },
+  {
+   "from": "cov_pfizer_final_2020",
+   "to": "cov_fda_eua_pfizer_2020",
+   "type": "led_to",
+   "note": "Data supported the EUA.",
+   "sources": [
+    "src_cov_fda_eua_pfizer"
+   ]
+  },
+  {
+   "from": "cov_cdc_walkback_2021",
+   "to": "cov_walensky_msnbc_2021",
+   "type": "response_to",
+   "note": "CDC clarified.",
+   "sources": [
+    "src_cov_bloomberg_walensky"
+   ]
+  },
+  {
+   "from": "cov_atagi_under50_2021",
+   "to": "cov_atagi_under60_2021",
+   "type": "led_to",
+   "note": "Age band widened.",
+   "sources": [
+    "src_cov_atagi_jun2021"
+   ]
+  },
+  {
+   "from": "cov_jcvi_under30_2021",
+   "to": "cov_jcvi_under40_2021",
+   "type": "led_to",
+   "note": "Advice broadened.",
+   "sources": [
+    "src_cov_reuters_jcvi"
+   ]
+  },
+  {
+   "from": "cov_acip_myocarditis_2021",
+   "to": "cov_fda_myocarditis_warning_2021",
+   "type": "led_to",
+   "note": "FDA cited ACIP data.",
+   "sources": [
+    "src_cov_fda_jun25"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "covid_vaccine_regulatory",
+   "title": "COVID-19 vaccine regulatory actions",
+   "description": "Authorisations, warnings, age restrictions and safety reports.",
+   "eventIds": [
+    "cov_mhra_pfizer_2020",
+    "cov_fda_eua_pfizer_2020",
+    "cov_fda_eua_moderna_2020",
+    "cov_comirnaty_approval_2021",
+    "cov_ema_az_tts_2021",
+    "cov_jcvi_under30_2021",
+    "cov_atagi_under50_2021",
+    "cov_jcvi_under40_2021",
+    "cov_atagi_under60_2021",
+    "cov_acip_myocarditis_2021",
+    "cov_fda_myocarditis_warning_2021",
+    "cov_nordic_moderna_2021",
+    "cov_tga_tts_total_2022"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "id": "cov_topic_vax_efficacy",
+   "title": "Vaccine efficacy",
+   "question": "How well did the vaccines work, and for whom?",
+   "eventIds": [
+    "cov_pfizer_interim_2020",
+    "cov_pfizer_final_2020",
+    "cov_polack_nejm_2020",
+    "cov_baden_nejm_2020",
+    "cov_walensky_msnbc_2021",
+    "cov_cdc_walkback_2021",
+    "cov_provincetown_mmwr_2021",
+    "cov_andrews_nejm_2022",
+    "cov_small_ep_2022",
+    "cov_gazit_cid_2022",
+    "cov_lancet_reinfection_2023"
+   ],
+   "summary": "Trials showed high short-term efficacy against symptomatic disease. Later data showed breakthrough infection and waning, while protection against severe disease held up better."
+  },
+  {
+   "id": "cov_topic_vax_safety",
+   "title": "Vaccine safety",
+   "question": "How safe were they?",
+   "eventIds": [
+    "cov_acip_myocarditis_2021",
+    "cov_fda_myocarditis_warning_2021",
+    "cov_nordic_moderna_2021",
+    "cov_mevorach_nejm_2021",
+    "cov_patone_2022",
+    "cov_ema_az_tts_2021",
+    "cov_jcvi_under30_2021",
+    "cov_atagi_under50_2021",
+    "cov_jcvi_under40_2021",
+    "cov_atagi_under60_2021",
+    "cov_tga_tts_total_2022"
+   ],
+   "summary": "Regulators confirmed rare serious harms and adjusted labels and age advice. Critics dispute the size of the risks for young people."
+  }
+ ],
+ "claims": [
+  {
+   "id": "cov_claim_eff_root",
+   "topicId": "cov_topic_vax_efficacy",
+   "parentClaimId": null,
+   "stance": null,
+   "text": "The authorised vaccines were highly effective at preventing symptomatic COVID-19 and severe disease.",
+   "claimant": {
+    "name": "U.S. Food and Drug Administration",
+    "kind": "government",
+    "wikidata": null,
+    "description": "US regulator",
+    "source": "src_cov_prn_comirnaty"
+   },
+   "madeAt": 2021,
+   "steelman": "Two large placebo-controlled RCTs found about 94-95% efficacy, with nearly all severe cases in the placebo arms.",
+   "falsifiableBy": "Controlled data showing no reduction in severe disease or death.",
+   "evidence": [
+    {
+     "sourceId": "src_cov_pho_polack",
+     "direction": "for",
+     "relevance": 0.9,
+     "locator": "p.1",
+     "note": "'95% protection against symptomatic COVID-19'"
+    },
+    {
+     "sourceId": "src_cov_baden_nejm",
+     "direction": "for",
+     "relevance": 0.9,
+     "locator": "Abstract",
+     "note": "'94.1% efficacy at preventing Covid-19 illness, including severe disease.'"
+    },
+    {
+     "sourceId": "src_cov_arxiv_priors",
+     "direction": "against",
+     "relevance": 0.4,
+     "locator": "Sec 4.2",
+     "note": "Preprint: interval for 75 or older ran from -13.1% to 100.0%."
+    }
+   ]
+  },
+  {
+   "id": "cov_claim_eff_endpoint",
+   "topicId": "cov_topic_vax_efficacy",
+   "parentClaimId": "cov_claim_eff_root",
+   "stance": "refines",
+   "text": "The pivotal trials measured symptomatic COVID-19, not transmission.",
+   "claimant": {
+    "name": "PolitiFact",
+    "kind": "publication",
+    "wikidata": null,
+    "description": "US fact-checker",
+    "source": "src_cov_politifact_small"
+   },
+   "madeAt": 2022,
+   "steelman": "Protocols counted symptomatic, confirmed cases, and transmission was left to later studies.",
+   "falsifiableBy": "A pre-authorisation protocol with a transmission endpoint.",
+   "evidence": [
+    {
+     "sourceId": "src_cov_baden_nejm",
+     "direction": "for",
+     "relevance": 0.9,
+     "locator": "Abstract, Methods",
+     "note": "'primary end point was prevention of Covid-19 illness with onset at least 14 days after the second injection'"
+    },
+    {
+     "sourceId": "src_cov_fullfact_small",
+     "direction": "for",
+     "relevance": 0.7,
+     "locator": "body",
+     "note": "EMA called transmission 'uncertain at approval'."
+    },
+    {
+     "sourceId": "src_cov_rmit_small",
+     "direction": "for",
+     "relevance": 0.6,
+     "locator": "verdict",
+     "note": "Trials 'never designed to measure the vaccine's effect on viral transmission'"
+    }
+   ]
+  },
+  {
+   "id": "cov_claim_eff_transmission_lie",
+   "topicId": "cov_topic_vax_efficacy",
+   "parentClaimId": "cov_claim_eff_endpoint",
+   "stance": "opposes",
+   "text": "Because transmission was not tested before rollout, 'get vaccinated for others' and COVID passports lacked an evidential basis.",
+   "claimant": {
+    "name": "Rob Roos",
+    "kind": "person",
+    "wikidata": null,
+    "description": "Dutch MEP 2019-2024",
+    "source": "src_cov_fullfact_small"
+   },
+   "madeAt": 2022,
+   "steelman": "Passports rested on reduced transmission, which was unstudied at rollout, and Provincetown showed similar viral loads in vaccinated cases.",
+   "falsifiableBy": "Evidence of substantial transmission reduction that governments relied on when adopting passports.",
+   "evidence": [
+    {
+     "sourceId": "src_cov_fullfact_small",
+     "direction": "for",
+     "relevance": 0.6,
+     "locator": "Roos email",
+     "note": "'an assumption by governments for which no evidence had been provided.'"
+    },
+    {
+     "sourceId": "src_cov_politifact_small",
+     "direction": "for",
+     "relevance": 0.5,
+     "locator": "body",
+     "note": "Small: 'did we know about stopping immunization before it entered the market … no'"
+    },
+    {
+     "sourceId": "src_cov_fullfact_small",
+     "direction": "against",
+     "relevance": 0.7,
+     "locator": "summary",
+     "note": "'some protection against transmission of early variants'"
+    },
+    {
+     "sourceId": "src_cov_rmit_small",
+     "direction": "against",
+     "relevance": 0.6,
+     "locator": "verdict",
+     "note": "'did reduce transmission in earlier variants'"
+    }
+   ]
+  },
+  {
+   "id": "cov_claim_eff_nocarry",
+   "topicId": "cov_topic_vax_efficacy",
+   "parentClaimId": "cov_claim_eff_root",
+   "stance": "supports",
+   "text": "Vaccinated people do not carry the virus or get sick.",
+   "claimant": {
+    "name": "Rochelle Walensky",
+    "kind": "person",
+    "wikidata": null,
+    "description": "CDC Director 2021-2023",
+    "source": "src_cov_cnn_walensky"
+   },
+   "madeAt": 2021,
+   "steelman": "A CDC frontline-worker cohort tested weekly showed the vaccines sharply cut both symptomatic and asymptomatic infection.",
+   "falsifiableBy": "Infections in vaccinated people with comparable viral loads.",
+   "evidence": [
+    {
+     "sourceId": "src_cov_theweek_walensky",
+     "direction": "for",
+     "relevance": 0.5,
+     "locator": "para 3",
+     "note": "Vaccines 'can reduce both asymptomatic and symptomatic SARS-CoV-2 infections.'"
+    },
+    {
+     "sourceId": "src_cov_bloomberg_walensky",
+     "direction": "against",
+     "relevance": 0.8,
+     "locator": "para 2",
+     "note": "'Dr. Walensky spoke broadly during this interview.'"
+    },
+    {
+     "sourceId": "src_cov_mmwr_provincetown",
+     "direction": "against",
+     "relevance": 0.9,
+     "locator": "Summary",
+     "note": "'346 (74%) occurred in fully vaccinated persons'"
+    }
+   ]
+  },
+  {
+   "id": "cov_claim_eff_waning",
+   "topicId": "cov_topic_vax_efficacy",
+   "parentClaimId": "cov_claim_eff_root",
+   "stance": "refines",
+   "text": "Protection against infection waned within months and was much lower against Omicron, while protection against severe disease held up better.",
+   "claimant": {
+    "name": "UK Health Security Agency (Andrews N et al.)",
+    "kind": "institution",
+    "wikidata": null,
+    "description": "UK agency authors",
+    "source": "src_cov_andrews_nejm"
+   },
+   "madeAt": 2022,
+   "steelman": "English data show steep two-dose declines against symptomatic Omicron, with boosters giving only temporary restoration.",
+   "falsifiableBy": "Stable two-dose protection beyond 20 weeks.",
+   "evidence": [
+    {
+     "sourceId": "src_cov_andrews_nejm",
+     "direction": "for",
+     "relevance": 0.9,
+     "locator": "Conclusions",
+     "note": "Two doses 'provided limited protection against symptomatic disease caused by the omicron variant.'"
+    },
+    {
+     "sourceId": "src_cov_who_omicron_severe",
+     "direction": "for",
+     "relevance": 0.6,
+     "locator": "Abstract",
+     "note": "Effectiveness 'against severe omicron disease, on average, is higher'"
+    }
+   ]
+  },
+  {
+   "id": "cov_claim_eff_natural",
+   "topicId": "cov_topic_vax_efficacy",
+   "parentClaimId": "cov_claim_eff_root",
+   "stance": "refines",
+   "text": "Prior infection protected against reinfection as well as or better than two doses, at least before Omicron.",
+   "claimant": {
+    "name": "Sivan Gazit et al.",
+    "kind": "group",
+    "wikidata": null,
+    "description": "Maccabi Healthcare Services researchers",
+    "source": "src_cov_gazit_cid"
+   },
+   "madeAt": 2021,
+   "steelman": "In 124,500 Israelis during Delta, previously infected unvaccinated people had fewer infections than vaccinated infection-naive people.",
+   "falsifiableBy": "Matched comparisons showing higher reinfection than breakthrough rates.",
+   "evidence": [
+    {
+     "sourceId": "src_cov_gazit_cid",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "Conclusions",
+     "note": "'Naturally acquired immunity confers stronger protection against infection and symptomatic disease caused by the Delta variant'"
+    },
+    {
+     "sourceId": "src_cov_lancet_reinfection",
+     "direction": "for",
+     "relevance": 0.7,
+     "locator": "Interpretation",
+     "note": "Pre-Omicron protection 'was very high and remained high even after 40 weeks.'"
+    },
+    {
+     "sourceId": "src_cov_ihme_reinfection",
+     "direction": "against",
+     "relevance": 0.6,
+     "locator": "Findings",
+     "note": "BA.1 re-infection protection 45·3% (UI 17·3–76·1)."
+    }
+   ]
+  },
+  {
+   "id": "cov_claim_safe_root",
+   "topicId": "cov_topic_vax_safety",
+   "parentClaimId": null,
+   "stance": null,
+   "text": "Serious adverse effects are very rare and benefits outweigh risks.",
+   "claimant": {
+    "name": "European Medicines Agency",
+    "kind": "government",
+    "wikidata": null,
+    "description": "EU regulator",
+    "source": "src_cov_stat_ema_az"
+   },
+   "madeAt": 2021,
+   "steelman": "Surveillance caught and labelled rare harms, and advice was adjusted where the balance shifted.",
+   "falsifiableBy": "Vaccine harm exceeding prevented severe COVID-19 in an age group.",
+   "evidence": [
+    {
+     "sourceId": "src_cov_who_di_tts",
+     "direction": "for",
+     "relevance": 0.6,
+     "locator": "EU section",
+     "note": "TTS listed as 'very rare'."
+    },
+    {
+     "sourceId": "src_cov_patone_circ",
+     "direction": "for",
+     "relevance": 0.7,
+     "locator": "Conclusions",
+     "note": "Myocarditis risk 'is greater after SARS-CoV-2 infection than after COVID-19 vaccination'"
+    },
+    {
+     "sourceId": "src_cov_atagi_jun2021",
+     "direction": "against",
+     "relevance": 0.6,
+     "locator": "Summary",
+     "note": "'a higher risk and observed severity' of TTS in 50-59 year-olds."
+    }
+   ]
+  },
+  {
+   "id": "cov_claim_safe_myocarditis",
+   "topicId": "cov_topic_vax_safety",
+   "parentClaimId": "cov_claim_safe_root",
+   "stance": "refines",
+   "text": "mRNA vaccines cause myocarditis, concentrated in young males after dose 2 and higher with Moderna.",
+   "claimant": {
+    "name": "U.S. Food and Drug Administration",
+    "kind": "government",
+    "wikidata": null,
+    "description": "US regulator",
+    "source": "src_cov_fda_jun25"
+   },
+   "madeAt": 2021,
+   "steelman": "Passive reports, Israeli and Nordic surveillance and English data all show the same pattern.",
+   "falsifiableBy": "Controlled studies showing no excess myocarditis.",
+   "evidence": [
+    {
+     "sourceId": "src_cov_fda_jun25",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "bullet 1",
+     "note": "'increased risks of myocarditis and pericarditis, particularly following the second dose'"
+    },
+    {
+     "sourceId": "src_cov_mevorach_nejm",
+     "direction": "for",
+     "relevance": 0.9,
+     "locator": "Discussion",
+     "note": "'approximately 1 of 6637 male recipients' (16-19, dose 2)."
+    },
+    {
+     "sourceId": "src_cov_aljazeera_nordic",
+     "direction": "for",
+     "relevance": 0.7,
+     "locator": "para 3",
+     "note": "Sweden: link 'especially clear when it comes to Moderna's vaccine Spikevax'"
+    }
+   ]
+  },
+  {
+   "id": "cov_claim_safe_youngmen",
+   "topicId": "cov_topic_vax_safety",
+   "parentClaimId": "cov_claim_safe_myocarditis",
+   "stance": "opposes",
+   "text": "For young men, myocarditis risk after some mRNA doses exceeded the risk from infection.",
+   "claimant": {
+    "name": "Martina Patone et al.",
+    "kind": "group",
+    "wikidata": null,
+    "description": "Circulation 2022 authors",
+    "source": "src_cov_patone_circ"
+   },
+   "madeAt": 2022,
+   "steelman": "In men under 40, excess myocarditis after Moderna dose 2 was about six times that after a positive test.",
+   "falsifiableBy": "Infection-associated risk exceeding vaccine risk in men under 40 for all doses.",
+   "evidence": [
+    {
+     "sourceId": "src_cov_patone_circ",
+     "direction": "for",
+     "relevance": 0.9,
+     "locator": "Results",
+     "note": "'97 [95% CI, 91-99] versus 16 [95% CI, 12-18]' per million."
+    },
+    {
+     "sourceId": "src_cov_arxiv_patone_critique",
+     "direction": "for",
+     "relevance": 0.3,
+     "locator": "Limitations",
+     "note": "Preprint: 'the use of “infection” is misleading'"
+    },
+    {
+     "sourceId": "src_cov_malaymail_moderna",
+     "direction": "against",
+     "relevance": 0.5,
+     "locator": "statement",
+     "note": "Moderna: risk 'substantially increased for those who contract Covid-19'"
+    },
+    {
+     "sourceId": "src_cov_reuters_fi",
+     "direction": "against",
+     "relevance": 0.5,
+     "locator": "final para",
+     "note": "Regulators: benefits 'continue to outweigh the risks'."
+    }
+   ]
+  },
+  {
+   "id": "cov_claim_safe_vaers",
+   "topicId": "cov_topic_vax_safety",
+   "parentClaimId": "cov_claim_safe_root",
+   "stance": "opposes",
+   "text": "VAERS reports show the mRNA vaccines were more dangerous than officials acknowledged.",
+   "claimant": {
+    "name": "Children's Health Defense",
+    "kind": "group",
+    "wikidata": null,
+    "description": "US vaccine-sceptic advocacy group",
+    "source": "src_cov_chd_myocarditis"
+   },
+   "madeAt": 2021,
+   "steelman": "Over 1,300 reports accumulated within six months, and regulators did then add warnings and age limits.",
+   "falsifiableBy": "Verified incidence at background levels.",
+   "evidence": [
+    {
+     "sourceId": "src_cov_chd_myocarditis",
+     "direction": "for",
+     "relevance": 0.3,
+     "locator": "para 6",
+     "note": "'Of the 1,342 cases reported, 835 cases were attributed to Pfizer' (reports)."
+    },
+    {
+     "sourceId": "src_cov_cnn_myocarditis",
+     "direction": "against",
+     "relevance": 0.6,
+     "locator": "para 4",
+     "note": "'CDC has confirmed about 300 of those cases'"
+    }
+   ]
+  },
+  {
+   "id": "cov_claim_safe_tts",
+   "topicId": "cov_topic_vax_safety",
+   "parentClaimId": "cov_claim_safe_root",
+   "stance": "refines",
+   "text": "The AstraZeneca vaccine causes TTS, very rare but sometimes fatal, which justified age limits where alternatives existed.",
+   "claimant": {
+    "name": "Australian Technical Advisory Group on Immunisation",
+    "kind": "government",
+    "wikidata": null,
+    "description": "Australian advisory body",
+    "source": "src_cov_atagi_jun2021"
+   },
+   "madeAt": 2021,
+   "steelman": "EMA listed TTS, and the UK and Australia counted cases and deaths. The balance shifted for younger people where case rates were low.",
+   "falsifiableBy": "TTS rates no higher than background.",
+   "evidence": [
+    {
+     "sourceId": "src_cov_stat_ema_az",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "para 2",
+     "note": "'should be listed as very rare side effects'"
+    },
+    {
+     "sourceId": "src_cov_tga_oct2022",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "Vaxzevria",
+     "note": "'The total number of TTS cases reported in Australia is 173.'"
+    },
+    {
+     "sourceId": "src_cov_who_di_tts",
+     "direction": "against",
+     "relevance": 0.4,
+     "locator": "WHO",
+     "note": "GACVS: 'plausible but is not confirmed'."
+    }
+   ]
+  }
+ ],
+ "openQuestions": [
+  "Left for 15b-2: cov_topic_mandates and group covid_mandates_and_courts. Leads already verified this run: Kassam v Hazzard dismissed 15 Oct 2021 (https://www.keypointlaw.com.au/keynotes/nsw-supreme-court-dismisses-challenges-to-vaccine-mandates); NFIB v OSHA stayed 6-3 and Biden v Missouri 5-4, both 13 Jan 2022 (https://www.ndcourts.gov/news/federal-courts/us-supreme-court/opinions/u-s-supreme-court-opinion-jan-13 ; https://www.jdsupra.com/legalnews/supreme-court-stays-osha-vaccine-or-4223070); OSHA withdrew its ETS effective 26 Jan 2022 per NFIB; Johnston v Carroll [2024] QSC 2, dated 7 Feb (QHRC) vs 27 Feb 2024 elsewhere (https://www.qhrc.qld.gov.au/_media/documents/case-notes-interventions/Johnston-2024-QSC-2-case-note.pdf); Djokovic visa cancelled 14 Jan and Full Court dismissal 16 Jan 2022 (https://www.abc.net.au/news/2022-01-20/novak-djokovic-visa-decision-reasons-released-federal-court/100760588).",
+  "Also left for 15b-2: ivermectin, hydroxychloroquine, dexamethasone, Paxlovid, cov_topic_early_treatment, masks, compensation schemes, excess mortality, ACIP 2025-26 to 3 Dec 2026, group covid_treatment_trials.",
+  "Deferred: Iceland restriction; CDC natural-immunity position; Operation Warp Speed contracts; VAERS/Yellow Card/DAEN caveats; IHME, Baden, Mevorach and Patone funding.",
+  "Leads corrected: MHRA wording ('approval'); online vs print dates for Polack and Baden; Walensky's 2023 testimony found only via an aggregator and not used.",
+  "Source counts (for/against; independent of claimant): eff_root 2/1 (1/1); eff_endpoint 3/0 (2/0); eff_transmission_lie 2/2 (1/2); eff_nocarry 1/2 (1/2); eff_waning 2/0 (1/0); eff_natural 2/1 (1/1); safe_root 2/1 (2/1); safe_myocarditis 3/0 (2/0); safe_youngmen 2/2 (1/1); safe_vaers 1/1 (0/1); safe_tts 2/1 (2/1).",
+  "Manual check: https://www.gov.uk/government/news/uk-medicines-regulator-gives-approval-for-first-uk-covid-19-vaccine ; https://www.nejm.org/doi/full/10.1056/NEJMoa2034577 ; https://www.nejm.org/doi/full/10.1056/NEJMoa2109730",
+  "Next: 15b-2, then 15c."
+ ]
+}

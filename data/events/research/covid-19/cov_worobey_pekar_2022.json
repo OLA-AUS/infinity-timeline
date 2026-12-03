@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_worobey_pekar_2022",
+  "title": "Worobey et al. and Pekar et al. published in Science",
+  "summary": "On 26 July 2022 two Science papers argued the Huanan market was the early epicenter (Worobey) and that at least two zoonotic introductions occurred around November 2019 (Pekar). Both followed February 2022 preprints.",
+  "field": "science",
+  "date": {
+    "earliest": 2022.564384,
+    "latest": 2022.567123,
+    "best": 2022.565753,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_worobey_science",
+      "src_cov_pekar_science",
+      "src_cov_science_three"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "United States / journal",
+  "dateNote": "26 July 2022 (preprints Feb 2022).",
+  "tags": [
+    "worobey",
+    "pekar",
+    "market",
+    "zoonosis"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

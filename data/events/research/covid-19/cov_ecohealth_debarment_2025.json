@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ecohealth_debarment_2025",
+  "title": "HHS formally debars EcoHealth Alliance and Daszak",
+  "summary": "On 17 January 2025 HHS formally debarred EcoHealth Alliance and Peter Daszak from federal funding for five years, citing gain-of-function research facilitated at WIV and grant violations. EcoHealth had terminated Daszak effective 6 January 2025.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.043836,
+    "latest": 2025.046575,
+    "best": 2025.045205,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_fox_hhs",
+      "src_cov_attkisson_hhs"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "links": [
+    {
+      "to": "cov_house_final_report_2024",
+      "type": "response_to",
+      "note": "HHS cited the Select Subcommittee's findings.",
+      "sources": [
+        "src_cov_fox_hhs"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "17 January 2025; EcoHealth debarment ends 14 May 2029, Daszak's 20 May 2029.",
+  "tags": [
+    "hhs",
+    "ecohealth",
+    "daszak",
+    "debarment"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

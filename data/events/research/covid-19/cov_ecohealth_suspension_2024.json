@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ecohealth_suspension_2024",
+  "title": "HHS suspends and proposes to debar EcoHealth Alliance and Daszak",
+  "summary": "In May 2024 HHS suspended EcoHealth Alliance's federal funding and issued a notice of proposed debarment for EcoHealth and, days later, for Peter Daszak, citing grant violations found by the House Select Subcommittee.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.368852,
+    "latest": 2024.387978,
+    "best": 2024.378415,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_fox_hhs",
+      "src_cov_attkisson_hhs"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "links": [
+    {
+      "to": "cov_ecohealth_debarment_2025",
+      "type": "led_to",
+      "note": "The May 2024 suspension and proposed debarment ended in formal debarment in January 2025.",
+      "sources": [
+        "src_cov_fox_hhs"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "EcoHealth suspension/proposed debarment 15 May 2024; Daszak notice 21 May 2024. Exact HHS notice not opened — see manual check.",
+  "tags": [
+    "hhs",
+    "ecohealth",
+    "daszak",
+    "debarment"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_pfizer_interim_2020",
+  "title": "Pfizer/BioNTech interim efficacy announced",
+  "summary": "Press release reported efficacy above 90% from 94 cases, before peer review.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.855191,
+    "latest": 2020.857923,
+    "best": 2020.856557,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_pfizer_interim_pr"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_vax_efficacy"
+  ],
+  "links": [
+    {
+      "to": "cov_pfizer_final_2020",
+      "type": "led_to",
+      "note": "Interim preceded final.",
+      "sources": [
+        "src_cov_pfizer_final_pr"
+      ]
+    }
+  ],
+  "place": "USA/Germany",
+  "tags": [
+    "trial"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

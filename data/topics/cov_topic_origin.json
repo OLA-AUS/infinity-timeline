@@ -1,0 +1,299 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cov_topic_origin",
+  "title": "Where did SARS-CoV-2 come from?",
+  "question": "What is the origin of SARS-CoV-2, and what does the evidence show for each proposed explanation?",
+  "summary": "As of December 2026 the origin is not conclusively established. WHO's SAGO (2025) says the weight of evidence suggests zoonotic spillover but cannot rule out a laboratory-associated incident; US agencies are split, with CIA, FBI and DOE leaning to a research-related origin at low-to-moderate confidence and the NIC and four elements leaning natural at low confidence; all US agencies judge the virus was not a bioweapon.",
+  "eventIds": [
+    "cov_wuhan_first_cases",
+    "cov_who_notification_2019",
+    "cov_market_closure_2020",
+    "cov_who_don_2020",
+    "cov_lancet_statement_2020",
+    "cov_usrtk_daszak_2020",
+    "cov_lancet_addendum_2021",
+    "cov_proximal_origin_2020",
+    "cov_proximal_slack_2023",
+    "cov_fb_ban_2021",
+    "cov_fb_reversal_2021",
+    "cov_who_china_report_2021",
+    "cov_tedros_remarks_2021",
+    "cov_joint_statement_2021",
+    "cov_biden_90day_2021",
+    "cov_odni_2021",
+    "cov_defuse_2021",
+    "cov_worobey_pekar_2022",
+    "cov_lancet_commission_2022",
+    "cov_critiques_2024",
+    "cov_crits_christoph_2024",
+    "cov_doe_fbi_2023",
+    "cov_odni_2023",
+    "cov_ecohealth_suspension_2024",
+    "cov_house_final_report_2024",
+    "cov_ecohealth_debarment_2025",
+    "cov_cia_2025",
+    "cov_bnd_2025",
+    "cov_whitehouse_lableak_2025",
+    "cov_china_whitepaper_2025",
+    "cov_zhao_fortdetrick_2020",
+    "cov_sago_2025",
+    "cov_erdman_2026",
+    "cov_gabbard_2026"
+  ],
+  "claims": [
+    {
+      "id": "cov_claim_root",
+      "text": "The origin of SARS-CoV-2 remains scientifically unresolved; both a zoonotic spillover and a laboratory-associated incident remain under active investigation.",
+      "claimant": {
+        "id": "claimant_who_scientific_advisory_group_for_the_origins_of_novel_patho",
+        "name": "WHO Scientific Advisory Group for the Origins of Novel Pathogens (SAGO)",
+        "kind": "institution",
+        "description": "27-member independent WHO advisory group; WHO-funded; chaired by Marietjie Venter."
+      },
+      "madeAt": 2025,
+      "steelman": "After more than three years, no dataset conclusively identifies when, where or how SARS-CoV-2 first infected humans, and key early data from China remain unavailable.",
+      "falsifiableBy": "Discovery of a progenitor virus in an animal reservoir with a clear spillover chain, or primary evidence of a specific lab incident, would resolve the question.",
+      "evidence": [
+        {
+          "id": "cov_claim_root_ev1",
+          "sourceId": "src_cov_sago",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "'The weight of available evidence...suggests a zoonotic spillover(s)' while a lab incident could not be assessed for lack of data. (Conclusions 1/2–2/2)"
+        },
+        {
+          "id": "cov_claim_root_ev2",
+          "sourceId": "src_cov_odni_2023",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'All agencies continue to assess that both a natural and laboratory-associated origin remain plausible.' (IC Assessments section)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_zoonosis",
+      "parentClaimId": "cov_claim_root",
+      "stance": "refines",
+      "text": "SARS-CoV-2 entered humans through natural zoonotic spillover via the wildlife trade at the Huanan Seafood Wholesale Market.",
+      "claimant": {
+        "id": "claimant_michael_worobey_jonathan_pekar_kristian_andersen_alexander_c",
+        "name": "Michael Worobey, Jonathan Pekar, Kristian Andersen, Alexander Crits-Christoph and colleagues; WHO SAGO",
+        "kind": "institution",
+        "description": "Evolutionary biologists and virologists at Arizona, UC San Diego, Scripps and others; funded by NIH/NIAID, Wellcome and the European Research Council — the same NIH ecosystem that funded EcoHealth, a noted stake."
+      },
+      "madeAt": 2022,
+      "steelman": "Early cases and both viral lineages cluster at the market; susceptible live wildlife was sold there; two independent introductions around November 2019 fit a market spillover, matching how previous coronaviruses emerged.",
+      "falsifiableBy": "Evidence that the earliest cases arose away from the market without ascertainment bias, or that both lineages derive from a single human introduction, would undercut the two-spillover market model.",
+      "evidence": [
+        {
+          "id": "cov_claim_zoonosis_ev1",
+          "sourceId": "src_cov_worobey_science",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Spatial analysis places the market as the 'unambiguous epicenter' of early cases. (Abstract/epicenter analysis)"
+        },
+        {
+          "id": "cov_claim_zoonosis_ev2",
+          "sourceId": "src_cov_pekar_science",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "Argues at least two zoonotic introductions (lineages A and B) at the market. (Molecular epidemiology)"
+        },
+        {
+          "id": "cov_claim_zoonosis_ev3",
+          "sourceId": "src_cov_cell_crits",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Susceptible-wildlife genetic material co-located with SARS-CoV-2 in market samples. (Results)"
+        },
+        {
+          "id": "cov_claim_zoonosis_ev4",
+          "sourceId": "src_cov_stoyan_chiu",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Argues the main statistical test cannot prove the market was the epicentre. (JRSS-A 187(3):710-719)"
+        },
+        {
+          "id": "cov_claim_zoonosis_ev5",
+          "sourceId": "src_cov_weissman",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Argues early-case locations show 'major proximity ascertainment bias'. (JRSS-A 187(3):720-722)"
+        },
+        {
+          "id": "cov_claim_zoonosis_ev6",
+          "sourceId": "src_cov_debarre_reply",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Authors argue the critique conflates residential and infection locations. (Reply to Weissman)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_lableak",
+      "parentClaimId": "cov_claim_root",
+      "stance": "refines",
+      "text": "SARS-CoV-2 escaped through a research-related accident at a Wuhan laboratory, including possible infection during sampling or fieldwork.",
+      "claimant": {
+        "id": "claimant_fbi_department_of_energy_and_cia_germany_s_bnd_us_house_sele",
+        "name": "FBI, Department of Energy and CIA; Germany's BND; US House Select Subcommittee majority; Alina Chan, Matt Ridley, Richard Ebright",
+        "kind": "institution",
+        "description": "US and German intelligence agencies, a congressional majority, and scientists/authors advocating scrutiny of a lab origin (Chan/Ridley's 'Viral', 2021; Ebright at Rutgers). Agencies have no commercial stake; the congressional majority is partisan."
+      },
+      "madeAt": 2023,
+      "steelman": "Wuhan hosts the world's leading SARS-related coronavirus lab with documented genetic-engineering capability and biosafety concerns; researchers fell ill in fall 2019; no progenitor animal has been found, which fits an unreported lab-associated incident.",
+      "falsifiableBy": "Identification of an infected intermediate animal and a natural spillover chain, or primary evidence excluding any WIV-linked incident, would refute it.",
+      "evidence": [
+        {
+          "id": "cov_claim_lableak_ev1",
+          "sourceId": "src_cov_odni_2023",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "DOE and FBI assess a lab-associated incident most likely; WIV biosafety 'probably' inadequate at times. (IC Assessments; Biosafety Concerns)"
+        },
+        {
+          "id": "cov_claim_lableak_ev2",
+          "sourceId": "src_cov_cnn_cia",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "CIA 'low confidence' a research-related origin is more likely than natural. (CIA statement 25 Jan 2025)"
+        },
+        {
+          "id": "cov_claim_lableak_ev3",
+          "sourceId": "src_cov_jtn_bnd",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "BND's 'Probability Index' rated the Wuhan-lab hypothesis 'likely' at 80–95% (Die Zeit/Süddeutsche Zeitung, 12 Mar 2025). (Project Saaremaa reporting)"
+        },
+        {
+          "id": "cov_claim_lableak_ev4",
+          "sourceId": "src_cov_odni_2023",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "'No indication' WIV's pre-pandemic holdings included SARS-CoV-2 or a close progenitor; no direct evidence of a specific incident. (WIV Coronavirus Research and Holdings)"
+        },
+        {
+          "id": "cov_claim_lableak_ev5",
+          "sourceId": "src_cov_sago",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "SAGO: no evidence beyond speculation supports a laboratory-related incident causing the spread. (Conclusions)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_gof",
+      "parentClaimId": "cov_claim_lableak",
+      "stance": "refines",
+      "text": "A research-related origin involved engineering or gain-of-function work, with the 2018 DEFUSE proposal cited as evidence of intent and capability.",
+      "claimant": {
+        "id": "claimant_us_house_select_subcommittee_majority_richard_ebright_drasti",
+        "name": "US House Select Subcommittee majority; Richard Ebright; DRASTIC",
+        "kind": "institution",
+        "description": "Congressional majority and scientists/open-source researchers pointing to DEFUSE's proposed furin-cleavage-site insertion; DRASTIC is a volunteer collective, the majority is partisan."
+      },
+      "madeAt": 2021,
+      "steelman": "DEFUSE proposed inserting a human-adapted furin cleavage site into SARS-related bat coronaviruses — the very feature debated in SARS-CoV-2 — showing the relevant work was planned in Wuhan-linked projects before the pandemic.",
+      "falsifiableBy": "Evidence that the furin cleavage site arose naturally, or that no such engineering work was performed, would undercut the claim.",
+      "evidence": [
+        {
+          "id": "cov_claim_gof_ev1",
+          "sourceId": "src_cov_intercept_defuse",
+          "direction": "for",
+          "relevance": 0.75,
+          "note": "DEFUSE proposed inserting a furin cleavage site into bat SARS-related coronaviruses. (The Intercept, 23 Sep 2021)"
+        },
+        {
+          "id": "cov_claim_gof_ev2",
+          "sourceId": "src_cov_defuse_rejection",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "DARPA deemed the proposal to involve possible GoF/DURC and did not fund it. (DARPA rejection letter)"
+        },
+        {
+          "id": "cov_claim_gof_ev3",
+          "sourceId": "src_cov_odni_2023",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "IC has 'no information' that WIV genetic-engineering work involved SARS-CoV-2 or a close progenitor; almost all agencies assess it was not genetically engineered. (WIV Genetic Engineering Capabilities)"
+        },
+        {
+          "id": "cov_claim_gof_ev4",
+          "sourceId": "src_cov_proximal_origin",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Argues the genome's features are not those expected of a deliberately engineered construct. (Nature Medicine 2020)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_deliberate",
+      "parentClaimId": "cov_claim_root",
+      "stance": "refines",
+      "text": "SARS-CoV-2 was deliberately created and released, e.g. as a biological weapon.",
+      "claimant": {
+        "id": "claimant_proponents_of_a_deliberate_release_hypothesis",
+        "name": "Proponents of a deliberate-release hypothesis",
+        "kind": "institution",
+        "description": "A minority of commentators and some preprint authors; no US agency endorses this view. A primary proponent source was not opened in this run (see manual check)."
+      },
+      "madeAt": 2023,
+      "steelman": "Proponents argue high-risk research plus state secrecy could mask intentional development, and that the burden should be on authorities to disprove it.",
+      "falsifiableBy": "A consensus intelligence and scientific judgment that the virus was not developed as a weapon, together with a natural or accidental pathway, refutes it.",
+      "evidence": [
+        {
+          "id": "cov_claim_deliberate_ev1",
+          "sourceId": "src_cov_odni_2023",
+          "direction": "against",
+          "relevance": 0.95,
+          "note": "'All IC agencies assess that SARS-CoV-2 was not developed as a biological weapon.' (IC Assessments)"
+        },
+        {
+          "id": "cov_claim_deliberate_ev2",
+          "sourceId": "src_cov_odni_2021",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "'We judge the virus was not developed as a biological weapon.' (Key Takeaways)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_usorigin",
+      "parentClaimId": "cov_claim_root",
+      "stance": "refines",
+      "text": "SARS-CoV-2 originated in the United States, as China's government has suggested (e.g., Fort Detrick).",
+      "claimant": {
+        "id": "claimant_government_of_the_people_s_republic_of_china",
+        "name": "Government of the People's Republic of China",
+        "kind": "government",
+        "description": "Chinese Foreign Ministry and State Council; a state actor with a clear reputational stake in deflecting a China origin."
+      },
+      "madeAt": 2020,
+      "steelman": "China argues the US should open Fort Detrick and overseas bio-labs to inspection and that some data suggest earlier US circulation, and that origin-tracing should not focus only on China.",
+      "falsifiableBy": "Documented earliest cases and a spillover chain in China, or absence of any pre-Wuhan US cases, would refute a US origin.",
+      "evidence": [
+        {
+          "id": "cov_claim_usorigin_ev1",
+          "sourceId": "src_cov_gulf_merkel",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "The 2021 WHO–China study rated a lab leak 'extremely unlikely' but centred the outbreak on Wuhan, not the US. (AFP report)"
+        },
+        {
+          "id": "cov_claim_usorigin_ev2",
+          "sourceId": "src_cov_worobey_science",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Earliest known cases cluster at the Wuhan market, not in the United States. (Epicenter analysis)"
+        },
+        {
+          "id": "cov_claim_usorigin_ev3",
+          "sourceId": "src_cov_sago",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "SAGO places early transmission in Wuhan and found no evidence of a US origin. (Conclusions)"
+        }
+      ]
+    }
+  ]
+}

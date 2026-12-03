@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_fb_ban_2021",
+  "title": "Facebook expands ban to 'COVID-19 is man-made or manufactured'",
+  "summary": "On 8 February 2021 Facebook expanded its removable-claims list, after consultations with health bodies including WHO, to include that COVID-19 is man-made or manufactured.",
+  "field": "technology",
+  "date": {
+    "earliest": 2021.10411,
+    "latest": 2021.106849,
+    "best": 2021.105479,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_meta_policy"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "United States (platform policy)",
+  "dateNote": "8 February 2021.",
+  "tags": [
+    "facebook",
+    "moderation",
+    "man_made_claim"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}
