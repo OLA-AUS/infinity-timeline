@@ -45,6 +45,9 @@ export const MAX_ACTIVE_TILES = 16;
 export interface YearRange {
   from: Year;
   to: Year;
+  /** The moment you're looking at (the followed point). When tiles have to be dropped, the ones
+   *  furthest from here go first. Without it, the middle of the range. */
+  focus?: Year;
 }
 
 /**
@@ -53,25 +56,30 @@ export interface YearRange {
  * camera looks forward along the river.
  */
 export function visibleRange(scale: TimeScale, cameraS: number, window: TimeWindow | null): YearRange {
+  const here = scale.toYear(Math.min(scale.sMax, Math.max(scale.sMin, cameraS)));
   if (window) {
     const pad = (window.end - window.start) * 0.1;
-    return { from: window.start - pad, to: window.end + pad };
+    const from = window.start - pad, to = window.end + pad;
+    return { from, to, focus: Math.min(to, Math.max(from, here)) };
   }
   const from = scale.toYear(Math.max(scale.sMin, cameraS - 10));
   const to = scale.toYear(Math.min(scale.sMax, cameraS + 70));
-  return { from: Math.min(from, to), to: Math.max(from, to) };
+  return { from: Math.min(from, to), to: Math.max(from, to), focus: here };
 }
 
 /**
  * The tiles to have loaded for a range of years: tier 0 always; tier 1 when the range is a few
  * centuries or less; tier 2 when it's a few decades or less. If that's more than MAX_ACTIVE_TILES
- * (a very busy period), keep the finer tier's tiles nearest the middle of the range.
+ * (a very busy period), keep the finer tier's tiles nearest the point you're looking at
+ * (`range.focus`). The range runs far ahead of the camera, so sorting by its middle used to drop
+ * the tiles right in front of you and leave the near end of the lanes empty; now the ones dropped
+ * are far up the river, in the fog.
  */
 export function tilesFor(manifest: BulkManifest | null, range: YearRange): number[] {
   if (!manifest) return [];
   const span = range.to - range.from;
   const overlaps = (t: BulkTileInfo) => t.to >= range.from && t.from <= range.to;
-  const mid = (range.from + range.to) / 2;
+  const mid = range.focus ?? (range.from + range.to) / 2;
   const out = manifest.tiles.filter((t) => t.tier === 0).map((t) => t.index);
   for (const tier of [1, 2] as const) {
     if (span > TIER_SPAN[tier]) break;

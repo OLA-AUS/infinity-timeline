@@ -41,6 +41,16 @@ describe('which tiles to load', () => {
     expect(t).toContain(0);
   });
 
+  it('when it has to drop tiles, keeps the ones nearest the point being looked at', () => {
+    // 20 tier-1 tiles of 10 years each, 1830-2030; the range runs from just behind the focus to
+    // far ahead of it (like the full river). The near end must survive; the far end is dropped.
+    const busy: BulkManifest = { ...manifest, tiles: [manifest.tiles[0], ...Array.from({ length: 20 }, (_, i) => ({ index: 1 + i, tier: 1 as const, from: 1830 + i * 10, to: 1839.9 + i * 10, count: 500, file: '' }))] };
+    const t = tilesFor(busy, { from: 1830, to: 2030, focus: 1860 });
+    expect(t).toHaveLength(MAX_ACTIVE_TILES);
+    expect(t).toContain(1); // 1830s, right in front of the camera
+    expect(t).not.toContain(20); // 2020s, far up the river
+  });
+
   it('needs a manifest', () => {
     expect(tilesFor(null, { from: 0, to: 1 })).toEqual([]);
   });
@@ -59,6 +69,7 @@ describe('what is on screen', () => {
     expect(r.from).toBeLessThan(1900);
     expect(r.to).toBeGreaterThan(1900);
     expect(r.to - 1900).toBeGreaterThan(1900 - r.from);
+    expect(r.focus).toBeCloseTo(1900);
   });
 });
 
