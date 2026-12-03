@@ -11,7 +11,8 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "mig_s_bsaia_en"
+      "mig_s_bsaia_en",
+      "src_mig_bsaia25"
     ]
   },
   "topicIds": [
@@ -24,6 +25,14 @@
       "note": "Statutory end of the Rwanda framework.",
       "sources": [
         "mig_s_bsaia_en"
+      ]
+    },
+    {
+      "to": "mig_rwanda_medp",
+      "type": "part_of",
+      "note": "Statutory repeal ending the series.",
+      "sources": [
+        "src_mig_bsaia25"
       ]
     }
   ],

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_ice_fy25",
+  "title": "ICE removals in fiscal year 2025",
+  "summary": "ICE's detention-statistics spreadsheets, as tabulated by TRAC, show 85,769 removals from 1 Oct 2024 to 25 Jan 2025 and 234,211 from 26 Jan to 20 Sep 2025; these count ICE Enforcement and Removal Operations removals only, not CBP returns or voluntary departures. ICE had not published removals for 21–30 Sep 2025 when TRAC wrote, and DHS uses a broader 'deportations' measure.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.745205,
+    "latest": 2025.747945,
+    "best": 2025.746575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_trac767"
+    ]
+  },
+  "end": {
+    "earliest": 2025.745205,
+    "latest": 2025.747945,
+    "best": 2025.746575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_trac767"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Placed at the end of US fiscal year 2025 (1 Oct 2024–30 Sep 2025), like the border-figure events. US federal fiscal year 2025 (1 Oct 2024–30 Sep 2025). TRAC's period split at 25/26 Jan 2025 follows the reporting dates of ICE's spreadsheets, not the 20 Jan inauguration date. TRAC also reports 271,484 ICE removals in FY2024 and 56,392 for 1 Oct–15 Nov 2025 (FY2026).",
+  "tags": [
+    "United States",
+    "ICE",
+    "removals",
+    "measurement",
+    "TRAC"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-02"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_rwanda_cost",
+  "title": "Home Office breakdown puts Rwanda scheme and Illegal Migration Act spending at £715 million to June 2024",
+  "summary": "A Home Office breakdown published by the Labour government on 4 Dec 2024 put spending on the Rwanda scheme and the Illegal Migration Act 2023 at £715 million up to June 2024, according to the Migration Observatory's analysis.",
+  "field": "economics",
+  "date": {
+    "earliest": 2024.923497,
+    "latest": 2024.92623,
+    "best": 2024.924863,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_migobs_rwanda"
+    ]
+  },
+  "topicIds": [],
+  "place": "United Kingdom",
+  "dateNote": "Date of the Home Office breakdown as reported by the Migration Observatory. The breakdown page on gov.uk was not opened.",
+  "tags": [
+    "asylum",
+    "costs",
+    "UK",
+    "Rwanda"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-02"
+  },
+  "links": [
+    {
+      "to": "mig_rwanda_medp",
+      "type": "part_of",
+      "note": "Spending breakdown covering the partnership to June 2024.",
+      "sources": [
+        "src_mig_migobs_rwanda"
+      ]
+    }
+  ]
+}

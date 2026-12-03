@@ -11,7 +11,8 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "mig_s_hoc_cbp10267"
+      "mig_s_hoc_cbp10267",
+      "src_mig_whitepaper25"
     ]
   },
   "topicIds": [],
@@ -27,5 +28,31 @@
     "importedFrom": "research",
     "bundle": "western-immigration",
     "researchedAt": "2026-12-03"
-  }
+  },
+  "links": [
+    {
+      "to": "mig_uk_hc997",
+      "type": "led_to",
+      "note": "HC 997 implements the white paper's Skilled Worker and care-worker measures.",
+      "sources": [
+        "src_mig_hc997_em"
+      ]
+    },
+    {
+      "to": "mig_uk_earnedset",
+      "type": "led_to",
+      "note": "The white paper announced the move from a 5- to a 10-year standard settlement path; the 2026 statement confirms it after consultation.",
+      "sources": [
+        "src_mig_earnedset26"
+      ]
+    },
+    {
+      "to": "mig_uk_isc25",
+      "type": "led_to",
+      "note": "The 32% rise implemented the May 2025 White Paper commitment (per Hansard debates seen in search text; regulations' explanatory note).",
+      "sources": [
+        "src_mig_isc_regs25"
+      ]
+    }
+  ]
 }

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_border_2025",
+  "title": "US Southwest border Border Patrol encounters in FY2025 fall to the lowest level since FY1970",
+  "summary": "Pew Research Center, using Border Patrol data, reported 237,538 encounters between ports of entry at the US–Mexico border in fiscal 2025 (Oct 2024–Sep 2025). Its figures for earlier years were over 1.5 million in FY2024 and over 2.2 million in FY2022.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.745205,
+    "latest": 2025.747945,
+    "best": 2025.746575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_pewborder26"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States–Mexico border",
+  "dateNote": "End of fiscal year 2025. The CBP/DHS preliminary release of 7 Oct 2025 ('Lowest fiscal year for Border Patrol apprehensions since 1970') gave 237,565 Southwest border apprehensions, against 201,780 in FY1970. The later Pew and House Homeland Security Committee figure is 237,538. The difference probably reflects data revision but this has not been confirmed. Of the FY2025 total, 172,026 apprehensions (72%) came in the first 111 days of the fiscal year, under the previous administration (The Center Square, citing CBP data).",
+  "tags": [
+    "border",
+    "encounters",
+    "US",
+    "record"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-02"
+  }
+}

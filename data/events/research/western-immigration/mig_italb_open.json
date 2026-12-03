@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_italb_open",
+  "title": "First migrants taken to Italy's centres in Albania; Rome court refuses to validate detentions",
+  "summary": "Italy's centres at Shengjin and Gjader began operating in October 2024, and an Italian navy ship brought the first 16 men there on 16 October. On 18 October a Rome court declined to validate the detention of the remaining 12, citing an October 2024 EU Court of Justice ruling on safe countries of origin, and they were returned to Italy on 19 October.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.775956,
+    "latest": 2024.79235,
+    "best": 2024.784153,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_rferl_albania24"
+    ]
+  },
+  "topicIds": [],
+  "place": "Shengjin and Gjader, Albania",
+  "dateNote": "Range: centres declared ready around 11 Oct 2024 (AP report, search text only); first arrivals 16 Oct 2024; Rome ruling 18 Oct; return 19 Oct. Four of the 16 had already been sent to Italy (two minors, two health cases).",
+  "tags": [
+    "italy",
+    "albania",
+    "offshore_processing",
+    "courts"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-03"
+  },
+  "links": [
+    {
+      "to": "mig_it_alb_protocol",
+      "type": "part_of",
+      "note": "First operational transfers under the Italy–Albania Protocol of 6 November 2023.",
+      "sources": [
+        "src_mig_rferl_albania24"
+      ]
+    }
+  ]
+}

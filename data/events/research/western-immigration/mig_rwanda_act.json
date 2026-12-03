@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_rwanda_act",
+  "title": "Safety of Rwanda (Asylum and Immigration) Act 2024 receives Royal Assent",
+  "summary": "Parliament enacted a statute declaring Rwanda a safe country for removals under the UK–Rwanda treaty, in response to the Supreme Court's 2023 ruling. It was later amended on 2 Dec 2025 in connection with the repeal recorded in part 1.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.314208,
+    "latest": 2024.31694,
+    "best": 2024.315574,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_sorwa24"
+    ]
+  },
+  "topicIds": [],
+  "place": "United Kingdom",
+  "dateNote": "Royal Assent 25 Apr 2024 (2024 c. 8). legislation.gov.uk lists an amendment version dated 2 Dec 2025 (see part 1's mig_rwanda_repeal).",
+  "tags": [
+    "uk",
+    "rwanda",
+    "asylum",
+    "legislation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-02"
+  },
+  "links": [
+    {
+      "to": "mig_rwanda_medp",
+      "type": "part_of",
+      "note": "Milestone in the UK–Rwanda scheme series (part 1); enacted after the UKSC ruling.",
+      "sources": [
+        "src_mig_sorwa24"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_italb_cpr",
+  "title": "Italy converts Gjadër (Albania) centre into a repatriation centre and begins transfers from Italian CPRs",
+  "summary": "Decree-Law 37/2025 of 28 March 2025 let Italy transfer people already held in Italian pre-removal detention centres (CPRs) with expulsion orders to the Italian-run Gjadër centre in Albania, rather than only migrants intercepted at sea. The first forced transfer took place on 11 April 2025.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.235616,
+    "latest": 2025.238356,
+    "best": 2025.236986,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_tai_albania26"
+    ]
+  },
+  "topicIds": [],
+  "place": "Gjadër, Albania",
+  "dateNote": "Decree-law adopted 28 Mar 2025 (later converted into law). First transfer 11 Apr 2025 by the navy ship Libra from Brindisi. Reported numbers differ: 41 people (TAI report; AIDA) vs 40 (ANSA, Balkan Insight; one man reportedly sent back before entering Gjadër). Primary text on gazzettaufficiale.it not opened.",
+  "tags": [
+    "Italy",
+    "Albania",
+    "CPR",
+    "offshore detention (label used by critics)",
+    "returns",
+    "externalisation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-02"
+  },
+  "links": [
+    {
+      "to": "mig_it_alb_protocol",
+      "type": "part_of",
+      "note": "Second phase of the Italy–Albania Protocol after court rulings blocked the original sea-interception model.",
+      "sources": [
+        "src_mig_tai_albania26"
+      ]
+    }
+  ]
+}
