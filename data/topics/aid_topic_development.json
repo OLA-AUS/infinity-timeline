@@ -8,7 +8,8 @@
     "aid_health",
     "aid_marshall_act",
     "aid_pak_renew",
-    "aid_ukr_audit"
+    "aid_ukr_audit",
+    "aid_pepfar_replication_2020"
   ],
   "claims": [
     {
@@ -137,6 +138,110 @@
           "direction": "against",
           "relevance": 0.8,
           "note": "The authors reach a statistically positive average after reanalyzing the literature. (Meta-analysis results)"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_pepfar_mortality",
+      "text": "Between 2004 and 2008, all-cause adult mortality declined significantly more in PEPFAR's African focus countries than in non-focus countries; the authors write that PEPFAR 'may be the clearest demonstration of aid's effectiveness in recent years'.",
+      "claimant": {
+        "id": "claimant_bendavid_holmes_bhattacharya_and_miller",
+        "name": "Eran Bendavid, Charles B. Holmes, Jay Bhattacharya and Grant Miller",
+        "kind": "person",
+        "description": "Authors of the 2012 JAMA study (Stanford University; Office of the US Global AIDS Coordinator; NBER)",
+        "source": "src_all_hivjama"
+      },
+      "madeAt": "2012-05-16",
+      "steelman": "The study uses person-level DHS sibling histories for 1,538,612 adults and 60,303 deaths across 27 countries, rather than modelled aggregates. It applies a difference-in-differences design with country and year fixed effects, clustered errors and time-varying covariates. The fully adjusted OR is 0.84 (95% CI 0.72-0.99). The trend checks show a decline relative to pre-existing trends, and within-country analyses give a dose-response (Tanzania OR 0.83, 0.72-0.97; Rwanda 0.75, 0.56-0.99).",
+      "falsifiableBy": "The claim would fail if analyses that include the omitted high-prevalence focus countries (Botswana, South Africa), or that model epidemic-phase offset or pre-trends explicitly (event-study or synthetic control), found no relative decline in focus countries in 2004-2008. It would also fail if re-analysis with DHS sampling weights or later survey rounds erased the association.",
+      "evidence": [
+        {
+          "id": "aid_claim_pepfar_mortality_ev1",
+          "sourceId": "src_all_hivjama",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "Unadjusted OR 0.80 (0.68-0.95); country-adjusted 0.83 (0.72-0.95); fully adjusted 0.84 (0.72-0.99), P = .03. Age-adjusted mortality per 1,000 adults: 8.3 (8.0-8.6) vs 8.5 (8.3-8.7) in 2003; 4.1 (3.6-4.6) vs 6.9 (6.3-7.5) in 2008. (Abstract (Results); Results - Cross-Country Analyses; Table 3)"
+        },
+        {
+          "id": "aid_claim_pepfar_mortality_ev2",
+          "sourceId": "src_all_hivjama",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Estimated 740,914 all-cause adult deaths averted 2004-2008 (95% CI 443,318-1,808,601) vs 631,338 HIV-specific (249,026-1,060,253). The authors write that PEPFAR 'may be the clearest demonstration of aid's effectiveness in recent years'. (Results - Spillover Mortality Effects; Comment)"
+        },
+        {
+          "id": "aid_claim_pepfar_mortality_ev3",
+          "sourceId": "src_all_hivjama",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The authors' own caveats: confounding by epidemic phase ('cannot fully rule out the possibility of phase offset'); sibling-survival recall bias; Botswana, South Africa and Cote d'Ivoire excluded; spillover beyond HIV deaths not established because the CIs overlap broadly. (Comment (limitations paragraphs))"
+        },
+        {
+          "id": "aid_claim_pepfar_mortality_ev4",
+          "sourceId": "aid_src_bendavid2009_annals",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Earlier study using UNAIDS modelled data: in 2004-2007 the annual change in HIV-related deaths was 10.5 percentage points lower in 12 focus countries than in 29 controls (95% CI -16.6 to -4.4; p = 0.001). The prevalence trend did not differ. (Abstract (Results); Results - Number of Deaths from HIV/AIDS; Table 3)"
+        },
+        {
+          "id": "aid_claim_pepfar_mortality_ev5",
+          "sourceId": "aid_src_duber2010_jias",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "WHO country aggregates, 2000 vs 2006: no significant focus vs non-focus difference in fractional change for 13 of 14 health indicators. The authors conclude vertical programmes 'may have little or no impact' on untargeted outcomes. (Abstract (Results; Conclusions))"
+        }
+      ]
+    },
+    {
+      "id": "aid_claim_pepfar_replication",
+      "parentClaimId": "aid_claim_pepfar_mortality",
+      "stance": "supports",
+      "text": "An independent replication on the original data reproduces the PEPFAR adult-mortality association (fully adjusted OR 0.84, 95% CI 0.72-0.97). The replicators cautiously agree with it, while noting that the effect is borderline on the shorter 2000-2006 window and that the HIV versus non-HIV mechanism cannot be established.",
+      "claimant": {
+        "id": "claimant_hein_bagenda_and_luo",
+        "name": "Nicholas A. Hein, Danstan S. Bagenda and Jiangtao Luo",
+        "kind": "person",
+        "description": "Biostatisticians at the University of Nebraska Medical Center and Eastern Virginia Medical School; 3ie-funded replication team",
+        "source": "aid_src_hein2020_plosone"
+      },
+      "madeAt": "2020-10-26",
+      "steelman": "A different team with separate funding reproduced every observation and death count. Its push-button results matched its pure replication exactly. The main OR is unchanged at 0.84, with a slightly narrower CI, and the result holds in leave-one-out runs. The 2000-2006 point estimate of 0.87 lies inside the original CI, which suggests the null in Duber et al. reflects less power and aggregated data rather than no effect.",
+      "falsifiableBy": "The claim would be undermined if a replication incorporating the DHS sampling weights (not supplied to the replicators), the unavailable Tanzania/Rwanda district data, or Botswana and South Africa produced a fully adjusted OR whose CI clearly includes 1. The same applies if extending the series beyond 2008 reversed the direction.",
+      "evidence": [
+        {
+          "id": "aid_claim_pepfar_replication_ev1",
+          "sourceId": "aid_src_hein2020_plosone",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "Replicated ORs: unadjusted 0.80 (0.68-0.95), p 0.01; country-adjusted 0.82 (0.72-0.95), p 0.01; fully adjusted 0.84 (0.72-0.97), p 0.02. Age-adjusted 2008 mortality per 1,000 adults: 4.0 (3.4-4.8) focus vs 6.8 (6.2-7.6) non-focus. 'Our replication study supports the findings of BHBM' (6. Conclusions). (3. Results - Pure replication results; Table 3)"
+        },
+        {
+          "id": "aid_claim_pepfar_replication_ev2",
+          "sourceId": "aid_src_hein2020_plosone",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Original model on the 2000-2006 window: unadjusted 0.86 (0.74-1.00), p 0.04; country-adjusted 0.86 (0.76-0.97), p 0.02; fully adjusted 0.87 (0.75-1.01), p 0.07. The abstract gives p = 0.06. Linear-trend models point the same way but are non-significant. (3. Results - MEA results; Table 5; 4. Discussion)"
+        },
+        {
+          "id": "aid_claim_pepfar_replication_ev3",
+          "sourceId": "aid_src_hein2020_plosone",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Authors' caveats: district-level Tanzania/Rwanda data unobtainable; Botswana and South Africa excluded, which 'could affect the significance of the main findings'; 'unable to state whether the decrease in all-cause mortality was because of' lower HIV mortality; data not updated. They only 'cautiously agree'. (4. Discussion; 5. Limitations; 6. Conclusions)"
+        },
+        {
+          "id": "aid_claim_pepfar_replication_ev4",
+          "sourceId": "aid_src_3ie_rps15_2018",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "The pure replication reproduced results 'very well with some minor differences', and the push-button results were 'an exact match'. Replicated deaths averted in 2004-2008 total 930.1 thousand vs the original 740.8 thousand (443.3-1,808.5). Appendix B, read by the subagent, classifies the push-button replication as 'Incomplete and Minor differences'. (2.3 Reproducing the main results; 2.4 Table 4; 2.6 Pure replication conclusions; Appendix B)"
+        },
+        {
+          "id": "aid_claim_pepfar_replication_ev5",
+          "sourceId": "aid_src_3ie_rps15_landing",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "3ie summary: the replication team 'cautiously support the findings by the original authors'. (Summary text)"
         }
       ]
     }

@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_pepfar_replication_2020",
+  "title": "PLOS ONE publishes independent replication of the PEPFAR adult-mortality study",
+  "summary": "Hein, Bagenda and Luo re-ran the 2012 JAMA difference-in-differences analysis of PEPFAR and all-cause adult mortality on the original DHS sibling data (27 African countries, 1998-2008). The fully adjusted OR was 0.84 (95% CI 0.72-0.97) vs 0.84 (0.72-0.99) in the original, and the authors cautiously endorsed the finding. On the 2000-2006 window of a conflicting 2010 study, the fully adjusted OR was 0.87 (0.75-1.01).",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.81694,
+    "latest": 2020.819672,
+    "best": 2020.818306,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "aid_src_hein2020_plosone",
+      "aid_src_3ie_rps15_2018",
+      "aid_src_3ie_rps15_landing"
+    ]
+  },
+  "topicIds": [
+    "aid_topic_development"
+  ],
+  "dateNote": "Published online 26 Oct 2020 (received 13 May 2018, accepted 17 May 2020). The same analysis first appeared as 3ie Replication Paper 15, dated February 2018.",
+  "tags": [
+    "PEPFAR",
+    "replication",
+    "HIV",
+    "adult mortality",
+    "development assistance for health",
+    "3ie"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "aid_health",
+      "type": "response_to",
+      "note": "Pure and push-button replication of Bendavid et al. (JAMA 2012) using data and code supplied by Bendavid; Acknowledgments thank him for 'providing the data and original computing programs'.",
+      "sources": [
+        "aid_src_hein2020_plosone",
+        "src_all_hivjama"
+      ]
+    }
+  ]
+}
