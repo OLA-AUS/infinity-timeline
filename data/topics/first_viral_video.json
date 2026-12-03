@@ -138,6 +138,31 @@
           "note": "Analyses which NYT articles reach the 'most e-mailed list', controlling for prominence on the home page. 'Virality is partially driven by physiological arousal.' The study covers news articles, not videos, so applying it to the first-viral-video question is an extrapolation. (Abstract; 'The Current Research'; Study 1)"
         }
       ]
+    },
+    {
+      "id": "claim_b7_nahon_hemsley_virality_definition",
+      "parentClaimId": "claim_viral_requires_network_spread",
+      "stance": "refines",
+      "text": "Virality is a social process in which many people forward an item within a short time and it crosses into distant networks, producing a sharp acceleration in exposure.",
+      "claimant": {
+        "id": "claimant_karine_nahon_and_jeff_hemsley",
+        "name": "Karine Nahon and Jeff Hemsley",
+        "kind": "institution",
+        "description": "Information scientists, University of Washington Information School, authors of Going Viral (Polity, 2013)",
+        "source": "src_b7_lse_review_going_viral"
+      },
+      "madeAt": 2013,
+      "steelman": "The definition separates virality from mere popularity. It requires simultaneous person-to-person forwarding plus a jump across distant networks, which gives a testable slow-fast-slow signature rather than a view-count threshold.",
+      "falsifiableBy": "Cascade data showing that items widely described as viral (e.g. early email videos) reached their audiences mainly by a single broadcast hop, without forwarding across distant networks.",
+      "evidence": [
+        {
+          "id": "claim_b7_nahon_hemsley_virality_definition_ev1",
+          "sourceId": "src_b7_lse_review_going_viral",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "\"a social information flow process where many people simultaneously forward a specific information item, over a short period of time\" (Going Viral, p. 16, as quoted). (Review para. on Chapter 2, quoting Going Viral p. 16)"
+        }
+      ]
     }
   ]
 }

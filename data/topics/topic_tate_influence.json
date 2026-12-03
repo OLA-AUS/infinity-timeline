@@ -127,6 +127,38 @@
           "note": "The researchers analysed Tate's own YouTube videos, not just third-party clips, and found misogynistic themes. They also found boys treated his content as humorous, which suggests the 'comedy' framing helps the misogyny spread rather than cancelling it out. (Abstract; Methodology)"
         }
       ]
+    },
+    {
+      "id": "claim_internetmatters_tate_positive_boys",
+      "parentClaimId": "claim_tate_reach_boys",
+      "stance": "supports",
+      "text": "In a 2023 UK survey, 19% of boys aged 9–16 and 23% of boys aged 15–16 who had heard of Andrew Tate had a positive impression of him, compared with 10% of girls.",
+      "claimant": {
+        "id": "claimant_internet_matters",
+        "name": "Internet Matters",
+        "kind": "institution",
+        "description": "UK industry-funded not-for-profit for online child safety, founded 2014 by BT, Sky, TalkTalk and Virgin Media; members include Google, BBC, Samsung, Meta, ByteDance",
+        "source": "src_internetmatters_misogyny_report_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "A large Opinium sample of children and parents gives a consistent picture: favourable views of Tate are concentrated among older boys and young fathers.",
+      "falsifiableBy": "Independent probability surveys of UK children finding substantially lower favourability among 15–16-year-old boys, or a showing that the 'positive impression' wording inflated results.",
+      "evidence": [
+        {
+          "id": "claim_internetmatters_tate_positive_boys_ev1",
+          "sourceId": "src_internetmatters_misogyny_report_2023",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "\"19% of boys aged 9-16 have a positive impression of Andrew Tate (this rises to 23% of boys aged 15-16)\". Asked only of those who had heard of Tate; self-report. (p. 23)"
+        },
+        {
+          "id": "claim_internetmatters_tate_positive_boys_ev2",
+          "sourceId": "src_internetmatters_misogyny_report_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "\"Over half (55%) of boys aged 15-16 have seen content produced by Andrew Tate on social media\". Measures exposure, not approval. (p. 16)"
+        }
+      ]
     }
   ]
 }

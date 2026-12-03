@@ -57,6 +57,20 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Says Gottfried 'invented the term in 2008, with his protégé Spencer', which makes it a joint coinage rather than Spencer's alone. (Opening section)"
+        },
+        {
+          "id": "claim_spencer_coined_alt_right_ev6",
+          "sourceId": "src_takimag_spencer_conservative_write_20080806",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "final paragraph, 'anyone else on the alternative Right some cause for optimism' (6 Aug 2008). This is the only August 2008 Taki's use found and matches the ADL Primer's 'August 2008 in an article in Taki's Magazine' (ADL page seen as search snippet only; probably already on file). Note the phrase is descriptive and lower-case 'alternative'."
+        },
+        {
+          "id": "claim_spencer_coined_alt_right_ev7",
+          "sourceId": "src_pra_lyons_ctrl_alt_delete_2017",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "p. 4, 'introduced by Richard Spencer in 2008' at Taki's Magazine. Advocacy group, so not sole evidence."
         }
       ]
     },
@@ -94,6 +108,20 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "Says the speech itself 'never used the term'. Gives the Taki's publication date as December 2008 in one passage and December 2009 in another. (Section 'Spencer's role in the white power movement')"
+        },
+        {
+          "id": "claim_gottfried_coined_alt_right_ev4",
+          "sourceId": "src_takimag_spencer_conservative_write_20080806",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "final paragraph, Spencer's use predates Gottfried's Nov 2008 Mencken Club speech."
+        },
+        {
+          "id": "claim_gottfried_coined_alt_right_ev5",
+          "sourceId": "src_forward_gottfried_coined_20160829",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "opening paragraph, Forward credits Gottfried with coining 'alternative right' in 2008 (no primary citation)."
         }
       ]
     },
@@ -162,6 +190,13 @@
           "direction": "for",
           "relevance": 0.4,
           "note": "Claimant source: says the speech itself never used the term and that Spencer began promoting it in 2008. (section 'Spencer's role in the white power movement')"
+        },
+        {
+          "id": "claim_coinage_spencer_headline_ev4",
+          "sourceId": "src_takimag_spencer_conservative_write_20080806",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "final paragraph, shows Spencer was already using the phrase three months before he (reportedly) titled Gottfried's speech."
         }
       ]
     },
@@ -226,6 +261,98 @@
           "direction": "for",
           "relevance": 0.3,
           "note": "Speech delivered November 2008 and 'later' reprinted; consistent with a December 2008 reprint but gives no reprint date. (third paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "claim_pra_spencer_introduced_alt_right",
+      "parentClaimId": "claim_spencer_coined_alt_right",
+      "stance": "supports",
+      "text": "Political Research Associates (Matthew N. Lyons) states that the term 'Alternative Right' was introduced by Richard Spencer in 2008 while he was managing editor of Taki's Magazine, as a catch-all for right-wing voices at odds with the conservative establishment.",
+      "claimant": {
+        "id": "claimant_political_research_associates_author_matthew_n_lyons",
+        "name": "Political Research Associates (author Matthew N. Lyons)",
+        "kind": "institution",
+        "description": "Somerville, MA research group studying the political right; self-described mission 'Challenging the Right, Advancing Social Justice'; funding not verified this run.",
+        "source": "src_pra_lyons_ctrl_alt_delete_2017"
+      },
+      "madeAt": 2017,
+      "steelman": "Spencer edited Taki's Magazine in 2008 and his own signed article of 6 Aug 2008 uses 'alternative Right' months before Gottfried's November speech; Spencer later named his 2010 webzine AlternativeRight.com.",
+      "falsifiableBy": "A dated use of 'alternative right' in this sense by Gottfried or another writer earlier than 6 Aug 2008, or evidence that Gottfried, not Spencer, supplied the November 2008 speech title.",
+      "evidence": [
+        {
+          "id": "claim_pra_spencer_introduced_alt_right_ev1",
+          "sourceId": "src_pra_lyons_ctrl_alt_delete_2017",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'The term “Alternative Right” was introduced by Richard Spencer in 2008, when he was managing editor at the paleocon and libertarian Taki’s Magazine.' (p. 4, 'Early years and growth')"
+        },
+        {
+          "id": "claim_pra_spencer_introduced_alt_right_ev2",
+          "sourceId": "src_takimag_spencer_conservative_write_20080806",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Primary text dated 6 Aug 2008: 'should give paleos, traditionalists, and anyone else on the alternative Right some cause for optimism'. (final paragraph)"
+        },
+        {
+          "id": "claim_pra_spencer_introduced_alt_right_ev3",
+          "sourceId": "src_britannica_alt_right",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'the title itself may have been the invention of magazine editor Richard Spencer, who later reprinted the speech.' (third paragraph)"
+        },
+        {
+          "id": "claim_pra_spencer_introduced_alt_right_ev4",
+          "sourceId": "src_forward_gottfried_coined_20160829",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Credits Gottfried instead: 'the original notion of the “alternative right,” which Paul Gottfried, a Jewish academic, coined in 2008.' (opening paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "claim_forward_gottfried_coined_alt_right",
+      "parentClaimId": "claim_gottfried_coined_alt_right",
+      "stance": "supports",
+      "text": "The Forward states that Paul Gottfried coined the term 'alternative right' in 2008, which later became 'alt-right'.",
+      "claimant": {
+        "id": "claimant_the_forward_reporter_helen_chernikoff",
+        "name": "The Forward (reporter Helen Chernikoff)",
+        "kind": "publication",
+        "description": "US Jewish nonprofit news outlet funded largely by reader donations; the 29 Aug 2016 piece is a short explainer without primary citations.",
+        "source": "src_forward_gottfried_coined_20160829"
+      },
+      "madeAt": 2016,
+      "steelman": "Gottfried's November 2008 Mencken Club address is the first prominent use of 'alternative right' as a title for a movement, and Spencer himself has credited Gottfried with planting the idea.",
+      "falsifiableBy": "Proof that Spencer used and promoted the phrase before Gottfried, or that Spencer, not Gottfried, wrote the November 2008 speech title.",
+      "evidence": [
+        {
+          "id": "claim_forward_gottfried_coined_alt_right_ev1",
+          "sourceId": "src_forward_gottfried_coined_20160829",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "'the original notion of the “alternative right,” which Paul Gottfried, a Jewish academic, coined in 2008.' No primary source cited. (opening paragraph)"
+        },
+        {
+          "id": "claim_forward_gottfried_coined_alt_right_ev2",
+          "sourceId": "src_takimag_spencer_conservative_write_20080806",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Spencer used 'anyone else on the alternative Right' on 6 Aug 2008, before Gottfried's November 2008 speech. (final paragraph)"
+        },
+        {
+          "id": "claim_forward_gottfried_coined_alt_right_ev3",
+          "sourceId": "src_britannica_alt_right",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'The body of the speech did not include the phrase “alternative right”'; the title may have been Spencer's invention. (third paragraph)"
+        },
+        {
+          "id": "claim_forward_gottfried_coined_alt_right_ev4",
+          "sourceId": "src_pra_lyons_ctrl_alt_delete_2017",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Attributes the introduction of the term to Spencer at Taki's Magazine in 2008. (p. 4)"
         }
       ]
     }

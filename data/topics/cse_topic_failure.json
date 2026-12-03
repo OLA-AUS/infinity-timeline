@@ -312,6 +312,13 @@
           "direction": "against",
           "relevance": 0.3,
           "note": "From 2013, Operation Erle was 'victim focused' and, per the report, nationally recognised as good practice. This cuts against any claim that agency treatment of such victims was uniformly dismissive or unchanged. (Foreword; section 3.3)"
+        },
+        {
+          "id": "cse_claim_h2_survivor_treatment_ev5",
+          "sourceId": "src_cse_yl_woodhouse",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "SYP: 'We're deeply sorry that Sammy was not identified as a victim at the time of the abuse against her'. (South Yorkshire Police statement)"
         }
       ]
     },
@@ -383,6 +390,136 @@
           "direction": "for",
           "relevance": 0.6,
           "note": "Refines rather than simply supports: Review accepts the CPS judged the main victim unreliable, but places primary blame on GMP under-resourcing and premature closure. (paras 1.3, 2.14, 5.4, 5.9)"
+        },
+        {
+          "id": "cse_claim_starmer_credibility_tests_2012_ev3",
+          "sourceId": "s_h_gmca_span_2024",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Review links the CPS view to an under-resourced investigation: 'needed to be resourced accordingly, but the additional resources were not provided.' (paras on 2008-09 investigation)"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_smithtelford",
+      "parentClaimId": "cse_claim_silence",
+      "stance": "supports",
+      "text": "Agencies in Telford failed child victims, and change requires those at the top to accept responsibility for past and present failings.",
+      "claimant": {
+        "id": "claimant_samantha_smith",
+        "name": "Samantha Smith",
+        "kind": "person",
+        "description": "Telford survivor who waived anonymity and spoke to ITV News Central as an adult (aged 20) on 13 July 2022",
+        "source": "src_cse_itv_samsmith_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "The Telford inquiry's own findings, as summarised in the Casey audit, describe agency attitudes that were dismissive and responses that were uncoordinated. Both West Mercia Police and Telford & Wrekin Council apologised. A survivor in whose case nobody was jailed argues that only accountability at leadership level will prevent recurrence, and the PCC's own statement that recurrence could not be ruled out supports that view.",
+      "falsifiableBy": "Evidence that Telford agencies identified and acted on her case and similar cases at the time, or that named senior leaders accepted responsibility and current practice was independently found sound, which would weaken the 'present failings' part of the claim.",
+      "evidence": [
+        {
+          "id": "cse_claim_smithtelford_ev1",
+          "sourceId": "src_cse_itv_samsmith_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Claimant's own words: 'the only way that change is going to happen is if those at the very top accept responsibility'. ITV reports police and council apologies. This is the claimant's platform, not independent corroboration. (article body)"
+        },
+        {
+          "id": "cse_claim_smithtelford_ev2",
+          "sourceId": "src_cse_casey_auditpdf_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Audit summarises the Telford inquiry: 'early attitudes towards child sexual exploitation were dismissive and responses uncoordinated and inadequate'. Casey is herself a bundle claimant. (p.39 (2022 timeline entry on Telford inquiry))"
+        },
+        {
+          "id": "cse_claim_smithtelford_ev3",
+          "sourceId": "src_cse_casey_auditpdf_2025",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "In 2016 the council leader, CCG, LSCB chair and West Mercia PCC wrote that a further inquiry was 'not necessary', citing Ofsted inspections. This records the agencies' contemporaneous position, not a finding that agencies acted adequately. (p.33 (2016 timeline entry))"
+        },
+        {
+          "id": "cse_claim_smithtelford_ev4",
+          "sourceId": "src_cse_itv_samsmith_2022",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Telford & Wrekin Council said 'significant improvements have been made in recent years'. This bears on 'present failings' only and is the agencies' own assessment. The opposing side has much less independent evidence in this run. (article body (council and police statements))"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_elysiaparole",
+      "parentClaimId": "cse_claim_silence",
+      "stance": "refines",
+      "text": "The authorities handling a convicted Telford grooming-gang offender's release took more care over his safety than over his victims', who were told late and given no part in the decision.",
+      "claimant": {
+        "id": "claimant_kate_elysia",
+        "name": "Kate Elysia",
+        "kind": "person",
+        "description": "Telford survivor who has waived her anonymity; 'Kate Elysia' is the name she uses publicly. Qualified mental health nurse, per the Shropshire Star.",
+        "source": "src_cse_shropstar_elysia_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "She says she learned only in January 2025 of a December parole decision and had no involvement in the process. The Justice Secretary's own request to reconsider was rejected. Together these suggest the release system weighs offender rehabilitation above victims' sense of safety, repeating the earlier pattern of victims not being heard.",
+      "falsifiableBy": "Parole Board or probation records showing she was offered timely Victim Contact Scheme notification and a victim personal statement, and that licence conditions such as exclusion zones were set with her safety in mind.",
+      "evidence": [
+        {
+          "id": "cse_claim_elysiaparole_ev1",
+          "sourceId": "src_cse_shropstar_elysia_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Her account, reported second-hand: 'I don't think they've done everything they could to keep me safe.' Says she was only informed in January. (paras 8-11)"
+        },
+        {
+          "id": "cse_claim_elysiaparole_ev2",
+          "sourceId": "src_cse_casey_auditpdf_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Survivors told Casey of ongoing poor treatment by agencies. Casey: 'I can't verify every single thing these women told me, but I believe them.' (pp.11-12)"
+        },
+        {
+          "id": "cse_claim_elysiaparole_ev3",
+          "sourceId": "src_cse_shropstar_elysia_2025",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Justice Secretary Shabana Mahmood asked for the decision to be reconsidered, showing ministerial action on victims' side. No Parole Board or probation response is reported, so the record is one-sided. (para 6)"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_goddardliability",
+      "parentClaimId": "cse_claim_silence",
+      "stance": "refines",
+      "text": "West Yorkshire Police and Bradford Council publicly accept that they failed her and have apologised, but in her compensation claim they privately deny liability and shift blame onto her.",
+      "claimant": {
+        "id": "claimant_fiona_goddard",
+        "name": "Fiona Goddard",
+        "kind": "person",
+        "description": "Bradford survivor who waived her anonymity. Nine men were jailed at Bradford Crown Court in February 2019 for offences against her. She resigned from the national inquiry's victims and survivors liaison panel in October 2025.",
+        "source": "src_cse_bbc_goddardcomp"
+      },
+      "steelman": "A safeguarding review found her mother's 2008 warnings were not acted on and her near-daily missing episodes were downgraded to 'unauthorised absences'. Yet West Yorkshire Police told her solicitor her claims were 'entirely without merit'. Public apologies paired with blanket denial in litigation re-traumatise survivors, contrary to IICSA's call for genuine apologies.",
+      "falsifiableBy": "Pleadings, a judgment or settlement terms showing the defendants concede the safeguarding failures and dispute only legal points such as causation or limitation, or evidence that their public apologies were explicitly limited from the outset.",
+      "evidence": [
+        {
+          "id": "cse_claim_goddardliability_ev1",
+          "sourceId": "src_cse_bbc_goddardcomp",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Bradford safeguarding review, as quoted by the BBC: concerns 'not acted upon by the police or children's social care'; missing episodes graded 'unauthorised absences'. (paras 7-9)"
+        },
+        {
+          "id": "cse_claim_goddardliability_ev2",
+          "sourceId": "src_cse_bbc_goddardcomp",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "West Yorkshire Police letter: 'The claims in negligence, misfeasance and conspiracy to injury are, with respect, entirely without merit.' (para 10)"
+        },
+        {
+          "id": "cse_claim_goddardliability_ev3",
+          "sourceId": "src_cse_bbc_goddardcomp",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Her own solicitor calls it 'quite standard in these types of cases that the authorities don't admit' fault, suggesting routine litigation posture rather than case-specific bad faith. Defendants declined to comment. (solicitor quotes, final section)"
         }
       ]
     }
