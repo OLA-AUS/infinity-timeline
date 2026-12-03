@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_aus_osb",
+  "title": "Australia launches Operation Sovereign Borders (18 Sep 2013)",
+  "summary": "In 2013 Australia began Operation Sovereign Borders, a military-led operation under which boats carrying asylum seekers are turned back to their departure country's waters or the people are otherwise taken back. It runs alongside offshore processing in Nauru and PNG and a bar on settling boat arrivals in Australia. There were 17,202 boat arrivals in 2012. The Australian government says the approach deters people smuggling and 'saves lives that might otherwise be lost on boat journeys'. Critics cite costs of at least AU$1 billion a year and 18 deaths. Some argue turnbacks, not offshore processing, did most to reduce arrivals.",
+  "field": "politics",
+  "date": {
+    "earliest": 2013.712329,
+    "latest": 2013.715068,
+    "best": 2013.713699,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "mig_s_loc_aus2024",
+      "mig_s_aph_se13_0120"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_routes"
+  ],
+  "place": "Australia",
+  "dateNote": "18 Sep 2013, the day the Abbott government was sworn in: the department's estimates answer SE13-0120 refers to 'the commencement of Operation Sovereign Borders on 18 September 2013'. The Library of Congress report gives 2013 only.",
+  "tags": [
+    "australia",
+    "boat-turnbacks",
+    "offshore-processing"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  }
+}

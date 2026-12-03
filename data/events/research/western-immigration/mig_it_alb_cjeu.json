@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_it_alb_cjeu",
+  "title": "CJEU rules on safe-country designations in Italy-Albania cases (Alace and Canpelli)",
+  "summary": "On 1 Aug 2025 the Court of Justice ruled on two Bangladeshi nationals taken to a centre in Albania whose claims were rejected under the accelerated border procedure. The Court held that a member state may designate safe countries of origin by legislative act, 'provided that that act can be subject to effective judicial review'. The sources behind a designation must be accessible to the applicant and the court. Until Regulation 2024/1348 applies (from 12 Jun 2026), a country that is not safe for its entire population may not be designated.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.580822,
+    "latest": 2025.583562,
+    "best": 2025.582192,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "mig_s_cjeu_pr103_25"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_routes"
+  ],
+  "links": [
+    {
+      "to": "mig_it_alb_protocol",
+      "type": "response_to",
+      "note": "Reference from the Rome District Court on cases arising in the Albania centre.",
+      "sources": [
+        "mig_s_cjeu_pr103_25"
+      ]
+    }
+  ],
+  "place": "Luxembourg",
+  "dateNote": "Joined Cases C-758/24 and C-759/24 (case names fictitious per the Court).",
+  "tags": [
+    "italy",
+    "albania",
+    "cjeu",
+    "safe-countries"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  }
+}

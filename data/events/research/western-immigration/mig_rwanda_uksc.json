@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_rwanda_uksc",
+  "title": "UK Supreme Court rules Rwanda policy unlawful (R (AAA) v SSHD [2023] UKSC 42)",
+  "summary": "On 15 Nov 2023 the Supreme Court upheld the Court of Appeal's finding that there were substantial grounds for believing that asylum seekers removed to Rwanda would face a real risk of refoulement. The Home Secretary won on the retained-EU-law issue, but the Home Office acknowledged this did not change the outcome that the policy was unlawful.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.871233,
+    "latest": 2023.873973,
+    "best": 2023.872603,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "mig_s_gov_medp"
+    ]
+  },
+  "topicIds": [
+    "mig_topic_routes"
+  ],
+  "links": [
+    {
+      "to": "mig_rwanda_flight",
+      "type": "response_to",
+      "note": "Final appeal in the judicial review brought by those facing removal.",
+      "sources": [
+        "mig_s_gov_medp"
+      ]
+    }
+  ],
+  "place": "London, United Kingdom",
+  "dateNote": "The supremecourt.uk judgment was not opened; date and holding are as summarised in the Home Office factsheet.",
+  "tags": [
+    "uk",
+    "rwanda",
+    "supreme-court",
+    "refoulement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  }
+}

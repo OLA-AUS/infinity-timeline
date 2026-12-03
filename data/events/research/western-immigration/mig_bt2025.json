@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_bt2025",
+  "title": "German federal election (21st Bundestag)",
+  "summary": "Germany elected the 21st Bundestag on 23 Feb 2025. The Federal Returning Officer announced the preliminary result at 04:10 on 24 Feb. Turnout was 82.5% (2021: 76.4%). Second-vote shares: CDU 22.6%, AfD 20.8%, SPD 16.4%, Gruene 11.6%, Die Linke 8.8%, CSU 6.0%, FDP 4.3%, BSW 4.97%. BSW did not enter the Bundestag, having fallen short of 5% and of three constituency wins. Preliminary seats out of 630: CDU 164, AfD 152, SPD 120, Gruene 85, Die Linke 64, CSU 44, SSW 1, FDP 0.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.145205,
+    "latest": 2025.147945,
+    "best": 2025.146575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "mig_s_bwl_prelim2025"
+    ]
+  },
+  "topicIds": [],
+  "place": "Germany",
+  "dateNote": "Election day 23 Feb 2025; preliminary result announced 24 Feb 2025 at 04:10. The final result (14 Mar 2025) is on file as mig_euelect.",
+  "tags": [
+    "germany",
+    "election",
+    "bundestag"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "mig_euelect",
+      "type": "led_to",
+      "note": "Preliminary result of 24 Feb 2025; final result certified 14 Mar 2025 (mig_euelect).",
+      "sources": [
+        "mig_s_bwl_prelim2025"
+      ]
+    }
+  ]
+}

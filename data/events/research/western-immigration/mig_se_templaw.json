@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_se_templaw",
+  "title": "Sweden: temporary law restricting residence permits (SFS 2016:752)",
+  "summary": "Sweden issued a temporary law restricting residence permits on 22 Jun 2016. It gives refugees time-limited permits of three years and people with subsidiary protection 13 months, in place of the previous permanent permits. It stops granting permits to the category 'ovrig skyddsbehovande' (other persons in need of protection). It restricts family reunification, including maintenance and housing requirements for sponsors.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.472678,
+    "latest": 2016.47541,
+    "best": 2016.474044,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "mig_s_sfs2016_752"
+    ]
+  },
+  "topicIds": [],
+  "place": "Sweden",
+  "dateNote": "Date is the issue date (utfardad). The in-force date of 20 Jul 2016 and the law's expiry/extension were not read on an opened page (see openQuestions).",
+  "tags": [
+    "sweden",
+    "asylum",
+    "family-reunification",
+    "temporary-protection"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-03"
+  }
+}

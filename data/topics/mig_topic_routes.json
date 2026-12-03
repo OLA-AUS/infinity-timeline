@@ -14,7 +14,15 @@
     "mig_merkel",
     "mig_ukraine",
     "mig_usparole",
-    "mig_cannew"
+    "mig_cannew",
+    "mig_euturkey",
+    "mig_rwanda_medp",
+    "mig_rwanda_uksc",
+    "mig_rwanda_repeal",
+    "mig_dk_l226",
+    "mig_aus_osb",
+    "mig_it_alb_protocol",
+    "mig_it_alb_cjeu"
   ],
   "claims": [
     {
@@ -140,6 +148,91 @@
           "direction": "against",
           "relevance": 0.8,
           "note": "The large post-reform UK peak shows that ending free movement did not itself guarantee low net migration. (Headline and time series)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_extern_deter",
+      "parentClaimId": "mig_claim_control",
+      "stance": "supports",
+      "text": "Offshore processing and third-country transfer deter irregular journeys, break smugglers' business model and save lives at sea.",
+      "claimant": {
+        "id": "claimant_uk_home_office",
+        "name": "UK Home Office",
+        "kind": "government",
+        "description": "UK interior ministry; author of the Rwanda partnership (2022-24).",
+        "source": "mig_s_gov_medp"
+      },
+      "madeAt": "2023-11-15",
+      "steelman": "If arrival by irregular route never leads to settlement in the destination country, the incentive to pay smugglers falls. Australia's government says turnbacks and offshore processing ended deaths at sea. Denmark's ministry says its model honours the 'spirit and the fundamental principles' of the Refugee Convention.",
+      "falsifiableBy": "Arrival and death data before and after such policies, controlling for push factors and displacement to other routes. Evidence that turnbacks alone, not offshore processing, explain declines would narrow the claim.",
+      "evidence": [
+        {
+          "id": "mig_claim_extern_deter_ev1",
+          "sourceId": "mig_s_gov_medp",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Claimant's own rationale: to 'disrupt the business model of organised crime gangs'. Not an effect measurement. (Why did this government want to proceed)"
+        },
+        {
+          "id": "mig_claim_extern_deter_ev2",
+          "sourceId": "mig_s_loc_aus2024",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Mixed evidence: Independent: reports the Australian government's view that the approach saves lives. Boat arrivals rose from 161 (2008) to 17,202 (2012) after the Pacific Solution ended. Critics argue turnbacks had a greater impact than offshore processing. No causal estimate. (Summary; section III)"
+        },
+        {
+          "id": "mig_claim_extern_deter_ev3",
+          "sourceId": "mig_s_ecre_dk2021",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Quotes the Danish ministry's letter defending compliance; quoted via an advocacy group opposed to the policy. (para 3)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_extern_unhcr",
+      "parentClaimId": "mig_claim_control",
+      "stance": "opposes",
+      "text": "Externalising asylum processing to third countries undermines refugee protection and responsibility-sharing and risks refoulement.",
+      "claimant": {
+        "id": "claimant_unhcr",
+        "name": "UNHCR",
+        "kind": "institution",
+        "description": "UN Refugee Agency; guardian of the 1951 Convention. Funding (largely voluntary state contributions) not checked this run.",
+        "source": "mig_s_ecre_dk2021"
+      },
+      "madeAt": "2021-06",
+      "steelman": "If states can transfer claimants to countries with weaker systems, protection depends on the receiving state's capacity. UNHCR says Denmark's plan would 'run counter to the letter and spirit of the 1951 Refugee Convention'. Courts have found real refoulement risk in at least one case.",
+      "falsifiableBy": "Evidence that transferred claimants receive fair decisions and are not refouled, for example monitoring data from a functioning third-country scheme. Court findings that specific arrangements are safe would also count.",
+      "evidence": [
+        {
+          "id": "mig_claim_extern_unhcr_ev1",
+          "sourceId": "mig_s_ecre_dk2021",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "UNHCR statements as quoted by ECRE. ECRE is itself an advocacy claimant on the same side, so this is not independent evidence. (para 2)"
+        },
+        {
+          "id": "mig_claim_extern_unhcr_ev2",
+          "sourceId": "mig_s_gov_medp",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The UK Supreme Court (15 Nov 2023) upheld a finding of real risk of refoulement from Rwanda. The Court of Appeal also held that third-country processing is in principle consistent with the Refugee Convention, a point the claimants did not appeal. (Legal proceedings)"
+        },
+        {
+          "id": "mig_claim_extern_unhcr_ev3",
+          "sourceId": "mig_s_cjeu_pr103_25",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Mixed evidence: The CJEU allows legislative safe-country designations but requires effective judicial review and accessible sources. It constrains rather than bans the Italy-Albania model. (operative summary)"
+        },
+        {
+          "id": "mig_claim_extern_unhcr_ev4",
+          "sourceId": "mig_s_loc_aus2024",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Mixed evidence: Reports criticism by UNHCR and others, and 18 deaths among transferees since 2012. (Summary)"
         }
       ]
     }
