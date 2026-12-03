@@ -14,7 +14,8 @@
       "src_cse_audit",
       "src_cse_atlas",
       "src_cse_gmca",
-      "src_cse_city"
+      "src_cse_city",
+      "cse_src_h2_ons_ts021_manchester"
     ]
   },
   "topicIds": [
@@ -27,6 +28,8 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "uk-grooming-gangs",
-    "researchedAt": "2026-11-30"
-  }
+    "researchedAt": "2026-11-30",
+    "manualEdits": true
+  },
+  "dateNote": "Census 2021 (21 Mar 2021), TS021 self-identified ethnic group, all usual residents. Manchester (E08000003), from the ONS census API: total 551,938; Asian 115,109 (20.9%), of whom Pakistani 65,875 (11.9%). Greater Manchester (GMCA briefing citing TS021): all except White British 821,801 (28.7%); Asian 389,283. Percentages are from the ONS counts. The census measures ethnic group, not religion or nationality, and says nothing about offenders. The housing provider's copy of the table (src_cse_atlas) is kept, but the ONS figures now come first."
 }

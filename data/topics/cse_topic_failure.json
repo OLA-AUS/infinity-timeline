@@ -139,7 +139,7 @@
         "id": "claimant_simon_danczuk",
         "name": "Simon Danczuk",
         "kind": "person",
-        "description": "Former MP for Rochdale, speaking publicly in 2025.",
+        "description": "Former MP for Rochdale (2010–2017), speaking publicly in 2025; he stood as a Reform UK candidate in Rochdale in 2024 (GB News).",
         "source": "src_cse_danc"
       },
       "madeAt": 2025,
@@ -166,6 +166,20 @@
           "direction": "against",
           "relevance": 0.8,
           "note": "The Oldham review found serious failures but no evidence of an institutional cover-up there. (Findings, read with the national audit chronology)"
+        },
+        {
+          "id": "cse_claim_electoral_ev_gbnews",
+          "sourceId": "cse_src_h2_gbnews_danczuk",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "GB News (4 Jan 2025) reports Danczuk's allegation that Lloyd tried to 'disassociate the grooming scandal from the Asian Muslim community', which it says was in a 2017 letter to Prof Alexis Jay, plus an alleged phone threat. It restates the claimant; it is not independent corroboration, and it reports no Labour or Lloyd-family response."
+        },
+        {
+          "id": "cse_claim_electoral_ev_lloyd",
+          "sourceId": "cse_src_h2_itv_lloyd_2024",
+          "direction": "against",
+          "relevance": 0.2,
+          "note": "Context, not a rebuttal: Lloyd died on 17 Jan 2024, a year before the claim was made public (Jan 2025), so no response from him exists."
         }
       ]
     },
@@ -251,6 +265,91 @@
           "direction": "against",
           "relevance": 0.3,
           "note": "Competing assertion by a government claimant that 'political correctness' stopped action. It is a claim, not evidence about the 2009 Rochdale file. (Sunak quote)"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_h2_survivor_treatment",
+      "parentClaimId": "cse_claim_class",
+      "stance": "refines",
+      "text": "Rotherham survivor Sammy Woodhouse says police ignored her when she was a child victim; survivors quoted in the IOPC findings say police held them responsible rather than treating them as vulnerable children.",
+      "claimant": {
+        "id": "claimant_sammy_woodhouse",
+        "name": "Sammy Woodhouse",
+        "kind": "person",
+        "description": "Rotherham survivor who waived anonymity as an adult; campaigner on child sexual exploitation",
+        "source": "cse_src_h2_itv_rotherham_2022"
+      },
+      "madeAt": "2022-06-22",
+      "steelman": "The people best placed to say how agencies treated victims are the victims themselves. Woodhouse's on-record account matches the anonymous IOPC testimony and the official reviews from Peterborough and Oxford: children were seen as responsible, chaotic or 'young adults' rather than as victims. That supports the view that who the victims were shaped the response, not only what was known about grooming.",
+      "falsifiableBy": "Contemporaneous police and social-care records showing that these survivors' reports were logged, assessed as child-protection concerns and acted on promptly; or matched-case evidence showing children from comparable backgrounds outside these cases were treated the same way. If the problem was system-wide practice rather than about these particular victims, the class reading weakens.",
+      "evidence": [
+        {
+          "id": "cse_claim_h2_survivor_treatment_ev1",
+          "sourceId": "cse_src_h2_itv_rotherham_2022",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Woodhouse on record: she says she was ignored by police. Anonymous survivors quoted from the IOPC report: 'treated us like child prostitutes and troubled children'. The IOPC upheld 43 of 265 complaint allegations. This is the claimant's own testimony plus the IOPC findings ITV reports; it does not measure class, and no survivor in the opened text names class as the reason. (paras on Sammy Woodhouse and 'I was told I was responsible')"
+        },
+        {
+          "id": "cse_claim_h2_survivor_treatment_ev2",
+          "sourceId": "src_cse_peter",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "An official review in another area lists a pre-2012 'culture of conceptualising young people as young adults' who were choosing abusive relationships. It also lists 'high level of deprivation' in parts of the city as a factor. The review drew on agency documents and a workshop, with no survivor interviews. (Box 1, section 3.2.3)"
+        },
+        {
+          "id": "cse_claim_h2_survivor_treatment_ev3",
+          "sourceId": "cse_src_h2_oxfordcity_cse",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "The council says young people were previously seen as 'chaotic individuals who are difficult to manage' rather than as victims, and describes a later 'paradigm shift'. This supports the mis-labelling account. The council frames the cause as limited understanding of grooming, not class. (Section one, paras 3-4)"
+        },
+        {
+          "id": "cse_claim_h2_survivor_treatment_ev4",
+          "sourceId": "src_cse_peter",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "From 2013, Operation Erle was 'victim focused' and, per the report, nationally recognised as good practice. This cuts against any claim that agency treatment of such victims was uniformly dismissive or unchanged. (Foreword; section 3.3)"
+        }
+      ]
+    },
+    {
+      "id": "cse_claim_h2_awareness",
+      "parentClaimId": "cse_claim_h2_survivor_treatment",
+      "stance": "refines",
+      "text": "In Peterborough before 2012, failures came from a general lack of awareness of child sexual exploitation and a culture of treating young people as 'young adults' making 'unwise decisions'.",
+      "claimant": {
+        "id": "claimant_peterborough_safeguarding_children_board",
+        "name": "Peterborough Safeguarding Children Board",
+        "kind": "institution",
+        "description": "Statutory multi-agency safeguarding board for Peterborough (merged with Cambridgeshire's board in 2017)",
+        "source": "src_cse_peter"
+      },
+      "madeAt": "2016-06-01",
+      "steelman": "The mis-treatment survivors describe was real, but on this account it came from a knowledge gap across the whole system: no specialist training, generic care pathways, weak information-sharing. It was not aimed at a class of girl. That is why practice changed fast once awareness and guidance arrived, as in Operation Erle from 2013.",
+      "falsifiableBy": "Evidence that, at the same time and in the same agencies, children from better-off families making similar disclosures were treated as victims while children from deprived or care backgrounds were not. Or records showing staff did understand grooming and still discounted these victims.",
+      "evidence": [
+        {
+          "id": "cse_claim_h2_awareness_ev1",
+          "sourceId": "src_cse_peter",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Lists 'The general lack of awareness of CSE' and the 'young adults' culture as historical factors, and describes a national 'void in systematic multi-agency working'. The board is a party to the response it reviews, though the author is independent of its agencies. (Box 1 (3.2.3); 3.1.1)"
+        },
+        {
+          "id": "cse_claim_h2_awareness_ev2",
+          "sourceId": "cse_src_h2_oxfordcity_cse",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Says agencies 'did not always understand the grooming process'. A 2010 survey of 23 frontline practitioners found no CSE-specific training and no specialist service. The council's own account; it has a stake in the matter. (Section one, paras 3, 6)"
+        },
+        {
+          "id": "cse_claim_h2_awareness_ev3",
+          "sourceId": "cse_src_h2_itv_rotherham_2022",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "A survivor quoted from the IOPC report says she was told 'more than a dozen times' she was responsible, at age 13. Repeated blaming of a 13-year-old is hard to explain by unfamiliarity with grooming alone. The IOPC's own finding was 'systemic problems'. ('I was told I was responsible' section)"
         }
       ]
     }
