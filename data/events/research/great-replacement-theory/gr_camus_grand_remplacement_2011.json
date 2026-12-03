@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_camus_grand_remplacement_2011",
+  "title": "Renaud Camus, Le Grand Remplacement (book)",
+  "summary": "Éditions David Reinharc published Le Grand Remplacement, collecting three Camus speeches and a September 2011 interview with Le Nouvel Observateur. In it Camus defines the idea in his own words: 'you have a people and almost at a stroke', within one generation, other peoples in its place. He calls this, made possible by a 'Grande Déculturation', the most considerable phenomenon in French history for centuries.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011,
+    "latest": 2011.876712,
+    "best": 2011.438356,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_gr_culturemag_2011",
+      "src_gr_gonzalez_2022"
+    ]
+  },
+  "topicIds": [
+    "gr_topic_origins"
+  ],
+  "place": "France",
+  "dateNote": "There is a conflict on the publisher. CultureMag names David Reinharc; Gonzalez cites 'Plieux: Chez l'auteur, 2011', possibly a later self-published edition (unverified).",
+  "tags": [
+    "Renaud Camus",
+    "Great Replacement",
+    "term"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "mig_camus",
+      "type": "led_to",
+      "note": "Cross-bundle: mig_camus (western-immigration, 27 Nov 2017) records Camus discussing the thesis set out in the 2011 book.",
+      "sources": [
+        "src_gr_culturemag_2011"
+      ]
+    }
+  ]
+}

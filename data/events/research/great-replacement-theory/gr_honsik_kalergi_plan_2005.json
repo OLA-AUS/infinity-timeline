@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_honsik_kalergi_plan_2005",
+  "title": "Gerd Honsik's 'Kalergi Plan' book",
+  "summary": "Conspiracy Watch says the 'Kalergi Plan' myth was popularised by Austrian Gerd Honsik, whom it calls a Holocaust denier and neo-Nazi. In 2005 Honsik published a book entitled Kalergi Plan, which claimed Coudenhove-Kalergi had a hidden agenda to replace Europe's white population through mass immigration. Conspiracy Watch says former BNP leader and MEP Nick Griffin (MEP 2009-2014) relayed the idea in the European Parliament. PolitiFact says the theory rests on 'distortions and fabrications first made by Nazis, repurposed by neo-Nazis'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2005,
+    "latest": 2006,
+    "best": 2005.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_gr_cw_kalergi",
+      "src_gr_politifact_kalergi"
+    ]
+  },
+  "topicIds": [
+    "gr_topic_origins"
+  ],
+  "links": [
+    {
+      "to": "gr_coudenhove_paneurope_1920s",
+      "type": "response_to",
+      "note": "Conspiracy Watch and PolitiFact describe Honsik's 'plan' as a distortion of Coudenhove-Kalergi's writings.",
+      "sources": [
+        "src_gr_cw_kalergi",
+        "src_gr_politifact_kalergi"
+      ]
+    }
+  ],
+  "place": "Austria / Spain",
+  "tags": [
+    "Kalergi plan",
+    "Gerd Honsik",
+    "antisemitic conspiracy theory (attributed)"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}

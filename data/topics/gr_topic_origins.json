@@ -1,0 +1,365 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "gr_topic_origins",
+  "title": "Where does the idea come from, and how did it travel?",
+  "question": "Is the 'Great Replacement' a new idea coined by Renaud Camus in 2010-11, or the latest form of older white-replacement anxieties? Through which texts, movements and actors did it travel between the US and Europe?",
+  "summary": "Three claims must be kept apart: the demographic claim (composition is changing), the conspiracy claim (someone is causing it on purpose) and the value claim (good or bad). The term is Camus's (2010-11). His own definition stresses the scale of change and calls it the most important event in French history; he denies inciting violence. Historian Nina Gonzalez traces a century-old US lineage from 'race suicide' and Madison Grant. She argues the villain shifted over time, from white women's low fertility to Jewish elites and immigrants. Conspiracy Watch and PolitiFact treat the 'Kalergi plan' as a 2005 neo-Nazi fabrication from distorted 1920s texts. Matt Carr treats 'Eurabia' as a conspiracy theory that moved toward respectability. In France the main transmission vehicle discussed here, Génération identitaire, used the term. The state dissolved it in 2021 and the Conseil d'État upheld the dissolution. Obaidi et al. separate concern about demographic change from belief in planned replacement, and find the latter associated with hostility. Their experiment manipulated perceived replacement and measured Islamophobia, not behaviour.",
+  "eventIds": [
+    "gr_roosevelt_race_suicide_1902",
+    "gr_grant_passing_great_race_1916",
+    "gr_coudenhove_paneurope_1920s",
+    "gr_lane_white_genocide_manifesto_1995",
+    "gr_eurabia_bat_yeor",
+    "gr_honsik_kalergi_plan_2005",
+    "gr_camus_abecedaire_2010",
+    "gr_camus_assises_speech_2010",
+    "gr_camus_grand_remplacement_2011",
+    "gr_gi_poitiers_mosque_2012",
+    "gr_camus_conviction_2014",
+    "gr_gi_dissolution_decree_2021",
+    "gr_gi_conseil_etat_2021",
+    "gr_obaidi_study_2021"
+  ],
+  "claims": [
+    {
+      "id": "gr_claim_camus_definition",
+      "text": "Within one generation the French people is being replaced by other peoples ('you have a people and almost at a stroke' other peoples in its place), made possible by a 'Grande Déculturation'; Camus calls this the most considerable phenomenon in French history for centuries.",
+      "claimant": {
+        "id": "claimant_renaud_camus",
+        "name": "Renaud Camus",
+        "kind": "person",
+        "description": "French writer, founder of the Parti de l'In-nocence (2002). For the cross-bundle claim see mig_claim_camus in western-immigration.",
+        "source": "src_gr_culturemag_2011"
+      },
+      "madeAt": "2011-09-01",
+      "steelman": "Camus presents this as observation, not theory. He says one need only look at who lives in a place today versus a generation ago. He rests it on a cultural argument (the 'Grande Déculturation') rather than on race science. In court he denied calling for violence and said he sought 'political action'.",
+      "falsifiableBy": "Official statistics showing that the population share of people of non-European origin in France has not changed on the scale or timescale claimed. The value part is not testable by data.",
+      "evidence": [
+        {
+          "id": "gr_claim_camus_definition_ev1",
+          "sourceId": "src_gr_culturemag_2011",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Camus's own wording. Shows what he claims, not that it is true. (quoted Nouvel Observateur interview)"
+        },
+        {
+          "id": "gr_claim_camus_definition_ev2",
+          "sourceId": "src_gr_yabiladi_2014",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "In court Camus maintained that French civilisation was disappearing through mass immigration. This is his own account as reported. (para. 'Une très violente stigmatisation')"
+        },
+        {
+          "id": "gr_claim_camus_definition_ev3",
+          "sourceId": "src_gr_obaidi_2022",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Obaidi et al. state that 'scholars have dismissed the demographic projections' of the Great Replacement as erroneous and nonscientific, citing Alba 2018 and Alba et al. 2005. Demographic data are left for 13b. (p. 1677)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_camus_court",
+      "parentClaimId": "gr_claim_camus_definition",
+      "stance": "refines",
+      "text": "Camus's 2010 Paris speech went beyond describing demography: it presented Muslims as invading warriors bent on replacing the French people, and constituted provocation to hatred or violence.",
+      "claimant": {
+        "id": "claimant_tribunal_correctionnel_de_paris_17e_chambre",
+        "name": "Tribunal correctionnel de Paris, 17e chambre",
+        "kind": "government",
+        "description": "French criminal court (press-law chamber), judgment of 10 Apr 2014",
+        "source": "src_gr_yabiladi_2014"
+      },
+      "madeAt": "2014-04-10",
+      "steelman": "The court ruled on the speech, not on the demographic thesis. It found that the speech urged listeners to resist the 'invader' on their own, while the political action Camus said he favoured was left vague.",
+      "falsifiableBy": "Reversal on appeal or at the Cour de cassation. A law-firm page reports the conviction became final in 2016 (unverified on a primary source).",
+      "evidence": [
+        {
+          "id": "gr_claim_camus_court_ev1",
+          "sourceId": "src_gr_yabiladi_2014",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Relays the judgment via AFP and Le Monde. (whole article)"
+        },
+        {
+          "id": "gr_claim_camus_court_ev2",
+          "sourceId": "src_gr_kohen_2026",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Says the conviction became final in 2016. It also notes that French law punishes provocation, not the theory itself. (page description)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_lineage",
+      "text": "The Great Replacement is not new. It continues a tradition of white-replacement anxiety running back over a century, to US 'race suicide' discourse (Roosevelt) and Madison Grant's Nordicism, which shaped the 1924 Immigration Act.",
+      "claimant": {
+        "id": "claimant_nina_gonzalez",
+        "name": "Nina Gonzalez",
+        "kind": "person",
+        "description": "History MA, University of California, Davis (2022 thesis)",
+        "source": "src_gr_gonzalez_2022"
+      },
+      "madeAt": "2022-01-01",
+      "steelman": "The same structure recurs. An in-group is said to be declining through birth rates and immigration, and the decline is framed as existential. Grant's claim that the 'Nordic race' was going extinct, and his part in the 1924 quotas, show this anxiety shaping law. Gonzalez argues later actors kept the frame and changed only the villain.",
+      "falsifiableBy": "Evidence that Camus and Génération identitaire drew on no Anglo-American race-suicide or Nordicist sources, and that the 2010s idea arose independently from French cultural-nationalist and post-colonial debates. That would make the US story a parallel, not a lineage.",
+      "evidence": [
+        {
+          "id": "gr_claim_lineage_ev1",
+          "sourceId": "src_gr_gonzalez_2022",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "The thesis's core argument. A master's thesis, not peer reviewed. (abstract; pp. 1-8)"
+        },
+        {
+          "id": "gr_claim_lineage_ev2",
+          "sourceId": "src_gr_nps_grant",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Independent official source on Grant's extinction claim and his role in the 1924 quotas. It does not itself connect Grant to Camus. (sections 'The Passing of the Great Race'; 'Eugenics and Immigration Restriction')"
+        },
+        {
+          "id": "gr_claim_lineage_ev3",
+          "sourceId": "src_gr_donahue_2019",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Refines rather than simply supports: Argues the travel ran from French right-wing themes outward, which complicates a US-origin story. (chapter teaser)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_distinct",
+      "parentClaimId": "gr_claim_lineage",
+      "stance": "refines",
+      "text": "Concern about demographic change and out-group size is not the same as the replacement conspiracy. The conspiracy adds a planned, existential extinction, and that addition is what matters for hostility.",
+      "claimant": {
+        "id": "claimant_milan_obaidi_jonas_kunst_simon_ozer_and_sasha_y_kimel",
+        "name": "Milan Obaidi, Jonas Kunst, Simon Ozer and Sasha Y. Kimel",
+        "kind": "person",
+        "description": "Social psychologists (University of Oslo, Aarhus University, CSU San Marcos)",
+        "source": "src_gr_obaidi_2022"
+      },
+      "madeAt": "2021-06-08",
+      "steelman": "Many people who notice demographic change hold no conspiracy belief. Treating all demographic concern as 'replacement theory' blurs a real line. Obaidi et al. call the replacement conspiracy 'fundamentally distinct' from status concern linked to out-group size.",
+      "falsifiableBy": "Studies finding that perceived demographic change predicts hostility just as strongly whether or not people believe the change is planned.",
+      "evidence": [
+        {
+          "id": "gr_claim_distinct_ev1",
+          "sourceId": "src_gr_obaidi_2022",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "The authors' conceptual distinction. (p. 1676)"
+        },
+        {
+          "id": "gr_claim_distinct_ev2",
+          "sourceId": "src_gr_gonzalez_2022",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Refines rather than simply supports: Gonzalez says race-suicide discourse blamed women and youth, not a plot, until later actors added conspirators. This partly supports the distinction even within her lineage argument. (pp. 7-8)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_kalergi_fabrication",
+      "text": "There is no 'Kalergi plan'. The idea is a fabrication built on distorted quotes from Coudenhove-Kalergi's 1920s writings, rooted in Nazi-era attacks on him and popularised by Gerd Honsik's 2005 book.",
+      "claimant": {
+        "id": "claimant_conspiracy_watch",
+        "name": "Conspiracy Watch",
+        "kind": "institution",
+        "description": "French advocacy monitor of conspiracy theories (funding not stated on page)",
+        "source": "src_gr_cw_kalergi"
+      },
+      "madeAt": "2025-01-21",
+      "steelman": "Coudenhove-Kalergi's documented project was European federation to prevent war, and he expected Europe to absorb other cultures. His biographer Martyn Bond reads his race passages as observation. The 'plan' label appears only decades later, in Honsik's book.",
+      "falsifiableBy": "A document by Coudenhove-Kalergi proposing a policy to replace Europe's population through immigration.",
+      "evidence": [
+        {
+          "id": "gr_claim_kalergi_fabrication_ev1",
+          "sourceId": "src_gr_cw_kalergi",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Claimant's own text. (sections 'Nazi Origins'; 'Debunking')"
+        },
+        {
+          "id": "gr_claim_kalergi_fabrication_ev2",
+          "sourceId": "src_gr_politifact_kalergi",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "A separate fact-checker. Rated the TikTok claim False. ('If your time is short' box)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_kalergi_griffin",
+      "parentClaimId": "gr_claim_kalergi_fabrication",
+      "stance": "opposes",
+      "text": "Coudenhove-Kalergi 'published the plan for a united Europe and the ethnocide' of Europe's peoples. Mass non-white immigration was central to it and was later pursued deliberately.",
+      "claimant": {
+        "id": "claimant_nick_griffin",
+        "name": "Nick Griffin",
+        "kind": "person",
+        "description": "Former BNP leader and MEP (2009-2014), as quoted by Conspiracy Watch and PolitiFact",
+        "source": "src_gr_cw_kalergi"
+      },
+      "madeAt": "2009-01-01",
+      "steelman": "Coudenhove-Kalergi did write in the 1920s about a mixed-race European future. He also founded the movement often called a forerunner of the EU, which later presided over large-scale immigration. Proponents read this as intent fulfilled.",
+      "falsifiableBy": "The full context of the 1920s texts showing prediction rather than proposal, and the absence of any policy document.",
+      "evidence": [
+        {
+          "id": "gr_claim_kalergi_griffin_ev1",
+          "sourceId": "src_gr_cw_kalergi",
+          "direction": "for",
+          "relevance": 0.2,
+          "note": "Records that the claim was made, quoted by an opponent. (Griffin quotation)"
+        },
+        {
+          "id": "gr_claim_kalergi_griffin_ev2",
+          "sourceId": "src_gr_politifact_kalergi",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Says Kalergi expected Europe to 'absorb' other cultures, and rates the claim False. (body)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_eurabia",
+      "text": "European politicians and the Arab world are pursuing a secret project for the 'Islamicisation' of Europe ('Eurabia'). (As summarised by her critic Matt Carr; her own text was not opened.)",
+      "claimant": {
+        "id": "claimant_bat_ye_or",
+        "name": "Bat Ye'or",
+        "kind": "person",
+        "description": "Writer who coined 'Eurabia'. Her claim is described here through a critic, Carr 2006; her own text was not opened.",
+        "source": "src_gr_carr_2006"
+      },
+      "madeAt": "2005-01-01",
+      "steelman": "Proponents point to real Euro-Arab diplomatic forums and to Muslim population growth in Europe. Authors such as Mark Steyn projected large Muslim shares; Obaidi et al. quote Steyn's 2006 claim that Europe would be '40 percent Muslim' by 2025.",
+      "falsifiableBy": "Evidence that no coordinated project existed, and Muslim population shares far below the projections (Steyn's 2025 figure can now be checked; left for 13b).",
+      "evidence": [
+        {
+          "id": "gr_claim_eurabia_ev1",
+          "sourceId": "src_gr_carr_2006",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Calls it an outlandish conspiracy theory that became dangerous. (abstract)"
+        },
+        {
+          "id": "gr_claim_eurabia_ev2",
+          "sourceId": "src_gr_obaidi_2022",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Quotes Fallaci and Steyn as Eurabia proponents in a paper treating replacement belief as a conspiracy. (pp. 1676-1677)"
+        },
+        {
+          "id": "gr_claim_eurabia_ev3",
+          "sourceId": "src_gr_bergmann_2018",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "The book maps how right-wing populists use conspiracy theories, starting with the claim that 'Europeans are being replaced by foreign invaders'. (publisher blurb)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_belief_hostility",
+      "text": "Belief in a planned replacement of White populations is associated with Islamophobia, support for violently persecuting Muslims and violent intentions, and this works mainly through perceived symbolic (cultural) threat.",
+      "claimant": {
+        "id": "claimant_milan_obaidi_jonas_kunst_simon_ozer_and_sasha_y_kimel",
+        "name": "Milan Obaidi, Jonas Kunst, Simon Ozer and Sasha Y. Kimel",
+        "kind": "person",
+        "description": "Social psychologists. Funding not visible in the copy read.",
+        "source": "src_gr_obaidi_2022"
+      },
+      "madeAt": "2021-06-08",
+      "steelman": "Two Danish correlational samples and one Norwegian experiment point the same way. The authors say a direct test had been missing, despite the rhetoric of several attackers who invoked replacement.",
+      "falsifiableBy": "Pre-registered replications finding no association, or experiments where exposure to replacement claims leaves behavioural measures unchanged.",
+      "evidence": [
+        {
+          "id": "gr_claim_belief_hostility_ev1",
+          "sourceId": "src_gr_obaidi_2022",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Peer-reviewed. (abstract; pp. 1679-1680)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_belief_limits",
+      "parentClaimId": "gr_claim_belief_hostility",
+      "stance": "refines",
+      "text": "Studies 1 and 2 were correlational; only Study 3 manipulated perceived replacement, and it measured Islamophobia rather than violent intentions or behaviour.",
+      "claimant": {
+        "id": "claimant_milan_obaidi_jonas_kunst_simon_ozer_and_sasha_y_kimel",
+        "name": "Milan Obaidi, Jonas Kunst, Simon Ozer and Sasha Y. Kimel",
+        "kind": "person",
+        "description": "The authors' own description of their three studies; the caution about causation is this bundle's reading of that design.",
+        "source": "src_gr_obaidi_2022"
+      },
+      "madeAt": "2021-06-08",
+      "steelman": "Correlation is not causation. People already hostile to Muslims may adopt replacement talk rather than the reverse.",
+      "falsifiableBy": "Experimental or longitudinal designs showing belief preceding behavioural hostility.",
+      "evidence": [
+        {
+          "id": "gr_claim_belief_limits_ev1",
+          "sourceId": "src_gr_obaidi_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Studies 1-2 were correlational; Study 3 manipulated perceived replacement and measured Islamophobia specifically. (p. 1680 ('The Present Research'))"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_gi_dissolution",
+      "text": "Génération identitaire provoked discrimination, hatred and violence against people of non-European origin, especially Muslims, so its dissolution was lawful and proportionate.",
+      "claimant": {
+        "id": "claimant_government_of_france_president_of_the_republic_interior_mini",
+        "name": "Government of France (President of the Republic; Interior Minister Gérald Darmanin)",
+        "kind": "government",
+        "description": "Issued the decree of 3 Mar 2021",
+        "source": "src_gr_aljazeera_gi_2021"
+      },
+      "madeAt": "2021-03-03",
+      "steelman": "GI's slogans tied crimes by foreigners to all immigrants and Muslims. Some members and sympathisers were convicted of racist violence and provocation to terrorism, and GI did not disown them. Its leaders kept links with groups calling for hatred.",
+      "falsifiableBy": "Annulment by the Conseil d'État or a finding by the European Court of Human Rights of a breach of articles 10 or 11.",
+      "evidence": [
+        {
+          "id": "gr_claim_gi_dissolution_ev1",
+          "sourceId": "src_gr_conseil_etat_451741",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "The court upheld the decree on ground 6°. (paras 9-12)"
+        },
+        {
+          "id": "gr_claim_gi_dissolution_ev2",
+          "sourceId": "src_gr_aljazeera_gi_2021",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Interested party: its own investigation was cited in the ministry's letter. (body)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_gi_challenge",
+      "parentClaimId": "gr_claim_gi_dissolution",
+      "stance": "opposes",
+      "text": "The dissolution was a disproportionate, political breach of freedom of expression and association. It rested on a vague law and on facts never tried by a criminal court.",
+      "claimant": {
+        "id": "claimant_generation_identitaire_association_its_president_and_spokesp",
+        "name": "Génération identitaire (association, its president and spokesperson)",
+        "kind": "institution",
+        "description": "Dissolved French identitarian association (applicant before the Conseil d'État)",
+        "source": "src_gr_conseil_etat_451741"
+      },
+      "madeAt": "2021-04-16",
+      "steelman": "Dissolving a political association is a drastic measure. GI argued that the law lets ministers ban groups for 'propagating ideas' without a criminal conviction, unlike graded suspensions available elsewhere. The court agreed that two grounds were insufficient on their own: donations from the Christchurch attacker, and a GI t-shirt found at a terror suspect's home.",
+      "falsifiableBy": "The European Court of Human Rights accepting or rejecting an application (none recorded here).",
+      "evidence": [
+        {
+          "id": "gr_claim_gi_challenge_ev1",
+          "sourceId": "src_gr_conseil_etat_451741",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The arguments are recorded in the judgment, which rejected them except on the two grounds noted. (paras 5-7, 9-12)"
+        }
+      ]
+    }
+  ]
+}

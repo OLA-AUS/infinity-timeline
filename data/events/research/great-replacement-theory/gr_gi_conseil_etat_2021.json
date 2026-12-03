@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gr_gi_conseil_etat_2021",
+  "title": "Conseil d'État upholds the dissolution of Génération identitaire",
+  "summary": "GI, its president and its spokesperson challenged the decree on 16 Apr 2021. They argued it was disproportionate and breached ECHR articles 10 and 11, and raised a constitutional question on equality and vagueness. On 2 Jul 2021 the Conseil d'État refused to refer the question and rejected the challenge. It found GI had for years spread ideas 'systematically' casting people of non-European origin as delinquents and Muslims as radical Islamists. It held this justified dissolution under 6° and did not rule on 2°. It accepted GI's point that two grounds could not justify the decree on their own: donations accepted since 2012 from the Christchurch attacker, and a GI t-shirt found at a 2020 terror suspect's home.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.49863,
+    "latest": 2021.50137,
+    "best": 2021.5,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gr_conseil_etat_451741"
+    ]
+  },
+  "topicIds": [
+    "gr_topic_origins"
+  ],
+  "links": [
+    {
+      "to": "gr_gi_dissolution_decree_2021",
+      "type": "response_to",
+      "note": "The court ruled on GI's challenge to the decree.",
+      "sources": [
+        "src_gr_conseil_etat_451741"
+      ]
+    }
+  ],
+  "place": "Paris, France",
+  "tags": [
+    "court decision",
+    "freedom of association",
+    "Génération identitaire"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "great-replacement-theory",
+    "researchedAt": "2026-12-03"
+  }
+}
