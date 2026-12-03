@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_fda_eua_pfizer_2020",
+  "title": "FDA EUA for Pfizer-BioNTech vaccine",
+  "summary": "First US emergency use authorisation, for people aged 16 and over; the FDA said it was not an approval.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.942623,
+    "latest": 2020.945355,
+    "best": 2020.943989,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_fda_eua_pfizer"
+    ]
+  },
+  "topicIds": [],
+  "place": "USA",
+  "tags": [
+    "fda"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

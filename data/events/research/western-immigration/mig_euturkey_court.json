@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_euturkey_court",
+  "title": "EU General Court rules it lacks jurisdiction over the EU–Turkey Statement",
+  "summary": "In orders on cases T-192/16, T-193/16 and T-257/16, brought by two Pakistani nationals and an Afghan national who had sought asylum in Greece, the General Court held that the statement was adopted by member-state leaders acting as heads of state or government, not by the European Council or any other EU institution. It therefore dismissed the actions for lack of jurisdiction without ruling on the statement's legality.",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.158904,
+    "latest": 2017.161644,
+    "best": 2017.160274,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_curia_1917"
+    ]
+  },
+  "topicIds": [],
+  "place": "Luxembourg",
+  "dateNote": "Orders and press release No 19/17 dated 28 Feb 2017.",
+  "tags": [
+    "EU law",
+    "General Court",
+    "jurisdiction",
+    "EU–Turkey Statement",
+    "asylum"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-02"
+  },
+  "links": [
+    {
+      "to": "mig_euturkey",
+      "type": "response_to",
+      "note": "Three asylum seekers in Greece challenged the statement; the General Court found it was not an act of an EU institution.",
+      "sources": [
+        "src_mig_curia_1917"
+      ]
+    }
+  ]
+}

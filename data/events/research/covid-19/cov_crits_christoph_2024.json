@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_crits_christoph_2024",
+  "title": "Crits-Christoph et al. published in Cell",
+  "summary": "In September 2024 a Cell paper reported genetic tracing of Huanan market samples, finding susceptible-wildlife genetic material co-located with SARS-CoV-2. It was read by its authors as consistent with a market spillover.",
+  "field": "science",
+  "date": {
+    "earliest": 2024.666667,
+    "latest": 2024.748634,
+    "best": 2024.70765,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_cell_crits"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "journal",
+  "dateNote": "Cell vol 187(19), Sep 2024.",
+  "tags": [
+    "market",
+    "wildlife",
+    "raccoon_dog"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

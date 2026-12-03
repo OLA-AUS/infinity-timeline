@@ -1,0 +1,2002 @@
+{
+ "bundle": "covid-19",
+ "researchedAt": "2026-12-03",
+ "scope": "15a: origins of SARS-CoV-2 (events, assessments, key papers and critiques, platform bans/reversal on origin claims, and the competing origin hypotheses as separately-claimed claims). Delivered as one object; not split. 15b (vaccines/treatments) is next.",
+ "sources": [
+  {
+   "id": "src_cov_who_don",
+   "title": "Pneumonia of unknown cause – China (Disease Outbreak News)",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "World Health Organization",
+   "publishedAt": 2020,
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2020-DON229",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "WHO primary notice, 5 Jan 2020. States WHO China Country Office informed 31 Dec 2019; 44 patients as of 3 Jan 2020; market closed 1 Jan 2020 'according to media reports'."
+  },
+  {
+   "id": "src_cov_who_sitrep1",
+   "title": "Novel Coronavirus (2019-nCoV) Situation Report – 1",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "World Health Organization",
+   "publishedAt": 2020,
+   "url": "https://www.who.int/docs/default-source/coronaviruse/situation-reports/20200121-sitrep-1-2019-ncov.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "WHO situation report confirming Huanan market closed 1 Jan 2020 for environmental sanitation and disinfection."
+  },
+  {
+   "id": "src_cov_cdc_timeline",
+   "title": "CDC Museum COVID-19 Timeline",
+   "type": "reference_work",
+   "authors": [],
+   "publisher": "US Centers for Disease Control and Prevention",
+   "publishedAt": 2023,
+   "url": "https://www.cdc.gov/museum/timeline/covid19.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "US government timeline; corroborates 31 Dec 2019 notification and 1 Jan 2020 market closure."
+  },
+  {
+   "id": "src_cov_proximal_origin",
+   "title": "The proximal origin of SARS-CoV-2",
+   "type": "peer_reviewed",
+   "authors": [
+    "Kristian G. Andersen",
+    "Andrew Rambaut",
+    "W. Ian Lipkin",
+    "Edward C. Holmes",
+    "Robert F. Garry"
+   ],
+   "publisher": "Nature Medicine",
+   "publishedAt": 2020,
+   "url": "https://www.nature.com/articles/s41591-020-0820-9",
+   "isbn": null,
+   "doi": "10.1038/s41591-020-0820-9",
+   "funders": [
+    "NIH/NIAID",
+    "Wellcome Trust",
+    "European Research Council"
+   ],
+   "notes": "Correspondence, published 17 Mar 2020. Argued SARS-CoV-2 was not a laboratory construct. Scripps (Andersen) and Tulane (Garry); funded via NIH/Wellcome."
+  },
+  {
+   "id": "src_cov_lancet_statement",
+   "title": "Statement in support of the scientists, public health professionals, and medical professionals of China combatting COVID-19",
+   "type": "peer_reviewed",
+   "authors": [
+    "Charles Calisher",
+    "Peter Daszak",
+    "and 25 others"
+   ],
+   "publisher": "The Lancet",
+   "publishedAt": 2020,
+   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)30418-9/fulltext",
+   "isbn": null,
+   "doi": "10.1016/S0140-6736(20)30418-9",
+   "funders": [],
+   "notes": "Correspondence dated 19 Feb 2020 (online 18 Feb). Signatories 'declare no competing interests'."
+  },
+  {
+   "id": "src_cov_usrtk_lancet",
+   "title": "EcoHealth Alliance orchestrated key scientists' statement on 'natural origin' of SARS-CoV-2",
+   "type": "journalism",
+   "authors": [
+    "Sainath Suryanarayanan"
+   ],
+   "publisher": "U.S. Right to Know",
+   "publishedAt": 2020,
+   "url": "https://usrtk.org/covid-19-origins/ecohealth-alliance-orchestrated-key-scientists-statement-on-natural-origin-of-sars-cov-2/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "U.S. Right to Know is a US non-profit funded substantially by the Laura and John Arnold Foundation and organic-industry donors; an advocacy/investigative group, cited here for what its FOIA emails show, not as sole support for a contested fact. Published 18 Nov 2020."
+  },
+  {
+   "id": "src_cov_lancet_addendum",
+   "title": "Addendum: competing interests and the origins of SARS-CoV-2",
+   "type": "peer_reviewed",
+   "authors": [
+    "Editors of The Lancet"
+   ],
+   "publisher": "The Lancet",
+   "publishedAt": 2021,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8215723",
+   "isbn": null,
+   "doi": "10.1016/S0140-6736(21)01377-5",
+   "funders": [],
+   "notes": "Published 21 Jun 2021 (issue dated 26 Jun). Invited the 27 authors to re-evaluate competing interests; Daszak expanded his disclosure."
+  },
+  {
+   "id": "src_cov_meta_policy",
+   "title": "An Update on Our Work to Keep People Informed and Limit Misinformation About COVID-19",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Meta (Facebook) — as submitted to US House Energy & Commerce",
+   "publishedAt": 2021,
+   "url": "https://docs.house.gov/meetings/IF/IF16/20211201/114268/HHRG-117-IF16-20211201-SD020.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Meta's own newsroom text as entered into the congressional record. Shows 8 Feb 2021 expansion ('COVID-19 is man-made or manufactured') and 26 May 2021 update reversing removal of that claim."
+  },
+  {
+   "id": "src_cov_cnn_fb",
+   "title": "Facebook will no longer remove claims that Covid-19 was man-made",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "CNN Business",
+   "publishedAt": 2021,
+   "url": "https://edition.cnn.com/2021/05/27/tech/facebook-covid-19-origin-claims-removal/index.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Reports the 26 May 2021 reversal and quotes Facebook's statement."
+  },
+  {
+   "id": "src_cov_who_china_report_tedros",
+   "title": "WHO chief calls for further investigation into coronavirus lab leak theory (live coverage)",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "CNN",
+   "publishedAt": 2021,
+   "url": "https://edition.cnn.com/world/live-news/coronavirus-pandemic-vaccine-updates-03-30-21/h_7930640ba3f15a5d87fb246f22496009",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Quotes Director-General Tedros's 30 Mar 2021 member-states remarks verbatim."
+  },
+  {
+   "id": "src_cov_joint_statement",
+   "title": "Joint Statement on the WHO-Convened COVID-19 Origins Study",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "US Department of State, Office of the Spokesperson",
+   "publishedAt": 2021,
+   "url": "https://2021-2025.state.gov/joint-statement-on-the-who-convened-covid-19-origins-study/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "30 Mar 2021 statement by 14 governments (US, Australia, Canada, Czechia, Denmark, Estonia, Israel, Japan, Latvia, Lithuania, Norway, Republic of Korea, Slovenia, UK)."
+  },
+  {
+   "id": "src_cov_odni_2021",
+   "title": "Updated Assessment on COVID-19 Origins (declassified)",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "Office of the Director of National Intelligence",
+   "publishedAt": 2021,
+   "url": "https://archive.dni.gov/files/ODNI/documents/assessments/Declassified-Assessment-on-COVID-19-Origins.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Declassified updated assessment (information through Aug 2021; summary released 27 Aug 2021, fuller version 29 Oct 2021). Four IC elements + NIC 'low confidence' natural; one element 'moderate confidence' lab; all assess not a bioweapon."
+  },
+  {
+   "id": "src_cov_odni_2023",
+   "title": "Potential Links Between the Wuhan Institute of Virology and the Origin of COVID-19 (declassified)",
+   "type": "primary_document",
+   "authors": [
+    "National Intelligence Officer for Weapons of Mass Destruction and Proliferation"
+   ],
+   "publisher": "Office of the Director of National Intelligence",
+   "publishedAt": 2023,
+   "url": "https://archive.dni.gov/files/ODNI/documents/assessments/Report-on-Potential-Links-Between-the-Wuhan-Institute-of-Virology-and-the-Origins-of-COVID-19-20230623.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Declassified 23 Jun 2023 under the COVID-19 Origin Act of 2023. Records the IC split: DOE+FBI lab-associated most likely; NIC+four agencies natural; CIA+one agency undetermined; all agree not a bioweapon; WIV has genetic-engineering capability but no indication its holdings included SARS-CoV-2 or a close progenitor."
+  },
+  {
+   "id": "src_cov_defuse_rejection",
+   "title": "DRASTIC Analysis of the DEFUSE Documents / DARPA rejection letter",
+   "type": "primary_document",
+   "authors": [
+    "DRASTIC Research Team"
+   ],
+   "publisher": "DRASTIC Research (leaked DARPA materials)",
+   "publishedAt": 2021,
+   "url": "https://drasticresearch.org/2021/09/20/1583/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "DRASTIC is a volunteer open-source research collective advocating scrutiny of a lab origin. Released the 2018 EcoHealth/WIV/UNC DEFUSE proposal to DARPA in Sep 2021, including the DARPA rejection. Cited for the proposal text and DARPA's decision, not as sole support for a contested fact."
+  },
+  {
+   "id": "src_cov_intercept_defuse",
+   "title": "Leaked Grant Proposal Details High-Risk Coronavirus Research",
+   "type": "journalism",
+   "authors": [
+    "Sharon Lerner",
+    "Maia Hibbett"
+   ],
+   "publisher": "The Intercept",
+   "publishedAt": 2021,
+   "url": "https://theintercept.com/2021/09/23/coronavirus-research-grant-darpa/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "The Intercept, 23 Sep 2021 (copy). Describes the DEFUSE plan to insert a furin cleavage site into SARS-related bat coronaviruses; proposal rejected by DARPA. URL changed at import from a mailing-list copy to The Intercept's own page (23 Sep 2021)."
+  },
+  {
+   "id": "src_cov_worobey_science",
+   "title": "The Huanan Seafood Wholesale Market in Wuhan was the early epicenter of the COVID-19 pandemic",
+   "type": "peer_reviewed",
+   "authors": [
+    "Michael Worobey",
+    "Joshua I. Levy",
+    "and others"
+   ],
+   "publisher": "Science",
+   "publishedAt": 2022,
+   "url": "https://www.science.org/doi/10.1126/science.abp8715",
+   "isbn": null,
+   "doi": "10.1126/science.abp8715",
+   "funders": [
+    "NIH",
+    "Wellcome Trust",
+    "European Research Council"
+   ],
+   "notes": "Published 26 Jul 2022 (preprint Feb 2022). Spatial/environmental analysis placing the market as the early epicenter. Summary via AAAS/EurekAlert release. URL changed at import from the EurekAlert news release to the Science DOI."
+  },
+  {
+   "id": "src_cov_pekar_science",
+   "title": "The molecular epidemiology of multiple zoonotic origins of SARS-CoV-2",
+   "type": "peer_reviewed",
+   "authors": [
+    "Jonathan E. Pekar",
+    "and others"
+   ],
+   "publisher": "Science",
+   "publishedAt": 2022,
+   "url": "https://www.science.org/doi/10.1126/science.abp8337",
+   "isbn": null,
+   "doi": "10.1126/science.abp8337",
+   "funders": [
+    "NIH",
+    "Wellcome Trust"
+   ],
+   "notes": "Published 26 Jul 2022. Argues at least two zoonotic introductions (lineages A and B) at the Huanan market, around November 2019."
+  },
+  {
+   "id": "src_cov_science_three",
+   "title": "Do three new studies add up to proof of COVID-19's origin in a Wuhan animal market?",
+   "type": "journalism",
+   "authors": [
+    "Jon Cohen"
+   ],
+   "publisher": "Science (news)",
+   "publishedAt": 2022,
+   "url": "https://www.science.org/content/article/do-three-new-studies-add-proof-covid-19-s-origin-wuhan-animal-market",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "News coverage noting critiques (e.g., Jesse Bloom) and the authors' computer-simulation rebuttal."
+  },
+  {
+   "id": "src_cov_stoyan_chiu",
+   "title": "Statistics did not prove that the Huanan Seafood Wholesale Market was the early epicentre of the COVID-19 pandemic",
+   "type": "peer_reviewed",
+   "authors": [
+    "Dietrich Stoyan",
+    "Sung Nok Chiu"
+   ],
+   "publisher": "Journal of the Royal Statistical Society Series A",
+   "publishedAt": 2024,
+   "url": "https://doi.org/10.1093/jrsssa/qnad139",
+   "isbn": null,
+   "doi": "10.1093/jrsssa/qnad139",
+   "funders": [],
+   "notes": "Published 16 Jan 2024, vol 187(3):710-719. Spatial-statistics critique arguing Worobey et al.'s main test cannot prove the market was the epicentre."
+  },
+  {
+   "id": "src_cov_weissman",
+   "title": "Proximity ascertainment bias in early COVID case locations",
+   "type": "peer_reviewed",
+   "authors": [
+    "Michael B. Weissman"
+   ],
+   "publisher": "Journal of the Royal Statistical Society Series A",
+   "publishedAt": 2024,
+   "url": "https://doi.org/10.1093/jrsssa/qnae021",
+   "isbn": null,
+   "doi": "10.1093/jrsssa/qnae021",
+   "funders": [],
+   "notes": "Letter, published 20 Mar 2024, vol 187(3):720-722. Argues the early-case location data show 'major proximity ascertainment bias'. Author is a physicist (University of Illinois)."
+  },
+  {
+   "id": "src_cov_debarre_reply",
+   "title": "No evidence of systematic proximity ascertainment bias in early COVID-19 cases in Wuhan — Reply to Weissman (2024)",
+   "type": "preprint",
+   "authors": [
+    "Florence Débarre",
+    "Michael Worobey"
+   ],
+   "publisher": "arXiv",
+   "publishedAt": 2024,
+   "url": "https://arxiv.org/pdf/2405.08040",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Rebuttal preprint (May 2024) by two natural-origin authors; argues Weissman conflates residential and infection locations."
+  },
+  {
+   "id": "src_cov_centrality",
+   "title": "Confirmation of the centrality of the Huanan market among early COVID-19 cases",
+   "type": "preprint",
+   "authors": [
+    "Florence Débarre",
+    "Michael Worobey",
+    "and others"
+   ],
+   "publisher": "arXiv",
+   "publishedAt": 2024,
+   "url": "https://arxiv.org/abs/2403.05859",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Reply (Mar 2024) to Stoyan & Chiu (2024), disputing their premise that the 'centre' of case locations must coincide with the point of first local transmission."
+  },
+  {
+   "id": "src_cov_lv",
+   "title": "Evolutionary trajectory of diverse SARS-CoV-2 variants at the beginning of COVID-19 outbreak",
+   "type": "peer_reviewed",
+   "authors": [
+    "Jia-Xin Lv",
+    "Xiang Liu",
+    "and others"
+   ],
+   "publisher": "Virus Evolution",
+   "publishedAt": 2024,
+   "url": "https://doi.org/10.1093/ve/veae020",
+   "isbn": null,
+   "doi": "10.1093/ve/veae020",
+   "funders": [
+    "National Natural Science Foundation of China",
+    "Shanghai Rising-Star Program"
+   ],
+   "notes": "Published 5 Mar 2024 (Fudan University group). Argues 'evolutionary continuity' among early lineages, read by some as supporting a single early introduction — relevant to the A/B two-introduction debate."
+  },
+  {
+   "id": "src_cov_cell_crits",
+   "title": "Genetic tracing of market wildlife and viruses at the epicenter of the COVID-19 pandemic",
+   "type": "peer_reviewed",
+   "authors": [
+    "Alexander Crits-Christoph",
+    "Florence Débarre",
+    "Michael Worobey",
+    "and others"
+   ],
+   "publisher": "Cell",
+   "publishedAt": 2024,
+   "url": "https://doi.org/10.1016/j.cell.2024.08.010",
+   "isbn": null,
+   "doi": "10.1016/j.cell.2024.08.010",
+   "funders": [
+    "NIH/NIAID",
+    "Wellcome Trust",
+    "Horizon 2020"
+   ],
+   "notes": "Cell vol 187 issue 19 (Sep 2024). Analyses Huanan market environmental samples; reports susceptible-wildlife genetic material (e.g., raccoon dog) co-located with SARS-CoV-2. Final-text wording confirmed via Crossref metadata; full article not opened."
+  },
+  {
+   "id": "src_cov_lancet_commission",
+   "title": "The Lancet Commission on lessons for the future from the COVID-19 pandemic",
+   "type": "peer_reviewed",
+   "authors": [
+    "Jeffrey D. Sachs",
+    "and others"
+   ],
+   "publisher": "The Lancet",
+   "publishedAt": 2022,
+   "url": "https://doi.org/10.1016/S0140-6736(22)01585-9",
+   "isbn": null,
+   "doi": "10.1016/S0140-6736(22)01585-9",
+   "funders": [],
+   "notes": "Published 14 Sep 2022; chaired by Jeffrey Sachs (Columbia). Verified via Crossref (vol 400:1224-1280); exact origins wording not opened from full text — see manual check."
+  },
+  {
+   "id": "src_cov_cnn_cia",
+   "title": "CIA assesses lab leak most plausible source of Covid-19, though with low confidence",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "CNN",
+   "publishedAt": 2025,
+   "url": "https://www.cnn.com/2025/01/25/politics/covid-19-lab-leak-cia-ratcliffe/index.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Reports CIA's 25 Jan 2025 statement: 'low confidence' that a research-related origin is more likely than a natural origin; both remain plausible. Declassified under Director John Ratcliffe."
+  },
+  {
+   "id": "src_cov_wapo_cia",
+   "title": "CIA now favors lab-leak theory, as critics of covid response take power",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "The Washington Post",
+   "publishedAt": 2025,
+   "url": "https://www.washingtonpost.com/national-security/2025/01/25/cia-covid-origins-fauci-republicans-lab-leak/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Corroborates the 25 Jan 2025 CIA 'low-confidence' assessment and that analysis was ordered under the Biden administration."
+  },
+  {
+   "id": "src_cov_wsws_bnd",
+   "title": "Germany's Federal Intelligence Service spreads far-right Wuhan lab conspiracy theory",
+   "type": "op_ed",
+   "authors": [
+    "Tamino Dreisam"
+   ],
+   "publisher": "World Socialist Web Site",
+   "publishedAt": 2025,
+   "url": "https://www.wsws.org/en/articles/2025/03/20/ouor-m20.html",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Advocacy outlet critical of the BND claim; cited for the dated 80–95% figure and for a named counter-view. Reports BND reached its conclusion in 2020 per Süddeutsche Zeitung."
+  },
+  {
+   "id": "src_cov_jtn_bnd",
+   "title": "German spy agency 'convinced' COVID-19 likely came from Wuhan lab",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "Just the News",
+   "publishedAt": 2025,
+   "url": "https://justthenews.com/government/security/german-spy-agency-convinced-covid-19-likely-came-wuhan-lab",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Reports the Zeit/Süddeutsche Zeitung joint investigation (Mar 2025) of 'Project Saaremaa', the 80–95% probability index, and that BND shared findings with US intelligence by end 2024."
+  },
+  {
+   "id": "src_cov_gulf_merkel",
+   "title": "Merkel denies covering up report on COVID-19 origins",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "Gulf News / AFP",
+   "publishedAt": 2025,
+   "url": "https://gulfnews.com/world/europe/merkel-denies-covering-up-report-on-covid-19-origins-1.500059784",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Former Chancellor Angela Merkel's response to the BND reporting; notes the 2020 WHO–China judgment of 'extremely unlikely'."
+  },
+  {
+   "id": "src_cov_sago",
+   "title": "Independent assessment of the origins of SARS-CoV-2 (SAGO)",
+   "type": "primary_document",
+   "authors": [
+    "Scientific Advisory Group for the Origins of Novel Pathogens"
+   ],
+   "publisher": "World Health Organization",
+   "publishedAt": 2025,
+   "url": "https://cdn.who.int/media/docs/default-source/documents/epp/sago/independent-assessment-of-the-origins-of-sars-cov-2-by-sago.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Published 27 Jun 2025; 27 experts. Concludes the weight of evidence suggests zoonotic spillover; could not rule out a laboratory-associated incident; records data China had not shared."
+  },
+  {
+   "id": "src_cov_science_sago",
+   "title": "WHO panel favors natural origin of COVID-19 virus but decries missing evidence",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "Science (news)",
+   "publishedAt": 2025,
+   "url": "https://www.science.org/content/article/who-panel-favors-natural-origin-covid-19-virus-decries-missing-evidence",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Reports SAGO's conclusions and that China had not shared 508 early patient sequences or 'upstream' market-animal/farm data."
+  },
+  {
+   "id": "src_cov_attkisson_hhs",
+   "title": "(READ) HHS blocks EcoHealth, Dr. Daszak funding over Wuhan research violations",
+   "type": "primary_document",
+   "authors": [
+    "Sharyl Attkisson"
+   ],
+   "publisher": "sharylattkisson.com (reproducing HHS letters)",
+   "publishedAt": 2025,
+   "url": "https://sharylattkisson.com/2025/01/read-hhs-blocks-ecohealth-dr-daszak-funding-over-wuhan-research-violations/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Reproduces HHS's debarment letters. Daszak's five-year debarment 'effective as of the date of this notice'; EcoHealth terminated Daszak effective 6 Jan 2025; responses submitted 22 Jul 2024, 19 Sep 2024, 13 Jan 2025, 15 Jan 2025."
+  },
+  {
+   "id": "src_cov_fox_hhs",
+   "title": "HHS cuts off funding for EcoHealth Alliance in light of COVID Committee evidence",
+   "type": "journalism",
+   "authors": [],
+   "publisher": "Fox News",
+   "publishedAt": 2025,
+   "url": "https://www.foxnews.com/politics/hhs-cuts-off-funding-ecohealth-alliance-light-covid-committee-evidence.print",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Reports 17 Jan 2025 debarment; EcoHealth's debarment ends 14 May 2029 and Daszak's ends 20 May 2029; May 2024 suspension/proposed-debarment background."
+  },
+  {
+   "id": "src_cov_reason_erdman",
+   "title": "Whistleblower tells Congress the CIA illegally spied on White House officials investigating COVID origins",
+   "type": "journalism",
+   "authors": [
+    "Eric Boehm"
+   ],
+   "publisher": "Reason",
+   "publishedAt": 2026,
+   "url": "https://reason.com/2026/05/13/whistleblower-tells-congress-the-cia-illegally-spied-on-white-house-officials-investigating-covid-origins/",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "13 May 2026 Senate Homeland Security testimony of CIA officer James Erdman III alleging CIA management overruled analysts who favored a lab leak. Allegations, not findings; CIA called the hearing 'dishonest political theater'."
+  },
+  {
+   "id": "src_cov_gabbard_2026",
+   "title": "COVID-19 Release (declassified by DNI Gabbard, 18 June 2026)",
+   "type": "primary_document",
+   "authors": [
+    "Office of the Director of National Intelligence"
+   ],
+   "publisher": "ODNI",
+   "publishedAt": 2026,
+   "url": "https://archive.dni.gov/files/documents/Newsroom/Reports%20and%20Pubs/COVID-19_Release_DNI_Gabbard_6-18_Part-1.pdf",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "18 Jun 2026 ODNI release titled 'Fauci Funded Wuhan Lab Research That Sparked COVID'. The characterizations are ODNI's/Gabbard's and were described by outside reporting as not independently verified."
+  },
+  {
+   "id": "src_cov_proximal_hearing",
+   "title": "Investigating the Proximal Origin of a Cover-Up (hearing transcript)",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "US House Select Subcommittee on the Coronavirus Pandemic",
+   "publishedAt": 2023,
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53002/html/CHRG-118hhrg53002.htm",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "11 Jul 2023 hearing with Andersen and Garry. The Subcommittee released Slack messages and emails among the Proximal Origin authors; authors defended the paper under oath."
+  },
+  {
+   "id": "src_cov_pielke_slack",
+   "title": "\"We Just Need to Re-Convince Ourselves It's Coincidence\"",
+   "type": "op_ed",
+   "authors": [
+    "Roger Pielke Jr."
+   ],
+   "publisher": "Substack (The Honest Broker)",
+   "publishedAt": 2023,
+   "url": "https://rogerpielkejr.substack.com/p/we-just-need-to-re-convince-ourselves",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "Opinion/analysis quoting released Slack messages against Andersen's 11 Jul 2023 testimony. Cited for the released-message quotes and the juxtaposition; author favors scrutiny of the authors' account."
+  },
+  {
+   "id": "src_cov_odni_act_ref",
+   "title": "ODNI News Release No. 16-23 (COVID-19 Origin Act report)",
+   "type": "primary_document",
+   "authors": [],
+   "publisher": "ODNI / GlobalSecurity.org mirror",
+   "publishedAt": 2023,
+   "url": "https://www.globalsecurity.org/intell/library/news/2023/intell-230623-dni01.htm",
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "notes": "ODNI press release confirming 23 Jun 2023 submission of the WIV report to Congress."
+  },
+  {
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "Government of the People's Republic of China"
+   ],
+   "id": "src_cov_china_whitepaper",
+   "title": "Covid-19 Prevention, Control and Origins Tracing: China's Actions and Stance",
+   "type": "primary_document",
+   "authors": [
+    "State Council Information Office of the People's Republic of China"
+   ],
+   "publisher": "China Daily (full text PDF)",
+   "publishedAt": 2025,
+   "url": "https://www.chinadaily.com.cn/pdf/2025/20250430.pdf",
+   "notes": "Released 30 Apr 2025 (Xinhua, China Daily). A party to the origins dispute. Checked by search at import."
+  },
+  {
+   "isbn": null,
+   "doi": null,
+   "funders": [],
+   "id": "src_cov_malaymail_whitepaper",
+   "title": "Beijing reignites Covid-19 origins debate in new white paper",
+   "type": "journalism",
+   "authors": [
+    "Reuters"
+   ],
+   "publisher": "Malay Mail (Reuters copy)",
+   "publishedAt": 2025,
+   "url": "https://www.malaymail.com/news/world/2025/04/30/beijing-reignites-covid-19-origins-debate-in-new-white-paper-accuses-us-of-politicising-pandemic-and-concealing-early-cases/175098",
+   "notes": "30 Apr 2025. Reports the white paper and that the White House launched its lab-leak website on 18 Apr 2025. Checked by search at import."
+  },
+  {
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "US Senate"
+   ],
+   "id": "src_cov_hsgac_erdman",
+   "title": "Whistleblower Testimony on the COVID Coverup (hearing page, 13 May 2026)",
+   "type": "primary_document",
+   "authors": [
+    "US Senate Committee on Homeland Security and Governmental Affairs"
+   ],
+   "publisher": "US Senate",
+   "publishedAt": 2026,
+   "url": "https://www.hsgac.senate.gov/hearings/whistleblower-testimony-on-the-covid-coverup/",
+   "notes": "Hearing title is the committee majority's own wording. Witness: James E. Erdman III, CIA Senior Operations Officer. Checked by search at import."
+  },
+  {
+   "isbn": null,
+   "doi": null,
+   "funders": [
+    "US Government"
+   ],
+   "id": "src_cov_odni_pr_11_26",
+   "title": "Fauci Funded Wuhan Lab Research That Sparked COVID (ODNI News Release No. 11-26)",
+   "type": "primary_document",
+   "authors": [
+    "Office of the Director of National Intelligence"
+   ],
+   "publisher": "ODNI",
+   "publishedAt": 2026,
+   "url": "https://www.dni.gov/index.php/newsroom/press-releases/press-releases-2026/4166-pr-11-26",
+   "notes": "18 Jun 2026. The title and characterisations are ODNI's own. Lawfare (Renée DiResta, 23 Jun 2026) argued the documents do not show what the release says. Checked by search at import."
+  }
+ ],
+ "events": [
+  {
+   "id": "cov_wuhan_first_cases",
+   "title": "First known COVID-19 cases and the Huanan market cluster, Wuhan",
+   "summary": "27 (66%) of the first 41 laboratory-confirmed patients had direct Huanan market exposure, per Huang et al., The Lancet (24 Jan 2020): '27 (66%) of 41 patients had been exposed to Huanan seafood market.' Huang et al. also reported 'The symptom onset date of the first patient identified was Dec 1, 2019' (patient had no market link), whereas Chinese authorities and the WHO had put the first onset at 8 December 2019 (Science, 'Wuhan seafood market may not be source of novel virus,' 26 Jan 2020).",
+   "field": "medicine",
+   "kind": "first",
+   "date": {
+    "earliest": "2019-12-01",
+    "latest": "2019-12-31",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "Sources give differing 'earliest case' dates (1 Dec 2019 per Huang et al.; 8 Dec 2019 per Chinese authorities/WHO); WHO's DON records 44 patients as of 3 Jan 2020. Exact earliest date not resolved.",
+   "place": "Wuhan, Hubei, China",
+   "wikidata": null,
+   "sources": [
+    "src_cov_who_don",
+    "src_cov_cdc_timeline"
+   ],
+   "tags": [
+    "origin",
+    "outbreak",
+    "huanan_market"
+   ]
+  },
+  {
+   "id": "cov_who_notification_2019",
+   "title": "WHO China Country Office informed of Wuhan pneumonia cluster",
+   "summary": "On 31 December 2019 the WHO China Country Office was informed of cases of pneumonia of unknown etiology in Wuhan. The causal agent was not yet identified.",
+   "field": "medicine",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2019-12-31",
+    "latest": "2019-12-31",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "31 December 2019 per WHO.",
+   "place": "Wuhan, China",
+   "wikidata": null,
+   "sources": [
+    "src_cov_who_don",
+    "src_cov_cdc_timeline"
+   ],
+   "tags": [
+    "who",
+    "notification"
+   ]
+  },
+  {
+   "id": "cov_market_closure_2020",
+   "title": "Huanan Seafood Wholesale Market closed",
+   "summary": "The Huanan market in Wuhan was closed on 1 January 2020 for environmental sanitation and disinfection. Some early patients were vendors or dealers at the market.",
+   "field": "medicine",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2020-01-01",
+    "latest": "2020-01-01",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "1 January 2020 per WHO situation report 1 and WHO DON.",
+   "place": "Wuhan, China",
+   "wikidata": null,
+   "sources": [
+    "src_cov_who_sitrep1",
+    "src_cov_who_don",
+    "src_cov_cdc_timeline"
+   ],
+   "tags": [
+    "huanan_market",
+    "closure"
+   ]
+  },
+  {
+   "id": "cov_who_don_2020",
+   "title": "WHO Disease Outbreak News: 'Pneumonia of unknown cause – China'",
+   "summary": "WHO published its first public notice on 5 January 2020, recording 44 patients and the market's closure. WHO described the information as limited and flagged a possible animal-exposure link.",
+   "field": "medicine",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2020-01-05",
+    "latest": "2020-01-05",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "5 January 2020.",
+   "place": "Geneva / Wuhan",
+   "wikidata": null,
+   "sources": [
+    "src_cov_who_don"
+   ],
+   "tags": [
+    "who",
+    "disease_outbreak_news"
+   ]
+  },
+  {
+   "id": "cov_lancet_statement_2020",
+   "title": "The Lancet 'Statement in support of the scientists ... of China'",
+   "summary": "A 19 February 2020 Lancet correspondence by 27 scientists condemned what it called conspiracy theories suggesting a non-natural origin. The signatories declared no competing interests.",
+   "field": "science",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2020-02-18",
+    "latest": "2020-02-19",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Online 18 Feb 2020; dated 19 Feb 2020.",
+   "place": "London (journal)",
+   "wikidata": null,
+   "sources": [
+    "src_cov_lancet_statement"
+   ],
+   "tags": [
+    "lancet",
+    "statement",
+    "daszak"
+   ]
+  },
+  {
+   "id": "cov_usrtk_daszak_2020",
+   "title": "FOIA emails show Daszak organised the Lancet statement",
+   "summary": "In November 2020 U.S. Right to Know published FOIA emails indicating EcoHealth Alliance president Peter Daszak drafted and organised the Lancet statement and sought to avoid it appearing to come from one organisation.",
+   "field": "science",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2020-11-18",
+    "latest": "2020-11-18",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "18 Nov 2020.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_cov_usrtk_lancet"
+   ],
+   "tags": [
+    "daszak",
+    "ecohealth",
+    "conflict_of_interest",
+    "disclosure"
+   ]
+  },
+  {
+   "id": "cov_lancet_addendum_2021",
+   "title": "The Lancet publishes competing-interests addendum",
+   "summary": "On 21 June 2021 The Lancet published an addendum inviting the 27 authors to re-evaluate competing interests after questions about Daszak. Daszak expanded his disclosure and later recused himself from the journal's origins inquiry.",
+   "field": "science",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2021-06-21",
+    "latest": "2021-06-21",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "21 June 2021 (issue dated 26 Jun 2021).",
+   "place": "London (journal)",
+   "wikidata": null,
+   "sources": [
+    "src_cov_lancet_addendum"
+   ],
+   "tags": [
+    "lancet",
+    "addendum",
+    "daszak"
+   ]
+  },
+  {
+   "id": "cov_proximal_origin_2020",
+   "title": "'The proximal origin of SARS-CoV-2' published",
+   "summary": "Andersen, Rambaut, Lipkin, Holmes and Garry published in Nature Medicine on 17 March 2020, arguing the virus was not a laboratory construct or deliberately manipulated. It became one of the most-cited origins papers.",
+   "field": "science",
+   "kind": "release",
+   "date": {
+    "earliest": "2020-03-17",
+    "latest": "2020-03-17",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "17 March 2020.",
+   "place": "United States / journal",
+   "wikidata": null,
+   "sources": [
+    "src_cov_proximal_origin"
+   ],
+   "tags": [
+    "proximal_origin",
+    "andersen",
+    "natural_origin"
+   ]
+  },
+  {
+   "id": "cov_proximal_slack_2023",
+   "title": "Release of Proximal Origin authors' Slack messages and testimony",
+   "summary": "On 11 July 2023 the House Select Subcommittee released internal Slack messages and emails and heard Andersen and Garry, who defended the paper. Critics argued the private messages conflicted with the published conclusion.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2023-07-11",
+    "latest": "2023-07-11",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "11 July 2023.",
+   "place": "Washington, D.C.",
+   "wikidata": null,
+   "sources": [
+    "src_cov_proximal_hearing",
+    "src_cov_pielke_slack"
+   ],
+   "tags": [
+    "proximal_origin",
+    "congress",
+    "slack"
+   ]
+  },
+  {
+   "id": "cov_fb_ban_2021",
+   "title": "Facebook expands ban to 'COVID-19 is man-made or manufactured'",
+   "summary": "On 8 February 2021 Facebook expanded its removable-claims list, after consultations with health bodies including WHO, to include that COVID-19 is man-made or manufactured.",
+   "field": "technology",
+   "kind": "other",
+   "date": {
+    "earliest": "2021-02-08",
+    "latest": "2021-02-08",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "8 February 2021.",
+   "place": "United States (platform policy)",
+   "wikidata": null,
+   "sources": [
+    "src_cov_meta_policy"
+   ],
+   "tags": [
+    "facebook",
+    "moderation",
+    "man_made_claim"
+   ]
+  },
+  {
+   "id": "cov_fb_reversal_2021",
+   "title": "Facebook reverses the man-made-claim ban",
+   "summary": "On 26 May 2021 Facebook said that, in light of ongoing origin investigations and in consultation with public-health experts, it would no longer remove the claim that COVID-19 is man-made or manufactured.",
+   "field": "technology",
+   "kind": "other",
+   "date": {
+    "earliest": "2021-05-26",
+    "latest": "2021-05-26",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "26 May 2021.",
+   "place": "United States (platform policy)",
+   "wikidata": null,
+   "sources": [
+    "src_cov_meta_policy",
+    "src_cov_cnn_fb"
+   ],
+   "tags": [
+    "facebook",
+    "moderation",
+    "reversal"
+   ]
+  },
+  {
+   "id": "cov_who_china_report_2021",
+   "title": "Joint WHO–China study report published",
+   "summary": "The WHO-convened joint study with China, published 30 March 2021, rated a laboratory incident the least likely of four scenarios and favoured zoonotic introduction, directly or via an intermediate host.",
+   "field": "science",
+   "kind": "release",
+   "date": {
+    "earliest": "2021-03-30",
+    "latest": "2021-03-30",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "30 March 2021.",
+   "place": "Wuhan / Geneva",
+   "wikidata": null,
+   "sources": [
+    "src_cov_who_china_report_tedros",
+    "src_cov_science_sago"
+   ],
+   "tags": [
+    "who",
+    "china",
+    "origins_report"
+   ]
+  },
+  {
+   "id": "cov_tedros_remarks_2021",
+   "title": "Director-General Tedros says the lab hypothesis needs more study",
+   "summary": "On the same day, 30 March 2021, Tedros told member states the laboratory-incident assessment was not extensive enough and required further investigation, and that he was ready to deploy specialists.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2021-03-30",
+    "latest": "2021-03-30",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "30 March 2021.",
+   "place": "Geneva",
+   "wikidata": null,
+   "sources": [
+    "src_cov_who_china_report_tedros"
+   ],
+   "tags": [
+    "who",
+    "tedros",
+    "lab_hypothesis"
+   ]
+  },
+  {
+   "id": "cov_joint_statement_2021",
+   "title": "14-government joint statement on the WHO-convened study",
+   "summary": "On 30 March 2021 fourteen governments issued a statement expressing shared concerns about the study and calling for transparent, independent evaluation with full data access.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2021-03-30",
+    "latest": "2021-03-30",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "30 March 2021.",
+   "place": "Washington / multilateral",
+   "wikidata": null,
+   "sources": [
+    "src_cov_joint_statement"
+   ],
+   "tags": [
+    "governments",
+    "transparency",
+    "china"
+   ]
+  },
+  {
+   "id": "cov_biden_90day_2021",
+   "title": "President Biden orders a 90-day intelligence review",
+   "summary": "On 26 May 2021 President Biden directed the US Intelligence Community to redouble efforts and report within 90 days on COVID-19's origins. The order reopened official scrutiny of a lab origin.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2021-05-26",
+    "latest": "2021-05-26",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "26 May 2021.",
+   "place": "Washington, D.C.",
+   "wikidata": null,
+   "sources": [
+    "src_cov_odni_2021"
+   ],
+   "tags": [
+    "biden",
+    "intelligence",
+    "review"
+   ]
+  },
+  {
+   "id": "cov_odni_2021",
+   "title": "ODNI updated assessment (summary 27 Aug, full 29 Oct 2021)",
+   "summary": "The declassified assessment found both natural and lab-associated origins plausible. Four IC elements and the NIC assessed natural origin with low confidence; one element assessed a lab incident with moderate confidence; all judged it was not a bioweapon.",
+   "field": "politics",
+   "kind": "release",
+   "date": {
+    "earliest": "2021-08-27",
+    "latest": "2021-08-27",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Summary released 27 Aug 2021; fuller declassified version 29 Oct 2021 (information through Aug 2021).",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_cov_odni_2021"
+   ],
+   "tags": [
+    "odni",
+    "assessment",
+    "confidence_levels"
+   ]
+  },
+  {
+   "id": "cov_defuse_2021",
+   "title": "DEFUSE proposal to DARPA released by DRASTIC/USRTK",
+   "summary": "In September 2021 the 2018 DEFUSE proposal (EcoHealth Alliance with WIV, UNC and others) was released, showing plans including inserting a furin cleavage site into SARS-related bat coronaviruses. DARPA had rejected the proposal.",
+   "field": "science",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2021-09-20",
+    "latest": "2021-09-23",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Documents dated 2018; released Sep 2021 (The Intercept 23 Sep; DRASTIC 20 Sep).",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_cov_defuse_rejection",
+    "src_cov_intercept_defuse"
+   ],
+   "tags": [
+    "defuse",
+    "darpa",
+    "furin",
+    "ecohealth"
+   ]
+  },
+  {
+   "id": "cov_worobey_pekar_2022",
+   "title": "Worobey et al. and Pekar et al. published in Science",
+   "summary": "On 26 July 2022 two Science papers argued the Huanan market was the early epicenter (Worobey) and that at least two zoonotic introductions occurred around November 2019 (Pekar). Both followed February 2022 preprints.",
+   "field": "science",
+   "kind": "release",
+   "date": {
+    "earliest": "2022-07-26",
+    "latest": "2022-07-26",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "26 July 2022 (preprints Feb 2022).",
+   "place": "United States / journal",
+   "wikidata": null,
+   "sources": [
+    "src_cov_worobey_science",
+    "src_cov_pekar_science",
+    "src_cov_science_three"
+   ],
+   "tags": [
+    "worobey",
+    "pekar",
+    "market",
+    "zoonosis"
+   ]
+  },
+  {
+   "id": "cov_lancet_commission_2022",
+   "title": "Lancet Commission final report (Sachs, chair)",
+   "summary": "Published 14 September 2022 and chaired by Jeffrey Sachs, the Commission's report addressed pandemic lessons and treated the origin question as unresolved. Its exact origins wording was not opened from the full text.",
+   "field": "science",
+   "kind": "release",
+   "date": {
+    "earliest": "2022-09-14",
+    "latest": "2022-09-14",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "14 September 2022.",
+   "place": "journal",
+   "wikidata": null,
+   "sources": [
+    "src_cov_lancet_commission"
+   ],
+   "tags": [
+    "lancet_commission",
+    "sachs",
+    "origins"
+   ]
+  },
+  {
+   "id": "cov_critiques_2024",
+   "title": "Published critiques of the market papers (2024)",
+   "summary": "In 2024 statisticians Stoyan and Chiu (JRSS-A) and physicist Weissman (JRSS-A) challenged the spatial statistics behind the market-epicenter claim; Lv et al. (Virus Evolution) argued for early evolutionary continuity. The natural-origin authors published replies.",
+   "field": "science",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2024-01-16",
+    "latest": "2024-03-20",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Stoyan & Chiu 16 Jan 2024; Weissman 20 Mar 2024; Lv et al. 5 Mar 2024; Débarre/Worobey replies 2024.",
+   "place": "journals / preprints",
+   "wikidata": null,
+   "sources": [
+    "src_cov_stoyan_chiu",
+    "src_cov_weissman",
+    "src_cov_lv",
+    "src_cov_debarre_reply",
+    "src_cov_centrality"
+   ],
+   "tags": [
+    "critique",
+    "statistics",
+    "lineage"
+   ]
+  },
+  {
+   "id": "cov_crits_christoph_2024",
+   "title": "Crits-Christoph et al. published in Cell",
+   "summary": "In September 2024 a Cell paper reported genetic tracing of Huanan market samples, finding susceptible-wildlife genetic material co-located with SARS-CoV-2. It was read by its authors as consistent with a market spillover.",
+   "field": "science",
+   "kind": "release",
+   "date": {
+    "earliest": "2024-09-01",
+    "latest": "2024-09-30",
+    "precision": "month"
+   },
+   "end": null,
+   "dateNote": "Cell vol 187(19), Sep 2024.",
+   "place": "journal",
+   "wikidata": null,
+   "sources": [
+    "src_cov_cell_crits"
+   ],
+   "tags": [
+    "market",
+    "wildlife",
+    "raccoon_dog"
+   ]
+  },
+  {
+   "id": "cov_doe_fbi_2023",
+   "title": "DOE (low confidence) and FBI (moderate confidence) favour a lab origin",
+   "summary": "DOE's shift to 'low confidence' that a lab-associated incident was 'most likely' was first reported by The Wall Street Journal (26 Feb 2023); the same reporting identified the FBI as the element assessing a lab-associated incident with 'moderate confidence,' which FBI Director Christopher Wray confirmed on Fox News (28 Feb 2023): the origins are 'most likely a potential lab incident in Wuhan.'",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2023-02-26",
+    "latest": "2023-02-28",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "DOE reported by Wall Street Journal 26 Feb 2023; Wray's public comment 28 Feb 2023. The ODNI declassified report (23 Jun 2023) confirms DOE and FBI both assess a lab-associated incident most likely 'for different reasons'. DOE's 'low confidence' and Wray's remark are from media not opened — see manual check.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_cov_odni_2023",
+    "src_cov_odni_2021"
+   ],
+   "tags": [
+    "doe",
+    "fbi",
+    "assessment"
+   ]
+  },
+  {
+   "id": "cov_odni_2023",
+   "title": "ODNI report on WIV under the COVID-19 Origin Act",
+   "summary": "Declassified 23 June 2023, the report describes WIV capabilities and the IC split, finding WIV had genetic-engineering capability but no indication its holdings included SARS-CoV-2 or a close progenitor, and no direct evidence of a specific research-related incident.",
+   "field": "politics",
+   "kind": "release",
+   "date": {
+    "earliest": "2023-06-23",
+    "latest": "2023-06-23",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "23 June 2023.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_cov_odni_2023",
+    "src_cov_odni_act_ref"
+   ],
+   "tags": [
+    "odni",
+    "wiv",
+    "covid_origin_act"
+   ]
+  },
+  {
+   "id": "cov_ecohealth_suspension_2024",
+   "title": "HHS suspends and proposes to debar EcoHealth Alliance and Daszak",
+   "summary": "In May 2024 HHS suspended EcoHealth Alliance's federal funding and issued a notice of proposed debarment for EcoHealth and, days later, for Peter Daszak, citing grant violations found by the House Select Subcommittee.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2024-05-15",
+    "latest": "2024-05-21",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "EcoHealth suspension/proposed debarment 15 May 2024; Daszak notice 21 May 2024. Exact HHS notice not opened — see manual check.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_cov_fox_hhs",
+    "src_cov_attkisson_hhs"
+   ],
+   "tags": [
+    "hhs",
+    "ecohealth",
+    "daszak",
+    "debarment"
+   ]
+  },
+  {
+   "id": "cov_house_final_report_2024",
+   "title": "House Select Subcommittee final report",
+   "summary": "The Select Subcommittee's majority final report, released in December 2024, concluded that COVID-19 most likely emerged from a laboratory-related incident in Wuhan. The Democratic minority issued a response report describing both hypotheses as plausible.",
+   "field": "politics",
+   "kind": "release",
+   "date": {
+    "earliest": "2024-12-02",
+    "latest": "2024-12-02",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Majority report released 2 Dec 2024 (markup 4 Dec 2024). Primary PDF and the minority report were surfaced by a research subagent but not independently opened — see manual check.",
+   "place": "Washington, D.C.",
+   "wikidata": null,
+   "sources": [
+    "src_cov_gabbard_2026"
+   ],
+   "tags": [
+    "congress",
+    "final_report",
+    "lab_origin"
+   ]
+  },
+  {
+   "id": "cov_ecohealth_debarment_2025",
+   "title": "HHS formally debars EcoHealth Alliance and Daszak",
+   "summary": "On 17 January 2025 HHS formally debarred EcoHealth Alliance and Peter Daszak from federal funding for five years, citing gain-of-function research facilitated at WIV and grant violations. EcoHealth had terminated Daszak effective 6 January 2025.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2025-01-17",
+    "latest": "2025-01-17",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "17 January 2025; EcoHealth debarment ends 14 May 2029, Daszak's 20 May 2029.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_cov_fox_hhs",
+    "src_cov_attkisson_hhs"
+   ],
+   "tags": [
+    "hhs",
+    "ecohealth",
+    "daszak",
+    "debarment"
+   ]
+  },
+  {
+   "id": "cov_cia_2025",
+   "title": "CIA assesses a research-related origin more likely (low confidence)",
+   "summary": "On 25 January 2025 the CIA, having declassified an assessment under Director John Ratcliffe, judged with low confidence that a research-related origin was more likely than a natural origin, while stating both remain plausible.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2025-01-25",
+    "latest": "2025-01-25",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "25 January 2025; analysis reportedly ordered under the Biden administration.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_cov_cnn_cia",
+    "src_cov_wapo_cia"
+   ],
+   "tags": [
+    "cia",
+    "assessment",
+    "low_confidence"
+   ]
+  },
+  {
+   "id": "cov_bnd_2025",
+   "title": "Germany's BND 2020 assessment reported (80–95% lab)",
+   "summary": "In March 2025 Die Zeit and Süddeutsche Zeitung reported that Germany's BND had assessed in 2020, via 'Project Saaremaa', an 80–95% probability of a Wuhan lab origin. Former Chancellor Merkel denied covering up the finding.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2025-03-12",
+    "latest": "2025-03-12",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Underlying BND assessment dated 2020; media reporting 12 Mar 2025.",
+   "place": "Germany",
+   "wikidata": null,
+   "sources": [
+    "src_cov_jtn_bnd",
+    "src_cov_wsws_bnd",
+    "src_cov_gulf_merkel"
+   ],
+   "tags": [
+    "bnd",
+    "germany",
+    "assessment"
+   ]
+  },
+  {
+   "id": "cov_whitehouse_lableak_2025",
+   "title": "White House covid.gov 'Lab Leak' page",
+   "summary": "On 18 April 2025 the White House replaced covid.gov with a 'Lab Leak: The True Origins of COVID-19' page stating a lab-related incident involving gain-of-function research is the most likely origin.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2025-04-18",
+    "latest": "2025-04-18",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "18 April 2025. Page surfaced by a research subagent but not independently opened — see manual check.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_cov_gabbard_2026",
+    "src_cov_malaymail_whitepaper"
+   ],
+   "tags": [
+    "white_house",
+    "covid_gov",
+    "lab_leak"
+   ]
+  },
+  {
+   "id": "cov_china_whitepaper_2025",
+   "title": "China's State Council white paper on COVID-19 origins",
+   "summary": "On 30 April 2025 China's State Council Information Office issued a white paper that argued substantial evidence pointed to a possible US origin and criticised the US response, responding to the White House page. It restated the 2021 WHO–China 'extremely unlikely' finding on a lab leak.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2025-04-30",
+    "latest": "2025-04-30",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "30 April 2025. White paper text surfaced by a research subagent but not independently opened — see manual check.",
+   "place": "China",
+   "wikidata": null,
+   "sources": [
+    "src_cov_gulf_merkel",
+    "src_cov_china_whitepaper",
+    "src_cov_malaymail_whitepaper"
+   ],
+   "tags": [
+    "china",
+    "white_paper",
+    "us_origin"
+   ]
+  },
+  {
+   "id": "cov_zhao_fortdetrick_2020",
+   "title": "Chinese Foreign Ministry pushes a US/Fort Detrick origin claim",
+   "summary": "On 12 March 2020 Foreign Ministry spokesman Zhao Lijian suggested on Twitter that the US Army might have brought the virus to Wuhan; China's Foreign Ministry later repeatedly called for inspection of Fort Detrick.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2020-03-12",
+    "latest": "2020-03-12",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "Zhao tweet 12 Mar 2020; later Foreign Ministry statements through 2021–2024. Primary tweet and fmprc.gov.cn pages surfaced by a research subagent but not independently opened — see manual check.",
+   "place": "China",
+   "wikidata": null,
+   "sources": [
+    "src_cov_gulf_merkel"
+   ],
+   "tags": [
+    "china",
+    "fort_detrick",
+    "us_origin"
+   ]
+  },
+  {
+   "id": "cov_sago_2025",
+   "title": "WHO SAGO independent assessment published",
+   "summary": "On 27 June 2025 WHO's SAGO concluded the weight of available evidence suggests zoonotic spillover but could not rule out a laboratory-associated incident, and recorded data China had not shared, including 508 early patient sequences and upstream market-animal data.",
+   "field": "science",
+   "kind": "release",
+   "date": {
+    "earliest": "2025-06-27",
+    "latest": "2025-06-27",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "27 June 2025.",
+   "place": "Geneva",
+   "wikidata": null,
+   "sources": [
+    "src_cov_sago",
+    "src_cov_science_sago"
+   ],
+   "tags": [
+    "who",
+    "sago",
+    "zoonosis",
+    "data_gaps"
+   ]
+  },
+  {
+   "id": "cov_erdman_2026",
+   "title": "CIA officer Erdman testifies to Senate on origins analysis",
+   "summary": "On 13 May 2026 CIA officer James Erdman III told the Senate Homeland Security Committee that CIA management overruled analysts who favoured a lab leak and retaliated against them. The CIA called the hearing dishonest political theater.",
+   "field": "politics",
+   "kind": "milestone",
+   "date": {
+    "earliest": "2026-05-13",
+    "latest": "2026-05-13",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "13 May 2026. Allegations under oath, not established findings.",
+   "place": "Washington, D.C.",
+   "wikidata": null,
+   "sources": [
+    "src_cov_reason_erdman",
+    "src_cov_hsgac_erdman"
+   ],
+   "tags": [
+    "cia",
+    "whistleblower",
+    "senate"
+   ]
+  },
+  {
+   "id": "cov_gabbard_2026",
+   "title": "DNI Gabbard declassifies COVID-origins/Fauci files",
+   "summary": "On 18 June 2026 outgoing DNI Tulsi Gabbard released a tranche of declassified COVID-origins documents, titled by ODNI 'Fauci Funded Wuhan Lab Research That Sparked COVID'. Reporting noted the characterizations were ODNI's and not independently verified.",
+   "field": "politics",
+   "kind": "release",
+   "date": {
+    "earliest": "2026-06-18",
+    "latest": "2026-06-18",
+    "precision": "day"
+   },
+   "end": null,
+   "dateNote": "18 June 2026.",
+   "place": "United States",
+   "wikidata": null,
+   "sources": [
+    "src_cov_gabbard_2026",
+    "src_cov_odni_pr_11_26"
+   ],
+   "tags": [
+    "odni",
+    "gabbard",
+    "declassification"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "cov_who_notification_2019",
+   "to": "cov_wuhan_first_cases",
+   "type": "response_to",
+   "note": "WHO was notified after the Wuhan clusters appeared.",
+   "sources": [
+    "src_cov_who_don"
+   ]
+  },
+  {
+   "from": "cov_market_closure_2020",
+   "to": "cov_wuhan_first_cases",
+   "type": "response_to",
+   "note": "Market closed amid the outbreak.",
+   "sources": [
+    "src_cov_who_sitrep1"
+   ]
+  },
+  {
+   "from": "cov_usrtk_daszak_2020",
+   "to": "cov_lancet_statement_2020",
+   "type": "response_to",
+   "note": "FOIA disclosures concerned the organising of the statement.",
+   "sources": [
+    "src_cov_usrtk_lancet"
+   ]
+  },
+  {
+   "from": "cov_lancet_addendum_2021",
+   "to": "cov_usrtk_daszak_2020",
+   "type": "response_to",
+   "note": "The addendum followed disclosure of Daszak's role and conflicts.",
+   "sources": [
+    "src_cov_lancet_addendum"
+   ]
+  },
+  {
+   "from": "cov_tedros_remarks_2021",
+   "to": "cov_who_china_report_2021",
+   "type": "response_to",
+   "note": "Tedros responded to his own agency's report the same day.",
+   "sources": [
+    "src_cov_who_china_report_tedros"
+   ]
+  },
+  {
+   "from": "cov_joint_statement_2021",
+   "to": "cov_who_china_report_2021",
+   "type": "response_to",
+   "note": "Governments reacted to the joint study.",
+   "sources": [
+    "src_cov_joint_statement"
+   ]
+  },
+  {
+   "from": "cov_biden_90day_2021",
+   "to": "cov_odni_2021",
+   "type": "led_to",
+   "note": "The 90-day review ordered on 26 May 2021 produced the August 2021 assessment.",
+   "sources": [
+    "src_cov_odni_2021"
+   ]
+  },
+  {
+   "from": "cov_fb_reversal_2021",
+   "to": "cov_biden_90day_2021",
+   "type": "response_to",
+   "note": "The reversal came amid the reopened origins debate.",
+   "sources": [
+    "src_cov_cnn_fb"
+   ]
+  },
+  {
+   "from": "cov_proximal_slack_2023",
+   "to": "cov_proximal_origin_2020",
+   "type": "response_to",
+   "note": "The hearing examined the drafting of the 2020 paper.",
+   "sources": [
+    "src_cov_proximal_hearing"
+   ]
+  },
+  {
+   "from": "cov_critiques_2024",
+   "to": "cov_worobey_pekar_2022",
+   "type": "response_to",
+   "note": "2024 critiques target the 2022 market papers.",
+   "sources": [
+    "src_cov_stoyan_chiu"
+   ]
+  },
+  {
+   "from": "cov_ecohealth_suspension_2024",
+   "to": "cov_ecohealth_debarment_2025",
+   "type": "led_to",
+   "note": "The May 2024 suspension and proposed debarment ended in formal debarment in January 2025.",
+   "sources": [
+    "src_cov_fox_hhs"
+   ]
+  },
+  {
+   "from": "cov_ecohealth_debarment_2025",
+   "to": "cov_house_final_report_2024",
+   "type": "response_to",
+   "note": "HHS cited the Select Subcommittee's findings.",
+   "sources": [
+    "src_cov_fox_hhs"
+   ]
+  },
+  {
+   "from": "cov_china_whitepaper_2025",
+   "to": "cov_whitehouse_lableak_2025",
+   "type": "response_to",
+   "note": "The white paper explicitly responds to the 18 Apr 2025 White House page.",
+   "sources": [
+    "src_cov_gulf_merkel"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "covid_origin_assessments",
+   "title": "Official and intelligence assessments of COVID-19 origins",
+   "description": "Government, intelligence and WHO assessments and the events around them, each recorded with its stated confidence and date.",
+   "eventIds": [
+    "cov_who_china_report_2021",
+    "cov_tedros_remarks_2021",
+    "cov_joint_statement_2021",
+    "cov_biden_90day_2021",
+    "cov_odni_2021",
+    "cov_doe_fbi_2023",
+    "cov_odni_2023",
+    "cov_ecohealth_suspension_2024",
+    "cov_house_final_report_2024",
+    "cov_ecohealth_debarment_2025",
+    "cov_cia_2025",
+    "cov_bnd_2025",
+    "cov_whitehouse_lableak_2025",
+    "cov_china_whitepaper_2025",
+    "cov_zhao_fortdetrick_2020",
+    "cov_sago_2025",
+    "cov_erdman_2026",
+    "cov_gabbard_2026",
+    "cov_fb_ban_2021",
+    "cov_fb_reversal_2021"
+   ]
+  },
+  {
+   "id": "covid_origin_science",
+   "title": "Key origins papers and their critiques",
+   "description": "Peer-reviewed papers, preprints and disclosures central to the scientific origins debate, with the main published critiques and replies.",
+   "eventIds": [
+    "cov_lancet_statement_2020",
+    "cov_usrtk_daszak_2020",
+    "cov_lancet_addendum_2021",
+    "cov_proximal_origin_2020",
+    "cov_proximal_slack_2023",
+    "cov_defuse_2021",
+    "cov_worobey_pekar_2022",
+    "cov_lancet_commission_2022",
+    "cov_critiques_2024",
+    "cov_crits_christoph_2024"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "id": "cov_topic_origin",
+   "title": "Where did SARS-CoV-2 come from?",
+   "question": "What is the origin of SARS-CoV-2, and what does the evidence show for each proposed explanation?",
+   "eventIds": [
+    "cov_wuhan_first_cases",
+    "cov_who_notification_2019",
+    "cov_market_closure_2020",
+    "cov_who_don_2020",
+    "cov_lancet_statement_2020",
+    "cov_usrtk_daszak_2020",
+    "cov_lancet_addendum_2021",
+    "cov_proximal_origin_2020",
+    "cov_proximal_slack_2023",
+    "cov_fb_ban_2021",
+    "cov_fb_reversal_2021",
+    "cov_who_china_report_2021",
+    "cov_tedros_remarks_2021",
+    "cov_joint_statement_2021",
+    "cov_biden_90day_2021",
+    "cov_odni_2021",
+    "cov_defuse_2021",
+    "cov_worobey_pekar_2022",
+    "cov_lancet_commission_2022",
+    "cov_critiques_2024",
+    "cov_crits_christoph_2024",
+    "cov_doe_fbi_2023",
+    "cov_odni_2023",
+    "cov_ecohealth_suspension_2024",
+    "cov_house_final_report_2024",
+    "cov_ecohealth_debarment_2025",
+    "cov_cia_2025",
+    "cov_bnd_2025",
+    "cov_whitehouse_lableak_2025",
+    "cov_china_whitepaper_2025",
+    "cov_zhao_fortdetrick_2020",
+    "cov_sago_2025",
+    "cov_erdman_2026",
+    "cov_gabbard_2026"
+   ],
+   "summary": "As of December 2026 the origin is not conclusively established. WHO's SAGO (2025) says the weight of evidence suggests zoonotic spillover but cannot rule out a laboratory-associated incident; US agencies are split, with CIA, FBI and DOE leaning to a research-related origin at low-to-moderate confidence and the NIC and four elements leaning natural at low confidence; all US agencies judge the virus was not a bioweapon."
+  }
+ ],
+ "claims": [
+  {
+   "id": "cov_claim_root",
+   "topicId": "cov_topic_origin",
+   "parentClaimId": null,
+   "stance": null,
+   "text": "The origin of SARS-CoV-2 remains scientifically unresolved; both a zoonotic spillover and a laboratory-associated incident remain under active investigation.",
+   "claimant": {
+    "name": "WHO Scientific Advisory Group for the Origins of Novel Pathogens (SAGO)",
+    "kind": "institution",
+    "wikidata": null,
+    "description": "27-member independent WHO advisory group; WHO-funded; chaired by Marietjie Venter.",
+    "source": "https://cdn.who.int/media/docs/default-source/documents/epp/sago/independent-assessment-of-the-origins-of-sars-cov-2-by-sago.pdf"
+   },
+   "madeAt": 2025,
+   "steelman": "After more than three years, no dataset conclusively identifies when, where or how SARS-CoV-2 first infected humans, and key early data from China remain unavailable.",
+   "falsifiableBy": "Discovery of a progenitor virus in an animal reservoir with a clear spillover chain, or primary evidence of a specific lab incident, would resolve the question.",
+   "evidence": [
+    {
+     "sourceId": "src_cov_sago",
+     "direction": "for",
+     "relevance": 0.95,
+     "locator": "Conclusions 1/2–2/2",
+     "note": "'The weight of available evidence...suggests a zoonotic spillover(s)' while a lab incident could not be assessed for lack of data."
+    },
+    {
+     "sourceId": "src_cov_odni_2023",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "IC Assessments section",
+     "note": "'All agencies continue to assess that both a natural and laboratory-associated origin remain plausible.'"
+    }
+   ]
+  },
+  {
+   "id": "cov_claim_zoonosis",
+   "topicId": "cov_topic_origin",
+   "parentClaimId": "cov_claim_root",
+   "stance": "refines",
+   "text": "SARS-CoV-2 entered humans through natural zoonotic spillover via the wildlife trade at the Huanan Seafood Wholesale Market.",
+   "claimant": {
+    "name": "Michael Worobey, Jonathan Pekar, Kristian Andersen, Alexander Crits-Christoph and colleagues; WHO SAGO",
+    "kind": "group",
+    "wikidata": null,
+    "description": "Evolutionary biologists and virologists at Arizona, UC San Diego, Scripps and others; funded by NIH/NIAID, Wellcome and the European Research Council — the same NIH ecosystem that funded EcoHealth, a noted stake.",
+    "source": "https://www.science.org/doi/10.1126/science.abp8337"
+   },
+   "madeAt": 2022,
+   "steelman": "Early cases and both viral lineages cluster at the market; susceptible live wildlife was sold there; two independent introductions around November 2019 fit a market spillover, matching how previous coronaviruses emerged.",
+   "falsifiableBy": "Evidence that the earliest cases arose away from the market without ascertainment bias, or that both lineages derive from a single human introduction, would undercut the two-spillover market model.",
+   "evidence": [
+    {
+     "sourceId": "src_cov_worobey_science",
+     "direction": "for",
+     "relevance": 0.9,
+     "locator": "Abstract/epicenter analysis",
+     "note": "Spatial analysis places the market as the 'unambiguous epicenter' of early cases."
+    },
+    {
+     "sourceId": "src_cov_pekar_science",
+     "direction": "for",
+     "relevance": 0.85,
+     "locator": "Molecular epidemiology",
+     "note": "Argues at least two zoonotic introductions (lineages A and B) at the market."
+    },
+    {
+     "sourceId": "src_cov_cell_crits",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "Results",
+     "note": "Susceptible-wildlife genetic material co-located with SARS-CoV-2 in market samples."
+    },
+    {
+     "sourceId": "src_cov_stoyan_chiu",
+     "direction": "against",
+     "relevance": 0.7,
+     "locator": "JRSS-A 187(3):710-719",
+     "note": "Argues the main statistical test cannot prove the market was the epicentre."
+    },
+    {
+     "sourceId": "src_cov_weissman",
+     "direction": "against",
+     "relevance": 0.6,
+     "locator": "JRSS-A 187(3):720-722",
+     "note": "Argues early-case locations show 'major proximity ascertainment bias'."
+    },
+    {
+     "sourceId": "src_cov_debarre_reply",
+     "direction": "for",
+     "relevance": 0.5,
+     "locator": "Reply to Weissman",
+     "note": "Authors argue the critique conflates residential and infection locations."
+    }
+   ]
+  },
+  {
+   "id": "cov_claim_lableak",
+   "topicId": "cov_topic_origin",
+   "parentClaimId": "cov_claim_root",
+   "stance": "refines",
+   "text": "SARS-CoV-2 escaped through a research-related accident at a Wuhan laboratory, including possible infection during sampling or fieldwork.",
+   "claimant": {
+    "name": "FBI, Department of Energy and CIA; Germany's BND; US House Select Subcommittee majority; Alina Chan, Matt Ridley, Richard Ebright",
+    "kind": "group",
+    "wikidata": null,
+    "description": "US and German intelligence agencies, a congressional majority, and scientists/authors advocating scrutiny of a lab origin (Chan/Ridley's 'Viral', 2021; Ebright at Rutgers). Agencies have no commercial stake; the congressional majority is partisan.",
+    "source": "https://archive.dni.gov/files/ODNI/documents/assessments/Report-on-Potential-Links-Between-the-Wuhan-Institute-of-Virology-and-the-Origins-of-COVID-19-20230623.pdf"
+   },
+   "madeAt": 2023,
+   "steelman": "Wuhan hosts the world's leading SARS-related coronavirus lab with documented genetic-engineering capability and biosafety concerns; researchers fell ill in fall 2019; no progenitor animal has been found, which fits an unreported lab-associated incident.",
+   "falsifiableBy": "Identification of an infected intermediate animal and a natural spillover chain, or primary evidence excluding any WIV-linked incident, would refute it.",
+   "evidence": [
+    {
+     "sourceId": "src_cov_odni_2023",
+     "direction": "for",
+     "relevance": 0.8,
+     "locator": "IC Assessments; Biosafety Concerns",
+     "note": "DOE and FBI assess a lab-associated incident most likely; WIV biosafety 'probably' inadequate at times."
+    },
+    {
+     "sourceId": "src_cov_cnn_cia",
+     "direction": "for",
+     "relevance": 0.7,
+     "locator": "CIA statement 25 Jan 2025",
+     "note": "CIA 'low confidence' a research-related origin is more likely than natural."
+    },
+    {
+     "sourceId": "src_cov_jtn_bnd",
+     "direction": "for",
+     "relevance": 0.6,
+     "locator": "Project Saaremaa reporting",
+     "note": "BND's 'Probability Index' rated the Wuhan-lab hypothesis 'likely' at 80–95% (Die Zeit/Süddeutsche Zeitung, 12 Mar 2025)."
+    },
+    {
+     "sourceId": "src_cov_odni_2023",
+     "direction": "against",
+     "relevance": 0.7,
+     "locator": "WIV Coronavirus Research and Holdings",
+     "note": "'No indication' WIV's pre-pandemic holdings included SARS-CoV-2 or a close progenitor; no direct evidence of a specific incident."
+    },
+    {
+     "sourceId": "src_cov_sago",
+     "direction": "against",
+     "relevance": 0.6,
+     "locator": "Conclusions",
+     "note": "SAGO: no evidence beyond speculation supports a laboratory-related incident causing the spread."
+    }
+   ]
+  },
+  {
+   "id": "cov_claim_gof",
+   "topicId": "cov_topic_origin",
+   "parentClaimId": "cov_claim_lableak",
+   "stance": "refines",
+   "text": "A research-related origin involved engineering or gain-of-function work, with the 2018 DEFUSE proposal cited as evidence of intent and capability.",
+   "claimant": {
+    "name": "US House Select Subcommittee majority; Richard Ebright; DRASTIC",
+    "kind": "group",
+    "wikidata": null,
+    "description": "Congressional majority and scientists/open-source researchers pointing to DEFUSE's proposed furin-cleavage-site insertion; DRASTIC is a volunteer collective, the majority is partisan.",
+    "source": "https://drasticresearch.org/2021/09/20/1583/"
+   },
+   "madeAt": 2021,
+   "steelman": "DEFUSE proposed inserting a human-adapted furin cleavage site into SARS-related bat coronaviruses — the very feature debated in SARS-CoV-2 — showing the relevant work was planned in Wuhan-linked projects before the pandemic.",
+   "falsifiableBy": "Evidence that the furin cleavage site arose naturally, or that no such engineering work was performed, would undercut the claim.",
+   "evidence": [
+    {
+     "sourceId": "src_cov_intercept_defuse",
+     "direction": "for",
+     "relevance": 0.75,
+     "locator": "The Intercept, 23 Sep 2021",
+     "note": "DEFUSE proposed inserting a furin cleavage site into bat SARS-related coronaviruses."
+    },
+    {
+     "sourceId": "src_cov_defuse_rejection",
+     "direction": "for",
+     "relevance": 0.6,
+     "locator": "DARPA rejection letter",
+     "note": "DARPA deemed the proposal to involve possible GoF/DURC and did not fund it."
+    },
+    {
+     "sourceId": "src_cov_odni_2023",
+     "direction": "against",
+     "relevance": 0.8,
+     "locator": "WIV Genetic Engineering Capabilities",
+     "note": "IC has 'no information' that WIV genetic-engineering work involved SARS-CoV-2 or a close progenitor; almost all agencies assess it was not genetically engineered."
+    },
+    {
+     "sourceId": "src_cov_proximal_origin",
+     "direction": "against",
+     "relevance": 0.6,
+     "locator": "Nature Medicine 2020",
+     "note": "Argues the genome's features are not those expected of a deliberately engineered construct."
+    }
+   ]
+  },
+  {
+   "id": "cov_claim_deliberate",
+   "topicId": "cov_topic_origin",
+   "parentClaimId": "cov_claim_root",
+   "stance": "refines",
+   "text": "SARS-CoV-2 was deliberately created and released, e.g. as a biological weapon.",
+   "claimant": {
+    "name": "Proponents of a deliberate-release hypothesis",
+    "kind": "group",
+    "wikidata": null,
+    "description": "A minority of commentators and some preprint authors; no US agency endorses this view. A primary proponent source was not opened in this run (see manual check).",
+    "source": "https://archive.dni.gov/files/ODNI/documents/assessments/Report-on-Potential-Links-Between-the-Wuhan-Institute-of-Virology-and-the-Origins-of-COVID-19-20230623.pdf"
+   },
+   "madeAt": 2023,
+   "steelman": "Proponents argue high-risk research plus state secrecy could mask intentional development, and that the burden should be on authorities to disprove it.",
+   "falsifiableBy": "A consensus intelligence and scientific judgment that the virus was not developed as a weapon, together with a natural or accidental pathway, refutes it.",
+   "evidence": [
+    {
+     "sourceId": "src_cov_odni_2023",
+     "direction": "against",
+     "relevance": 0.95,
+     "locator": "IC Assessments",
+     "note": "'All IC agencies assess that SARS-CoV-2 was not developed as a biological weapon.'"
+    },
+    {
+     "sourceId": "src_cov_odni_2021",
+     "direction": "against",
+     "relevance": 0.8,
+     "locator": "Key Takeaways",
+     "note": "'We judge the virus was not developed as a biological weapon.'"
+    }
+   ]
+  },
+  {
+   "id": "cov_claim_usorigin",
+   "topicId": "cov_topic_origin",
+   "parentClaimId": "cov_claim_root",
+   "stance": "refines",
+   "text": "SARS-CoV-2 originated in the United States, as China's government has suggested (e.g., Fort Detrick).",
+   "claimant": {
+    "name": "Government of the People's Republic of China",
+    "kind": "government",
+    "wikidata": null,
+    "description": "Chinese Foreign Ministry and State Council; a state actor with a clear reputational stake in deflecting a China origin.",
+    "source": "https://gulfnews.com/world/europe/merkel-denies-covering-up-report-on-covid-19-origins-1.500059784"
+   },
+   "madeAt": 2020,
+   "steelman": "China argues the US should open Fort Detrick and overseas bio-labs to inspection and that some data suggest earlier US circulation, and that origin-tracing should not focus only on China.",
+   "falsifiableBy": "Documented earliest cases and a spillover chain in China, or absence of any pre-Wuhan US cases, would refute a US origin.",
+   "evidence": [
+    {
+     "sourceId": "src_cov_gulf_merkel",
+     "direction": "against",
+     "relevance": 0.6,
+     "locator": "AFP report",
+     "note": "The 2021 WHO–China study rated a lab leak 'extremely unlikely' but centred the outbreak on Wuhan, not the US."
+    },
+    {
+     "sourceId": "src_cov_worobey_science",
+     "direction": "against",
+     "relevance": 0.7,
+     "locator": "Epicenter analysis",
+     "note": "Earliest known cases cluster at the Wuhan market, not in the United States."
+    },
+    {
+     "sourceId": "src_cov_sago",
+     "direction": "against",
+     "relevance": 0.6,
+     "locator": "Conclusions",
+     "note": "SAGO places early transmission in Wuhan and found no evidence of a US origin."
+    }
+   ]
+  }
+ ],
+ "openQuestions": [
+  "Source counts per claim side: Natural zoonosis (cov_claim_zoonosis) — 3 primary/peer-reviewed 'for' (Worobey, Pekar, Crits-Christoph) plus WHO SAGO; 2 peer-reviewed 'against' (Stoyan & Chiu, Weissman). Independent of the natural-origin authors: Stoyan & Chiu and Weissman are fully independent; SAGO is independent of the paper authors; Worobey/Pekar/Crits-Christoph share authorship/funding networks.",
+  "Lab-leak (cov_claim_lableak): 'for' = FBI, DOE, CIA, BND, House majority (3 US agencies + 1 foreign agency + 1 partisan body); 'against' = ODNI 2023 (no progenitor in WIV holdings) and SAGO. Agencies are independent of each other but US agencies draw on overlapping reporting; BND reportedly influenced later CIA thinking (correlation, not proven causation).",
+  "Gain-of-function (cov_claim_gof): 'for' rests heavily on DEFUSE (DRASTIC release + The Intercept) and the House majority; 'against' = ODNI 2023 and Proximal Origin. The strongest 'for' documents are a rejected 2018 proposal, not evidence the work was performed on SARS-CoV-2.",
+  "Deliberate release (cov_claim_deliberate): no US agency supports it; strongest evidence is 'against' (all IC agencies: not a bioweapon). A primary proponent document (e.g., Yan et al. preprints) was not opened in this run.",
+  "US origin (cov_claim_usorigin): advanced only by the Chinese government; all independent evidence opened points to Wuhan, not the US.",
+  "Leads that did not fully hold / need correction: (a) 'earliest case 1 Dec 2019' — sources disagree; Huang et al. (Lancet, 24 Jan 2020) report the first identified onset as 1 Dec 2019, while Chinese authorities/WHO put it at 8 Dec 2019, so I left the earliest-case date as a range with a dateNote. (b) DOE 'low confidence' and FBI 'moderate confidence' — the ODNI 2023 report I opened confirms DOE+FBI lean lab-associated but does not state those confidence words in the excerpt I read; FBI 'moderate confidence' is supported by the ODNI 2021 assessment ('one IC element ... moderate confidence'); DOE 'low confidence' comes from Wall Street Journal (26 Feb 2023) reporting I did not open. (c) Lancet Commission 'both hypotheses remained viable' — verified author/date/DOI via Crossref but did not open the full text for exact origins wording.",
+  "Manual check needed (URLs): House Select Subcommittee majority final report PDF https://oversight.house.gov/wp-content/uploads/2024/12/2024.12.04-SSCP-FINAL-REPORT-ANS.pdf and the Democratic minority response ('Partisan Probes Over Pandemic Prevention and Preparedness'); White House page https://www.whitehouse.gov/lab-leak-true-origins-of-covid-19/ (launched 18 Apr 2025); China State Council white paper http://english.scio.gov.cn/whitepapers/2025-04/30/content_117854036.html (30 Apr 2025); Zhao Lijian tweet (12 Mar 2020) and fmprc.gov.cn Fort Detrick statements (e.g., Hua Chunying 17 Aug 2021; Lin Jian 3 Dec 2024); HHS primary debarment notices (EcoHealth 15 May 2024; final 17 Jan 2025) via https://oversight.house.gov/release/breaking-hhs-formally-debars-ecohealth-alliance-dr-peter-daszak...; Wall Street Journal DOE report (26 Feb 2023) and Fox News Wray interview (28 Feb 2023); Crits-Christoph et al. Cell full text; Lancet Commission full text for exact origins wording.",
+  "Funding/stake still to confirm in later runs: EcoHealth NIH/NIAID + USAID + DTRA grant totals; Wellcome and Scripps/Tulane author grant numbers; U.S. Right to Know's funders (Arnold Foundation and others) in detail; DRASTIC and Biosafety Now funding; Lancet Commission funding.",
+  "15a-2: none — 15a is delivered complete in this single object (not split). Next run is 15b (vaccines and treatments)."
+ ]
+}

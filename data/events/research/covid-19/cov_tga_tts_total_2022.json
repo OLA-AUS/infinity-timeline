@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_tga_tts_total_2022",
+  "title": "TGA reports 173 TTS cases and 8 deaths",
+  "summary": "Australia's regulator reported 173 TTS cases after AstraZeneca from about 13.8 million doses: 149 after a first dose (83 confirmed, 66 probable) and 24 after a second. Of 14 deaths linked to vaccination, 8 were associated with TTS.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2022.761644,
+    "latest": 2022.764384,
+    "best": 2022.763014,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_tga_oct2022"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_vax_safety"
+  ],
+  "place": "Australia",
+  "tags": [
+    "tts"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

@@ -11,7 +11,8 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "mig_s_ecre_dk2021"
+      "mig_s_ecre_dk2021",
+      "src_mig_aj_dk21"
     ]
   },
   "topicIds": [
@@ -29,5 +30,15 @@
     "bundle": "western-immigration",
     "researchedAt": "2026-12-03",
     "manualEdits": true
-  }
+  },
+  "links": [
+    {
+      "to": "mig_dk_rwanda",
+      "type": "led_to",
+      "note": "The 2021 Danish law enabling asylum processing outside Europe preceded the 2022 joint statement with Rwanda.",
+      "sources": [
+        "src_mig_ecre_dkrw22"
+      ]
+    }
+  ]
 }

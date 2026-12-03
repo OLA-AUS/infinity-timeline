@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_nordic_moderna_2021",
+  "title": "Nordic restrictions on Moderna for young people",
+  "summary": "Sweden and Denmark paused Moderna for younger groups, citing an unpublished Nordic study, and Finland followed for young men.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2021.761644,
+    "latest": 2021.767123,
+    "best": 2021.764384,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_aljazeera_nordic",
+      "src_cov_reuters_fi"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_vax_safety"
+  ],
+  "place": "Nordic countries",
+  "dateNote": "Iceland unverified.",
+  "tags": [
+    "myocarditis"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

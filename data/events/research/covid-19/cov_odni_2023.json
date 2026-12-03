@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_odni_2023",
+  "title": "ODNI report on WIV under the COVID-19 Origin Act",
+  "summary": "Declassified 23 June 2023, the report describes WIV capabilities and the IC split, finding WIV had genetic-engineering capability but no indication its holdings included SARS-CoV-2 or a close progenitor, and no direct evidence of a specific research-related incident.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.473973,
+    "latest": 2023.476712,
+    "best": 2023.475342,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_odni_2023",
+      "src_cov_odni_act_ref"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "United States",
+  "dateNote": "23 June 2023.",
+  "tags": [
+    "odni",
+    "wiv",
+    "covid_origin_act"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}

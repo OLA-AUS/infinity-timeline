@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_png_rra",
+  "title": "Australia–PNG Regional Resettlement Arrangement announced",
+  "summary": "On 19 Jul 2013 Prime Minister Kevin Rudd and PNG Prime Minister Peter O'Neill signed an arrangement under which asylum seekers arriving by boat would be sent to Papua New Guinea for assessment and, if found to be refugees, resettled there rather than in Australia. Rudd said such arrivals would have 'no chance' of settlement in Australia.",
+  "field": "politics",
+  "date": {
+    "earliest": 2013.545205,
+    "latest": 2013.547945,
+    "best": 2013.546575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_pmt_rra13"
+    ]
+  },
+  "topicIds": [],
+  "place": "Brisbane, Australia",
+  "dateNote": "Signed and announced in Brisbane on 19 Jul 2013. The arrangement was stated to run for 12 months, subject to annual review; a further MOU followed on 6 Aug 2013 (not verified here).",
+  "tags": [
+    "australia",
+    "papua-new-guinea",
+    "offshore-processing",
+    "boat-arrivals"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-03"
+  },
+  "links": [
+    {
+      "to": "mig_aus_osb",
+      "type": "led_to",
+      "note": "OSB kept the PNG offshore processing arrangement and added turnbacks. Whether the RRA or OSB caused the fall in arrivals is disputed (see claims).",
+      "sources": [
+        "src_mig_abc_fc13"
+      ]
+    }
+  ]
+}

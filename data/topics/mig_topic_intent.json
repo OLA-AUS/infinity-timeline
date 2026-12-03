@@ -227,6 +227,41 @@
           "direction": "for",
           "relevance": 0.7,
           "note": "Teixeira (2024) describes the 2002 premise as the 'inevitable rise of the nonwhite population, which was heavily Democratic'. Claimant's own retrospective; partisan repost site. (Teixeira's first answer)"
+        },
+        {
+          "id": "mig_claim_edm_premise_ev3",
+          "sourceId": "src_mig_teixeira20",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Co-author restates the 2002 thesis: minority voters' share 'goes up by about two percentage points every four years'. This documents a published forecast, not a plan. Claimant's own source. (section 'The Real Nature of the Obama Coalition')"
+        },
+        {
+          "id": "mig_claim_edm_premise_ev4",
+          "sourceId": "src_mig_judis15",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Judis confirms he had forecast this: 'At the time, some commentators, including me, hailed the onset of an enduring Democratic majority.' Documents a forecast, not a plan. (paragraph 5)"
+        },
+        {
+          "id": "mig_claim_edm_premise_ev5",
+          "sourceId": "src_mig_judis15",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Co-author's 2015 qualification: the advantages 'are being severely undermined by two trends', namely white working-class and middle-class shifts toward Republicans. (paragraphs 6–7)"
+        },
+        {
+          "id": "mig_claim_edm_premise_ev6",
+          "sourceId": "src_mig_teixeira20",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "The book required a broad coalition: 'including many voters drawn from the white working class'. Teixeira calls 'demographics are destiny' a bowdlerization of the thesis. (introduction)"
+        },
+        {
+          "id": "mig_claim_edm_premise_ev7",
+          "sourceId": "src_mig_fukuyama20",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Independent critic, on the 2020 results: 'The mistake made by many Democrats was to think that identity categories determine political preferences.' (paragraphs 5–7)"
         }
       ]
     },
@@ -298,6 +333,130 @@
           "direction": "for",
           "relevance": 0.5,
           "note": "A co-author of the premise source concedes that minority working-class voting moved. (Klein introduction)"
+        },
+        {
+          "id": "mig_claim_vote_not_uniform_ev4",
+          "sourceId": "mig_s_pew_vv2024",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "'These shifts were largely the result of differences in which voters turned out in the 2020 and 2024 elections.' Harris still won Hispanic voters narrowly, so a Democratic lean persisted. (Overview, turnout section)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_neather",
+      "parentClaimId": "mig_claim_plot",
+      "stance": "refines",
+      "text": "The Labour government's 2000-era expansion of labour migration was mainly aimed at skills shortages but also had a subsidiary political purpose of increasing diversity.",
+      "claimant": {
+        "id": "claimant_andrew_neather",
+        "name": "Andrew Neather",
+        "kind": "person",
+        "description": "Former speechwriter for Labour ministers, writing as an Evening Standard columnist in October 2009 (as quoted by The Spectator).",
+        "source": "src_mig_neather_spec"
+      },
+      "madeAt": 2009,
+      "steelman": "Neather was an insider who drafted a 2000 ministerial speech on the subject, and he wrote in favour of immigration, so he had no motive to invent a political motive. Even in his clarification he still says a subsidiary political purpose came up in several discussions.",
+      "falsifiableBy": "Release of the unredacted 2000 Performance and Innovation Unit drafts or ministerial papers showing no diversity-related political objective, or on-record denials by the ministers and officials Neather refers to.",
+      "evidence": [
+        {
+          "id": "mig_claim_neather_ev1",
+          "sourceId": "src_mig_neather_spec",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Neather: 'there was also a subsidiary political purpose to it – boosting diversity and undermining the Right's opposition to multiculturalism.' One insider's recollection; it documents a premise, not a plan. (Hoskin, para. 3, quoting Neather's clarification column)"
+        },
+        {
+          "id": "mig_claim_neather_ev2",
+          "sourceId": "src_mig_neather_spec",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Neather: 'Multiculturalism was not the primary point of the report or the speech. The main goal was to allow in more migrant workers.' Same claimant; not independent. (Hoskin, para. 3, quoting Neather's clarification column)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_majmin",
+      "parentClaimId": "mig_claim_camus",
+      "stance": "refines",
+      "text": "Under official race and Hispanic-origin classifications, the non-Hispanic white share of the US population is projected to fall below half, making the US a 'plurality nation' within the next half century.",
+      "claimant": {
+        "id": "claimant_u_s_census_bureau",
+        "name": "U.S. Census Bureau",
+        "kind": "government",
+        "description": "Federal statistical agency; 2012 national projections, quoting acting director Thomas L. Mesenbourg.",
+        "source": "src_mig_census12"
+      },
+      "madeAt": 2012,
+      "steelman": "Official cohort-component projections using recorded fertility, mortality and migration show the non-Hispanic white population peaking and then declining in absolute numbers, while other groups grow. That is a measurable change in composition, whatever its causes or merits.",
+      "falsifiableBy": "Later Census Bureau projections or decennial counts showing the non-Hispanic white share staying above 50% past the projected crossover, or the crossover disappearing under alternative classifications of people with mixed ancestry.",
+      "evidence": [
+        {
+          "id": "mig_claim_majmin_ev1",
+          "sourceId": "src_mig_census12",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Mesenbourg: 'the U.S. will become a plurality nation, where the non-Hispanic white population remains the largest single group, but no group is in the majority.' Demographic claim only; says nothing about intent. (CB12-243, para. 2)"
+        },
+        {
+          "id": "mig_claim_majmin_ev2",
+          "sourceId": "src_mig_census12",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Projects the non-Hispanic white population to peak in 2024 at 199.6 million and then fall by nearly 20.6 million to 2060. This is a projection, not a count. (CB12-243, 'A More Diverse Nation')"
+        },
+        {
+          "id": "mig_claim_majmin_ev3",
+          "sourceId": "src_mig_census12",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The Bureau notes population growth is projected 'much more slowly' than in the 2008/2009 set because of lower births and net migration, which shows the projections are revised as assumptions change. (CB12-243, para. 3)"
+        },
+        {
+          "id": "mig_claim_majmin_ev4",
+          "sourceId": "src_mig_alba18",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Alba argues the projected crossover depends on counting most mixed minority-white people as minority: \"Without this classification, however, the emergence of a majority-minority society by 2060 is far from certain.\" (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "mig_claim_notdestiny",
+      "parentClaimId": "mig_claim_edm_premise",
+      "stance": "opposes",
+      "text": "Demographic change does not reliably translate into a durable partisan payoff, because group identity does not determine vote choice and minority and immigrant voters can shift between parties.",
+      "claimant": {
+        "id": "claimant_francis_fukuyama",
+        "name": "Francis Fukuyama",
+        "kind": "person",
+        "description": "Political scientist, Stanford Center on Democracy, Development and the Rule of Law; chairman of American Purpose's editorial board (per the essay byline).",
+        "source": "src_mig_fukuyama20"
+      },
+      "madeAt": 2020,
+      "steelman": "The 2020 down-ballot results and gains for Republicans among Hispanic and other minority voters show that identity categories are only one input into vote choice. Even the forecast's own authors concede that it depended on persuasion and coalition-building, not on population counts.",
+      "falsifiableBy": "Sustained validated-voter evidence (e.g. Pew, Catalist) that rising minority shares of the electorate produce stable, cumulative Democratic margins across several cycles regardless of campaigns or issues.",
+      "evidence": [
+        {
+          "id": "mig_claim_notdestiny_ev1",
+          "sourceId": "src_mig_fukuyama20",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Claimant's own argument: Hispanics were 'more worried about the Democrats' lurch to the left on economic policy' than Republican immigration stances. Not independent. (paragraph 6)"
+        },
+        {
+          "id": "mig_claim_notdestiny_ev2",
+          "sourceId": "src_mig_judis15",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Co-author of the original forecast: 'the Democratic advantage of several years ago is gone.' (closing section)"
+        },
+        {
+          "id": "mig_claim_notdestiny_ev3",
+          "sourceId": "src_mig_teixeira20",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Teixeira maintains part of the thesis: 'Demographic changes really do favor Democrats—to an extent.' (section 'The Real Nature of the Obama Coalition')"
         }
       ]
     }

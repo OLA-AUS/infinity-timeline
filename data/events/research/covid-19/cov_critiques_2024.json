@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_critiques_2024",
+  "title": "Published critiques of the market papers (2024)",
+  "summary": "In 2024 statisticians Stoyan and Chiu (JRSS-A) and physicist Weissman (JRSS-A) challenged the spatial statistics behind the market-epicenter claim; Lv et al. (Virus Evolution) argued for early evolutionary continuity. The natural-origin authors published replies.",
+  "field": "science",
+  "date": {
+    "earliest": 2024.040984,
+    "latest": 2024.218579,
+    "best": 2024.129781,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_stoyan_chiu",
+      "src_cov_weissman",
+      "src_cov_lv",
+      "src_cov_debarre_reply",
+      "src_cov_centrality"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "links": [
+    {
+      "to": "cov_worobey_pekar_2022",
+      "type": "response_to",
+      "note": "2024 critiques target the 2022 market papers.",
+      "sources": [
+        "src_cov_stoyan_chiu"
+      ]
+    }
+  ],
+  "place": "journals / preprints",
+  "dateNote": "Stoyan & Chiu 16 Jan 2024; Weissman 20 Mar 2024; Lv et al. 5 Mar 2024; Débarre/Worobey replies 2024.",
+  "tags": [
+    "critique",
+    "statistics",
+    "lineage"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-03"
+  }
+}
