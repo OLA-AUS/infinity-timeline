@@ -162,6 +162,15 @@ function sourceFile(s, researchedAt) {
  * Convert bundles to data files. Returns { files: Map<path, object>, problems: string[] }.
  * Anything that can't be converted cleanly is listed in `problems`, never silently dropped.
  */
+/**
+ * Research chats write the direction of a piece of evidence in several ways ("for"/"against",
+ * "supports"/"opposes", sometimes "contradicts"). Anything that argues against the claim is
+ * "against"; everything else, including "refines" and "mixed", is filed as "for".
+ */
+export function evidenceDirection(d) {
+  return /^(against|opposes|oppose|contradicts|refutes|undermines)$/i.test(String(d ?? '').trim()) ? 'against' : 'for';
+}
+
 export function convertBundles(bundles, { sameEvents = [] } = {}) {
   const files = new Map();
   const problems = [];
@@ -296,7 +305,7 @@ export function convertBundles(bundles, { sameEvents = [] } = {}) {
             .map((x, i) => ({
               id: `${c.id}_ev${i + 1}`,
               sourceId: x.sourceId,
-              direction: x.direction === 'against' ? 'against' : 'for',
+              direction: evidenceDirection(x.direction),
               relevance: Math.max(0, Math.min(1, Number(x.relevance) || 0.5)),
               // A relevance written in words (not 0–1) is kept at the front of the note, not lost.
               note: [typeof x.relevance === 'string' && !Number.isFinite(Number(x.relevance)) ? `${x.relevance.trim().replace(/[.:]?$/, ':')}` : '', x.note, x.locator ? `(${x.locator})` : ''].filter(Boolean).join(' '),

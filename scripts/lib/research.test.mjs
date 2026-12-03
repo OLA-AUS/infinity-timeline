@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { bundleFolder, claimantId, convertBundles, mergeBundleVersions, repairBundleText, toFuzzyDate } from './research.mjs';
+import { bundleFolder, claimantId, convertBundles, evidenceDirection, mergeBundleVersions, repairBundleText, toFuzzyDate } from './research.mjs';
 import { checkEvent, checkSource, checkTopic, checkGroup } from './validate.mjs';
 
 // A tiny made-up bundle in the research-prompt format (not real data).
@@ -91,6 +91,13 @@ describe('research bundles → data files', () => {
     expect(files.get('data/groups/grp.json').eventIds).toEqual(['ev_decree', 'ev_city', 'ev_more']);
     expect(files.get('data/events/research/test-bundle-2/ev_more.json').links[0].to).toBe('ev_decree');
     expect(bundleFolder('Test Bundle 2')).toBe('test-bundle-2');
+  });
+});
+
+describe('evidence direction', () => {
+  it('files "opposes" and its variants as against, everything else as for', () => {
+    for (const d of ['against', 'opposes', 'Opposes', ' contradicts ', 'refutes']) expect(evidenceDirection(d)).toBe('against');
+    for (const d of ['for', 'supports', 'refines', 'mixed', undefined, '']) expect(evidenceDirection(d)).toBe('for');
   });
 });
 
