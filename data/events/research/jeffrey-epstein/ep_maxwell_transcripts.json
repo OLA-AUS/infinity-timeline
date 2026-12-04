@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_maxwell_transcripts",
+  "title": "DOJ releases Maxwell interview transcripts",
+  "summary": "Ghislaine Maxwell told Deputy AG Todd Blanche she did not believe Epstein died by suicide, while saying she had no firsthand knowledge and no reason to think he was killed to protect powerful people.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.638356,
+    "latest": 2025.641096,
+    "best": 2025.639726,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_axios_maxwell_2025"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_death"
+  ],
+  "place": "Washington, D.C.",
+  "dateNote": "Interview over two days in July 2025; transcripts released 22 Aug 2025.",
+  "tags": [
+    "maxwell"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

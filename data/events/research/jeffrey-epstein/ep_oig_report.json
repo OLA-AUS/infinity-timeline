@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_oig_report",
+  "title": "DOJ Inspector General report on Epstein's custody",
+  "summary": "The OIG found numerous and serious failures by MCC staff, including no cellmate, no rounds or counts, falsified records, excess linens and a failed camera system. It found no evidence contradicting the FBI's no-criminality determination and made eight recommendations.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.484932,
+    "latest": 2023.487671,
+    "best": 2023.486301,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_oig_2023",
+      "src_ep_oig_release_2023"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_death"
+  ],
+  "links": [
+    {
+      "to": "ep_death",
+      "type": "response_to",
+      "note": "Opened on BOP notice of the death.",
+      "sources": [
+        "src_ep_oig_2023"
+      ]
+    }
+  ],
+  "place": "Washington, D.C.",
+  "dateNote": "Released 27 Jun 2023 (OIG press release); report cover dated June 2023.",
+  "tags": [
+    "official-finding"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

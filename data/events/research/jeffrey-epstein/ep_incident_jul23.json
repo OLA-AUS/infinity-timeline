@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_incident_jul23",
+  "title": "Epstein found with neck injuries in his cell",
+  "summary": "At 1:27 a.m. officers found Epstein with an orange cloth around his neck; his cellmate said Epstein had tried to hang himself, while Epstein first said the cellmate tried to kill him and later said he did not remember. MCC's own investigation (2 Aug) found insufficient evidence either way.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019.556164,
+    "latest": 2019.558904,
+    "best": 2019.557534,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_oig_2023"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_death"
+  ],
+  "links": [
+    {
+      "to": "ep_suicide_watch",
+      "type": "led_to",
+      "note": "OIG: placed on suicide watch after the incident.",
+      "sources": [
+        "src_ep_oig_2023"
+      ]
+    }
+  ],
+  "place": "Metropolitan Correctional Center, New York",
+  "dateNote": "OIG timeline p. 16.",
+  "tags": [
+    "custody",
+    "cellmate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

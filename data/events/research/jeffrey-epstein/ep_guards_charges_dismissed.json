@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_guards_charges_dismissed",
+  "title": "Charges against Noel and Thomas dismissed",
+  "summary": "After prosecutors found the DPA terms fulfilled, the court entered a nolle prosequi order dismissing all charges; no conviction was entered. SDNY declined to prosecute other SHU staff who also falsely certified records.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.947945,
+    "latest": 2021.950685,
+    "best": 2021.949315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_oig_2023"
+    ]
+  },
+  "topicIds": [],
+  "place": "S.D.N.Y.",
+  "dateNote": "OIG p. 6.",
+  "tags": [
+    "prosecution",
+    "guards"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

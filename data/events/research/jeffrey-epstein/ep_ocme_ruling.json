@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_ocme_ruling",
+  "title": "NYC medical examiner rules suicide by hanging",
+  "summary": "After an autopsy on 11 Aug, the NYC Office of Chief Medical Examiner determined the cause of death was hanging and the manner suicide. Toxicology found no medications or illegal substances.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2019.621918,
+    "latest": 2019.624658,
+    "best": 2019.623288,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_npr_ocme_2019",
+      "src_ep_oig_2023",
+      "src_ep_cnn_2019",
+      "src_ep_fbi_memo_2025"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_death"
+  ],
+  "links": [
+    {
+      "to": "ep_death",
+      "type": "response_to",
+      "note": "Ruling on cause and manner of death.",
+      "sources": [
+        "src_ep_oig_2023"
+      ]
+    }
+  ],
+  "place": "New York City",
+  "dateNote": "Announced Friday 16 Aug 2019 (NPR; AP). The autopsy was on 11 Aug. The FBI memo's \"August 19, 2019 autopsy findings\" is not confirmed by these reports.",
+  "tags": [
+    "autopsy",
+    "official-finding"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

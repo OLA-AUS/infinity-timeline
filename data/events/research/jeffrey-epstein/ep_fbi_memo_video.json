@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_fbi_memo_video",
+  "title": "DOJ/FBI memo concludes suicide and releases SHU video",
+  "summary": "A two-page DOJ/FBI memo concluded Epstein died by suicide and released 'raw' and 'enhanced' footage of the SHU common area. It said nobody entered any SHU tier from about 10:40 pm to about 6:30 am.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.512329,
+    "latest": 2025.515068,
+    "best": 2025.513699,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_fbi_memo_2025",
+      "src_ep_house_2026"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_death"
+  ],
+  "place": "Washington, D.C.",
+  "dateNote": "Memo undated; House report dates it 7 Jul 2025.",
+  "tags": [
+    "official-finding",
+    "video"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_bondi_reset",
+  "title": "AG Bondi attributes the 'missing minute' to a nightly reset",
+  "summary": "Attorney General Pam Bondi said the jump near midnight occurred because the old system reset every night. FBI documents later showed this was an untested theory of an FBI video specialist.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.515068,
+    "latest": 2025.517808,
+    "best": 2025.516438,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_cbs_minute_2026"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_death"
+  ],
+  "links": [
+    {
+      "to": "ep_fbi_memo_video",
+      "type": "response_to",
+      "note": "Explained the gap in the released video.",
+      "sources": [
+        "src_ep_cbs_minute_2026"
+      ]
+    }
+  ],
+  "dateNote": "Per CBS (Feb 2026).",
+  "tags": [
+    "video",
+    "missing-minute"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

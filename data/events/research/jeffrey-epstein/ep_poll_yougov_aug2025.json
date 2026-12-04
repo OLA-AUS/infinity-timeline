@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_poll_yougov_aug2025",
+  "title": "Economist/YouGov poll: 50% believe Epstein was murdered",
+  "summary": "Of 1,702 U.S. adult citizens polled on 1-4 Aug 2025, 50% said Epstein was murdered and 16% that he died by suicide.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.580822,
+    "latest": 2025.583562,
+    "best": 2025.582192,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_yougov_2025"
+    ]
+  },
+  "end": {
+    "earliest": 2025.589041,
+    "latest": 2025.591781,
+    "best": 2025.590411,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_yougov_2025"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_death"
+  ],
+  "place": "United States",
+  "dateNote": "Fieldwork 1-4 Aug; published 5 Aug 2025. Earlier YouGov polls (8-9 Jul 2025: 39% murdered; Yahoo/YouGov 24-28 Jul: 47%) were seen only in snippets.",
+  "tags": [
+    "poll"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

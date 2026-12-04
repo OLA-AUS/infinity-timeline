@@ -1,0 +1,474 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "ep_topic_death",
+  "title": "Did Epstein kill himself?",
+  "question": "Was Jeffrey Epstein's death at MCC New York on 10 Aug 2019 a suicide, as officially ruled, or a homicide?",
+  "summary": "Every official body that has ruled found suicide or no evidence of anyone else's involvement, and a 2026 House majority report did not disprove that. Challengers, chiefly pathologists using material from Epstein's brother, cite the neck injuries and the custody and video failures that both sides accept.",
+  "eventIds": [
+    "ep_incident_jul23",
+    "ep_cellmate_transferred",
+    "ep_death",
+    "ep_ocme_ruling",
+    "ep_baden_fox",
+    "ep_oig_report",
+    "ep_fbi_memo_video",
+    "ep_bondi_reset",
+    "ep_wired_metadata",
+    "ep_cbs_video_analysis",
+    "ep_maxwell_transcripts",
+    "ep_poll_yougov_aug2025",
+    "ep_fbi_video_docs_2026",
+    "ep_freeman_presentation",
+    "ep_house_oversight_report_2026"
+  ],
+  "claims": [
+    {
+      "id": "ep_claim_suicide",
+      "text": "Epstein died by suicide by hanging.",
+      "claimant": {
+        "id": "claimant_nyc_office_of_chief_medical_examiner_dr_barbara_sampson",
+        "name": "NYC Office of Chief Medical Examiner (Dr Barbara Sampson)",
+        "kind": "institution",
+        "description": "City agency that performed the autopsy on 11 Aug 2019.",
+        "source": "src_ep_cnn_2019"
+      },
+      "madeAt": 2019,
+      "steelman": "No defensive wounds, fingernail debris or knuckle bruising; a locked cell; no one seen entering the tier; three inmates with line of sight saw no one enter; nooses from excess linen in the cell; a prior possible attempt.",
+      "falsifiableBy": "Forensic evidence of a struggle or third-party DNA, video or credible witnesses showing entry between about 10:40 p.m. and 6:30 a.m., or an independent review reversing the manner of death.",
+      "evidence": [
+        {
+          "id": "ep_claim_suicide_ev1",
+          "sourceId": "src_ep_cnn_2019",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Sampson: 'cause of Mr. Epstein's death was hanging and the manner of death was suicide. We stand by that determination.' (Sampson statement)"
+        },
+        {
+          "id": "ep_claim_suicide_ev2",
+          "sourceId": "src_ep_oig_2023",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "ME told OIG injuries were 'consistent with suicide by hanging' with 'no evidence of defensive wounds'. (Exec. Summary p. iii) Also: Staff and 'three interviewed inmates with a direct line of sight' said no one entered or exited his cell. (Ch. 1 p. 3)"
+        },
+        {
+          "id": "ep_claim_suicide_ev3",
+          "sourceId": "src_ep_nyt_freeman_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "NYT: circumstances point 'overwhelmingly to suicide'; investigations found no evidence 'that anyone other than Epstein had a hand in it.' (para 6)"
+        },
+        {
+          "id": "ep_claim_suicide_ev4",
+          "sourceId": "src_ep_nyt_freeman_2026",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Pathologists who saw some photos 'agreed that the mark on Epstein's neck was atypical for a hanging'. (para 7)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_oig_no_contrary",
+      "parentClaimId": "ep_claim_suicide",
+      "stance": "supports",
+      "text": "The OIG found no evidence contradicting the FBI's determination of no criminality in how Epstein died.",
+      "claimant": {
+        "id": "claimant_doj_office_of_the_inspector_general",
+        "name": "DOJ Office of the Inspector General",
+        "kind": "government",
+        "description": "DOJ watchdog; report 23-085, June 2023.",
+        "source": "src_ep_oig_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "54 witnesses and over 127,000 documents produced no credible information of anyone else's involvement; SHU access needed multiple locked doors and limited keys.",
+      "falsifiableBy": "FBI records or forensic results showing a third party present, or evidence that SHU doors or keys were compromised that night.",
+      "evidence": [
+        {
+          "id": "ep_claim_oig_no_contrary_ev1",
+          "sourceId": "src_ep_oig_2023",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'we did not uncover evidence contradicting the FBI's determination regarding the absence of criminality in connection with how Epstein died.' (Exec. Summary p. iii)"
+        },
+        {
+          "id": "ep_claim_oig_no_contrary_ev2",
+          "sourceId": "src_ep_oig_2023",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "'Epstein's cell door, however, was not in the camera's field of view.' (Exec. Summary p. iii) Also: L Tier camera was 'working and transmitting live video, the video was not being recorded.' (p. 3 fn 3)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_fbi_2025",
+      "parentClaimId": "ep_claim_suicide",
+      "stance": "supports",
+      "text": "FBI investigators concluded Epstein committed suicide, and SHU video shows nobody entered any tier overnight.",
+      "claimant": {
+        "id": "claimant_u_s_department_of_justice_and_fbi",
+        "name": "U.S. Department of Justice and FBI",
+        "kind": "government",
+        "description": "Joint memo with video release, Jul 2025.",
+        "source": "src_ep_fbi_memo_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "The common area is the only route to the tiers, and the FBI's review saw no one enter any tier between about 10:40 pm and 6:30 am.",
+      "falsifiableBy": "Original DVR footage showing entry to the L Tier staircase, or a route to the tier outside the camera's view.",
+      "evidence": [
+        {
+          "id": "ep_claim_fbi_2025_ev1",
+          "sourceId": "src_ep_fbi_memo_2025",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "FBI review confirmed that until around 6:30 am 'nobody entered any of the tiers in the SHU.' (p. 2 para 2)"
+        },
+        {
+          "id": "ep_claim_fbi_2025_ev2",
+          "sourceId": "src_ep_cbs_video_2025",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Expert Jim Stafford: no one reaching 'the stair up to his room — without being seen is false.' ('The FBI claimed' section)"
+        },
+        {
+          "id": "ep_claim_fbi_2025_ev3",
+          "sourceId": "src_ep_house_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Committee evidence 'did not disprove the finding' of a death 'in a manner reflecting suicide.' (Exec. Summary pp. 6-7)"
+        },
+        {
+          "id": "ep_claim_fbi_2025_ev4",
+          "sourceId": "src_ep_house_2026",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Committee 'was unable to definitively dispel certain theories from the testimony it received.' (Exec. Summary p. 6)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_video_edited",
+      "parentClaimId": "ep_claim_fbi_2025",
+      "stance": "opposes",
+      "text": "The 'raw' video released in 2025 was not a direct export but a processed, stitched file with footage trimmed.",
+      "claimant": {
+        "id": "claimant_wired_as_reported_by_cbs_news",
+        "name": "Wired (as reported by CBS News)",
+        "kind": "publication",
+        "description": "Technology magazine; metadata analysis with outside experts, Jul 2025.",
+        "source": "src_ep_cbs_minute_2026"
+      },
+      "madeAt": 2025,
+      "steelman": "FBI documents confirm a screen capture of a copy, merged in Adobe Premiere after conversion, with a 62-second gap, after the master copy was destroyed; the 'raw' label was inaccurate.",
+      "falsifiableBy": "The original NiceVision DVR export with intact metadata showing continuous recording and nothing trimmed.",
+      "evidence": [
+        {
+          "id": "ep_claim_video_edited_ev1",
+          "sourceId": "src_ep_cbs_minute_2026",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "FBI 'had already destroyed its master copy'; capture left 'a gap from 11:58 and 58 seconds, to 12:00.' (paras 5-7) Also: 'Adobe Premiere did not work with the video file format the screen capture was created in.' (final paras)"
+        },
+        {
+          "id": "ep_claim_video_edited_ev2",
+          "sourceId": "src_ep_cbs_video_2025",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "CBS: 'The review doesn't refute the conclusion that Epstein died by suicide.' (intro)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_bondi_reset",
+      "parentClaimId": "ep_claim_video_edited",
+      "stance": "opposes",
+      "text": "The missing minute is a nightly artefact of the old recording system, not an edit.",
+      "claimant": {
+        "id": "claimant_pam_bondi_u_s_attorney_general",
+        "name": "Pam Bondi, U.S. Attorney General",
+        "kind": "person",
+        "description": "Attorney General in 2025; statement of 8 Jul 2025.",
+        "source": "src_ep_cbs_minute_2026"
+      },
+      "madeAt": 2025,
+      "steelman": "An aged DVR may need time to write files, leaving a gap before midnight every night; Bondi attributed this to the BOP.",
+      "falsifiableBy": "Footage from other nights without the gap, or documents showing the gap came from re-recording.",
+      "evidence": [
+        {
+          "id": "ep_claim_bondi_reset_ev1",
+          "sourceId": "src_ep_cbs_minute_2026",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Bondi: 'Every night is reset, so every night should have that same missing minute.' (Bondi quote)"
+        },
+        {
+          "id": "ep_claim_bondi_reset_ev2",
+          "sourceId": "src_ep_cbs_minute_2026",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "'The Video Specialist was unable to test the accuracy of his theory.' (section chief memo)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_orange_figure",
+      "parentClaimId": "ep_claim_fbi_2025",
+      "stance": "opposes",
+      "text": "The orange shape on the stairs at about 10:40 p.m. may be a person in an inmate uniform, not an officer carrying linen.",
+      "claimant": {
+        "id": "claimant_cbs_news_forensic_video_experts",
+        "name": "CBS News (forensic video experts)",
+        "kind": "publication",
+        "description": "CBS analysis, 29 Jul 2025.",
+        "source": "src_ep_cbs_video_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "The OIG's identification of the figure as Noel carrying linen is an inference from poor video, and witnesses have not identified it.",
+      "falsifiableBy": "Better original footage or records establishing who climbed the stairs then.",
+      "evidence": [
+        {
+          "id": "ep_claim_orange_figure_ev1",
+          "sourceId": "src_ep_cbs_video_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Conor McCourt: 'Based on the limited video, it's more likely it's a person in an [orange] uniform.' (orange shape section)"
+        },
+        {
+          "id": "ep_claim_orange_figure_ev2",
+          "sourceId": "src_ep_house_2026",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Neither Noel nor Barr 'could identify the orange figure captured on video'. (Exec. Summary p. 6)"
+        },
+        {
+          "id": "ep_claim_orange_figure_ev3",
+          "sourceId": "src_ep_abc_noel_2026",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Noel 'denied having any role in Epstein's death'. (body)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_homicide",
+      "text": "Epstein's injuries are more consistent with homicidal strangulation than suicidal hanging.",
+      "claimant": {
+        "id": "claimant_dr_michael_baden",
+        "name": "Dr Michael Baden",
+        "kind": "person",
+        "description": "Former NYC medical examiner, Fox News contributor; observed the autopsy for the family; CNN: paid by the Epstein family.",
+        "source": "src_ep_cnn_2019"
+      },
+      "madeAt": 2019,
+      "steelman": "Multiple neck fractures are unusual in hangings; a high-risk inmate went unobserved for hours, his tier camera was not recording, 23 Jul footage was lost, and the 2025 'raw' video was a processed copy.",
+      "falsifiableBy": "Independent pathology review of the full autopsy file confirming hanging, or complete original video and forensics excluding a third party.",
+      "evidence": [
+        {
+          "id": "ep_claim_homicide_ev1",
+          "sourceId": "src_ep_cnn_2019",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Baden: findings 'more consistent with ligature homicidal strangulation.' (para 4)"
+        },
+        {
+          "id": "ep_claim_homicide_ev2",
+          "sourceId": "src_ep_oig_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'SHU staff did not conduct any 30-minute rounds after about 10:40 p.m. on August 9'. (Exec. Summary p. ii)"
+        },
+        {
+          "id": "ep_claim_homicide_ev3",
+          "sourceId": "src_ep_cnn_2019",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Gupta: 'In strangulation, while you can break the hyoid bone, it is less likely to actually break bones in the neck.' (Gupta quote)"
+        },
+        {
+          "id": "ep_claim_homicide_ev4",
+          "sourceId": "src_ep_oig_2023",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "ME cited no fingernail debris, hand marks, knuckle contusions or bruises, 'which would be expected' in strangulation. (Exec. Summary p. iv)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_mark_epstein",
+      "parentClaimId": "ep_claim_homicide",
+      "stance": "supports",
+      "text": "The 2025 video proves nothing; someone already inside the tier could have killed him, and the release is a cover-up.",
+      "claimant": {
+        "id": "claimant_mark_epstein",
+        "name": "Mark Epstein",
+        "kind": "person",
+        "description": "Brother and next of kin; hired Baden; supplied the autopsy file to Freeman.",
+        "source": "src_ep_wpbf_mark_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "The camera covered only the common area, not the cell door or tier interior, so it cannot exclude someone already on the tier.",
+      "falsifiableBy": "Recorded footage of the L Tier interior, or confirmation that all L Tier inmates were locked in all night.",
+      "evidence": [
+        {
+          "id": "ep_claim_mark_epstein_ev1",
+          "sourceId": "src_ep_wpbf_mark_2025",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Mark Epstein says the video 'proves nothing about his brother's death, says inmate could have killed him.' (page description)"
+        },
+        {
+          "id": "ep_claim_mark_epstein_ev2",
+          "sourceId": "src_ep_oig_2023",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Inmates were locked in at about 8 p.m. 'and we found no evidence to the contrary.' (Exec. Summary p. iv)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_freeman",
+      "parentClaimId": "ep_claim_homicide",
+      "stance": "supports",
+      "text": "Autopsy photos show a neck mark and injuries pointing to homicidal strangulation and a struggle.",
+      "claimant": {
+        "id": "claimant_michael_freeman",
+        "name": "Michael Freeman",
+        "kind": "person",
+        "description": "Forensic scientist; not a board-certified forensic pathologist (NYT); file supplied by Mark Epstein.",
+        "source": "src_ep_nyt_freeman_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "The mark was deep, ragged and Y-shaped rather than a smooth line slanting to a peak, and other injuries suggest a struggle the ME did not record.",
+      "falsifiableBy": "Peer review rejecting the analysis on its merits, or the full OCME file showing the marks fit a single hanging.",
+      "evidence": [
+        {
+          "id": "ep_claim_freeman_ev1",
+          "sourceId": "src_ep_nyt_freeman_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Freeman: 'Wait a minute, that doesn't look like a hanging mark.' (para 1)"
+        },
+        {
+          "id": "ep_claim_freeman_ev2",
+          "sourceId": "src_ep_nyt_freeman_2026",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Freeman 'is seeking to publish his findings in a peer-reviewed journal but has been rejected so far.' (para 4)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_maxwell",
+      "parentClaimId": "ep_claim_homicide",
+      "stance": "refines",
+      "text": "Epstein did not die by suicide, but if he was murdered it was an internal jail matter, not a hit to protect powerful people.",
+      "claimant": {
+        "id": "claimant_ghislaine_maxwell",
+        "name": "Ghislaine Maxwell",
+        "kind": "person",
+        "description": "Convicted Dec 2021 (per OIG); interviewed by Deputy AG Blanche with limited immunity.",
+        "source": "src_ep_axios_maxwell_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "She knew Epstein well and says he was not known to be suicidal.",
+      "falsifiableBy": "Evidence that Epstein was suicidal, or of any access to his cell that night.",
+      "evidence": [
+        {
+          "id": "ep_claim_maxwell_ev1",
+          "sourceId": "src_ep_axios_maxwell_2025",
+          "direction": "for",
+          "relevance": 0.2,
+          "note": "'I do not believe he died by suicide, no.' ('What she said')"
+        },
+        {
+          "id": "ep_claim_maxwell_ev2",
+          "sourceId": "src_ep_axios_maxwell_2025",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Maxwell said she had no firsthand knowledge of what happened. ('What she said')"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_institutional_failure",
+      "text": "Negligence, misconduct and job-performance failures by MCC staff left Epstein unmonitored and alone in his cell.",
+      "claimant": {
+        "id": "claimant_doj_office_of_the_inspector_general",
+        "name": "DOJ Office of the Inspector General",
+        "kind": "government",
+        "description": "June 2023 report 23-085.",
+        "source": "src_ep_oig_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "Chronic staffing shortages, overtime, falsified counts, an ignored cellmate directive and broken cameras recur across the BOP; both sides of the cause-of-death dispute accept them, and AG Barr cited 'serious irregularities' within days.",
+      "falsifiableBy": "Records showing rounds and counts were done or a cellmate was assigned on 9 Aug 2019.",
+      "evidence": [
+        {
+          "id": "ep_claim_institutional_failure_ev1",
+          "sourceId": "src_ep_oig_2023",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'The combination of negligence, misconduct, and outright job performance failures documented in this report all contributed to an environment'. (Exec. Summary p. iv) Also: Noel worked a regular shift then 'an overtime shift in the SHU from 12 a.m. to 8 a.m.' (p. 5 fn 4)"
+        },
+        {
+          "id": "ep_claim_institutional_failure_ev2",
+          "sourceId": "src_ep_courthouse_2019",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Indictment alleges Thomas said: 'I messed up, she's not to blame, we didn't do any rounds.' (allegation; charges dismissed) (indictment quotes)"
+        },
+        {
+          "id": "ep_claim_institutional_failure_ev3",
+          "sourceId": "src_ep_house_2026",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'Severe staffing shortages, overworked correctional officers, inadequate training, deficient recordkeeping practices'. (Exec. Summary p. 6)"
+        },
+        {
+          "id": "ep_claim_institutional_failure_ev4",
+          "sourceId": "src_ep_cnn_2019",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Barr 'has said there were \"serious irregularities\" at the facility'. (final para)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_noel_mcc_way",
+      "parentClaimId": "ep_claim_institutional_failure",
+      "stance": "refines",
+      "text": "Counts and rounds were improperly executed because of systemic MCC failures; the falsification was unrelated to the death and not a cover-up.",
+      "claimant": {
+        "id": "claimant_tova_noel",
+        "name": "Tova Noel",
+        "kind": "person",
+        "description": "Former MCC officer; charges dismissed Dec 2021 after a DPA; House interview 18 May 2026.",
+        "source": "src_ep_abc_noel_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "The OIG documented the same failures across MCC staff, and SDNY declined to charge other staff who also falsified records.",
+      "falsifiableBy": "Evidence linking the falsified records to concealment of events concerning the death.",
+      "evidence": [
+        {
+          "id": "ep_claim_noel_mcc_way_ev1",
+          "sourceId": "src_ep_abc_noel_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Noel: counts and rounds 'improperly executed because of severe understaffing, a lack of adequate training'. (quote para)"
+        },
+        {
+          "id": "ep_claim_noel_mcc_way_ev2",
+          "sourceId": "src_ep_oig_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "SDNY declined prosecution for other SHU staff 'who also falsely certified' records. (p. 6)"
+        },
+        {
+          "id": "ep_claim_noel_mcc_way_ev3",
+          "sourceId": "src_ep_abc_noel_2026",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "A search 'latest on Epstein in jail' was made less than an hour before he was found; Noel: 'I don't recall doing that.' (browsing para)"
+        }
+      ]
+    }
+  ]
+}
