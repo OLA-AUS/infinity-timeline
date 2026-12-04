@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_watson_lancet_id_2022",
+  "title": "Watson et al. model estimates deaths averted in first year of COVID-19 vaccination",
+  "summary": "An Imperial College team fitted a transmission model to reported deaths and excess mortality in 185 countries and territories from 8 Dec 2020 to 8 Dec 2021. It estimated 14.4 million deaths averted using reported deaths and 19.8 million using excess deaths.",
+  "field": "science",
+  "date": {
+    "earliest": 2022.473973,
+    "latest": 2022.747945,
+    "best": 2022.610959,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_watson_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_vax_efficacy"
+  ],
+  "place": "London, UK",
+  "dateNote": "Published online 23 June 2022 (per search results); print issue September 2022.",
+  "tags": [
+    "covid-19",
+    "vaccines",
+    "modelling"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

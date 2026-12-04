@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_twitter_files_zweig_2022",
+  "title": "Twitter Files: 'How Twitter Rigged the Covid Debate'",
+  "summary": "David Zweig published a Twitter Files installment arguing that Twitter suppressed true information from doctors and experts that conflicted with government policy. The characterization is Zweig's.",
+  "field": "technology",
+  "date": {
+    "earliest": 2022.983562,
+    "latest": 2022.986301,
+    "best": 2022.984932,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_zweig_fp_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "Online",
+  "tags": [
+    "Twitter Files",
+    "Kulldorff"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

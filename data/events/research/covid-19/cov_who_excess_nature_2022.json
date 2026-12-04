@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_who_excess_nature_2022",
+  "title": "WHO excess-mortality estimates for 2020-21 published in Nature",
+  "summary": "WHO-led authors estimated 14.83 million global excess deaths in 2020-21, 2.74 times the reported COVID-19 deaths. The first release in May 2022 gave about 14.9 million.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2022.950685,
+    "latest": 2022.953425,
+    "best": 2022.952055,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_msemburi_who_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_excess_deaths"
+  ],
+  "place": "Geneva",
+  "dateNote": "Online 14 Dec 2022; print 5 Jan 2023. May 2022 release not opened.",
+  "tags": [
+    "excess mortality",
+    "WHO"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

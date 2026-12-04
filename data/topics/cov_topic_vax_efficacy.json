@@ -15,7 +15,11 @@
     "cov_andrews_nejm_2022",
     "cov_small_ep_2022",
     "cov_gazit_cid_2022",
-    "cov_lancet_reinfection_2023"
+    "cov_lancet_reinfection_2023",
+    "cov_fda_eua_pfizer_2020",
+    "cov_watson_lancet_id_2022",
+    "cov_eu_dcc_regulation_2021",
+    "cov_bozio_mmwr_2021"
   ],
   "claims": [
     {
@@ -52,6 +56,13 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "Preprint: interval for 75 or older ran from -13.1% to 100.0%. (Sec 4.2)"
+        },
+        {
+          "id": "cov_claim_eff_root_ev4",
+          "sourceId": "src_cov_pho_polack",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Same trial. In the 65+ group with comorbidities, efficacy was 91.7% (CI 44.2-99.8). Efficacy against severe disease at least 7 days after dose 2 (modified ITT) was 75.0% (CI -152.6 to 99.5). Transmission was not measured. (One-minute summary, p. 1)"
         }
       ]
     },
@@ -137,6 +148,13 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "'did reduce transmission in earlier variants' (verdict)"
+        },
+        {
+          "id": "cov_claim_eff_transmission_lie_ev5",
+          "sourceId": "src_cov_pho_polack",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "The trial had no transmission endpoint. (p. 1)"
         }
       ]
     },
@@ -247,6 +265,36 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "BA.1 re-infection protection 45·3% (UI 17·3–76·1). (Findings)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_lives_saved_watson",
+      "text": "Vaccination averted an estimated 14.4 million (reported deaths) or 19.8 million (excess deaths) COVID-19 deaths in its first year.",
+      "claimant": {
+        "id": "claimant_oliver_j_watson_and_colleagues_imperial_college_london",
+        "name": "Oliver J Watson and colleagues, Imperial College London",
+        "kind": "institution",
+        "description": "Infectious-disease modellers",
+        "source": "src_cov_watson_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "The model was fitted to two separate mortality series in 185 countries and territories.",
+      "falsifiableBy": "Counterfactual analyses using observed vaccine effectiveness that show far fewer deaths averted.",
+      "evidence": [
+        {
+          "id": "cov_claim_lives_saved_watson_ev1",
+          "sourceId": "src_cov_watson_2022",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Modelling, not measurement. The counterfactual is no vaccination. Estimates: 14.4m (CrI 13.7-15.9) and 19.8m (CrI 19.1-20.4). Funders include WHO, Gavi and the Gates Foundation. (Summary, Findings)"
+        },
+        {
+          "id": "cov_claim_lives_saved_watson_ev2",
+          "sourceId": "src_cov_watson_2022",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Authors' own caveat: estimates are 'further challenged by the incomplete picture of the COVID-19 pandemic that is obtained from reported deaths'. No independent critique was opened. (Discussion)"
         }
       ]
     }

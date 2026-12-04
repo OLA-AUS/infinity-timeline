@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_elgazzar_withdrawal_2021",
+  "title": "Research Square withdraws Elgazzar ivermectin preprint",
+  "summary": "The preprint, which had reported large mortality reductions, was withdrawn citing ethical concerns after Jack Lawrence, Nick Brown and Gideon Meyerowitz-Katz alleged plagiarism and duplicated patient records. Elgazzar told Nature he had no chance to respond (Nature report not opened).",
+  "field": "medicine",
+  "date": {
+    "earliest": 2021.531507,
+    "latest": 2021.534247,
+    "best": 2021.532877,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_medicalbrief_elgazzar_2021"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_early_treatment"
+  ],
+  "dateNote": "Research Square editor-in-chief Michele Avissar-Whiting's 14 July 2021 statement and Nick Brown's blog timeline give 14 July (per the Diagnostics correction, PMC8700493, search excerpt); MedicalBrief/Guardian's 'Thursday 15 July' reflects reporting date.",
+  "tags": [
+    "ivermectin",
+    "preprint",
+    "withdrawal"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

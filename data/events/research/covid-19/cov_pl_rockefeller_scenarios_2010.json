@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_pl_rockefeller_scenarios_2010",
+  "title": "Rockefeller Foundation scenario report including 'Lock Step'",
+  "summary": "A Rockefeller Foundation report set out four hypothetical futures. One, 'Lock Step', includes an influenza pandemic and lockdowns.",
+  "field": "politics",
+  "date": {
+    "earliest": 2010,
+    "latest": 2011,
+    "best": 2010.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cov_pl_politifact_rockefeller_2021"
+    ]
+  },
+  "topicIds": [
+    "cov_pl_topic_planned"
+  ],
+  "dateNote": "Snippets give May 2010 (with Global Business Network), not seen in the opened text.",
+  "tags": [
+    "scenario planning",
+    "cited by proponents"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

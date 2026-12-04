@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_apter_fda_settlement_2024",
+  "title": "FDA settles Apter v. HHS over ivermectin posts",
+  "summary": "The FDA agreed to retire its ivermectin consumer update and delete related posts. It denied wrongdoing and kept its view of the evidence.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.218579,
+    "latest": 2024.237705,
+    "best": 2024.228142,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cnn_apter_settlement_2024"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_early_treatment"
+  ],
+  "place": "Texas, USA (federal court)",
+  "dateNote": "CNN reported 27 Mar 2024; other outlets give 21-22 Mar (not opened).",
+  "tags": [
+    "ivermectin",
+    "FDA",
+    "settlement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

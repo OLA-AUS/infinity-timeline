@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_malhotra_jir_2022",
+  "title": "Malhotra calls for pause of mRNA vaccination",
+  "summary": "Cardiologist Aseem Malhotra published a narrative review arguing that mRNA vaccine harms were underestimated. He called for policies to be paused and reappraised.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2022.734247,
+    "latest": 2022.736986,
+    "best": 2022.735616,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_malhotra_jir_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_excess_deaths",
+    "cov_topic_vax_safety"
+  ],
+  "place": "London, UK",
+  "tags": [
+    "vaccine safety"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

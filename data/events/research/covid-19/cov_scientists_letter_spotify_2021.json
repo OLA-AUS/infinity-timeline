@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_scientists_letter_spotify_2021",
+  "title": "Scientists' letter asks Spotify to act on Rogan",
+  "summary": "Per CNBC (14 Jan 2022; opened by the enricher, not in sources), 270 science and health professionals wrote to Spotify about Rogan's 31 Dec 2021 episode with Robert Malone. They asked Spotify to establish a clear, public policy on misinformation.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2021.915068,
+    "latest": 2022.084932,
+    "best": 2022,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_npr_spotify_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "Online",
+  "dateNote": "CNBC (14 Jan 2022) puts the letter in January 2022. NPR's 'In December' appears to refer to the date of the 31 Dec episode. Deadline gives 12 Jan 2022 (search snippet only).",
+  "tags": [
+    "Spotify",
+    "open letter"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

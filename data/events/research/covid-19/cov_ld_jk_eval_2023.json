@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_jk_eval_2023",
+  "title": "Independent Evaluation of the JobKeeper Payment delivered",
+  "summary": "The evaluation found JobKeeper preserved roughly 300,000-800,000 jobs and gave value for money. It said the flat rate, late timing, exclusions and lack of a public register reduced its effectiveness.",
+  "field": "economics",
+  "date": {
+    "earliest": 2023.739726,
+    "latest": 2023.832877,
+    "best": 2023.786301,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_tsy_eval_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_jobkeeper"
+  ],
+  "links": [
+    {
+      "to": "cov_ld_jk_announce_2020",
+      "type": "response_to",
+      "note": "Evaluation of the scheme.",
+      "sources": [
+        "src_cov_ld_tsy_eval_2023"
+      ]
+    }
+  ],
+  "place": "Canberra, Australia",
+  "dateNote": "Dated 28 Sep 2023; URL suggests Oct 2023 publication.",
+  "tags": [
+    "jobkeeper",
+    "evaluation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

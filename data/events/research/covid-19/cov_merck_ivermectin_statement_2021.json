@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_merck_ivermectin_statement_2021",
+  "title": "Merck issues statement on ivermectin for COVID-19",
+  "summary": "Merck, which makes ivermectin, issued a statement setting out its position on using the drug for COVID-19.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2021.093151,
+    "latest": 2021.09589,
+    "best": 2021.094521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_merck_ivermectin_2021"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_early_treatment"
+  ],
+  "place": "Kenilworth, New Jersey, USA",
+  "tags": [
+    "ivermectin",
+    "Merck"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

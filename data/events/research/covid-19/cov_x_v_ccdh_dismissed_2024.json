@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_x_v_ccdh_dismissed_2024",
+  "title": "Court dismisses X Corp's suit against CCDH",
+  "summary": "A federal judge dismissed X Corp's lawsuit against CCDH, finding the suit aimed to punish the group's criticism. X said it would appeal.",
+  "field": "technology",
+  "date": {
+    "earliest": 2024.163934,
+    "latest": 2024.248634,
+    "best": 2024.206284,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_cbs_x_ccdh_2024"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "San Francisco (N.D. Cal.)",
+  "dateNote": "NPR (25 Mar 2024; opened by the enricher, not in sources) reports that Judge Charles Breyer dismissed the suit on 25 Mar 2024, writing that the case 'is about punishing the Defendants for their speech'. CCDH won under California's anti-SLAPP law, which leaves X liable for CCDH's legal fees. The CBS page opened here showed only the headline.",
+  "tags": [
+    "CCDH",
+    "X Corp",
+    "anti-SLAPP"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

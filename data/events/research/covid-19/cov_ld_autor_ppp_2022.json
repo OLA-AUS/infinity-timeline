@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_autor_ppp_2022",
+  "title": "Autor et al. evaluate where PPP money went",
+  "summary": "The paper estimated that PPP preserved 2 to 3 million job-years at a high cost per job-year. It found most loan dollars went to business owners and shareholders, and that the benefits were concentrated in high-income households.",
+  "field": "economics",
+  "date": {
+    "earliest": 2022,
+    "latest": 2022.084932,
+    "best": 2022.042466,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_autor_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_small_vs_large"
+  ],
+  "place": "United States",
+  "dateNote": "NBER Working Paper 29669, January 2022; journal version 2022.",
+  "tags": [
+    "PPP",
+    "evaluation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

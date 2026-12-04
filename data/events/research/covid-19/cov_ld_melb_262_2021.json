@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_melb_262_2021",
+  "title": "Melbourne's sixth lockdown ends (262 days total, per news agencies)",
+  "summary": "Victoria announced the end of Melbourne's stay-at-home orders as vaccination targets neared. News agencies counted six lockdowns totalling 262 days since March 2020.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.791781,
+    "latest": 2021.808219,
+    "best": 2021.8,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_aljazeera_melb_2021"
+    ]
+  },
+  "topicIds": [],
+  "place": "Melbourne, Australia",
+  "dateNote": "Announced 17 Oct 2021; the Al Jazeera summary says the lockdown ends 'this week'. The 262-day figure is the agencies' own count; no official count or definition found.",
+  "tags": [
+    "lockdown",
+    "Victoria"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

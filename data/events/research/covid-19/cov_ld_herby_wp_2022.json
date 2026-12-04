@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_herby_wp_2022",
+  "title": "Herby, Jonung and Hanke lockdown meta-analysis released",
+  "summary": "A working paper in a Johns Hopkins institute series estimated that lockdowns in Europe and the US cut COVID-19 mortality by 0.2% on average (stringency-index studies). It called for lockdowns to be rejected as a policy tool.",
+  "field": "economics",
+  "date": {
+    "earliest": 2022,
+    "latest": 2022.084932,
+    "best": 2022.042466,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_herby_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_lockdowns_net"
+  ],
+  "place": "Baltimore, United States",
+  "dateNote": "Cover reads 'SAE./No.200/January 2022'.",
+  "tags": [
+    "meta-analysis",
+    "lockdown",
+    "working paper"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

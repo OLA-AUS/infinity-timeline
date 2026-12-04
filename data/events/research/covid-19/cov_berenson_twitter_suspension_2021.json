@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_berenson_twitter_suspension_2021",
+  "title": "Twitter suspends Alex Berenson",
+  "summary": "Twitter suspended author Alex Berenson's account under its COVID-19 misinformation rules. He later sued.",
+  "field": "technology",
+  "date": {
+    "earliest": 2021.580822,
+    "latest": 2021.665753,
+    "best": 2021.623288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_dailybeast_berenson_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "United States",
+  "dateNote": "Month from The Daily Beast; exact day and the lawsuit filing not opened.",
+  "tags": [
+    "Twitter",
+    "suspension"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

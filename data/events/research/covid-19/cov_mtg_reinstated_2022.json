@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_mtg_reinstated_2022",
+  "title": "Twitter reinstates Greene's personal account",
+  "summary": "Greene's personal account was restored more than 10 months after the suspension. Axios reported this came days after Trump's reinstatement and amid upheaval after Musk's takeover.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.887671,
+    "latest": 2022.890411,
+    "best": 2022.889041,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_axios_mtg_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "links": [
+    {
+      "to": "cov_twitter_mtg_ban_2022",
+      "type": "response_to",
+      "note": "Reversal of the 2 Jan suspension.",
+      "sources": [
+        "src_cov_axios_mtg_2022"
+      ]
+    }
+  ],
+  "place": "United States",
+  "tags": [
+    "Twitter",
+    "reinstatement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

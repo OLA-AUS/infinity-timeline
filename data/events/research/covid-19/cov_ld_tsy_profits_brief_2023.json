@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_tsy_profits_brief_2023",
+  "title": "Treasury briefs Treasurer against profits-inflation claim",
+  "summary": "A Treasury ministerial submission said the Australia Institute overstated the role of profits. It put the inflation run-up down mainly to supply shocks, import prices and labour costs.",
+  "field": "economics",
+  "date": {
+    "earliest": 2023.317808,
+    "latest": 2023.320548,
+    "best": 2023.319178,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_tsy_foi3376_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_rich_gains"
+  ],
+  "links": [
+    {
+      "to": "cov_ld_tai_profits_2023",
+      "type": "response_to",
+      "note": "The submission assesses the Feb and Apr 2023 Australia Institute papers.",
+      "sources": [
+        "src_cov_ld_tsy_foi3376_2023"
+      ]
+    }
+  ],
+  "place": "Canberra, Australia",
+  "dateNote": "Cleared 27 Apr 2023; released as FOI 3376.",
+  "tags": [
+    "inflation",
+    "profits"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_mi_eo_2020_42",
+  "title": "Michigan Executive Order 2020-42 extends stay-home order with large-store rules",
+  "summary": "The order extended Michigan's stay-home rules to 30 April 2020. Stores over 50,000 sq ft had to close carpet, furniture, garden-centre and paint areas and stop advertising non-essential goods, while smaller stores had a 25% occupancy cap instead.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.270492,
+    "latest": 2020.273224,
+    "best": 2020.271858,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_mi_eo_2020_42"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_small_vs_large"
+  ],
+  "place": "Michigan, United States",
+  "dateNote": "Effective 9 Apr 2020 at 11:59 pm, through 30 Apr 2020 by its own terms; later superseded (successor order not opened).",
+  "tags": [
+    "essential business",
+    "big box",
+    "US"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

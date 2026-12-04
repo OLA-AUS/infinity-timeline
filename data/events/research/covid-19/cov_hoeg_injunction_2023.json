@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_hoeg_injunction_2023",
+  "title": "Hoeg v. Newsom enjoins AB 2098",
+  "summary": "Judge William Shubb granted physicians a preliminary injunction against enforcing AB 2098, holding its 'misinformation' definition likely unconstitutionally vague.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.065753,
+    "latest": 2023.068493,
+    "best": 2023.067123,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_hoeg_newsom_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "links": [
+    {
+      "to": "cov_ab2098_effective_2023",
+      "type": "response_to",
+      "note": "Physicians' First and Fourteenth Amendment challenge.",
+      "sources": [
+        "src_cov_hoeg_newsom_2023"
+      ]
+    }
+  ],
+  "place": "Sacramento, California, USA",
+  "dateNote": "Holding confirmed from search excerpts of the opinion.",
+  "tags": [
+    "court ruling"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

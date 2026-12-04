@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_abim_kory_marik_2024",
+  "title": "ABIM revokes board certifications of FLCCC doctors Pierre Kory and Paul Marik",
+  "summary": "Effective 8 August 2024, after notices first sent in May 2022 and a hearing in May 2024. ABIM did not comment on reasons; FLCCC said it was for endorsing early treatment and critiquing vaccine harms.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2024.601093,
+    "latest": 2024.603825,
+    "best": 2024.602459,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_medicalbrief_abim_2024"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_early_treatment"
+  ],
+  "place": "United States",
+  "tags": [
+    "FLCCC",
+    "ABIM",
+    "early treatment",
+    "sanction"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

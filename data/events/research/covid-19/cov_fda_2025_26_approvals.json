@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_fda_2025_26_approvals",
+  "title": "FDA approves 2025-26 COVID-19 vaccines for narrower populations",
+  "summary": "FDA approved the LP.8.1-adapted Comirnaty for adults 65 and older and for people aged 5-64 with at least one high-risk condition. Earlier seasons' vaccines had been available from 6 months of age under a universal recommendation.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2025.652055,
+    "latest": 2025.654795,
+    "best": 2025.653425,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_biontech_6k_aug2025"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_hhs_vaccine_policy"
+  ],
+  "place": "Silver Spring, Maryland, USA",
+  "tags": [
+    "covid-19",
+    "kennedy",
+    "policy-change"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

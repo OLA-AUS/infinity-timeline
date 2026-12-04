@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_rand_paul_slack_2026",
+  "title": "Senate committee releases further Proximal Origin Slack messages",
+  "summary": "In July 2026 Senator Rand Paul's committee released additional Slack records, reporting that Andersen privately put the odds of a lab origin at 30% and Holmes at 10-20%, and that the authors coordinated with intelligence and NIH figures.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.550685,
+    "latest": 2026.553425,
+    "best": 2026.552055,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_hsgac_slack_2026"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_proximal_origin"
+  ],
+  "place": "Washington, D.C.",
+  "dateNote": "Released Tuesday 21 Jul 2026 (HSGAC release; Paul's posts and Fox News dated 21 Jul); widely reported 22 Jul.",
+  "tags": [
+    "covid-19",
+    "origins",
+    "moderation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

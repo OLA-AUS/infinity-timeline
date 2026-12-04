@@ -1,0 +1,116 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cov_topic_excess_deaths",
+  "title": "Excess deaths during and after the pandemic",
+  "question": "What caused excess deaths in 2020 and later years?",
+  "summary": "WHO models attribute 2020-21 excess deaths to direct and indirect pandemic effects without separating causes. Claims that later excess deaths were caused by vaccines or delayed care are pending reply 3.",
+  "eventIds": [
+    "cov_who_excess_nature_2022",
+    "cov_ons_vax_status_final_2023",
+    "cov_actuaries_2022_mortality_report_2023",
+    "cov_malhotra_jir_2022"
+  ],
+  "claims": [
+    {
+      "id": "cov_claim_excess_deaths_pandemic",
+      "text": "Global excess deaths in 2020-21 far exceeded reported COVID-19 deaths, reflecting direct and indirect pandemic effects.",
+      "claimant": {
+        "id": "claimant_world_health_organization_msemburi_et_al",
+        "name": "World Health Organization (Msemburi et al.)",
+        "kind": "institution",
+        "description": "WHO technical team estimating excess mortality",
+        "source": "src_cov_msemburi_who_2023"
+      },
+      "madeAt": "2022-05",
+      "steelman": "All-cause mortality avoids differences in testing and certification, and the gap mostly reflects under-counted COVID-19 deaths plus health-system disruption.",
+      "falsifiableBy": "Evidence that the baseline (expected deaths) was set too low, or that excess deaths track a non-pandemic cause.",
+      "evidence": [
+        {
+          "id": "cov_claim_excess_deaths_pandemic_ev1",
+          "sourceId": "src_cov_msemburi_who_2023",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Model: overdispersed Poisson with Bayesian inference predicting expected deaths where data are missing. 14.83M excess deaths, 2.74x the 5.42M reported. Includes indirect deaths; does not apportion causes. (Abstract; Main paras 3-4)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_vaccines_drove_excess_deaths",
+      "parentClaimId": "cov_claim_excess_deaths_pandemic",
+      "stance": "opposes",
+      "text": "Excess deaths in England after the vaccine rollout point to deaths among the vaccinated.",
+      "claimant": {
+        "id": "claimant_hart_group",
+        "name": "HART Group",
+        "kind": "institution",
+        "description": "UK group critical of COVID-19 policy",
+        "source": "src_cov_hart_blackout_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "With most adults vaccinated, the scale of the excess implies higher-than-expected deaths among the vaccinated. Official data by vaccination status were discontinued.",
+      "falsifiableBy": "Linked individual data showing no higher adjusted non-COVID mortality among the vaccinated.",
+      "evidence": [
+        {
+          "id": "cov_claim_vaccines_drove_excess_deaths_ev1",
+          "sourceId": "src_cov_hart_blackout_2023",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Thought experiment, not vaccination-status data: 'the actual problem must lie in unexpected deaths among the vaccinated population'. (closing paragraph)"
+        },
+        {
+          "id": "cov_claim_vaccines_drove_excess_deaths_ev2",
+          "sourceId": "src_cov_actuaries_2022_report_2023",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Death-certificate analysis: 'vaccination is highly unlikely to be a cause of excess mortality in 2022'. (Executive Summary p.6)"
+        },
+        {
+          "id": "cov_claim_vaccines_drove_excess_deaths_ev3",
+          "sourceId": "src_cov_ons_vax_status_2023",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Observational age-standardised rates; non-COVID mortality not higher in boosted people. (Main points)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_excess_spike_track_vax_status",
+      "parentClaimId": "cov_claim_excess_deaths_pandemic",
+      "stance": "refines",
+      "text": "Australia's 2021-23 excess mortality was a disturbing spike that should be tracked by vaccination status.",
+      "claimant": {
+        "id": "claimant_gerard_rennick",
+        "name": "Gerard Rennick",
+        "kind": "person",
+        "description": "Australian senator for Queensland",
+        "source": "src_cov_rennick_excessmortality_comments"
+      },
+      "madeAt": 2024,
+      "steelman": "Excess deaths stayed high after vaccination. Without data by vaccination status, a vaccine contribution could not be ruled out.",
+      "falsifiableBy": "Australian linked records showing no adjusted excess among the vaccinated.",
+      "evidence": [
+        {
+          "id": "cov_claim_excess_spike_track_vax_status_ev1",
+          "sourceId": "src_cov_rennick_excessmortality_comments",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Claimant: 'The excess mortality of 2021-23 was a disturbing spike.' (paras 1.1, 1.6)"
+        },
+        {
+          "id": "cov_claim_excess_spike_track_vax_status_ev2",
+          "sourceId": "src_cov_actuaries_2023_excess",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Measures the spike (5% excess in 2023), not its cause. (summary)"
+        },
+        {
+          "id": "cov_claim_excess_spike_track_vax_status_ev3",
+          "sourceId": "src_cov_actuaries_2022_report_2023",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Attributes most of the 2022 excess to COVID-19 and its after-effects. (Executive Summary)"
+        }
+      ]
+    }
+  ]
+}

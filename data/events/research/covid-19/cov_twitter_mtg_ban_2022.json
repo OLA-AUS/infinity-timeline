@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_twitter_mtg_ban_2022",
+  "title": "Twitter permanently suspends Greene's personal account",
+  "summary": "Twitter permanently suspended Rep. Marjorie Taylor Greene's personal account for repeated violations of its COVID-19 misinformation policy. Her official account stayed active.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.00274,
+    "latest": 2022.005479,
+    "best": 2022.00411,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_npr_mtg_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "United States",
+  "tags": [
+    "Twitter",
+    "suspension",
+    "strike system"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

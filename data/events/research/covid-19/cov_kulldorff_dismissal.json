@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_kulldorff_dismissal",
+  "title": "Kulldorff dismissed by Mass General Brigham, then Harvard",
+  "summary": "Kulldorff was put on leave from Harvard in November 2021 after not taking the vaccine required by his hospital employer and later lost his faculty post; he says it was for opposing mandates.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2021.832877,
+    "latest": 2025,
+    "best": 2023.416438,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cov_crimson_kulldorff_2025"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "Boston, Massachusetts, USA",
+  "dateNote": "Disclosed in City Journal in 2024 (March per unopened excerpts).",
+  "tags": [
+    "employment action"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_doughty_injunction_2023",
+  "title": "Missouri v. Biden district court injunction",
+  "summary": "Judge Terry Doughty found White House, Surgeon General, CDC, FBI and CISA officials likely coerced or significantly encouraged platform moderation and enjoined them.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.50411,
+    "latest": 2023.506849,
+    "best": 2023.505479,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_murthy_scotus_2024"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "Monroe, Louisiana, USA",
+  "tags": [
+    "court ruling",
+    "jawboning"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

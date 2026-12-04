@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_fb_gbd_page_removal_2021",
+  "title": "Facebook removes then restores the GBD page (claimant account)",
+  "summary": "Bhattacharya stated under oath that Facebook removed the GBD page without explanation in February 2021 and restored it a week later.",
+  "field": "technology",
+  "date": {
+    "earliest": 2021.084932,
+    "latest": 2021.161644,
+    "best": 2021.123288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_bhattacharya_decl_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "dateNote": "Single claimant source; no Facebook statement found.",
+  "tags": [
+    "removal",
+    "reinstatement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_uk_cdu_renamed_2023",
+  "title": "UK Counter Disinformation Unit renamed NSOIT",
+  "summary": "The UK government renamed its Counter Disinformation Unit the National Security Online Information Team. Minister John Whittingdale said in a written answer that it focused exclusively on national security and public safety.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.832877,
+    "latest": 2023.893151,
+    "best": 2023.863014,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_telegraph_nsoit_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "London",
+  "dateNote": "Reported 22 Nov 2023. The date of the written answer was not seen.",
+  "tags": [
+    "UK",
+    "CDU",
+    "government units"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

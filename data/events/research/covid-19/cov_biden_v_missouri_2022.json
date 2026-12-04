@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_biden_v_missouri_2022",
+  "title": "U.S. Supreme Court lets CMS health-worker vaccine mandate take effect (Biden v. Missouri)",
+  "summary": "By 5-4 per curiam the same day, the Court stayed lower-court injunctions against the CMS rule requiring vaccination of staff at Medicare and Medicaid providers. Chief Justice Roberts and Justice Kavanaugh joined the three liberal justices.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.032877,
+    "latest": 2022.035616,
+    "best": 2022.034247,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_reason_scotus_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_mandates"
+  ],
+  "links": [
+    {
+      "to": "cov_nfib_v_osha_2022",
+      "type": "part_of",
+      "note": "Companion mandate rulings issued the same day.",
+      "sources": [
+        "src_cov_reason_scotus_2022"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., USA",
+  "tags": [
+    "covid-19",
+    "mandates",
+    "courts"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

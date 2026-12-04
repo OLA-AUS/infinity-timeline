@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_pl_nih_dgof_suspensions_2025",
+  "title": "NIH terminates and suspends projects under EO 14292",
+  "summary": "NIH ended support for qualifying projects run by foreign entities in countries of concern and suspended all other qualifying projects until the new policy was in place. It refused requests for exceptions and required awardees to review their portfolios by 30 Jun 2025.",
+  "field": "science",
+  "date": {
+    "earliest": 2025.460274,
+    "latest": 2025.463014,
+    "best": 2025.461644,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_pl_nih_not_od_25_127"
+    ]
+  },
+  "topicIds": [
+    "cov_pl_topic_gof_risk"
+  ],
+  "place": "Bethesda, Maryland, United States",
+  "tags": [
+    "NIH",
+    "grant suspensions"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

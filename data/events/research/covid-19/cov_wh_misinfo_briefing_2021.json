@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_wh_misinfo_briefing_2021",
+  "title": "White House briefing with Surgeon General presses platforms on misinformation",
+  "summary": "At a 15 July 2021 briefing the Surgeon General asked platforms for more aggressive action, and Psaki singled out Facebook. In July the White House cited the twelve-person figure in public.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.534247,
+    "latest": 2021.539726,
+    "best": 2021.536986,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_murthy_scotus_2024",
+      "src_cov_cnn_disinfo_dozen_2021"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "Washington, D.C.",
+  "dateNote": "Briefings on 15 and 16 July 2021 per the Alito dissent; CNN dates Psaki's 65% remark only to 'July'.",
+  "tags": [
+    "White House",
+    "Facebook",
+    "government pressure"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

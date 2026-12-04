@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_spotify_rules_advisory_2022",
+  "title": "Spotify publishes Platform Rules and adds COVID content advisories",
+  "summary": "After artists pulled their music over Joe Rogan's podcast, Spotify CEO Daniel Ek published the Platform Rules and announced advisories linking COVID episodes to an information hub. Ek said Spotify did not want to be a 'content censor'.",
+  "field": "technology",
+  "date": {
+    "earliest": 2022.079452,
+    "latest": 2022.082192,
+    "best": 2022.080822,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_npr_spotify_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "links": [
+    {
+      "to": "cov_neil_young_spotify_2022",
+      "type": "response_to",
+      "note": "NPR: changes followed criticism by artists incl. Young and Mitchell.",
+      "sources": [
+        "src_cov_npr_spotify_2022"
+      ]
+    }
+  ],
+  "place": "Stockholm / online",
+  "tags": [
+    "Spotify",
+    "Rogan",
+    "platform policy"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

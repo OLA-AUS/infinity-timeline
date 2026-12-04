@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_gbd_2020",
+  "title": "Great Barrington Declaration published",
+  "summary": "Kulldorff, Gupta and Bhattacharya signed a declaration opposing prevailing lockdown policies and proposing 'Focused Protection' of the vulnerable.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.756831,
+    "latest": 2020.762295,
+    "best": 2020.759563,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_gbd_text_2020",
+      "src_cov_bhattacharya_decl_2022",
+      "src_cov_crimson_kulldorff_2025"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing",
+    "cov_ld_topic_focused_protection"
+  ],
+  "place": "Great Barrington, Massachusetts, USA",
+  "dateNote": "Signed 4 Oct; some accounts give release as 5 Oct.",
+  "tags": [
+    "GBD",
+    "focused protection"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

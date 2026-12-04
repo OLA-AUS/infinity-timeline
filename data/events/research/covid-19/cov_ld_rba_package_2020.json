@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_rba_package_2020",
+  "title": "RBA announces March 2020 policy package",
+  "summary": "The RBA cut the cash rate to 0.25 per cent and announced a three-year Term Funding Facility for banks to support business lending.",
+  "field": "economics",
+  "date": {
+    "earliest": 2020.213115,
+    "latest": 2020.215847,
+    "best": 2020.214481,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_rba_covid_page"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_rich_gains"
+  ],
+  "place": "Sydney, Australia",
+  "dateNote": "The RBA page dates the TFF and the decision to 19 Mar 2020; the Board met on 18 Mar. Yield target: see openQuestions.",
+  "tags": [
+    "central bank",
+    "rba"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

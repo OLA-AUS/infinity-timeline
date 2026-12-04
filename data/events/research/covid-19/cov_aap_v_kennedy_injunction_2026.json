@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_aap_v_kennedy_injunction_2026",
+  "title": "Federal judge blocks Kennedy's vaccine-policy changes and ACIP appointments (AAP v. Kennedy)",
+  "summary": "Judge Brian E. Murphy (D. Mass.) issued a preliminary injunction finding the changes likely violated the Administrative Procedure Act and the Federal Advisory Committee Act. The order stayed the January 2026 schedule memo, the appointments of 13 ACIP members and their votes; the government appealed.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.20274,
+    "latest": 2026.205479,
+    "best": 2026.20411,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cidrap_aap_v_kennedy_2026"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_hhs_vaccine_policy"
+  ],
+  "links": [
+    {
+      "to": "cov_kennedy_schedule_may2025",
+      "type": "response_to",
+      "note": "The suit was filed over the May 2025 changes.",
+      "sources": [
+        "src_cov_cidrap_aap_v_kennedy_2026"
+      ]
+    },
+    {
+      "to": "cov_acip_sep2025_vote",
+      "type": "response_to",
+      "note": "The injunction stayed votes taken by the 13 appointed members.",
+      "sources": [
+        "src_cov_cidrap_aap_v_kennedy_2026"
+      ]
+    }
+  ],
+  "place": "Boston, Massachusetts, USA",
+  "dateNote": "Appeal filed 29 Apr 2026; First Circuit argument 6 Oct 2026. Both come from search results only, and no appellate ruling was found as of early Dec 2026.",
+  "tags": [
+    "covid-19",
+    "kennedy",
+    "courts"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

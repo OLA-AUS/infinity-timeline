@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_berenson_reinstated_2022",
+  "title": "Twitter reinstates Berenson after his lawsuit",
+  "summary": "Berenson announced he was back on Twitter after his August 2021 suspension and his lawsuit. The Daily Beast quoted a Twitter spokesman acknowledging, on further review, that his tweets should not have led to suspension at that time; that quote was seen only in a search snippet.",
+  "field": "technology",
+  "date": {
+    "earliest": 2022.509589,
+    "latest": 2022.512329,
+    "best": 2022.510959,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_dailybeast_berenson_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "links": [
+    {
+      "to": "cov_berenson_twitter_suspension_2021",
+      "type": "response_to",
+      "note": "Reinstatement after suspension and suit.",
+      "sources": [
+        "src_cov_dailybeast_berenson_2022"
+      ]
+    }
+  ],
+  "place": "United States",
+  "tags": [
+    "Twitter",
+    "reinstatement",
+    "settlement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_twitter_policy_end_2022",
+  "title": "Twitter stops enforcing its COVID-19 misleading information policy",
+  "summary": "Twitter posted a one-line notice, without explanation, that it no longer enforced the policy, effective 23 Nov 2022.",
+  "field": "technology",
+  "date": {
+    "earliest": 2022.893151,
+    "latest": 2022.89589,
+    "best": 2022.894521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_techcrunch_twitter_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "San Francisco, California, USA",
+  "tags": [
+    "platform policy",
+    "policy end"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

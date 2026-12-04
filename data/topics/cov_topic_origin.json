@@ -38,7 +38,8 @@
     "cov_zhao_fortdetrick_2020",
     "cov_sago_2025",
     "cov_erdman_2026",
-    "cov_gabbard_2026"
+    "cov_gabbard_2026",
+    "cov_liu_nature_2023"
   ],
   "claims": [
     {
@@ -67,6 +68,27 @@
           "direction": "for",
           "relevance": 0.8,
           "note": "'All agencies continue to assess that both a natural and laboratory-associated origin remain plausible.' (IC Assessments section)"
+        },
+        {
+          "id": "cov_claim_root_ev3",
+          "sourceId": "src_cov_odni_2021",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "IC remains divided; both hypotheses plausible, mostly at low confidence. (ODNI assessment, key takeaways)"
+        },
+        {
+          "id": "cov_claim_root_ev4",
+          "sourceId": "src_cov_sago_nature_2026",
+          "direction": "for",
+          "relevance": 0.75,
+          "note": "SAGO members state much of the information needed to assess the lab-related hypothesis was never made available. (Nature comment, 2026)"
+        },
+        {
+          "id": "cov_claim_root_ev5",
+          "sourceId": "src_cov_factcheck_2023",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Independent summary describing the assessments as divided and the DOE finding as low confidence. (FactCheck.org, 2023)"
         }
       ]
     },
@@ -126,6 +148,27 @@
           "direction": "for",
           "relevance": 0.5,
           "note": "Authors argue the critique conflates residential and infection locations. (Reply to Weissman)"
+        },
+        {
+          "id": "cov_claim_zoonosis_ev7",
+          "sourceId": "src_cov_crits_cell_2024",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "Raccoon-dog and other wildlife DNA co-located with positive samples; authors note it does not prove any animal was infected. (Cell 187(19):5468-5482)"
+        },
+        {
+          "id": "cov_claim_zoonosis_ev8",
+          "sourceId": "src_cov_who_sago_2025_news",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "SAGO's 78-page report states 'the weight of available evidence reviewed by SAGO suggests zoonotic spillover of SARS-CoV-2 into the human population, either directly from bats or through an intermediate host,' while noting no evidence was made available to investigate whether a laboratory incident occurred. (SAGO final report, 27 Jun 2025)"
+        },
+        {
+          "id": "cov_claim_zoonosis_ev9",
+          "sourceId": "src_cov_crits_oup_2023",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Bloom argues co-mingling of viral and animal material does not by itself show any animal was infected. (Virus Evolution 9(2):vead050)"
         }
       ]
     },
@@ -178,6 +221,34 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "SAGO: no evidence beyond speculation supports a laboratory-related incident causing the spread. (Conclusions)"
+        },
+        {
+          "id": "cov_claim_lableak_ev6",
+          "sourceId": "src_cov_wray_foxnews_2023",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "FBI assessed a lab incident in Wuhan as most likely, with moderate confidence. (Fox News, 28 Feb 2023)"
+        },
+        {
+          "id": "cov_claim_lableak_ev7",
+          "sourceId": "src_cov_poynter_doe_2023",
+          "direction": "for",
+          "relevance": 0.65,
+          "note": "Department of Energy assessed a lab leak most likely with 'low confidence'. (Poynter, 2023)"
+        },
+        {
+          "id": "cov_claim_lableak_ev8",
+          "sourceId": "src_cov_pl_politifact_tabak_2021",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "'If your time is short' bullet 4, Oct 2021: 'There is still no direct evidence that SARS-CoV-2 was created in a lab.'"
+        },
+        {
+          "id": "cov_claim_lableak_ev9",
+          "sourceId": "src_cov_pl_rollcall_tabak_2021",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "paras 6-7, 1,000- to 10,000-fold growth enhancement of bat coronaviruses (context on lab capability, not proof of origin)."
         }
       ]
     },
@@ -223,6 +294,41 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "Argues the genome's features are not those expected of a deliberately engineered construct. (Nature Medicine 2020)"
+        },
+        {
+          "id": "cov_claim_gof_ev5",
+          "sourceId": "src_cov_usrtk_defuse_2024",
+          "direction": "for",
+          "relevance": 0.65,
+          "note": "Reports draft DEFUSE documents and quotes Alina Chan; an advocacy source. (US Right to Know, 2024)"
+        },
+        {
+          "id": "cov_claim_gof_ev6",
+          "sourceId": "src_cov_odni_2021",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Most agencies assess the virus probably was not genetically engineered; furin sites occur in naturally recombining betacoronaviruses. (ODNI assessment, engineering section)"
+        },
+        {
+          "id": "cov_claim_gof_ev7",
+          "sourceId": "src_cov_pl_yan_zenodo_2020",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "abstract, the lead lab-modification preprint (not peer reviewed)"
+        },
+        {
+          "id": "cov_claim_gof_ev8",
+          "sourceId": "src_cov_pl_rrc19_yan_2020",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "reviews summary, rated misleading"
+        },
+        {
+          "id": "cov_claim_gof_ev9",
+          "sourceId": "src_cov_pl_rollcall_tabak_2021",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "para 8, WIV-1 'too genetically dissimilar to be an ancestor' of SARS-CoV-2."
         }
       ]
     },
@@ -292,6 +398,300 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "SAGO places early transmission in Wuhan and found no evidence of a US origin. (Conclusions)"
+        },
+        {
+          "id": "cov_claim_usorigin_ev4",
+          "sourceId": "src_cov_china_whitepaper_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "States evidence suggested COVID-19 might have emerged in the US earlier than its official timeline; a government claimant. (White paper, chapter I)"
+        },
+        {
+          "id": "cov_claim_usorigin_ev5",
+          "sourceId": "src_cov_zhao_peoplesdaily_2020",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Zhao Lijian's tweet raising a US-army origin; the same outlet states there is no evidence for the claim. (People's Daily, 13 Mar 2020)"
+        },
+        {
+          "id": "cov_claim_usorigin_ev6",
+          "sourceId": "src_cov_inquirer_summons_2020",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "US State Department called the US-origin suggestion a conspiracy theory. (Inquirer/AFP, 14 Mar 2020)"
+        },
+        {
+          "id": "cov_claim_usorigin_ev7",
+          "sourceId": "src_cov_odni_2021",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "IC places the first known cluster in Wuhan in December 2019. (ODNI assessment, key takeaways)"
+        },
+        {
+          "id": "cov_claim_usorigin_ev8",
+          "sourceId": "src_cov_pl_globaltimes_petition_2021",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "para 1, petition claiming 25m signatures"
+        },
+        {
+          "id": "cov_claim_usorigin_ev9",
+          "sourceId": "src_cov_pl_dfrlab_2021",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Introduction p. 2, calls the US Army narrative 'outright false'"
+        },
+        {
+          "id": "cov_claim_usorigin_ev10",
+          "sourceId": "src_cov_pl_fmprc_hua_20210118",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "BBC Q1 answer, spokesperson cites claimed early detections outside China."
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_zoonosis_who",
+      "parentClaimId": "cov_claim_zoonosis",
+      "stance": "supports",
+      "text": "A laboratory incident is an extremely unlikely pathway for the virus's introduction.",
+      "claimant": {
+        "id": "claimant_who_china_joint_study_team",
+        "name": "WHO-China joint study team",
+        "kind": "institution",
+        "description": "The joint WHO-China expert team that reported in March 2021.",
+        "source": "src_cov_who_joint_report_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "The team reviewed WIV work and staff testing and found no evidence the lab held the virus, while multiple natural routes existed via the wildlife trade.",
+      "falsifiableBy": "Evidence of a specific WIV biosafety incident or pre-pandemic possession of SARS-CoV-2.",
+      "evidence": [
+        {
+          "id": "cov_claim_zoonosis_who_ev1",
+          "sourceId": "src_cov_who_joint_report_2021",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Ranks intermediate-host spillover most likely and a laboratory incident 'extremely unlikely'. (Joint report, pathways assessment)"
+        },
+        {
+          "id": "cov_claim_zoonosis_who_ev2",
+          "sourceId": "src_cov_tedros_remarks_2021",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Tedros said the lab assessment was not extensive enough and all hypotheses remained open. (DG remarks, 30 Mar 2021)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_lab_leak_bayes",
+      "parentClaimId": "cov_claim_lableak",
+      "stance": "supports",
+      "text": "A formal Bayesian weighing of the known facts strongly favours a research-related origin over a purely zoonotic one.",
+      "claimant": {
+        "id": "claimant_michael_b_weissman",
+        "name": "Michael B. Weissman",
+        "kind": "person",
+        "description": "Physicist (University of Illinois) who posted a Bayesian origins analysis.",
+        "source": "src_cov_weissman_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "The city of first outbreak, the type of virus, the lack of a known prior host and specific sequence features, combined via explicit Bayesian likelihoods, shift the odds toward a research origin.",
+      "falsifiableBy": "Finding an infected intermediate host or progenitor virus, or demonstrating bias in the chosen likelihood factors.",
+      "evidence": [
+        {
+          "id": "cov_claim_lab_leak_bayes_ev1",
+          "sourceId": "src_cov_weissman_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Concludes the odds strongly favour research; a non-peer-reviewed single-author preprint. (arXiv preprint, abstract)"
+        }
+      ]
+    },
+    {
+      "id": "cov_pl_claim_yan_bioweapon",
+      "parentClaimId": "cov_claim_deliberate",
+      "stance": "supports",
+      "text": "SARS-CoV-2 is a laboratory product, later described by its authors as an 'Unrestricted Bioweapon' made by Chinese military scientists.",
+      "claimant": {
+        "id": "claimant_li_meng_yan",
+        "name": "Li-Meng Yan",
+        "kind": "person",
+        "description": "Virologist; lead author of the 'Yan reports' (Zenodo, from Sep 2020)",
+        "source": "src_cov_pl_yan_zenodo_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Yan argues the furin site, the SARS-like receptor-binding motif and the ZC45/ZXC21 sequence pattern are engineering signatures. Her abstract (Zenodo, 14 Sep 2020) says creating the virus in a lab would be convenient and could be done in approximately six months, and she says journals censored lab-origin views.",
+      "falsifiableBy": "A natural progenitor lineage explaining these features, or lab records on any ZC45-based construct. The bioweapon element needs evidence of military intent and release.",
+      "evidence": [
+        {
+          "id": "cov_pl_claim_yan_bioweapon_ev1",
+          "sourceId": "src_cov_pl_yan_zenodo_2020",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "'SARS-CoV-2 should be a laboratory product created by using bat coronaviruses ZC45 and/or ZXC21 as a template'. Not peer reviewed. (abstract)"
+        },
+        {
+          "id": "cov_pl_claim_yan_bioweapon_ev2",
+          "sourceId": "src_cov_pl_rrc19_yan_2020",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The 'manuscript does not demonstrate sufficient scientific evidence to support its claims.' (reviews summary) Also: Bat virus RmYN02 'has PAA insert at the same site'. (Koyama review)"
+        },
+        {
+          "id": "cov_pl_claim_yan_bioweapon_ev3",
+          "sourceId": "src_cov_pl_yan_zenodo_2020",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Zenodo flags 'Consistently critical peer review', citing Koyama et al. and Rasmussen (Nat Med 2021). (caution banner)"
+        },
+        {
+          "id": "cov_pl_claim_yan_bioweapon_ev4",
+          "sourceId": "src_cov_odni_2021",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Key Takeaways, 'We judge the virus was not developed as a biological weapon.' Locator from the sub-agent; verify against the copy on file."
+        }
+      ]
+    },
+    {
+      "id": "cov_pl_claim_willis_intentional_release",
+      "parentClaimId": "cov_claim_deliberate",
+      "stance": "supports",
+      "text": "SARS-CoV-2 was man-made and intentionally released.",
+      "claimant": {
+        "id": "claimant_mikki_willis",
+        "name": "Mikki Willis",
+        "kind": "person",
+        "description": "Filmmaker of the 'Plandemic' videos",
+        "source": "src_cov_pl_factcheck_indoctornation_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Proponents cite coronavirus patents, gain-of-function research and the timing of exercises as signs that the virus was built and released on purpose.",
+      "falsifiableBy": "Evidence of natural spillover or an accident would count against it; documents or testimony of deliberate release would support it.",
+      "evidence": [
+        {
+          "id": "cov_pl_claim_willis_intentional_release_ev1",
+          "sourceId": "src_cov_pl_factcheck_indoctornation_2020",
+          "direction": "for",
+          "relevance": 0.2,
+          "note": "Records the claim: Willis said on YouTube the virus was 'intentionally released'. (intro)"
+        },
+        {
+          "id": "cov_pl_claim_willis_intentional_release_ev2",
+          "sourceId": "src_cov_pl_factcheck_indoctornation_2020",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "'It suggests without proof that the novel coronavirus was man-made and intentionally released.' Fact-checker; ODNI evidence pending. (intro)"
+        },
+        {
+          "id": "cov_pl_claim_willis_intentional_release_ev3",
+          "sourceId": "src_cov_odni_2021",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Key Takeaways, same sentence (it addresses development, not release); verify."
+        }
+      ]
+    },
+    {
+      "id": "cov_pl_claim_us_weaponized",
+      "parentClaimId": "cov_claim_deliberate",
+      "stance": "supports",
+      "text": "The United States developed SARS-CoV-2 as a weapon to target China (Russian state media) or Iran (Iranian state messaging).",
+      "claimant": {
+        "id": "claimant_russian_state_media_kremlin_media_as_documented_by_dfrlab",
+        "name": "Russian state media ('Kremlin media'), as documented by DFRLab",
+        "kind": "publication",
+        "description": "State-controlled outlets; their own words not yet opened",
+        "source": "src_cov_pl_dfrlab_2021"
+      },
+      "madeAt": 2020,
+      "steelman": "The US has a history of biological-weapons research and runs overseas labs, and proponents say the outbreak harmed US rivals.",
+      "falsifiableBy": "Evidence tying the genome or earliest cases to a US facility or operation.",
+      "evidence": [
+        {
+          "id": "cov_pl_claim_us_weaponized_ev1",
+          "sourceId": "src_cov_pl_dfrlab_2021",
+          "direction": "for",
+          "relevance": 0.2,
+          "note": "Records the claim: Kremlin media said 'the US developed the virus and weaponized it to target China'. (Introduction, p. 2)"
+        },
+        {
+          "id": "cov_pl_claim_us_weaponized_ev2",
+          "sourceId": "src_cov_pl_dfrlab_2021",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'Russia and Iran used demonstrably false narratives about the disease as a means of furthering their geopolitical agendas'. (Introduction, p. 5)"
+        },
+        {
+          "id": "cov_pl_claim_us_weaponized_ev3",
+          "sourceId": "src_cov_odni_2021",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Key Takeaways, same sentence; verify."
+        }
+      ]
+    },
+    {
+      "id": "cov_pl_claim_fort_detrick",
+      "parentClaimId": "cov_claim_usorigin",
+      "stance": "supports",
+      "text": "The US Army lab at Fort Detrick should be investigated by the WHO as a possible source of SARS-CoV-2.",
+      "claimant": {
+        "id": "claimant_global_times",
+        "name": "Global Times",
+        "kind": "publication",
+        "description": "Chinese state-affiliated newspaper that hosted the 2021 petition",
+        "source": "src_cov_pl_globaltimes_petition_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "If Wuhan labs were investigated, consistency requires equal scrutiny of a US lab holding dangerous pathogens that had a reported 2019 safety lapse.",
+      "falsifiableBy": "Evidence linking or failing to link Fort Detrick to the earliest SARS-CoV-2 lineages and cases.",
+      "evidence": [
+        {
+          "id": "cov_pl_claim_fort_detrick_ev1",
+          "sourceId": "src_cov_pl_globaltimes_petition_2021",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Claims the lab 'had a leak record in 2019 right before the pandemic'; 25 million signatures (self-reported). (para 1)"
+        },
+        {
+          "id": "cov_pl_claim_fort_detrick_ev2",
+          "sourceId": "src_cov_pl_dfrlab_2021",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'China aggressively deployed an outright false narrative of its own blaming the US Army for the outbreak'. (Introduction, p. 2)"
+        }
+      ]
+    },
+    {
+      "id": "cov_pl_claim_china_multiple_origins",
+      "parentClaimId": "cov_claim_usorigin",
+      "stance": "refines",
+      "text": "The virus may have appeared in several countries in autumn 2019, so origin-tracing should not focus on China alone and should extend to the United States.",
+      "claimant": {
+        "id": "claimant_hua_chunying",
+        "name": "Hua Chunying",
+        "kind": "person",
+        "description": "PRC Foreign Ministry spokesperson (2021)",
+        "source": "src_cov_pl_fmprc_hua_20210118"
+      },
+      "madeAt": 2021,
+      "steelman": "Reports from Italy and elsewhere described possible SARS-CoV-2 traces before China's first reported cases. A scientific inquiry should test every such lead, including in the US, rather than presume a Wuhan origin.",
+      "falsifiableBy": "Validated sequences or serology from outside China dated before November 2019 would support it; reanalyses showing such early detections were contamination or false positives would refute it.",
+      "evidence": [
+        {
+          "id": "cov_pl_claim_china_multiple_origins_ev1",
+          "sourceId": "src_cov_pl_fmprc_hua_20210118",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'Reports have emerged from Australia, Italy and many more that the coronavirus was found in multiple places in the autumn of 2019' (claimant). (BBC Q1 answer)"
+        },
+        {
+          "id": "cov_pl_claim_china_multiple_origins_ev2",
+          "sourceId": "src_cov_pl_fmprc_hua_20210118",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "The BBC asked why China promoted the narrative 'in the absence of scientific evidence' (the questioner's framing). (BBC Q1)"
         }
       ]
     }

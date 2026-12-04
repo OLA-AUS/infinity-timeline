@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_pl_atlantic_storm_2005",
+  "title": "Atlantic Storm bioterrorism exercise",
+  "summary": "A Johns Hopkins tabletop exercise on a trans-Atlantic bioterrorist attack, one of the forerunners of Event 201.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2005,
+    "latest": 2006,
+    "best": 2005.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cov_pl_jhu_hub_event201_2019",
+      "src_cov_pl_factcheck_indoctornation_2020"
+    ]
+  },
+  "topicIds": [
+    "cov_pl_topic_planned"
+  ],
+  "tags": [
+    "preparedness",
+    "exercise"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

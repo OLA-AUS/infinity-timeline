@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_fifth_circuit_missouri_2023",
+  "title": "Fifth Circuit narrows the Missouri v. Biden injunction",
+  "summary": "The Fifth Circuit found the White House, Surgeon General and FBI likely coerced and significantly encouraged moderation, and the CDC and CISA significantly encouraged it, while narrowing the injunction.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.684932,
+    "latest": 2023.756164,
+    "best": 2023.720548,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_murthy_scotus_2024",
+      "src_cov_mtsu_5thcir_2024"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "links": [
+    {
+      "to": "cov_doughty_injunction_2023",
+      "type": "response_to",
+      "note": "Appeal; affirmed in part, reversed in part.",
+      "sources": [
+        "src_cov_murthy_scotus_2024"
+      ]
+    }
+  ],
+  "place": "New Orleans, Louisiana, USA",
+  "dateNote": "8 Sep 2023 opinion; modified on rehearing 3 Oct 2023 (dates from excerpts). CISA added on rehearing.",
+  "tags": [
+    "court ruling"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

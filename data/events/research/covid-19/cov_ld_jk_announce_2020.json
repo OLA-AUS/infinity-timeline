@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_jk_announce_2020",
+  "title": "JobKeeper Payment announced",
+  "summary": "The PM and Treasurer announced a $1,500-a-fortnight wage subsidy, paid through employers, for businesses whose turnover had fallen or was expected to fall. It was the third stimulus package of March 2020.",
+  "field": "economics",
+  "date": {
+    "earliest": 2020.243169,
+    "latest": 2020.245902,
+    "best": 2020.244536,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_anao_jk_2022",
+      "src_cov_ld_tsy_insights_2021"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_jobkeeper"
+  ],
+  "links": [
+    {
+      "to": "cov_ld_cerp_act_2020",
+      "type": "led_to",
+      "note": "ANAO: the Act and Rules form the legislative framework for the payment.",
+      "sources": [
+        "src_cov_ld_anao_jk_2022"
+      ]
+    }
+  ],
+  "place": "Canberra, Australia",
+  "dateNote": "Ran 30 Mar 2020-28 Mar 2021 (ANAO; Treasury). Treasury cites the release '$130 billion JobKeeper payment to keep Australians in a job'.",
+  "tags": [
+    "jobkeeper",
+    "australia"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

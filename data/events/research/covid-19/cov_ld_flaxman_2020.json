@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_flaxman_2020",
+  "title": "Flaxman et al. NPI study published in Nature",
+  "summary": "An Imperial team estimated the effect of interventions in 11 European countries from February to 4 May 2020. It reported that lockdowns had a marked effect, driving Rt below 1.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.434426,
+    "latest": 2020.437158,
+    "best": 2020.435792,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_flaxman_2020"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_lockdowns_net"
+  ],
+  "place": "Europe",
+  "dateNote": "Online 8 June 2020; print issue August 2020.",
+  "tags": [
+    "modelling",
+    "lockdown",
+    "Europe"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

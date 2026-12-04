@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_palmer_wa_2020",
+  "title": "High Court rejects Palmer challenge to WA border closure",
+  "summary": "The High Court found Western Australia's COVID-19 border closure did not breach the Constitution. Clive Palmer was ordered to pay costs.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.846995,
+    "latest": 2020.849727,
+    "best": 2020.848361,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_abc_palmer_2020"
+    ]
+  },
+  "topicIds": [],
+  "place": "Canberra, Australia",
+  "dateNote": "Orders 6 Nov 2020; reasons published 24 Feb 2021 ([2021] HCA 5, not opened).",
+  "tags": [
+    "border closure",
+    "courts",
+    "Western Australia"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

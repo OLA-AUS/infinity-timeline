@@ -1,0 +1,214 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cov_ld_topic_rich_gains",
+  "title": "The very rich in the pandemic",
+  "question": "Did the very rich gain from the pandemic, and why?",
+  "summary": "Every list consulted shows billionaire paper wealth rising sharply in 2020-21; Forbes's 6 Apr 2021 list counted 2,755 billionaires worth $13.1tn, up from $8tn on the 2020 list. The disputed causes are market revaluation, central-bank policy, business models suited to the pandemic, and corporate pricing power.",
+  "eventIds": [
+    "cov_ld_ubs_billionaires_2020",
+    "cov_ld_forbes_2021",
+    "cov_ld_oxfam_ik_2022",
+    "cov_ld_rba_package_2020",
+    "cov_ld_rba_bpp_2020",
+    "cov_ld_fed_measures_2020",
+    "cov_ld_ecb_pepp_2020",
+    "cov_ld_tai_profits_2023",
+    "cov_ld_tsy_profits_brief_2023"
+  ],
+  "claims": [
+    {
+      "id": "cov_ld_claim_rich_market_rise",
+      "text": "Billionaire fortunes rose in the pandemic mainly because share prices rebounded, raising the paper value of their holdings.",
+      "claimant": {
+        "id": "claimant_ubs_and_pwc",
+        "name": "UBS and PwC",
+        "kind": "company",
+        "description": "Authors of Billionaires Insights 2020",
+        "source": "src_cov_ld_cnbc_ubs_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Billionaire wealth is mostly listed equity valued at market prices. The April-July 2020 rebound alone lifted the total from $8tn to $10.2tn.",
+      "falsifiableBy": "Showing the gains came mainly from realised income, or that they persisted when markets fell in 2022.",
+      "evidence": [
+        {
+          "id": "cov_ld_claim_rich_market_rise_ev1",
+          "sourceId": "src_cov_ld_cnbc_ubs_2020",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'global billionaire wealth climbed to $10.2 trillion between April and July this year, up from $8 trillion at the start of April.' Nominal figures; the 7 Apr baseline comes just after the March crash. (Paragraph 2)"
+        },
+        {
+          "id": "cov_ld_claim_rich_market_rise_ev2",
+          "sourceId": "src_cov_ld_forbes_2021",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'a record-setting year for the world's wealthiest- with a $5 trillion surge in wealth'. (Page description (metadata))"
+        },
+        {
+          "id": "cov_ld_claim_rich_market_rise_ev3",
+          "sourceId": "src_cov_ld_cnbc_ubs_2020",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "The report also credits real demand: 'tech companies performed well both due to the corona-induced demand for their goods and services'. (Paragraph 6 (report quote))"
+        }
+      ]
+    },
+    {
+      "id": "cov_ld_claim_rich_policy_driven",
+      "text": "Central-bank asset purchases and near-zero rates were a major driver of pandemic-era billionaire gains (critics' label: 'money printing').",
+      "claimant": {
+        "id": "claimant_oxfam_international_gabriela_bucher_executive_director",
+        "name": "Oxfam International (Gabriela Bucher, Executive Director)",
+        "kind": "institution",
+        "description": "Anti-poverty charity and advocacy group",
+        "source": "src_cov_ld_oxfam_ik_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "Central banks bought trillions of dollars of bonds and cut rates to near zero in March 2020. Lower rates raise the present value of shares, and shares are concentrated among the wealthiest.",
+      "falsifiableBy": "Decompositions showing 2020-21 equity gains came from earnings revisions rather than discount-rate effects.",
+      "evidence": [
+        {
+          "id": "cov_ld_claim_rich_policy_driven_ev1",
+          "sourceId": "src_cov_ld_oxfam_ik_2022",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Claimant's statement: 'Central banks pumped trillions of dollars into financial markets to save the economy'. Based on nominal Forbes data. (Bucher quotation)"
+        },
+        {
+          "id": "cov_ld_claim_rich_policy_driven_ev2",
+          "sourceId": "src_cov_ld_cnbc_ubs_2020",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Tech gains partly reflected 'markets discounting the value of their future cash flows in a low interest rate environment'. (Paragraph 6 (report quote))"
+        },
+        {
+          "id": "cov_ld_claim_rich_policy_driven_ev3",
+          "sourceId": "src_cov_ld_bartscher_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'The same monetary policy shock pushes stock and house prices up, while lowering bond yields and increasing dividend payments.' US data, not pandemic-specific. (Introduction, Key findings)"
+        },
+        {
+          "id": "cov_ld_claim_rich_policy_driven_ev4",
+          "sourceId": "src_cov_ld_bartscher_2022",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Offsetting channel: easing 'increases employment for Black households more than for white households'. The authors call the earnings effect small and describe a trade-off. (Abstract)"
+        },
+        {
+          "id": "cov_ld_claim_rich_policy_driven_ev5",
+          "sourceId": "src_cov_ld_rba_covid_page",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Stated aim, not a measured outcome: 'The Reserve Bank is committed to do what it can to support jobs, incomes and businesses in Australia.' (COVID-19 and the Economy)"
+        }
+      ]
+    },
+    {
+      "id": "cov_ld_claim_rich_business_models",
+      "text": "Some of the largest pandemic fortunes grew because the founders' firms, in technology and health care, saw real increases in demand.",
+      "claimant": {
+        "id": "claimant_ubs_and_pwc",
+        "name": "UBS and PwC",
+        "kind": "company",
+        "description": "Authors of Billionaires Insights 2020",
+        "source": "src_cov_ld_cnbc_ubs_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Gains differed by sector: tech, health care and industrials led, while entertainment and real estate lagged. That points to firm fundamentals rather than the market level alone.",
+      "falsifiableBy": "Company filings showing revenues and earnings did not rise in 2020-21 while valuations did.",
+      "evidence": [
+        {
+          "id": "cov_ld_claim_rich_business_models_ev1",
+          "sourceId": "src_cov_ld_cnbc_ubs_2020",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'tech companies performed well both due to the corona-induced demand for their goods and services'. (Paragraph 6 (report quote)) Also: Industrial, technology and health care billionaires recorded 'growth of between 36% and 44%' from 7 Apr to 31 Jul 2020. (Paragraph 4)"
+        },
+        {
+          "id": "cov_ld_claim_rich_business_models_ev2",
+          "sourceId": "src_cov_ld_cnbc_ubs_2020",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Some of the gain was expectations rather than demand: 'Industrials benefited disproportionately as markets priced in a significant economic recovery'. (Paragraph 6 (report quote))"
+        },
+        {
+          "id": "cov_ld_claim_rich_business_models_ev3",
+          "sourceId": "src_cov_pl_pfizer_fy2021_8k_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Quarterly Financial Highlights, Comirnaty $12.5 billion in Q4 2021; Pfizer full-year 2021 revenue $81,288 million."
+        }
+      ]
+    },
+    {
+      "id": "cov_ld_claim_profit_led_inflation",
+      "text": "Rising corporate profits, not wages, were the main source of Australia's above-target inflation after the pandemic (labelled 'greedflation' or a 'profit-price spiral' by critics).",
+      "claimant": {
+        "id": "claimant_the_australia_institute_centre_for_future_work_jim_stanford_",
+        "name": "The Australia Institute, Centre for Future Work (Jim Stanford, Greg Jericho)",
+        "kind": "institution",
+        "description": "Progressive think tank",
+        "source": "src_cov_ld_tai_profits_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "Mining profits surged on fossil-fuel prices that fed into Australian costs. Firms in strategic non-mining sectors also raised prices beyond their input costs while real wages fell.",
+      "falsifiableBy": "Firm-level markup data showing no broad widening of non-mining margins, or a CPI-based decomposition that gives profits a small share.",
+      "evidence": [
+        {
+          "id": "cov_ld_claim_profit_led_inflation_ev1",
+          "sourceId": "src_cov_ld_tai_profits_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Claimant's own analysis: 'record-high business profits account for 69% of excess (above-target) inflation in economy-wide price levels'. Uses the GDP deflator, Dec 2019-Sep 2022. (Introduction and Summary, p.1) Also: In mining, 'gross corporate operating profits surged 89%' from end-2019 to end-2022. (Introduction and Summary, p.1)"
+        },
+        {
+          "id": "cov_ld_claim_profit_led_inflation_ev2",
+          "sourceId": "src_cov_ld_tsy_foi3376_2023",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Partial concession by Treasury: conditions 'increased opportunities for firms to pass on costs and increase margins in some global markets.' (Key points, p.2)"
+        },
+        {
+          "id": "cov_ld_claim_profit_led_inflation_ev3",
+          "sourceId": "src_cov_ld_tsy_foi3376_2023",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "'In Treasury's view, the analysis significantly overstated the role of profits in driving inflation.' (Key points, p.1) Also: Non-mining implied margins 'were only 0.4 percentage points per cent higher in the December quarter of 2022'. (Attachment B, p.6)"
+        }
+      ]
+    },
+    {
+      "id": "cov_ld_claim_profits_not_driver",
+      "parentClaimId": "cov_ld_claim_profit_led_inflation",
+      "stance": "opposes",
+      "text": "Outside mining, profit margins barely changed, so profits were not a significant independent cause of Australian inflation; supply shocks, import prices and labour costs were.",
+      "claimant": {
+        "id": "claimant_the_treasury_australia_macroeconomic_conditions_division",
+        "name": "The Treasury (Australia), Macroeconomic Conditions Division",
+        "kind": "government",
+        "description": "Brief to Treasurer Jim Chalmers, 27 Apr 2023",
+        "source": "src_cov_ld_tsy_foi3376_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "Most mining output is exported and does not enter the CPI. Non-mining margins rose only slightly, and labour costs and import prices explain most of the 7.8 per cent peak.",
+      "falsifiableBy": "Firm-level data showing broad widening of non-mining margins over 2021-23.",
+      "evidence": [
+        {
+          "id": "cov_ld_claim_profits_not_driver_ev1",
+          "sourceId": "src_cov_ld_tsy_foi3376_2023",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Labour costs and import prices 'accounts for around 60 per cent of the 7.8 per cent peak in inflation through-the-year to the December quarter of 2022.' (Attachment C, p.9) Also: '92 to 95 per cent of coal, and 65 to 70 per cent of oil and gas production has been exported'. (Attachment A, p.4)"
+        },
+        {
+          "id": "cov_ld_claim_profits_not_driver_ev2",
+          "sourceId": "src_cov_ld_tai_profits_2023",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "On excluding mining: 'This claim is doubly false.' The Institute says mining profits drove the initial post-COVID inflation. (Introduction and Summary, p.2)"
+        }
+      ]
+    }
+  ]
+}

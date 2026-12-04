@@ -1,0 +1,248 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cov_ld_topic_lockdowns_net",
+  "title": "Did lockdowns save lives on balance?",
+  "question": "Did lockdowns save lives on balance?",
+  "summary": "Separates three questions: deaths averted (models and observational studies), harms and proportionality, and cost-effectiveness. Model-based estimates of deaths averted are disputed, and the harms and cost sides are thinly sourced in this part.",
+  "eventIds": [
+    "cov_ld_report9_2020",
+    "cov_ld_flaxman_2020",
+    "cov_ld_herby_wp_2022",
+    "cov_ld_royalsoc_npi_2023",
+    "cov_ld_uk_m2_2025",
+    "cov_ld_osr_m2_2026",
+    "cov_ld_sweden_commission_2022",
+    "cov_ld_au_inquiry_2024",
+    "cov_ld_vic_ombudsman_2020"
+  ],
+  "claims": [
+    {
+      "id": "cov_ld_claim_lockdowns_cut_deaths",
+      "text": "Lockdowns substantially reduced COVID-19 transmission and deaths in the first wave.",
+      "claimant": {
+        "id": "claimant_seth_flaxman_samir_bhatt_and_colleagues_imperial_college",
+        "name": "Seth Flaxman, Samir Bhatt and colleagues (Imperial College)",
+        "kind": "institution",
+        "description": "Authors of the 2020 Nature NPI study",
+        "source": "src_cov_ld_flaxman_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Across 11 countries, transmission fell below replacement soon after major interventions, and lockdown had the largest estimated effect.",
+      "falsifiableBy": "Showing that Rt fell before interventions, or by similar amounts where no lockdown was imposed, once voluntary behaviour change and timing are controlled for.",
+      "evidence": [
+        {
+          "id": "cov_ld_claim_lockdowns_cut_deaths_ev1",
+          "sourceId": "src_cov_ld_flaxman_2020",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'particularly lockdowns—have had a marked effect on SARS-CoV-2 transmission'. Model; Rt back-calculated from observed deaths. (Abstract/summary)"
+        },
+        {
+          "id": "cov_ld_claim_lockdowns_cut_deaths_ev2",
+          "sourceId": "src_cov_ld_osr_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Inquiry: deaths 'would have been reduced by 48% – equating to approximately 23,000 fewer deaths'. Model-based. (Para 2 (quoting the Inquiry))"
+        },
+        {
+          "id": "cov_ld_claim_lockdowns_cut_deaths_ev3",
+          "sourceId": "src_cov_ld_herby_2022",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "'lockdowns in Europe and the United States only reduced COVID-19 mortality by 0.2% on average'. Not peer reviewed. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "cov_ld_claim_lockdowns_little_effect",
+      "parentClaimId": "cov_ld_claim_lockdowns_cut_deaths",
+      "stance": "opposes",
+      "text": "Lockdowns had little to no effect on COVID-19 mortality.",
+      "claimant": {
+        "id": "claimant_jonas_herby_lars_jonung_and_steve_h_hanke",
+        "name": "Jonas Herby, Lars Jonung and Steve H. Hanke",
+        "kind": "institution",
+        "description": "Economists (CEPOS; Lund University; Johns Hopkins/Cato)",
+        "source": "src_cov_ld_herby_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "Empirical studies, unlike models, find small mortality effects, because people changed their behaviour voluntarily before and alongside mandates.",
+      "falsifiableBy": "Well-identified studies (e.g. timing discontinuities) showing large mandate effects after controlling for voluntary behaviour change.",
+      "evidence": [
+        {
+          "id": "cov_ld_claim_lockdowns_little_effect_ev1",
+          "sourceId": "src_cov_ld_herby_2022",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "24 studies in the meta-analysis; shelter-in-place orders cut mortality by 2.9% on average. Working paper. (Abstract)"
+        },
+        {
+          "id": "cov_ld_claim_lockdowns_little_effect_ev2",
+          "sourceId": "src_cov_ld_flaxman_2020",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Model finds lockdowns drove Rt below 1 in 11 countries. (Abstract/summary)"
+        },
+        {
+          "id": "cov_ld_claim_lockdowns_little_effect_ev3",
+          "sourceId": "src_cov_ld_royalsoc_2023",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "States that for most of the first year 'the only measures available to slow the transmission of the novel virus were NPIs'. Indirect. (Introduction)"
+        }
+      ]
+    },
+    {
+      "id": "cov_ld_claim_uk_week_earlier",
+      "parentClaimId": "cov_ld_claim_lockdowns_cut_deaths",
+      "stance": "refines",
+      "text": "England's first mandatory lockdown should have come a week earlier, which would have cut first-wave deaths by about 48% (about 23,000).",
+      "claimant": {
+        "id": "claimant_uk_covid_19_inquiry_module_2_report",
+        "name": "UK Covid-19 Inquiry (Module 2 report)",
+        "kind": "institution",
+        "description": "Statutory UK public inquiry",
+        "source": "src_cov_ld_osr_2026"
+      },
+      "madeAt": 2025,
+      "steelman": "In an exponentially growing epidemic, a week's delay greatly enlarges it, so earlier action would have saved many lives.",
+      "falsifiableBy": "A re-analysis that separates the effect of the mandatory order from the voluntary measures announced 16 March, for the week of 16-23 March 2020.",
+      "evidence": [
+        {
+          "id": "cov_ld_claim_uk_week_earlier_ev1",
+          "sourceId": "src_cov_ld_osr_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "The 48% came from Ferguson's evidence and Knock et al.; OSR says it is 'not questioning the inquiry's conclusions'. (Para 2)"
+        },
+        {
+          "id": "cov_ld_claim_uk_week_earlier_ev2",
+          "sourceId": "src_cov_ld_osr_2026",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "The counterfactual moved 'both the mandatory lockdown and the voluntary measures announced on 16 March' a week earlier; the wording 'overstates the confidence'. (Paras 5-6)"
+        }
+      ]
+    },
+    {
+      "id": "cov_ld_claim_report9_suppression",
+      "parentClaimId": "cov_ld_claim_lockdowns_cut_deaths",
+      "stance": "refines",
+      "text": "Single interventions would have limited effect; only combined measures could substantially cut transmission (Report 9 model).",
+      "claimant": {
+        "id": "claimant_neil_ferguson_and_the_imperial_college_covid_19_response_tea",
+        "name": "Neil Ferguson and the Imperial College COVID-19 Response Team",
+        "kind": "institution",
+        "description": "Authors of Report 9, 16 Mar 2020",
+        "source": "src_cov_ld_report9_spiral"
+      },
+      "madeAt": 2020,
+      "steelman": "A microsimulation of Great Britain and the US showed that mitigation alone would still overwhelm hospitals, so layered measures were needed until a vaccine arrived.",
+      "falsifiableBy": "Outcomes in places that relied on mitigation alone without hospital overload, or with deaths far below the modelled levels.",
+      "evidence": [
+        {
+          "id": "cov_ld_claim_report9_suppression_ev1",
+          "sourceId": "src_cov_ld_report9_spiral",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'the effectiveness of any one intervention in isolation is likely to be limited'. Model; the abstract says it informed UK policymaking. (Abstract)"
+        },
+        {
+          "id": "cov_ld_claim_report9_suppression_ev2",
+          "sourceId": "src_cov_ld_herby_2022",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Says Imperial predicted suppression would cut mortality 'by up to 98%' and that these predictions 'were questioned by many scholars'. (Introduction, pp. 3-4)"
+        },
+        {
+          "id": "cov_ld_claim_report9_suppression_ev3",
+          "sourceId": "src_cov_ld_thelocal_2022",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Sweden's voluntary strategy judged fundamentally correct; indirect. (Summary)"
+        }
+      ]
+    },
+    {
+      "id": "cov_ld_claim_restrictions_disproportionate",
+      "text": "Some Australian restrictions were poorly justified, disproportionate and inconsistent, and lockdowns should be a last resort.",
+      "claimant": {
+        "id": "claimant_covid_19_response_inquiry_panel_robyn_kruk_catherine_bennett",
+        "name": "COVID-19 Response Inquiry panel (Robyn Kruk, Catherine Bennett, Angela Jackson)",
+        "kind": "institution",
+        "description": "Commonwealth-appointed independent inquiry panel",
+        "source": "src_cov_ld_abc_inquiry_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Long restrictions eroded trust and compliance, and governments did not track mental-health or school-closure harms in real time.",
+      "falsifiableBy": "Evidence that each major restriction was proportionate to measured risk and that its harms were tracked and weighed.",
+      "evidence": [
+        {
+          "id": "cov_ld_claim_restrictions_disproportionate_ev1",
+          "sourceId": "src_cov_ld_abc_inquiry_2024",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'some restrictions were poorly justified in extent and/or duration, disproportionate to the risk'. (Body)"
+        },
+        {
+          "id": "cov_ld_claim_restrictions_disproportionate_ev2",
+          "sourceId": "src_cov_ld_vicombuds_2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'The rushed lockdown was not compatible with the residents' human rights'. The government disagreed. (Body)"
+        },
+        {
+          "id": "cov_ld_claim_restrictions_disproportionate_ev3",
+          "sourceId": "src_cov_ld_abc_inquiry_2024",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Panel: 'We lost too many lives, but we also saved thousands'. (Body)"
+        },
+        {
+          "id": "cov_ld_claim_restrictions_disproportionate_ev4",
+          "sourceId": "src_cov_ld_vicombuds_2020",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "'a temporary lockdown was warranted and successfully contained the outbreak'. (Body)"
+        }
+      ]
+    },
+    {
+      "id": "cov_ld_claim_lockdowns_not_worth_costs",
+      "text": "Given little mortality benefit and large economic and social costs, lockdowns should be rejected as a pandemic policy instrument.",
+      "claimant": {
+        "id": "claimant_jonas_herby_lars_jonung_and_steve_h_hanke",
+        "name": "Jonas Herby, Lars Jonung and Steve H. Hanke",
+        "kind": "institution",
+        "description": "Economists; authors of the 2022 working paper",
+        "source": "src_cov_ld_herby_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "If the mortality effect is small, any substantial economic, educational and social cost makes lockdowns harmful on balance.",
+      "falsifiableBy": "Cost-benefit or QALY analyses showing that benefits exceeded costs under plausible effect sizes.",
+      "evidence": [
+        {
+          "id": "cov_ld_claim_lockdowns_not_worth_costs_ev1",
+          "sourceId": "src_cov_ld_herby_2022",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'lockdown policies are ill-founded and should be rejected as a pandemic policy instrument'. Costs are asserted, not quantified. (Abstract)"
+        },
+        {
+          "id": "cov_ld_claim_lockdowns_not_worth_costs_ev2",
+          "sourceId": "src_cov_ld_abc_inquiry_2024",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "The Australian panel credits early decisive action with saving thousands of lives. (Body)"
+        },
+        {
+          "id": "cov_ld_claim_lockdowns_not_worth_costs_ev3",
+          "sourceId": "src_cov_ld_tsy_eval_2023",
+          "direction": "against",
+          "relevance": 0.2,
+          "note": "Executive summary p.1, early-2020 modelling suggested as many as 150,000 Australian deaths (context only)"
+        }
+      ]
+    }
+  ]
+}

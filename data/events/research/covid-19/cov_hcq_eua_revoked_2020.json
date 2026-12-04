@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_hcq_eua_revoked_2020",
+  "title": "FDA revokes hydroxychloroquine/chloroquine emergency use authorisation",
+  "summary": "The FDA said the drugs were unlikely to be effective and benefits no longer outweighed risks, citing new RCT data. FDA-approved HCQ remained available for other uses.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.453552,
+    "latest": 2020.456284,
+    "best": 2020.454918,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_fda_hcq_revocation_2020"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_early_treatment"
+  ],
+  "links": [
+    {
+      "to": "cov_hcq_eua_2020",
+      "type": "response_to",
+      "note": "Revocation of the 28 Mar 2020 EUA on new evidence.",
+      "sources": [
+        "src_cov_fda_hcq_revocation_2020"
+      ]
+    }
+  ],
+  "place": "United States",
+  "tags": [
+    "hydroxychloroquine",
+    "FDA",
+    "EUA",
+    "policy reversal"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

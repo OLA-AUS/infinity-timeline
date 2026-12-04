@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_who_solidarity_hcq_pause_2020",
+  "title": "WHO halts and then resumes the hydroxychloroquine arm of the Solidarity trial",
+  "summary": "After the Lancet paper WHO halted its HCQ arm and regulators paused other HCQ trials. WHO reversed the halt after reviewing data.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.387978,
+    "latest": 2020.415301,
+    "best": 2020.401639,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_moru_surgisphere_2020"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_early_treatment"
+  ],
+  "place": "Geneva",
+  "dateNote": "MORU says WHO reversed the halt on 4 Jun 2020; Wikipedia's Surgisphere article says 3 Jun. Exact pause date not given on opened page.",
+  "tags": [
+    "WHO",
+    "Solidarity",
+    "hydroxychloroquine"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

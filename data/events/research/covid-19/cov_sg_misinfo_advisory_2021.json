@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_sg_misinfo_advisory_2021",
+  "title": "Surgeon General issues health misinformation advisory",
+  "summary": "Surgeon General Vivek Murthy's advisory urged platforms to redesign algorithms and impose consequences on repeat violators, per the Supreme Court.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.49589,
+    "latest": 2021.580822,
+    "best": 2021.538356,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_murthy_scotus_2024"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "Washington, D.C., USA",
+  "dateNote": "Lead says 15 Jul 2021; source says July 2021.",
+  "tags": [
+    "Surgeon General"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

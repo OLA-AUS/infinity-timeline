@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_twitter_filing_trump_2023",
+  "title": "Twitter tells court the Twitter Files show no state action",
+  "summary": "In Trump v. Twitter, Twitter (then owned by Musk) opposed reopening the case, saying the Twitter Files showed it moderated under its own rules. It called government requests to 'do more' permissible persuasion.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.405479,
+    "latest": 2023.419178,
+    "best": 2023.412329,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_techdirt_twitter_filing_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "San Francisco (N.D. Cal.)",
+  "dateNote": "Techdirt (5 Jun 2023) says the filing came 'last week'; the docket was not opened.",
+  "tags": [
+    "Twitter Files",
+    "court record",
+    "coercion"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

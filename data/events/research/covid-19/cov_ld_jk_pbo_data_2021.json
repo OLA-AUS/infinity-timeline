@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_jk_pbo_data_2021",
+  "title": "PBO data on JobKeeper paid to firms with rising turnover published",
+  "summary": "ABC 7.30 reported Parliamentary Budget Office data, obtained by Andrew Leigh, showing that 157,650 JobKeeper employers had higher turnover in Apr-Jun 2020 than a year earlier.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.553425,
+    "latest": 2021.556164,
+    "best": 2021.554795,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_abc_jk46_2021"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_jobkeeper"
+  ],
+  "place": "Australia",
+  "tags": [
+    "jobkeeper",
+    "transparency"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

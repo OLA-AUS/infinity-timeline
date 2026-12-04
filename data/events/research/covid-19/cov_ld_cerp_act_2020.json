@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_cerp_act_2020",
+  "title": "Coronavirus Economic Response Package (Payments and Benefits) Act 2020 receives Royal Assent",
+  "summary": "The Act and the Treasurer's Rules made under it set JobKeeper's legal framework. The Commissioner of Taxation administered the scheme.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.270492,
+    "latest": 2020.273224,
+    "best": 2020.271858,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_anao_jk_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_jobkeeper"
+  ],
+  "place": "Canberra, Australia",
+  "dateNote": "Royal Assent and first Rules 9 Apr 2020 (ANAO); 'passed 8 Apr' not verified.",
+  "tags": [
+    "jobkeeper",
+    "legislation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

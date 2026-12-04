@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_bmj_label_2021",
+  "title": "Facebook labels BMJ Pfizer-trial investigation 'missing context'",
+  "summary": "Users sharing a BMJ investigation of data-integrity issues at a Pfizer trial contractor got a 'missing context' warning based on a Lead Stories fact-check. Group administrators were told of 'partly false information'.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2021.832877,
+    "latest": 2021.915068,
+    "best": 2021.873973,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_issues_stilgoe_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "Online",
+  "dateNote": "The BMJ article and the label both date from November 2021 per Stilgoe. The 2 Nov and 10 Nov days are unopened.",
+  "tags": [
+    "fact-checking",
+    "Facebook",
+    "BMJ",
+    "Lead Stories"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

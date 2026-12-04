@@ -12,11 +12,13 @@
     "method": "documented",
     "sources": [
       "src_cov_meta_policy",
-      "src_cov_cnn_fb"
+      "src_cov_cnn_fb",
+      "src_cov_abc_fb_reversal_2021"
     ]
   },
   "topicIds": [
-    "cov_topic_origin"
+    "cov_topic_origin",
+    "cov_topic_silencing"
   ],
   "links": [
     {
@@ -24,7 +26,16 @@
       "type": "response_to",
       "note": "The reversal came amid the reopened origins debate.",
       "sources": [
-        "src_cov_cnn_fb"
+        "src_cov_cnn_fb",
+        "src_cov_abc_fb_reversal_2021"
+      ]
+    },
+    {
+      "to": "cov_fb_ban_2021",
+      "type": "response_to",
+      "note": "The 26 May 2021 reversal rescinded the 8 February 2021 policy.",
+      "sources": [
+        "src_cov_abc_fb_reversal_2021"
       ]
     }
   ],

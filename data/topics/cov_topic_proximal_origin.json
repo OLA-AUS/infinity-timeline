@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cov_topic_proximal_origin",
+  "title": "Did the Proximal Origin authors' private messages contradict their published conclusion?",
+  "question": "Do the released messages show the Proximal Origin authors privately doubted the natural-origin conclusion they published?",
+  "summary": "Congressional releases in 2023 and 2026 show the authors privately gave non-trivial odds to a lab origin while drafting the paper. The authors say their doubts were resolved by new data before publication; critics and two congressional committees say the records contradict the paper's public certainty.",
+  "eventIds": [
+    "cov_rand_paul_slack_2026",
+    "cov_proximal_origin_2020",
+    "cov_proximal_slack_2023"
+  ],
+  "claims": [
+    {
+      "id": "cov_claim_proximal_contradiction",
+      "text": "The Proximal Origin authors privately doubted the natural-origin conclusion they published, giving real odds to a lab origin.",
+      "claimant": {
+        "id": "claimant_us_senate_hsgac_chair_rand_paul",
+        "name": "US Senate HSGAC (Chair Rand Paul)",
+        "kind": "government",
+        "description": "Republican-led Senate committee that released the authors' Slack messages.",
+        "source": "src_cov_hsgac_slack_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "In contemporaneous Slack messages the lead author put a lab origin at about 30% and others at 10-20%, and described 'smoking(ish) guns', while the paper publicly stated the virus was not a laboratory construct.",
+      "falsifiableBy": "Evidence that the cited messages predate new data that resolved the authors' doubts before publication, or that the quotes are out of context.",
+      "evidence": [
+        {
+          "id": "cov_claim_proximal_contradiction_ev1",
+          "sourceId": "src_cov_hsgac_slack_2026",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Reports 'Andersen assigned a 30% probability to a lab origin. Holmes gave an estimate of 20%, later revising it down to 10%,' with Andersen writing of 'some smoking(ish) guns starting to appear that I'm not comfortable with.' (HSGAC release, 21 Jul 2026)"
+        },
+        {
+          "id": "cov_claim_proximal_contradiction_ev2",
+          "sourceId": "src_cov_intercept_slack_2023",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Reports Andersen asked that a lab scenario be downgraded from 'unlikely' to 'improbable' in the paper. (The Intercept, 12 Jul 2023)"
+        },
+        {
+          "id": "cov_claim_proximal_contradiction_ev3",
+          "sourceId": "src_cov_intercept_slack_2023",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Also reports a Nature reviewer's view that new pangolin sequences would make a lab origin extremely unlikely, the basis the authors cite for resolving their doubts. (The Intercept, 12 Jul 2023)"
+        }
+      ]
+    }
+  ]
+}

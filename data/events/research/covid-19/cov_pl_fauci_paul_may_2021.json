@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_pl_fauci_paul_may_2021",
+  "title": "Fauci and Rand Paul clash over Wuhan funding at Senate HELP hearing",
+  "summary": "Sen. Rand Paul said NIH had funded what he called gain-of-function research at the Wuhan Institute of Virology through a subaward. Anthony Fauci denied that NIH or NIAID had funded gain-of-function research there.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.356164,
+    "latest": 2021.358904,
+    "best": 2021.357534,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_pl_politifact_tabak_2021",
+      "src_cov_pl_hill_fauci_paul_2021"
+    ]
+  },
+  "topicIds": [
+    "cov_pl_topic_gof_risk"
+  ],
+  "place": "US Senate, Washington, D.C.",
+  "dateNote": "Official transcript not opened.",
+  "tags": [
+    "Fauci",
+    "Rand Paul",
+    "WIV"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

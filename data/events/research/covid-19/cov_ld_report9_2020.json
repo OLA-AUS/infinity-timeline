@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_report9_2020",
+  "title": "Imperial College Report 9 on NPIs released",
+  "summary": "Imperial's COVID-19 Response Team modelled mitigation and suppression strategies for Great Britain and the US. It concluded that single interventions were likely to have limited effect and that combined measures were needed.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.204918,
+    "latest": 2020.20765,
+    "best": 2020.206284,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_report9_spiral"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_lockdowns_net"
+  ],
+  "place": "London, United Kingdom",
+  "tags": [
+    "modelling",
+    "lockdown",
+    "UK"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_kory_senate_testimony_2020",
+  "title": "Pierre Kory testifies to US Senate on ivermectin",
+  "summary": "FLCCC president Pierre Kory told a Senate hearing that emerging studies showed ivermectin worked at every stage of COVID-19. He urged agencies to review the evidence quickly.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.934426,
+    "latest": 2020.937158,
+    "best": 2020.935792,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_kory_testimony_2020"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_early_treatment"
+  ],
+  "place": "Washington, DC, USA",
+  "tags": [
+    "ivermectin",
+    "FLCCC",
+    "testimony"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cov_ld_topic_small_vs_large",
+  "title": "Small business vs large firms",
+  "question": "Did lockdown rules and support favour large firms over small ones?",
+  "summary": "Covers essential-business rules, PPP access by large or listed firms, targeting and fraud, and small-business losses. Opened sources document poor targeting and small-owner losses; none directly shows rules written to favour large firms.",
+  "eventIds": [
+    "cov_ld_mi_eo_2020_42",
+    "cov_ld_shakeshack_ppp_2020",
+    "cov_ld_sba_faq31_2020",
+    "cov_ld_sba_oig_2023",
+    "cov_ld_autor_ppp_2022",
+    "cov_ld_fairlie_2020"
+  ],
+  "claims": [
+    {
+      "id": "cov_ld_claim_ppp_untargeted",
+      "text": "PPP was essentially untargeted: it saved jobs at high cost, and most money went to owners and shareholders of firms that would have survived anyway.",
+      "claimant": {
+        "id": "claimant_david_autor_and_co_authors",
+        "name": "David Autor and co-authors",
+        "kind": "institution",
+        "description": "MIT economist with Federal Reserve Board and ADP-linked co-authors",
+        "source": "src_cov_ld_autor_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "Fast, near-universal lending reached 93% of small businesses but could not tell real need from windfall.",
+      "falsifiableBy": "Firm-level evidence that PPP dollars went mainly to firms that would otherwise have closed or laid off workers.",
+      "evidence": [
+        {
+          "id": "cov_ld_claim_ppp_untargeted_ev1",
+          "sourceId": "src_cov_ld_autor_2022",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'about three-quarters of PPP funds accruing to the top quintile of households'. (Abstract)"
+        },
+        {
+          "id": "cov_ld_claim_ppp_untargeted_ev2",
+          "sourceId": "src_cov_ld_sba_oig_2023",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'The agency weakened or removed the controls necessary to prevent fraudsters'. (Summary)"
+        },
+        {
+          "id": "cov_ld_claim_ppp_untargeted_ev3",
+          "sourceId": "src_cov_ld_cnbc_shakeshack_2020",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "'Ruth's Chris received $20 million — double the maximum amount — by applying through two subsidiaries'. (Body)"
+        },
+        {
+          "id": "cov_ld_claim_ppp_untargeted_ev4",
+          "sourceId": "src_cov_ld_autor_2022",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'PPP also reduced the rate of temporary closures among small firms'; 2-3 million job-years preserved. (Introduction, p. 2)"
+        },
+        {
+          "id": "cov_ld_claim_ppp_untargeted_ev5",
+          "sourceId": "src_cov_ld_cnbc_faq31_2020",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "The guidance tightened the need test for firms with other sources of liquidity. (FAQ text)"
+        }
+      ]
+    },
+    {
+      "id": "cov_ld_claim_sba_public_cos",
+      "parentClaimId": "cov_ld_claim_ppp_untargeted",
+      "stance": "supports",
+      "text": "Public companies with substantial market value and access to capital markets are unlikely to be able to certify PPP need in good faith.",
+      "claimant": {
+        "id": "claimant_us_small_business_administration_and_treasury",
+        "name": "US Small Business Administration and Treasury",
+        "kind": "government",
+        "description": "PPP administrators; FAQ guidance of 23 Apr 2020",
+        "source": "src_cov_ld_cnbc_faq31_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Firms that can raise equity or debt should not draw on a limited fund meant for firms without such access.",
+      "falsifiableBy": "Evidence that listed borrowers lacked practical access to capital in April 2020.",
+      "evidence": [
+        {
+          "id": "cov_ld_claim_sba_public_cos_ev1",
+          "sourceId": "src_cov_ld_cnbc_faq31_2020",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'unlikely that a public company with substantial market value and access to capital markets will be able to make the required certification'. (FAQ text)"
+        },
+        {
+          "id": "cov_ld_claim_sba_public_cos_ev2",
+          "sourceId": "src_cov_ld_cnbc_shakeshack_2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Shake Shack returned its loan after accessing 'other kinds of capital through the public markets'. (Body)"
+        },
+        {
+          "id": "cov_ld_claim_sba_public_cos_ev3",
+          "sourceId": "src_cov_ld_cnbc_shakeshack_2020",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "The company said it applied in order to keep employees; it had 'furloughed more than 1,000 employees and closed 17' US locations. (Body)"
+        }
+      ]
+    },
+    {
+      "id": "cov_ld_claim_small_owners_losses",
+      "text": "COVID-19 mandates and demand shifts caused the largest recorded drop in active US small-business owners in early 2020.",
+      "claimant": {
+        "id": "claimant_robert_w_fairlie",
+        "name": "Robert W. Fairlie",
+        "kind": "person",
+        "description": "Economist, University of California Santa Cruz and NBER",
+        "source": "src_cov_ld_fairlie_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "CPS data show 3.3 million fewer active owners in two months, with larger losses for minority, immigrant and female owners.",
+      "falsifiableBy": "Later data showing the April 2020 drop was mostly temporary inactivity rather than lasting closure, or that it was unrelated to mandates.",
+      "evidence": [
+        {
+          "id": "cov_ld_claim_small_owners_losses_ev1",
+          "sourceId": "src_cov_ld_fairlie_2020",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Owners 'plummeted by 3.3 million or 22 percent' from February to April 2020; 'the largest on record'. (Abstract)"
+        },
+        {
+          "id": "cov_ld_claim_small_owners_losses_ev2",
+          "sourceId": "src_cov_ld_fairlie_2020",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Attributes the losses to 'COVID-19 mandates and demand shifts' together and does not separate the two. (Introduction, p. 1)"
+        },
+        {
+          "id": "cov_ld_claim_small_owners_losses_ev3",
+          "sourceId": "src_cov_ld_mi_eo_2020_42",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Michigan restricted stores over 50,000 sq ft more than small stores, so its rules did not favour large stores. (Sec. 11(c)-(d))"
+        },
+        {
+          "id": "cov_ld_claim_small_owners_losses_ev4",
+          "sourceId": "src_cov_ld_tsy_insights_2021",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Executive summary p.2, JobKeeper businesses (99% small or NFP) had a median turnover decline of 28% to the June quarter 2020"
+        }
+      ]
+    }
+  ]
+}
