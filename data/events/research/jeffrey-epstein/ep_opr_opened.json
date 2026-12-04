@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_opr_opened",
+  "title": "DOJ confirms OPR investigation opened",
+  "summary": "DOJ's legislative affairs office told Sen. Sasse that OPR had opened an investigation into the NPA.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019.09863,
+    "latest": 2019.10137,
+    "best": 2019.1,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_opr_exec"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "ep_opr_report",
+      "type": "led_to",
+      "note": "The investigation produced the 2020 report.",
+      "sources": [
+        "src_ep_opr_exec"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., USA",
+  "tags": [
+    "epstein",
+    "opr"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

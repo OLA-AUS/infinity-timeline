@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_pbpd_investigation_begins",
+  "title": "Palm Beach police begin investigating Epstein",
+  "summary": "Palm Beach Police opened an investigation after a girl's parents complained that Epstein had paid her for a massage. According to facts recited by the district court, police later identified about 20 girls aged 14 to 17.",
+  "field": "politics",
+  "date": {
+    "earliest": 2005.161644,
+    "latest": 2005.246575,
+    "best": 2005.20411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ep_opr_exec",
+      "src_ep_marra_2019",
+      "src_ep_nbc_reiter"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "ep_state_grand_jury_indictment",
+      "type": "led_to",
+      "note": "OPR: police took the case to the State Attorney; the grand jury indicted.",
+      "sources": [
+        "src_ep_opr_exec"
+      ]
+    }
+  ],
+  "place": "Palm Beach, Florida, USA",
+  "dateNote": "OPR gives March 2005; Marra says 2005.",
+  "tags": [
+    "epstein",
+    "police"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

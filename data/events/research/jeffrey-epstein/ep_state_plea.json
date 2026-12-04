@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_state_plea",
+  "title": "Epstein pleads guilty in Florida state court",
+  "summary": "Epstein pleaded guilty to felony solicitation of prostitution and to procurement of minors to engage in prostitution. He received consecutive 12- and 6-month jail terms plus 12 months of community control, and had to register as a sex offender.",
+  "field": "politics",
+  "date": {
+    "earliest": 2008.494536,
+    "latest": 2008.497268,
+    "best": 2008.495902,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_opr_exec",
+      "src_ep_npa",
+      "src_ep_11cir_enbanc"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_2008_deal"
+  ],
+  "place": "West Palm Beach, Florida, USA",
+  "dateNote": "The plea followed the DAG's office's 23 Jun 2008 refusal to intervene (OPR). The NPA calls the second charge 'solicitation of minors' (796.03).",
+  "tags": [
+    "epstein",
+    "conviction",
+    "plea"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

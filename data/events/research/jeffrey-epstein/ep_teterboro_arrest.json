@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_teterboro_arrest",
+  "title": "Epstein arrested at Teterboro Airport",
+  "summary": "Epstein was arrested after his plane landed at Teterboro, New Jersey, and was held at the Metropolitan Correctional Center in Manhattan.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019.509589,
+    "latest": 2019.512329,
+    "best": 2019.510959,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_opr_exec",
+      "src_ep_npr_bail",
+      "src_ep_sdny_pr"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "ep_bail_denied",
+      "type": "led_to",
+      "note": "Detention decision in the same case.",
+      "sources": [
+        "src_ep_npr_bail"
+      ]
+    }
+  ],
+  "place": "Teterboro, New Jersey, USA",
+  "tags": [
+    "epstein",
+    "arrest"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

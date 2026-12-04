@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_sdny_indictment_unsealed",
+  "title": "SDNY indictment unsealed",
+  "summary": "SDNY unsealed a two-count indictment (19 Cr. 490) charging sex trafficking of minors and conspiracy, alleging conduct in New York and Florida from 2002 to 2005. Epstein pleaded not guilty; the release says the charges are merely accusations.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019.515068,
+    "latest": 2019.517808,
+    "best": 2019.516438,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_sdny_pr",
+      "src_ep_opr_exec",
+      "src_ep_npr_bail"
+    ]
+  },
+  "topicIds": [],
+  "place": "New York, New York, USA",
+  "dateNote": "The grand jury returned the indictment on 2 Jul 2019 (OPR).",
+  "tags": [
+    "epstein",
+    "indictment",
+    "sdny"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

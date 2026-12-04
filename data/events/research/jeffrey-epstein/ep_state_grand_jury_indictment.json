@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_state_grand_jury_indictment",
+  "title": "State grand jury indicts Epstein on one count of felony solicitation",
+  "summary": "A Palm Beach County grand jury indicted Epstein for felony solicitation of prostitution under Florida Statute 796.07. The NPA describes the indictment as one count.",
+  "field": "politics",
+  "date": {
+    "earliest": 2006.545205,
+    "latest": 2006.547945,
+    "best": 2006.546575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_opr_exec",
+      "src_ep_npa"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "ep_fbi_referral",
+      "type": "led_to",
+      "note": "OPR: dissatisfied with the charge, police referred the matter to the FBI.",
+      "sources": [
+        "src_ep_opr_exec"
+      ]
+    }
+  ],
+  "place": "Palm Beach County, Florida, USA",
+  "tags": [
+    "epstein",
+    "state-case"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

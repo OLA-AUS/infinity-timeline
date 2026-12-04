@@ -1,0 +1,332 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "ep_topic_2008_deal",
+  "title": "The 2007–08 non-prosecution agreement",
+  "question": "Was the 2008 non-prosecution agreement a fair outcome, a mistake, or a cover-up, and by whom?",
+  "summary": "After a federal draft indictment was prepared, U.S. Attorney Acosta approved an agreement that deferred to a state plea. Officials, journalists and a DOJ review disagree on whether this was reasonable, poor judgment or improperly influenced.",
+  "eventIds": [
+    "ep_federal_draft_indictment",
+    "ep_npa_signed",
+    "ep_state_plea",
+    "ep_herald_series",
+    "ep_acosta_press_conference",
+    "ep_acosta_resignation",
+    "ep_opr_report",
+    "ep_house_oversight_report_2026"
+  ],
+  "claims": [
+    {
+      "id": "ep_claim_deal_reasonable",
+      "text": "The NPA was a sound outcome: the state was ready to let Epstein avoid jail, and the federal office secured jail, sex-offender registration and a route to damages.",
+      "claimant": {
+        "id": "claimant_r_alexander_acosta",
+        "name": "R. Alexander Acosta",
+        "kind": "person",
+        "description": "U.S. Attorney, S.D. Fla.; later Secretary of Labor",
+        "source": "src_ep_opr_exec"
+      },
+      "madeAt": 2019,
+      "steelman": "Supervisors worried about legal issues, witness credibility and a trial's impact on victims; a sure plea with registration avoided acquittal risk, and Acosta resisted defence efforts to drop jail and registration.",
+      "falsifiableBy": "Records showing the state was ready to proceed on stronger charges, or that the federal case carried little trial risk; the full OPR report.",
+      "evidence": [
+        {
+          "id": "ep_claim_deal_reasonable_ev1",
+          "sourceId": "src_ep_opr_exec",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Records cite 'concerns about legal issues, witness credibility, and the impact of a trial on the victims'. (p. x, Sec. V.A)"
+        },
+        {
+          "id": "ep_claim_deal_reasonable_ev2",
+          "sourceId": "src_ep_opr_exec",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Acosta 'refused to eliminate the incarceration and sexual offender registration requirements'. (p. x)"
+        },
+        {
+          "id": "ep_claim_deal_reasonable_ev3",
+          "sourceId": "src_ep_opr_exec",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The NPA was 'a flawed mechanism', resolved 'before significant investigative steps were completed'. (p. x)"
+        },
+        {
+          "id": "ep_claim_deal_reasonable_ev4",
+          "sourceId": "src_ep_11cir_enbanc",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Majority: the facts 'are beyond scandalous—they tell a tale of national disgrace'. (slip op. p. 3)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_krischer_disputes",
+      "parentClaimId": "ep_claim_deal_reasonable",
+      "stance": "opposes",
+      "text": "Acosta's account that the state would have let Epstein walk free is wrong; he could have filed his own office's draft indictment.",
+      "claimant": {
+        "id": "claimant_barry_krischer",
+        "name": "Barry Krischer",
+        "kind": "person",
+        "description": "Palm Beach County State Attorney at the time",
+        "source": "src_ep_nbc_reiter"
+      },
+      "madeAt": 2019,
+      "steelman": "The federal office had a drafted indictment and chose not to file it, so the state's choices did not force the outcome.",
+      "falsifiableBy": "State Attorney records showing a no-jail offer was pending; the 2006 grand-jury materials.",
+      "evidence": [
+        {
+          "id": "ep_claim_krischer_disputes_ev1",
+          "sourceId": "src_ep_nbc_reiter",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Acosta 'would have moved forward with the 53-page indictment that his own office drafted'. (Krischer statement as quoted)"
+        },
+        {
+          "id": "ep_claim_krischer_disputes_ev2",
+          "sourceId": "src_ep_marra_2019",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "By May 2007: 'an 82-page prosecution memorandum and a 53-page indictment'. (359 F. Supp. 3d at 1205)"
+        },
+        {
+          "id": "ep_claim_krischer_disputes_ev3",
+          "sourceId": "src_ep_opr_exec",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Police were 'dissatisfied with the State Attorney's handling of the case'. (p. i)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_poor_judgment",
+      "text": "Using the NPA was poor judgment but not professional misconduct, and victims were not treated with the forthrightness and sensitivity expected.",
+      "claimant": {
+        "id": "claimant_doj_office_of_professional_responsibility",
+        "name": "DOJ Office of Professional Responsibility",
+        "kind": "institution",
+        "description": "DOJ unit reviewing attorneys' professional conduct",
+        "source": "src_ep_opr_exec"
+      },
+      "madeAt": 2020,
+      "steelman": "No standard required a federal indictment, but Acosta stretched federalism too far, relied on state officials he could not control and approved unusual terms without due consideration.",
+      "falsifiableBy": "The full report or records showing the terms were fully considered, or evidence of an improper motive.",
+      "evidence": [
+        {
+          "id": "ep_claim_poor_judgment_ev1",
+          "sourceId": "src_ep_opr_exec",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'Acosta's decision to resolve the federal investigation through the NPA constitutes poor judgment.' (p. x, Sec. V.A)"
+        },
+        {
+          "id": "ep_claim_poor_judgment_ev2",
+          "sourceId": "src_ep_marra_2019",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Negotiating victim notice with the defence 'was a deviation from the Government's standard practice'. (359 F. Supp. 3d at 1208)"
+        },
+        {
+          "id": "ep_claim_poor_judgment_ev3",
+          "sourceId": "src_ep_opr_exec",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "The decision fell within Acosta's 'plenary authority'. (p. ix)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_reiter_failure",
+      "parentClaimId": "ep_claim_poor_judgment",
+      "stance": "supports",
+      "text": "State and federal handling of the case was the worst failure of the criminal justice system in modern times.",
+      "claimant": {
+        "id": "claimant_michael_reiter",
+        "name": "Michael Reiter",
+        "kind": "person",
+        "description": "Palm Beach Police Chief during the 2005–06 investigation",
+        "source": "src_ep_nbc_reiter"
+      },
+      "madeAt": 2019,
+      "steelman": "Police gathered consistent accounts from many girls and corroborating evidence, yet the result was a state plea and a short jail term.",
+      "falsifiableBy": "Evidence of weaknesses in the police case that prosecutors could not overcome.",
+      "evidence": [
+        {
+          "id": "ep_claim_reiter_failure_ev1",
+          "sourceId": "src_ep_nbc_reiter",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Reiter: 'the worst failure of the criminal justice system' in modern times. (para. 3)"
+        },
+        {
+          "id": "ep_claim_reiter_failure_ev2",
+          "sourceId": "src_ep_opr_exec",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Contemporaneous concerns about 'witness credibility' and legal issues. (p. x)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_favour",
+      "text": "Prosecutors gave a wealthy, well-connected defendant a 'deal of a lifetime' and hid it from his victims.",
+      "claimant": {
+        "id": "claimant_miami_herald_julie_k_brown",
+        "name": "Miami Herald (Julie K. Brown)",
+        "kind": "publication",
+        "description": "Newspaper and reporter behind the 2018 series",
+        "source": "src_ep_opr_exec"
+      },
+      "madeAt": 2018,
+      "steelman": "The NPA immunized unnamed 'potential co-conspirators', was meant to stay out of the public record, and prosecutors coordinated with the defence on what victims would be told.",
+      "falsifiableBy": "Records showing ordinary reasons for each unusual term; any evidence of a bribe, political pressure or personal tie.",
+      "evidence": [
+        {
+          "id": "ep_claim_favour_ev1",
+          "sourceId": "src_ep_opr_exec",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "OPR's paraphrase: the Herald portrayed a man 'with powerful and politically connected friends' granted a 'deal of a lifetime'. (p. iii)"
+        },
+        {
+          "id": "ep_claim_favour_ev2",
+          "sourceId": "src_ep_npa",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'The parties anticipate that this agreement will not be made part of any public record.' (p. 4 para. 13; p. 5)"
+        },
+        {
+          "id": "ep_claim_favour_ev3",
+          "sourceId": "src_ep_marra_2019",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Lefkowitz email: 'Please do whatever you can to keep this from becoming public.' (359 F. Supp. 3d at 1207)"
+        },
+        {
+          "id": "ep_claim_favour_ev4",
+          "sourceId": "src_ep_hillman",
+          "direction": "for",
+          "relevance": 0.2,
+          "note": "Award page (not independent) headlines a 'Sweetheart Deal'. (award text)"
+        },
+        {
+          "id": "ep_claim_favour_ev5",
+          "sourceId": "src_ep_opr_exec",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "No evidence of 'corruption or other impermissible considerations, such as Epstein's wealth, status, or associations'. (p. x)"
+        },
+        {
+          "id": "ep_claim_favour_ev6",
+          "sourceId": "src_ep_opr_exec",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "The October 2007 'breakfast meeting' did not lead to the NPA, 'which had been signed weeks earlier'. (p. x)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_intelligence_remark",
+      "parentClaimId": "ep_claim_favour",
+      "stance": "supports",
+      "text": "A former senior White House official, unnamed, told Vicky Ward that Acosta had told Trump transition interviewers he was told Epstein 'belonged to intelligence' and to leave it alone. (This overlaps 18c.)",
+      "claimant": {
+        "id": "claimant_vicky_ward",
+        "name": "Vicky Ward",
+        "kind": "person",
+        "description": "Journalist; wrote a 2003 Vanity Fair profile of Epstein",
+        "source": "src_ep_dailybeast_ward"
+      },
+      "madeAt": 2019,
+      "steelman": "Ward reported on Epstein for years, and the remark would explain why a draft indictment was set aside. She says nothing since has made her doubt her source.",
+      "falsifiableBy": "Identifying the source; transition records; sworn testimony; agency records.",
+      "evidence": [
+        {
+          "id": "ep_claim_intelligence_remark_ev1",
+          "sourceId": "src_ep_skeptic",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Ward: 'nothing has happened since then to make me think that there was anything wrong'. (paras. 4–6)"
+        },
+        {
+          "id": "ep_claim_intelligence_remark_ev2",
+          "sourceId": "src_ep_skeptic",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Traced 'to a single anonymous source'; Carter said fact-checkers 'regularly expressed concern about her reporting'. (paras. 4, 7)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_acosta_denies_intel",
+      "parentClaimId": "ep_claim_intelligence_remark",
+      "stance": "opposes",
+      "text": "Acosta denies making the 'belonged to intelligence' statement and says he has no knowledge of any intelligence ties.",
+      "claimant": {
+        "id": "claimant_r_alexander_acosta",
+        "name": "R. Alexander Acosta",
+        "kind": "person",
+        "description": "Former U.S. Attorney and Labor Secretary",
+        "source": "src_ep_skeptic"
+      },
+      "madeAt": 2025,
+      "steelman": "He gave the denial under oath to OPR and to Congress, where false statements are crimes.",
+      "falsifiableBy": "A named witness or record from the transition interview.",
+      "evidence": [
+        {
+          "id": "ep_claim_acosta_denies_intel_ev1",
+          "sourceId": "src_ep_skeptic",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Under oath to DOJ investigators Acosta said 'The answer is no'; he reiterated it to lawmakers. (para. 12)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_house_preventable",
+      "parentClaimId": "ep_claim_poor_judgment",
+      "stance": "refines",
+      "text": "Epstein's crimes after 2005 could have been prevented had it not been for the failures of federal investigators and prosecutors, driven by poor judgment and Epstein's wide-reaching influence.",
+      "claimant": {
+        "id": "claimant_house_oversight_and_government_reform_committee_republican_m",
+        "name": "House Oversight and Government Reform Committee (Republican majority)",
+        "kind": "government",
+        "description": "Majority staff report, chaired by James Comer, released 10 Nov 2026",
+        "source": "src_ep_abc_oversight_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "Police had identified victims by 2006 and federal prosecutors had a draft 60-count indictment in 2007, yet the case ended in a state plea that left Epstein free to keep offending.",
+      "falsifiableBy": "Evidence that a federal prosecution in 2007-08 would probably have failed, or that the later offending happened regardless of the plea.",
+      "evidence": [
+        {
+          "id": "ep_claim_house_preventable_ev1",
+          "sourceId": "src_ep_abc_oversight_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Report says the crimes after 2005 'could have been prevented' but for prosecutors' and investigators' failures. (report quotation)"
+        },
+        {
+          "id": "ep_claim_house_preventable_ev2",
+          "sourceId": "src_ep_aljazeera_oversight_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "137-page report condemns South Florida and Washington investigators and prosecutors for alleged negligence. (lead)"
+        },
+        {
+          "id": "ep_claim_house_preventable_ev3",
+          "sourceId": "src_ep_npr_oversight_2026",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "The committee's Democrats call it partisan and based on an incomplete investigation (a challenge to the process, not the finding). (Garcia statement)"
+        },
+        {
+          "id": "ep_claim_house_preventable_ev4",
+          "sourceId": "src_ep_opr_exec",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "OPR found poor judgment but no professional misconduct by the prosecutors. (Executive summary)"
+        }
+      ]
+    }
+  ]
+}

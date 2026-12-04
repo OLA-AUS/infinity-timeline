@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_scotus_cert_denied",
+  "title": "Supreme Court declines Courtney Wild's CVRA petition",
+  "summary": "The Supreme Court denied certiorari in Wild's challenge to the 2007 non-prosecution agreement, leaving the Eleventh Circuit's en banc ruling in place. It gave no reasons.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.142466,
+    "latest": 2022.145205,
+    "best": 2022.143836,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_scotus_docket_21_351"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_victim_notification"
+  ],
+  "place": "Washington, D.C., USA",
+  "dateNote": "Considered at the 18 Feb 2022 conference; order entered 22 Feb 2022.",
+  "tags": [
+    "epstein",
+    "cvra",
+    "supreme-court"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  },
+  "links": [
+    {
+      "to": "ep_11cir_enbanc",
+      "type": "response_to",
+      "note": "Wild asked the Court to review the en banc ruling; the denial left it standing.",
+      "sources": [
+        "src_ep_scotus_docket_21_351"
+      ]
+    }
+  ]
+}

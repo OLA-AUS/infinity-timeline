@@ -1,0 +1,177 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "ep_topic_victim_notification",
+  "title": "Victim notification and the CVRA",
+  "question": "Did prosecutors break the law by not telling victims about the deal?",
+  "summary": "Victims were not consulted before the NPA and were not told of it for months. A district court found CVRA violations in 2019; in 2021 the en banc Eleventh Circuit held there was no stand-alone right to sue without charges, and did not decide whether pre-charge rights exist.",
+  "eventIds": [
+    "ep_npa_signed",
+    "ep_cvra_petition_filed",
+    "ep_cvra_2011_precharge_ruling",
+    "ep_marra_cvra_ruling",
+    "ep_marra_remedy_denied",
+    "ep_11cir_panel",
+    "ep_11cir_enbanc",
+    "ep_scotus_cert_denied"
+  ],
+  "claims": [
+    {
+      "id": "ep_claim_victims_rights_violated",
+      "text": "Prosecutors violated victims' CVRA rights to confer and to fair treatment by negotiating the NPA secretly and leaving victims to think the case was ongoing.",
+      "claimant": {
+        "id": "claimant_courtney_wild",
+        "name": "Courtney Wild",
+        "kind": "person",
+        "description": "CVRA petitioner (Jane Doe 1), later litigating under her own name",
+        "source": "src_ep_11cir_enbanc"
+      },
+      "madeAt": 2008,
+      "steelman": "Victims received CVRA rights letters, then a January 2008 letter calling the case 'under investigation' months after the NPA was signed.",
+      "falsifiableBy": "A controlling holding that CVRA rights attach only after charges.",
+      "evidence": [
+        {
+          "id": "ep_claim_victims_rights_violated_ev1",
+          "sourceId": "src_ep_11cir_enbanc",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Government moved 'from passive nondisclosure to (or at least close to) active misrepresentation'. (slip op. p. 6)"
+        },
+        {
+          "id": "ep_claim_victims_rights_violated_ev2",
+          "sourceId": "src_ep_marra_2019",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The Office 'never conferred with the victims about a NPA or told the victims that such an agreement was under consideration'. (359 F. Supp. 3d at 1208)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_marra_holding",
+      "parentClaimId": "ep_claim_victims_rights_violated",
+      "stance": "supports",
+      "text": "The government violated the petitioners' CVRA right to confer by entering the NPA without conferring with them.",
+      "claimant": {
+        "id": "claimant_kenneth_a_marra",
+        "name": "Kenneth A. Marra",
+        "kind": "person",
+        "description": "U.S. District Judge, S.D. Fla.",
+        "source": "src_ep_marra_2019"
+      },
+      "madeAt": 2019,
+      "steelman": "The court had already held in 2011 that the CVRA reaches pre-charge proceedings, and the record showed victim notice being negotiated with the defence.",
+      "falsifiableBy": "An appellate reversal on pre-charge rights.",
+      "evidence": [
+        {
+          "id": "ep_claim_marra_holding_ev1",
+          "sourceId": "src_ep_opr_exec",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Court ruled 'the government violated the CVRA in failing to advise the victims'. (p. iv)"
+        },
+        {
+          "id": "ep_claim_marra_holding_ev2",
+          "sourceId": "src_ep_11cir_enbanc",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "The Act 'does not authorize a victim to seek judicial enforcement' in a freestanding action. (slip op. p. 3)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_doj_no_precharge",
+      "parentClaimId": "ep_claim_victims_rights_violated",
+      "stance": "opposes",
+      "text": "CVRA obligations do not attach before a case is charged, so the Act was not triggered.",
+      "claimant": {
+        "id": "claimant_u_s_department_of_justice",
+        "name": "U.S. Department of Justice",
+        "kind": "government",
+        "description": "Respondent in the CVRA case",
+        "source": "src_ep_opr_exec"
+      },
+      "madeAt": 2019,
+      "steelman": "In 2007 DOJ did not read the CVRA to apply before charges, and no court had set a clear standard. The government nonetheless admitted a 'mistake' about the case's status.",
+      "falsifiableBy": "A controlling holding that rights attach pre-charge.",
+      "evidence": [
+        {
+          "id": "ep_claim_doj_no_precharge_ev1",
+          "sourceId": "src_ep_opr_exec",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "DOJ 'did not interpret CVRA rights to attach unless and until federal charges had been filed'. (p. x, Sec. V.B)"
+        },
+        {
+          "id": "ep_claim_doj_no_precharge_ev2",
+          "sourceId": "src_ep_opr_exec",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The government conceded it 'made a mistake in causing her to believe that the case was ongoing'. (p. v)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_enbanc_no_cause",
+      "parentClaimId": "ep_claim_victims_rights_violated",
+      "stance": "refines",
+      "text": "The CVRA allows motions within an existing proceeding but no freestanding suit, so Wild's petition fails; whether pre-charge rights exist was left undecided.",
+      "claimant": {
+        "id": "claimant_eleventh_circuit_en_banc_majority",
+        "name": "Eleventh Circuit en banc majority",
+        "kind": "institution",
+        "description": "Federal appeals court; opinion by Judge Kevin Newsom",
+        "source": "src_ep_11cir_enbanc"
+      },
+      "madeAt": 2021,
+      "steelman": "Courts may not imply private rights of action without clear congressional intent; victims keep administrative remedies.",
+      "falsifiableBy": "A Supreme Court or congressional reading that the CVRA authorizes stand-alone suits.",
+      "evidence": [
+        {
+          "id": "ep_claim_enbanc_no_cause_ev1",
+          "sourceId": "src_ep_11cir_enbanc",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'There was no preexisting proceeding in which Ms. Wild could have moved for relief'. (slip op. p. 3)"
+        },
+        {
+          "id": "ep_claim_enbanc_no_cause_ev2",
+          "sourceId": "src_ep_11cir_enbanc",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Four judges dissented (Branch with Martin, J. Pryor, Hull; Hull separately); dissent text not opened. (slip op. p. 2)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_opr_no_duty",
+      "parentClaimId": "ep_claim_victims_rights_violated",
+      "stance": "refines",
+      "text": "There was no clear duty to consult victims before the NPA, and the lack of consultation was not meant to silence them, but Acosta used poor judgment in not ensuring victims were told of the plea hearing.",
+      "claimant": {
+        "id": "claimant_doj_office_of_professional_responsibility",
+        "name": "DOJ Office of Professional Responsibility",
+        "kind": "institution",
+        "description": "DOJ internal review office",
+        "source": "src_ep_opr_exec"
+      },
+      "madeAt": 2020,
+      "steelman": "Notice was delayed to avoid creating impeachment material suggesting victims had financial motives.",
+      "falsifiableBy": "Records showing an intent to silence victims.",
+      "evidence": [
+        {
+          "id": "ep_claim_opr_no_duty_ev1",
+          "sourceId": "src_ep_opr_exec",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Based on 'strategic concerns about creating impeachment evidence that Epstein's victims had financial motives'. (p. xi)"
+        },
+        {
+          "id": "ep_claim_opr_no_duty_ev2",
+          "sourceId": "src_ep_marra_2019",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Defence counsel knew 'the Office was deliberately keeping the NPA secret from the victims'. (359 F. Supp. 3d at 1208)"
+        }
+      ]
+    }
+  ]
+}
