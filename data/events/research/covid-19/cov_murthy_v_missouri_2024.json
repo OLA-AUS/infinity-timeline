@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_murthy_v_missouri_2024",
+  "title": "Murthy v. Missouri reverses on standing",
+  "summary": "In a 6-3 opinion by Justice Barrett, the Court held no plaintiff had standing and did not reach whether officials coerced platforms; Justice Alito dissented.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.483607,
+    "latest": 2024.486339,
+    "best": 2024.484973,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_murthy_scotus_2024"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "links": [
+    {
+      "to": "cov_fifth_circuit_missouri_2023",
+      "type": "response_to",
+      "note": "Reversed for lack of standing.",
+      "sources": [
+        "src_cov_murthy_scotus_2024"
+      ]
+    },
+    {
+      "to": "cov_missouri_consent_decree_2026",
+      "type": "led_to",
+      "note": "After remand the case ended in settlement; not a merits outcome.",
+      "sources": [
+        "src_cov_mtsu_consent_decree_2026"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., USA",
+  "tags": [
+    "Supreme Court",
+    "standing"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

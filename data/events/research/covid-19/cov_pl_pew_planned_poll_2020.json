@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_pl_pew_planned_poll_2020",
+  "title": "Pew: 71% of US adults have heard the 'planned' theory",
+  "summary": "71% had heard that powerful people intentionally planned the outbreak. In a survey of 9,654 US adults (4-10 Jun 2020), Pew found a quarter saw at least some truth in it: 5% definitely true and 20% probably true.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.560109,
+    "latest": 2020.562842,
+    "best": 2020.561475,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_pl_pew_2020"
+    ]
+  },
+  "topicIds": [
+    "cov_pl_topic_planned"
+  ],
+  "place": "United States",
+  "dateNote": "Publication date. Field dates of 4-10 Jun 2020 are from snippets.",
+  "tags": [
+    "poll"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

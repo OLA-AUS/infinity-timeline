@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_facebook_mtg_24h_2022",
+  "title": "Facebook suspends Greene for 24 hours",
+  "summary": "Facebook suspended Greene's account for 24 hours and removed a post. Meta said a permanent removal was beyond its policies.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.005479,
+    "latest": 2022.008219,
+    "best": 2022.006849,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_npr_mtg_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "links": [
+    {
+      "to": "cov_twitter_mtg_ban_2022",
+      "type": "part_of",
+      "note": "Same posts episode; NPR reports both. Not causal.",
+      "sources": [
+        "src_cov_npr_mtg_2022"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "'A day after' the Twitter ban, per NPR.",
+  "tags": [
+    "Meta",
+    "suspension"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

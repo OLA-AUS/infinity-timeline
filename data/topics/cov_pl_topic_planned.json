@@ -1,0 +1,276 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cov_pl_topic_planned",
+  "title": "Was the pandemic planned or released on purpose?",
+  "question": "Do pandemic exercises, scenario reports or other evidence show COVID-19 was planned in advance, and who claims so?",
+  "summary": "Proponents read Event 201, 'Lock Step' and patents as foreknowledge; organisers and fact-checkers call them routine preparedness. Deliberate-release claims sit under cov_topic_origin.",
+  "eventIds": [
+    "cov_pl_dark_winter_2001",
+    "cov_pl_atlantic_storm_2005",
+    "cov_pl_rockefeller_scenarios_2010",
+    "cov_pl_clade_x_2018",
+    "cov_pl_event201_2019",
+    "cov_pl_plandemic_release_2020",
+    "cov_pl_plandemic_removals_2020",
+    "cov_pl_pew_planned_poll_2020",
+    "cov_pl_indoctornation_release_2020"
+  ],
+  "claims": [
+    {
+      "id": "cov_pl_claim_planned",
+      "text": "The COVID-19 pandemic was planned in advance by powerful people or institutions.",
+      "claimant": {
+        "id": "claimant_mikki_willis",
+        "name": "Mikki Willis",
+        "kind": "person",
+        "description": "Filmmaker; producer of 'Plandemic' (May 2020) and 'Indoctornation' (Aug 2020)",
+        "source": "src_cov_pl_factcheck_indoctornation_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Weeks before the outbreak, a coronavirus exercise run with the Gates Foundation and the WEF rehearsed misinformation, economic collapse and a race for vaccines, and earlier scenarios described lockdowns. Proponents say foreknowledge plus a stake in vaccines is too close to be coincidence.",
+      "falsifiableBy": "Records showing planners arranged or knew of SARS-CoV-2's emergence would support it. Showing an origin unlinked to planners, or that the exercise content was generic, would count against it.",
+      "evidence": [
+        {
+          "id": "cov_pl_claim_planned_ev1",
+          "sourceId": "src_cov_pl_jaworsky_2021",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Records the claim, not its truth: 'The Plandemic narrative suggests that the virus is likely part of a premediated plan' [sic]. (Introduction)"
+        },
+        {
+          "id": "cov_pl_claim_planned_ev2",
+          "sourceId": "src_cov_pl_jhu_hub_event201_2019",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "The overlap proponents cite: 'Social media was rampant with rumors and misinformation, governments were collapsing, and citizens were revolting.' (paras 4-5)"
+        },
+        {
+          "id": "cov_pl_claim_planned_ev3",
+          "sourceId": "src_cov_pl_factcheck_indoctornation_2020",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Toner: 'Everything we wrote into the storyline are things that have happened over and over again in pandemics and epidemics.' ('The Event 201 Conspiracy Theory')"
+        },
+        {
+          "id": "cov_pl_claim_planned_ev4",
+          "sourceId": "src_cov_pl_politifact_rockefeller_2021",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'The scenarios were hypothetical. They weren't predictions or plans.' Fact-checker. ('If your time is short')"
+        }
+      ]
+    },
+    {
+      "id": "cov_pl_claim_event201_foreknowledge",
+      "parentClaimId": "cov_pl_claim_planned",
+      "stance": "supports",
+      "text": "Event 201 shows that its organisers anticipated or scripted the COVID-19 pandemic.",
+      "claimant": {
+        "id": "claimant_david_e_martin",
+        "name": "David E. Martin",
+        "kind": "person",
+        "description": "Patent analyst (M-CAM); the central figure in 'Indoctornation'",
+        "source": "src_cov_pl_factcheck_indoctornation_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "An exercise co-run by the largest private vaccine funder simulated a novel coronavirus pandemic weeks before one appeared, including control of misinformation. Martin argues the natural account fits the planners' existing architecture too conveniently.",
+      "falsifiableBy": "Event 201 materials using real nCoV data, or player links to the virus's emergence, would support it. Showing no such link would count against it.",
+      "evidence": [
+        {
+          "id": "cov_pl_claim_event201_foreknowledge_ev1",
+          "sourceId": "src_cov_pl_factcheck_indoctornation_2020",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Martin: 'Nature conveniently backs itself into our architecture.' The film sets Event 201 footage beside real 2020 footage. ('The Event 201 Conspiracy Theory')"
+        },
+        {
+          "id": "cov_pl_claim_event201_foreknowledge_ev2",
+          "sourceId": "src_cov_pl_jhu_hub_event201_2019",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "The scenario was a SARS-like coronavirus with private-sector players, run on 18 Oct 2019. (para 4)"
+        },
+        {
+          "id": "cov_pl_claim_event201_foreknowledge_ev3",
+          "sourceId": "src_cov_pl_factcheck_indoctornation_2020",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Toner: the centre 'chose coronavirus because it would be one of the believable pathogens other than flu'. (same section)"
+        },
+        {
+          "id": "cov_pl_claim_event201_foreknowledge_ev4",
+          "sourceId": "src_cov_pl_factcheck_event201_2020",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'The event dealt with a hypothetical scenario involving a fictional virus.' Fact-checker. (summary)"
+        },
+        {
+          "id": "cov_pl_claim_event201_foreknowledge_ev5",
+          "sourceId": "src_cov_pl_jhu_hub_event201_2019",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'Event 201 is the fourth such exercise hosted by the Johns Hopkins center'. (para 9)"
+        }
+      ]
+    },
+    {
+      "id": "cov_pl_claim_lockstep_blueprint",
+      "parentClaimId": "cov_pl_claim_planned",
+      "stance": "supports",
+      "text": "The Rockefeller Foundation's 2010 'Lock Step' scenario shows the pandemic and its response were planned a decade ahead.",
+      "claimant": {
+        "id": "claimant_facebook_posts_sharing_a_dutch_legislator_s_reading_of_the_2",
+        "name": "Facebook posts sharing a Dutch legislator's reading of the 2010 report (June 2021)",
+        "kind": "institution",
+        "description": "Viral posts rated by PolitiFact; the legislator is named in an unopened part of the page",
+        "source": "src_cov_pl_politifact_rockefeller_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "A major foundation's 2010 scenario described a pandemic followed by top-down control and lockdowns, which proponents see mirrored in 2020.",
+      "falsifiableBy": "The full report text showing a hypothetical influenza scenario with no operational plan, against any evidence linking it to implementation.",
+      "evidence": [
+        {
+          "id": "cov_pl_claim_lockstep_blueprint_ev1",
+          "sourceId": "src_cov_pl_politifact_rockefeller_2021",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "One scenario was 'in which an influenza pandemic and lockdowns occurred'. The post said events were 'meticulously planned at least 10 years ago.' ('If your time is short')"
+        },
+        {
+          "id": "cov_pl_claim_lockstep_blueprint_ev2",
+          "sourceId": "src_cov_pl_politifact_rockefeller_2021",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'They weren't predictions or plans.' The only rebuttal is a fact-checker, so this side is thin. ('If your time is short')"
+        }
+      ]
+    },
+    {
+      "id": "cov_pl_claim_plandemic_profit",
+      "parentClaimId": "cov_pl_claim_planned",
+      "stance": "supports",
+      "text": "The pandemic was planned or exploited so that pharmaceutical interests and figures such as Bill Gates could profit from vaccines.",
+      "claimant": {
+        "id": "claimant_judy_mikovits",
+        "name": "Judy Mikovits",
+        "kind": "person",
+        "description": "Former research scientist; featured in 'Plandemic'; co-author of 'Plague of Corruption' (2020)",
+        "source": "src_cov_pl_jaworsky_2021"
+      },
+      "madeAt": 2020,
+      "steelman": "Mikovits presents herself as a whistleblower punished for exposing conflicts of interest. She argues that those who control research funding stand to profit from mandatory vaccination.",
+      "falsifiableBy": "Documents or testimony showing an intent to plan would support it. Showing that revenues followed an unplanned emergency would count against it (documented gains are in part 2 and cov_ld_topic_rich_gains).",
+      "evidence": [
+        {
+          "id": "cov_pl_claim_plandemic_profit_ev1",
+          "sourceId": "src_cov_pl_jaworsky_2021",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Records the claim: 'they' will 'kill millions' if a vaccine for Covid-19 is administered universally. (Introduction)"
+        },
+        {
+          "id": "cov_pl_claim_plandemic_profit_ev2",
+          "sourceId": "src_cov_pl_cnbc_plandemic_2020",
+          "direction": "for",
+          "relevance": 0.2,
+          "note": "'The video tries to argue that the coronavirus pandemic was created to make profits off vaccines.' (para 2)"
+        },
+        {
+          "id": "cov_pl_claim_plandemic_profit_ev3",
+          "sourceId": "src_cov_pl_rollingstone_mikovits_2020",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Concerns the claimant's stake: DiResta says the film was possibly 'part of an extensive marketing campaign' for her book. (para 3)"
+        },
+        {
+          "id": "cov_pl_claim_plandemic_profit_ev4",
+          "sourceId": "src_cov_pl_gates_stuart_qa_2020",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Q3 answer, foundation says it did not invest in the Pfizer-BioNTech COVID-19 vaccine (interested party)."
+        }
+      ]
+    },
+    {
+      "id": "cov_pl_claim_preparedness_routine",
+      "text": "Pandemic exercises and scenario reports are routine preparedness work and do not show foreknowledge of COVID-19.",
+      "claimant": {
+        "id": "claimant_eric_toner",
+        "name": "Eric Toner",
+        "kind": "person",
+        "description": "Senior scholar, Johns Hopkins Center for Health Security; lead author of Event 201's storyline",
+        "source": "src_cov_pl_factcheck_indoctornation_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Coronaviruses were a recognised threat after SARS in 2003, and Hopkins had run exercises since 2001. Travel bans, misinformation and vaccine shortages recur in every epidemic, so some resemblance is expected.",
+      "falsifiableBy": "Showing that exercise inputs used non-public SARS-CoV-2 information, or that participants shaped the virus's emergence.",
+      "evidence": [
+        {
+          "id": "cov_pl_claim_preparedness_routine_ev1",
+          "sourceId": "src_cov_pl_factcheck_indoctornation_2020",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Burke (independent) wrote in 1998 that coronaviruses 'should be considered as serious threats to human health'. ('The Event 201 Conspiracy Theory')"
+        },
+        {
+          "id": "cov_pl_claim_preparedness_routine_ev2",
+          "sourceId": "src_cov_pl_jhu_hub_event201_2019",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "The organiser: 'Dark Winter resulted in more than a dozen congressional hearings'. (paras 9-10)"
+        },
+        {
+          "id": "cov_pl_claim_preparedness_routine_ev3",
+          "sourceId": "src_cov_pl_politifact_rockefeller_2021",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "The scenarios were 'hypothetical'. Fact-checker. ('If your time is short')"
+        },
+        {
+          "id": "cov_pl_claim_preparedness_routine_ev4",
+          "sourceId": "src_cov_pl_jhu_hub_event201_2019",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "The scenario was specifically a SARS-like coronavirus with misinformation and economic collapse. (para 4)"
+        }
+      ]
+    },
+    {
+      "id": "cov_pl_claim_belief_drivers",
+      "text": "Belief that COVID-19 was planned or spread on purpose is widespread and tracks predispositions such as conspiracy thinking more than evidence.",
+      "claimant": {
+        "id": "claimant_joseph_e_uscinski",
+        "name": "Joseph E. Uscinski",
+        "kind": "person",
+        "description": "Political scientist, University of Miami",
+        "source": "src_cov_pl_uscinski_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "In representative surveys, belief that the virus was spread on purpose is predicted mainly by conspiracy thinking and rejection of experts.",
+      "falsifiableBy": "Studies showing belief changes mainly with exposure to specific evidence once predispositions are controlled.",
+      "evidence": [
+        {
+          "id": "cov_pl_claim_belief_drivers_ev1",
+          "sourceId": "src_cov_pl_uscinski_2020",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'31% agree that the virus was purposefully created and spread'; this is 'most related to conspiracy thinking'. (Essay Summary)"
+        },
+        {
+          "id": "cov_pl_claim_belief_drivers_ev2",
+          "sourceId": "src_cov_pl_pew_2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "71% had heard the theory; 'a quarter of U.S. adults see at least some truth in it'. (opening)"
+        },
+        {
+          "id": "cov_pl_claim_belief_drivers_ev3",
+          "sourceId": "src_cov_pl_jaworsky_2021",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Says most work 'carries a \"warning label\" that they are dangerous and irrational' and argues for agnosticism. (Theoretical framework)"
+        }
+      ]
+    }
+  ]
+}

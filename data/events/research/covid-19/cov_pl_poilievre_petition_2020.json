@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_pl_poilievre_petition_2020",
+  "title": "Pierre Poilievre's petition against a 'Great Reset'",
+  "summary": "Canadian Conservative MP Pierre Poilievre posted a petition opposing a 'Great Reset' that he said the Trudeau government planned, after Trudeau told the UN the pandemic offered an opportunity for a reset. The Toronto Star reported more than 86,000 signatures, and a McGill researcher linked the timing to a revival of online conspiracy claims.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.874317,
+    "latest": 2020.89071,
+    "best": 2020.882514,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_pl_torontostar_poilievre_2020"
+    ]
+  },
+  "topicIds": [
+    "cov_pl_topic_exploited"
+  ],
+  "place": "Ottawa, Canada",
+  "dateNote": "The Star (22 Nov 2020) says the petition was posted 'this week'; the signature count is as of Saturday 21 Nov.",
+  "tags": [
+    "Great Reset",
+    "Poilievre",
+    "Canada"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ccdh_disinfo_dozen_2021",
+  "title": "CCDH names a 'Disinformation Dozen'",
+  "summary": "The Center for Countering Digital Hate identified twelve people it described as major sources of anti-vaccine content and called on Facebook to shut down their pages. The label 'Disinformation Dozen' is CCDH's.",
+  "field": "technology",
+  "date": {
+    "earliest": 2021.161644,
+    "latest": 2021.246575,
+    "best": 2021.20411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_cnn_disinfo_dozen_2021"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "links": [
+    {
+      "to": "cov_wh_misinfo_briefing_2021",
+      "type": "led_to",
+      "note": "CNN: the White House 'seized on that report'.",
+      "sources": [
+        "src_cov_cnn_disinfo_dozen_2021"
+      ]
+    }
+  ],
+  "place": "United Kingdom / United States",
+  "dateNote": "CNN says 'initially identified in March'; the 24 Mar 2021 day from the lead not confirmed from an opened source.",
+  "tags": [
+    "CCDH",
+    "vaccines",
+    "deplatforming"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

@@ -11,7 +11,9 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_cov_gabbard_2026"
+      "src_cov_gabbard_2026",
+      "src_cov_science_house_2024",
+      "src_cov_govinfo_house_2024"
     ]
   },
   "topicIds": [
@@ -28,5 +30,15 @@
     "importedFrom": "research",
     "bundle": "covid-19",
     "researchedAt": "2026-12-03"
-  }
+  },
+  "links": [
+    {
+      "to": "cov_ecohealth_debarment_2025",
+      "type": "led_to",
+      "note": "HHS cited the Select Subcommittee's evidence to debar EcoHealth and Daszak.",
+      "sources": [
+        "src_cov_hhs_debar_2025"
+      ]
+    }
+  ]
 }

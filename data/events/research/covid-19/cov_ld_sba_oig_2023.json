@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_sba_oig_2023",
+  "title": "SBA Inspector General estimates over $200bn potential pandemic loan fraud",
+  "summary": "Report 23-09 estimated that over $200 billion of about $1.2 trillion in COVID-19 EIDL and PPP funds went to potentially fraudulent actors. It said the SBA had weakened or removed controls.",
+  "field": "economics",
+  "date": {
+    "earliest": 2023,
+    "latest": 2024,
+    "best": 2023.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_sba_oig_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_small_vs_large"
+  ],
+  "place": "Washington, DC, United States",
+  "dateNote": "The opened page did not show a date; unopened listings give 27 June 2023.",
+  "tags": [
+    "PPP",
+    "EIDL",
+    "fraud",
+    "audit"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

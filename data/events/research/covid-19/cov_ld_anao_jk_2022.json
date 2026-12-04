@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_anao_jk_2022",
+  "title": "ANAO audit of JobKeeper administration tabled",
+  "summary": "The Auditor-General found the ATO's administration effective, except for weaknesses in compliance, and made no recommendations. It reported net payments of $88.82bn as at 15 Aug 2021.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.254795,
+    "latest": 2022.257534,
+    "best": 2022.256164,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_anao_jk_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_jobkeeper"
+  ],
+  "links": [
+    {
+      "to": "cov_ld_jk_announce_2020",
+      "type": "response_to",
+      "note": "Phase-two ANAO audit of the COVID-19 response.",
+      "sources": [
+        "src_cov_ld_anao_jk_2022"
+      ]
+    }
+  ],
+  "place": "Canberra, Australia",
+  "tags": [
+    "jobkeeper",
+    "audit"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_pl_p3co_framework_2017",
+  "title": "HHS P3CO framework issued; NIH lifts the 2014 pause",
+  "summary": "HHS issued its framework for funding decisions on research involving enhanced potential pandemic pathogens, following OSTP guidance of 9 Jan 2017, and NIH removed the pause. Such proposals would get department-level review before funding.",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.964384,
+    "latest": 2017.967123,
+    "best": 2017.965753,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_pl_nih_not_od_17_071"
+    ]
+  },
+  "topicIds": [
+    "cov_pl_topic_gof_risk"
+  ],
+  "links": [
+    {
+      "to": "cov_pl_gof_pause_2014",
+      "type": "response_to",
+      "note": "NIH lifted the 2014 pause in line with the HHS P3CO Framework.",
+      "sources": [
+        "src_cov_pl_nih_not_od_17_071"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., United States",
+  "tags": [
+    "P3CO",
+    "ePPP",
+    "HHS"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

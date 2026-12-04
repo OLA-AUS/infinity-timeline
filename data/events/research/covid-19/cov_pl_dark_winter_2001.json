@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_pl_dark_winter_2001",
+  "title": "Dark Winter smallpox-attack exercise",
+  "summary": "The Johns Hopkins centre simulated a smallpox attack in US shopping malls for national-security officials. Tom Inglesby, the centre's director, told the JHU Hub (6 Nov 2019) that it led to more than a dozen congressional hearings, was briefed to the White House, and influenced the decision to stockpile enough smallpox vaccine for all Americans.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2001,
+    "latest": 2002,
+    "best": 2001.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cov_pl_jhu_hub_event201_2019",
+      "src_cov_pl_factcheck_indoctornation_2020"
+    ]
+  },
+  "topicIds": [
+    "cov_pl_topic_planned"
+  ],
+  "place": "United States",
+  "tags": [
+    "preparedness",
+    "exercise"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_gautret_retraction_2024",
+  "title": "Gautret-Raoult hydroxychloroquine paper retracted",
+  "summary": "The International Journal of Antimicrobial Agents retracted the March 2020 Marseille hydroxychloroquine study, citing publishing-ethics concerns.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2024.956284,
+    "latest": 2024.961749,
+    "best": 2024.959016,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_crossref_gautret_retraction_2024",
+      "src_cov_gautret_pubmed_2020"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_early_treatment"
+  ],
+  "dateNote": "Crossref 16 Dec 2024; Science 17 Dec 2024.",
+  "tags": [
+    "hydroxychloroquine",
+    "retraction"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

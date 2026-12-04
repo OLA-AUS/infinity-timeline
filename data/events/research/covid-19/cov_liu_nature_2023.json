@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_liu_nature_2023",
+  "title": "China CDC market-surveillance paper published in Nature",
+  "summary": "On 5 April 2023 a China CDC study reported that of 923 environmental samples at the Huanan market, 73 tested positive for SARS-CoV-2 and three live viruses were isolated; no virus was detected in animal swabs across 18 species.",
+  "field": "science",
+  "date": {
+    "earliest": 2023.257534,
+    "latest": 2023.260274,
+    "best": 2023.258904,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_liu_nature_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_origin"
+  ],
+  "place": "Beijing, China",
+  "dateNote": "An earlier preprint circulated in 2022; the Nature paper appeared 5 April 2023.",
+  "tags": [
+    "covid-19",
+    "origins",
+    "paper"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  },
+  "links": [
+    {
+      "to": "cov_crits_christoph_2024",
+      "type": "led_to",
+      "note": "The Crits-Christoph re-analysis used the China CDC data released with the Liu paper.",
+      "sources": [
+        "src_cov_crits_cell_2024"
+      ]
+    }
+  ]
+}

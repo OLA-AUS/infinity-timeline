@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_rba_bpp_2020",
+  "title": "RBA launches $100bn government bond purchase program",
+  "summary": "The RBA cut the cash rate to 0.1 per cent and began buying government bonds in the secondary market. It added $100bn more on 2 Feb 2021 and stopped purchases after 10 Feb 2022.",
+  "field": "economics",
+  "date": {
+    "earliest": 2020.838798,
+    "latest": 2020.84153,
+    "best": 2020.840164,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_rba_covid_page"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_rich_gains"
+  ],
+  "place": "Sydney, Australia",
+  "tags": [
+    "central bank",
+    "rba",
+    "quantitative easing"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

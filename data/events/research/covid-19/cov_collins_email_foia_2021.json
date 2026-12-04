@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_collins_email_foia_2021",
+  "title": "Collins GBD email released under FOIA",
+  "summary": "The email became public through FOIA over a year later; Bhattacharya's declaration cites a WSJ editorial of 21 Dec 2021 reporting it.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.769863,
+    "latest": 2021.972603,
+    "best": 2021.871233,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_bhattacharya_decl_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "links": [
+    {
+      "to": "cov_collins_gbd_email_2020",
+      "type": "response_to",
+      "note": "FOIA release of the email.",
+      "sources": [
+        "src_cov_bhattacharya_decl_2022"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "AIER as requester per unopened excerpts.",
+  "tags": [
+    "FOIA",
+    "released records"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

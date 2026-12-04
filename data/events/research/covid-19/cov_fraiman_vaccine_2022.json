@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_fraiman_vaccine_2022",
+  "title": "Fraiman et al. reanalysis of serious adverse events in mRNA vaccine trials",
+  "summary": "Seven authors including Peter Doshi reanalysed serious adverse events in the Pfizer and Moderna phase III trials, using the Brighton Collaboration list of adverse events of special interest. They reported an excess risk and called for formal harm-benefit analyses.",
+  "field": "science",
+  "date": {
+    "earliest": 2022.663014,
+    "latest": 2022.726027,
+    "best": 2022.694521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_fraiman_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_vax_safety"
+  ],
+  "dateNote": "Online 31 Aug 2022 (PubMed search result); issue dated 22 Sep 2022.",
+  "tags": [
+    "covid-19",
+    "vaccines",
+    "safety"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

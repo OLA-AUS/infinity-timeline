@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_sba_faq31_2020",
+  "title": "SBA/Treasury PPP 'necessity' guidance for public companies",
+  "summary": "New PPP guidance said borrowers must take into account their access to other sources of liquidity. It said a public company with substantial market value was unlikely to be able to certify need in good faith.",
+  "field": "economics",
+  "date": {
+    "earliest": 2020.308743,
+    "latest": 2020.311475,
+    "best": 2020.310109,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_cnbc_faq31_2020"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_small_vs_large"
+  ],
+  "links": [
+    {
+      "to": "cov_ld_shakeshack_ppp_2020",
+      "type": "response_to",
+      "note": "CNBC says the guidance followed reports that public companies had tapped PPP; Shake Shack was one such disclosure.",
+      "sources": [
+        "src_cov_ld_cnbc_faq31_2020",
+        "src_cov_ld_cnbc_shakeshack_2020"
+      ]
+    }
+  ],
+  "place": "Washington, DC, United States",
+  "tags": [
+    "PPP",
+    "guidance"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_surgisphere_retractions_2020",
+  "title": "The Lancet and NEJM retract Surgisphere-based COVID-19 papers",
+  "summary": "After expressions of concern (NEJM 2 June, Lancet 3 June) and open letters about data provenance, both journals retracted the papers on 4 June 2020. Surgisphere had not given independent reviewers the data.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.423497,
+    "latest": 2020.42623,
+    "best": 2020.424863,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_moru_surgisphere_2020"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_early_treatment"
+  ],
+  "links": [
+    {
+      "to": "cov_mehra_lancet_2020",
+      "type": "response_to",
+      "note": "Retraction after data-provenance concerns.",
+      "sources": [
+        "src_cov_moru_surgisphere_2020"
+      ]
+    }
+  ],
+  "tags": [
+    "Surgisphere",
+    "retraction",
+    "The Lancet",
+    "NEJM"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

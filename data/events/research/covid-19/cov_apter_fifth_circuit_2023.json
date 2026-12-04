@@ -1,0 +1,49 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_apter_fifth_circuit_2023",
+  "title": "Fifth Circuit revives doctors' suit over FDA ivermectin posts (Apter v. HHS)",
+  "summary": "The court reversed dismissal, holding the doctors plausibly alleged the posts were ultra vires medical advice. It did not decide whether ivermectin works.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.665753,
+    "latest": 2023.668493,
+    "best": 2023.667123,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_apter_5thcir_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_early_treatment"
+  ],
+  "links": [
+    {
+      "to": "cov_fda_ivermectin_posts_2021",
+      "type": "response_to",
+      "note": "Suit challenged the FDA posts.",
+      "sources": [
+        "src_cov_apter_5thcir_2023"
+      ]
+    },
+    {
+      "to": "cov_apter_fda_settlement_2024",
+      "type": "led_to",
+      "note": "CNN: the Fifth Circuit reinstated the suit before the settlement.",
+      "sources": [
+        "src_cov_cnn_apter_settlement_2024"
+      ]
+    }
+  ],
+  "place": "New Orleans, United States",
+  "tags": [
+    "ivermectin",
+    "FDA",
+    "court"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

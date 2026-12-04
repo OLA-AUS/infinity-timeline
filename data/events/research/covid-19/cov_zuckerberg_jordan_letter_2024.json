@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_zuckerberg_jordan_letter_2024",
+  "title": "Zuckerberg letter to Rep. Jordan on White House pressure",
+  "summary": "Zuckerberg wrote that senior Biden administration officials repeatedly pressured Meta for months to remove certain COVID-19 content, including humour and satire.",
+  "field": "technology",
+  "date": {
+    "earliest": 2024.650273,
+    "latest": 2024.655738,
+    "best": 2024.653005,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_pbs_zuckerberg_2024"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "United States",
+  "dateNote": "Dated 26 Aug per excerpts; reported 27 Aug.",
+  "tags": [
+    "Meta"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

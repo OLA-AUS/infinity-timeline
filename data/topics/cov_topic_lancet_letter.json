@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cov_topic_lancet_letter",
+  "title": "Were there undisclosed conflicts of interest in the Lancet letter?",
+  "question": "Did the February 2020 Lancet statement fail to declare relevant competing interests, particularly Peter Daszak's ties to the Wuhan Institute of Virology?",
+  "summary": "The 2020 statement declared no competing interests. After FOIA emails showed Daszak organised it and that EcoHealth Alliance had funded WIV coronavirus work, The Lancet published a 2021 addendum, Daszak filed a revised disclosure, and he recused himself from the journal's origins commission.",
+  "eventIds": [
+    "cov_lancet_statement_2020",
+    "cov_lancet_addendum_2021"
+  ],
+  "claims": [
+    {
+      "id": "cov_claim_lancet_coi",
+      "text": "The February 2020 Lancet statement should have declared Peter Daszak's competing interests, including EcoHealth Alliance's work with the Wuhan Institute of Virology.",
+      "claimant": {
+        "id": "claimant_editors_of_the_lancet",
+        "name": "Editors of The Lancet",
+        "kind": "publication",
+        "description": "The journal that published the statement and later issued an addendum.",
+        "source": "src_cov_lancet_addendum"
+      },
+      "madeAt": 2021,
+      "steelman": "The 27 signatories declared 'no competing interests', yet Daszak organised the letter and EcoHealth Alliance had funded WIV coronavirus research, relevant to the statement's defence of a natural origin.",
+      "falsifiableBy": "Evidence that Daszak had no material relationship with WIV, or that disclosure standards did not require declaring it.",
+      "evidence": [
+        {
+          "id": "cov_claim_lancet_coi_ev1",
+          "sourceId": "src_cov_lancet_addendum",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "The journal invited the authors to re-evaluate competing interests; Daszak filed a revised disclosure describing EcoHealth's China work. (Lancet addendum, 21 Jun 2021)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_jk_cost_revision_2020",
+  "title": "JobKeeper cost estimate cut from $130bn to $70bn",
+  "summary": "The estimated cost of the first six months was revised from $130bn to $70bn. The 2023 evaluation linked this to uncertain assumptions about how long restrictions would last.",
+  "field": "economics",
+  "date": {
+    "earliest": 2020.243169,
+    "latest": 2020.740437,
+    "best": 2020.491803,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_tsy_eval_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_jobkeeper"
+  ],
+  "links": [
+    {
+      "to": "cov_ld_jk_announce_2020",
+      "type": "part_of",
+      "note": "The evaluation records the $130bn estimate and its revision to $70bn.",
+      "sources": [
+        "src_cov_ld_tsy_eval_2023"
+      ]
+    }
+  ],
+  "place": "Canberra, Australia",
+  "dateNote": "No date in the opened source. Unopened ABC and The Conversation reports put a joint Treasury-ATO statement on 22 May 2020, citing employer reporting errors. Verify.",
+  "tags": [
+    "jobkeeper",
+    "costing"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

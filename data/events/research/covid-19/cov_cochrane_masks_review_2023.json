@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cochrane_masks_review_2023",
+  "title": "Cochrane publishes updated review of physical interventions (Jefferson et al.)",
+  "summary": "The review pooled 78 studies and concluded evidence was insufficient to show masks or respirators reduce respiratory illness, citing bias and low adherence. On 10 March 2023 editor-in-chief Karla Soares-Weiser called reading it as 'masks don't work' an 'inaccurate and misleading interpretation'; in June 2024 Cochrane said it was no longer seeking updates to the summary and abstract.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2023.079452,
+    "latest": 2023.082192,
+    "best": 2023.080822,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_corr_cochrane_masks_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_masks"
+  ],
+  "dateNote": "Issue 1, 2023; 30 Jan date from task brief and secondary sources, not the review page.",
+  "tags": [
+    "masks",
+    "Cochrane"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

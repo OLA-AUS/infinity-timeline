@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_shakeshack_ppp_2020",
+  "title": "Shake Shack returns $10m PPP loan amid backlash over chain loans",
+  "summary": "After disclosing a $10 million PPP loan, Shake Shack said it would return it, having raised capital in the public markets. CNBC reported that Ruth's Chris obtained $20 million through two subsidiaries.",
+  "field": "economics",
+  "date": {
+    "earliest": 2020.297814,
+    "latest": 2020.303279,
+    "best": 2020.300546,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_cnbc_shakeshack_2020"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_small_vs_large"
+  ],
+  "place": "United States",
+  "dateNote": "CNBC (20 Apr 2020) says the return was announced 'Sunday evening' and the loan was disclosed in a Friday filing.",
+  "tags": [
+    "PPP",
+    "large firms"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

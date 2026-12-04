@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_sweden_commission_2022",
+  "title": "Swedish Corona Commission final report",
+  "summary": "The commission called Sweden's reliance on voluntary advice fundamentally correct. It also said the government should have taken the lead and brought in earlier, tougher measures.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.150685,
+    "latest": 2022.153425,
+    "best": 2022.152055,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_thelocal_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_focused_protection",
+    "cov_ld_topic_lockdowns_net"
+  ],
+  "place": "Stockholm, Sweden",
+  "tags": [
+    "inquiry",
+    "Sweden"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

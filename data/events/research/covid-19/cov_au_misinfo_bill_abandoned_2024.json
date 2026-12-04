@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_au_misinfo_bill_abandoned_2024",
+  "title": "Australia abandons misinformation bill",
+  "summary": "Communications Minister Michelle Rowland said the government would not proceed with the bill, which would have made platforms police misinformation, because it had no path through the Senate. The Coalition, the Greens and several crossbenchers opposed it.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.896175,
+    "latest": 2024.898907,
+    "best": 2024.897541,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_abc_au_misinfo_2024"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "Canberra",
+  "tags": [
+    "Australia",
+    "misinformation law"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

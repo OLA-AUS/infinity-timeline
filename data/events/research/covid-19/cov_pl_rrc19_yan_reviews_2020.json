@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_pl_rrc19_yan_reviews_2020",
+  "title": "MIT Press Rapid Reviews rates the Yan report 'misleading'",
+  "summary": "Three reviewers rated the report misleading and rebutted its three main engineering claims. One questioned who funds its stated affiliation.",
+  "field": "science",
+  "date": {
+    "earliest": 2020.745902,
+    "latest": 2020.748634,
+    "best": 2020.747268,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_pl_rrc19_yan_2020"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "cov_pl_yan_report_2020",
+      "type": "response_to",
+      "note": "RR:C19 commissioned reviews of the Yan report.",
+      "sources": [
+        "src_cov_pl_rrc19_yan_2020"
+      ]
+    }
+  ],
+  "dateNote": "Press release date; a snippet dates the reviews to 24-25 Sep.",
+  "tags": [
+    "peer review"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

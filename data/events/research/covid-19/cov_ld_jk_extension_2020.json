@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_jk_extension_2020",
+  "title": "JobKeeper extension announced (JobKeeper 2.0)",
+  "summary": "JobKeeper was extended to 28 Mar 2021 with a test based on actual turnover. A rule change on 16 Sep 2020 introduced two payment tiers by hours worked, stepping down in the Dec 2020 and Mar 2021 quarters.",
+  "field": "economics",
+  "date": {
+    "earliest": 2020.551913,
+    "latest": 2020.554645,
+    "best": 2020.553279,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_anao_jk_2022",
+      "src_cov_ld_tsy_eval_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_jobkeeper"
+  ],
+  "links": [
+    {
+      "to": "cov_ld_jk_announce_2020",
+      "type": "part_of",
+      "note": "Extension of the same scheme.",
+      "sources": [
+        "src_cov_ld_anao_jk_2022"
+      ]
+    }
+  ],
+  "place": "Canberra, Australia",
+  "dateNote": "Announced 21 Jul 2020; extension began 28 Sep 2020; rule change 16 Sep 2020 (ANAO Table 2.1).",
+  "tags": [
+    "jobkeeper"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

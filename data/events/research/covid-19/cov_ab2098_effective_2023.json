@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ab2098_effective_2023",
+  "title": "California AB 2098 takes effect",
+  "summary": "AB 2098 made a physician's dissemination of COVID-19 misinformation 'unprofessional conduct', defined by reference to scientific consensus.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023,
+    "latest": 2023.00274,
+    "best": 2023.00137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_hoeg_newsom_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "California, USA",
+  "dateNote": "Signed 30 Sep 2022 per lead, not verified.",
+  "tags": [
+    "AB 2098"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

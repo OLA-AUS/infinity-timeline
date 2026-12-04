@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_royalsoc_npi_2023",
+  "title": "Royal Society report on effectiveness of NPIs",
+  "summary": "The Royal Society published an executive summary of six evidence reviews covering masks, distancing and lockdowns, testing, border controls, environmental controls and communications. Economic and societal impacts were outside its scope.",
+  "field": "science",
+  "date": {
+    "earliest": 2023.641096,
+    "latest": 2023.646575,
+    "best": 2023.643836,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_royalsoc_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_lockdowns_net"
+  ],
+  "place": "London, United Kingdom",
+  "dateNote": "PMC gives 24 Aug 2023 for the journal summary; a Royal Society launch release (not opened) is dated 23 Aug 2023.",
+  "tags": [
+    "review",
+    "NPI"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

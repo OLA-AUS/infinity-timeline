@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_pl_plandemic_release_2020",
+  "title": "'Plandemic' video released",
+  "summary": "Mikki Willis released a 26-minute video in which Judy Mikovits accuses officials of corruption and argues the pandemic served vaccine profits. It spread widely within days.",
+  "field": "culture",
+  "date": {
+    "earliest": 2020.338798,
+    "latest": 2020.344262,
+    "best": 2020.34153,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_pl_cnbc_plandemic_2020",
+      "src_cov_pl_factcheck_indoctornation_2020",
+      "src_cov_pl_jaworsky_2021"
+    ]
+  },
+  "topicIds": [
+    "cov_pl_topic_planned"
+  ],
+  "dateNote": "4 May per snippets and the NYT (via the sub-agent); one blog says 5 May. The opened sources say early May.",
+  "tags": [
+    "Plandemic"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_fairlie_2020",
+  "title": "Fairlie: record drop in active US business owners",
+  "summary": "Using CPS data, Fairlie found active US business owners fell from 15.0 million to 11.7 million between February and April 2020. Black, Latinx, immigrant and female owners saw larger drops.",
+  "field": "economics",
+  "date": {
+    "earliest": 2020.415301,
+    "latest": 2020.497268,
+    "best": 2020.456284,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_fairlie_2020"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_small_vs_large"
+  ],
+  "place": "United States",
+  "dateNote": "NBER Working Paper 27309, June 2020.",
+  "tags": [
+    "small business",
+    "US"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

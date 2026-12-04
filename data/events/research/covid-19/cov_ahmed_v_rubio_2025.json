@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ahmed_v_rubio_2025",
+  "title": "Ahmed sues Rubio and others",
+  "summary": "Ahmed sued in S.D.N.Y., alleging the sanction punishes protected speech and violates the First and Fifth Amendments. The 25 Dec restraining order was not opened.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.978082,
+    "latest": 2025.980822,
+    "best": 2025.979452,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ahmed_complaint_2025"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "links": [
+    {
+      "to": "cov_ahmed_us_sanction_2025",
+      "type": "response_to",
+      "note": "Suit challenges the sanction.",
+      "sources": [
+        "src_cov_ahmed_complaint_2025"
+      ]
+    }
+  ],
+  "place": "New York",
+  "tags": [
+    "CCDH",
+    "court record"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

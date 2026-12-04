@@ -11,11 +11,13 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_cov_meta_policy"
+      "src_cov_meta_policy",
+      "src_cov_fb_feb2021"
     ]
   },
   "topicIds": [
-    "cov_topic_origin"
+    "cov_topic_origin",
+    "cov_topic_silencing"
   ],
   "place": "United States (platform policy)",
   "dateNote": "8 February 2021.",
@@ -28,5 +30,15 @@
     "importedFrom": "research",
     "bundle": "covid-19",
     "researchedAt": "2026-12-03"
-  }
+  },
+  "links": [
+    {
+      "to": "cov_house_censorship_report_2024",
+      "type": "led_to",
+      "note": "Report quotes a Facebook email tying the Feb 2021 lab-leak removal to 'tense conversations' with the administration.",
+      "sources": [
+        "src_cov_house_jud_report_2024"
+      ]
+    }
+  ]
 }

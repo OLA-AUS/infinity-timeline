@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_pl_gates_biontech_stake_2019",
+  "title": "Gates Foundation takes $55 million stake in BioNTech",
+  "summary": "The Gates Foundation invested $55 million in BioNTech for HIV and tuberculosis work. In November 2020 it said it had not invested in the Pfizer-BioNTech COVID-19 vaccine and that profits from its investments go to charitable purposes.",
+  "field": "economics",
+  "date": {
+    "earliest": 2019.665753,
+    "latest": 2019.747945,
+    "best": 2019.706849,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_pl_gates_stuart_qa_2020"
+    ]
+  },
+  "topicIds": [
+    "cov_pl_topic_exploited"
+  ],
+  "place": "Mainz, Germany",
+  "dateNote": "Month taken from the foundation's own statement.",
+  "tags": [
+    "Gates Foundation",
+    "BioNTech"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

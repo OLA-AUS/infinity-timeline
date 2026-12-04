@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_vaxzevria_withdrawal_2024",
+  "title": "EU marketing authorisation for Vaxzevria withdrawn at AstraZeneca's request",
+  "summary": "The European Commission withdrew Vaxzevria's authorisation after AstraZeneca notified it of a permanent discontinuation for commercial reasons. Press reports linked the timing to AstraZeneca's acceptance, in UK litigation, that the vaccine can very rarely cause TTS; the company denied any link.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2024.234973,
+    "latest": 2024.349727,
+    "best": 2024.29235,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ema_vaxzevria_epar"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_vax_safety"
+  ],
+  "links": [
+    {
+      "to": "cov_vaxzevria_eu_cma_2021",
+      "type": "response_to",
+      "note": "The withdrawal ended the 2021 authorisation.",
+      "sources": [
+        "src_cov_ema_vaxzevria_epar"
+      ]
+    }
+  ],
+  "place": "European Union",
+  "dateNote": "EMA gives 27 Mar 2024. Press reports (search results only) give an application on 5 Mar and an effective date of 7 May 2024.",
+  "tags": [
+    "covid-19",
+    "vaccines",
+    "astrazeneca",
+    "tts"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

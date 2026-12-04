@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_vic_towers_2020",
+  "title": "Hard lockdown of nine Melbourne public-housing towers",
+  "summary": "After an outbreak, nine towers in Flemington and North Melbourne were locked down with immediate effect from the Premier's 4pm announcement. The lockdown lifted at eight towers after five days; residents of 33 Alfred St were held for a further nine days.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.505464,
+    "latest": 2020.508197,
+    "best": 2020.506831,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_vicombuds_2020"
+    ]
+  },
+  "topicIds": [],
+  "place": "Melbourne, Australia",
+  "dateNote": "The Ombudsman gives the end as durations (five days; a further nine days for 33 Alfred St), not calendar dates.",
+  "tags": [
+    "lockdown",
+    "Victoria",
+    "human rights"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

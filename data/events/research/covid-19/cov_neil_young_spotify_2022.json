@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_neil_young_spotify_2022",
+  "title": "Neil Young and Joni Mitchell pull music from Spotify",
+  "summary": "Neil Young and Joni Mitchell removed their music from Spotify, objecting to Rogan's podcast. This was an artist choice, not a government or platform action.",
+  "field": "culture",
+  "date": {
+    "earliest": 2022.063014,
+    "latest": 2022.082192,
+    "best": 2022.072603,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_npr_spotify_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "Online",
+  "dateNote": "Per a separate NPR report (Anastasia Tsioulcas, 26 Jan 2022; opened by the enricher, not in sources), Young posted his removal request on Monday 24 Jan 2022 and Spotify announced the removal on 26 Jan 2022. Mitchell's removal came later, by 30 Jan.",
+  "tags": [
+    "Spotify",
+    "artists"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

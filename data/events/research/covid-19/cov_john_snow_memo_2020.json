@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_john_snow_memo_2020",
+  "title": "John Snow Memorandum published in The Lancet",
+  "summary": "An open letter, signed by 80 researchers at publication, called a herd-immunity approach that protects the vulnerable while allowing spread in low-risk groups a dangerous fallacy. It was coordinated from Queen Mary University of London.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.784153,
+    "latest": 2020.789617,
+    "best": 2020.786885,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_qmul_jsm_2020"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_focused_protection"
+  ],
+  "place": "London, United Kingdom",
+  "dateNote": "QMUL's release is dated 15 Oct 2020 and says the letter was published 'today'; the memo's own site (not opened) gives 14 Oct 2020. Lancet doi 10.1016/S0140-6736(20)32153-X.",
+  "tags": [
+    "focused protection",
+    "herd immunity",
+    "open letter"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

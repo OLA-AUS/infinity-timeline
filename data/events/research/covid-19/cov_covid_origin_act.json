@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_covid_origin_act",
+  "title": "COVID-19 Origin Act of 2023 signed into law",
+  "summary": "On 20 March 2023 President Biden signed the COVID-19 Origin Act, requiring the intelligence community to declassify information on potential WIV links to the pandemic.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.213699,
+    "latest": 2023.216438,
+    "best": 2023.215068,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_odni_2023"
+    ]
+  },
+  "topicIds": [],
+  "place": "Washington, D.C.",
+  "tags": [
+    "covid-19",
+    "origins"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  },
+  "links": [
+    {
+      "to": "cov_odni_2023",
+      "type": "led_to",
+      "note": "The ODNI WIV report was declassified to satisfy the Act.",
+      "sources": [
+        "src_cov_odni_2023"
+      ]
+    }
+  ]
+}

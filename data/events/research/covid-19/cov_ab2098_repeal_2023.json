@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ab2098_repeal_2023",
+  "title": "California repeals AB 2098 via SB 815",
+  "summary": "California repealed the AB 2098 provision through a clause in SB 815, after federal judges had questioned its constitutionality.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.665753,
+    "latest": 2023.778082,
+    "best": 2023.721918,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_reason_sb815_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "California, USA",
+  "dateNote": "Signed 30 Sep 2023, effective 1 Jan 2024, per unopened excerpts.",
+  "tags": [
+    "repeal"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

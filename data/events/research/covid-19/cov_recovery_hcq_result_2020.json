@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_recovery_hcq_result_2020",
+  "title": "RECOVERY trial stops hydroxychloroquine arm for lack of benefit",
+  "summary": "RECOVERY's chief investigators said HCQ gave no mortality benefit in hospitalised UK patients and stopped enrolment. The data monitoring committee had reviewed the data at the MHRA's request.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.42623,
+    "latest": 2020.428962,
+    "best": 2020.427596,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_recovery_hcq_statement_2020"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_early_treatment"
+  ],
+  "place": "United Kingdom",
+  "tags": [
+    "RECOVERY",
+    "hydroxychloroquine",
+    "RCT"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

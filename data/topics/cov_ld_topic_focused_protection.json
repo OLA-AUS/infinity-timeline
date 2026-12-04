@@ -1,0 +1,90 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cov_ld_topic_focused_protection",
+  "title": "Focused protection vs suppression",
+  "question": "Was focused protection a viable alternative to lockdown?",
+  "summary": "The GBD authors proposed shielding the vulnerable while others lived normally; the John Snow signatories rejected infection-based herd immunity. Sweden's commission backed voluntary measures but said early action was too weak.",
+  "eventIds": [
+    "cov_gbd_2020",
+    "cov_john_snow_memo_2020",
+    "cov_ld_sweden_commission_2022"
+  ],
+  "claims": [
+    {
+      "id": "cov_ld_claim_fp_viable",
+      "text": "Focused protection of the vulnerable, while lower-risk people resume normal life, would minimise total mortality and social harm better than lockdowns.",
+      "claimant": {
+        "id": "claimant_martin_kulldorff_sunetra_gupta_and_jay_bhattacharya_great_ba",
+        "name": "Martin Kulldorff, Sunetra Gupta and Jay Bhattacharya (Great Barrington Declaration authors)",
+        "kind": "institution",
+        "description": "Epidemiologists who wrote the GBD, 4 Oct 2020",
+        "source": "src_cov_gbd_text_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "COVID-19 risk rises steeply with age, so aiming resources at care homes and the elderly avoids the broad harms of closures, which fall hardest on the poor and the young.",
+      "falsifiableBy": "Evidence that shielding the elderly failed at scale even where it was attempted, or that unmitigated spread among the young overwhelmed hospitals.",
+      "evidence": [
+        {
+          "id": "cov_ld_claim_fp_viable_ev1",
+          "sourceId": "src_cov_gbd_text_2020",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "The claimants' own statement of the proposal; not independent. (Declaration text)"
+        },
+        {
+          "id": "cov_ld_claim_fp_viable_ev2",
+          "sourceId": "src_cov_ld_thelocal_2022",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Swedish commission called the voluntary approach 'fundamentally correct'; Sweden was not a direct test of focused protection. (Summary)"
+        },
+        {
+          "id": "cov_ld_claim_fp_viable_ev3",
+          "sourceId": "src_cov_ld_qmul_jsm_2020",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "80 researchers called the approach 'a dangerous fallacy unsupported by the scientific evidence'. (Summary)"
+        },
+        {
+          "id": "cov_ld_claim_fp_viable_ev4",
+          "sourceId": "src_cov_ld_thelocal_2022",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "The same commission said the government should have 'brought in earlier and tougher measures'. (Summary)"
+        }
+      ]
+    },
+    {
+      "id": "cov_ld_claim_jsm_fallacy",
+      "parentClaimId": "cov_ld_claim_fp_viable",
+      "stance": "opposes",
+      "text": "A strategy relying on infection-acquired immunity in low-risk groups while protecting the vulnerable is a dangerous fallacy unsupported by evidence.",
+      "claimant": {
+        "id": "claimant_john_snow_memorandum_signatories_coordinated_by_deepti_gurda",
+        "name": "John Snow Memorandum signatories (coordinated by Deepti Gurdasani)",
+        "kind": "institution",
+        "description": "80 researchers at publication, The Lancet, Oct 2020",
+        "source": "src_cov_ld_qmul_jsm_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "The vulnerable cannot be cleanly separated from the rest of society, and uncontrolled spread risks overwhelmed health systems and long-term illness in the young.",
+      "falsifiableBy": "Evidence that a population kept the elderly durably protected during high community spread without overloading its health system.",
+      "evidence": [
+        {
+          "id": "cov_ld_claim_jsm_fallacy_ev1",
+          "sourceId": "src_cov_ld_qmul_jsm_2020",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Release from the coordinator's institution; not independent. (Summary)"
+        },
+        {
+          "id": "cov_ld_claim_jsm_fallacy_ev2",
+          "sourceId": "src_cov_gbd_text_2020",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The GBD argues focused protection minimises mortality and social harm. (Declaration text)"
+        }
+      ]
+    }
+  ]
+}

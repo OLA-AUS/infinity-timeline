@@ -1,0 +1,719 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cov_topic_silencing",
+  "title": "Silencing during COVID-19",
+  "question": "Were scientists and the public wrongly silenced during COVID-19?",
+  "summary": "Removals, labels, government contact with platforms and sanctions on doctors. Lower courts found likely coercion; the Supreme Court decided only standing; platforms later rolled policies back.",
+  "eventIds": [
+    "cov_platform_covid_policies_2020",
+    "cov_gbd_2020",
+    "cov_collins_gbd_email_2020",
+    "cov_collins_email_foia_2021",
+    "cov_fb_gbd_page_removal_2021",
+    "cov_sg_misinfo_advisory_2021",
+    "cov_fsmb_statement_2021",
+    "cov_kulldorff_dismissal",
+    "cov_twitter_policy_end_2022",
+    "cov_sg_rfi_2022",
+    "cov_ab2098_effective_2023",
+    "cov_hoeg_injunction_2023",
+    "cov_doughty_injunction_2023",
+    "cov_fifth_circuit_missouri_2023",
+    "cov_ab2098_repeal_2023",
+    "cov_collins_braver_angels_2023",
+    "cov_house_censorship_report_2024",
+    "cov_murthy_v_missouri_2024",
+    "cov_zuckerberg_jordan_letter_2024",
+    "cov_meta_factcheck_end_2025",
+    "cov_bhattacharya_nih_2025",
+    "cov_kulldorff_acip_2025",
+    "cov_missouri_consent_decree_2026",
+    "cov_ccdh_disinfo_dozen_2021",
+    "cov_wh_misinfo_briefing_2021",
+    "cov_biden_killing_people_2021",
+    "cov_biden_clarification_2021",
+    "cov_meta_disinfo_dozen_action_2021",
+    "cov_berenson_twitter_suspension_2021",
+    "cov_bmj_label_2021",
+    "cov_bmj_open_letter_2021",
+    "cov_twitter_mtg_ban_2022",
+    "cov_facebook_mtg_24h_2022",
+    "cov_spotify_rules_advisory_2022",
+    "cov_neil_young_spotify_2022",
+    "cov_scientists_letter_spotify_2021",
+    "cov_berenson_reinstated_2022",
+    "cov_mtg_reinstated_2022",
+    "cov_twitter_files_zweig_2022",
+    "cov_twitter_filing_trump_2023",
+    "cov_uk_cdu_renamed_2023",
+    "cov_x_v_ccdh_dismissed_2024",
+    "cov_au_misinfo_bill_abandoned_2024",
+    "cov_alphabet_reinstatement_offer_2025",
+    "cov_ahmed_us_sanction_2025",
+    "cov_ahmed_v_rubio_2025",
+    "cov_fb_ban_2021",
+    "cov_fb_reversal_2021"
+  ],
+  "claims": [
+    {
+      "id": "cov_claim_govt_coerced_platforms",
+      "text": "Federal officials coerced or significantly encouraged platforms to remove or suppress COVID-19 content, making those decisions state action.",
+      "claimant": {
+        "id": "claimant_house_judiciary_committee_and_weaponization_subcommittee_maj",
+        "name": "House Judiciary Committee and Weaponization Subcommittee (majority staff)",
+        "kind": "government",
+        "description": "Republican-majority committee chaired by Jim Jordan",
+        "source": "src_cov_house_jud_report_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Company emails show officials demanding removals, platforms calling it 'pressure', and policy changes soon after, while officials publicly raised antitrust and Section 230 reform.",
+      "falsifiableBy": "Records showing each contested policy or removal predated or was independent of government contact, with no implied threat.",
+      "evidence": [
+        {
+          "id": "cov_claim_govt_coerced_platforms_ev1",
+          "sourceId": "src_cov_house_jud_report_2024",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Facebook employee: 'Because we were under pressure from the [Biden] administration and others to do more.' (Exec. summary p. 2 (Ex. 52))"
+        },
+        {
+          "id": "cov_claim_govt_coerced_platforms_ev2",
+          "sourceId": "src_cov_murthy_scotus_2024",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Officials 'peppered Facebook' with questions and 'pushed them to suppress certain content'. (Opinion pp. 3-4)"
+        },
+        {
+          "id": "cov_claim_govt_coerced_platforms_ev3",
+          "sourceId": "src_cov_pbs_zuckerberg_2024",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Officials 'repeatedly pressured' Facebook over 'certain COVID-19 content including humor and satire.' (Description)"
+        },
+        {
+          "id": "cov_claim_govt_coerced_platforms_ev4",
+          "sourceId": "src_cov_mtsu_consent_decree_2026",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Settlement, not adjudication: decree bars the Surgeon General, CDC and CISA from 'coercing social media companies to remove content.' (Summary)"
+        },
+        {
+          "id": "cov_claim_govt_coerced_platforms_ev5",
+          "sourceId": "src_cov_murthy_scotus_2024",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Platforms 'had independent incentives to moderate content and often exercised their own judgment.' (Syllabus p. 3) Also: Platforms 'began to suppress the plaintiffs' COVID-19 content before the defendants' challenged communications started.' (Syllabus p. 3)"
+        },
+        {
+          "id": "cov_claim_govt_coerced_platforms_ev6",
+          "sourceId": "src_cov_techdirt_twitter_filing_2023",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "quoted Twitter filing, Twitter acted 'pursuant to its own rules and policies'"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_fifth_circuit_coercion",
+      "parentClaimId": "cov_claim_govt_coerced_platforms",
+      "stance": "supports",
+      "text": "The White House with the Surgeon General's office, and the FBI, likely coerced and significantly encouraged platforms; the CDC and CISA significantly encouraged them.",
+      "claimant": {
+        "id": "claimant_u_s_court_of_appeals_for_the_fifth_circuit",
+        "name": "U.S. Court of Appeals for the Fifth Circuit",
+        "kind": "institution",
+        "description": "Federal appeals court, preliminary-injunction stage",
+        "source": "src_cov_murthy_scotus_2024"
+      },
+      "madeAt": 2023,
+      "steelman": "After extensive discovery, two courts found likely coercion and significant encouragement under the Blum close-nexus test.",
+      "falsifiableBy": "A merits ruling on a full record rejecting coercion, or causation analysis showing no traceable removals.",
+      "evidence": [
+        {
+          "id": "cov_claim_fifth_circuit_coercion_ev1",
+          "sourceId": "src_cov_murthy_scotus_2024",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "White House with the Surgeon General's office 'likely both coerced and significantly encouraged the platforms.' (Opinion p. 7) Also: Alito dissent p. 4, 'it was no less coercive' (dissent opened this time)"
+        },
+        {
+          "id": "cov_claim_fifth_circuit_coercion_ev2",
+          "sourceId": "src_cov_mtsu_5thcir_2024",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "'The 5th Circuit ruled in Missouri's and Louisiana's favor'. (Caption)"
+        },
+        {
+          "id": "cov_claim_fifth_circuit_coercion_ev3",
+          "sourceId": "src_cov_murthy_scotus_2024",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Attributing every decision to the defendants 'glossed over complexities in the evidence.' (Syllabus p. 3)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_murthy_no_traceability",
+      "parentClaimId": "cov_claim_govt_coerced_platforms",
+      "stance": "opposes",
+      "text": "Plaintiffs did not show their restrictions were traceable to government defendants rather than platform judgement, so they lacked standing.",
+      "claimant": {
+        "id": "claimant_amy_coney_barrett_supreme_court_majority",
+        "name": "Amy Coney Barrett (Supreme Court majority)",
+        "kind": "person",
+        "description": "Associate Justice; wrote the majority in Murthy",
+        "source": "src_cov_murthy_scotus_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Restrictions often predated the contacts, platforms had their own incentives, and pressure had subsided by 2022.",
+      "falsifiableBy": "Evidence tying a specific removal of a plaintiff's post to a specific official's demand.",
+      "evidence": [
+        {
+          "id": "cov_claim_murthy_no_traceability_ev1",
+          "sourceId": "src_cov_murthy_scotus_2024",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Future government-induced moderation of Hines is 'no more than conjecture'. (Syllabus p. 4) Also: 'Because we do not reach the merits, we express no view'. (Opinion fn. 3)"
+        },
+        {
+          "id": "cov_claim_murthy_no_traceability_ev2",
+          "sourceId": "src_cov_house_jud_report_2024",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Facebook email: new levers 'stemming from the continued criticism of our approach from the [Biden] administration.' (Exec. summary p. 2 (Ex. 70))"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_zuckerberg_pressure_regret",
+      "parentClaimId": "cov_claim_govt_coerced_platforms",
+      "stance": "supports",
+      "text": "Senior Biden administration officials repeatedly pressured Meta to remove COVID-19 content, and that was wrong.",
+      "claimant": {
+        "id": "claimant_mark_zuckerberg",
+        "name": "Mark Zuckerberg",
+        "kind": "person",
+        "description": "Meta CEO",
+        "source": "src_cov_pbs_zuckerberg_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "The platform's own CEO, with internal records, says it happened.",
+      "falsifiableBy": "Meta records showing contested removals followed pre-existing policy without reference to government requests.",
+      "evidence": [
+        {
+          "id": "cov_claim_zuckerberg_pressure_regret_ev1",
+          "sourceId": "src_cov_house_jud_report_2024",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Zuckerberg 2021: compromising 'due to pressure from an administration in either direction, we'll often regret it later.' (Exec. summary pp. 3-4 (Ex. 37))"
+        },
+        {
+          "id": "cov_claim_zuckerberg_pressure_regret_ev2",
+          "sourceId": "src_cov_murthy_scotus_2024",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Platforms 'continued to enforce their policies against COVID-19 misinformation' as government measures wound down. (Syllabus p. 4)"
+        },
+        {
+          "id": "cov_claim_zuckerberg_pressure_regret_ev3",
+          "sourceId": "src_cov_murthy_scotus_2024",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Alito dissent p. 3, quotes Zuckerberg: 'when we compromise our standards due to pressure from an administration ... we'll often regret it'"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_removed_true_or_debatable",
+      "text": "Platforms and officials suppressed true or scientifically debatable COVID-19 claims and dissenting scientists.",
+      "claimant": {
+        "id": "claimant_jay_bhattacharya",
+        "name": "Jay Bhattacharya",
+        "kind": "person",
+        "description": "GBD co-author, Missouri v. Biden plaintiff, later NIH director",
+        "source": "src_cov_bhattacharya_decl_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "Officials sought to discredit credentialed dissenters rather than debate them, and platforms removed later-debated content such as lab-leak claims.",
+      "falsifiableBy": "Evidence that removed content was overwhelmingly false then and later, and that dissent was openly debated.",
+      "evidence": [
+        {
+          "id": "cov_claim_removed_true_or_debatable_ev1",
+          "sourceId": "src_cov_bhattacharya_decl_2022",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Collins: 'There needs to be a quick and devastating published take down of its premises.' (Decl. para. 14, pp. 4a-5a)"
+        },
+        {
+          "id": "cov_claim_removed_true_or_debatable_ev2",
+          "sourceId": "src_cov_house_jud_report_2024",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Facebook email: 'The Surgeon General wants us to remove true information about side effects.' (Exec. summary p. 3 (Ex. 63))"
+        },
+        {
+          "id": "cov_claim_removed_true_or_debatable_ev3",
+          "sourceId": "src_cov_reason_collins_2024",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Collins: ignoring 'collateral damage' was 'really unfortunate'. (Headline)"
+        },
+        {
+          "id": "cov_claim_removed_true_or_debatable_ev4",
+          "sourceId": "src_cov_crimson_kulldorff_2025",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "'An overwhelming majority of experts disagreed with the trio's argument'. (Para. 6)"
+        },
+        {
+          "id": "cov_claim_removed_true_or_debatable_ev5",
+          "sourceId": "src_cov_murthy_scotus_2024",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Facebook removed health misinformation 'since 2018', i.e. longstanding policy. (Opinion p. 2)"
+        },
+        {
+          "id": "cov_claim_removed_true_or_debatable_ev6",
+          "sourceId": "src_cov_issues_stilgoe_2023",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "para. 3, BMJ says article had no outright errors yet was labelled"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_labeak_removal_regretted",
+      "parentClaimId": "cov_claim_removed_true_or_debatable",
+      "stance": "supports",
+      "text": "Facebook's Feb-May 2021 removal of 'man-made' origin claims was a mistake made under pressure.",
+      "claimant": {
+        "id": "claimant_mark_zuckerberg_internal_email_june_2021_quoted_by_house_maj",
+        "name": "Mark Zuckerberg (internal email, June 2021, quoted by House majority)",
+        "kind": "person",
+        "description": "Meta CEO",
+        "source": "src_cov_house_jud_report_2024"
+      },
+      "madeAt": 2021,
+      "steelman": "Facebook removed lab-leak claims in Feb 2021 and reversed in May 2021; its own staff said it should not have.",
+      "falsifiableBy": "Documents showing the Feb 2021 policy arose without government contact.",
+      "evidence": [
+        {
+          "id": "cov_claim_labeak_removal_regretted_ev1",
+          "sourceId": "src_cov_house_jud_report_2024",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Facebook employee to Clegg: 'We shouldn't have done it.' (Exec. summary p. 2 (Ex. 52))"
+        },
+        {
+          "id": "cov_claim_labeak_removal_regretted_ev2",
+          "sourceId": "src_cov_house_jud_report_2024",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Exhibit cites 'public pressure' as well as administration talks, so the cause is mixed. (Exec. summary fn. 14)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_moderation_legit_private_choice",
+      "text": "COVID-19 moderation was the platforms' own legitimate choice under longstanding health-misinformation policies.",
+      "claimant": {
+        "id": "claimant_meta_platforms_facebook_position_as_recorded_by_the_supreme_",
+        "name": "Meta Platforms / Facebook (position as recorded by the Supreme Court)",
+        "kind": "company",
+        "description": "Platform that announced COVID-19 enforcement in 2020",
+        "source": "src_cov_murthy_scotus_2024"
+      },
+      "madeAt": 2020,
+      "steelman": "Platforms removed health misinformation before COVID, began COVID enforcement before the challenged contacts, and kept enforcing after pressure eased.",
+      "falsifiableBy": "Records showing specific policies were adopted only because of government threats.",
+      "evidence": [
+        {
+          "id": "cov_claim_moderation_legit_private_choice_ev1",
+          "sourceId": "src_cov_murthy_scotus_2024",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'Since 2018, Facebook has removed health-related misinformation'. (Opinion pp. 2-3)"
+        },
+        {
+          "id": "cov_claim_moderation_legit_private_choice_ev2",
+          "sourceId": "src_cov_house_jud_report_2024",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "White House on YouTube's draft vaccine policy: 'at first blush, seems like a great step.' (Exec. summary p. 3 (Ex. 114))"
+        },
+        {
+          "id": "cov_claim_moderation_legit_private_choice_ev3",
+          "sourceId": "src_cov_meta_more_speech_2025",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "'More Speech and Fewer Mistakes' implies past over-moderation. (Title)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_sanctions_misconduct_not_dissent",
+      "text": "Rules and sanctions aimed at clinicians addressed dangerous misinformation and misconduct, not legitimate dissent.",
+      "claimant": {
+        "id": "claimant_california_legislature_ab_2098_findings",
+        "name": "California Legislature (AB 2098 findings)",
+        "kind": "government",
+        "description": "Enacted AB 2098 in 2022",
+        "source": "src_cov_hoeg_newsom_2023"
+      },
+      "madeAt": 2022,
+      "steelman": "Licensed professionals carry special authority with patients, and misinformation from doctors can cost lives.",
+      "falsifiableBy": "Disciplinary records showing actions over accurate or debatable views without patient-care misconduct.",
+      "evidence": [
+        {
+          "id": "cov_claim_sanctions_misconduct_not_dissent_ev1",
+          "sourceId": "src_cov_hoeg_newsom_2023",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Findings: 'some of the most dangerous propagators of inaccurate information regarding the COVID-19 vaccines are licensed health care professionals.' (Part I.B)"
+        },
+        {
+          "id": "cov_claim_sanctions_misconduct_not_dissent_ev2",
+          "sourceId": "src_cov_crimson_kulldorff_2025",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Kulldorff's dismissal followed refusing a mandated vaccine, a conduct rule, not a speech rule. (Paras. 1-3)"
+        },
+        {
+          "id": "cov_claim_sanctions_misconduct_not_dissent_ev3",
+          "sourceId": "src_cov_hoeg_newsom_2023",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Misinformation defined as 'contradicted by contemporary scientific consensus', which the court found likely too vague. (Part I.A)"
+        },
+        {
+          "id": "cov_claim_sanctions_misconduct_not_dissent_ev4",
+          "sourceId": "src_cov_reason_sb815_2023",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Judges 'expressed skepticism about the constitutionality of penalizing physicians'. (Description)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_ab2098_chilled_dissent",
+      "stance": "supports",
+      "text": "AB 2098 threatened physicians' licences for departing from a vague 'scientific consensus', chilling protected speech.",
+      "claimant": {
+        "id": "claimant_tracy_hoeg_ram_duriseti_aaron_kheriaty_pete_mazolewski_azade",
+        "name": "Tracy Hoeg, Ram Duriseti, Aaron Kheriaty, Pete Mazolewski, Azadeh Khatibi",
+        "kind": "institution",
+        "description": "California physicians who sued",
+        "source": "src_cov_hoeg_newsom_2023"
+      },
+      "madeAt": 2022,
+      "steelman": "COVID consensus shifted repeatedly; tying licences to it can punish views later supported.",
+      "falsifiableBy": "Evidence boards applied AB 2098 only to clearly false patient advice meeting negligence standards.",
+      "evidence": [
+        {
+          "id": "cov_claim_ab2098_chilled_dissent_ev1",
+          "sourceId": "src_cov_hoeg_newsom_2023",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'false information that is contradicted by contemporary scientific consensus contrary to the standard of care.' (Part I.A)"
+        },
+        {
+          "id": "cov_claim_ab2098_chilled_dissent_ev2",
+          "sourceId": "src_cov_hoeg_newsom_2023",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Limited to advice 'to a patient under the licensee's care in the form of treatment or advice'. (Part I.A)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_kulldorff_fired_for_dissent",
+      "stance": "supports",
+      "text": "Kulldorff was fired because he objected to COVID vaccine mandates.",
+      "claimant": {
+        "id": "claimant_martin_kulldorff",
+        "name": "Martin Kulldorff",
+        "kind": "person",
+        "description": "GBD co-author, Missouri v. Biden plaintiff, ACIP member from June 2025",
+        "source": "src_cov_crimson_kulldorff_2025"
+      },
+      "madeAt": 2024,
+      "steelman": "He had prior infection and a medical reason, yet his exemption was denied while he publicly opposed mandates.",
+      "falsifiableBy": "Hospital records showing uniform exemption decisions regardless of public views.",
+      "evidence": [
+        {
+          "id": "cov_claim_kulldorff_fired_for_dissent_ev1",
+          "sourceId": "src_cov_crimson_kulldorff_2025",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "He says he 'objected both publicly and privately' to mandates. (Para. 3)"
+        },
+        {
+          "id": "cov_claim_kulldorff_fired_for_dissent_ev2",
+          "sourceId": "src_cov_crimson_kulldorff_2025",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Framed as vaccine refusal; 'first put on a leave of absence from Harvard in November 2021.' (Headline, para. 2)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_alito_dissent_coercion",
+      "parentClaimId": "cov_claim_govt_coerced_platforms",
+      "stance": "supports",
+      "text": "White House and Surgeon General officials coerced Facebook into suppressing COVID speech, and at least one plaintiff (Jill Hines) had standing.",
+      "claimant": {
+        "id": "claimant_justice_samuel_alito_joined_by_justices_thomas_and_gorsuch",
+        "name": "Justice Samuel Alito (joined by Justices Thomas and Gorsuch)",
+        "kind": "person",
+        "description": "US Supreme Court justice; dissent in Murthy v. Missouri",
+        "source": "src_cov_murthy_scotus_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "The record shows months of demands, references to antitrust and Section 230, and Facebook changing policies after each round. Coercion can be cumulative and implicit, as in Bantam Books and Vullo.",
+      "falsifiableBy": "Record evidence that each Facebook policy change preceded, or was unrelated to, the officials' contacts; or a merits ruling on remand finding no coercion.",
+      "evidence": [
+        {
+          "id": "cov_claim_alito_dissent_coercion_ev1",
+          "sourceId": "src_cov_murthy_scotus_2024",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Dissent opened this time. Conduct was 'more subtle than the ham-handed censorship found to be unconstitutional in Vullo, but it was no less coercive.' (Alito dissent, p. 4) Also: 'I would hold that Hines is likely to prevail on her claim that the White House coerced Facebook into censoring her speech.' (Alito dissent, p. 34)"
+        },
+        {
+          "id": "cov_claim_alito_dissent_coercion_ev2",
+          "sourceId": "src_cov_murthy_scotus_2024",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Majority: 'the platforms had independent incentives to moderate content and often exercised their own judgment.' (Opinion of the Court, Part II.B.1, p. 12) Also: Majority: 'the dissent draws links that Hines herself has not set forth'. (Opinion of the Court, p. 20 n. 7)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_twitter_own_rules",
+      "parentClaimId": "cov_claim_govt_coerced_platforms",
+      "stance": "opposes",
+      "text": "The Twitter Files show Twitter applied its own rules; government calls to 'do more' were persuasion, not coercion.",
+      "claimant": {
+        "id": "claimant_techdirt",
+        "name": "Techdirt",
+        "kind": "publication",
+        "description": "Tech-policy blog critical of the Twitter Files narrative",
+        "source": "src_cov_techdirt_twitter_filing_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "Twitter's own lawyers, writing under Musk's ownership and at risk of sanctions, told a court that the released documents show independent review and no threats.",
+      "falsifiableBy": "Internal Twitter records showing a specific removal made because of a government threat or demand.",
+      "evidence": [
+        {
+          "id": "cov_claim_twitter_own_rules_ev1",
+          "sourceId": "src_cov_techdirt_twitter_filing_2023",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Filing: new materials show 'Twitter takes content-moderation actions pursuant to its own rules and policies.' (quoted Twitter filing, state-action section) Also: Requests to 'do more' about COVID information called 'permissible persuasion' and not state action. (quoted Twitter filing, Cuadros/Root paragraph)"
+        },
+        {
+          "id": "cov_claim_twitter_own_rules_ev2",
+          "sourceId": "src_cov_murthy_scotus_2024",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Platforms 'often exercised their own judgment' (Facebook record, not Twitter). (Opinion of the Court, p. 12)"
+        },
+        {
+          "id": "cov_claim_twitter_own_rules_ev3",
+          "sourceId": "src_cov_zweig_fp_2022",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Zweig: Twitter 'suppressed true information from doctors and public-health experts that was at odds with U.S. government policy.' (subtitle)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_twitter_files_true_info",
+      "parentClaimId": "cov_claim_removed_true_or_debatable",
+      "stance": "supports",
+      "text": "Twitter suppressed true information from doctors and public-health experts that conflicted with US government policy.",
+      "claimant": {
+        "id": "claimant_david_zweig",
+        "name": "David Zweig",
+        "kind": "person",
+        "description": "Journalist; Twitter Files author for The Free Press",
+        "source": "src_cov_zweig_fp_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "Internal files show labels applied to expert opinion (e.g., Kulldorff's March 2021 tweet) because it departed from CDC guidance rather than because it was shown false.",
+      "falsifiableBy": "Showing that the labelled or removed tweets cited in the installment contained factual errors under evidence available at the time.",
+      "evidence": [
+        {
+          "id": "cov_claim_twitter_files_true_info_ev1",
+          "sourceId": "src_cov_zweig_fp_2022",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Claimant's own summary; the body was paywalled and not read. (subtitle)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_bmj_label_unjustified",
+      "parentClaimId": "cov_claim_removed_true_or_debatable",
+      "stance": "supports",
+      "text": "Facebook's 'missing context' label on the BMJ's Pfizer-trial investigation was unjustified because the fact-check identified no factual error.",
+      "claimant": {
+        "id": "claimant_the_bmj",
+        "name": "The BMJ",
+        "kind": "publication",
+        "description": "British medical journal; editors' open letter to Zuckerberg",
+        "source": "src_cov_issues_stilgoe_2023"
+      },
+      "madeAt": 2021,
+      "steelman": "A peer-reviewed journal's accurate investigation was throttled by a contractor that cited no errors, which chills legitimate scrutiny of trials.",
+      "falsifiableBy": "Showing a factual error in the BMJ article, or that the label did not reduce distribution.",
+      "evidence": [
+        {
+          "id": "cov_claim_bmj_label_unjustified_ev1",
+          "sourceId": "src_cov_issues_stilgoe_2023",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "BMJ called the fact-check 'inaccurate, incompetent, and irresponsible' and said the article had no outright errors. (para. 3)"
+        },
+        {
+          "id": "cov_claim_bmj_label_unjustified_ev2",
+          "sourceId": "src_cov_issues_stilgoe_2023",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Lead Stories: the article 'oversells the whistleblower and overstates the jeopardy' and was used by anti-vaccine activists. (para. 4) Also: Lead Stories said Facebook 'merely warned of missing context' rather than restricting visibility. (para. 4)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_spotify_labels_not_removal",
+      "parentClaimId": "cov_claim_moderation_legit_private_choice",
+      "stance": "refines",
+      "text": "A platform can answer health-misinformation concerns with published rules and advisory labels rather than by removing a contested podcast.",
+      "claimant": {
+        "id": "claimant_daniel_ek_spotify_ceo",
+        "name": "Daniel Ek (Spotify CEO)",
+        "kind": "person",
+        "description": "Spotify founder and CEO",
+        "source": "src_cov_npr_spotify_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "Labels add context while preserving access, and published rules make enforcement predictable.",
+      "falsifiableBy": "Evidence that advisories had no effect on listener understanding, or that Spotify removed episodes under undisclosed criteria.",
+      "evidence": [
+        {
+          "id": "cov_claim_spotify_labels_not_removal_ev1",
+          "sourceId": "src_cov_npr_spotify_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Ek: 'an obligation to do more to provide balance and access to widely-accepted information from the medical and scientific communities'. (para. 4) Also: Rules ban content that 'promotes dangerous false or dangerous deceptive medical information that may cause offline harm'. (para. 6)"
+        },
+        {
+          "id": "cov_claim_spotify_labels_not_removal_ev2",
+          "sourceId": "src_cov_npr_spotify_2022",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Young and Mitchell pulled music in objection, which shows some critics found keeping the podcast insufficient. (para. 2)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_greene_ban_speech",
+      "parentClaimId": "cov_claim_moderation_legit_private_choice",
+      "stance": "opposes",
+      "text": "Twitter's permanent ban of Greene's personal account violated her freedom of speech and her ability to campaign.",
+      "claimant": {
+        "id": "claimant_marjorie_taylor_greene",
+        "name": "Marjorie Taylor Greene",
+        "kind": "person",
+        "description": "US Representative (R-Ga.)",
+        "source": "src_cov_axios_mtg_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "A sitting member of Congress lost her main channel to voters for posting VAERS data, while comparable content from others stayed up.",
+      "falsifiableBy": "Showing that the strike system was applied consistently and that her posts broke the published rule.",
+      "evidence": [
+        {
+          "id": "cov_claim_greene_ban_speech_ev1",
+          "sourceId": "src_cov_axios_mtg_2022",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Greene: 'they violated my freedom of speech and ability to campaign & fundraise crying \"covid misinformation\"'. ('What they're saying')"
+        },
+        {
+          "id": "cov_claim_greene_ban_speech_ev2",
+          "sourceId": "src_cov_npr_mtg_2022",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Twitter: 'per our strike system for this policy, we will permanently suspend accounts for repeated violations'. (para. 6) Also: Meta removed a post but said a permanent removal was 'beyond the scope of our policies', showing platforms differed. (para. 4)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_dozen_majority",
+      "text": "About twelve people produce most anti-vaccine misinformation on social media, so platforms should act against them.",
+      "claimant": {
+        "id": "claimant_jen_psaki_white_house_press_secretary",
+        "name": "Jen Psaki (White House Press Secretary)",
+        "kind": "person",
+        "description": "Repeating CCDH's figure in July 2021",
+        "source": "src_cov_cnn_disinfo_dozen_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "Concentrated super-spreaders make targeted enforcement efficient.",
+      "falsifiableBy": "Platform-wide data showing the twelve accounts' share of vaccine-content views is small.",
+      "evidence": [
+        {
+          "id": "cov_claim_dozen_majority_ev1",
+          "sourceId": "src_cov_cnn_disinfo_dozen_2021",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Psaki: 'about 12 people who are producing 65% of anti-vaccine misinformation on social media platforms'. (para. 6)"
+        },
+        {
+          "id": "cov_claim_dozen_majority_ev2",
+          "sourceId": "src_cov_cnn_disinfo_dozen_2021",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Bickert said focusing on the twelve 'misses the forest for the trees'. (para. 2)"
+        }
+      ]
+    },
+    {
+      "id": "cov_pl_claim_plandemic_censorship",
+      "text": "The removal of 'Plandemic' from major platforms was censorship of a legitimate documentary.",
+      "claimant": {
+        "id": "claimant_mikki_willis",
+        "name": "Mikki Willis",
+        "kind": "person",
+        "description": "Filmmaker; called it 'the most banned documentary of all time'",
+        "source": "src_cov_pl_factcheck_indoctornation_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "After meeting the WHO, platforms removed an interview with a credentialed scientist within days, treating contested views as harms, and the removals boosted interest in it.",
+      "falsifiableBy": "Platform records showing removals were limited to specific policy-violating health claims and applied consistently.",
+      "evidence": [
+        {
+          "id": "cov_pl_claim_plandemic_censorship_ev1",
+          "sourceId": "src_cov_pl_cnbc_plandemic_2020",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Twitter said a Mikovits video was 'not in violation of its misinformation policy'. The WHO had met tech leaders earlier. (paras 5, 9)"
+        },
+        {
+          "id": "cov_pl_claim_plandemic_censorship_ev2",
+          "sourceId": "src_cov_pl_rollingstone_mikovits_2020",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Her book was in the 'Number Seven slot' on Amazon's bestseller list. (para 3)"
+        },
+        {
+          "id": "cov_pl_claim_plandemic_censorship_ev3",
+          "sourceId": "src_cov_pl_cnbc_plandemic_2020",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Facebook: 'Suggesting that wearing a mask can make you sick could lead to imminent harm, so we're removing the video.' (paras 6-7)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_kulldorff_acip_2025",
+  "title": "Kulldorff appointed to ACIP",
+  "summary": "HHS Secretary Robert F. Kennedy Jr. named Kulldorff among eight new ACIP members after dismissing the previous members.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2025.441096,
+    "latest": 2025.443836,
+    "best": 2025.442466,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_crimson_kulldorff_2025"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "Washington, D.C., USA",
+  "dateNote": "Chair role not verified.",
+  "tags": [
+    "appointment"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

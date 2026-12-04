@@ -1,0 +1,67 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cov_topic_masks",
+  "title": "Masks and COVID-19",
+  "question": "Did masks and mask mandates reduce COVID-19 spread?",
+  "summary": "The 2023 Cochrane review (Jefferson et al.) found community mask-wearing 'probably makes little or no difference' to influenza-like or COVID-like illness (RR 0.95, 0.84-1.09; 9 trials, 276,917 participants). Cochrane's editor said this does not show masks don't work, and the lead author disputed her. Mandate studies and early-2020 guidance changes are pending reply 3.",
+  "eventIds": [
+    "cov_cochrane_masks_review_2023"
+  ],
+  "claims": [
+    {
+      "id": "cov_claim_masks_community_inconclusive",
+      "text": "Randomised trials do not show that community mask-wearing reduces respiratory virus infections.",
+      "claimant": {
+        "id": "claimant_tom_jefferson_and_co_authors_cochrane_review_cd006207_pub6",
+        "name": "Tom Jefferson and co-authors (Cochrane review CD006207.pub6)",
+        "kind": "institution",
+        "description": "Authors of the 2023 Cochrane review of physical interventions",
+        "source": "src_cov_corr_cochrane_masks_2023"
+      },
+      "madeAt": "2023-01-30",
+      "steelman": "Pooled RCTs, the strongest design, give no clear effect; observational and lab studies cannot justify mandates on their own.",
+      "falsifiableBy": "High-adherence community RCTs showing a clear reduction in confirmed infection.",
+      "evidence": [
+        {
+          "id": "cov_claim_masks_community_inconclusive_ev1",
+          "sourceId": "src_cov_corr_cochrane_masks_2023",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "78 studies (n=610,872), all respiratory viruses: insufficient evidence that masks/respirators prevent illness given high risk of bias and low adherence; hand hygiene reduced spread. (Importance of the Topic)"
+        },
+        {
+          "id": "cov_claim_masks_community_inconclusive_ev2",
+          "sourceId": "src_cov_matthews_ice_2021",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "letter"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_cochrane_masks_misread",
+      "parentClaimId": "cov_claim_masks_community_inconclusive",
+      "stance": "refines",
+      "text": "The Cochrane review shows results were inconclusive, not that masks don't work.",
+      "claimant": {
+        "id": "claimant_karla_soares_weiser",
+        "name": "Karla Soares-Weiser",
+        "kind": "person",
+        "description": "Editor-in-Chief, Cochrane Library (statement on behalf of Cochrane, 10 Mar 2023)",
+        "source": "src_cov_corr_cochrane_masks_2023"
+      },
+      "madeAt": "2023-03-10",
+      "steelman": "Low adherence and wide confidence intervals mean the trials tested mask promotion, not mask wearing, so absence of evidence is not evidence of absence.",
+      "falsifiableBy": "Trials with verified high adherence still showing no effect.",
+      "evidence": [
+        {
+          "id": "cov_claim_cochrane_masks_misread_ev1",
+          "sourceId": "src_cov_corr_cochrane_masks_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "CORR cites the statement. Jefferson's reply (via secondary reports, not opened): Cochrane threw its own researchers 'under the bus'. (reference 9)"
+        }
+      ]
+    }
+  ]
+}

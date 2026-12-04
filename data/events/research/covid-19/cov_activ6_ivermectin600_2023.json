@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_activ6_ivermectin600_2023",
+  "title": "ACTIV-6 higher-dose ivermectin RCT published",
+  "summary": "A US placebo-controlled trial in 1,206 outpatients found that higher-dose ivermectin did not shorten time to sustained recovery.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2023.136986,
+    "latest": 2023.219178,
+    "best": 2023.178082,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_activ6_ivm600_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_early_treatment"
+  ],
+  "place": "United States",
+  "dateNote": "21 Mar 2023 is the issue date; 20 Feb 2023 online date is from a search excerpt.",
+  "tags": [
+    "ivermectin",
+    "RCT"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

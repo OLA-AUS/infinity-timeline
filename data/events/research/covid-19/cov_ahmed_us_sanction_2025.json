@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ahmed_us_sanction_2025",
+  "title": "US State Department sanctions CCDH chief Imran Ahmed",
+  "summary": "The State Department announced visa restrictions and removal proceedings against Imran Ahmed. Under Secretary Sarah Rogers tied the sanction to CCDH's work, as quoted in Ahmed's complaint.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.975342,
+    "latest": 2025.978082,
+    "best": 2025.976712,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ahmed_complaint_2025"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "Washington, D.C.",
+  "tags": [
+    "CCDH",
+    "visa sanctions"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_uk_m2_2025",
+  "title": "UK Covid-19 Inquiry Module 2 report published",
+  "summary": "The Inquiry's executive summary said a mandatory lockdown imposed on or immediately after 16 March 2020 would have cut England's first-wave deaths by 48%, about 23,000.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.884932,
+    "latest": 2025.887671,
+    "best": 2025.886301,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ukci_m2_release_2025",
+      "src_cov_ld_osr_2026"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_lockdowns_net"
+  ],
+  "place": "London, United Kingdom",
+  "dateNote": "Published 4pm Thursday 20 Nov 2025 (Inquiry release).",
+  "tags": [
+    "inquiry",
+    "UK",
+    "lockdown timing"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

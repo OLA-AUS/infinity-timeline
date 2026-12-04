@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_kennedy_schedule_may2025",
+  "title": "Kennedy removes COVID-19 vaccine recommendation for healthy children and healthy pregnant women",
+  "summary": "HHS Secretary Robert F. Kennedy Jr. announced the removal of COVID-19 vaccination from CDC's recommended schedule for healthy children and healthy pregnant women. CDC had previously recommended it for everyone aged 6 months and older.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.4,
+    "latest": 2025.40274,
+    "best": 2025.40137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_healio_kennedy_may2025"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_hhs_vaccine_policy"
+  ],
+  "place": "Washington, D.C., USA",
+  "tags": [
+    "covid-19",
+    "kennedy",
+    "policy-change"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

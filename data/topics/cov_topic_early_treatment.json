@@ -1,0 +1,238 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cov_topic_early_treatment",
+  "title": "Early treatment of COVID-19",
+  "question": "Were early-treatment claims supported?",
+  "summary": "Proponents (Raoult, Kory/FLCCC, McCullough) said cheap repurposed drugs worked and were wrongly dismissed. Large RCTs and regulators found no benefit for HCQ in hospital and, per trials reported in openQuestions, none for ivermectin. Courts and regulators later partly reversed communication and prescribing actions without endorsing the drugs.",
+  "eventIds": [
+    "cov_hcq_eua_2020",
+    "cov_mehra_lancet_2020",
+    "cov_who_solidarity_hcq_pause_2020",
+    "cov_surgisphere_retractions_2020",
+    "cov_recovery_hcq_result_2020",
+    "cov_hcq_eua_revoked_2020",
+    "cov_fda_ivermectin_posts_2021",
+    "cov_elgazzar_withdrawal_2021",
+    "cov_tga_ivermectin_restriction_2021",
+    "cov_tga_ivermectin_removal_2023",
+    "cov_apter_fifth_circuit_2023",
+    "cov_abim_kory_marik_2024",
+    "cov_kory_senate_testimony_2020",
+    "cov_merck_ivermectin_statement_2021",
+    "cov_activ6_ivermectin600_2023",
+    "cov_apter_fda_settlement_2024",
+    "cov_gautret_retraction_2024"
+  ],
+  "claims": [
+    {
+      "id": "cov_claim_hcq_effective",
+      "text": "Hydroxychloroquine, with or without azithromycin, is an effective COVID-19 treatment.",
+      "claimant": {
+        "id": "claimant_didier_raoult",
+        "name": "Didier Raoult",
+        "kind": "person",
+        "description": "French microbiologist, then head of IHU Mediterranee Infection, Marseille; corresponding author of Gautret et al. (IJAA, 2020)",
+        "source": "src_cov_gautret_pubmed_2020"
+      },
+      "madeAt": "2020-03",
+      "steelman": "HCQ is cheap and showed antiviral activity in the lab, and the Marseille cohort reported faster viral clearance. Hospital trials such as RECOVERY tested late-stage patients, not early outpatient use.",
+      "falsifiableBy": "Adequately powered randomised trials of early outpatient HCQ showing no reduction in hospitalisation or death.",
+      "evidence": [
+        {
+          "id": "cov_claim_hcq_effective_ev1",
+          "sourceId": "src_cov_recovery_hcq_statement_2020",
+          "direction": "against",
+          "relevance": 0.85,
+          "note": "RCT, hospitalised UK patients, 1542 HCQ vs 3132 usual care: 28-day mortality 25.7% vs 23.5%, HR 1.11 (0.98-1.26). Does not test early outpatient use. (statement, para 5-6)"
+        },
+        {
+          "id": "cov_claim_hcq_effective_ev2",
+          "sourceId": "src_cov_fda_hcq_revocation_2020",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "'Earlier observations of decreased viral shedding with HCQ or CQ treatment have not been consistently replicated.' (p.2, bullet 2)"
+        },
+        {
+          "id": "cov_claim_hcq_effective_ev3",
+          "sourceId": "src_cov_crossref_gautret_retraction_2024",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "publication-integrity finding, not new efficacy data"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_surgisphere_harmed_hcq_trials",
+      "text": "The Surgisphere-based Lancet paper wrongly halted hydroxychloroquine trials worldwide.",
+      "claimant": {
+        "id": "claimant_mahidol_oxford_tropical_medicine_research_unit_moru",
+        "name": "Mahidol Oxford Tropical Medicine Research Unit (MORU)",
+        "kind": "institution",
+        "description": "Oxford-Mahidol research unit that ran the COPCOV HCQ prevention trial",
+        "source": "src_cov_moru_surgisphere_2020"
+      },
+      "madeAt": "2020-06-09",
+      "steelman": "Unverifiable data led WHO, the MHRA and others to pause randomised trials, delaying reliable answers for both critics and supporters of HCQ.",
+      "falsifiableBy": "Evidence that the pauses did not delay any trial's enrolment or results.",
+      "evidence": [
+        {
+          "id": "cov_claim_surgisphere_harmed_hcq_trials_ev1",
+          "sourceId": "src_cov_moru_surgisphere_2020",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "MHRA paused COPCOV UK enrolment and WHO halted Solidarity's HCQ arm after the 22 May paper. MORU is an interested party. (paras 3-4)"
+        },
+        {
+          "id": "cov_claim_surgisphere_harmed_hcq_trials_ev2",
+          "sourceId": "src_cov_recovery_hcq_statement_2020",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "RECOVERY kept randomising and reported no HCQ benefit in hospital on 5 June, so the pause did not change that result. (para 3-5)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_ivermectin_effective",
+      "text": "Ivermectin substantially reduces COVID-19 deaths and hospitalisations.",
+      "claimant": {
+        "id": "claimant_pierre_kory",
+        "name": "Pierre Kory",
+        "kind": "person",
+        "description": "Critical-care physician, president of the Front Line COVID-19 Critical Care Alliance (FLCCC); testified to the US Senate Homeland Security Committee on 8 Dec 2020",
+        "source": "src_cov_kory_testimony_2020"
+      },
+      "madeAt": "2020-12-08",
+      "steelman": "Kory said in Senate testimony that many early trials, including RCTs, consistently found large benefits. He argued that a cheap, safe, off-patent drug deserved use while larger trials ran.",
+      "falsifiableBy": "Large, well-conducted placebo-controlled RCTs finding no reduction in hospitalisation or death.",
+      "evidence": [
+        {
+          "id": "cov_claim_ivermectin_effective_ev1",
+          "sourceId": "src_cov_medicalbrief_elgazzar_2021",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "The Elgazzar preprint had reported about a 90% mortality reduction and was among the largest supportive studies before its withdrawal over alleged duplicated records and plagiarism. (paras 3-6)"
+        },
+        {
+          "id": "cov_claim_ivermectin_effective_ev2",
+          "sourceId": "src_cov_tga_ivermectin_removal_2023",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "'A large number of clinical studies have demonstrated ivermectin does not improve outcomes in patients with COVID-19.' (para 5)"
+        },
+        {
+          "id": "cov_claim_ivermectin_effective_ev3",
+          "sourceId": "src_cov_kory_testimony_2020",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "claimant testimony citing mostly observational and small studies"
+        },
+        {
+          "id": "cov_claim_ivermectin_effective_ev4",
+          "sourceId": "src_cov_activ6_ivm600_2023",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "independent RCT"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_ivermectin_dismissal_overreach",
+      "text": "Regulators overstepped by campaigning against ivermectin prescribing for COVID-19.",
+      "claimant": {
+        "id": "claimant_robert_l_apter_mary_talley_bowden_and_paul_e_marik",
+        "name": "Robert L. Apter, Mary Talley Bowden and Paul E. Marik",
+        "kind": "institution",
+        "description": "US physicians who prescribed ivermectin and sued the FDA and HHS in 2022",
+        "source": "src_cov_apter_5thcir_2023"
+      },
+      "madeAt": "2022",
+      "steelman": "Agency posts mocking 'horse' use were cited by pharmacists, employers and medical boards against licensed doctors prescribing an approved human drug off-label. That intrudes on medical practice, which the states regulate.",
+      "falsifiableBy": "A final court ruling that the posts were within FDA's statutory authority.",
+      "evidence": [
+        {
+          "id": "cov_claim_ivermectin_dismissal_overreach_ev1",
+          "sourceId": "src_cov_apter_5thcir_2023",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'FDA is not a physician.' Pleading-stage holding that posts were plausibly ultra vires; no finding on efficacy. (slip op. p.2)"
+        },
+        {
+          "id": "cov_claim_ivermectin_dismissal_overreach_ev2",
+          "sourceId": "src_cov_tga_ivermectin_removal_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "TGA lifted its restriction from 1 June 2023, saying risks were now low, but restated that it does not endorse ivermectin for COVID-19. (paras 2, 4, 8)"
+        },
+        {
+          "id": "cov_claim_ivermectin_dismissal_overreach_ev3",
+          "sourceId": "src_cov_cnn_apter_settlement_2024",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "posts retired but FDA admitted no wrongdoing"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_early_treatment_doctors_wrongly_sanctioned",
+      "text": "Doctors who promoted early COVID-19 treatment were sanctioned for their views rather than for misconduct.",
+      "claimant": {
+        "id": "claimant_front_line_covid_19_critical_care_alliance_flccc",
+        "name": "Front Line COVID-19 Critical Care Alliance (FLCCC)",
+        "kind": "institution",
+        "description": "US physician advocacy group (Kory, Marik) promoting repurposed-drug protocols",
+        "source": "src_cov_medicalbrief_abim_2024"
+      },
+      "madeAt": "2024",
+      "steelman": "Board certification was withdrawn over public statements on treatment and vaccine harms, not patient-care failures. That chills open scientific debate among clinicians.",
+      "falsifiableBy": "ABIM records showing the revocations rested on specific false statements that the doctors were asked to correct and refused to.",
+      "evidence": [
+        {
+          "id": "cov_claim_early_treatment_doctors_wrongly_sanctioned_ev1",
+          "sourceId": "src_cov_medicalbrief_abim_2024",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "ABIM did not comment on reasons. FLCCC cited endorsement of early treatment and vaccine-harm critique. Per Medscape (15 Aug 2024) citing FLCCC, an ABIM committee recommended revocation in July 2023 for spreading 'false or inaccurate medical information'; Kory and Marik lost an appeal. (paras 2-4)"
+        },
+        {
+          "id": "cov_claim_early_treatment_doctors_wrongly_sanctioned_ev2",
+          "sourceId": "src_cov_medicalbrief_abim_2024",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Reports a separate retraction of Marik's MATH+ paper (J Intensive Care Med) over hospital death-data accuracy concerns. (paras 6-7)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_together_unreliable",
+      "parentClaimId": "cov_claim_ivermectin_effective",
+      "stance": "supports",
+      "text": "The TOGETHER ivermectin trial is unreliable, and its point estimates are consistent with benefit.",
+      "claimant": {
+        "id": "claimant_c19early_covidanalysis",
+        "name": "c19early (@CovidAnalysis)",
+        "kind": "publication",
+        "description": "Anonymous COVID-19 treatment meta-analysis website",
+        "source": "src_cov_c19early_together_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "Non-significant results from one trial do not prove there is no effect, and all of TOGETHER's estimates leaned towards benefit.",
+      "falsifiableBy": "An independent reanalysis of TOGETHER's participant data, or more large null RCTs.",
+      "evidence": [
+        {
+          "id": "cov_claim_together_unreliable_ev1",
+          "sourceId": "src_cov_c19early_together_2022",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Claimant reanalysis of an RCT: '12% lower mortality (p=0.68)... 17% lower hospitalization (p=0.19)'. (page description)"
+        },
+        {
+          "id": "cov_claim_together_unreliable_ev2",
+          "sourceId": "src_cov_activ6_ivm600_2023",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Independent RCT, n=1,206: hazard ratio 1.02 (95% CrI 0.92-1.13); 'did not improve time to sustained recovery'. (Abstract, Results)"
+        }
+      ]
+    }
+  ]
+}

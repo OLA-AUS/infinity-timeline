@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_vic_ombudsman_2020",
+  "title": "Victorian Ombudsman finds tower lockdown breached human rights",
+  "summary": "Ombudsman Deborah Glass found the immediate start was not based on direct health advice and was incompatible with residents' human rights. She also found a temporary lockdown was warranted and contained the outbreak; the government rejected the finding that it acted unlawfully.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.959016,
+    "latest": 2020.961749,
+    "best": 2020.960383,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_vicombuds_2020"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_lockdowns_net"
+  ],
+  "links": [
+    {
+      "to": "cov_ld_vic_towers_2020",
+      "type": "response_to",
+      "note": "Investigation of the 4 July 2020 tower lockdown.",
+      "sources": [
+        "src_cov_ld_vicombuds_2020"
+      ]
+    }
+  ],
+  "place": "Melbourne, Australia",
+  "tags": [
+    "review",
+    "Victoria",
+    "human rights"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

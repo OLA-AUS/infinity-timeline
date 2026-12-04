@@ -15,13 +15,22 @@
     ]
   },
   "topicIds": [
-    "cov_topic_origin"
+    "cov_topic_origin",
+    "cov_topic_lancet_letter"
   ],
   "links": [
     {
       "to": "cov_usrtk_daszak_2020",
       "type": "response_to",
       "note": "The addendum followed disclosure of Daszak's role and conflicts.",
+      "sources": [
+        "src_cov_lancet_addendum"
+      ]
+    },
+    {
+      "to": "cov_lancet_statement_2020",
+      "type": "response_to",
+      "note": "The June 2021 addendum responded to disclosure questions about the February 2020 statement.",
       "sources": [
         "src_cov_lancet_addendum"
       ]

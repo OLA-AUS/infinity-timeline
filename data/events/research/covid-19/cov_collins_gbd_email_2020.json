@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_collins_gbd_email_2020",
+  "title": "Collins emails Fauci seeking a 'take down' of the GBD",
+  "summary": "NIH Director Francis Collins emailed Anthony Fauci and Cliff Lane calling the GBD authors 'fringe epidemiologists' and asking for a quick published rebuttal.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.76776,
+    "latest": 2020.770492,
+    "best": 2020.769126,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_bhattacharya_decl_2022"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "links": [
+    {
+      "to": "cov_gbd_2020",
+      "type": "response_to",
+      "note": "Collins seeks a published rebuttal.",
+      "sources": [
+        "src_cov_bhattacharya_decl_2022"
+      ]
+    }
+  ],
+  "place": "Bethesda, Maryland, USA",
+  "tags": [
+    "NIH",
+    "FOIA"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

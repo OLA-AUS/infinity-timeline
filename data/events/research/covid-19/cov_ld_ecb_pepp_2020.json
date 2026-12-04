@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_ecb_pepp_2020",
+  "title": "ECB announces EUR 750bn Pandemic Emergency Purchase Programme",
+  "summary": "The ECB launched a temporary EUR 750bn asset purchase programme in response to COVID-19.",
+  "field": "economics",
+  "date": {
+    "earliest": 2020.210383,
+    "latest": 2020.213115,
+    "best": 2020.211749,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_ecb_pepp_2020"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_rich_gains"
+  ],
+  "place": "Frankfurt, Germany",
+  "tags": [
+    "central bank",
+    "ecb"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

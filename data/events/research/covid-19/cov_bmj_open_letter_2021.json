@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_bmj_open_letter_2021",
+  "title": "The BMJ's open letter to Zuckerberg",
+  "summary": "The BMJ published an open letter calling the Lead Stories fact-check 'inaccurate, incompetent, and irresponsible'. Lead Stories replied that the article oversold the whistleblower.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2021.915068,
+    "latest": 2022,
+    "best": 2021.957534,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_issues_stilgoe_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "links": [
+    {
+      "to": "cov_bmj_label_2021",
+      "type": "response_to",
+      "note": "Letter appealed the rating.",
+      "sources": [
+        "src_cov_issues_stilgoe_2023"
+      ]
+    }
+  ],
+  "place": "London",
+  "dateNote": "Lead says 17 Dec 2021; the Lead Stories reply is dated December 2021 (URL path). The exact day was not seen.",
+  "tags": [
+    "fact-checking",
+    "BMJ"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

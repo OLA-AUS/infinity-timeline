@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_au_inquiry_2024",
+  "title": "Commonwealth COVID-19 Response Inquiry report released",
+  "summary": "The panel praised early decisive action but found some restrictions poorly justified, disproportionate and inconsistent across the country. It said lockdowns should be a last resort.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.825137,
+    "latest": 2024.827869,
+    "best": 2024.826503,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_abc_inquiry_2024"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_lockdowns_net"
+  ],
+  "place": "Canberra, Australia",
+  "tags": [
+    "inquiry",
+    "Australia",
+    "lockdown"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

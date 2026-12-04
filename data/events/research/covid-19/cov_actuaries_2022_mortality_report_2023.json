@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_actuaries_2022_mortality_report_2023",
+  "title": "Actuaries Institute attributes Australia's 2022 excess deaths",
+  "summary": "The Actuaries Institute estimated 19,200 excess deaths in 2022, mostly from or involving COVID-19. It judged vaccination highly unlikely to be a cause.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2023.49589,
+    "latest": 2023.580822,
+    "best": 2023.538356,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_actuaries_2022_report_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_excess_deaths"
+  ],
+  "place": "Australia",
+  "tags": [
+    "excess deaths",
+    "Australia"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

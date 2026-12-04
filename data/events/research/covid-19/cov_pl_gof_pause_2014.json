@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_pl_gof_pause_2014",
+  "title": "US pauses new funding for certain gain-of-function studies",
+  "summary": "OSTP paused new federal funding for experiments expected to make influenza, MERS or SARS viruses more pathogenic or transmissible in mammals by the respiratory route. It asked the NSABB and the National Research Council to run a deliberative process toward a new policy.",
+  "field": "politics",
+  "date": {
+    "earliest": 2014.791781,
+    "latest": 2014.794521,
+    "best": 2014.793151,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_pl_ostp_gof_pause_2014",
+      "src_cov_pl_nih_not_od_17_071"
+    ]
+  },
+  "topicIds": [
+    "cov_pl_topic_gof_risk"
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "OSTP document and NIH NOT-OD-17-071 both give 17 Oct 2014.",
+  "tags": [
+    "gain-of-function",
+    "OSTP",
+    "NSABB"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

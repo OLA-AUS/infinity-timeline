@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_acip_sep2025_vote",
+  "title": "Reconstituted ACIP votes for individual decision-making on COVID-19 vaccination",
+  "summary": "Kennedy's ACIP voted unanimously that COVID-19 vaccination from 6 months of age be a matter of individual decision-making. It said the risk-benefit balance under 65 is most favourable for people at increased risk.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2025.715068,
+    "latest": 2025.717808,
+    "best": 2025.716438,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_hhs_acip_sep2025"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_hhs_vaccine_policy"
+  ],
+  "place": "Atlanta, Georgia, USA",
+  "tags": [
+    "covid-19",
+    "acip",
+    "kennedy"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

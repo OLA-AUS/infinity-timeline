@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cov_topic_mandates",
+  "title": "Were COVID-19 vaccine mandates justified?",
+  "question": "Were mandates lawful, ethical and supported by evidence on uptake and transmission?",
+  "summary": "Courts split depending on the legal basis for each mandate. Ethical and empirical arguments are only partly sourced so far.",
+  "eventIds": [
+    "cov_nfib_v_osha_2022",
+    "cov_biden_v_missouri_2022",
+    "cov_johnston_v_carroll_2024",
+    "cov_small_ep_2022",
+    "cov_eu_dcc_regulation_2021"
+  ],
+  "claims": [
+    {
+      "id": "cov_claim_osha_ets_lawful",
+      "text": "OSHA had authority to impose a vaccine-or-test rule on employers with 100 or more employees.",
+      "claimant": {
+        "id": "claimant_u_s_department_of_labor_osha",
+        "name": "U.S. Department of Labor / OSHA",
+        "kind": "government",
+        "description": "Issuer of the emergency standard",
+        "source": "src_cov_reason_scotus_2022"
+      },
+      "madeAt": 2021,
+      "steelman": "COVID-19 is a grave workplace danger within OSHA's remit.",
+      "falsifiableBy": "A final merits ruling (none was issued; the standard was withdrawn).",
+      "evidence": [
+        {
+          "id": "cov_claim_osha_ets_lawful_ev1",
+          "sourceId": "src_cov_reason_scotus_2022",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "6-3 majority: 'OSHA has never before imposed such a mandate.' (Opinion excerpts)"
+        },
+        {
+          "id": "cov_claim_osha_ets_lawful_ev2",
+          "sourceId": "src_cov_reason_scotus_2022",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Three justices dissented, supporting OSHA's authority. (Dissent)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_qld_directions_unlawful",
+      "text": "Queensland's vaccination directions to police and ambulance staff were unlawful.",
+      "claimant": {
+        "id": "claimant_johnston_and_other_applicants",
+        "name": "Johnston and other applicants",
+        "kind": "institution",
+        "description": "Queensland police and ambulance employees",
+        "source": "src_cov_hrlc_johnston_2024"
+      },
+      "madeAt": 2021,
+      "steelman": "Public entities must properly consider human rights before limiting them.",
+      "falsifiableBy": "Reversal on appeal.",
+      "evidence": [
+        {
+          "id": "cov_claim_qld_directions_unlawful_ev1",
+          "sourceId": "src_cov_hrlc_johnston_2024",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Directions found unlawful or of no effect; injunctions granted. (Summary)"
+        },
+        {
+          "id": "cov_claim_qld_directions_unlawful_ev2",
+          "sourceId": "src_cov_hrlc_johnston_2024",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "A related challenge failed on standing. The police ruling is described as procedural. (Summary)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_mandates_low_risk_unethical",
+      "stance": "supports",
+      "text": "Vaccine mandates on lower-risk and previously infected people were unethical and scientifically unjustified.",
+      "claimant": {
+        "id": "claimant_jay_bhattacharya_and_martin_kulldorff",
+        "name": "Jay Bhattacharya and Martin Kulldorff",
+        "kind": "institution",
+        "description": "Epidemiologists, Great Barrington Declaration co-authors",
+        "source": "src_cov_brownstone_mandates_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "Prior infection gives substantial protection and the EU accepted recovery certificates, so mandates added little benefit at high social cost.",
+      "falsifiableBy": "Evidence that previously infected unvaccinated people faced substantially higher risk of severe outcomes.",
+      "evidence": [
+        {
+          "id": "cov_claim_mandates_low_risk_unethical_ev1",
+          "sourceId": "src_cov_brownstone_mandates_2021",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Op-ed: mandating 'in a lower risk population makes little sense'. (description)"
+        },
+        {
+          "id": "cov_claim_mandates_low_risk_unethical_ev2",
+          "sourceId": "src_cov_gazit_cid",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Retrospective observational cohort, Israel; effect sizes not read. (page description)"
+        },
+        {
+          "id": "cov_claim_mandates_low_risk_unethical_ev3",
+          "sourceId": "src_cov_bozio_mmwr_2021",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Observational test-negative study: 5.49-fold higher adjusted odds (95% CI 2.75-10.99) in previously infected unvaccinated adults. (Summary box)"
+        }
+      ]
+    }
+  ]
+}

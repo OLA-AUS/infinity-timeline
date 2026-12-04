@@ -1,0 +1,184 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cov_ld_topic_jobkeeper",
+  "title": "JobKeeper targeting",
+  "question": "Was JobKeeper well targeted?",
+  "summary": "Official reviews say JobKeeper preserved jobs. They also record billions paid to firms whose turnover did not fall as forecast, with no clawback and no public register.",
+  "eventIds": [
+    "cov_ld_jk_announce_2020",
+    "cov_ld_cerp_act_2020",
+    "cov_ld_jk_cost_revision_2020",
+    "cov_ld_jk_extension_2020",
+    "cov_ld_jk_pbo_data_2021",
+    "cov_ld_jk_disclosure_vote_2021",
+    "cov_ld_jk_insights_2021",
+    "cov_ld_anao_jk_2022",
+    "cov_ld_jk_eval_2023"
+  ],
+  "claims": [
+    {
+      "id": "cov_ld_claim_jk_saved_jobs",
+      "text": "JobKeeper preserved hundreds of thousands of jobs and helped stabilise the economy in 2020.",
+      "claimant": {
+        "id": "claimant_independent_evaluation_of_the_jobkeeper_payment_nigel_ray",
+        "name": "Independent Evaluation of the JobKeeper Payment (Nigel Ray)",
+        "kind": "institution",
+        "description": "Treasury-commissioned evaluation, 2023",
+        "source": "src_cov_ld_tsy_eval_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "Job separations fell sharply after the 30 Mar 2020 announcement. Recipient firms had large turnover falls, and Australia regained its pre-COVID GDP and employment faster than its major peers.",
+      "falsifiableBy": "Firm-level comparisons near the 30%/50% thresholds showing no difference in job retention.",
+      "evidence": [
+        {
+          "id": "cov_ld_claim_jk_saved_jobs_ev1",
+          "sourceId": "src_cov_ld_tsy_eval_2023",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'Credible estimates suggest that JobKeeper preserved between roughly 300,000 and 800,000 jobs'. The evaluator was commissioned by Treasury. (Executive summary, key finding 2)"
+        },
+        {
+          "id": "cov_ld_claim_jk_saved_jobs_ev2",
+          "sourceId": "src_cov_ld_tsy_insights_2021",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Without fiscal support, 'the peak of the unemployment rate would have been at least 5 percentage points higher.' This covers all fiscal support, not JobKeeper alone. (Executive summary, p.4)"
+        },
+        {
+          "id": "cov_ld_claim_jk_saved_jobs_ev3",
+          "sourceId": "src_cov_ld_tsy_eval_2023",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Caveat: overlapping stimulus measures 'make attempting to quantify the macroeconomic benefits of JobKeeper inherently unreliable'. (Executive summary, key finding 4) Also: 'the extension phases of JobKeeper generally supported less productive firms and weighed on productivity growth.' (Executive summary, key finding 3)"
+        }
+      ]
+    },
+    {
+      "id": "cov_ld_claim_jk_poorly_targeted",
+      "text": "JobKeeper paid billions to businesses whose turnover did not fall as required, or even rose, and that money was wasted.",
+      "claimant": {
+        "id": "claimant_andrew_leigh",
+        "name": "Andrew Leigh",
+        "kind": "person",
+        "description": "Labor MP (opposition in 2021)",
+        "source": "src_cov_ld_abc_jk46_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "Treasury's data show $11.4bn in the June quarter and $15.6bn in the September quarter of 2020 went to firms whose turnover did not fall by 30% (or 50%). Of that, $4.6bn and $9.2bn went to firms whose turnover rose, and with no clawback the money stayed with them.",
+      "falsifiableBy": "Evidence that most such payments went to firms still heavily affected, such as growing firms; Treasury argues this for at least $4.9bn.",
+      "evidence": [
+        {
+          "id": "cov_ld_claim_jk_poorly_targeted_ev1",
+          "sourceId": "src_cov_ld_tsy_insights_2021",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'$4.6 billion and $9.2 billion, respectively, was paid to businesses with a turnover increase compared with a year earlier.' (Executive summary, p.2)"
+        },
+        {
+          "id": "cov_ld_claim_jk_poorly_targeted_ev2",
+          "sourceId": "src_cov_ld_abc_jk46_2021",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'157,650 JobKeeper employers had turnover rise during that period, compared to the same time in 2019.' PBO data for Apr-Jun 2020. (Key points)"
+        },
+        {
+          "id": "cov_ld_claim_jk_poorly_targeted_ev3",
+          "sourceId": "src_cov_ld_tsy_eval_2023",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Because the rate was flat, 'around 11 per cent of recipients receiving higher payments through JobKeeper than their pre-pandemic earnings.' (Executive summary, finding 7c)"
+        },
+        {
+          "id": "cov_ld_claim_jk_poorly_targeted_ev4",
+          "sourceId": "src_cov_ld_tsy_insights_2021",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "'This analysis does not suggest any of these businesses were ineligible for the JobKeeper Payment.' Treasury's adjusted figure is 'around $8.9 billion', covering about 480,000 individuals. (Executive summary, p.3) Also: 'Small businesses accounted for $12.1 billion (88 per cent)' of payments to firms whose turnover rose. (Executive summary, p.3)"
+        }
+      ]
+    },
+    {
+      "id": "cov_ld_claim_jk_speed_tradeoff",
+      "parentClaimId": "cov_ld_claim_jk_poorly_targeted",
+      "stance": "refines",
+      "text": "Payments to firms that later recovered were a known cost of deliberate design choices (forecast turnover test, six-month guarantee, no clawback) made for speed and certainty.",
+      "claimant": {
+        "id": "claimant_the_treasury_australia",
+        "name": "The Treasury (Australia)",
+        "kind": "government",
+        "description": "Department that designed JobKeeper",
+        "source": "src_cov_ld_tsy_insights_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "In March 2020 Treasury judged that June-quarter GDP could be 10-12 per cent below forecast and unemployment could reach 15 per cent, with a 24 per cent GDP fall possible if lockdowns spread to more sectors (Insights, p.1). A test on actual turnover would have delayed payments, and a clawback would have discouraged firms from recovering.",
+      "falsifiableBy": "Evidence that schemes abroad with actual-turnover tests or clawbacks paid out as quickly, with similar take-up.",
+      "evidence": [
+        {
+          "id": "cov_ld_claim_jk_speed_tradeoff_ev1",
+          "sourceId": "src_cov_ld_tsy_insights_2021",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'It was understood that this risked making payments to businesses that recovered quickly and may not need support'. (Executive summary, p.1) Also: 'A mechanism to claw back payments from businesses that performed better than expected was not included'. (Executive summary, p.1)"
+        },
+        {
+          "id": "cov_ld_claim_jk_speed_tradeoff_ev2",
+          "sourceId": "src_cov_ld_anao_jk_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "The forms 'did not ask applicants which test they used to satisfy the decline in turnover test because of the speed' of the rollout. This hampered later compliance work. (para 2.17)"
+        },
+        {
+          "id": "cov_ld_claim_jk_speed_tradeoff_ev3",
+          "sourceId": "src_cov_ld_tsy_eval_2023",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Switching to retrospective eligibility after about 3 months 'would have allowed better targeting of payments beyond the initial 3 months and lowered the cost of the program.' (Executive summary, finding 7a)"
+        },
+        {
+          "id": "cov_ld_claim_jk_speed_tradeoff_ev4",
+          "sourceId": "src_cov_ld_anao_jk_2022",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "The process behind the self-assessment decision 'was not evident from the ATO's records.' (para 2.6)"
+        }
+      ]
+    },
+    {
+      "id": "cov_ld_claim_jk_disclosure",
+      "text": "Large companies that received JobKeeper should have been publicly named, with amounts received and repaid.",
+      "claimant": {
+        "id": "claimant_rex_patrick",
+        "name": "Rex Patrick",
+        "kind": "person",
+        "description": "Independent senator for South Australia (2021)",
+        "source": "src_cov_ld_abc_jksecret_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "Public money should be traceable. Comparable countries published the names of recipients, and take-up does not appear to have suffered.",
+      "falsifiableBy": "Evidence that disclosure abroad deterred viable but fragile firms, or that naming recipients would breach taxpayer-confidentiality law.",
+      "evidence": [
+        {
+          "id": "cov_ld_claim_jk_disclosure_ev1",
+          "sourceId": "src_cov_ld_tsy_eval_2023",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'In terms of transparency arrangements, JobKeeper was an outlier compared with job retention schemes in other countries.' (Executive summary, finding 7e) Also: 'The experience of other countries does not suggest transparency requirements had a negative effect on take-up.' (Executive summary, finding 7e)"
+        },
+        {
+          "id": "cov_ld_claim_jk_disclosure_ev2",
+          "sourceId": "src_cov_ld_tsy_eval_2023",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "'The decision not to include a public register in JobKeeper reflected concerns about privacy'. (Executive summary, finding 7e)"
+        },
+        {
+          "id": "cov_ld_claim_jk_disclosure_ev3",
+          "sourceId": "src_cov_ld_abc_jksecret_2021",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Records only the political outcome: 'the federal Coalition rejecting a bid to make it public and the Labor Party backing down from insisting on it.' (Standfirst)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_pl_clade_x_2018",
+  "title": "Clade X pandemic tabletop exercise",
+  "summary": "The Johns Hopkins centre simulated a pandemic of a novel engineered virus with no vaccine.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2018,
+    "latest": 2019,
+    "best": 2018.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cov_pl_factcheck_indoctornation_2020",
+      "src_cov_pl_jhu_hub_event201_2019"
+    ]
+  },
+  "topicIds": [
+    "cov_pl_topic_planned"
+  ],
+  "place": "Washington, DC",
+  "dateNote": "The JHU Hub says 'last summer's'. The sub-agent reports the centre's page gives 15 May 2018 (not opened by the lead).",
+  "tags": [
+    "preparedness",
+    "exercise"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

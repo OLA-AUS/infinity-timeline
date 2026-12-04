@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_osr_m2_2026",
+  "title": "Statistics regulator criticises Inquiry's 23,000 framing",
+  "summary": "The Office for Statistics Regulation said the executive summary overstated certainty. It also said the modelled counterfactual moved both the voluntary measures and the mandatory lockdown a week earlier.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.134247,
+    "latest": 2026.136986,
+    "best": 2026.135616,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_osr_2026"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_lockdowns_net"
+  ],
+  "links": [
+    {
+      "to": "cov_ld_uk_m2_2025",
+      "type": "response_to",
+      "note": "OSR advisory review of the modelling language in the Module 2 executive summary.",
+      "sources": [
+        "src_cov_ld_osr_2026"
+      ]
+    }
+  ],
+  "place": "London, United Kingdom",
+  "tags": [
+    "statistics",
+    "inquiry",
+    "modelling"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

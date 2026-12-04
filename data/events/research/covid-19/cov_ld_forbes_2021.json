@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_forbes_2021",
+  "title": "Forbes publishes 2021 World's Billionaires list",
+  "summary": "Forbes described a record year for the world's wealthiest, with a $5 trillion surge in wealth and an unprecedented number of new billionaires.",
+  "field": "economics",
+  "date": {
+    "earliest": 2021.260274,
+    "latest": 2021.263014,
+    "best": 2021.261644,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_forbes_2021"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_rich_gains"
+  ],
+  "place": "United States",
+  "dateNote": "Counts and valuation date are not in the opened text; see openQuestions.",
+  "tags": [
+    "wealth",
+    "billionaires"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

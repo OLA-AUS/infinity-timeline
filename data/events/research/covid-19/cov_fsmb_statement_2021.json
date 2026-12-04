@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_fsmb_statement_2021",
+  "title": "FSMB warns licences at risk over vaccine misinformation",
+  "summary": "The Federation of State Medical Boards said physicians spreading COVID-19 vaccine misinformation risk their licences; AB 2098's findings cite it.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2021.572603,
+    "latest": 2021.575342,
+    "best": 2021.573973,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_fsmb_statement_2021",
+      "src_cov_hoeg_newsom_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "links": [
+    {
+      "to": "cov_ab2098_effective_2023",
+      "type": "led_to",
+      "note": "AB 2098 findings cite the FSMB statement.",
+      "sources": [
+        "src_cov_hoeg_newsom_2023"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "29 Jul 2021 per the Journal of Medical Regulation and PolitiFact; the FSMB page itself is undated.",
+  "tags": [
+    "medical boards"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

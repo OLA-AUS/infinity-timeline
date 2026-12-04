@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_jk_insights_2021",
+  "title": "Treasury publishes 'Insights from the first six months of JobKeeper'",
+  "summary": "Treasury reported where first-phase payments went, including $4.6bn and $9.2bn to businesses whose turnover rose. It defended the forecast-turnover test and the absence of a clawback.",
+  "field": "economics",
+  "date": {
+    "earliest": 2021.747945,
+    "latest": 2021.832877,
+    "best": 2021.790411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_tsy_insights_2021"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_jobkeeper"
+  ],
+  "place": "Canberra, Australia",
+  "dateNote": "Cover dated October 2021 (lead said 2020).",
+  "tags": [
+    "jobkeeper",
+    "evaluation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

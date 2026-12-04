@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_jk_disclosure_vote_2021",
+  "title": "Parliament drops JobKeeper disclosure amendment",
+  "summary": "The Senate amended a COVID-support bill to require disclosure of large JobKeeper recipients. The Coalition removed the amendment in the House, and Labor did not insist on it.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.60274,
+    "latest": 2021.605479,
+    "best": 2021.60411,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_abc_jksecret_2021"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_jobkeeper"
+  ],
+  "place": "Canberra, Australia",
+  "dateNote": "ABC 9 Aug 2021; the Senate amendment passed the previous week.",
+  "tags": [
+    "jobkeeper",
+    "transparency",
+    "senate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

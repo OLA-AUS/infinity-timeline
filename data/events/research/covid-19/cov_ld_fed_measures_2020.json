@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_fed_measures_2020",
+  "title": "Federal Reserve announces 'extensive new measures'",
+  "summary": "The Fed announced a broad package to support US households, businesses and the economy.",
+  "field": "economics",
+  "date": {
+    "earliest": 2020.224044,
+    "latest": 2020.226776,
+    "best": 2020.22541,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_fed_20200323"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_rich_gains"
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "Title only seen; details in openQuestions.",
+  "tags": [
+    "central bank",
+    "federal reserve"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

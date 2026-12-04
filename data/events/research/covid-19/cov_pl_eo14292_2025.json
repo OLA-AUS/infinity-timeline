@@ -1,0 +1,49 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_pl_eo14292_2025",
+  "title": "Executive Order 14292 on dangerous gain-of-function research",
+  "summary": "President Trump ordered an end to federal funding of what the order defines as dangerous gain-of-function research by foreign entities in countries of concern, a suspension of other such federally funded research, and replacement of the 2024 DURC/PEPP policy within 120 days. It added enforcement terms, including up to five years' ineligibility for federal grants.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.339726,
+    "latest": 2025.342466,
+    "best": 2025.341096,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_pl_eo14292_govinfo_2025"
+    ]
+  },
+  "topicIds": [
+    "cov_pl_topic_gof_risk"
+  ],
+  "links": [
+    {
+      "to": "cov_pl_nih_dgof_suspensions_2025",
+      "type": "led_to",
+      "note": "NIH acted on OSTP guidance issued under the EO.",
+      "sources": [
+        "src_cov_pl_nih_not_od_25_127"
+      ]
+    },
+    {
+      "to": "cov_pl_usg_highrisk_policy_2026",
+      "type": "led_to",
+      "note": "Policy issued under Section 4 of the EO.",
+      "sources": [
+        "src_cov_pl_nih_not_od_26_101"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "Signed 5 May 2025; published in the Federal Register 8 May 2025.",
+  "tags": [
+    "EO 14292",
+    "biosecurity"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

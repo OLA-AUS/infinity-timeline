@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ld_ubs_billionaires_2020",
+  "title": "UBS/PwC report billionaire wealth at record $10.2tn",
+  "summary": "UBS and PwC reported that billionaire wealth rose 27.5 per cent, from $8tn to $10.2tn, between 7 Apr and 31 Jul 2020, with 2,189 billionaires.",
+  "field": "economics",
+  "date": {
+    "earliest": 2020.765027,
+    "latest": 2020.76776,
+    "best": 2020.766393,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ld_cnbc_ubs_2020"
+    ]
+  },
+  "topicIds": [
+    "cov_ld_topic_rich_gains"
+  ],
+  "place": "Zurich, Switzerland",
+  "dateNote": "Measured 7 Apr-31 Jul 2020; nominal USD.",
+  "tags": [
+    "wealth",
+    "billionaires"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cov_topic_hhs_vaccine_policy",
+  "title": "The 2025-26 U.S. changes to COVID-19 vaccine policy",
+  "question": "Were the HHS changes under Kennedy evidence-based and lawfully made?",
+  "summary": "Recommendations and approvals were narrowed during 2025. A federal court preliminarily enjoined key changes on procedural grounds in March 2026, and the appeal was pending at the latest check.",
+  "eventIds": [
+    "cov_kennedy_schedule_may2025",
+    "cov_fda_2025_26_approvals",
+    "cov_acip_sep2025_vote",
+    "cov_aap_v_kennedy_injunction_2026"
+  ],
+  "claims": [
+    {
+      "id": "cov_claim_kennedy_remove_healthy",
+      "text": "COVID-19 vaccines should no longer be recommended for healthy children and healthy pregnant women.",
+      "claimant": {
+        "id": "claimant_robert_f_kennedy_jr",
+        "name": "Robert F. Kennedy Jr.",
+        "kind": "person",
+        "description": "U.S. HHS Secretary from February 2025",
+        "source": "src_cov_healio_kennedy_may2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Most people now have prior immunity, randomised evidence for repeat boosters in low-risk groups is thin, and peer countries had stopped recommending them for children.",
+      "falsifiableBy": "Robust data showing net benefit in these groups.",
+      "evidence": [
+        {
+          "id": "cov_claim_kennedy_remove_healthy_ev1",
+          "sourceId": "src_cov_healio_kennedy_may2025",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Records the claimant's announcement. (Body)"
+        },
+        {
+          "id": "cov_claim_kennedy_remove_healthy_ev2",
+          "sourceId": "src_cov_cidrap_aap_v_kennedy_2026",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The court found the process likely unlawful. This is a procedural finding, not a scientific one. (Body)"
+        }
+      ]
+    },
+    {
+      "id": "cov_claim_acip_individual",
+      "parentClaimId": "cov_claim_kennedy_remove_healthy",
+      "stance": "refines",
+      "text": "COVID-19 vaccination from 6 months of age should be by individual decision-making.",
+      "claimant": {
+        "id": "claimant_acip_reconstituted_2025",
+        "name": "ACIP (reconstituted 2025)",
+        "kind": "institution",
+        "description": "CDC advisory committee",
+        "source": "src_cov_hhs_acip_sep2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Benefit is concentrated in high-risk people, and access stays open.",
+      "falsifiableBy": "Evidence of comparable benefit in low-risk groups.",
+      "evidence": [
+        {
+          "id": "cov_claim_acip_individual_ev1",
+          "sourceId": "src_cov_hhs_acip_sep2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Claimant's own account of the vote. (Press release)"
+        },
+        {
+          "id": "cov_claim_acip_individual_ev2",
+          "sourceId": "src_cov_cidrap_aap_v_kennedy_2026",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The appointed members' votes were stayed by the injunction. (Body)"
+        }
+      ]
+    }
+  ]
+}

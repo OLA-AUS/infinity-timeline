@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_pl_real_fauci_book_2021",
+  "title": "Robert F. Kennedy Jr. publishes The Real Anthony Fauci",
+  "summary": "Skyhorse published Kennedy's book accusing Fauci, Bill Gates and pharmaceutical companies of corrupting health research and the COVID-19 response. The publisher's description claims more than 1.4 million copies sold.",
+  "field": "culture",
+  "date": {
+    "earliest": 2021.873973,
+    "latest": 2021.876712,
+    "best": 2021.875342,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_pl_keplers_rfk_listing"
+    ]
+  },
+  "topicIds": [
+    "cov_pl_topic_exploited"
+  ],
+  "place": "New York, United States",
+  "tags": [
+    "Kennedy",
+    "Fauci",
+    "Gates"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

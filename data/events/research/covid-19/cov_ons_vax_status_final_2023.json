@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_ons_vax_status_final_2023",
+  "title": "ONS publishes final deaths-by-vaccination-status bulletin",
+  "summary": "The ONS released the last edition of its series on deaths in England by vaccination status and ended the series.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2023.646575,
+    "latest": 2023.649315,
+    "best": 2023.647945,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_ons_vax_status_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_excess_deaths"
+  ],
+  "place": "United Kingdom",
+  "tags": [
+    "excess deaths",
+    "ONS"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

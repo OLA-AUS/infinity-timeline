@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_eu_dcc_regulation_2021",
+  "title": "EU adopts Digital COVID Certificate including recovery certificates",
+  "summary": "The EU adopted a common framework of vaccination, test and recovery certificates to ease free movement.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.449315,
+    "latest": 2021.452055,
+    "best": 2021.450685,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_eu_reg_2021_953"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_mandates",
+    "cov_topic_vax_efficacy"
+  ],
+  "place": "European Union",
+  "dateNote": "In force 1 Jul 2021.",
+  "tags": [
+    "natural immunity",
+    "EU"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

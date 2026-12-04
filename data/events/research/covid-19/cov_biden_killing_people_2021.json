@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_biden_killing_people_2021",
+  "title": "Biden says platforms are 'killing people'",
+  "summary": "President Biden told reporters that social media platforms were 'killing people' by letting COVID misinformation circulate. The phrase is his; its coercive effect is disputed in Murthy.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.536986,
+    "latest": 2021.539726,
+    "best": 2021.538356,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_murthy_scotus_2024"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "Washington, D.C.",
+  "tags": [
+    "Biden",
+    "Facebook"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_platform_covid_policies_2020",
+  "title": "Platforms begin enforcing COVID-19 misinformation policies",
+  "summary": "Per the Supreme Court, Facebook deleted posts it deemed false about cures and distancing from January 2020; Twitter and YouTube began applying policies in March and May 2020.",
+  "field": "technology",
+  "date": {
+    "earliest": 2020,
+    "latest": 2020.415301,
+    "best": 2020.20765,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_murthy_scotus_2024"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_silencing"
+  ],
+  "place": "United States",
+  "dateNote": "Twitter start also given as Jan or May 2020 in unopened reports.",
+  "tags": [
+    "platform policy"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}

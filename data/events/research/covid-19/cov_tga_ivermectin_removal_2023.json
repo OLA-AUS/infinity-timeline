@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_tga_ivermectin_removal_2023",
+  "title": "TGA removes ivermectin prescribing restriction",
+  "summary": "Announced 3 May 2023 and effective 1 June 2023, after an application, advice from the Advisory Committee on Medicines Scheduling and two consultations. The TGA said safety risks were now low but that it does not endorse ivermectin for COVID-19.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2023.334247,
+    "latest": 2023.336986,
+    "best": 2023.335616,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_tga_ivermectin_removal_2023"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_early_treatment"
+  ],
+  "links": [
+    {
+      "to": "cov_tga_ivermectin_restriction_2021",
+      "type": "response_to",
+      "note": "Removal reversed the Sep 2021 restriction after an application to remove it.",
+      "sources": [
+        "src_cov_tga_ivermectin_removal_2023"
+      ]
+    }
+  ],
+  "place": "Australia",
+  "dateNote": "Decision published 3 May 2023; took effect 1 June 2023.",
+  "tags": [
+    "ivermectin",
+    "TGA",
+    "policy reversal"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-04"
+  }
+}
