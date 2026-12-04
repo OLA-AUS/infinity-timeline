@@ -1,0 +1,90 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "ep_topic_intelligence_asset",
+  "title": "Was Epstein an intelligence asset?",
+  "question": "Was Epstein an intelligence asset?",
+  "summary": "Claims range from Vicky Ward's anonymous-source report of an Acosta remark to pundits' claims of Israeli intelligence ties. Denials have come from Acosta and former Israeli PM Bennett; no official finding supports the claim in sources opened here.",
+  "eventIds": [
+    "ep_acosta_transcript_release"
+  ],
+  "claims": [
+    {
+      "id": "ep_claim_intel_ward_report",
+      "text": "Acosta reportedly told Trump transition officials he was told to back off because Epstein 'belonged to intelligence' (anonymous-source report).",
+      "claimant": {
+        "id": "claimant_vicky_ward",
+        "name": "Vicky Ward",
+        "kind": "person",
+        "description": "Journalist; reported the remark in The Daily Beast, July 2019",
+        "source": "src_ep_dailybeast_ward"
+      },
+      "madeAt": 2019,
+      "steelman": "Epstein's lenient 2008 deal and unexplained wealth fit a pattern of protection a source might attribute to intelligence ties.",
+      "falsifiableBy": "Declassified intelligence records, or testimony from the transition officials present.",
+      "evidence": [
+        {
+          "id": "ep_claim_intel_ward_report_ev1",
+          "sourceId": "src_ep_dailybeast_ward",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Single anonymous-source account; see ep_claim_intelligence_remark on ep_topic_2008_deal. (on file from 18a)"
+        },
+        {
+          "id": "ep_claim_intel_ward_report_ev2",
+          "sourceId": "src_ep_toi_bennett_2025",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Bennett's denial covers Mossad only, not US agencies. (headline)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_intel_carlson",
+      "text": "Epstein may have run a blackmail operation for a foreign government, specifically Israel.",
+      "claimant": {
+        "id": "claimant_tucker_carlson",
+        "name": "Tucker Carlson",
+        "kind": "person",
+        "description": "Commentator; remarks at a Turning Point USA event, July 2025, per reporting",
+        "source": "src_ep_toi_bennett_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Epstein's ties to a former Israeli PM and powerful figures, and his unexplained wealth, raise questions that officials have not answered with records.",
+      "falsifiableBy": "Intelligence-agency records or testimony establishing or excluding any relationship.",
+      "evidence": [
+        {
+          "id": "ep_claim_intel_carlson_ev1",
+          "sourceId": "src_ep_toi_bennett_2025",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Bennett says personalities \"such as Tucker Carlson\" are \"pretending they know things they don't\"; interested party. Supporting evidence is thin in this part. (description)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_intel_bennett",
+      "parentClaimId": "ep_claim_intel_carlson",
+      "stance": "opposes",
+      "text": "The claim that Epstein worked for Israel or the Mossad is totally false.",
+      "claimant": {
+        "id": "claimant_naftali_bennett",
+        "name": "Naftali Bennett",
+        "kind": "person",
+        "description": "Former Israeli Prime Minister (2021-2022), to whom Mossad reported",
+        "source": "src_ep_toi_bennett_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "As PM he had direct authority over Mossad and would know of such an asset.",
+      "falsifiableBy": "Israeli or US records showing an Epstein–Mossad relationship.",
+      "evidence": [
+        {
+          "id": "ep_claim_intel_bennett_ev1",
+          "sourceId": "src_ep_toi_bennett_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Statement of 14 Jul 2025; denial by an interested official, not an independent finding. (headline)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "ep_topic_client_list",
+  "title": "The 'client list' and withholding dispute",
+  "question": "Is there a 'client list', and is information being withheld?",
+  "summary": "Officials moved from promising a client list (Feb 2025) to saying none existed (Jul 2025), while Congress forced a release law. Whether material is still being withheld, and why, is contested.",
+  "eventIds": [
+    "ep_bondi_desk_remark",
+    "ep_doj_phase1_release",
+    "ep_musk_epstein_post",
+    "ep_memo_backlash",
+    "ep_doj_gj_motions",
+    "ep_engelmayer_gj_denial",
+    "ep_efta_passed",
+    "ep_efta_signed",
+    "ep_bondi_removed",
+    "ep_wsj_birthday_letter",
+    "ep_wsj_suit_dismissed",
+    "ep_efta2_house_passed",
+    "ep_giuffre_docs_unsealed",
+    "ep_fbi_memo_video"
+  ],
+  "claims": [
+    {
+      "id": "ep_claim_no_client_list",
+      "text": "A systematic review found no incriminating 'client list', and no further disclosure is appropriate.",
+      "claimant": {
+        "id": "claimant_us_department_of_justice_and_fbi",
+        "name": "US Department of Justice and FBI",
+        "kind": "government",
+        "description": "Joint memo of 7 Jul 2025 (ep_fbi_memo_video)",
+        "source": "src_ep_fbi_memo_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Investigators with full access found contact books and logs but no record listing clients of abuse, and releasing unvetted files would harm victims.",
+      "falsifiableBy": "A document in DOJ/FBI files listing people as participants in abuse, or released files showing incriminating material about uncharged third parties.",
+      "evidence": [
+        {
+          "id": "ep_claim_no_client_list_ev1",
+          "sourceId": "src_ep_fbi_memo_2025",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "The claimant's own statement; not independent. (memo (on file from 18b))"
+        },
+        {
+          "id": "ep_claim_no_client_list_ev2",
+          "sourceId": "src_ep_npr_engelmayer_2025",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Independent judge found Maxwell grand-jury material gave no new insight into clients: \"There is no 'there' there.\" Limited to grand-jury records. (paras 4-5)"
+        },
+        {
+          "id": "ep_claim_no_client_list_ev3",
+          "sourceId": "src_ep_fox_bondi_2025",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "AG said in Feb 2025 the list was \"sitting on my desk right now\"; contradicts later position (what document she meant is unclear). (headline)"
+        },
+        {
+          "id": "ep_claim_no_client_list_ev4",
+          "sourceId": "src_ep_axios_doj_jan2026",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "DOJ later released over 3 million pages after sorting 6 million records, contradicting the 'no further disclosure' half, not the 'no list' half. (bullets 1-2)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_bondi_desk",
+      "text": "Epstein's client list is on the Attorney General's desk for review (dated position, 21 Feb 2025).",
+      "claimant": {
+        "id": "claimant_pam_bondi",
+        "name": "Pam Bondi",
+        "kind": "person",
+        "description": "US Attorney General Feb 2025 to Apr 2026",
+        "source": "src_ep_fox_bondi_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Bondi may have meant the Epstein files generally (flight logs, contact lists) rather than a literal client list.",
+      "falsifiableBy": "Release of the document(s) Bondi was reviewing on 21 Feb 2025.",
+      "evidence": [
+        {
+          "id": "ep_claim_bondi_desk_ev1",
+          "sourceId": "src_ep_fox_bondi_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Records the remark; shows she said it, not that such a list exists. (description)"
+        },
+        {
+          "id": "ep_claim_bondi_desk_ev2",
+          "sourceId": "src_ep_fbi_memo_2025",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Her own department said in Jul 2025 there was no incriminating client list. (memo (on file from 18b))"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_withholding",
+      "text": "DOJ and FBI have resisted release and are withholding or over-redacting Epstein material.",
+      "claimant": {
+        "id": "claimant_thomas_massie",
+        "name": "Thomas Massie",
+        "kind": "person",
+        "description": "Republican US Representative (Kentucky); co-led the discharge petition with Ro Khanna",
+        "source": "src_ep_npr_house_vote_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "The administration promised transparency, then declared the matter closed, while DOJ held millions of pages; a near-unanimous Congress had to force release.",
+      "falsifiableBy": "A complete, audited production with published redaction justifications showing withheld material is limited to statutory categories.",
+      "evidence": [
+        {
+          "id": "ep_claim_withholding_ev1",
+          "sourceId": "src_ep_npr_house_vote_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Massie: \"We fought the president, the attorney general, the FBI director, the speaker of the House and the vice president\"; claimant's own words. (Massie quote)"
+        },
+        {
+          "id": "ep_claim_withholding_ev2",
+          "sourceId": "src_ep_npr_engelmayer_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Independent report that the Jul 2025 memo said no further Epstein materials would be made public. (para 6)"
+        },
+        {
+          "id": "ep_claim_withholding_ev3",
+          "sourceId": "src_ep_axios_doj_jan2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Over 3 million pages released from 6 million records sorted; all women redacted from photos and videos. (bullets 1-2)"
+        },
+        {
+          "id": "ep_claim_withholding_ev4",
+          "sourceId": "src_ep_axios_doj_jan2026",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Blanche: \"We did not protect President Trump. We did not protect or not protect anybody.\" Members may view unredacted files. (Zoom out)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_gj_nothing_new",
+      "parentClaimId": "ep_claim_withholding",
+      "stance": "refines",
+      "text": "The sealed grand-jury transcripts are not where any hidden information lies; they hold summary testimony that adds nothing new.",
+      "claimant": {
+        "id": "claimant_paul_a_engelmayer",
+        "name": "Paul A. Engelmayer",
+        "kind": "person",
+        "description": "US District Judge, S.D.N.Y. (Maxwell case)",
+        "source": "src_ep_npr_engelmayer_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "The judge reviewed the transcripts privately; DOJ said only an FBI agent and an NYPD detective testified.",
+      "falsifiableBy": "Later unsealing showing new names or facts in the Maxwell grand-jury record.",
+      "evidence": [
+        {
+          "id": "ep_claim_gj_nothing_new_ev1",
+          "sourceId": "src_ep_npr_engelmayer_2025",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "DOJ's premise of new information is \"demonstrably false\"; only two law-enforcement witnesses per DOJ filings. (paras 4-5, 12)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_musk_trump_in_files",
+      "parentClaimId": "ep_claim_withholding",
+      "stance": "supports",
+      "text": "Trump is in the Epstein files (posted, then deleted).",
+      "claimant": {
+        "id": "claimant_elon_musk",
+        "name": "Elon Musk",
+        "kind": "person",
+        "description": "Businessman; former head of DOGE, then in a feud with Trump",
+        "source": "src_ep_abc_musk_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Trump's name was already known to appear in some Epstein-related records, so the files could reflect on him.",
+      "falsifiableBy": "Full release showing whether and in what kind of document Trump appears; appearance alone is not evidence of wrongdoing.",
+      "evidence": [
+        {
+          "id": "ep_claim_musk_trump_in_files_ev1",
+          "sourceId": "src_ep_abc_musk_2025",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Musk appeared to delete the posts within about two days; no evidence was offered with the claim (per wire reports). (headline/description)"
+        },
+        {
+          "id": "ep_claim_musk_trump_in_files_ev2",
+          "sourceId": "src_ep_axios_doj_jan2026",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Dec 2025 files showed Trump flew on Epstein's jet more often in the 1990s than previously known; \"Trump has not been accused of wrongdoing.\" (Flashback)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_politicised",
+      "text": "The push to release the Epstein files is a Democrat \"hoax\" aimed at the President.",
+      "claimant": {
+        "id": "claimant_donald_trump",
+        "name": "Donald Trump",
+        "kind": "person",
+        "description": "US President",
+        "source": "src_ep_nypost_signing_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Released files so far have not produced an accusation of wrongdoing by Trump, and opponents have selectively publicised items mentioning him.",
+      "falsifiableBy": "Released records showing evidence of wrongdoing by Trump, or showing the release push was driven by victims and members of both parties rather than partisan aims.",
+      "evidence": [
+        {
+          "sourceId": "src_ep_nypost_signing_2025",
+          "direction": "for",
+          "relevance": 0.4,
+          "locator": "Truth Social post quoted",
+          "note": "Trump, on signing the Act: \"This latest Hoax will backfire on the Democrats just as all of the rest have!\" Claimant's own words.",
+          "id": "ep_claim_politicised_ev1"
+        },
+        {
+          "id": "ep_claim_politicised_ev2",
+          "sourceId": "src_ep_npr_house_vote_2025",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Bill passed 427-1 with Senate consent; survivor Jena-Lisa Jones to Trump: \"please stop making this political. It is not about you.\" (vote and survivors' remarks)"
+        },
+        {
+          "id": "ep_claim_politicised_ev3",
+          "sourceId": "src_ep_npr_house_vote_2025",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Lone no vote Clay Higgins warned the bill \"abandons 250 years of criminal justice procedure\" and could hurt innocent people. (Higgins quote)"
+        },
+        {
+          "id": "ep_claim_politicised_ev4",
+          "sourceId": "src_ep_axios_doj_jan2026",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "After 3.5 million pages, Axios reports \"Trump has not been accused of wrongdoing.\" (Flashback)"
+        }
+      ]
+    }
+  ]
+}

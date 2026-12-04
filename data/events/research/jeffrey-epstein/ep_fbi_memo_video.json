@@ -16,7 +16,8 @@
     ]
   },
   "topicIds": [
-    "ep_topic_death"
+    "ep_topic_death",
+    "ep_topic_client_list"
   ],
   "place": "Washington, D.C.",
   "dateNote": "Memo undated; House report dates it 7 Jul 2025.",
@@ -28,5 +29,15 @@
     "importedFrom": "research",
     "bundle": "jeffrey-epstein",
     "researchedAt": "2026-12-04"
-  }
+  },
+  "links": [
+    {
+      "to": "ep_memo_backlash",
+      "type": "led_to",
+      "note": "NPR: the memo touched off public outrage including from Trump's base.",
+      "sources": [
+        "src_ep_npr_engelmayer_2025"
+      ]
+    }
+  ]
 }

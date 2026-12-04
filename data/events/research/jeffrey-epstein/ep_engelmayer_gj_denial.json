@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_engelmayer_gj_denial",
+  "title": "Judge Engelmayer refuses to unseal Maxwell grand-jury transcripts",
+  "summary": "Judge Paul Engelmayer found no special circumstances and called DOJ's premise that the transcripts held meaningful new information 'demonstrably false'. Judge Robin Rosenberg in Florida had already denied a similar request under 11th Circuit law.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.608219,
+    "latest": 2025.610959,
+    "best": 2025.609589,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_npr_engelmayer_2025"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_client_list"
+  ],
+  "links": [
+    {
+      "to": "ep_doj_gj_motions",
+      "type": "response_to",
+      "note": "Ruling on DOJ's July motion.",
+      "sources": [
+        "src_ep_npr_engelmayer_2025"
+      ]
+    }
+  ],
+  "place": "New York, USA",
+  "dateNote": "Rosenberg's denial came earlier; its exact date was not in the opened source. Judge Berman's denial (20 Aug 2025) is in openQuestions.",
+  "tags": [
+    "grand_jury",
+    "court",
+    "maxwell"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

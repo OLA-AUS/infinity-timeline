@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_musk_epstein_post",
+  "title": "Musk posts, then deletes, claim that Trump is 'in the Epstein files'",
+  "summary": "During a public feud, Elon Musk posted on X that Trump was in the Epstein files. The post appeared to have been removed within about two days.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.424658,
+    "latest": 2025.432877,
+    "best": 2025.428767,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_abc_musk_2025"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_client_list"
+  ],
+  "dateNote": "Post on 5 Jun 2025 and deletion by 7 Jun per wire reports seen in snippets; ABC (opened) says removal came less than two days after Musk's attack.",
+  "tags": [
+    "musk",
+    "trump",
+    "social_post",
+    "deletion"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

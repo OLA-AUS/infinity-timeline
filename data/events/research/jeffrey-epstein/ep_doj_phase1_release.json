@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_doj_phase1_release",
+  "title": "DOJ releases 'first phase' of declassified Epstein files",
+  "summary": "Bondi, with the FBI, declassified and publicly released a first set of Epstein files. Reporting and DOJ's own release text describe it as largely previously leaked material (see openQuestions).",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.156164,
+    "latest": 2025.158904,
+    "best": 2025.157534,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_doj_phase1_2025"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_client_list"
+  ],
+  "place": "Washington, DC, USA",
+  "dateNote": "A June 2025 House Democrats' letter cites the release as 'Feb. 11, 2025'; page metadata shows 27 Feb 2025.",
+  "tags": [
+    "release",
+    "phase1",
+    "bondi",
+    "fbi"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

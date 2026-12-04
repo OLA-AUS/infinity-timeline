@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_efta_passed",
+  "title": "Congress passes the Epstein Files Transparency Act",
+  "summary": "After a discharge petition led by Reps. Massie and Khanna forced a vote, the House passed the bill 427-1 and the Senate approved it by unanimous consent the same day. Trump had reversed his opposition two days earlier, posting on Truth Social on 16 Nov 2025 (per CBS News) that House Republicans should vote to release the files.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.879452,
+    "latest": 2025.882192,
+    "best": 2025.880822,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_npr_house_vote_2025",
+      "src_ep_axios_doj_jan2026"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_client_list"
+  ],
+  "links": [
+    {
+      "to": "ep_efta_signed",
+      "type": "led_to",
+      "note": "Signed the day after both chambers passed it.",
+      "sources": [
+        "src_ep_wh_efta_signed_2025"
+      ]
+    }
+  ],
+  "place": "Washington, DC, USA",
+  "dateNote": "Signing on 19 Nov 2025 as Public Law 119-38 appears only in search snippets (congress.gov, LegiScan), not opened. Axios (Jan 2026) confirms DOJ treated the Act as binding.",
+  "tags": [
+    "efta",
+    "law",
+    "discharge_petition",
+    "massie",
+    "khanna"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

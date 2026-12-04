@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_efta_signed",
+  "title": "Trump signs the Epstein Files Transparency Act",
+  "summary": "The President signed H.R. 4405, which requires the Attorney General to release DOJ records relating to Epstein within 30 days.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.882192,
+    "latest": 2025.884932,
+    "best": 2025.883562,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_wh_efta_signed_2025"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_client_list"
+  ],
+  "place": "Washington, DC, USA",
+  "dateNote": "Public Law 119-38.",
+  "tags": [
+    "efta",
+    "law"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}
