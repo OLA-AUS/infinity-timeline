@@ -13,7 +13,7 @@ Imported from `run-k-deep-18c1-epstein-files.raw.md`: 14 events, 13 sources, top
 
 ## Fixes
 - `ep_house_report` mapped onto `ep_house_oversight_report_2026`.
-- `ep_claim_politicised`: the text quoted a Truth Social post the chat hadn't opened. It now uses Trump's own words on signing the Act ("This latest Hoax will backfire on the Democrats", NY Post via AOL), which is also its claimant source.
+- `ep_claim_politicised`: the text quoted a Truth Social post the chat hadn't opened. It now uses Trump's own words on signing the Act ("Democrat Hoax perpetrated by Radical Left Lunatics", as reported by Fox News, 19 Nov 2025), which is also its claimant source.
 - Group lines from the chat applied (memo, Maxwell transcripts and the House report in `ep_files_releases`; transcripts in `ep_maxwell_case`).
 - Funders given as text or null were normalised to lists.
 
