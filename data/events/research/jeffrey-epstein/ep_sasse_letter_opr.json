@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_sasse_letter_opr",
+  "title": "Sen. Sasse asks OPR to investigate",
+  "summary": "Citing the Herald, Sen. Ben Sasse asked OPR to 'open an investigation into the instances identified in this reporting of possible misconduct'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2018.920548,
+    "latest": 2018.923288,
+    "best": 2018.921918,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_opr_exec"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "ep_opr_opened",
+      "type": "led_to",
+      "note": "OPR: DOJ told Sasse the investigation had opened.",
+      "sources": [
+        "src_ep_opr_exec"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., USA",
+  "tags": [
+    "epstein",
+    "congress"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

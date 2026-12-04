@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_marra_cvra_ruling",
+  "title": "Judge Marra rules prosecutors violated the CVRA",
+  "summary": "Judge Kenneth Marra granted partial summary judgment, holding that the petitioners' CVRA right to confer was violated when the USAO entered the NPA without conferring with them. He ordered briefing on remedies.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019.139726,
+    "latest": 2019.142466,
+    "best": 2019.141096,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_marra_2019",
+      "src_ep_opr_exec",
+      "src_ep_11cir_enbanc"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_victim_notification"
+  ],
+  "links": [
+    {
+      "to": "ep_cvra_petition_filed",
+      "type": "response_to",
+      "note": "Ruling on the petitioners' summary-judgment motion in the 2008 case.",
+      "sources": [
+        "src_ep_marra_2019"
+      ]
+    }
+  ],
+  "place": "West Palm Beach, Florida, USA",
+  "tags": [
+    "epstein",
+    "cvra",
+    "court-ruling"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

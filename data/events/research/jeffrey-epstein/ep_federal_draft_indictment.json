@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_federal_draft_indictment",
+  "title": "Draft federal indictment and prosecution memo",
+  "summary": "The AUSA gave her supervisors a draft 60-count indictment and a prosecution memorandum. Marra's opinion describes an 82-page memo and a 53-page draft indictment by May 2007.",
+  "field": "politics",
+  "date": {
+    "earliest": 2007.328767,
+    "latest": 2007.413699,
+    "best": 2007.371233,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ep_opr_exec",
+      "src_ep_marra_2019"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_2008_deal"
+  ],
+  "place": "West Palm Beach, Florida, USA",
+  "dateNote": "'60-count' (OPR) and '53-page' (Marra) measure different things.",
+  "tags": [
+    "epstein",
+    "usao-sdfl"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

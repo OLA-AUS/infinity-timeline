@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_11cir_panel",
+  "title": "Eleventh Circuit panel denies Wild's petition",
+  "summary": "A divided panel held that CVRA rights do not attach until a defendant is charged (955 F.3d 1196). Rehearing en banc was granted and the opinion vacated on 7 Aug 2020.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.284153,
+    "latest": 2020.286885,
+    "best": 2020.285519,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_opr_exec",
+      "src_ep_11cir_enbanc"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_victim_notification"
+  ],
+  "links": [
+    {
+      "to": "ep_11cir_enbanc",
+      "type": "led_to",
+      "note": "Rehearing en banc granted; panel opinion vacated.",
+      "sources": [
+        "src_ep_11cir_enbanc",
+        "src_ep_opr_exec"
+      ]
+    }
+  ],
+  "place": "Atlanta, Georgia, USA",
+  "tags": [
+    "epstein",
+    "cvra",
+    "court-ruling"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

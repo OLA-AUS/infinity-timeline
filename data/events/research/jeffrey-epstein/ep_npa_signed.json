@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_npa_signed",
+  "title": "Non-prosecution agreement signed",
+  "summary": "The USAO deferred federal prosecution to the state on condition that Epstein pleaded guilty to two state charges, accepted the agreed sentence and allowed victims to claim damages under 18 U.S.C. 2255. It also promised not to charge 'any potential co-conspirators', naming four women; victims were not consulted.",
+  "field": "politics",
+  "date": {
+    "earliest": 2007.728767,
+    "latest": 2007.731507,
+    "best": 2007.730137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_npa",
+      "src_ep_opr_exec",
+      "src_ep_marra_2019"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_2008_deal",
+    "ep_topic_victim_notification"
+  ],
+  "links": [
+    {
+      "to": "ep_state_plea",
+      "type": "led_to",
+      "note": "The NPA required the state pleas and the sentence recommendation.",
+      "sources": [
+        "src_ep_npa",
+        "src_ep_opr_exec"
+      ]
+    }
+  ],
+  "place": "Florida, USA",
+  "dateNote": "An Addendum followed; the affirmation page refers to October 30, 2007.",
+  "tags": [
+    "epstein",
+    "npa",
+    "acosta"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}
