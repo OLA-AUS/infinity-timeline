@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_cbs_video_analysis",
+  "title": "CBS News analysis finds discrepancies in the released video",
+  "summary": "CBS reported the footage does not clearly show the stair entrance to Epstein's tier, a cursor indicates a screen recording, and experts questioned the OIG's reading of an orange shape on the stairs at about 10:40 p.m. CBS said its review does not refute suicide.",
+  "field": "technology",
+  "date": {
+    "earliest": 2025.572603,
+    "latest": 2025.575342,
+    "best": 2025.573973,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_cbs_video_2025"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_death"
+  ],
+  "links": [
+    {
+      "to": "ep_fbi_memo_video",
+      "type": "response_to",
+      "note": "Tested the memo's claims against the footage.",
+      "sources": [
+        "src_ep_cbs_video_2025"
+      ]
+    }
+  ],
+  "tags": [
+    "video"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

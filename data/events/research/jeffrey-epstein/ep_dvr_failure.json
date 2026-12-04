@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_dvr_failure",
+  "title": "MCC video recorder (DVR 2) stops recording",
+  "summary": "Disk failures stopped about half of MCC's cameras, including SHU cameras, from recording while live feeds continued. Staff found it on 8 Aug and had not repaired it before the death.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019.572603,
+    "latest": 2019.575342,
+    "best": 2019.573973,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_oig_2023"
+    ]
+  },
+  "topicIds": [],
+  "place": "MCC New York",
+  "dateNote": "OIG pp. 17-18.",
+  "tags": [
+    "cameras"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

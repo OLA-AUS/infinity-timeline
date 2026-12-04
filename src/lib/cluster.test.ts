@@ -30,7 +30,10 @@ describe('importance', () => {
   it('only the best-covered imports get a bubble on the full river', () => {
     const shown = all.events.filter((e) => e.provenance && eventImportance(e, all).score >= LOD_THRESHOLD.full);
     expect(shown.length).toBeGreaterThan(5);
-    expect(shown.length).toBeLessThan(40);
+    // A small share of the imports, not a fixed number: researched events in two or more
+    // debates with several date sources qualify, and that set grows with every bundle.
+    const imported = all.events.filter((e) => e.provenance).length;
+    expect(shown.length).toBeLessThan(imported * 0.03);
   });
 });
 

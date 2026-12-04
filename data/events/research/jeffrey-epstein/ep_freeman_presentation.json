@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_freeman_presentation",
+  "title": "Michael Freeman argues homicide at Middle Temple",
+  "summary": "Forensic scientist Michael Freeman presented a year-long analysis of the autopsy file, supplied by Epstein's brother, arguing the injuries are most plausibly explained by homicidal strangulation. A journal had rejected his paper so far.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2026.873973,
+    "latest": 2026.876712,
+    "best": 2026.875342,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_nyt_freeman_2026"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_death"
+  ],
+  "links": [
+    {
+      "to": "ep_ocme_ruling",
+      "type": "response_to",
+      "note": "Challenges the 2019 ruling.",
+      "sources": [
+        "src_ep_nyt_freeman_2026"
+      ]
+    }
+  ],
+  "place": "Middle Temple, London",
+  "tags": [
+    "contested",
+    "forensics"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

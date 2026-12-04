@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_barr_irregularities",
+  "title": "AG Barr cites 'serious irregularities' at MCC",
+  "summary": "Attorney General William Barr said there were serious irregularities at the facility where Epstein was held.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019.610959,
+    "latest": 2019.613699,
+    "best": 2019.612329,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_cnn_2019"
+    ]
+  },
+  "topicIds": [],
+  "place": "New Orleans (per unopened reports)",
+  "dateNote": "CNN (opened) reports the remark undated. Per CNN, Washington Times and Reuters search results (unopened), Barr said it on Mon 12 Aug 2019 in a speech to the Fraternal Order of Police in New Orleans: 'We are now learning of serious irregularities at this facility that are deeply concerning and demand a thorough investigation.'",
+  "tags": [
+    "official-statement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

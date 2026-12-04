@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_wired_metadata",
+  "title": "Wired metadata analysis of the 'raw' video",
+  "summary": "Wired reported the 'raw' file had been processed and that one source clip was about 2 minutes 53 seconds longer than the segment used. FBI documents later confirmed Adobe Premiere was used to merge screen recordings.",
+  "field": "technology",
+  "date": {
+    "earliest": 2025.49589,
+    "latest": 2025.580822,
+    "best": 2025.538356,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ep_cbs_minute_2026"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_death"
+  ],
+  "links": [
+    {
+      "to": "ep_fbi_memo_video",
+      "type": "response_to",
+      "note": "Analysis of the released file.",
+      "sources": [
+        "src_ep_cbs_minute_2026"
+      ]
+    }
+  ],
+  "dateNote": "CBS (Feb 2026): 'discovered last year by Wired'. Secondary copies (Wired page unopened) date Wired's first piece 11 Jul 2025 (Dhruv Mehrotra): file 'saved at least four times over a 23-minute span on May 23, 2025, by a Windows user account called MJCOLE~1'; the trimmed-footage piece followed c. 15 Jul 2025.",
+  "tags": [
+    "video",
+    "metadata"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

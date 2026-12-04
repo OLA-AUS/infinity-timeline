@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_death",
+  "title": "Epstein found dead in his cell at MCC New York",
+  "summary": "At about 6:30 a.m. SHU staff delivering breakfast found Epstein hanged in his locked cell; no 30-minute rounds had been made after about 10:40 p.m. He was pronounced dead at 7:36 a.m. at New York Presbyterian Lower Manhattan Hospital.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019.605479,
+    "latest": 2019.608219,
+    "best": 2019.606849,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_oig_2023",
+      "src_ep_courthouse_2019"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_death"
+  ],
+  "links": [
+    {
+      "to": "ep_indictment_dismissed",
+      "type": "led_to",
+      "note": "The indictment was dismissed under the rule of abatement because Epstein died before judgment.",
+      "sources": [
+        "src_ep_npr_dismissal_2019"
+      ]
+    }
+  ],
+  "place": "MCC New York, 150 Park Row, Manhattan",
+  "dateNote": "OIG pp. 1-2. Indictment (via Courthouse News) puts the last check at about 10:30 p.m.",
+  "tags": [
+    "death-in-custody"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

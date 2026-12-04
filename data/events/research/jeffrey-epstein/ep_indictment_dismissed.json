@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_indictment_dismissed",
+  "title": "Judge dismisses Epstein's federal indictment after his death",
+  "summary": "Judge Richard Berman granted prosecutors' request to dismiss the sex-trafficking indictment, because a defendant who dies before final judgment has the indictment abated. He incorporated the 27 Aug victims' hearing into the record.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019.657534,
+    "latest": 2019.660274,
+    "best": 2019.658904,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_npr_dismissal_2019"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "ep_victims_hearing",
+      "type": "response_to",
+      "note": "Berman incorporated the hearing transcript into the dismissal.",
+      "sources": [
+        "src_ep_npr_dismissal_2019"
+      ]
+    }
+  ],
+  "place": "U.S. District Court, S.D.N.Y.",
+  "dateNote": "Thursday 29 Aug 2019 (NPR).",
+  "tags": [
+    "court",
+    "abatement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}

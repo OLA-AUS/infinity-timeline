@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_suicide_watch",
+  "title": "Suicide watch, then psychological observation",
+  "summary": "Epstein was on suicide watch from 23 to 24 Jul and under psychological observation until 30 Jul. Psychology staff then directed that he be housed with an appropriate cellmate.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019.556164,
+    "latest": 2019.558904,
+    "best": 2019.557534,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_oig_2023"
+    ]
+  },
+  "end": {
+    "earliest": 2019.575342,
+    "latest": 2019.578082,
+    "best": 2019.576712,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_oig_2023"
+    ]
+  },
+  "topicIds": [],
+  "place": "MCC New York",
+  "dateNote": "OIG: release scheduled 29 Jul; at his request he stayed to 30 Jul; BOP's SENTRY wrongly shows 29 Jul.",
+  "tags": [
+    "suicide-watch"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-04"
+  }
+}
