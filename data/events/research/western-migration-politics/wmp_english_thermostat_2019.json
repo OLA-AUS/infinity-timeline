@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wmp_english_thermostat_2019",
+  "title": "English publishes 'thermostatic' account of falling UK anti-immigrant sentiment",
+  "summary": "Patrick English's aggregate index of 173 survey marginals shows British hostility to immigration peaking around 2010 and falling sharply through 2018, with the decline beginning before the 2016 referendum. He argues that opinion responds 'thermostatically' to policy and to party mobilisation.",
+  "field": "science",
+  "date": {
+    "earliest": 2019.008219,
+    "latest": 2019.010959,
+    "best": 2019.009589,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wmp_english_lse2019"
+    ]
+  },
+  "topicIds": [
+    "wmp_topic_opinion_gap"
+  ],
+  "place": "United Kingdom",
+  "tags": [
+    "thermostatic opinion",
+    "UK",
+    "public opinion"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-migration-politics",
+    "researchedAt": "2026-12-05"
+  }
+}

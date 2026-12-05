@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wmp_solano_mipex_2023",
+  "title": "MIPEX study finds no comprehensive restrictive backlash in 2010-2019 integration policy",
+  "summary": "Solano, Schmid and Helbling found that integration policies in 36 EU/OECD countries became slightly more liberal and converged over 2010-19, except in non-EU countries and in family reunion and permanent residence. They state that the idea of a comprehensive restrictive backlash 'is refuted'.",
+  "field": "science",
+  "date": {
+    "earliest": 2023.334247,
+    "latest": 2023.336986,
+    "best": 2023.335616,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wmp_solano2024"
+    ]
+  },
+  "topicIds": [
+    "wmp_topic_convergence"
+  ],
+  "links": [
+    {
+      "to": "wmp_demig_wp_2014",
+      "type": "response_to",
+      "note": "Both test the 'growing restrictiveness' assumption with policy-change indices. DEMIG covers admissions to about 2014; MIPEX covers integration in 2010-19. Both reject a comprehensive restrictive turn.",
+      "sources": [
+        "src_wmp_solano2024",
+        "src_wmp_dehaas_oms"
+      ]
+    }
+  ],
+  "place": "International",
+  "dateNote": "First published online; print issue 2024.",
+  "tags": [
+    "MIPEX",
+    "integration policy",
+    "convergence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-migration-politics",
+    "researchedAt": "2026-12-05"
+  }
+}

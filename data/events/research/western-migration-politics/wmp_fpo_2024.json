@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wmp_fpo_2024",
+  "title": "FPOe places first in Austrian National Council election with 28.85%",
+  "summary": "The FPOe received 28.85% and 57 seats (+26) on 29 September 2024, becoming the strongest party in the Nationalrat for the first time, per the Interior Ministry result relayed by the Austrian Parliament. Party classification labels are left unsourced here (see openQuestions).",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.743169,
+    "latest": 2024.745902,
+    "best": 2024.744536,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wmp_parlat_2024"
+    ]
+  },
+  "topicIds": [
+    "wmp_topic_counterwave"
+  ],
+  "place": "Austria",
+  "dateNote": "BMI published the result with all postal ballots on 3 Oct 2024.",
+  "tags": [
+    "FPOe",
+    "election",
+    "counter-wave"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-migration-politics",
+    "researchedAt": "2026-12-05"
+  }
+}

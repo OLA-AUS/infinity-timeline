@@ -1,0 +1,108 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "wmp_topic_convergence",
+  "title": "Policy convergence after 2010",
+  "question": "Did Western immigration policies converge after 2010, and in which direction?",
+  "summary": "The opened index studies (DEMIG to about 2014; MIPEX 2010-19) find convergence on selective openness: entry and integration rules liberalised modestly, while family reunion, permanent residence and (per DEMIG) control measures tightened. Post-2023 level cuts in Canada and the UK are not yet captured by any opened index.",
+  "eventIds": [
+    "wmp_demig_wp_2014",
+    "wmp_solano_mipex_2023",
+    "mig_uk_earnedset"
+  ],
+  "claims": [
+    {
+      "id": "wmp_claim_selection",
+      "text": "Western migration policies have not become more restrictive overall; since 1945 changes have been mostly liberalising, and the main trend is more selective policy rather than lower volumes.",
+      "claimant": {
+        "id": "claimant_hein_de_haas_katharina_natter_and_simona_vezzoli",
+        "name": "Hein de Haas, Katharina Natter and Simona Vezzoli",
+        "kind": "person",
+        "description": "Migration scholars, International Migration Institute, University of Oxford (DEMIG project)",
+        "source": "src_wmp_dehaas_oms"
+      },
+      "madeAt": 2014,
+      "steelman": "Counting thousands of coded legal changes avoids cherry-picking headline crackdowns, and it shows that skilled, student and integration routes kept opening even as asylum and border rules tightened.",
+      "falsifiableBy": "An index extended past 2019 (e.g. IMPIC v2, DEMIG-QuantMig) showing restrictive changes outnumbering liberalising ones across admission areas in most Western countries.",
+      "evidence": [
+        {
+          "id": "wmp_claim_selection_ev1",
+          "sourceId": "src_wmp_dehaas_oms",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'consistently dominated by less restrictive changes' since 1945; 6,500 changes, 45 countries. (abstract)"
+        },
+        {
+          "id": "wmp_claim_selection_ev2",
+          "sourceId": "src_wmp_solano2024",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Integration policies became more liberal in 2010-19; a comprehensive restrictive backlash is 'refuted'. (abstract)"
+        },
+        {
+          "id": "wmp_claim_selection_ev3",
+          "sourceId": "src_wmp_ircc_ollo2024",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Canada cut its 2025 permanent-resident target from 500,000 to 395,000 and capped study permits at 437,000. This is a volume cut after the index periods end. (Key Facts and Figures)"
+        }
+      ]
+    },
+    {
+      "id": "wmp_claim_no_backlash",
+      "parentClaimId": "wmp_claim_selection",
+      "stance": "supports",
+      "text": "Between 2010 and 2019, migrant integration policies in 36 EU/OECD countries became slightly more liberal and converged; the decade of crises did not trigger a comprehensive restrictive backlash.",
+      "claimant": {
+        "id": "claimant_giacomo_solano_samuel_d_schmid_and_marc_helbling",
+        "name": "Giacomo Solano, Samuel D. Schmid and Marc Helbling",
+        "kind": "person",
+        "description": "Authors of the MIPEX 2010-2019 trend analysis",
+        "source": "src_wmp_solano2024"
+      },
+      "madeAt": 2023,
+      "steelman": "MIPEX codes the same indicators every year for every country, so a restrictive wave after 2015 would have appeared; the changes found were small and mostly liberal.",
+      "falsifiableBy": "MIPEX 2020+ data showing a net restrictive shift across most areas in EU countries.",
+      "evidence": [
+        {
+          "id": "wmp_claim_no_backlash_ev1",
+          "sourceId": "src_wmp_solano2024",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'overall these policies have become more liberal'; 'the magnitude of these changes is rather small'. (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "wmp_claim_settlement_limit",
+      "parentClaimId": "wmp_claim_selection",
+      "stance": "refines",
+      "text": "The liberal trend has exceptions: non-EU OECD countries and the areas of family reunion and permanent residence moved in a restrictive direction, so rights were extended while long-term settlement was limited.",
+      "claimant": {
+        "id": "claimant_giacomo_solano_samuel_d_schmid_and_marc_helbling",
+        "name": "Giacomo Solano, Samuel D. Schmid and Marc Helbling",
+        "kind": "person",
+        "description": "Authors of the MIPEX 2010-2019 trend analysis",
+        "source": "src_wmp_solano2024"
+      },
+      "madeAt": 2023,
+      "steelman": "Tightening of settlement and family routes is exactly what a selection-focused state would do, so 'liberal overall' can hide a real narrowing for the largest flow category (family).",
+      "falsifiableBy": "Area-level MIPEX scores showing family reunion and permanent residence liberalising in most non-EU OECD states.",
+      "evidence": [
+        {
+          "id": "wmp_claim_settlement_limit_ev1",
+          "sourceId": "src_wmp_solano2024",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'except in non-EU countries as well as in the areas of family reunion and permanent residence'. (abstract)"
+        },
+        {
+          "id": "wmp_claim_settlement_limit_ev2",
+          "sourceId": "src_wmp_ircc_ollo2024",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Canada's 2025-27 plan lowers permanent-resident targets in every year. (Key Facts and Figures)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wmp_uk_salience_2025",
+  "title": "Immigration salience in Britain returns to 51% (Ipsos)",
+  "summary": "After rising from the second half of 2022, the share naming immigration as an important issue in the Ipsos Issues Index reached 51% in September 2025, per the Migration Observatory. The Observatory links the rise to record net migration in 2023 and to small-boat crossings.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.665753,
+    "latest": 2025.747945,
+    "best": 2025.706849,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_wmp_migobs_opinion"
+    ]
+  },
+  "topicIds": [
+    "wmp_topic_opinion_gap"
+  ],
+  "place": "United Kingdom",
+  "tags": [
+    "Ipsos",
+    "salience",
+    "UK"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-migration-politics",
+    "researchedAt": "2026-12-05"
+  }
+}

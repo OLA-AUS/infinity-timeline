@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wmp_reform_2024",
+  "title": "Reform UK receives 14.3% in UK general election",
+  "summary": "Reform UK received 4,117,610 votes (14.3%) and won 5 of 650 seats on 4 July 2024, according to the House of Commons Library election-results service. Party classification labels are left unsourced here (see openQuestions).",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.505464,
+    "latest": 2024.508197,
+    "best": 2024.506831,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wmp_ukparl_ge2024"
+    ]
+  },
+  "topicIds": [
+    "wmp_topic_counterwave"
+  ],
+  "place": "United Kingdom",
+  "tags": [
+    "Reform UK",
+    "election",
+    "counter-wave"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-migration-politics",
+    "researchedAt": "2026-12-05"
+  }
+}
