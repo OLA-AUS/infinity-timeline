@@ -8,7 +8,8 @@
     "gj_ev_rsf_2025",
     "gj_ev_unesco_81",
     "gj_ev_itic_study",
-    "gj_ev_cpj_review"
+    "gj_ev_cpj_review",
+    "gj_ev_hr_audit_aug2026"
   ],
   "claims": [
     {
@@ -31,6 +32,20 @@
           "direction": "for",
           "relevance": 0.9,
           "note": "Motive confirmed/unconfirmed and journalist/media worker filters. (Targeted murder of journalists; database filters)"
+        },
+        {
+          "id": "gj_cl_def_cpj_ev2",
+          "sourceId": "src_gj_hr_audit_aug2026",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "HonestReporting: 120 of 209 names with 'some terrorism affiliation', 61 of them by employer outlet."
+        },
+        {
+          "id": "gj_cl_def_cpj_ev3",
+          "sourceId": "src_gj_cpj_audit_pdf",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "7 Aug 2026 rule: active members of any military arm are excluded; the inclusion default was extended to media workers."
         }
       ]
     },

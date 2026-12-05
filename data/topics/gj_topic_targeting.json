@@ -1,0 +1,420 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "gj_topic_targeting",
+  "title": "Deliberate targeting dispute",
+  "question": "Were journalists in Gaza deliberately targeted, or were those killed combatants or collateral?",
+  "summary": "UN rapporteurs, CPJ, RSF and Al Jazeera say Israel deliberately targeted journalists. The IDF says it does not systematically target journalists and that 170 of the dead were armed-wing members. Independent investigations that were opened (Reuters on Abdallah and Nasser) contradict specific IDF accounts, while CPJ's own audit removed 19 people for combat or armed-wing membership.",
+  "eventIds": [
+    "gj_ev_abdallah",
+    "gj_ev_reuters_abdallah_inv",
+    "gj_ev_abudaqqa",
+    "gj_ev_dahdouh_thuraya",
+    "gj_ev_ghoul_rifi",
+    "gj_ev_eslaih_tent",
+    "gj_ev_sharif",
+    "gj_ev_un_experts_sharif",
+    "gj_ev_nasser",
+    "gj_ev_reuters_nasser_inv",
+    "gj_ev_hr_audit_aug2026",
+    "gj_ev_press_files",
+    "gj_ev_shehada_rebuttal",
+    "gj_ev_cpj_review"
+  ],
+  "claims": [
+    {
+      "id": "gj_cl_tgt_un",
+      "text": "UN Special Rapporteurs say Israel deliberately targeted and killed journalists including Anas al-Sharif, and has provided no credible evidence that they were militants.",
+      "claimant": {
+        "id": "claimant_un_special_rapporteurs_irene_khan_francesca_albanese_morris_",
+        "name": "UN Special Rapporteurs (Irene Khan, Francesca Albanese, Morris Tidball-Binz)",
+        "kind": "person",
+        "description": "Independent UN human-rights experts; Israel disputes Albanese's impartiality.",
+        "source": "src_gj_un_experts_aug2025"
+      },
+      "madeAt": 2025,
+      "steelman": "The pattern of public IDF accusations against named reporters followed by their killing, plus the exclusion of foreign press, is hard to explain as chance or collateral damage.",
+      "falsifiableBy": "Release of verifiable, dated evidence that the named journalists performed combat functions when struck, or an independent investigation finding the strikes incidental.",
+      "evidence": [
+        {
+          "id": "gj_cl_tgt_un_ev1",
+          "sourceId": "src_gj_un_experts_aug2025",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'Israel has provided no credible evidence of the latter against any of the journalists that it has targeted'. (para 5)"
+        },
+        {
+          "id": "gj_cl_tgt_un_ev2",
+          "sourceId": "src_gj_aje_reuters_nasser",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Reuters found that the camera the army cited at Nasser belonged to Reuters. (body)"
+        },
+        {
+          "id": "gj_cl_tgt_un_ev3",
+          "sourceId": "src_gj_vin_pressfiles",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "IDF says 170 killed media personnel were armed-wing members and that it does not systematically target journalists. (paras 4-8)"
+        },
+        {
+          "id": "gj_cl_tgt_un_ev4",
+          "sourceId": "src_gj_cpj_audit_pdf",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "CPJ itself removed 19 people for combat or armed-wing membership, so some of the dead were not civilian journalists. (s.4 Findings)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_tgt_idf",
+      "parentClaimId": "gj_cl_tgt_un",
+      "stance": "opposes",
+      "text": "The IDF says it does not target journalists and strikes only members of terrorist organizations; on 1 Oct 2026 it said 170 killed Gazans presented as journalists were armed-wing operatives.",
+      "claimant": {
+        "id": "claimant_israel_defense_forces_spokesperson_brig_gen_effie_defrin",
+        "name": "Israel Defense Forces (Spokesperson Brig. Gen. Effie Defrin)",
+        "kind": "institution",
+        "description": "Israeli military, a party to the conflict.",
+        "source": "src_gj_vin_pressfiles"
+      },
+      "madeAt": 2026,
+      "steelman": "Hamas and PIJ ran their own media arms, and later martyr notices claimed some reporters as fighters; a press vest does not change a fighter's status under IHL.",
+      "falsifiableBy": "Showing that the IDF's documents are fabricated, undated or irrelevant to the person's role at the time of death, or that many files contain no evidence.",
+      "evidence": [
+        {
+          "id": "gj_cl_tgt_idf_ev1",
+          "sourceId": "src_gj_vin_pressfiles",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Defrin: the 170 'were presented as innocent journalists' but 'were in fact terrorists'. Breakdown: 118 Hamas, 49 PIJ. (paras 3-5)"
+        },
+        {
+          "id": "gj_cl_tgt_idf_ev2",
+          "sourceId": "src_gj_npr_abdallah",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Dec 2023: 'Israeli military officials have said repeatedly that they do not target journalists.' This is the claim itself, not evidence for it. (para 3)"
+        },
+        {
+          "id": "gj_cl_tgt_idf_ev3",
+          "sourceId": "src_gj_cpj_audit_pdf",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "CPJ removed names after PIJ and Hamas published commander lists and profiles, and removed five military-media-unit members. (s.3 and s.6)"
+        },
+        {
+          "id": "gj_cl_tgt_idf_ev4",
+          "sourceId": "src_gj_972_shehada",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "59 Press Files pages contain no evidence beyond 'multiple intelligence sources'. (paras 3-6)"
+        },
+        {
+          "id": "gj_cl_tgt_idf_ev5",
+          "sourceId": "src_gj_npr_abdallah",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Amnesty: forces 'knew or should have known that they were civilians yet attacked them anyway'. (paras 4-7)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_tgt_hr",
+      "parentClaimId": "gj_cl_tgt_un",
+      "stance": "opposes",
+      "text": "HonestReporting says 120 of the 209 names on CPJ's list in Aug 2026 had some terrorism affiliation, so CPJ's list overstates civilian journalist deaths.",
+      "claimant": {
+        "id": "claimant_honestreporting",
+        "name": "HonestReporting",
+        "kind": "institution",
+        "description": "Pro-Israel media watchdog.",
+        "source": "src_gj_hr_audit_aug2026"
+      },
+      "madeAt": 2026,
+      "steelman": "CPJ's default inclusion and its 'presumption of duty' rule mean militants can stay listed unless 'definitively proven' otherwise, and armed groups' own martyr notices are strong evidence.",
+      "falsifiableBy": "Case-level review showing that most affiliations rest only on employer outlet (Group D) or on unverified IDF designations rather than combat roles.",
+      "evidence": [
+        {
+          "id": "gj_cl_tgt_hr_ev1",
+          "sourceId": "src_gj_hr_audit_aug2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "120 with some affiliation: 25 martyr notices, 18 IDF designations, 13 other, 61 outlet-based. (p.3 By The Numbers)"
+        },
+        {
+          "id": "gj_cl_tgt_hr_ev2",
+          "sourceId": "src_gj_cpj_audit_pdf",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "The audit notes CPJ 'defaults' to inclusion unless 'definitively proven otherwise', and that 3 cases with alleged militant ties remain listed. (s.7)"
+        },
+        {
+          "id": "gj_cl_tgt_hr_ev3",
+          "sourceId": "src_gj_cpj_audit_pdf",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "The auditor 'found no evidence that CPJ had removed or retained journalists in violation of its stated criteria'. (s.7)"
+        },
+        {
+          "id": "gj_cl_tgt_hr_ev4",
+          "sourceId": "src_gj_lieber_schmitt",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Working for a partisan outlet, or reporting alone, does not amount to direct participation in hostilities. (Loss of Protection)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_tgt_shehada",
+      "parentClaimId": "gj_cl_tgt_idf",
+      "stance": "opposes",
+      "text": "Muhammad Shehada says the Press Files evidence is largely absent or unverifiable: 59 entries contain no evidence and others rely on undated snippets or photos with guns.",
+      "claimant": {
+        "id": "claimant_muhammad_shehada",
+        "name": "Muhammad Shehada",
+        "kind": "person",
+        "description": "Palestinian analyst from Gaza; critic of the IDF.",
+        "source": "src_gj_972_shehada"
+      },
+      "madeAt": 2026,
+      "steelman": "An army with sophisticated intelligence that publishes blank files for most of its named targets is offering post-hoc justification, not proof.",
+      "falsifiableBy": "The IDF releasing dated, verifiable source documents for the blank-file cases, or armed groups claiming those individuals.",
+      "evidence": [
+        {
+          "id": "gj_cl_tgt_shehada_ev1",
+          "sourceId": "src_gj_972_shehada",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Counts the blank files and cites examples of undated snippets. (paras 5-12)"
+        },
+        {
+          "id": "gj_cl_tgt_shehada_ev2",
+          "sourceId": "src_gj_vin_pressfiles",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The IDF says its evidence includes documents produced by the organizations themselves. (paras 3-4)"
+        },
+        {
+          "id": "gj_cl_tgt_shehada_ev3",
+          "sourceId": "src_gj_cpj_audit_pdf",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Armed groups' own publications did identify some listed journalists as members (for example PIJ's list of 85 commanders, 19 Mar 2026). (s.3)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_tgt_cpj",
+      "parentClaimId": "gj_cl_tgt_un",
+      "stance": "refines",
+      "text": "CPJ, after an audited review, says Israel was responsible for 191 journalist and media-worker deaths, while excluding anyone with active membership of a military arm.",
+      "claimant": {
+        "id": "claimant_committee_to_protect_journalists",
+        "name": "Committee to Protect Journalists",
+        "kind": "institution",
+        "description": "US press-freedom NGO; its list is the most cited count and is under attack from pro-Israel groups.",
+        "source": "src_gj_cpj_audit_pdf"
+      },
+      "madeAt": 2026,
+      "steelman": "Even after removing every case where armed groups or new evidence showed combat or membership, CPJ's count remains the deadliest for journalists it has recorded.",
+      "falsifiableBy": "Evidence that many retained names were active armed-wing members at death, or that the auditor (a former CPJ staffer) lacked independence.",
+      "evidence": [
+        {
+          "id": "gj_cl_tgt_cpj_ev1",
+          "sourceId": "src_gj_cpj_audit_pdf",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'Israel was responsible for the deaths of 191 journalists and media workers in IOPT since October 7, 2023.' (s.4)"
+        },
+        {
+          "id": "gj_cl_tgt_cpj_ev2",
+          "sourceId": "src_gj_hr_audit_aug2026",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "A pro-Israel watchdog alleges widespread affiliations among listed names. (p.3)"
+        },
+        {
+          "id": "gj_cl_tgt_cpj_ev3",
+          "sourceId": "src_gj_vin_pressfiles",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "IDF names 170 it says were operatives; the overlap with CPJ's list is not given by the IDF. (paras 3-4)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_tgt_abdallah",
+      "parentClaimId": "gj_cl_tgt_un",
+      "stance": "supports",
+      "text": "Reuters, AFP, Amnesty and HRW say an Israeli tank fired twice on clearly marked journalists in Lebanon on 13 Oct 2023, killing Issam Abdallah, and that forces knew or should have known they were civilians.",
+      "claimant": {
+        "id": "claimant_amnesty_international",
+        "name": "Amnesty International",
+        "kind": "institution",
+        "description": "Human-rights NGO; one of four investigating bodies (Reuters is the victim's employer).",
+        "source": "src_gj_npr_abdallah"
+      },
+      "madeAt": 2023,
+      "steelman": "Multiple independent investigations with video, shrapnel and timing evidence found no military target near the journalists, who had been visible for over an hour.",
+      "falsifiableBy": "A published IDF investigation showing a Hezbollah attack from the journalists' position, or identification failure at 1.34 km.",
+      "evidence": [
+        {
+          "id": "gj_cl_tgt_abdallah_ev1",
+          "sourceId": "src_gj_npr_abdallah",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Two strikes 37 seconds apart; Israeli tank-round shrapnel; journalists marked PRESS; no military targets found nearby. (paras 1-9)"
+        },
+        {
+          "id": "gj_cl_tgt_abdallah_ev2",
+          "sourceId": "src_gj_npr_abdallah",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "The Israeli military said it was investigating and that it does not target journalists; no findings issued. (para 3)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_tgt_nasser",
+      "parentClaimId": "gj_cl_tgt_un",
+      "stance": "supports",
+      "text": "Reuters says Israel's justification for the 25 Aug 2025 Nasser Hospital strike was false because the camera the army called Hamas's belonged to Reuters.",
+      "claimant": {
+        "id": "claimant_reuters",
+        "name": "Reuters",
+        "kind": "institution",
+        "description": "News agency whose contractor Hussam al-Masri was killed in the strike; an interested party.",
+        "source": "src_gj_aje_reuters_nasser"
+      },
+      "madeAt": 2025,
+      "steelman": "Al-Masri had filmed from the same stairwell at least 35 times since May, so the position was a known press position.",
+      "falsifiableBy": "IDF release of the targeting imagery and approval record showing a distinct Hamas camera.",
+      "evidence": [
+        {
+          "id": "gj_cl_tgt_nasser_ev1",
+          "sourceId": "src_gj_aje_reuters_nasser",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Reuters reviewed more than 100 videos and photos and interviewed more than two dozen people. (body)"
+        },
+        {
+          "id": "gj_cl_tgt_nasser_ev2",
+          "sourceId": "src_gj_aje_reuters_nasser",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Army account: troops fired on a 'suspicious' camera draped in cloth that it claimed Hamas operated. (body)"
+        },
+        {
+          "id": "gj_cl_tgt_nasser_ev3",
+          "sourceId": "src_gj_972_shehada",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "None of the five journalists killed at Nasser appears in the IDF's Press Files. (para 10)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_tgt_aj",
+      "parentClaimId": "gj_cl_tgt_un",
+      "stance": "supports",
+      "text": "Al Jazeera says Israel systematically targeted its journalists and referred the killing of Samer Abu Daqqa to the International Criminal Court.",
+      "claimant": {
+        "id": "claimant_al_jazeera_media_network",
+        "name": "Al Jazeera Media Network",
+        "kind": "institution",
+        "description": "Qatar-funded broadcaster; lost several staff in the war and is banned in Israel.",
+        "source": "src_gj_forbidden_abudaqqa"
+      },
+      "madeAt": 2023,
+      "steelman": "Its reporters were hit repeatedly, often after being publicly accused by IDF spokespeople, and Abu Daqqa waited hours for evacuation clearance.",
+      "falsifiableBy": "Evidence that the Farhana strike targeted a military objective and that the evacuation delay was not caused by Israeli forces.",
+      "evidence": [
+        {
+          "id": "gj_cl_tgt_aj_ev1",
+          "sourceId": "src_gj_forbidden_abudaqqa",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "A first responder says Abu Daqqa was hit by more than one strike; the team waited about five hours for an Israeli green light. (Key findings)"
+        },
+        {
+          "id": "gj_cl_tgt_aj_ev2",
+          "sourceId": "src_gj_forbidden_abudaqqa",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Civil Defense staff and a Hamas Interior Ministry videographer accompanied the team, which complicates the picture; the IDF says the case is under internal review. (body)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_tgt_ihl",
+      "parentClaimId": "gj_cl_tgt_un",
+      "stance": "refines",
+      "text": "IHL analysis holds that journalists are civilians who lose protection only for such time as they directly participate in hostilities; propaganda or partisan reporting alone does not qualify.",
+      "claimant": {
+        "id": "claimant_michael_n_schmitt",
+        "name": "Michael N. Schmitt",
+        "kind": "person",
+        "description": "IHL scholar, Lieber Institute, West Point.",
+        "source": "src_gj_lieber_schmitt"
+      },
+      "madeAt": 2021,
+      "steelman": "This standard cuts both ways: passing targeting intelligence or being a member of an organized armed group can remove protection, so neither side's blanket labels settle individual cases.",
+      "falsifiableBy": "Authoritative state practice or case law treating membership of an armed group's media unit as a continuous combat function.",
+      "evidence": [
+        {
+          "id": "gj_cl_tgt_ihl_ev1",
+          "sourceId": "src_gj_lieber_schmitt",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'mere reporting on the conflict, even if contrary to the interest of a party, does not qualify as direct participation.' (Loss of Protection)"
+        },
+        {
+          "id": "gj_cl_tgt_ihl_ev2",
+          "sourceId": "src_gj_cpj_audit_pdf",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "CPJ's July 2026 standard used the same DPH test; it switched on 7 Aug 2026 to exclusion based on membership. (s.6)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_tgt_access",
+      "parentClaimId": "gj_cl_tgt_un",
+      "stance": "refines",
+      "text": "The Foreign Press Association says no security argument justifies Israel's blanket ban on independent foreign press access to Gaza, which leaves case facts unverifiable.",
+      "claimant": {
+        "id": "claimant_foreign_press_association_israel",
+        "name": "Foreign Press Association (Israel)",
+        "kind": "institution",
+        "description": "Association of foreign journalists in Israel and Palestine; the petitioner.",
+        "source": "src_gj_fpa_jan2026"
+      },
+      "madeAt": 2026,
+      "steelman": "Aid workers and officials were entering Gaza while journalists could go in only with IDF escorts, so the ban limits independent verification of both sides' claims.",
+      "falsifiableBy": "A court finding, on disclosed evidence, of specific threats that escorted access cannot address.",
+      "evidence": [
+        {
+          "id": "gj_cl_tgt_access_ev1",
+          "sourceId": "src_gj_fpa_jan2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'there are no security arguments that justify Israel's blanket ban on allowing foreign journalists independent access to Gaza'. (para 3)"
+        },
+        {
+          "id": "gj_cl_tgt_access_ev2",
+          "sourceId": "src_gj_aje_fpa_jan2026",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The state said the ban should stay for 'security reasons', based on the defence establishment's position. (paras 2, 7)"
+        },
+        {
+          "id": "gj_cl_tgt_access_ev3",
+          "sourceId": "src_gj_cpj_audit_pdf",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "CPJ could not do on-the-ground research because Israel bars foreign journalists and researchers from Gaza. (s.3)"
+        }
+      ]
+    }
+  ]
+}

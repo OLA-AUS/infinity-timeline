@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_ev_fpa_hearing_jan2026",
+  "title": "Supreme Court hears FPA petition, postpones ruling after classified submissions",
+  "summary": "After a January hearing, the court again postponed ruling; the FPA said the state's classified security arguments were presented without its lawyers present. The FPA said no security argument justifies a blanket ban.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.068493,
+    "latest": 2026.076712,
+    "best": 2026.072603,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gj_fpa_jan2026"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "gj_ev_fpa_emergency",
+      "type": "led_to",
+      "note": "Repeated postponements after the January hearing prompted the emergency motion.",
+      "sources": [
+        "src_gj_fpa_joint_apr2026"
+      ]
+    }
+  ],
+  "place": "Jerusalem",
+  "dateNote": "Hearing on Monday 26 Jan; FPA statement 28 Jan 2026.",
+  "tags": [
+    "press access",
+    "Supreme Court"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-05"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_ev_abudaqqa",
+  "title": "Al Jazeera cameraman Samer Abu Daqqa killed in Khan Younis",
+  "summary": "Abu Daqqa and bureau chief Wael Al-Dahdouh were hit by a strike near the Farhana school; Abu Daqqa was reached only about five hours later, after waiting for Israeli clearance. An Israeli military spokesperson said the case was being examined internally.",
+  "field": "conflict",
+  "date": {
+    "earliest": 2023.953425,
+    "latest": 2023.956164,
+    "best": 2023.954795,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gj_forbidden_abudaqqa"
+    ]
+  },
+  "topicIds": [
+    "gj_topic_targeting"
+  ],
+  "place": "Khan Younis, Gaza Strip",
+  "tags": [
+    "Al Jazeera",
+    "case",
+    "ICC referral"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-05"
+  }
+}

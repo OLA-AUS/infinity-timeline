@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_ev_abdallah",
+  "title": "Reuters videographer Issam Abdallah killed in southern Lebanon",
+  "summary": "Issam Abdallah of Reuters was killed and AFP photographer Christina Assi severely wounded when two tank rounds hit a group of journalists near the Israel-Lebanon border. The UNIFIL report, as reported by Reuters, says the rounds also wounded six other journalists; AFP says these were two each from Reuters, Al Jazeera and AFP.",
+  "field": "conflict",
+  "date": {
+    "earliest": 2023.780822,
+    "latest": 2023.783562,
+    "best": 2023.782192,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gj_npr_abdallah"
+    ]
+  },
+  "topicIds": [
+    "gj_topic_targeting"
+  ],
+  "links": [
+    {
+      "to": "gj_ev_reuters_abdallah_inv",
+      "type": "led_to",
+      "note": "Investigations by the news agencies and rights groups followed the strike.",
+      "sources": [
+        "src_gj_npr_abdallah"
+      ]
+    }
+  ],
+  "place": "Near Alma al-Shaab, southern Lebanon",
+  "tags": [
+    "Lebanon",
+    "Reuters",
+    "AFP",
+    "case"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-05"
+  }
+}

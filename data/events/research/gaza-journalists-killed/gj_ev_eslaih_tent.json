@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_ev_eslaih_tent",
+  "title": "Strike on journalists' tent at Nasser Hospital targets Hassan Eslaih",
+  "summary": "A strike on a media tent at Nasser Hospital killed Hilmi al-Faqaawi of Palestine Today TV; editor Ahmed Mansour died of burns later that day, and others were wounded, including photographer Hassan Eslaih. The IDF said Eslaih was its target and had taken part in 7 Oct. CPJ later removed al-Faqaawi from its list as a member of a military media unit.",
+  "field": "conflict",
+  "date": {
+    "earliest": 2025.263014,
+    "latest": 2025.265753,
+    "best": 2025.264384,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gj_cpj_tent_2025",
+      "src_gj_pbs_tent_2025"
+    ]
+  },
+  "topicIds": [
+    "gj_topic_targeting"
+  ],
+  "place": "Nasser Hospital, Khan Younis",
+  "dateNote": "Eslaih was killed in a later strike on the hospital on 13 May 2025 (Wikipedia; not opened).",
+  "tags": [
+    "press tent",
+    "case"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-05"
+  }
+}
