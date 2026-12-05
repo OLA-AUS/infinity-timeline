@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_flynn_jr_removed",
+  "title": "Michael Flynn Jr. leaves Trump transition after Pizzagate tweet",
+  "summary": "After tweeting \"Until #Pizzagate proven to be false, it'll remain a story\", Flynn Jr. left the transition team; Pence said he had no involvement in the transition.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.928962,
+    "latest": 2016.931694,
+    "best": 2016.930328,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_pbs_pence_2016",
+      "src_pz_cbs_flynnjr_2016"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "links": [
+    {
+      "to": "pz_comet_shooting",
+      "type": "response_to",
+      "note": "His tweet followed the shooting; he left the transition two days later.",
+      "sources": [
+        "src_pz_pbs_pence_2016"
+      ]
+    }
+  ],
+  "place": "Washington, DC, US",
+  "dateNote": "Tweet dated 4 Dec by PBS/AP, 5 Dec by CBS; departure reported 6 Dec 2016.",
+  "tags": [
+    "pizzagate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

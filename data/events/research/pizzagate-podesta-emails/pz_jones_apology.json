@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_jones_apology",
+  "title": "Alex Jones apologises to Comet Ping Pong's owner",
+  "summary": "Jones said \"neither Mr. Alefantis, nor his restaurant Comet Ping Pong, were involved in any human trafficking\". NPR notes it came on the last day of a Texas libel-law window after Alefantis's letter.",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.224658,
+    "latest": 2017.227397,
+    "best": 2017.226027,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_npr_jones_2017"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_coded_emails"
+  ],
+  "place": "Austin, Texas, US",
+  "tags": [
+    "pizzagate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

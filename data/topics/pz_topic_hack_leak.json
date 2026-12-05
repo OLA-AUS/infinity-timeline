@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "pz_topic_hack_leak",
+  "title": "The Podesta email hack and leak",
+  "question": "How were the Podesta emails obtained and released, and are they authentic?",
+  "summary": "WikiLeaks published the emails from 7 Oct 2016. Their authenticity, the spear-phishing hack and its attribution are covered here (more in part 19b).",
+  "eventIds": [
+    "pz_wikileaks_podesta_release_begins"
+  ],
+  "claims": [
+    {
+      "id": "pz_claim_emails_authentic",
+      "text": "Most of the Podesta emails published by WikiLeaks can be verified as genuine from their DKIM signatures.",
+      "claimant": {
+        "id": "claimant_robert_graham",
+        "name": "Robert Graham",
+        "kind": "person",
+        "description": "Security researcher (Errata Security)",
+        "source": "src_pz_errata_2016"
+      },
+      "madeAt": 2016,
+      "steelman": "DKIM signatures are cryptographic and hard to forge.",
+      "falsifiableBy": "A DKIM failure or proof of alteration in a specific email.",
+      "evidence": [
+        {
+          "id": "pz_claim_emails_authentic_ev1",
+          "sourceId": "src_pz_errata_2016",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Verified email 2986: \"we can verify this email and most of the rest\". The pizza emails were not individually checked. (body)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_carmen_katz_post",
+  "title": "Facebook post by \"Carmen Katz\" alleges a child sex ring",
+  "summary": "A Facebook account under the name \"Carmen Katz\" posted a claim of an \"international child enslavement and sex ring\" tied to the Clintons. Rolling Stone traced it to a real person who said the account had been hacked.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.825137,
+    "latest": 2016.827869,
+    "best": 2016.826503,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_robb_rs_2017"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "links": [
+    {
+      "to": "pz_davidgoldbergny_tweet",
+      "type": "led_to",
+      "note": "The account tweeted screenshots of the Katz post (Rolling Stone).",
+      "sources": [
+        "src_pz_robb_rs_2017"
+      ]
+    }
+  ],
+  "place": "US",
+  "tags": [
+    "pizzagate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

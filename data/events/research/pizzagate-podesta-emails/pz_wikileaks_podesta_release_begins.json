@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_wikileaks_podesta_release_begins",
+  "title": "WikiLeaks begins publishing John Podesta's emails",
+  "summary": "WikiLeaks began publishing thousands of emails from the Gmail account of Clinton campaign chairman John Podesta, in daily batches through October. Podesta said he had been hacked by Russia.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.765027,
+    "latest": 2016.76776,
+    "best": 2016.766393,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_npr_wl_2016"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_coded_emails",
+    "pz_topic_hack_leak"
+  ],
+  "links": [
+    {
+      "to": "pz_4chan_pol_threads",
+      "type": "led_to",
+      "note": "Tuters et al.: /pol/ built the narrative from the released Podesta emails.",
+      "sources": [
+        "src_pz_tuters_2018"
+      ]
+    }
+  ],
+  "place": "US",
+  "tags": [
+    "pizzagate",
+    "podesta_emails",
+    "wikileaks"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

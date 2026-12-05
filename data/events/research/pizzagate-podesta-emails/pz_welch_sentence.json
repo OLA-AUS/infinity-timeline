@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_welch_sentence",
+  "title": "Welch sentenced to four years",
+  "summary": "Judge Ketanji Brown Jackson sentenced Welch to four years in prison and three years of supervised release.",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.471233,
+    "latest": 2017.473973,
+    "best": 2017.472603,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_doj_sentence_2017",
+      "src_pz_npr_sentence_2017"
+    ]
+  },
+  "topicIds": [],
+  "place": "Washington, DC, US",
+  "tags": [
+    "pizzagate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

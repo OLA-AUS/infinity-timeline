@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_4chan_pol_threads",
+  "title": "4chan /pol/ threads assemble the \"Pizzagate\" story from the emails",
+  "summary": "Over about 25 hours, anonymous /pol/ users built the narrative from the Podesta emails, reading food words as code (Tuters et al. 2018).",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.836066,
+    "latest": 2016.84153,
+    "best": 2016.838798,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_tuters_2018"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_coded_emails",
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "place": "Online",
+  "tags": [
+    "pizzagate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_reddit_summary_post",
+  "title": "\"Comet Ping Pong - Pizzagate Summary\" posted on r/The_Donald",
+  "summary": "A Reddit user posted a summary naming Comet Ping Pong as the hub of the alleged ring (Snopes).",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.84153,
+    "latest": 2016.844262,
+    "best": 2016.842896,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_snopes_2016"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_coded_emails",
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "links": [
+    {
+      "to": "pz_comet_harassment",
+      "type": "led_to",
+      "note": "Snopes ties the threats to the claims naming Comet.",
+      "sources": [
+        "src_pz_snopes_2016"
+      ]
+    }
+  ],
+  "place": "Online",
+  "tags": [
+    "pizzagate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

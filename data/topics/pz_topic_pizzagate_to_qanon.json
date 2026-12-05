@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "pz_topic_pizzagate_to_qanon",
+  "title": "From Pizzagate to QAnon",
+  "question": "How did Pizzagate spread, what harm followed, and how many people believed it?",
+  "summary": "The story moved from Facebook, Twitter, 4chan and Reddit to an armed man in a restaurant within five weeks. QAnon (from 2017) is part 19b.",
+  "eventIds": [
+    "pz_carmen_katz_post",
+    "pz_davidgoldbergny_tweet",
+    "pz_4chan_pol_threads",
+    "pz_reddit_summary_post",
+    "pz_comet_harassment",
+    "pz_reddit_bans_pizzagate",
+    "pz_comet_shooting",
+    "pz_flynn_jr_removed",
+    "pz_ppp_poll",
+    "pz_yougov_poll"
+  ],
+  "claims": [
+    {
+      "id": "pz_claim_ppp_belief",
+      "text": "In December 2016, 14% of Trump voters said Clinton \"is connected\" to a child sex ring run out of a DC pizzeria; 54% said not and 32% were unsure.",
+      "claimant": {
+        "id": "claimant_public_policy_polling",
+        "name": "Public Policy Polling",
+        "kind": "institution",
+        "description": "Democratic-aligned polling firm",
+        "source": "src_pz_ppp_dec2016"
+      },
+      "madeAt": 2016,
+      "steelman": "Large sample; exact question wording published.",
+      "falsifiableBy": "Other polls with the same wording giving different results.",
+      "evidence": [
+        {
+          "id": "pz_claim_ppp_belief_ev1",
+          "sourceId": "src_pz_ppp_dec2016",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "1,224 registered voters, 6-7 Dec 2016. (question text and crosstab)"
+        }
+      ]
+    }
+  ]
+}

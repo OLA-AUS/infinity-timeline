@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_comet_shooting",
+  "title": "Edgar Maddison Welch fires a rifle inside Comet Ping Pong",
+  "summary": "Welch walked into Comet Ping Pong with an AR-15 and a revolver, fired into a locked door and surrendered; no one was hurt. Police said he came to \"self-investigate 'Pizza Gate' (a fictitious online conspiracy theory)\".",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.923497,
+    "latest": 2016.92623,
+    "best": 2016.924863,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_doj_plea_2017",
+      "src_pz_cbc_2016"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_coded_emails",
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "links": [
+    {
+      "to": "pz_welch_plea",
+      "type": "led_to",
+      "note": "Same case (DOJ).",
+      "sources": [
+        "src_pz_doj_plea_2017"
+      ]
+    }
+  ],
+  "place": "Washington, DC, US",
+  "tags": [
+    "pizzagate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

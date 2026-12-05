@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_welch_nyt_interview",
+  "title": "Welch tells NYT \"the intel on this wasn't 100 percent\"",
+  "summary": "In a jail interview Welch said he regretted how he handled the situation.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.931694,
+    "latest": 2016.934426,
+    "best": 2016.93306,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_nyt_adn_2016"
+    ]
+  },
+  "topicIds": [],
+  "place": "Washington, DC, US",
+  "tags": [
+    "pizzagate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_yougov_poll",
+  "title": "Economist/YouGov asks about \"Pizzagate\" code words",
+  "summary": "YouGov asked 1,376 US adults whether leaked campaign emails \"contained code words for pedophilia, human trafficking and satanic ritual abuse\". Results by vote are reported by DCist; not yet read from the table.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.959016,
+    "latest": 2016.969945,
+    "best": 2016.964481,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_yougov_dec2016"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "place": "US",
+  "tags": [
+    "pizzagate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

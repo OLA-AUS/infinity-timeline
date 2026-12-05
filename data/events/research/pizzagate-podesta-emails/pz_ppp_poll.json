@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_ppp_poll",
+  "title": "PPP asks voters whether Clinton is connected to a pizzeria child sex ring",
+  "summary": "PPP asked 1,224 registered voters whether Clinton \"is or is not connected to a child sex ring being run out of a pizzeria in Washington DC\". Among Trump voters, 14% said she is, 54% is not, 32% not sure.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.928962,
+    "latest": 2016.934426,
+    "best": 2016.931694,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_ppp_dec2016"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "place": "US",
+  "dateNote": "Fieldwork 6-7 Dec; released 9 Dec 2016.",
+  "tags": [
+    "pizzagate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}
