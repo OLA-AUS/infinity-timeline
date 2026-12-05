@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_heritage_roberts_video",
+  "title": "Heritage Foundation president defends Carlson",
+  "summary": "Kevin Roberts released a video saying Carlson \"remains and, as I have said before, always will be a close friend of the Heritage Foundation\" and that cancelling Fuentes \"is not the answer.\" After a backlash from staff, he later apologised and denounced Fuentes (PBS).",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.827397,
+    "latest": 2025.830137,
+    "best": 2025.828767,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_mediamatters_carlson_2025",
+      "src_ocm_npr_carlson_2025",
+      "src_ocm_pbs_carlson_2025"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_fuentes_label"
+  ],
+  "links": [
+    {
+      "to": "ocm_tucker_fuentes_interview",
+      "type": "response_to",
+      "note": "Roberts defended Carlson three days after the episode.",
+      "sources": [
+        "src_ocm_mediamatters_carlson_2025"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "Reports say antisemitism task-force members disaffiliated; not in an opened source.",
+  "tags": [
+    "fuentes",
+    "heritage"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

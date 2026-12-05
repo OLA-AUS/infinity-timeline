@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "ocm_topic_deplatforming",
+  "title": "Do bans work?",
+  "question": "Do platform bans reduce or increase a commentator's reach?",
+  "summary": "Fuentes is the bundle's case of near-total deplatforming, migration and partial reinstatement; Piker shows repeated short suspensions. Studies come in 23c.",
+  "eventIds": [
+    "ocm_fuentes_early_platform_bans",
+    "ocm_fuentes_youtube_ban",
+    "ocm_fuentes_twitter_ban",
+    "ocm_fuentes_x_reinstated",
+    "ocm_fuentes_youtube_brief_return",
+    "ocm_piker_manifesto_suspension",
+    "ocm_piker_zionist_pigs_suspension"
+  ],
+  "claims": [
+    {
+      "id": "ocm_claim_gpahe_deplatform",
+      "text": "Bans did not silence Fuentes: 'each platform removal simply redirected Fuentes toward spaces built to accommodate extremism.'",
+      "claimant": {
+        "id": "claimant_global_project_against_hate_and_extremism",
+        "name": "Global Project Against Hate and Extremism",
+        "kind": "institution",
+        "description": "Anti-extremism advocacy group",
+        "source": "src_ocm_gpahe_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "After the bans he still built 2.1 million followers and reached millions via Carlson and Morgan, so bans displaced his reach rather than reducing it.",
+      "falsifiableBy": "Audience data showing his reach fell after the 2020-21 bans and grew mainly after reinstatements.",
+      "evidence": [
+        {
+          "id": "ocm_claim_gpahe_deplatform_ev1",
+          "sourceId": "src_ocm_gpahe_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Migration to Telegram and Rumble. (Banned and Radicalized)"
+        },
+        {
+          "id": "ocm_claim_gpahe_deplatform_ev2",
+          "sourceId": "src_ocm_adl_fuentes",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "2.1M followers; 2025 post that he had 'finally broken containment.' (Key Points)"
+        },
+        {
+          "id": "ocm_claim_gpahe_deplatform_ev3",
+          "sourceId": "src_ocm_adl_fuentes",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Breakthrough came where 'moderation had eased', implying moderation had constrained him. (Bid for Mainstream Legitimacy)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_fuentes_your_body_post",
+  "title": "Fuentes posts 'Your body, my choice. Forever'",
+  "summary": "As election returns favored Trump, Fuentes posted 'Your body, my choice. Forever' on X; his address was later circulated online.",
+  "field": "culture",
+  "date": {
+    "earliest": 2024.844262,
+    "latest": 2024.849727,
+    "best": 2024.846995,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_napertoday_2026"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_fuentes_label"
+  ],
+  "links": [
+    {
+      "to": "ocm_fuentes_battery_charge",
+      "type": "led_to",
+      "note": "The complainant said she went to ask him about the post.",
+      "sources": [
+        "src_ocm_napertoday_2026"
+      ]
+    }
+  ],
+  "tags": [
+    "fuentes",
+    "misogyny"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

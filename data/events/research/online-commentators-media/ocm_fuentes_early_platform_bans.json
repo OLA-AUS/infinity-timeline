@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_fuentes_early_platform_bans",
+  "title": "Fuentes banned from Twitch, Reddit, DLive and others",
+  "summary": "By July 2021 Fuentes had been banned from Twitch and Reddit and said he had lost Facebook, Instagram, TikTok and Clubhouse (Newsweek). GPAHE adds DLive, Spotify, Venmo and Stripe.",
+  "field": "technology",
+  "date": {
+    "earliest": 2017,
+    "latest": 2021.520548,
+    "best": 2019.260274,
+    "precision": "decade",
+    "method": "documented",
+    "sources": [
+      "src_ocm_newsweek_2021",
+      "src_ocm_gpahe_2025"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_deplatforming"
+  ],
+  "dateNote": "Dates and stated reasons not in opened sources.",
+  "tags": [
+    "platform_action",
+    "ban"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

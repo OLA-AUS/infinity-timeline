@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_trump_didnt_know",
+  "title": "Trump says he 'didn't know Nick Fuentes'",
+  "summary": "Trump said Ye arrived with a guest 'whom I had never met and knew nothing about' and 'I didn't know Nick Fuentes.' Fuentes said 'I don't think he knew that I was me at the dinner.'",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.89863,
+    "latest": 2022.90411,
+    "best": 2022.90137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_billboard_2022"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_fuentes_label"
+  ],
+  "dateNote": "AP notes Trump did not denounce Fuentes's remarks.",
+  "tags": [
+    "fuentes",
+    "trump"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

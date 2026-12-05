@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_aoc_among_us",
+  "title": "AOC's 'Among Us' get-out-the-vote stream",
+  "summary": "Rep. Alexandria Ocasio-Cortez streamed Among Us on Twitch to get out the vote, with Rep. Ilhan Omar and streamers including Hasan Piker and Pokimane. It peaked above 435,000 concurrent viewers (TechCrunch).",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.800546,
+    "latest": 2020.803279,
+    "best": 2020.801913,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_gamespot_aoc_2020",
+      "src_ocm_techcrunch_2020"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_reach"
+  ],
+  "tags": [
+    "piker",
+    "aoc"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

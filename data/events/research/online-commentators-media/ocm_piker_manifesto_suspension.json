@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_piker_manifesto_suspension",
+  "title": "Twitch suspends Piker over DC shooting manifesto",
+  "summary": "Twitch suspended Piker for 'improper handling of terrorist propaganda' after he discussed the alleged manifesto of the suspect in the killing of two Israeli embassy staffers. The Independent says the policy bars such content even for critical examination.",
+  "field": "technology",
+  "date": {
+    "earliest": 2025.391781,
+    "latest": 2025.39726,
+    "best": 2025.394521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_independent_2025"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_deplatforming"
+  ],
+  "dateNote": "Wording from the notice Piker posted; Twitch made no public statement.",
+  "tags": [
+    "platform_action",
+    "twitch"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

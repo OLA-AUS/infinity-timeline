@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_fuentes_youtube_ban",
+  "title": "YouTube permanently removes Fuentes's channel",
+  "summary": "YouTube removed the channel, citing 'multiple or severe violations of YouTube's policy prohibiting hate speech.'",
+  "field": "technology",
+  "date": {
+    "earliest": 2020.084699,
+    "latest": 2020.163934,
+    "best": 2020.124317,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ocm_newsweek_2021",
+      "src_ocm_gpahe_2025"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_deplatforming"
+  ],
+  "dateNote": "Unopened JTA copy gives 14 Feb 2020 and says he moved to DLive.",
+  "tags": [
+    "platform_action",
+    "youtube"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

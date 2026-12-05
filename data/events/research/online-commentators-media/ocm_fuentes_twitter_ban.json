@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_fuentes_twitter_ban",
+  "title": "Twitter permanently suspends Fuentes",
+  "summary": "A Twitter spokesperson told Newsweek the suspension was due to 'repeated violations' of the company's rules.",
+  "field": "technology",
+  "date": {
+    "earliest": 2021.517808,
+    "latest": 2021.520548,
+    "best": 2021.519178,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_newsweek_2021"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_deplatforming"
+  ],
+  "dateNote": "Newsweek, 9 Jul 2021: 'on Friday'.",
+  "tags": [
+    "platform_action",
+    "twitter"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

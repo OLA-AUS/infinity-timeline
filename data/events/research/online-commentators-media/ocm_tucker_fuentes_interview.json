@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_tucker_fuentes_interview",
+  "title": "Tucker Carlson interviews Fuentes",
+  "summary": "The Tucker Carlson Show published a friendly interview with Fuentes lasting more than two hours. The ADL says it and a Piers Morgan interview each drew more than seven million viewers and treats it as a turning point in his bid for mainstream legitimacy; PBS reported it had been seen more than 20 million times by early November.",
+  "field": "culture",
+  "date": {
+    "earliest": 2025.819178,
+    "latest": 2025.821918,
+    "best": 2025.820548,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_npr_carlson_2025",
+      "src_ocm_pbs_carlson_2025",
+      "src_ocm_adl_fuentes"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_fuentes_label",
+    "ocm_topic_reach"
+  ],
+  "tags": [
+    "fuentes",
+    "mainstreaming"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}
