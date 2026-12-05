@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_reddit_bans_pizzagate",
+  "title": "Reddit bans r/pizzagate",
+  "summary": "Reddit closed r/pizzagate, citing \"the proliferation of personal and confidential information. We don't want witchhunts on our site.\" A platform decision.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.893443,
+    "latest": 2016.896175,
+    "best": 2016.894809,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_dcist_reddit_2016"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "links": [
+    {
+      "to": "pz_comet_harassment",
+      "type": "response_to",
+      "note": "Reddit cited personal information and \"witchhunts\".",
+      "sources": [
+        "src_pz_dcist_reddit_2016"
+      ]
+    }
+  ],
+  "place": "Online",
+  "tags": [
+    "pizzagate",
+    "moderation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

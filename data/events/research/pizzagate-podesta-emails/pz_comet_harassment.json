@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_comet_harassment",
+  "title": "Threats against Comet Ping Pong, its staff and neighbours",
+  "summary": "Comet Ping Pong and its staff received threats; neighbouring businesses reported abuse. Comet added security on 1 Dec 2016 (Snopes).",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.84153,
+    "latest": 2016.92623,
+    "best": 2016.88388,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_pz_snopes_2016",
+      "src_pz_dcist_reddit_2016"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "place": "Washington, DC, US",
+  "dateNote": "November to early December 2016.",
+  "tags": [
+    "pizzagate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

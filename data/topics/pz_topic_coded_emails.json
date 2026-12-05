@@ -1,0 +1,175 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "pz_topic_coded_emails",
+  "title": "Were the Podesta emails written in code?",
+  "question": "Do words like \"pizza\", \"cheese\" and \"pasta\" in John Podesta's emails stand for child abuse, as Pizzagate proponents claim?",
+  "summary": "The emails are real and read on their own as ordinary messages about food and plans. The code reading began on 4chan and Reddit; police, prosecutors and fact-checkers found nothing behind it, and Alex Jones retracted his claims.",
+  "eventIds": [
+    "pz_email_handkerchief_2014",
+    "pz_email_walnut_sauce_2015",
+    "pz_email_spirit_cooking_2015",
+    "pz_email_dominos_cheese_2015",
+    "pz_wikileaks_podesta_release_begins",
+    "pz_4chan_pol_threads",
+    "pz_reddit_summary_post",
+    "pz_comet_shooting",
+    "pz_jones_apology",
+    "pz_welch_plea"
+  ],
+  "claims": [
+    {
+      "id": "pz_claim_pizza_code",
+      "text": "Words such as \"pizza\", \"cheese\" and \"pasta\" in the Podesta emails are code for child sexual abuse.",
+      "claimant": {
+        "id": "claimant_anonymous_4chan_pol_users_as_documented_by_tuters_et_al",
+        "name": "Anonymous 4chan /pol/ users (as documented by Tuters et al.)",
+        "kind": "institution",
+        "description": "Anonymous imageboard posters",
+        "source": "src_pz_tuters_2018"
+      },
+      "madeAt": 2016,
+      "steelman": "Some phrasings read oddly out of context (\"pizza-related\" map, \"dominos on cheese\"); the emails are real; \"cheese pizza\" was already 4chan slang for child sexual abuse material.",
+      "falsifiableBy": "Any message or record showing a food word used for abuse.",
+      "evidence": [
+        {
+          "id": "pz_claim_pizza_code_ev1",
+          "sourceId": "src_pz_tuters_2018",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Documents the claim being made; not evidence that it is true. (threads analysis)"
+        },
+        {
+          "id": "pz_claim_pizza_code_ev2",
+          "sourceId": "src_pz_snopes_2020",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "The phrase \"cheese pizza\" never appears in the Podesta emails. (body)"
+        },
+        {
+          "id": "pz_claim_pizza_code_ev3",
+          "sourceId": "src_pz_wl_21969",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Podesta explains walnut sauce as a Ligurian dish. (email text)"
+        },
+        {
+          "id": "pz_claim_pizza_code_ev4",
+          "sourceId": "src_pz_snopes_2016",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Fact-check rates the claims unfounded. (body)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_spirit_cooking",
+      "parentClaimId": "pz_claim_pizza_code",
+      "stance": "supports",
+      "text": "The \"Spirit Cooking\" dinner invitation shows the Podestas took part in satanic ritual.",
+      "claimant": {
+        "id": "claimant_anonymous_4chan_pol_users_as_documented_by_tuters_et_al",
+        "name": "Anonymous 4chan /pol/ users (as documented by Tuters et al.)",
+        "kind": "institution",
+        "description": "Anonymous imageboard posters",
+        "source": "src_pz_tuters_2018"
+      },
+      "madeAt": 2016,
+      "steelman": "The invitation is real and Abramović's work uses ritual imagery.",
+      "falsifiableBy": "Evidence the dinner was anything but a social event linked to an art project.",
+      "evidence": [
+        {
+          "id": "pz_claim_spirit_cooking_ev1",
+          "sourceId": "src_pz_wl_15893",
+          "direction": "for",
+          "relevance": 0.2,
+          "note": "The invitation exists; says nothing about ritual. (email text)"
+        },
+        {
+          "id": "pz_claim_spirit_cooking_ev2",
+          "sourceId": "src_pz_tuters_2018",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Describes Spirit Cooking as one of Abramović's art projects. (body)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_comet_hub",
+      "parentClaimId": "pz_claim_pizza_code",
+      "stance": "supports",
+      "text": "Comet Ping Pong was the hub of a child sex ring tied to Clinton associates.",
+      "claimant": {
+        "id": "claimant_alex_jones_infowars",
+        "name": "Alex Jones / Infowars",
+        "kind": "institution",
+        "description": "Commercial media outlet that promoted the claim",
+        "source": "src_pz_robb_rs_2017"
+      },
+      "madeAt": 2016,
+      "steelman": "Comet's owner knew Podesta and appears in the emails.",
+      "falsifiableBy": "Any police finding, witness or physical evidence.",
+      "evidence": [
+        {
+          "id": "pz_claim_comet_hub_ev1",
+          "sourceId": "src_pz_doj_plea_2017",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Prosecutors call the rumours unfounded. (body)"
+        },
+        {
+          "id": "pz_claim_comet_hub_ev2",
+          "sourceId": "src_pz_npr_jones_2017",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Jones: neither Alefantis nor Comet \"were involved in any human trafficking\". (apology text)"
+        },
+        {
+          "id": "pz_claim_comet_hub_ev3",
+          "sourceId": "src_pz_robb_rs_2017",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Reports Comet has no basement. (body)"
+        },
+        {
+          "id": "pz_claim_comet_hub_ev4",
+          "sourceId": "src_pz_cbc_2016",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Police call it \"a fictitious online conspiracy theory\"; Welch found nothing. (police statement)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_not_false_until_proven",
+      "parentClaimId": "pz_claim_pizza_code",
+      "stance": "supports",
+      "text": "\"Until #Pizzagate proven to be false, it'll remain a story.\"",
+      "claimant": {
+        "id": "claimant_michael_flynn_jr",
+        "name": "Michael Flynn Jr.",
+        "kind": "person",
+        "description": "Aide to his father, Trump's pick for national security adviser",
+        "source": "src_pz_pbs_pence_2016"
+      },
+      "madeAt": 2016,
+      "steelman": "Unresolved claims stay in the news while people ask about them.",
+      "falsifiableBy": "N/A (a stance on burden of proof).",
+      "evidence": [
+        {
+          "id": "pz_claim_not_false_until_proven_ev1",
+          "sourceId": "src_pz_pbs_pence_2016",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Claimant's own tweet. (body)"
+        },
+        {
+          "id": "pz_claim_not_false_until_proven_ev2",
+          "sourceId": "src_pz_doj_plea_2017",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Prosecutors: the rumours were unfounded. (body)"
+        }
+      ]
+    }
+  ]
+}

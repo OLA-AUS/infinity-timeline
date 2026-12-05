@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_email_dominos_cheese_2015",
+  "title": "Podesta email: \"dominos on cheese than on pasta\"",
+  "summary": "Herbert Sandler asked the Podestas whether he would \"do better playing dominos on cheese than on pasta\". Proponents later read it as code.",
+  "field": "politics",
+  "date": {
+    "earliest": 2015.978082,
+    "latest": 2015.980822,
+    "best": 2015.979452,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_wl_50332"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_coded_emails"
+  ],
+  "place": "US",
+  "tags": [
+    "pizzagate",
+    "podesta_emails"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

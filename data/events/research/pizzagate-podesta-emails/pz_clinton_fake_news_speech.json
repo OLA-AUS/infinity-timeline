@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_clinton_fake_news_speech",
+  "title": "Clinton calls fake news an \"epidemic\"",
+  "summary": "Hillary Clinton spoke of \"the epidemic of malicious fake news and false propaganda\" days after the Comet shooting.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.934426,
+    "latest": 2016.937158,
+    "best": 2016.935792,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_voa_clinton_2016"
+    ]
+  },
+  "topicIds": [],
+  "place": "Washington, DC, US",
+  "tags": [
+    "pizzagate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

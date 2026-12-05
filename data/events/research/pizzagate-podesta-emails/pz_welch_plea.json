@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_welch_plea",
+  "title": "Welch pleads guilty",
+  "summary": "Welch pleaded guilty to interstate transportation of a firearm and ammunition and to DC assault with a dangerous weapon. Prosecutors called the rumours unfounded.",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.224658,
+    "latest": 2017.227397,
+    "best": 2017.226027,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_doj_plea_2017"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_coded_emails"
+  ],
+  "links": [
+    {
+      "to": "pz_welch_sentence",
+      "type": "led_to",
+      "note": "Same case (DOJ).",
+      "sources": [
+        "src_pz_doj_sentence_2017"
+      ]
+    }
+  ],
+  "place": "Washington, DC, US",
+  "tags": [
+    "pizzagate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

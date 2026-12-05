@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_davidgoldbergny_tweet",
+  "title": "@DavidGoldbergNY tweets screenshots of the Katz post",
+  "summary": "The account @DavidGoldbergNY tweeted screenshots of the Katz post; one tweet was retweeted 6,369 times. Researcher Samuel Woolley called the account \"highly automated\" (per Rolling Stone).",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.827869,
+    "latest": 2016.830601,
+    "best": 2016.829235,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_robb_rs_2017"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "place": "US",
+  "tags": [
+    "pizzagate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

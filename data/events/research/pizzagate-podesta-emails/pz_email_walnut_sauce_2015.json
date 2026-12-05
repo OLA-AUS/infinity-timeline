@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_email_walnut_sauce_2015",
+  "title": "Podesta email: walnut sauce for the pasta",
+  "summary": "In reply to Jim Steyer asking about walnut sauce, Podesta described a Ligurian dish made with crushed walnuts. The exchange was later cited as code.",
+  "field": "politics",
+  "date": {
+    "earliest": 2015.273973,
+    "latest": 2015.276712,
+    "best": 2015.275342,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_wl_21969"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_coded_emails"
+  ],
+  "place": "US",
+  "tags": [
+    "pizzagate",
+    "podesta_emails"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}
