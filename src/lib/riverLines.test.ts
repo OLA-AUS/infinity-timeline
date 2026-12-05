@@ -3,15 +3,24 @@ import { FIELDS } from '../types';
 import { DEFAULT_LINES, isDefaultLines, isOffRiver, LINE_GAP, lineOffsets, moveLine, normaliseLines, toggleLine, visibleLines } from './riverLines';
 
 describe('normaliseLines', () => {
-  it('gives every line, shown, when nothing was saved', () => {
+  it('gives the standard lines when nothing was saved, with sports and viral moments hidden', () => {
     expect(normaliseLines(undefined)).toEqual(DEFAULT_LINES);
     expect(normaliseLines('junk')).toEqual(DEFAULT_LINES);
+    expect(DEFAULT_LINES.hidden).toEqual(['sports', 'viral']);
+  });
+  it('adds lines new to a saved set-up: conflict shows, sports and viral moments start hidden', () => {
+    const old = { order: ['politics', 'science', 'medicine', 'economics', 'technology', 'culture'], hidden: ['medicine'] };
+    const p = normaliseLines(old);
+    expect(visibleLines(p)).toContain('conflict');
+    expect(p.hidden).toEqual(['medicine', 'sports', 'viral']);
+    expect(p.order.slice(0, 6)).toEqual(old.order);
   });
   it('keeps a saved order, drops unknown lines and repeats, and appends missing ones', () => {
     const p = normaliseLines({ order: ['culture', 'sport', 'culture', 'politics'], hidden: ['science', 'nope'] });
     expect(p.order.slice(0, 2)).toEqual(['culture', 'politics']);
     expect(new Set(p.order)).toEqual(new Set(FIELDS));
-    expect(p.hidden).toEqual(['science']);
+    expect(p.hidden).toContain('science');
+    expect(p.hidden).not.toContain('nope' as never);
   });
   it('never hides every line', () => {
     const p = normaliseLines({ order: FIELDS, hidden: FIELDS });
@@ -22,18 +31,18 @@ describe('normaliseLines', () => {
 describe('toggleLine and moveLine', () => {
   it('hides and shows a line', () => {
     const p = toggleLine(DEFAULT_LINES, 'culture');
-    expect(p.hidden).toEqual(['culture']);
-    expect(toggleLine(p, 'culture').hidden).toEqual([]);
+    expect(p.hidden).toContain('culture');
+    expect(toggleLine(p, 'culture').hidden).toEqual(DEFAULT_LINES.hidden);
   });
   it("won't hide the last line showing", () => {
     let p = DEFAULT_LINES;
-    for (const f of FIELDS) p = toggleLine(p, f);
-    expect(visibleLines(p)).toEqual([FIELDS[FIELDS.length - 1]]);
+    for (const f of visibleLines(DEFAULT_LINES)) p = toggleLine(p, f);
+    expect(visibleLines(p)).toHaveLength(1);
   });
   it('moves a line one place and stops at the ends', () => {
-    expect(moveLine(DEFAULT_LINES, 'science', -1).order.slice(0, 2)).toEqual(['science', 'politics']);
+    expect(moveLine(DEFAULT_LINES, 'conflict', -1).order.slice(0, 2)).toEqual(['conflict', 'politics']);
     expect(moveLine(DEFAULT_LINES, 'politics', -1)).toBe(DEFAULT_LINES);
-    expect(moveLine(DEFAULT_LINES, 'culture', 1)).toBe(DEFAULT_LINES);
+    expect(moveLine(DEFAULT_LINES, FIELDS[FIELDS.length - 1], 1)).toBe(DEFAULT_LINES);
   });
 });
 
@@ -52,7 +61,7 @@ describe('visible lines and offsets', () => {
     expect(o.science).toBe(0);
   });
   it('matches the original fixed lanes when everything shows in the standard order', () => {
-    const o = lineOffsets(FIELDS);
+    const o = lineOffsets(['politics', 'science', 'medicine', 'economics', 'technology', 'culture']);
     expect(o.politics).toBeCloseTo(-2.5 * LINE_GAP);
     expect(o.culture).toBeCloseTo(2.5 * LINE_GAP);
   });

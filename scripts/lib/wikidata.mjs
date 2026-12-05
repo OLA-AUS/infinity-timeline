@@ -208,7 +208,7 @@ export function groupDetails(bindings) {
  * One grouped item → our event JSON (the shape documented in data/schema/event.schema.json),
  * or null if it can't be used (no English label, no usable date).
  */
-export function itemToEvent(item, { retrievedAt, field = 'politics', sitelinks }) {
+export function itemToEvent(item, { retrievedAt, field = 'conflict', sitelinks }) {
   if (!item.label || item.label === item.qid) return null; // no English name yet
   const points = [...item.point.values()].filter(Boolean);
   const starts = [...item.start.values()].filter(Boolean);

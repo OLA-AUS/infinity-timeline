@@ -14,7 +14,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Dataset, Field } from '../types';
 import { FIELDS } from '../types';
-import { FIELD_COLOR } from '../lib/time';
+import { FIELD_COLOR, fieldLabel } from '../lib/time';
 import { search, type SearchResult } from '../lib/search';
 import { trending } from '../lib/trending';
 import { formatYear } from '../lib/dates';
@@ -157,7 +157,7 @@ export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help
                   onMouseDown={(e) => e.preventDefault() /* keep focus in the box */}
                   onClick={() => toggleField(f)}
                 >
-                  <i style={{ background: FIELD_COLOR[f] }} />{f}
+                  <i style={{ background: FIELD_COLOR[f] }} />{fieldLabel(f)}
                 </button>
               ))}
             </div>
@@ -186,7 +186,7 @@ export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help
                     <span className="text">
                       <b>{r.title}</b>
                       <small>{r.detail}</small>
-                      {offRiver?.has(r.field) && !r.id.startsWith(PERSONAL_PREFIX) && <small className="hidden-line">On the hidden {r.field} line · opening it shows the line for now</small>}
+                      {offRiver?.has(r.field) && !r.id.startsWith(PERSONAL_PREFIX) && <small className="hidden-line">On the hidden {fieldLabel(r.field)} line · opening it shows the line for now</small>}
                     </span>
                   </button>
                 </li>

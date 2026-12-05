@@ -11,7 +11,7 @@
 // Pure, tested in laneLayout.test.ts. River.tsx asks `xOf(item)` for every item's sideways spot.
 import type { Field, SpaceTag } from '../types';
 import { PERSONAL_LANE_GAP, personalLaneOffset } from './time';
-import { lineOffsets } from './riverLines';
+import { LINE_GAP, lineOffsets } from './riverLines';
 import { FIELDS } from '../types';
 import { FIELD_COLOR } from './time';
 
@@ -54,18 +54,22 @@ export interface LaneLayout {
 export function laneLayout(spaces: SpaceTag[], focus: string | null, focusSlots?: Map<string, number>, focusWidth = 0, singleLine = false, fields: Field[] = FIELDS): LaneLayout {
   const focused = focus ? spaces.find((s) => s.id === focus) : undefined;
   if (!focused) {
-    const edge = spaces.length ? personalLaneOffset(spaces.length - 1) + PERSONAL_LANE_GAP / 2 : 0;
     const offset = lineOffsets(fields);
+    // The water widens with the number of lines showing (never narrower than the original six),
+    // and the personal lanes start just past its right edge.
+    const half = Math.max(8, ((fields.length - 1) / 2) * LINE_GAP + 2.5);
+    const personal = (lane: number) => personalLaneOffset(lane) + (half - 8);
+    const edge = spaces.length ? personal(spaces.length - 1) + PERSONAL_LANE_GAP / 2 : 0;
     return {
       focus: null,
-      xOf: (item) => (item.space ? personalLaneOffset(item.space.lane) : offset[item.field]),
+      xOf: (item) => (item.space ? personal(item.space.lane) : offset[item.field]),
       lines: [
         ...fields.map((f) => ({ key: f, color: FIELD_COLOR[f], offset: offset[f], width: 1.5, opacity: 0.55 })),
-        ...spaces.map((sp) => ({ key: sp.id, name: sp.name, color: sp.color, offset: personalLaneOffset(sp.lane), width: 2.2, opacity: 0.75 })),
+        ...spaces.map((sp) => ({ key: sp.id, name: sp.name, color: sp.color, offset: personal(sp.lane), width: 2.2, opacity: 0.75 })),
       ],
-      water: { left: -8, right: 8 },
-      sideWater: spaces.length ? { left: personalLaneOffset(0) - PERSONAL_LANE_GAP / 2, right: edge } : null,
-      extent: Math.max(10.5, edge + 0.5),
+      water: { left: -half, right: half },
+      sideWater: spaces.length ? { left: personal(0) - PERSONAL_LANE_GAP / 2, right: edge } : null,
+      extent: Math.max(half + 2.5, edge + 0.5),
     };
   }
 

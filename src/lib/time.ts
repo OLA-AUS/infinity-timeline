@@ -62,7 +62,13 @@ export const FIELD_COLOR: Record<Field, string> = {
   economics: '#f5b83d',
   technology: '#b48cff',
   culture: '#ff6fb5',
+  conflict: '#8fa3bf', // steel grey-blue
+  sports: '#c6e85b', // lime
+  viral: '#fff27a', // bright yellow
 };
+
+/** How a lane is named on screen (most are just their key). */
+export const fieldLabel = (f: Field) => (f === 'viral' ? 'viral moments' : f);
 
 // Year formatting lives with the other date helpers; re-exported here so older imports keep working.
 export { formatYear } from './dates';

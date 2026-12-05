@@ -4,7 +4,7 @@
 // World lines: a switch each, and ← / → to move them (left and right as drawn on the river).
 // Your rivers: the same "show lane" switch as in My rivers. Hidden lines are still searched.
 import type { Field } from '../types';
-import { FIELD_COLOR } from '../lib/time';
+import { FIELD_COLOR, fieldLabel } from '../lib/time';
 import { isDefaultLines, visibleLines, type LinePrefs } from '../lib/riverLines';
 
 interface Props {
@@ -19,7 +19,7 @@ interface Props {
   onClose: () => void;
 }
 
-const label = (f: Field) => f[0].toUpperCase() + f.slice(1);
+const label = (f: Field) => fieldLabel(f)[0].toUpperCase() + fieldLabel(f).slice(1);
 
 export function LinesSheet({ prefs, peek, onToggle, onMove, onReset, spaces, onToggleSpace, onClose }: Props) {
   const showing = visibleLines(prefs, peek).length;

@@ -41,7 +41,7 @@ import { presetFor } from './lib/spacePresets';
 import { resultsDataset, resultYears, riverLabel, type ResultsRiver } from './lib/resultsRiver';
 import { laneLayout } from './lib/laneLayout';
 import type { SpaceTag } from './types';
-import { FAMILY_KIND_COLOR, FIELD_COLOR, laneX } from './lib/time';
+import { FAMILY_KIND_COLOR, FIELD_COLOR, fieldLabel, laneX } from './lib/time';
 import { resolveEventDate } from './lib/dateDispute';
 import { formatForWindow, makeScale, SCALE_LEVELS, type ScaleLevel } from './lib/timeScale';
 import {
@@ -554,7 +554,7 @@ export default function App() {
           </div>
           {!resultsRiver && lines.peek.map((f) => (
             <div key={f} className="results-chip peek-chip" role="status">
-              <span><i style={{ background: FIELD_COLOR[f] }} />{f[0].toUpperCase() + f.slice(1)} line shown for now</span>
+              <span><i style={{ background: FIELD_COLOR[f] }} />{fieldLabel(f)[0].toUpperCase() + fieldLabel(f).slice(1)} line shown for now</span>
               <span className="peek-actions"><button onClick={() => lines.keep(f)}>Keep it</button><button onClick={() => lines.unpeek(f)}>Hide again</button></span>
             </div>
           ))}
@@ -592,7 +592,7 @@ export default function App() {
               Object.entries(FAMILY_KIND_COLOR).map(([k, c]) => <span key={k}><i style={{ background: c }} />{k}</span>)
             ) : (
               <>
-                {(resultsRiver ? FIELDS : shownFields).map((f) => <span key={f}><i style={{ background: FIELD_COLOR[f] }} />{f}</span>)}
+                {(resultsRiver ? FIELDS : shownFields).map((f) => <span key={f}><i style={{ background: FIELD_COLOR[f] }} />{fieldLabel(f)}</span>)}
                 {!resultsRiver && shownFields.length < FIELDS.length && <button className="lane-chip" onClick={() => setLinesOpen(true)}>{FIELDS.length - shownFields.length} hidden</button>}
                 <span><i className="span-swatch" />uncertain date</span>
                 <span><i className="span-swatch disputed" />disputed date</span>

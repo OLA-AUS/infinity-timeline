@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { laneLayout, THREAD_SPACING } from './laneLayout';
 import { laneX } from './time';
 import type { SpaceTag } from '../types';
+import { FIELDS } from '../types';
 
 const tag = (id: string, lane: number): SpaceTag => ({ id, name: id, color: '#fff', lane });
 const spaces = [tag('family', 0), tag('friends', 1), tag('work', 2)];
@@ -13,9 +14,16 @@ describe('lane layout', () => {
     const L = laneLayout(spaces, null);
     expect(L.focus).toBeNull();
     expect(L.xOf(worldEvent)).toBe(laneX(worldEvent));
-    expect(L.xOf(item('f1', spaces[0]))).toBe(laneX(item('f1', spaces[0])));
-    expect(L.lines).toHaveLength(6 + 3);
+    expect(L.xOf(item('f1', spaces[0]))).toBeGreaterThan(L.water.right); // personal lanes past the water
+    expect(L.lines).toHaveLength(FIELDS.length + 3);
     expect(L.sideWater).not.toBeNull();
+  });
+
+  it('with the original six lines, personal lanes sit where they always did', () => {
+    const six = ['politics', 'science', 'medicine', 'economics', 'technology', 'culture'] as const;
+    const L = laneLayout(spaces, null, undefined, 0, false, [...six]);
+    expect(L.water).toEqual({ left: -8, right: 8 });
+    expect(L.xOf(item('f1', spaces[0]))).toBe(laneX(item('f1', spaces[0])));
   });
 
   it('draws only the chosen world lines, in the chosen order, centred', () => {
@@ -23,7 +31,7 @@ describe('lane layout', () => {
     expect(L.lines.filter((l) => !l.name).map((l) => l.key)).toEqual(['culture', 'politics']);
     expect(L.xOf({ id: 'c', field: 'culture' })).toBeLessThan(0);
     expect(L.xOf(worldEvent)).toBeGreaterThan(0);
-    expect(L.xOf(item('f1', spaces[0]))).toBe(laneX(item('f1', spaces[0]))); // personal lanes unchanged
+    expect(L.xOf(item('f1', spaces[0]))).toBe(laneX(item('f1', spaces[0]))); // two lines: personal lanes as before
   });
 
   it('focusing Friends: world and Family become single lines on the left, Work on the right', () => {
