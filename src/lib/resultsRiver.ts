@@ -26,6 +26,10 @@ export interface ResultsRiver {
   total: number;
   /** Shown in the bar instead of "N results for …" (e.g. a cluster's "5 events · 1946 – 1949"). */
   label?: string;
+  /** Events to show as they are, rather than looked up in the river data (a business's own river). */
+  events?: TimelineEvent[];
+  /** Set for a business's own river (src/lib/business.ts): the bar says it's run by the business. */
+  business?: string;
 }
 
 /**
@@ -56,7 +60,7 @@ export function stubEvent(r: SearchResult): TimelineEvent {
  * result's map and sources still open.
  */
 export function resultsDataset(base: Dataset, river: ResultsRiver): Dataset {
-  const events = new Map(base.events.map((e) => [e.id, e]));
+  const events = new Map([...base.events, ...(river.events ?? [])].map((e) => [e.id, e]));
   const entities = new Map(base.entities.map((e) => [e.id, e]));
   const outEvents: TimelineEvent[] = [];
   const outEntities: Dataset['entities'] = [];

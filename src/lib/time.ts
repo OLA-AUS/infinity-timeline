@@ -65,6 +65,7 @@ export const FIELD_COLOR: Record<Field, string> = {
   conflict: '#8fa3bf', // steel grey-blue
   sports: '#c6e85b', // lime
   viral: '#fff27a', // bright yellow
+  business: '#e8a87c', // warm tan
 };
 
 /** How a lane is named on screen (most are just their key). */

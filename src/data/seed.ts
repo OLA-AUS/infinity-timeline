@@ -2,7 +2,8 @@
 // every organisation, person, source, fine, vote count, AI output and poll number below is a
 // FICTIONAL placeholder that exists only to demonstrate the mechanics. Replace with real,
 // cited data before launch. Real imported data lives in data/ (see CONTRIBUTING.md).
-import type { Claim, Dataset, EventLink, Evidence, LinkType, Source } from '../types';
+import type { Business, Claim, Dataset, EventLink, Evidence, LinkType, Source } from '../types';
+import { foundingEvent } from '../lib/business';
 import { between, inMonth, inYear, onDay } from '../lib/dates';
 
 // Small helpers so each row below stays on one line.
@@ -265,3 +266,46 @@ export const seed: Dataset = {
 
 // Back-fill evidenceIds on claims from the evidence list.
 for (const c of seed.claims) c.evidenceIds = seed.evidence.filter((e) => e.claimId === c.id).map((e) => e.id);
+
+/**
+ * A made-up business, to show how business rivers work (src/lib/business.ts). Its registry number
+ * is a placeholder, not a real ABN, and its links go to example pages.
+ */
+export const DEMO_BUSINESS: Business = {
+  id: 'demo_riverbend_bakery',
+  name: 'Riverbend Bakery (demo)',
+  kind: 'business',
+  country: 'AU',
+  registry: { type: 'ABN', number: '00000000000', name: 'RIVERBEND BAKERY (DEMO)', checkedAt: '2026-12-05' },
+  domain: 'example.com',
+  verification: { method: 'file', code: 'demo', checkedAt: '2026-12-05' },
+  founded: inMonth(2009, 3, { method: 'community' }),
+  place: 'A made-up town, Queensland',
+  status: { state: 'operating', checkedAt: '2026-12-05' },
+  map: {
+    story: 'Demo: two friends started baking sourdough in a rented shed and selling it at the Saturday market, then opened a shopfront when the queue got too long.',
+    what: 'Demo: a neighbourhood bakery making sourdough, pies and cakes.',
+    credentials: [{ label: 'Food business licence (demo)', url: 'https://example.com/licence' }],
+    reviews: [{ label: 'Trustpilot', url: 'https://www.trustpilot.com/review/example.com' }],
+  },
+  plan: { linksUntil: '2099-12-31' },
+  website: 'https://example.com',
+  events: [
+    { id: 'demo_riverbend_second_shop', title: 'Second shop opens', date: inYear(2014, { method: 'community' }), summary: 'Demo: a second shop across the river.', link: 'https://example.com/shops' },
+    { id: 'demo_riverbend_solar', title: 'Ovens switch to solar power', date: inMonth(2019, 6, { method: 'community' }), summary: 'Demo: rooftop solar now runs the ovens by day.' },
+    {
+      id: 'demo_riverbend_bread_program',
+      title: 'Leftover bread goes to the food bank',
+      date: inMonth(2022, 2, { method: 'community' }),
+      summary: 'Demo: every evening the day’s leftover bread goes to a local food bank.',
+      ideas: [
+        { title: 'Why we started', text: 'Demo: too much good bread was going in the bin.' },
+        { title: 'Who it helps', text: 'Demo: around 40 families a week.', link: 'https://example.com/food-bank' },
+      ],
+    },
+  ],
+  submittedAt: '2026-12-05',
+  demo: true,
+};
+seed.businesses = [DEMO_BUSINESS];
+seed.events.push(foundingEvent(DEMO_BUSINESS));

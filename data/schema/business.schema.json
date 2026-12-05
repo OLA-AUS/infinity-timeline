@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Business",
+  "description": "A verified business, charity or not-for-profit that lists itself. Its founding goes on the main river's business line; its events make up its own river, run by the business. See docs/BUSINESSES.md. One file per business in data/businesses/.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "kind", "country", "registry", "domain", "verification", "founded", "status", "map", "events", "submittedAt"],
+  "$defs": {
+    "day": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "https": { "type": "string", "pattern": "^https://\\S+$" },
+    "link": { "type": "object", "additionalProperties": false, "required": ["label", "url"], "properties": { "label": { "type": "string" }, "url": { "$ref": "#/$defs/https" } } }
+  },
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+    "name": { "type": "string" },
+    "kind": { "enum": ["business", "not_for_profit", "charity"] },
+    "country": { "type": "string", "description": "ISO country code: AU, NZ, GB, CA, US." },
+    "registry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "number", "name", "checkedAt"],
+      "properties": {
+        "type": { "type": "string", "description": "ABN or ACN (AU), NZBN (NZ), CRN (GB), BN (CA), EIN (US)." },
+        "number": { "type": "string" },
+        "name": { "type": "string", "description": "The name exactly as the register shows it." },
+        "checkedAt": { "$ref": "#/$defs/day" }
+      }
+    },
+    "charityRegister": { "$ref": "#/$defs/https", "description": "The charity regulator's page (ACNC in Australia)." },
+    "domain": { "type": "string", "description": "The bare domain the business proved it controls, e.g. acme.com.au." },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["method", "code", "checkedAt"],
+      "properties": {
+        "method": { "enum": ["file", "dns"] },
+        "code": { "type": "string" },
+        "checkedAt": { "$ref": "#/$defs/day" }
+      }
+    },
+    "founded": { "$ref": "fuzzy-date.schema.json" },
+    "place": { "type": "string" },
+    "status": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state", "checkedAt"],
+      "properties": { "state": { "enum": ["operating", "closed", "unknown"] }, "checkedAt": { "$ref": "#/$defs/day" }, "closed": { "$ref": "fuzzy-date.schema.json" } }
+    },
+    "map": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["story", "what", "credentials", "reviews"],
+      "properties": {
+        "story": { "type": "string", "maxLength": 800 },
+        "what": { "type": "string", "maxLength": 800 },
+        "credentials": { "type": "array", "maxItems": 10, "items": { "$ref": "#/$defs/link" } },
+        "reviews": { "type": "array", "maxItems": 10, "items": { "$ref": "#/$defs/link" }, "description": "Links to verified review sites only (scripts/lib/businessRules.mjs)." }
+      }
+    },
+    "plan": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": { "linksUntil": { "$ref": "#/$defs/day" }, "free": { "type": "boolean", "description": "Charities and not-for-profits only." } }
+    },
+    "website": { "$ref": "#/$defs/https" },
+    "events": {
+      "type": "array",
+      "maxItems": 30,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "date", "summary"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+          "title": { "type": "string" },
+          "date": { "$ref": "fuzzy-date.schema.json" },
+          "summary": { "type": "string", "maxLength": 500 },
+          "link": { "$ref": "#/$defs/https" },
+          "ideas": {
+            "type": "array",
+            "maxItems": 5,
+            "items": { "type": "object", "additionalProperties": false, "required": ["title", "text"], "properties": { "title": { "type": "string" }, "text": { "type": "string" }, "link": { "$ref": "#/$defs/https" } } }
+          }
+        }
+      }
+    },
+    "submittedAt": { "$ref": "#/$defs/day" },
+    "issue": { "type": "integer" }
+  }
+}

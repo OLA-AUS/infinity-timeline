@@ -12,7 +12,8 @@
 //
 // Vite bundles these at build time (import.meta.glob), so the site stays fully static
 // and can be hosted on any static host (Render, GitHub Pages) with no server.
-import type { Claim, Dataset, Entity, EventGroup, EventLink, Evidence, Source, TimelineEvent, Topic } from '../types';
+import type { Business, Claim, Dataset, Entity, EventGroup, EventLink, Evidence, Source, TimelineEvent, Topic } from '../types';
+import { mainRiverEvents } from '../lib/business';
 
 type EventFile = Omit<TimelineEvent, 'provenance'> & { $schema?: string; provenance?: TimelineEvent['provenance'] };
 type EntityFile = Entity & { $schema?: string };
@@ -23,6 +24,8 @@ const entityFiles = import.meta.glob<EntityFile>('../../data/entities/*.json', {
 const sourceFiles = import.meta.glob<SourceFile>('../../data/sources/*.json', { eager: true, import: 'default' });
 const topicFiles = import.meta.glob<TopicFile>('../../data/topics/*.json', { eager: true, import: 'default' });
 const groupFiles = import.meta.glob<EventGroup & { $schema?: string }>('../../data/groups/*.json', { eager: true, import: 'default' });
+// Verified businesses that list themselves (docs/BUSINESSES.md): only their founding goes on the main river.
+const businessFiles = import.meta.glob<Business & { $schema?: string }>('../../data/businesses/*.json', { eager: true, import: 'default' });
 
 /** A topic file (data/schema/topic.schema.json): claims and their evidence live inside it. */
 interface TopicFile {
@@ -66,7 +69,7 @@ export function wikidataSource(id: string, ev: { title: string; provenance?: Tim
   };
 }
 
-type RepoData = Pick<Dataset, 'events' | 'entities' | 'sources' | 'links' | 'topics' | 'claims' | 'evidence' | 'groups'>;
+type RepoData = Pick<Dataset, 'events' | 'entities' | 'sources' | 'links' | 'topics' | 'claims' | 'evidence' | 'groups' | 'businesses'>;
 
 /**
  * Topic files → topics, claims, evidence, and an entity for each claimant. A claimant is known
@@ -157,7 +160,10 @@ export function loadRepoData(): RepoData {
   );
   const fromTopics = topicsFromFiles(Object.values(topicFiles));
   const groups: EventGroup[] = Object.values(groupFiles).map(({ $schema: _schema, ...g }) => g);
-  return { events, entities: [...entities, ...fromTopics.entities], sources: [...sources.values()], links, topics: fromTopics.topics, claims: fromTopics.claims, evidence: fromTopics.evidence, groups };
+  const businesses: Business[] = Object.values(businessFiles).map(({ $schema: _schema, ...b }) => b);
+  events.push(...mainRiverEvents(businesses));
+  events.sort((a, b) => a.date.best - b.date.best);
+  return { businesses, events, entities: [...entities, ...fromTopics.entities], sources: [...sources.values()], links, topics: fromTopics.topics, claims: fromTopics.claims, evidence: fromTopics.evidence, groups };
 }
 
 /** Add repo data on top of the demo seed. Ids must not clash — the data validator checks this. */
@@ -172,5 +178,6 @@ export function mergeDatasets(base: Dataset, extra: Pick<Dataset, 'events' | 'en
     claims: [...base.claims, ...(extra.claims ?? [])],
     evidence: [...base.evidence, ...(extra.evidence ?? [])],
     groups: [...(base.groups ?? []), ...(extra.groups ?? [])],
+    businesses: [...(base.businesses ?? []), ...(extra.businesses ?? [])],
   };
 }

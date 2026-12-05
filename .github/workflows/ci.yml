@@ -28,6 +28,12 @@ jobs:
         run: npm run check:sources -- --changed origin/${{ github.base_ref }}
       - name: Check Wikidata ids (researched events changed in this pull request)
         run: npm run check:qids -- --changed origin/${{ github.base_ref }}
+      # Business listings: the proof code is live on their website, and (with the ABR_GUID secret
+      # set) the Australian Business Register says the ABN/ACN is active under that name.
+      - name: Check business listings (listings changed in this pull request)
+        run: npm run check:businesses -- --changed origin/${{ github.base_ref }}
+        env:
+          ABR_GUID: ${{ secrets.ABR_GUID }}
       - name: Run tests
         run: npm test
       - name: Build (same settings as the live site)

@@ -21,7 +21,7 @@ export interface LinePrefs {
 }
 
 /** Lines that start hidden for everyone: shown once someone switches them on, or for now from search. */
-export const DEFAULT_HIDDEN: Field[] = ['sports', 'viral'];
+export const DEFAULT_HIDDEN: Field[] = ['sports', 'viral', 'business'];
 
 /**
  * Most world lines on the river at once: five on a phone, seven on a bigger screen. Your own
