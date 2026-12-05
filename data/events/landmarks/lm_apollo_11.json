@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/event.schema.json",
+  "id": "lm_apollo_11",
+  "title": "Apollo 11 Moon landing",
+  "summary": "First crewed landing on the Moon, on 20 July 1969.",
+  "field": "science",
+  "date": {
+    "earliest": 1969.547945,
+    "latest": 1969.550685,
+    "best": 1969.549315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wp_apollo_11"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "manual",
+    "qid": "Q43653",
+    "wikipedia": "https://en.wikipedia.org/wiki/Apollo_11"
+  }
+}

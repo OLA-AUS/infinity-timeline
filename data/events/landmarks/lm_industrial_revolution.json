@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema/event.schema.json",
+  "id": "lm_industrial_revolution",
+  "title": "Industrial Revolution",
+  "summary": "Shift to machine manufacturing that began in Great Britain around 1760 and had spread to continental Europe and the United States by about 1840. Its start and end are debated.",
+  "field": "technology",
+  "date": {
+    "earliest": 1755,
+    "latest": 1765,
+    "best": 1760,
+    "precision": "decade",
+    "method": "scholarly_estimate",
+    "sources": [
+      "src_wp_industrial_revolution"
+    ]
+  },
+  "end": {
+    "earliest": 1835,
+    "latest": 1845,
+    "best": 1840,
+    "precision": "decade",
+    "method": "scholarly_estimate",
+    "sources": [
+      "src_wp_industrial_revolution"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "manual",
+    "qid": "Q2269",
+    "wikipedia": "https://en.wikipedia.org/wiki/Industrial_Revolution"
+  }
+}

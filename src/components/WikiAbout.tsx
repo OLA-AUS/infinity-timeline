@@ -1,4 +1,4 @@
-// "About" for an item imported from Wikidata: links to its Wikipedia article and Wikidata entry,
+// "About" for an item imported from Wikidata (or a landmark event entered from its Wikipedia article): links to its Wikipedia article and Wikidata entry,
 // and, when asked, Wikipedia's opening paragraph fetched live (credited, under Wikipedia's
 // CC BY-SA licence). The short description already shown above it is Wikidata's (CC0).
 // Only public world data is looked up here, never anything from a personal space.
@@ -16,7 +16,7 @@ export const wikiTitle = (url: string) => /\/wiki\/([^?#]+)/.exec(url)?.[1];
 export function WikiAbout({ provenance }: { provenance?: EventProvenance }) {
   const [intro, setIntro] = useState<Intro | null>(null);
   const [state, setState] = useState<'idle' | 'loading' | 'failed'>('idle');
-  if (!provenance || provenance.importedFrom !== 'wikidata') return null;
+  if (!provenance || (provenance.importedFrom !== 'wikidata' && !provenance.wikipedia)) return null;
   const title = provenance.wikipedia ? wikiTitle(provenance.wikipedia) : undefined;
 
   const load = async () => {

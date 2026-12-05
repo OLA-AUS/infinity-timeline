@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/event.schema.json",
+  "id": "lm_fall_of_berlin_wall",
+  "title": "Fall of the Berlin Wall",
+  "summary": "The Berlin Wall was opened on the night of 9 November 1989, during the Peaceful Revolution in East Germany.",
+  "field": "politics",
+  "date": {
+    "earliest": 1989.854795,
+    "latest": 1989.857534,
+    "best": 1989.856164,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wp_fall_of_berlin_wall"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "manual",
+    "qid": "Q69163529",
+    "wikipedia": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall"
+  }
+}

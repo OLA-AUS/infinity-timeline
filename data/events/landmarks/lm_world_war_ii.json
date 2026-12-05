@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema/event.schema.json",
+  "id": "lm_world_war_ii",
+  "title": "World War II",
+  "summary": "Global war from Germany's invasion of Poland on 1 September 1939 to Japan's formal surrender on 2 September 1945. Some historians date its start in Asia earlier.",
+  "field": "conflict",
+  "date": {
+    "earliest": 1939.665753,
+    "latest": 1939.668493,
+    "best": 1939.667123,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wp_world_war_ii"
+    ]
+  },
+  "end": {
+    "earliest": 1945.668493,
+    "latest": 1945.671233,
+    "best": 1945.669863,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wp_world_war_ii"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "manual",
+    "qid": "Q362",
+    "wikipedia": "https://en.wikipedia.org/wiki/World_War_II"
+  }
+}

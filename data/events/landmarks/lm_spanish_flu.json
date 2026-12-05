@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema/event.schema.json",
+  "id": "lm_spanish_flu",
+  "title": "Spanish flu (1918–1920 influenza pandemic)",
+  "summary": "Deadly H1N1 influenza pandemic from about February 1918 to April 1920.",
+  "field": "medicine",
+  "date": {
+    "earliest": 1918.084932,
+    "latest": 1918.161644,
+    "best": 1918.123288,
+    "precision": "month",
+    "method": "contemporary_accounts",
+    "sources": [
+      "src_wp_spanish_flu"
+    ]
+  },
+  "end": {
+    "earliest": 1920.248634,
+    "latest": 1920.330601,
+    "best": 1920.289617,
+    "precision": "month",
+    "method": "contemporary_accounts",
+    "sources": [
+      "src_wp_spanish_flu"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "manual",
+    "qid": "Q178275",
+    "wikipedia": "https://en.wikipedia.org/wiki/Spanish_flu"
+  }
+}

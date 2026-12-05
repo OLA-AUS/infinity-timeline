@@ -41,7 +41,16 @@ export const TILE_DEFAULTS = { tier0Events: 1500, tier0Entities: 500, tier1: 150
 /** Where an item sits on the river: an event's date, or a person's birth / organisation's founding. */
 export const yearOf = (item) => (item.kind === 'event' ? item.data.date.best : item.data.founded.best);
 const sitelinksOf = (item) => item.data.provenance?.sitelinks ?? 0;
-const byCoverage = (a, b) => sitelinksOf(b) - sitelinksOf(a) || a.data.id.localeCompare(b.data.id);
+// Landmark events (data/landmarks.json) come first, so they're always in tier 0 (always loaded).
+const byCoverage = (a, b) => (b.data.landmark ? 1 : 0) - (a.data.landmark ? 1 : 0) || sitelinksOf(b) - sitelinksOf(a) || a.data.id.localeCompare(b.data.id);
+
+/**
+ * Mark bulk events whose Q-id is on the landmark list (data/landmarks.json) with `landmark: true`,
+ * so the site gives them the landmark importance factor and the tiles always load them.
+ */
+export function markLandmarks(items, qids) {
+  return items.map((item) => (item.kind === 'event' && qids.has(item.data.provenance?.qid) ? { ...item, data: { ...item.data, landmark: true } } : item));
+}
 
 /** Drop what the site doesn't need ($schema, the manualEdits flag) to keep tiles small. */
 export function compact(data) {

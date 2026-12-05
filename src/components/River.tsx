@@ -401,7 +401,7 @@ function EndCaps({ scale, mobile, onContinue, onCollapse }: { scale: TimeScale; 
  * One event as its own bubble. On desktop it swells as the cursor comes near, and shows its
  * label then too. Outside the expanded window it's drawn faded, with no label.
  */
-function EventNode({ ev, resolved, scale, onClick, highlighted, selected, showLabel, mobile, cursor, together = 1 }: {
+function EventNode({ ev, resolved, scale, onClick, highlighted, selected, showLabel, labelBelow = false, mobile, cursor, together = 1 }: {
   ev: TimelineEvent;
   resolved: ResolvedDate;
   scale: TimeScale;
@@ -409,6 +409,7 @@ function EventNode({ ev, resolved, scale, onClick, highlighted, selected, showLa
   highlighted: boolean;
   selected: boolean;
   showLabel: boolean;
+  labelBelow?: boolean; // the planner put the label under the bubble (the space above was taken)
   mobile: boolean;
   cursor: Cursor;
   /** How many bubbles sit on top of each other here (this one included). Over 1, the label says so. */
@@ -460,7 +461,7 @@ function EventNode({ ev, resolved, scale, onClick, highlighted, selected, showLa
         <HitArea radius={radius * 1.2} minPx={mobile ? MIN_TAP_RADIUS.mobile : MIN_TAP_RADIUS.desktop} onClick={onClick} />
       </group>
       {(showLabel || near || highlighted || selected) && (
-        <Html position={[0, radius * mag.current + 0.6, 0]} center distanceFactor={14} zIndexRange={[5, 0]} style={{ pointerEvents: 'none' }}>
+        <Html position={[0, (labelBelow && !near && !highlighted && !selected ? -1 : 1) * (radius * mag.current + 0.6), 0]} center distanceFactor={14} zIndexRange={[5, 0]} style={{ pointerEvents: 'none' }}>
           <div className={`ev-label ${hasMap ? 'has-map' : ''} ${highlighted || selected ? 'highlighted' : ''} ${imported ? 'imported' : ''} ${ev.space ? 'personal' : ''}`} style={ev.space ? { borderColor: ev.space.color } : undefined}>
             {together > 1 && <b className="stack-badge">{together} events here</b>}
             <span>{formatShort(resolved.date)}</span> {ev.title}
@@ -1212,7 +1213,7 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void; do
       <Ticks scale={display} />
       <EndCaps scale={display} mobile={mobile} onContinue={props.onContinue} onCollapse={props.onCollapse} />
 
-      {plan.bubbles.map(({ id, showLabel }) => {
+      {plan.bubbles.map(({ id, showLabel, labelBelow }) => {
         const ev = byId.get(id);
         if (!ev || outside.has(id)) return null;
         const r = resolved.get(id)!;
@@ -1221,7 +1222,7 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void; do
         const together = props.countOverlaps && showLabel ? overlapping(plan, id).length : 0;
         return (
           <group key={id}>
-            <EventNode ev={ev} resolved={r} scale={display} onClick={() => bubbleClick(id)} highlighted={highlightId === id} selected={selectedId === id} showLabel={showLabel} mobile={mobile} cursor={cursor} together={together} />
+            <EventNode ev={ev} resolved={r} scale={display} onClick={() => bubbleClick(id)} highlighted={highlightId === id} selected={selectedId === id} showLabel={showLabel} labelBelow={labelBelow} mobile={mobile} cursor={cursor} together={together} />
             {spanVisible(r.date, display) && <UncertaintySpan resolved={r} lane={props.lanes.xOf(ev)} color={colorOf(ev)} y={0.6} scale={display} dim={!!ev.provenance} />}
           </group>
         );

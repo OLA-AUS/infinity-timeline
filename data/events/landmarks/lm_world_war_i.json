@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema/event.schema.json",
+  "id": "lm_world_war_i",
+  "title": "World War I",
+  "summary": "Global war fought mainly in Europe from 28 July 1914 until the armistice of 11 November 1918.",
+  "field": "conflict",
+  "date": {
+    "earliest": 1914.569863,
+    "latest": 1914.572603,
+    "best": 1914.571233,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wp_world_war_i"
+    ]
+  },
+  "end": {
+    "earliest": 1918.860274,
+    "latest": 1918.863014,
+    "best": 1918.861644,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wp_world_war_i"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "manual",
+    "qid": "Q361",
+    "wikipedia": "https://en.wikipedia.org/wiki/World_War_I"
+  }
+}

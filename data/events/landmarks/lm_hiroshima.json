@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/event.schema.json",
+  "id": "lm_hiroshima",
+  "title": "Atomic bombing of Hiroshima",
+  "summary": "The United States dropped an atomic bomb on Hiroshima on 6 August 1945; a second was dropped on Nagasaki on 9 August.",
+  "field": "conflict",
+  "date": {
+    "earliest": 1945.594521,
+    "latest": 1945.59726,
+    "best": 1945.59589,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wp_hiroshima"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "manual",
+    "qid": "Q703203",
+    "wikipedia": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+  }
+}

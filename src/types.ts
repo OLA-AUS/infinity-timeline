@@ -160,6 +160,11 @@ export interface TimelineEvent {
   sameAs?: string;
   /** Free tags from research, e.g. "expulsion", "geo:51.05,3.73". */
   tags?: string[];
+  /**
+   * On the landmark list (data/landmarks.json): one of the biggest events in history, shown on
+   * the full river even before it is researched. Set when the data loads, never in a data file.
+   */
+  landmark?: boolean;
   /** People involved (entity ids). Events sharing a person are related — e.g. Grandad's life. */
   peopleIds?: string[];
   /** Set only for events in a personal space. They get their own lane and stay on this device. */

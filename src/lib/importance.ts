@@ -8,11 +8,14 @@
 //              +  3 × links                (opinion charts that point at it)
 //              +  2 × sources              (distinct sources backing its date)
 //              +  4 × log2(1 + sitelinks)  (Wikipedia language editions, for Wikidata imports)
-//              + 25 if hand-picked         (curated landmark events in the seed — always shown)
+//              + 40 if a landmark          (on the landmark list, data/landmarks.json — always shown)
+//              + 25 if hand-picked         (demo events in the seed)
 //              + 25 if it is yours         (an event in one of your personal spaces — always shown)
 //
-// It measures how much there is to explore here, not how much the event "mattered" to
-// history. Changing these weights is a governance decision, like the trust weights.
+// Mostly it measures how much there is to explore here, not how much the event "mattered" to
+// history. The one exception is the short landmark list: the very biggest events (the world
+// wars, the Black Death, the Moon landing…) are shown even before anyone has researched them,
+// so the river never hides them just because nobody has argued about them here yet. Changing these weights is a governance decision, like the trust weights.
 import type { Dataset, TimelineEvent } from '../types';
 import type { Factor } from './trust';
 import type { ScaleLevel } from './timeScale';
@@ -22,7 +25,7 @@ export interface ImportanceResult {
   factors: Factor[];
 }
 
-export const IMPORTANCE_WEIGHTS = { debate: 10, link: 3, source: 2, sitelinks: 4, curated: 25, personal: 25 };
+export const IMPORTANCE_WEIGHTS = { debate: 10, link: 3, source: 2, sitelinks: 4, landmark: 40, curated: 25, personal: 25 };
 
 /**
  * The minimum importance for an event to get its own bubble at each level of the scale bar.
@@ -42,9 +45,10 @@ export function eventImportance(ev: TimelineEvent, data: Dataset, opinionLinks?:
   if (sources) factors.push({ label: `${sources} source${sources > 1 ? 's' : ''} for its date`, delta: sources * w.source });
   const sitelinks = ev.provenance?.sitelinks;
   if (sitelinks) factors.push({ label: `In ${sitelinks} Wikipedia language editions`, delta: round(Math.log2(1 + sitelinks) * w.sitelinks) });
+  if (ev.landmark) factors.push({ label: 'Landmark world event (on the landmark list)', delta: w.landmark });
   if (ev.business) factors.push({ label: 'Listed by the business itself (verified): paying never raises this', delta: 0 });
   else if (ev.space) factors.push({ label: `Your own event (${ev.space.name} personal space)`, delta: w.personal });
-  else if (!ev.provenance) factors.push({ label: 'Hand-picked landmark event', delta: w.curated });
+  else if (!ev.provenance) factors.push({ label: 'Hand-picked demo event', delta: w.curated });
   if (!factors.length) factors.push({ label: 'Nothing links here yet', delta: 0 });
   return { score: round(factors.reduce((a, f) => a + f.delta, 0)), factors };
 }
