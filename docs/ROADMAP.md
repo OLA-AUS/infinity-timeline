@@ -1,5 +1,7 @@
 # Roadmap
 
+Status marks (updated 5 Dec 2026): ✅ implemented · 🟡 partly · ⬜ not yet. Nothing has been removed from the original plan; items carry their status instead. The owner's own list of wants, with the same marks, is at the end ("Asked for by the owner").
+
 ## Phase 0 — Prototype (this repo) ✅
 - 3D river with field lanes and events; mobile "dive" mode
 - Claim map (event → topics → claims → evidence / counter-claims)
@@ -18,33 +20,56 @@
 - Static site on Render, built from `main` (GitHub Pages available as a manual alternative)
 - CONTRIBUTING.md, issue templates (bug, idea, data correction, date dispute), PR template
 
-## Phase 1 — Real data, one field
-- Pick a launch field (suggestion: WW2 & its aftermath, or history of medicine)
-- Backend: Postgres + append-only edit log + REST/GraphQL API
-- Auth (pseudonymous accounts), voting (agree vs well-sourced), edit history UI
-- Importers: Wikidata (events/entities), OpenAlex (papers, authors, funders), public enforcement records (penalties)
-- ~500 hand-checked entities and claims
+## Phase 1 — Real data, one field 🟡
+- 🟡 Pick a launch field (suggestion: WW2 & its aftermath, or history of medicine) — no single field chosen; instead researched bundles cover many contested topics (COVID, Epstein, Great Replacement, grooming gangs, Gaza, US–Israel/AIPAC, online commentators, Pizzagate…)
+- ⬜ Backend: Postgres + append-only edit log + REST/GraphQL API
+- ⬜ Auth (pseudonymous accounts), voting (agree vs well-sourced), edit history UI — voting works only as a local demo
+- 🟡 Importers: ✅ Wikidata (WW2, then all of history as streamed tiles), ✅ researched bundles (`npm run import:research`), ⬜ OpenAlex (papers, authors, funders), ⬜ public enforcement records (penalties)
+- ✅ ~500 hand-checked entities and claims — far more: thousands of researched events, ~150 topics and their claims, ~2,000 checked sources
 
 ## Personal spaces
 - ✅ Version 1: Family / Friends / Work / custom spaces stored only on the device (IndexedDB). Each is a lane beside the river that clusters, expands and links to world history; fuzzy dates; date disputes decided by evidence; story mode; mind maps and life rivers; GEDCOM import; file export / import
-- Next: end-to-end encrypted sync, invite links with viewer / contributor / editor roles, revocation, consent rules for publishing (living people hidden unless they approve; minors always private), paid encrypted media storage — see [PERSONAL_SPACES.md](PERSONAL_SPACES.md)
+- ✅ Since then: presets (Family tree · Diary · Friends · Life story · Time capsule · Memorial · Travel · House/place · Club · Research · Work · your own), family lifelines (partners join, children branch, divorce, surname colours), photos & files hub with .zip backups, sealed time-capsule letters, "open to the public N years after writing" (recorded only), "My rivers" line with a focus view
+- ⬜ Next: end-to-end encrypted sync, invite links with viewer / contributor / editor roles, revocation, consent rules for publishing (living people hidden unless they approve; minors always private), paid encrypted media storage — see [PERSONAL_SPACES.md](PERSONAL_SPACES.md)
 
-## Phase 2 — Community
-- Open editing with versioning and "view as of date"
-- Reputation per field, brigading detection, vote cluster visualisation
-- Public moderation log and appeals
+## Phase 2 — Community 🟡
+- ⬜ Open editing with versioning and "view as of date" — editing is by pull request (and "Suggest a world event" / "List your business", which open GitHub issues)
+- ⬜ Reputation per field, brigading detection, vote cluster visualisation
+- ⬜ Public moderation log and appeals
 - ✅ Topic rivers: typed, votable event links (+ Wikidata relations), relevance slider, branch points, trail breadcrumb
-- Shareable rabbit-hole trails (the trail exists; next: a shareable URL for it)
-- AI snapshot submission + reproduction workflow
+- 🟡 Shareable rabbit-hole trails (the trail exists; next: a shareable URL for it)
+- 🟡 AI snapshot submission + reproduction workflow — the viewer exists with demo data; no submission workflow
 
-## Phase 3 — Time & opinion
-- Status snapshots → automatic "swing" graphs per claim
-- External poll imports with methodology
-- Correlation tooling (lagged correlation between opinion series and events) with explicit "correlation ≠ causation" framing and causal-claim templates
+## Phase 3 — Time & opinion ⬜
+- ⬜ Status snapshots → automatic "swing" graphs per claim (the opinion chart exists with demo data)
+- 🟡 External poll imports with methodology — polls are imported by hand inside research bundles (field dates, n and wording kept), no automatic importer
+- ⬜ Correlation tooling (lagged correlation between opinion series and events) with explicit "correlation ≠ causation" framing and causal-claim templates
 
 ## Phase 4 — Scale
 - ✅ Scale bar (Full river · Period · Years · Months · Weeks · Days) with anchored, animated level changes; overlapping bubbles fan out by date and expand into nested periods with a breadcrumb, end caps and Continue; hover magnifier; importance-based level of detail; search
-- Level-of-detail *streaming* (load data per expanded period) and cosmic-time zoom
-- More fields, translations
-- Public data dumps, API for researchers
-- Governance votes on model weights
+- 🟡 Level-of-detail *streaming* (load data per expanded period) and cosmic-time zoom — ✅ streaming done (bulk import split into tiles, fetched per view, neighbours prefetched when idle); ⬜ cosmic/deep time before 3500 BCE
+- 🟡 More fields, translations — ✅ conflict, sports, viral moments and business lines added, each person choosing their lines (5 on phones, 7 on bigger screens); ⬜ translations
+- 🟡 Public data dumps, API for researchers — the data is public JSON in the repo; ⬜ no API
+- ⬜ Governance votes on model weights
+
+## Also built (not in the original phases) ✅
+- Search with "Show all N on their own river", "what's hot" lists, river lines chosen per device with "shown for now" chips
+- Fanned-out clusters: "Expand these N events" (just those events on their own river) and "Expand everything in this period"
+- Topic rivers, typed event links with votes and Explain breakdowns, date-reversal review notes
+- Wikipedia intros for imported items (credited), "Suggest a world event" (opens a reviewed GitHub issue)
+- Business rivers (docs/BUSINESSES.md): verified businesses' founding on a Business line, a 5-bubble founding map, their own river labelled as run by the business, paid links (charities free), "This business is mine" reports
+- Speed: per-tile caching, lazy relatedness graph, idle prefetch
+
+## Asked for by the owner (from the project notes), with status
+- ⬜ Rename the site to "EverRiver: An Infinity Timeline" (header and tab still say "Infinity Timeline — prototype")
+- 🟡 A human discussion and event board that records everything, including controversial and suppressed topics — recording ✅ (researched bundles), discussion and comments ⬜ (needs the backend)
+- 🟡 Accounts; a never-deleted public river; private encrypted family/diary rivers shared by explicit permission with owner-set write access; family groups run by member moderators (2+ to approve invites, a majority for deletions) — never-delete ✅ (PRs + git history), private rivers ✅ on the device only, accounts/encryption/sharing/moderators ⬜
+- ⬜ Accounts with no personal information but real-person (anti-bot) checks
+- ⬜ Legally hidden items shown with a written notice (which law, where, why) plus links to related events and discussion
+- 🟡 Images, videos, files, YouTube and journal links in both the main and private rivers — files and photos ✅ in private rivers, source links ✅ on the main river, media and YouTube on the main river ⬜
+- 🟡 Backups so nobody loses everything — private-river .zip backup/restore ✅, monthly backup prompts ⬜, admin snapshot of the public river ⬜ (the repo itself is a full copy), blockchain anchoring ⬜
+- ⬜ Per-country visibility (what's legal where), not one country's law for everyone
+- 🟡 Family trees linked across married-in families, name changes, privacy-safe discovery, scoped access requests, records opening for the dead, a copyable AI research prompt whose output can be uploaded to a person — on-device trees with GEDCOM and lifelines ✅, cross-tree linking/discovery/access/prompt ⬜
+- ⬜ Import PDF books and research articles and pull the dates out (GEDCOM only so far)
+- 🟡 Organisation rivers (schools, clubs) side by side with family groups — on-device presets ✅, public business rivers ✅, shared member-run organisation rivers ⬜
+- 🟡 Business sub: A$10/yr links, new businesses free for 6 months, email checks — links and limits ✅, payment link ⬜, 6-months-free ⬜, email checks ⬜ (backend), automatic ABN lookups ⬜ until the ABR_GUID secret is added
