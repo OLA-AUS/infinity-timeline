@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_fox_rich_retraction",
+  "title": "Fox News retracts Seth Rich story",
+  "summary": "Fox retracted its 16 May 2017 story that Seth Rich leaked DNC emails to WikiLeaks, saying it lacked 'the high degree of editorial scrutiny we require'.",
+  "field": "culture",
+  "date": {
+    "earliest": 2017.389041,
+    "latest": 2017.391781,
+    "best": 2017.390411,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_npr_fox_rich_2020"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_hack_leak"
+  ],
+  "links": [
+    {
+      "to": "pz_fox_rich_settlement",
+      "type": "led_to",
+      "note": "The lawsuit over the May 2017 article ended in settlement.",
+      "sources": [
+        "src_pz_npr_fox_rich_2020"
+      ]
+    }
+  ],
+  "place": "New York",
+  "dateNote": "Worked out from NPR's 'retracted seven days later'.",
+  "tags": [
+    "seth-rich",
+    "retraction"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

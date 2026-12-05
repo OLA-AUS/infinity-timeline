@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_ica_2017_release",
+  "title": "Declassified Intelligence Community Assessment",
+  "summary": "CIA, FBI and NSA assessed 'with high confidence' that the GRU used Guccifer 2.0 and DCLeaks.com and 'relayed material to WikiLeaks'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.013699,
+    "latest": 2017.016438,
+    "best": 2017.015068,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_ica_2017"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_hack_leak"
+  ],
+  "place": "Washington, D.C.",
+  "tags": [
+    "attribution",
+    "ica"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

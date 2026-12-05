@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_facebook_qanon_ban",
+  "title": "Facebook removes QAnon Pages, Groups and Instagram accounts",
+  "summary": "Facebook classed QAnon as dangerous and removed accounts 'representing' it even without violent content. It cited 'different forms of real world harm'.",
+  "field": "technology",
+  "date": {
+    "earliest": 2020.762295,
+    "latest": 2020.765027,
+    "best": 2020.763661,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_aljazeera_fb_2020"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "place": "Online",
+  "tags": [
+    "platform-removal",
+    "facebook"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

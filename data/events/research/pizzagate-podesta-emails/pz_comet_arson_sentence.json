@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_comet_arson_sentence",
+  "title": "Comet arsonist sentenced",
+  "summary": "Ryan Jaselskis, 24, got 48 months plus three years' supervised release for the arson and an assault on a Park Police officer. He had pleaded guilty on 17 Dec 2019.",
+  "field": "culture",
+  "date": {
+    "earliest": 2020.308743,
+    "latest": 2020.319672,
+    "best": 2020.314208,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_doj_arson_2020",
+      "src_pz_wtop_arson_2020"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "place": "Washington, D.C.",
+  "dateNote": "Date conflicts: the Washington Post says Thursday 23 Apr 2020, WTOP says 26 Apr, and DOJ's release says \"yesterday\". Plea 17 Dec 2019. Judge Timothy Kelly.",
+  "tags": [
+    "comet-ping-pong"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

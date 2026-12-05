@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_fox_rich_settlement",
+  "title": "Fox News settles with Seth Rich's parents",
+  "summary": "Fox reached a private settlement with Joel and Mary Rich over the retracted story. Neither side disclosed any payment or apology.",
+  "field": "culture",
+  "date": {
+    "earliest": 2020.896175,
+    "latest": 2020.898907,
+    "best": 2020.897541,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_npr_fox_rich_2020"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_hack_leak"
+  ],
+  "place": "New York",
+  "tags": [
+    "seth-rich"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_guccifer2_first_post",
+  "title": "Guccifer 2.0's first blog post",
+  "summary": "'Guccifer 2.0' posted 'DNC's servers hacked by a lone hacker'. The indictment alleges the GRU searched for the post's phrases on a Moscow server hours earlier.",
+  "field": "technology",
+  "date": {
+    "earliest": 2016.453552,
+    "latest": 2016.456284,
+    "best": 2016.454918,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_netyksho_indictment_2018",
+      "src_pz_doj_netyksho_pr_2018"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_hack_leak"
+  ],
+  "links": [
+    {
+      "to": "pz_wikileaks_dnc_release",
+      "type": "led_to",
+      "note": "Guccifer 2.0 allegedly sent the DNC archive on 14 Jul 2016.",
+      "sources": [
+        "src_pz_netyksho_indictment_2018"
+      ]
+    }
+  ],
+  "place": "Online",
+  "dateNote": "Paras 40-42.",
+  "tags": [
+    "guccifer-2.0"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

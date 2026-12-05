@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_pew_qanon_poll",
+  "title": "Pew survey on QAnon awareness",
+  "summary": "Pew's American Trends Panel (9,220 adults, 31 Aug-7 Sep 2020) found 47% had heard 'a lot' or 'a little' about QAnon, up from 23% in Feb-Mar. Of those aware, 57% called it 'very bad' for the country.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.663934,
+    "latest": 2020.685792,
+    "best": 2020.674863,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_pew_qanon_2020"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "place": "United States",
+  "dateNote": "Published 16 Sep and 16 Nov 2020.",
+  "tags": [
+    "poll"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

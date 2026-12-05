@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_dcleaks_launch",
+  "title": "DCLeaks.com launched (GRU persona per indictment)",
+  "summary": "The indictment alleges the conspirators launched dcleaks.com on about 8 Jun 2016 and 'falsely claimed' it was run by 'American hacktivists'.",
+  "field": "technology",
+  "date": {
+    "earliest": 2016.434426,
+    "latest": 2016.437158,
+    "best": 2016.435792,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_netyksho_indictment_2018"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_hack_leak"
+  ],
+  "place": "Online",
+  "dateNote": "Para 36.",
+  "tags": [
+    "dcleaks"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

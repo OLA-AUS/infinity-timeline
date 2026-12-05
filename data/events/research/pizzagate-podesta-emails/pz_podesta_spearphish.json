@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_podesta_spearphish",
+  "title": "GRU spearphishing email to Clinton campaign chairman (as alleged)",
+  "summary": "The indictment alleges GRU officer Lukashev sent the chairman a spoofed Google security email and 'Those instructions were followed'. It alleges over 50,000 emails were stolen on or about 21 Mar 2016.",
+  "field": "technology",
+  "date": {
+    "earliest": 2016.213115,
+    "latest": 2016.215847,
+    "best": 2016.214481,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_netyksho_indictment_2018",
+      "src_pz_doj_netyksho_pr_2018"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_hack_leak"
+  ],
+  "place": "Online",
+  "dateNote": "'On or about', indictment para 21a.",
+  "tags": [
+    "hack",
+    "podesta",
+    "allegation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  },
+  "links": [
+    {
+      "to": "pz_wikileaks_podesta_release_begins",
+      "type": "led_to",
+      "note": "Para 47 alleges the chairman's documents were transferred to Organization 1.",
+      "sources": [
+        "src_pz_netyksho_indictment_2018"
+      ]
+    }
+  ]
+}

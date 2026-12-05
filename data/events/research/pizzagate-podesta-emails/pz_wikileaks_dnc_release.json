@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_wikileaks_dnc_release",
+  "title": "WikiLeaks releases DNC emails (separate from Podesta set)",
+  "summary": "'Organization 1' released 'over 20,000 emails and other documents stolen from the DNC network', about three days before the Democratic convention. The indictment alleges it received the archive from Guccifer 2.0 on 14 Jul.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.554645,
+    "latest": 2016.557377,
+    "best": 2016.556011,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_netyksho_indictment_2018"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_hack_leak"
+  ],
+  "place": "Online",
+  "dateNote": "Paras 47-48. The DNC chair's resignation was not covered by any opened source.",
+  "tags": [
+    "wikileaks",
+    "dnc"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

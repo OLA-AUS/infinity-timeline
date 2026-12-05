@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_twitter_qanon_action",
+  "title": "Twitter enforcement action against QAnon",
+  "summary": "Twitter said it removed more than 7,000 QAnon accounts, would limit about 150,000, and labelled QAnon 'coordinated harmful activity'. This was a company decision citing 'an escalating degree of harm'.",
+  "field": "technology",
+  "date": {
+    "earliest": 2020.551913,
+    "latest": 2020.554645,
+    "best": 2020.553279,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_cnbc_twitter_2020"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "place": "Online",
+  "tags": [
+    "platform-removal",
+    "twitter"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_dhs_odni_joint_statement",
+  "title": "DHS/ODNI statement attributes email compromises to Russia",
+  "summary": "The IC 'is confident that the Russian Government directed the recent compromises' of US emails. It called the disclosures via DCLeaks, WikiLeaks and Guccifer 2.0 'consistent with' Russian-directed methods.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.765027,
+    "latest": 2016.76776,
+    "best": 2016.766393,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_dhs_odni_stmt_2016"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_hack_leak"
+  ],
+  "links": [
+    {
+      "to": "pz_wikileaks_dnc_release",
+      "type": "response_to",
+      "note": "The statement names WikiLeaks disclosures.",
+      "sources": [
+        "src_pz_dhs_odni_stmt_2016"
+      ]
+    }
+  ],
+  "place": "Washington, D.C.",
+  "dateNote": "Same day as pz_wikileaks_podesta_release_begins.",
+  "tags": [
+    "attribution"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

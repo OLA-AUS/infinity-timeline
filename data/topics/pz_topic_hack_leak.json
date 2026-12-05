@@ -5,7 +5,19 @@
   "question": "How were the Podesta emails obtained and released, and are they authentic?",
   "summary": "WikiLeaks published the emails from 7 Oct 2016. Their authenticity, the spear-phishing hack and its attribution are covered here (more in part 19b).",
   "eventIds": [
-    "pz_wikileaks_podesta_release_begins"
+    "pz_wikileaks_podesta_release_begins",
+    "pz_podesta_spearphish",
+    "pz_dcleaks_launch",
+    "pz_guccifer2_first_post",
+    "pz_wikileaks_dnc_release",
+    "pz_dhs_odni_joint_statement",
+    "pz_ica_2017_release",
+    "pz_fox_rich_retraction",
+    "pz_nation_vips_note",
+    "pz_netyksho_indictment",
+    "pz_trump_helsinki",
+    "pz_ssci_vol5",
+    "pz_fox_rich_settlement"
   ],
   "claims": [
     {
@@ -28,6 +40,480 @@
           "direction": "for",
           "relevance": 0.7,
           "note": "Verified email 2986: \"we can verify this email and most of the rest\". The pizza emails were not individually checked. (body)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_gru_hacked_podesta",
+      "text": "GRU officers spearphished the Clinton campaign chairman in March 2016, stole his emails and transferred them to WikiLeaks.",
+      "claimant": {
+        "id": "claimant_special_counsel_s_office_d_c_grand_jury",
+        "name": "Special Counsel's Office / D.C. Grand Jury",
+        "kind": "institution",
+        "description": "Prosecutors in U.S. v. Netyksho",
+        "source": "src_pz_netyksho_indictment_2018"
+      },
+      "madeAt": 2018,
+      "steelman": "Not stated by the claimant.",
+      "falsifiableBy": "Trial evidence showing a different origin of the archive; the defendants never appeared.",
+      "evidence": [
+        {
+          "id": "pz_claim_gru_hacked_podesta_ev1",
+          "sourceId": "src_pz_netyksho_indictment_2018",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Over 50,000 emails stolen. (paras 21a, 47)"
+        },
+        {
+          "id": "pz_claim_gru_hacked_podesta_ev2",
+          "sourceId": "src_pz_ica_2017",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "GRU 'relayed material to WikiLeaks'. (Key Judgments)"
+        },
+        {
+          "id": "pz_claim_gru_hacked_podesta_ev3",
+          "sourceId": "src_pz_ssci_vol5_stmt_2020",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "WikiLeaks key role. (Key Findings)"
+        },
+        {
+          "id": "pz_claim_gru_hacked_podesta_ev4",
+          "sourceId": "src_pz_murray_horton_2016",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'a leak, not a hack'. (transcript)"
+        },
+        {
+          "id": "pz_claim_gru_hacked_podesta_ev5",
+          "sourceId": "src_pz_voa_peskov_2016",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Russia 'vehemently denied'. (para 4)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_usic_confident_oct2016",
+      "parentClaimId": "pz_claim_gru_hacked_podesta",
+      "stance": "supports",
+      "text": "The IC is 'confident' the Russian government directed the compromises; only Russia's 'senior-most officials could have authorized' them.",
+      "claimant": {
+        "id": "claimant_dhs_and_odni",
+        "name": "DHS and ODNI",
+        "kind": "institution",
+        "description": "US agencies",
+        "source": "src_pz_dhs_odni_stmt_2016"
+      },
+      "madeAt": 2016,
+      "steelman": "Not stated by the claimant.",
+      "falsifiableBy": "Declassified evidence pointing to a non-state actor.",
+      "evidence": [
+        {
+          "id": "pz_claim_usic_confident_oct2016_ev1",
+          "sourceId": "src_pz_dhs_odni_stmt_2016",
+          "direction": "for",
+          "relevance": 1,
+          "note": "'We believe' wording for the senior-officials point. (para 1)"
+        },
+        {
+          "id": "pz_claim_usic_confident_oct2016_ev2",
+          "sourceId": "src_pz_voa_peskov_2016",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Kremlin denial. (para 3)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_ica_gru_high_confidence",
+      "parentClaimId": "pz_claim_gru_hacked_podesta",
+      "stance": "supports",
+      "text": "With high confidence, the GRU used Guccifer 2.0 and DCLeaks.com to release data and relayed material to WikiLeaks.",
+      "claimant": {
+        "id": "claimant_cia_fbi_and_nsa",
+        "name": "CIA, FBI and NSA",
+        "kind": "institution",
+        "description": "ICA 2017-01D",
+        "source": "src_pz_ica_2017"
+      },
+      "madeAt": 2017,
+      "steelman": "Not stated by the claimant.",
+      "falsifiableBy": "Release of the classified supporting evidence.",
+      "evidence": [
+        {
+          "id": "pz_claim_ica_gru_high_confidence_ev1",
+          "sourceId": "src_pz_ica_2017",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Full supporting information withheld. (Key Judgments)"
+        },
+        {
+          "id": "pz_claim_ica_gru_high_confidence_ev2",
+          "sourceId": "src_pz_hill_nation_note_2017",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "'only the uncorroborated assertion of intelligence officials'. (vanden Heuvel quote)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_ssci_wikileaks_knew",
+      "parentClaimId": "pz_claim_gru_hacked_podesta",
+      "stance": "refines",
+      "text": "WikiLeaks actively sought, and played, a key role in the Russian campaign and very likely knew it was assisting Russian intelligence.",
+      "claimant": {
+        "id": "claimant_senate_select_committee_on_intelligence",
+        "name": "Senate Select Committee on Intelligence",
+        "kind": "institution",
+        "description": "Bipartisan, Vol. 5",
+        "source": "src_pz_ssci_vol5_stmt_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Not stated by the claimant.",
+      "falsifiableBy": "Evidence WikiLeaks did not know who was behind Guccifer 2.0.",
+      "evidence": [
+        {
+          "id": "pz_claim_ssci_wikileaks_knew_ev1",
+          "sourceId": "src_pz_ssci_vol5_stmt_2020",
+          "direction": "for",
+          "relevance": 1,
+          "note": "'very likely knew'. (Key Findings)"
+        },
+        {
+          "id": "pz_claim_ssci_wikileaks_knew_ev2",
+          "sourceId": "src_pz_netyksho_indictment_2018",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Asked for 'anything hillary related'. (para 47a)"
+        },
+        {
+          "id": "pz_claim_ssci_wikileaks_knew_ev3",
+          "sourceId": "src_pz_murray_horton_2016",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Says the source was American. (transcript)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_guccifer_lone_hacker",
+      "parentClaimId": "pz_claim_gru_hacked_podesta",
+      "stance": "opposes",
+      "text": "A lone hacker, with 'totally no relation to the Russian government', breached the DNC.",
+      "claimant": {
+        "id": "claimant_guccifer_2_0_online_persona",
+        "name": "Guccifer 2.0 (online persona)",
+        "kind": "person",
+        "description": "Persona that the indictment alleges was GRU-run",
+        "source": "src_pz_netyksho_indictment_2018"
+      },
+      "madeAt": 2016,
+      "steelman": "A lone actor could have exploited weak DNC security.",
+      "falsifiableBy": "Server and search logs (paras 41-42).",
+      "evidence": [
+        {
+          "id": "pz_claim_guccifer_lone_hacker_ev1",
+          "sourceId": "src_pz_netyksho_indictment_2018",
+          "direction": "against",
+          "relevance": 1,
+          "note": "Known only via the indictment, which calls it false. (paras 40-46)"
+        },
+        {
+          "id": "pz_claim_guccifer_lone_hacker_ev2",
+          "sourceId": "src_pz_ica_2017",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Persona attributed to the GRU. (Key Judgments)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_assange_not_state",
+      "parentClaimId": "pz_claim_gru_hacked_podesta",
+      "stance": "opposes",
+      "text": "WikiLeaks' source for the DNC and Podesta emails was not Russia or a state party.",
+      "claimant": {
+        "id": "claimant_julian_assange",
+        "name": "Julian Assange",
+        "kind": "person",
+        "description": "WikiLeaks founder; statement as relayed by Craig Murray",
+        "source": "src_pz_murray_horton_2016"
+      },
+      "madeAt": 2016,
+      "steelman": "WikiLeaks says it never reveals its sources. A cut-out could mean Assange sincerely did not know the origin of what reached him.",
+      "falsifiableBy": "WikiLeaks submission records or proof of the GRU transfer.",
+      "evidence": [
+        {
+          "id": "pz_claim_assange_not_state_ev1",
+          "sourceId": "src_pz_murray_horton_2016",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'Assange has said very plainly that the information does not come from Russia.' (transcript)"
+        },
+        {
+          "id": "pz_claim_assange_not_state_ev2",
+          "sourceId": "src_pz_netyksho_indictment_2018",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "Alleged archive transfer. (para 47)"
+        },
+        {
+          "id": "pz_claim_assange_not_state_ev3",
+          "sourceId": "src_pz_ssci_vol5_stmt_2020",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "'very likely knew'. (Key Findings)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_kremlin_denial",
+      "parentClaimId": "pz_claim_gru_hacked_podesta",
+      "stance": "opposes",
+      "text": "The report that Putin was personally involved in the DNC hacks is 'laughable nonsense'.",
+      "claimant": {
+        "id": "claimant_dmitry_peskov",
+        "name": "Dmitry Peskov",
+        "kind": "person",
+        "description": "Kremlin spokesman",
+        "source": "src_pz_voa_peskov_2016"
+      },
+      "madeAt": 2016,
+      "steelman": "In Dec 2016 no public evidence had been released.",
+      "falsifiableBy": "Evidence of Kremlin tasking of the GRU units.",
+      "evidence": [
+        {
+          "id": "pz_claim_kremlin_denial_ev1",
+          "sourceId": "src_pz_voa_peskov_2016",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Claimant-only. (para 3)"
+        },
+        {
+          "id": "pz_claim_kremlin_denial_ev2",
+          "sourceId": "src_pz_ica_2017",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Putin 'ordered an influence campaign'. (p. 1)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_putin_helsinki_denial",
+      "parentClaimId": "pz_claim_gru_hacked_podesta",
+      "stance": "opposes",
+      "text": "Russia did not interfere ('it's not Russia').",
+      "claimant": {
+        "id": "claimant_vladimir_putin",
+        "name": "Vladimir Putin",
+        "kind": "person",
+        "description": "Russian president; denial relayed by Trump, 16 Jul 2018",
+        "source": "src_pz_politifact_helsinki_2018"
+      },
+      "madeAt": 2018,
+      "steelman": "The indictment was never tested at trial; Putin offered a joint inquiry into the 12.",
+      "falsifiableBy": "Court-tested evidence.",
+      "evidence": [
+        {
+          "id": "pz_claim_putin_helsinki_denial_ev1",
+          "sourceId": "src_pz_politifact_helsinki_2018",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Secondhand; claimant-only. (Helsinki answer)"
+        },
+        {
+          "id": "pz_claim_putin_helsinki_denial_ev2",
+          "sourceId": "src_pz_netyksho_indictment_2018",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "Names GRU units. (paras 1-2)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_murray_insider_leak",
+      "parentClaimId": "pz_claim_gru_hacked_podesta",
+      "stance": "opposes",
+      "text": "The DNC and Podesta material came from American insiders with legal access: 'a leak, not a hack'.",
+      "claimant": {
+        "id": "claimant_craig_murray",
+        "name": "Craig Murray",
+        "kind": "person",
+        "description": "Former UK ambassador; WikiLeaks associate",
+        "source": "src_pz_murray_horton_2016"
+      },
+      "madeAt": 2016,
+      "steelman": "Murray claims firsthand knowledge from a Sept 2016 Washington trip and says the two sources are separate.",
+      "falsifiableBy": "Identification of the insider, or a GRU chain of custody.",
+      "evidence": [
+        {
+          "id": "pz_claim_murray_insider_leak_ev1",
+          "sourceId": "src_pz_murray_horton_2016",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'It's an American source.' Claimant-only. (transcript)"
+        },
+        {
+          "id": "pz_claim_murray_insider_leak_ev2",
+          "sourceId": "src_pz_netyksho_indictment_2018",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "Alleged theft and transfer. (paras 21a, 29, 47)"
+        },
+        {
+          "id": "pz_claim_murray_insider_leak_ev3",
+          "sourceId": "src_pz_npr_fox_rich_2020",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Mueller: Russian-linked hackers. (para 6)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_seth_rich_leaker",
+      "parentClaimId": "pz_claim_gru_hacked_podesta",
+      "stance": "opposes",
+      "text": "DNC staffer Seth Rich leaked the DNC emails to WikiLeaks.",
+      "claimant": {
+        "id": "claimant_fox_news",
+        "name": "Fox News",
+        "kind": "publication",
+        "description": "Murdoch-controlled network; online story of 16 May 2017, later retracted",
+        "source": "src_pz_npr_fox_rich_2020"
+      },
+      "madeAt": 2017,
+      "steelman": "Rich's killing was unsolved, and the story cited a federal investigator.",
+      "falsifiableBy": "The FBI forensic report the story cited, which was never produced.",
+      "evidence": [
+        {
+          "id": "pz_claim_seth_rich_leaker_ev1",
+          "sourceId": "src_pz_npr_fox_rich_2020",
+          "direction": "against",
+          "relevance": 1,
+          "note": "Retracted; NPR says the story attributed to the investigator quotes 'he never said'. No 'for' source opened. (paras 2, 6-9)"
+        },
+        {
+          "id": "pz_claim_seth_rich_leaker_ev2",
+          "sourceId": "src_pz_netyksho_indictment_2018",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Alleged GRU transfer. (para 47)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_vips_download_speed",
+      "parentClaimId": "pz_claim_gru_hacked_podesta",
+      "stance": "opposes",
+      "text": "Metadata showing copying at about 23 MB per second implies a local USB copy, so the DNC files were an inside leak, not a hack.",
+      "claimant": {
+        "id": "claimant_veteran_intelligence_professionals_for_sanity",
+        "name": "Veteran Intelligence Professionals for Sanity",
+        "kind": "institution",
+        "description": "Former US intelligence officers; memo of 24 Jul 2017",
+        "source": "src_pz_hill_nation_note_2017"
+      },
+      "madeAt": 2017,
+      "steelman": "23 MB/s exceeds home internet speeds, and the ICA released no technical evidence.",
+      "falsifiableBy": "Business-line speeds, or evidence the copy was made after exfiltration.",
+      "evidence": [
+        {
+          "id": "pz_claim_vips_download_speed_ev1",
+          "sourceId": "src_pz_hill_nation_note_2017",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "Business lines can be 'more than five times' as fast. (paras 5-6)"
+        },
+        {
+          "id": "pz_claim_vips_download_speed_ev2",
+          "sourceId": "src_pz_hill_nation_note_2017",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "States the claim; VIPS members themselves disputed the memo. (para 4)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_nation_possibilities",
+      "parentClaimId": "pz_claim_vips_download_speed",
+      "stance": "refines",
+      "text": "The article's conclusions should have been presented 'as possibilities, not as certainties'.",
+      "claimant": {
+        "id": "claimant_katrina_vanden_heuvel",
+        "name": "Katrina vanden Heuvel",
+        "kind": "person",
+        "description": "Editor, The Nation",
+        "source": "src_pz_hill_nation_note_2017"
+      },
+      "madeAt": 2017,
+      "steelman": "Not stated by the claimant.",
+      "falsifiableBy": "N/A (a stated position).",
+      "evidence": [
+        {
+          "id": "pz_claim_nation_possibilities_ev1",
+          "sourceId": "src_pz_hill_nation_note_2017",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Editor's note. (para 3)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_trump_helsinki_doubt",
+      "parentClaimId": "pz_claim_gru_hacked_podesta",
+      "stance": "opposes",
+      "text": "'I don't see any reason why it would be' Russia.",
+      "claimant": {
+        "id": "claimant_donald_trump",
+        "name": "Donald Trump",
+        "kind": "person",
+        "description": "US president; his 2016 campaign benefited from the leaks",
+        "source": "src_pz_politifact_helsinki_2018"
+      },
+      "madeAt": 2018,
+      "steelman": "He asked why the FBI never took the DNC server.",
+      "falsifiableBy": "N/A (a stated position).",
+      "evidence": [
+        {
+          "id": "pz_claim_trump_helsinki_doubt_ev1",
+          "sourceId": "src_pz_politifact_helsinki_2018",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Verbatim. (Helsinki)"
+        },
+        {
+          "id": "pz_claim_trump_helsinki_doubt_ev2",
+          "sourceId": "src_pz_politifact_helsinki_2018",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Next day he said he meant 'wouldn't'. (Washington)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_trump_accepts_ic",
+      "parentClaimId": "pz_claim_gru_hacked_podesta",
+      "stance": "supports",
+      "text": "'I accept our intelligence community's conclusion that Russia's meddling in the 2016 election took place' ('It could be other people, also').",
+      "claimant": {
+        "id": "claimant_donald_trump",
+        "name": "Donald Trump",
+        "kind": "person",
+        "description": "US president, 17 Jul 2018",
+        "source": "src_pz_politifact_helsinki_2018"
+      },
+      "madeAt": 2018,
+      "steelman": "Not stated by the claimant.",
+      "falsifiableBy": "N/A (a stated position).",
+      "evidence": [
+        {
+          "id": "pz_claim_trump_accepts_ic_ev1",
+          "sourceId": "src_pz_politifact_helsinki_2018",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Hedged acceptance. (Washington)"
         }
       ]
     }
