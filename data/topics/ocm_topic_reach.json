@@ -10,7 +10,10 @@
     "ocm_asmongold_2m_followers",
     "ocm_bp_1m_subscribers",
     "ocm_bp_iheart_award",
-    "ocm_dropsite_cjr_profile_300k"
+    "ocm_dropsite_cjr_profile_300k",
+    "ocm_study_chen_youtube_2023",
+    "ocm_poll_pew_news_influencers_2024",
+    "ocm_poll_reuters_dnr_2025"
   ],
   "claims": [
     {
@@ -33,6 +36,93 @@
           "direction": "for",
           "relevance": 0.6,
           "note": "Reports Media Matters' July 2026 findings; no Asmongold reply cited. (Political views)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_pew_influencer_news_share",
+      "text": "21% of US adults, and 37% of under-30s, say they regularly get news from news influencers on social media.",
+      "claimant": {
+        "id": "claimant_pew_research_center",
+        "name": "Pew Research Center",
+        "kind": "institution",
+        "description": "Fact tank; this report was funded by the Pew-Knight Initiative.",
+        "source": "src_ocm_pew_news_influencers_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "A probability panel of 10,658 adults gives a credible floor for how many people regularly use creators for news, and the skew toward the young is large.",
+      "falsifiableBy": "A later probability survey with the same wording finding under-30 use well below 37%.",
+      "evidence": [
+        {
+          "id": "ocm_claim_pew_influencer_news_share_ev1",
+          "sourceId": "src_ocm_pew_news_influencers_2024",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Fielded July 15-Aug 4, 2024. (Key findings; How we did this)"
+        },
+        {
+          "id": "ocm_claim_pew_influencer_news_share_ev2",
+          "sourceId": "src_ocm_reuters_dnr_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "A separate survey also finds large weekly reach for personalities. (Key findings, bullet 2)"
+        },
+        {
+          "id": "ocm_claim_pew_influencer_news_share_ev3",
+          "sourceId": "src_ocm_dartmouth_chen_2023",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Exposure is not persuasion. (Results paragraphs)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_reuters_rogan_weekly_reach",
+      "parentClaimId": "ocm_claim_pew_influencer_news_share",
+      "stance": "supports",
+      "text": "22% of the US sample came across news or commentary from Joe Rogan in the week after the inauguration, including a disproportionate number of young men.",
+      "claimant": {
+        "id": "claimant_reuters_institute_for_the_study_of_journalism",
+        "name": "Reuters Institute for the Study of Journalism",
+        "kind": "institution",
+        "description": "Oxford centre that publishes the Digital News Report.",
+        "source": "src_ocm_reuters_dnr_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Measuring named personalities shows that single creators rival news outlets in weekly reach.",
+      "falsifiableBy": "Later DNR waves showing Rogan's US news reach falling sharply or losing its young-male skew.",
+      "evidence": [
+        {
+          "id": "ocm_claim_reuters_rogan_weekly_reach_ev1",
+          "sourceId": "src_ocm_reuters_dnr_2025",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Measures reach only. (Key findings, bullet 2)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_chen_exposure_concentrated",
+      "parentClaimId": "ocm_claim_pew_influencer_news_share",
+      "stance": "refines",
+      "text": "In 2020, only 15% of participants viewed alternative-channel videos and 6% extremist-channel videos; viewing concentrated among subscribers high in gender and racial resentment.",
+      "claimant": {
+        "id": "claimant_annie_y_chen_brendan_nyhan_jason_reifler_ronald_e_robertson_",
+        "name": "Annie Y. Chen, Brendan Nyhan, Jason Reifler, Ronald E. Robertson, Christo Wilson",
+        "kind": "person",
+        "description": "Authors of the Science Advances study.",
+        "source": "src_ocm_dartmouth_chen_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "Paired browsing and survey data indicate that demand, not the algorithm, drives extremist viewing, so reach figures overstate conversion.",
+      "falsifiableBy": "Later panel data showing substantial recommendation-driven exposure among nonsubscribers, or attitude change caused by exposure.",
+      "evidence": [
+        {
+          "id": "ocm_claim_chen_exposure_concentrated_ev1",
+          "sourceId": "src_ocm_dartmouth_chen_2023",
+          "direction": "for",
+          "relevance": 1,
+          "note": "1,100+ participants, July-Dec 2020. Nyhan says the findings 'do not exonerate the platform'. (Results paragraphs)"
         }
       ]
     }

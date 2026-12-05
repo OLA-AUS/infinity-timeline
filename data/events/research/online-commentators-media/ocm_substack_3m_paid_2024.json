@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_substack_3m_paid_2024",
+  "title": "Substack reports more than 3 million paid subscriptions",
+  "summary": "Substack told Axios it had passed 3 million paid subscriptions, up from 2 million in 2023. It takes a 10% cut.",
+  "field": "economics",
+  "date": {
+    "earliest": 2024.142077,
+    "latest": 2024.144809,
+    "best": 2024.143443,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_axios_substack_2024"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_funding"
+  ],
+  "dateNote": "Axios report date.",
+  "tags": [
+    "funding",
+    "substack"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

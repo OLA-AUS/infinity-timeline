@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_study_horta_ribeiro_2024",
+  "title": "Preprint finds deplatforming cuts online attention to influencers",
+  "summary": "Across 165 deplatforming events, the authors estimate attention to banned influencers fell 63% on Google and 43% on Wikipedia after 12 months.",
+  "field": "technology",
+  "date": {
+    "earliest": 2024.002732,
+    "latest": 2024.005464,
+    "best": 2024.004098,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_horta_ribeiro_2024"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_deplatforming"
+  ],
+  "links": [
+    {
+      "to": "ocm_study_jhaver_deplatforming_2021",
+      "type": "response_to",
+      "note": "The preprint, co-authored by Jhaver, says earlier studies were inconclusive and extends the analysis to 165 events.",
+      "sources": [
+        "src_ocm_horta_ribeiro_2024"
+      ]
+    }
+  ],
+  "dateNote": "arXiv v1.",
+  "tags": [
+    "deplatforming",
+    "study",
+    "preprint"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

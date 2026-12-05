@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_poll_gallup_trust_2026",
+  "title": "Gallup: media trust edges up to 33%",
+  "summary": "Gallup found trust in mass media at 33% in Sept 2026, mainly because Republican trust rose from 8% to 22%.",
+  "field": "culture",
+  "date": {
+    "earliest": 2026.742466,
+    "latest": 2026.745205,
+    "best": 2026.743836,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_gallup_trust_2026"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_media_trust"
+  ],
+  "place": "United States",
+  "dateNote": "Fieldwork Sept 1-17, 2026.",
+  "tags": [
+    "poll",
+    "media_trust"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

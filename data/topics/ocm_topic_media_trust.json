@@ -7,7 +7,125 @@
   "eventIds": [
     "ocm_dropsite_hamas_interviews",
     "ocm_ewaida_scahill_criticism",
-    "ocm_dropsite_bbc_berg_report"
+    "ocm_dropsite_bbc_berg_report",
+    "ocm_poll_gallup_trust_2025",
+    "ocm_poll_gallup_trust_2026",
+    "ocm_poll_pew_trust_2025",
+    "ocm_poll_reuters_dnr_2025",
+    "ocm_poll_pew_news_influencers_2024"
   ],
-  "claims": []
+  "claims": [
+    {
+      "id": "ocm_claim_gallup_trust_record_low",
+      "text": "In Sept 2025, 28% of US adults trusted newspapers, TV and radio to report the news fully, accurately and fairly, a record low. In 2023-25 pooled data, no group under 65 exceeded 28%.",
+      "claimant": {
+        "id": "claimant_gallup",
+        "name": "Gallup",
+        "kind": "institution",
+        "description": "Polling firm; the trend question dates to 1972.",
+        "source": "src_ocm_gallup_trust_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "A consistently worded long-run measure shows decline across parties and generations, consistent with audiences moving to alternatives.",
+      "falsifiableBy": "A return to 40% or higher, or evidence that the 'mass media' wording measures attitudes toward the institution rather than the outlets people use.",
+      "evidence": [
+        {
+          "id": "ocm_claim_gallup_trust_record_low_ev1",
+          "sourceId": "src_ocm_gallup_trust_2025",
+          "direction": "for",
+          "relevance": 1,
+          "note": "18-29: 28%; 30-49: 23%; 65+: 43%. (Lead; age section)"
+        },
+        {
+          "id": "ocm_claim_gallup_trust_record_low_ev2",
+          "sourceId": "src_ocm_gallup_trust_2026",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Rebounded to 33% in 2026. (Lead)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_gallup_trust_rebound_2026",
+      "parentClaimId": "ocm_claim_gallup_trust_record_low",
+      "stance": "refines",
+      "text": "Trust rose to 33% in Sept 2026, mostly because Republican trust went from 8% to 22%; Democrats were at 50% and independents at 31%.",
+      "claimant": {
+        "id": "claimant_gallup",
+        "name": "Gallup",
+        "kind": "institution",
+        "description": "Governance poll.",
+        "source": "src_ocm_gallup_trust_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "The record low may reflect partisan cycles rather than a permanent exit from legacy media.",
+      "falsifiableBy": "A 2027 reading at or below 28%.",
+      "evidence": [
+        {
+          "id": "ocm_claim_gallup_trust_rebound_2026_ev1",
+          "sourceId": "src_ocm_gallup_trust_2026",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Fieldwork ended before the White House access restrictions. (Lead; Republican section)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_pew_young_trust_parity",
+      "parentClaimId": "ocm_claim_gallup_trust_record_low",
+      "stance": "refines",
+      "text": "Under-30s trust national news organizations (51%) about as much as social media sites (50%); older groups trust national news more.",
+      "claimant": {
+        "id": "claimant_pew_research_center",
+        "name": "Pew Research Center",
+        "kind": "institution",
+        "description": "Fact tank.",
+        "source": "src_ocm_pew_trust_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Among the young, social media has reached parity with legacy outlets on trust, a precondition for creators to replace them.",
+      "falsifiableBy": "Later waves showing a clear under-30 gap in favour of national news.",
+      "evidence": [
+        {
+          "id": "ocm_claim_pew_young_trust_parity_ev1",
+          "sourceId": "src_ocm_pew_trust_2025",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Overall: national news 56%, local 70%. (Age section)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_reuters_influencer_threat",
+      "parentClaimId": "ocm_claim_gallup_trust_record_low",
+      "stance": "opposes",
+      "text": "Across markets, online influencers and personalities are seen as the biggest threat for false information (47%, tied with national politicians), while trust in news held at 40%.",
+      "claimant": {
+        "id": "claimant_reuters_institute_for_the_study_of_journalism",
+        "name": "Reuters Institute for the Study of Journalism",
+        "kind": "institution",
+        "description": "Publisher of the DNR.",
+        "source": "src_ocm_reuters_dnr_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Using creators is not the same as trusting them, and trusted news brands remain where people go to check facts.",
+      "falsifiableBy": "Surveys showing that users of specific creators trust them more than legacy outlets.",
+      "evidence": [
+        {
+          "id": "ocm_claim_reuters_influencer_threat_ev1",
+          "sourceId": "src_ocm_reuters_dnr_2025",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Cross-market aggregates. (Key findings, misinformation and trust bullets)"
+        },
+        {
+          "id": "ocm_claim_reuters_influencer_threat_ev2",
+          "sourceId": "src_ocm_pew_trust_2025",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "US under-30s trust social media at 50%. (Age section)"
+        }
+      ]
+    }
+  ]
 }

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_wapo_influencer_money_2024",
+  "title": "Washington Post maps campaign money flowing to influencers",
+  "summary": "The Post reported that the DNC and the Harris campaign had paid nearly $4 million to Village Marketing Agency since March 2023, and that no federal rule requires influencers to disclose paid political posts.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.81694,
+    "latest": 2024.819672,
+    "best": 2024.818306,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_wapo_influencer_money_2024"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_funding"
+  ],
+  "place": "United States",
+  "dateNote": "Publication date.",
+  "tags": [
+    "funding",
+    "political_ads",
+    "fec"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_poll_reuters_dnr_2025",
+  "title": "Reuters Institute Digital News Report 2025",
+  "summary": "The report found that 22% of its US sample came across Joe Rogan's news or commentary in one week, and that 47% across markets named influencers as a biggest misinformation threat.",
+  "field": "culture",
+  "date": {
+    "earliest": 2025.457534,
+    "latest": 2025.460274,
+    "best": 2025.458904,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_reuters_dnr_2025"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_media_trust",
+    "ocm_topic_reach"
+  ],
+  "dateNote": "Release date.",
+  "tags": [
+    "poll",
+    "news_influencers",
+    "trust"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}
