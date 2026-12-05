@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wmp_pvv_2023",
+  "title": "PVV becomes the largest party in the Dutch general election",
+  "summary": "Per the Kiesraad's official result, the PVV won 37 of 150 seats on a turnout of 77.7%. The rendered Kiesraad page gives seats, not the PVV vote percentage.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.890411,
+    "latest": 2023.893151,
+    "best": 2023.891781,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wmp_kiesraad_2023"
+    ]
+  },
+  "topicIds": [
+    "wmp_topic_counterwave"
+  ],
+  "place": "Netherlands",
+  "dateNote": "Result formally fixed 1 Dec and 4 Dec 2023.",
+  "tags": [
+    "netherlands",
+    "election",
+    "pvv"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-migration-politics",
+    "researchedAt": "2026-12-05"
+  }
+}

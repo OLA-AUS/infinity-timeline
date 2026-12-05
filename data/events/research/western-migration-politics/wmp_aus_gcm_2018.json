@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wmp_aus_gcm_2018",
+  "title": "Australia says it will not adopt the Global Compact for Migration",
+  "summary": "Morrison, Dutton and Payne said the Compact was 'inconsistent with our well-established policies and not in Australia's interest'. They added that it 'would risk encouraging illegal entry to Australia'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2018.887671,
+    "latest": 2018.890411,
+    "best": 2018.889041,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wmp_aus_gcm2018"
+    ]
+  },
+  "topicIds": [
+    "wmp_topic_explanations"
+  ],
+  "links": [
+    {
+      "to": "wmp_gcm_withdrawals_2018",
+      "type": "part_of",
+      "note": "Australia's announcement is one of the Oct-Dec 2018 withdrawals.",
+      "sources": [
+        "src_wmp_commons_gcm",
+        "src_wmp_aus_gcm2018"
+      ]
+    }
+  ],
+  "place": "Canberra, Australia",
+  "tags": [
+    "gcm",
+    "australia",
+    "sovereignty"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-migration-politics",
+    "researchedAt": "2026-12-05"
+  }
+}

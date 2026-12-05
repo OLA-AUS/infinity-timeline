@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wmp_gcm_marrakech_2018",
+  "title": "Global Compact for Safe, Orderly and Regular Migration adopted at Marrakech",
+  "summary": "Representatives of 164 governments adopted the GCM by acclamation at an intergovernmental conference, which agreed it would also be known as the Marrakech Compact. UN Secretary-General Guterres referred to the 'many falsehoods' said about it.",
+  "field": "politics",
+  "date": {
+    "earliest": 2018.939726,
+    "latest": 2018.942466,
+    "best": 2018.941096,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wmp_commons_gcm",
+      "src_wmp_un_ga12113"
+    ]
+  },
+  "topicIds": [
+    "wmp_topic_explanations"
+  ],
+  "links": [
+    {
+      "to": "wmp_gcm_unga_2018",
+      "type": "led_to",
+      "note": "The UNGA endorsed the text adopted at Marrakech, by recorded vote.",
+      "sources": [
+        "src_wmp_un_ga12113"
+      ]
+    }
+  ],
+  "place": "Marrakech, Morocco",
+  "tags": [
+    "gcm",
+    "un",
+    "adoption"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-migration-politics",
+    "researchedAt": "2026-12-05"
+  }
+}

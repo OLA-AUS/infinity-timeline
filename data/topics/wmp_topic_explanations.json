@@ -5,7 +5,21 @@
   "question": "Why did Western immigration politics move in similar directions?",
   "summary": "Umbrella for 16b. Only roots are seeded here: capacity/housing arguments made by governments, and selection-not-volume arguments made by scholars.",
   "eventIds": [
-    "wmp_demig_wp_2014"
+    "wmp_demig_wp_2014",
+    "wmp_gcm_us_exit_2017",
+    "wmp_gcm_hu_exit_2018",
+    "wmp_gcm_withdrawals_2018",
+    "wmp_aus_gcm_2018",
+    "wmp_gcm_marrakech_2018",
+    "wmp_be_gcm_crisis_2018",
+    "wmp_gcm_unga_2018",
+    "wmp_br_gcm_exit_2019",
+    "wmp_uksc_rwanda_2023",
+    "wmp_echr_letter_2025",
+    "wmp_berset_reply_2025",
+    "wmp_hirsi_2012",
+    "wmp_con_echr_exit_2025",
+    "wmp_a8_open_2004"
   ],
   "claims": [
     {
@@ -28,6 +42,439 @@
           "direction": "for",
           "relevance": 0.7,
           "note": "A government statement of its rationale (the claimant's own source, not independent). (Key Messages; Supplementary Information)"
+        }
+      ]
+    },
+    {
+      "id": "wmp_claim_gcm_sovereignty",
+      "text": "The Global Compact for Migration is a biased, pro-migration instrument that undercuts states' sovereign control of migration and will prompt new migratory movements.",
+      "claimant": {
+        "id": "claimant_government_of_hungary",
+        "name": "Government of Hungary",
+        "kind": "institution",
+        "description": "Hungarian delegation, UN General Assembly, 19 Dec 2018",
+        "source": "src_wmp_un_ga12113"
+      },
+      "madeAt": 2018,
+      "steelman": "Non-binding UN texts can still shape expectations, litigation and later negotiations. A text that frames migration positively and blurs the regular/irregular line could, over time, be cited against national restrictions.",
+      "falsifiableBy": "Courts or treaty bodies citing the GCM to constrain a state's migration decision, or migration increases attributable to the GCM, would support the claim. Their absence since 2018 would count against it.",
+      "evidence": [
+        {
+          "id": "wmp_claim_gcm_sovereignty_ev1",
+          "sourceId": "src_wmp_un_ga12113",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Hungary called the text 'this unbalanced, biased and pro-migration document' and said it would prompt new migratory movements (UN paraphrase). (Hungary explanation before the vote) Also: The US said border and admission decisions 'are not subject to negotiation, or review, in international instruments, or forums'. (United States explanation)"
+        },
+        {
+          "id": "wmp_claim_gcm_sovereignty_ev2",
+          "sourceId": "src_wmp_aus_gcm2018",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Australia said the Compact 'fails to adequately distinguish' illegal from lawful entrants and 'would risk encouraging illegal entry'. (para. 9-10)"
+        },
+        {
+          "id": "wmp_claim_gcm_sovereignty_ev3",
+          "sourceId": "src_wmp_commons_gcm",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The text calls itself a 'non-legally binding, cooperative framework' and affirms states' sovereign right to determine national migration policy. (Summary) Also: The Library says opposition 'was encouraged by an on-line campaign by far right and anti-immigrant activists'. (Opposition paragraph)"
+        },
+        {
+          "id": "wmp_claim_gcm_sovereignty_ev4",
+          "sourceId": "src_wmp_un_ga12113",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Espinosa said the instrument does not undermine but rather strengthens States' sovereignty (UN paraphrase). (General Assembly President)"
+        }
+      ]
+    },
+    {
+      "id": "wmp_claim_gcm_right_to_migrate",
+      "parentClaimId": "wmp_claim_gcm_sovereignty",
+      "stance": "supports",
+      "text": "The Compact waters down the distinction between legal and illegal migration and risks becoming customary law that treats migration as a right.",
+      "claimant": {
+        "id": "claimant_government_of_austria",
+        "name": "Government of Austria",
+        "kind": "institution",
+        "description": "Austrian delegation, UN General Assembly, 19 Dec 2018",
+        "source": "src_wmp_un_ga12113"
+      },
+      "madeAt": 2018,
+      "steelman": "Soft-law texts are cited by courts and NGOs as evidence of state practice. Austria's caution is about how the text may be read in future, not only what it binds today.",
+      "falsifiableBy": "Whether national or international courts cite the GCM as a reference point for migrants' entitlements.",
+      "evidence": [
+        {
+          "id": "wmp_claim_gcm_right_to_migrate_ev1",
+          "sourceId": "src_wmp_un_ga12113",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Austria said a human right to migrate 'does not exist in the Austrian legal order' and objected to the Compact becoming customary international law (UN paraphrase). (Austria explanation)"
+        },
+        {
+          "id": "wmp_claim_gcm_right_to_migrate_ev2",
+          "sourceId": "src_wmp_commons_gcm",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Louise Arbour said the GCM creates no new right to migrate and 'is not binding, as a treaty would be'. (Marrakech paragraph)"
+        },
+        {
+          "id": "wmp_claim_gcm_right_to_migrate_ev3",
+          "sourceId": "src_wmp_un_ga12113",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Said the Compact 'is not legally binding, nor does it create a right to migrate' (UN paraphrase). (Namibia for the African Group) Also: France said 'there is no right to migration' and the agreement does not create one (UN paraphrase). (France explanation)"
+        }
+      ]
+    },
+    {
+      "id": "wmp_claim_gcm_nonbinding",
+      "parentClaimId": "wmp_claim_gcm_sovereignty",
+      "stance": "opposes",
+      "text": "The Compact 'presents a non-legally binding, cooperative framework' (para. 7) that reaffirms national sovereignty and creates no new legal obligations or right to migrate.",
+      "claimant": {
+        "id": "claimant_united_nations_special_representative_for_international_migr",
+        "name": "United Nations (Special Representative for International Migration Louise Arbour)",
+        "kind": "institution",
+        "description": "UN officials and supporting states, Marrakech and New York, Dec 2018",
+        "source": "src_wmp_commons_gcm"
+      },
+      "madeAt": 2018,
+      "steelman": "The text states twice that it is non-binding, leaves the regular/irregular distinction to states, and was negotiated as a menu of policy options.",
+      "falsifiableBy": "Any binding obligation or enforcement mechanism derived from the GCM, or court rulings treating it as opinio juris.",
+      "evidence": [
+        {
+          "id": "wmp_claim_gcm_nonbinding_ev1",
+          "sourceId": "src_wmp_commons_gcm",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Quotes the text's 'non-legally binding, cooperative framework'. The para. 7 number comes from a snippet of UN document A/RES/73/195 (NOT OPENED). (Summary; Marrakech paragraph)"
+        },
+        {
+          "id": "wmp_claim_gcm_nonbinding_ev2",
+          "sourceId": "src_wmp_un_ga12113",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Said the agreement creates no new legal obligations and does not further customary law (UN paraphrase). (Denmark for Iceland, Lithuania, Malta, Netherlands)"
+        },
+        {
+          "id": "wmp_claim_gcm_nonbinding_ev3",
+          "sourceId": "src_wmp_un_ga12113",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "The US argued supporters seek to use it to build customary international law or so-called 'soft law'. (United States explanation) Also: Objected to the Compact becoming customary law or a reference point in courts. This is a concern about future effect, not a denial of its non-binding status. (Austria explanation)"
+        }
+      ]
+    },
+    {
+      "id": "wmp_claim_gcm_softlaw",
+      "parentClaimId": "wmp_claim_gcm_sovereignty",
+      "stance": "supports",
+      "text": "Supporters of the Compact, lacking support for a binding convention, are coordinating to use it as a long-term vehicle for customary international law or 'soft law' on migration.",
+      "claimant": {
+        "id": "claimant_government_of_the_united_states_trump_administration",
+        "name": "Government of the United States (Trump administration)",
+        "kind": "institution",
+        "description": "US delegation, UN General Assembly, 19 Dec 2018",
+        "source": "src_wmp_un_ga12113"
+      },
+      "madeAt": 2018,
+      "steelman": "International norms often harden incrementally through repeated soft-law references and review forums; the GCM creates an International Migration Review Forum every four years.",
+      "falsifiableBy": "Whether later UN instruments or courts treat GCM objectives as binding custom.",
+      "evidence": [
+        {
+          "id": "wmp_claim_gcm_softlaw_ev1",
+          "sourceId": "src_wmp_un_ga12113",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "The US raised the soft-law concern, and the Secretariat confirmed a review forum every four years starting in 2022. (United States explanation; Secretariat note on the Review Forum)"
+        },
+        {
+          "id": "wmp_claim_gcm_softlaw_ev2",
+          "sourceId": "src_wmp_un_ga12113",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Both stated the Compact does not seek to create customary law (UN paraphrase). (United Kingdom and New Zealand explanations)"
+        },
+        {
+          "id": "wmp_claim_gcm_softlaw_ev3",
+          "sourceId": "src_wmp_commons_gcm",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The UK welcomed the 'non-legally binding nature' and said it would not commit to new legal pathways. (UK Explanation of Position)"
+        }
+      ]
+    },
+    {
+      "id": "wmp_claim_kalergi",
+      "text": "A 'Kalergi plan' exists: a deliberate elite scheme to replace Europe's population through mass immigration.",
+      "claimant": {
+        "id": "claimant_nick_griffin",
+        "name": "Nick Griffin",
+        "kind": "person",
+        "description": "Former leader of the British National Party and MEP 2009-2014. According to Conspiracy Watch, he relayed the theory in a European Parliament intervention; PolitiFact (24 Jan 2022; search snippet only) dates it to an EP debate of 12 March 2014.",
+        "source": "src_gr_cw_kalergi"
+      },
+      "madeAt": 2014,
+      "steelman": "The non-conspiratorial core is that elites did at times adopt more open policies than majorities wanted (see wmp_claim_freeman_gap). The theory's leap to a coordinated secret plan is the contested part.",
+      "falsifiableBy": "Documentary evidence of a coordinated replacement plan. Conspiracy Watch reports that historians and the European Commission found none.",
+      "evidence": [
+        {
+          "id": "wmp_claim_kalergi_ev1",
+          "sourceId": "src_gr_cw_kalergi",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "Calls it 'a baseless anti-foreigner and antisemitic conspiracy theory' built from 'distorted quotes taken out of context'. (Introduction) Also: Says it was popularised by Holocaust denier Gerd Honsik, whose book 'Kalergi Plan' it dates to 2005 (consistent with gr_honsik_kalergi_plan_2005 on file). (Nazi Origins)"
+        },
+        {
+          "id": "wmp_claim_kalergi_ev2",
+          "sourceId": "src_gr_cw_kalergi",
+          "direction": "for",
+          "relevance": 0.1,
+          "note": "This is the proponent's own assertion as quoted by a critic, not evidence. Not reproduced. (Griffin quotation)"
+        }
+      ]
+    },
+    {
+      "id": "wmp_claim_liberal_paradox",
+      "text": "Liberal states face a 'liberal paradox': economic logic and rights push them toward openness, while the political logic of the nation-state pushes toward closure.",
+      "claimant": {
+        "id": "claimant_james_f_hollifield",
+        "name": "James F. Hollifield",
+        "kind": "person",
+        "description": "Political scientist, Southern Methodist University; 'The Emerging Migration State' (IMR 2004), building on his 1992 work",
+        "source": "src_wmp_natter2018"
+      },
+      "madeAt": 2004,
+      "steelman": "The paradox explains why politicians' rhetoric is more restrictive than the policies actually implemented: courts, treaties and markets bind governments that promise control.",
+      "falsifiableBy": "Liberal democracies sustaining large restrictive cuts without legal reversal, or illiberal states showing the same openness pattern.",
+      "evidence": [
+        {
+          "id": "wmp_claim_liberal_paradox_ev1",
+          "sourceId": "src_wmp_natter2018",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Summarises Hollifield: political logic pushes toward restriction and market logic toward openness. Notes discourse is more restrictive than implemented policy. (Introduction)"
+        },
+        {
+          "id": "wmp_claim_liberal_paradox_ev2",
+          "sourceId": "src_wmp_uksc_rwanda2023",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "A flagship elected-government removal policy was held unlawful under Article 3 ECHR and the Refugee Convention, as given effect by Parliament. (Judgment; Ground 1)"
+        },
+        {
+          "id": "wmp_claim_liberal_paradox_ev3",
+          "sourceId": "src_wmp_coe_berset2025",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "The Court was 'created by our member states, established by sovereign choice'. (para. 4)"
+        },
+        {
+          "id": "wmp_claim_liberal_paradox_ev4",
+          "sourceId": "src_wmp_natter2018",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Its 'illiberal paradox' hypothesis says autocracies can also adopt open policies, so regime type may not be the driver. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "wmp_claim_self_limited_sovereignty",
+      "parentClaimId": "wmp_claim_liberal_paradox",
+      "stance": "supports",
+      "text": "Liberal states' own national courts and rights regimes limit their power to curtail migrants' rights, a form of 'self-limited sovereignty'.",
+      "claimant": {
+        "id": "claimant_christian_joppke",
+        "name": "Christian Joppke",
+        "kind": "person",
+        "description": "Sociologist; 'Why Liberal States Accept Unwanted Immigration' (World Politics, 1998), as summarised by Natter",
+        "source": "src_wmp_natter2018"
+      },
+      "madeAt": 1998,
+      "steelman": "Constraints come from domestic courts applying laws that the states' own parliaments enacted, not from outside bodies.",
+      "falsifiableBy": "Governments overriding court rulings through legislation without political cost.",
+      "evidence": [
+        {
+          "id": "wmp_claim_self_limited_sovereignty_ev1",
+          "sourceId": "src_wmp_natter2018",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Summarises Sassen and Joppke: 'the activism of national courts' limited states' power to curtail migrants' rights. (Introduction)"
+        },
+        {
+          "id": "wmp_claim_self_limited_sovereignty_ev2",
+          "sourceId": "src_wmp_uksc_rwanda2023",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The Court applied the Human Rights Act 1998 and other statutes by which 'Parliament has given effect' to the ECHR and Refugee Convention. (Ground 1)"
+        },
+        {
+          "id": "wmp_claim_self_limited_sovereignty_ev3",
+          "sourceId": "src_wmp_echr_hirsi_pr2012",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "The Court held that high-seas interception brought the migrants within Italy's jurisdiction, limiting state border discretion."
+        }
+      ]
+    },
+    {
+      "id": "wmp_claim_courts_overreach",
+      "text": "The European Court of Human Rights has stretched the Convention in migration cases, limiting what elected governments can decide, and its interpretation should be revisited.",
+      "claimant": {
+        "id": "claimant_governments_of_italy_and_denmark_joint_letter_of_nine_states",
+        "name": "Governments of Italy and Denmark (joint letter of nine states)",
+        "kind": "institution",
+        "description": "Letter of 22 May 2025, also signed by Austria, Belgium, Czechia, Estonia, Latvia, Lithuania and Poland",
+        "source": "src_wmp_coe_berset2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Treaty texts from 1950 were not drafted with today's migration patterns in mind; evolutive interpretation by judges shifts policy choices away from voters.",
+      "falsifiableBy": "A systematic review of ECtHR migration rulings showing they apply established tests rather than expand the Convention's scope.",
+      "evidence": [
+        {
+          "id": "wmp_claim_courts_overreach_ev1",
+          "sourceId": "src_wmp_coe_berset2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Confirms the letter seeks a 'new and open-minded conversation' and that its concern 'centres on rulings in the field of migration'. (para. 1-2)"
+        },
+        {
+          "id": "wmp_claim_courts_overreach_ev2",
+          "sourceId": "src_wmp_uksc_rwanda2023",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "The kind of outcome critics cite: a government policy blocked on Article 3 grounds. The ruling rested on UK statute and evidence, not on the ECtHR. (Judgment)"
+        },
+        {
+          "id": "wmp_claim_courts_overreach_ev3",
+          "sourceId": "src_wmp_coe_berset2025",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Berset: 'The Court must not be weaponized - neither against governments, nor by them.' (para. 5)"
+        },
+        {
+          "id": "wmp_claim_courts_overreach_ev4",
+          "sourceId": "src_wmp_uksc_rwanda2023",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "The Court 'is not concerned with' the political debate and decided on evidence and 'the law as laid down by Parliament'. (Background)"
+        },
+        {
+          "id": "wmp_claim_courts_overreach_ev5",
+          "sourceId": "src_wmp_echr_hirsi_pr2012",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "The ruling rests on Article 3 risk of ill-treatment in Libya and of repatriation to Somalia or Eritrea: core non-refoulement rather than novel doctrine."
+        },
+        {
+          "id": "wmp_claim_courts_overreach_ev6",
+          "sourceId": "src_wmp_ein_con_echr2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "A major UK party adopts leaving the ECHR as a manifesto pledge."
+        }
+      ]
+    },
+    {
+      "id": "wmp_claim_con_echr_exit",
+      "parentClaimId": "wmp_claim_courts_overreach",
+      "stance": "supports",
+      "text": "The UK cannot control its borders while bound by the ECHR and the Human Rights Act, so it must leave the Convention.",
+      "claimant": {
+        "id": "claimant_kemi_badenoch",
+        "name": "Kemi Badenoch",
+        "kind": "person",
+        "description": "Leader of the UK Conservative Party",
+        "source": "src_wmp_ein_con_echr2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Strasbourg case law on Articles 3 and 8 and domestic HRA litigation have repeatedly blocked removals and offshore schemes; only exit restores parliamentary sovereignty over who is removed.",
+      "falsifiableBy": "Evidence that ECHR-based challenges account for a small share of failed removals compared with administrative capacity, returns agreements and detention limits; or that non-ECHR states with similar flows achieve no higher removal rates.",
+      "evidence": [
+        {
+          "id": "wmp_claim_con_echr_exit_ev1",
+          "sourceId": "src_wmp_ein_con_echr2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Badenoch: 'We must leave the ECHR and repeal the Human Rights Act.' Records the claim; not independent evidence of effect. (para. 2 (speech quote))"
+        },
+        {
+          "id": "wmp_claim_con_echr_exit_ev2",
+          "sourceId": "src_wmp_echr_hirsi_pr2012",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Shows ECtHR extending jurisdiction to high-seas interceptions, constraining a maritime return policy; supports the premise that the Convention binds border enforcement, not that exit is needed. (Decision of the Court)"
+        }
+      ]
+    },
+    {
+      "id": "wmp_claim_a8_policy_choice",
+      "text": "The post-2004 surge in Eastern European migration to the UK was partly the result of a political choice not to impose transitional controls, not of networks or economics alone.",
+      "claimant": {
+        "id": "claimant_migration_observatory_university_of_oxford",
+        "name": "Migration Observatory, University of Oxford",
+        "kind": "institution",
+        "description": "Research unit at COMPAS, University of Oxford",
+        "source": "src_wmp_migobs_determinants2017"
+      },
+      "madeAt": 2017,
+      "steelman": "With 12 of 15 old members restricting A8 workers, the three open states (UK, Ireland, Sweden) became the main legal destinations; this diverted flows and made EU free movement a salient, policy-made issue in Britain.",
+      "falsifiableBy": "Showing that A8 inflows to the UK in 2004-2007 were no larger, relative to population and labour demand, than to restricting states once undeclared and posted work is counted; or that Sweden, also open, saw comparable per-capita inflows.",
+      "evidence": [
+        {
+          "id": "wmp_claim_a8_policy_choice_ev1",
+          "sourceId": "src_wmp_migobs_determinants2017",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'The drastic increase in immigration from Eastern Europe was partly the consequence of a political decision.' (section 'Colonial links and networks...')"
+        }
+      ]
+    },
+    {
+      "id": "wmp_claim_pushback_deterrence",
+      "text": "Intercepting migrant boats on the high seas and returning them to Libya deters smugglers, saves lives at sea and cuts landings.",
+      "claimant": {
+        "id": "claimant_italian_ministry_of_the_interior",
+        "name": "Italian Ministry of the Interior",
+        "kind": "institution",
+        "description": "Italian government ministry; statements of the Minister of the Interior to the Senate, 25 May 2009, as reported by the ECtHR",
+        "source": "src_wmp_echr_hirsi_pr2012"
+      },
+      "madeAt": 2009,
+      "steelman": "If crossings are reliably reversed, the expected payoff of paying smugglers falls, reducing departures and deaths; Italy reported over 471 interceptions in four days in May 2009 under the bilateral agreements.",
+      "falsifiableBy": "Time series showing departures and deaths on the central Mediterranean route did not fall during 2009 push-back operations relative to comparable routes, or rose by displacement to other routes.",
+      "evidence": [
+        {
+          "id": "wmp_claim_pushback_deterrence_ev1",
+          "sourceId": "src_wmp_echr_hirsi_pr2012",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Records the minister's deterrence claim; the Grand Chamber found the policy violated Article 3 and the collective-expulsion ban, so the means was unlawful regardless of effect. (Principal facts; Decision of the Court)"
+        }
+      ]
+    },
+    {
+      "id": "wmp_claim_cis_low_immigration",
+      "text": "Current high levels of immigration make it harder to achieve better public schools, a cleaner environment, homeland security and a living wage for native and immigrant workers.",
+      "claimant": {
+        "id": "claimant_center_for_immigration_studies",
+        "name": "Center for Immigration Studies",
+        "kind": "institution",
+        "description": "US think tank; self-described 'pro-immigrant, low-immigration' research organisation founded 1985",
+        "source": "src_wmp_cis_about"
+      },
+      "madeAt": 2024,
+      "steelman": "Large inflows of lower-skilled workers can depress wages at the bottom, strain school and housing capacity in receiving areas, and raise enforcement burdens; a lower-intake system could allow better integration.",
+      "falsifiableBy": "Meta-analyses showing negligible native wage effects and no measurable school or fiscal deterioration in high-immigration US areas relative to comparable low-immigration areas.",
+      "evidence": [
+        {
+          "id": "wmp_claim_cis_low_immigration_ev1",
+          "sourceId": "src_wmp_cis_about",
+          "direction": "for",
+          "relevance": 0.2,
+          "note": "Self-statement of the organisation's research conclusion; not independent evidence. ('Who We Are', para. 5)"
         }
       ]
     }

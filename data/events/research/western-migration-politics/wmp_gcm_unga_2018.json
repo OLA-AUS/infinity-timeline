@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wmp_gcm_unga_2018",
+  "title": "UN General Assembly endorses the GCM by recorded vote, 152-5-12",
+  "summary": "The Assembly adopted draft A/73/L.66 by 152 to 5 (Czech Republic, Hungary, Israel, Poland, United States), with 12 abstentions, after the US called for a recorded vote. The Commons Library names the abstainers as Algeria, Australia, Austria, Bulgaria, Chile, Italy, Latvia, Libya, Liechtenstein, Romania, Singapore and Switzerland.",
+  "field": "politics",
+  "date": {
+    "earliest": 2018.964384,
+    "latest": 2018.967123,
+    "best": 2018.965753,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wmp_un_ga12113",
+      "src_wmp_commons_gcm"
+    ]
+  },
+  "topicIds": [
+    "wmp_topic_explanations"
+  ],
+  "place": "New York, United States",
+  "tags": [
+    "gcm",
+    "unga",
+    "vote"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-migration-politics",
+    "researchedAt": "2026-12-05"
+  }
+}

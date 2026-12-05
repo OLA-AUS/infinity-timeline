@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wmp_gcm_us_exit_2017",
+  "title": "United States announces it will not participate in the Global Compact for Migration",
+  "summary": "According to the House of Commons Library, the US said the New York Declaration was inconsistent with the Trump Administration's immigration principles and incompatible with US sovereignty.",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.915068,
+    "latest": 2018,
+    "best": 2017.957534,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_wmp_commons_gcm"
+    ]
+  },
+  "topicIds": [
+    "wmp_topic_explanations"
+  ],
+  "links": [
+    {
+      "to": "wmp_gcm_unga_2018",
+      "type": "led_to",
+      "note": "Having left the process, the US called for the recorded vote and voted against.",
+      "sources": [
+        "src_wmp_un_ga12113",
+        "src_wmp_commons_gcm"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "The source gives the month only.",
+  "tags": [
+    "gcm",
+    "withdrawal",
+    "sovereignty"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-migration-politics",
+    "researchedAt": "2026-12-05"
+  }
+}

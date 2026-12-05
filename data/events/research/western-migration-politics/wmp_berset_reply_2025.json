@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wmp_berset_reply_2025",
+  "title": "Council of Europe Secretary General responds to the nine-state letter",
+  "summary": "Alain Berset wrote that the Court 'is not an external body' and 'must not be weaponized - neither against governments, nor by them'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.391781,
+    "latest": 2025.394521,
+    "best": 2025.393151,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wmp_coe_berset2025"
+    ]
+  },
+  "topicIds": [
+    "wmp_topic_explanations"
+  ],
+  "links": [
+    {
+      "to": "wmp_echr_letter_2025",
+      "type": "response_to",
+      "note": "The Secretary General's public reply to the letter.",
+      "sources": [
+        "src_wmp_coe_berset2025"
+      ]
+    }
+  ],
+  "place": "Strasbourg, France",
+  "tags": [
+    "echr",
+    "courts",
+    "council_of_europe"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-migration-politics",
+    "researchedAt": "2026-12-05"
+  }
+}

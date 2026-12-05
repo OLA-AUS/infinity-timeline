@@ -52,6 +52,20 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "In 2025 only 30% of Americans wanted immigration decreased. (By the numbers)"
+        },
+        {
+          "id": "wmp_claim_freeman_gap_ev5",
+          "sourceId": "src_wmp_freeman1995",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Freeman's own article: the politics of immigration in liberal democracies is 'broadly expansionist and inclusive'."
+        },
+        {
+          "id": "wmp_claim_freeman_gap_ev6",
+          "sourceId": "src_wmp_natter2018",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Natter's summary of Freeman: costs diffused across the electorate, benefits concentrated among a small pool of entrepreneurs."
         }
       ]
     },
@@ -123,8 +137,54 @@
           "direction": "for",
           "relevance": 0.5,
           "note": "Opposition fell from about 2013 to the early 2020s and then reversed between 2022 and 2026. ('How have attitudes changed')"
+        },
+        {
+          "id": "wmp_claim_thermostatic_ev4",
+          "sourceId": "src_wmp_natter2018",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Discourse is more restrictive than implemented policy, a gap pattern."
         }
       ]
+    },
+    {
+      "id": "wmp_claim_client_politics",
+      "stance": "refines",
+      "text": "Immigration policy in liberal democracies follows 'client politics': benefits are concentrated among organised interests such as employers, while costs are diffuse, giving policy an expansionist bias.",
+      "claimant": {
+        "id": "claimant_gary_p_freeman",
+        "name": "Gary P. Freeman",
+        "kind": "person",
+        "description": "Political scientist, University of Texas at Austin; author of the 1995 IMR article",
+        "source": "src_wmp_freeman1995"
+      },
+      "madeAt": 1995,
+      "steelman": "Employers, universities and other users of migrant labour lobby continuously, while the costs are spread thinly across voters. Policy therefore drifts open between salience spikes.",
+      "falsifiableBy": "Case studies showing restrictive elites, not organised clients, setting policy direction (e.g. Statham & Geddes 2006 on the UK, NOT OPENED), or policy tracking opinion thermostatically.",
+      "evidence": [
+        {
+          "id": "wmp_claim_client_politics_ev1",
+          "sourceId": "src_wmp_freeman1995",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Argues the politics of immigration in liberal democracies is 'broadly expansionist and inclusive'. (Abstract)"
+        },
+        {
+          "id": "wmp_claim_client_politics_ev2",
+          "sourceId": "src_wmp_natter2018",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Summarises Freeman: costs are 'diffused among the entire electorate' while benefits are 'concentrated within a small pool of entrepreneurs'. (Introduction)"
+        },
+        {
+          "id": "wmp_claim_client_politics_ev3",
+          "sourceId": "src_wmp_natter2018",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Argues the assumed link between democracy and liberal policy 'has, however, not been tested thoroughly'. (Introduction)"
+        }
+      ],
+      "parentClaimId": "wmp_claim_freeman_gap"
     }
   ]
 }

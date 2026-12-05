@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wmp_gcm_withdrawals_2018",
+  "title": "Further governments say they will not join the GCM",
+  "summary": "Between October and December 2018, Austria, Bulgaria, the Czech Republic, Slovakia, Poland, Australia and Israel indicated they would not participate, according to the House of Commons Library. Switzerland and Italy said they would abstain pending parliamentary decisions.",
+  "field": "politics",
+  "date": {
+    "earliest": 2018.747945,
+    "latest": 2019,
+    "best": 2018.873973,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_wmp_commons_gcm"
+    ]
+  },
+  "topicIds": [
+    "wmp_topic_explanations"
+  ],
+  "links": [
+    {
+      "to": "wmp_gcm_unga_2018",
+      "type": "led_to",
+      "note": "Of the governments that withdrew, the Czech Republic, Poland and Israel voted against, while Austria, Australia and Bulgaria abstained.",
+      "sources": [
+        "src_wmp_commons_gcm"
+      ]
+    }
+  ],
+  "place": "Multiple countries",
+  "dateNote": "A range of announcements over Oct-Dec 2018.",
+  "tags": [
+    "gcm",
+    "withdrawal"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-migration-politics",
+    "researchedAt": "2026-12-05"
+  }
+}
