@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_study_jhaver_deplatforming_2021",
+  "title": "CSCW study of deplatforming Alex Jones, Milo Yiannopoulos and Owen Benjamin",
+  "summary": "Jhaver et al. found that posts about the three influencers fell by 91.77% on average after their Twitter bans, and that supporters' toxicity fell.",
+  "field": "technology",
+  "date": {
+    "earliest": 2021.747945,
+    "latest": 2021.832877,
+    "best": 2021.790411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ocm_jhaver_blog_2021"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_deplatforming"
+  ],
+  "place": "United States",
+  "dateNote": "CSCW2 issue dated October 2021.",
+  "tags": [
+    "deplatforming",
+    "twitter",
+    "study"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

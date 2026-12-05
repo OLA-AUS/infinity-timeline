@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_clc_influencer_petition_2025",
+  "title": "Campaign Legal Center petitions FEC for influencer ad disclaimers",
+  "summary": "CLC asked the FEC to require disclaimers on political content that influencers create or promote for a fee.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.808219,
+    "latest": 2025.810959,
+    "best": 2025.809589,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_clc_petition_2025"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_funding"
+  ],
+  "links": [
+    {
+      "to": "ocm_poll_pew_news_influencers_2024",
+      "type": "response_to",
+      "note": "The petition cites Pew's 37% under-30 figure.",
+      "sources": [
+        "src_ocm_clc_petition_2025"
+      ]
+    },
+    {
+      "to": "ocm_wapo_influencer_money_2024",
+      "type": "response_to",
+      "note": "The petition cites the Post's reporting.",
+      "sources": [
+        "src_ocm_clc_petition_2025"
+      ]
+    }
+  ],
+  "place": "Washington, DC, United States",
+  "dateNote": "Petition date.",
+  "tags": [
+    "funding",
+    "fec",
+    "disclosure"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

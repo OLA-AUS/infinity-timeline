@@ -12,7 +12,12 @@
     "ocm_bp_launch",
     "ocm_osf_grant_dropsite",
     "ocm_dropsite_soon_shiong_publisher",
-    "ocm_dropsite_cjr_profile_300k"
+    "ocm_dropsite_cjr_profile_300k",
+    "ocm_tenet_indictment_2024",
+    "ocm_substack_3m_paid_2024",
+    "ocm_rumble_10k_fy2025",
+    "ocm_wapo_influencer_money_2024",
+    "ocm_clc_influencer_petition_2025"
   ],
   "claims": [
     {
@@ -95,6 +100,182 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Startup funding from The Intercept; $250,000 OSF grant via fiscal sponsor (Free Beacon). (Funding)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_substack_paid_growth",
+      "text": "More than 3 million customers paid for Substack newsletters in Feb 2024, up from 2 million in 2023 and 1 million in 2021; Substack keeps 10%. Music Ally reports that on March 11, 2025 Substack said it had passed 5 million paid subscriptions, citing head of writer relations Sophia Efthimiatou.",
+      "claimant": {
+        "id": "claimant_substack_hamish_mckenzie_sachin_monga",
+        "name": "Substack (Hamish McKenzie, Sachin Monga)",
+        "kind": "institution",
+        "description": "Newsletter platform; figures from a note shared with Axios.",
+        "source": "src_ocm_axios_substack_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Reader payments let commentators earn without advertisers or patrons, which supports their claims to independence.",
+      "falsifiableBy": "Audited data showing payments concentrated in a few writers, or double-counted subscriptions.",
+      "evidence": [
+        {
+          "id": "ocm_claim_substack_paid_growth_ev1",
+          "sourceId": "src_ocm_axios_substack_2024",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Self-reported; counts subscriptions, not unique payers. (Lead; Details)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_rumble_min_guarantees",
+      "parentClaimId": "ocm_claim_substack_paid_growth",
+      "stance": "refines",
+      "text": "Rumble pays a limited number of creators minimum guaranteed earnings, equity and cash, with $45 million in minimum content commitments as of Dec 31, 2025.",
+      "claimant": {
+        "id": "claimant_rumble_inc",
+        "name": "Rumble Inc.",
+        "kind": "institution",
+        "description": "Video platform; statement in its Form 10-K.",
+        "source": "src_ocm_rumble_10k_fy2025"
+      },
+      "madeAt": 2026,
+      "steelman": "Guarantees are ordinary content licensing that let creators leave platforms they see as hostile.",
+      "falsifiableBy": "Filings tying the guarantees to viewpoints.",
+      "evidence": [
+        {
+          "id": "ocm_claim_rumble_min_guarantees_ev1",
+          "sourceId": "src_ocm_rumble_10k_fy2025",
+          "direction": "for",
+          "relevance": 1,
+          "note": "This is platform 'paid', not 'sponsored'. No creators are named. (Item 1 / Item 1A (search-indexed text))"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_doj_rt_tenet_funding",
+      "parentClaimId": "ocm_claim_substack_paid_growth",
+      "stance": "refines",
+      "text": "RT covertly deployed nearly $10 million to finance and direct a Tennessee content company; about $9.7 million in wires was nearly 90% of its deposits.",
+      "claimant": {
+        "id": "claimant_us_attorney_s_office_sdny",
+        "name": "US Attorney's Office, SDNY",
+        "kind": "institution",
+        "description": "Federal prosecutors; these are allegations.",
+        "source": "src_ocm_doj_tenet_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Undisclosed foreign money can sit behind content that looks independent.",
+      "falsifiableBy": "Court findings rejecting the allegations.",
+      "evidence": [
+        {
+          "id": "ocm_claim_doj_rt_tenet_funding_ev1",
+          "sourceId": "src_ocm_doj_tenet_2024",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Monaco said RT 'co-opted online commentators'. No commentators are named. ('As alleged' section)"
+        },
+        {
+          "id": "ocm_claim_doj_rt_tenet_funding_ev2",
+          "sourceId": "src_ocm_wapo_influencer_money_2024",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "The Post repeats the allegation. (Propaganda-risk paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_wapo_influencer_payments",
+      "parentClaimId": "ocm_claim_substack_paid_growth",
+      "stance": "refines",
+      "text": "Campaigns pay influencers mostly through agencies and PACs, with no federal rule requiring influencers to disclose paid political posts; the DNC and Harris campaign paid nearly $4 million to Village Marketing Agency.",
+      "claimant": {
+        "id": "claimant_the_washington_post",
+        "name": "The Washington Post",
+        "kind": "publication",
+        "description": "Newspaper; analysis of FEC expenditures.",
+        "source": "src_ocm_wapo_influencer_money_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Political 'sponsored' content can look organic to viewers.",
+      "falsifiableBy": "Evidence that most such posts carry disclosures; People First claimed 97% of its posts did.",
+      "evidence": [
+        {
+          "id": "ocm_claim_wapo_influencer_payments_ev1",
+          "sourceId": "src_ocm_wapo_influencer_money_2024",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Payments went to vendors. The Trump campaign's no-direct-pay claim comes from an anonymous source. (Village Marketing and FEC paragraphs)"
+        },
+        {
+          "id": "ocm_claim_wapo_influencer_payments_ev2",
+          "sourceId": "src_ocm_clc_petition_2025",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Cites $2.5M+ in Harris campaign spending on three agencies. (pp. 3-4)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_clc_disclaimer_rule",
+      "parentClaimId": "ocm_claim_wapo_influencer_payments",
+      "stance": "supports",
+      "text": "The FEC should require paid influencer political content to carry disclaimers saying who paid.",
+      "claimant": {
+        "id": "claimant_campaign_legal_center",
+        "name": "Campaign Legal Center",
+        "kind": "institution",
+        "description": "Campaign-finance advocacy nonprofit.",
+        "source": "src_ocm_clc_petition_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "TV-ad disclaimer rules should apply when campaigns pay creators, because voters have a right to know who paid.",
+      "falsifiableBy": "Evidence that expenditure reports already let voters trace paid posts.",
+      "evidence": [
+        {
+          "id": "ocm_claim_clc_disclaimer_rule_ev1",
+          "sourceId": "src_ocm_clc_petition_2025",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Advocacy document. (pp. 1-2)"
+        },
+        {
+          "id": "ocm_claim_clc_disclaimer_rule_ev2",
+          "sourceId": "src_ocm_wapo_influencer_money_2024",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "First Amendment objection. (Cooksey quotes)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_cooksey_against_regulation",
+      "parentClaimId": "ocm_claim_clc_disclaimer_rule",
+      "stance": "opposes",
+      "text": "Regulating influencer political speech is impractical; 'political speech is entitled to a higher level of protection under the First Amendment than commercial speech'.",
+      "claimant": {
+        "id": "claimant_sean_cooksey",
+        "name": "Sean Cooksey",
+        "kind": "person",
+        "description": "Republican FEC chair at the time of the interview.",
+        "source": "src_ocm_wapo_influencer_money_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Mandates on individual creators chill small-scale speech, and campaign-level reporting already exists.",
+      "falsifiableBy": "Evidence from states with influencer-disclosure rules (e.g., Texas) of workable enforcement without chilling speech.",
+      "evidence": [
+        {
+          "id": "ocm_claim_cooksey_against_regulation_ev1",
+          "sourceId": "src_ocm_wapo_influencer_money_2024",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Citizens United (the group) made similar arguments. (Cooksey interview)"
+        },
+        {
+          "id": "ocm_claim_cooksey_against_regulation_ev2",
+          "sourceId": "src_ocm_clc_petition_2025",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Argues FECA already authorises disclaimers. (pp. 1-3)"
         }
       ]
     }

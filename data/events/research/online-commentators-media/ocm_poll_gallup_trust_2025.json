@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_poll_gallup_trust_2025",
+  "title": "Gallup records 28% trust in mass media, a record low",
+  "summary": "Gallup found 28% of US adults trusted the mass media a great deal or a fair amount, down from 31%; Republicans were at 8%.",
+  "field": "culture",
+  "date": {
+    "earliest": 2025.750685,
+    "latest": 2025.753425,
+    "best": 2025.752055,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_gallup_trust_2025"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_media_trust"
+  ],
+  "place": "United States",
+  "dateNote": "Fieldwork Sept 2-16, 2025.",
+  "tags": [
+    "poll",
+    "media_trust"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

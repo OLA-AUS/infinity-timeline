@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_poll_pew_news_influencers_2024",
+  "title": "Pew releases 'America's News Influencers'",
+  "summary": "The Pew-Knight report found that 21% of US adults, and 37% of under-30s, regularly get news from influencers on social media.",
+  "field": "culture",
+  "date": {
+    "earliest": 2024.879781,
+    "latest": 2024.882514,
+    "best": 2024.881148,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_pew_news_influencers_2024"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_media_trust",
+    "ocm_topic_reach"
+  ],
+  "place": "United States",
+  "dateNote": "Fielded July 15-Aug 4, 2024.",
+  "tags": [
+    "poll",
+    "news_influencers",
+    "youth"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

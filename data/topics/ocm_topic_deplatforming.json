@@ -15,7 +15,12 @@
     "ocm_asmongold_twitch_suspension_2024",
     "ocm_asmongold_april_2026_ban",
     "ocm_asmongold_ceuta_suspension_2026",
-    "ocm_instagram_removes_dropsite_interview"
+    "ocm_instagram_removes_dropsite_interview",
+    "ocm_study_chandrasekharan_reddit_2017",
+    "ocm_study_ali_websci_2021",
+    "ocm_study_jhaver_deplatforming_2021",
+    "ocm_study_horta_ribeiro_2024",
+    "ocm_study_mccabe_nature_2024"
   ],
   "claims": [
     {
@@ -52,6 +57,164 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "Breakthrough came where 'moderation had eased', implying moderation had constrained him. (Bid for Mainstream Legitimacy)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_jhaver_deplatform_reduces",
+      "text": "Banning Alex Jones, Milo Yiannopoulos and Owen Benjamin from Twitter cut posts about them by 91.77% on average and reduced supporters' activity (12.59%) and toxicity (5.84%).",
+      "claimant": {
+        "id": "claimant_shagun_jhaver_christian_boylston_diyi_yang_amy_bruckman",
+        "name": "Shagun Jhaver, Christian Boylston, Diyi Yang, Amy Bruckman",
+        "kind": "person",
+        "description": "Authors of the CSCW 2021 study.",
+        "source": "src_ocm_jhaver_blog_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "Interrupted time series on 49M tweets, with bans at different dates, rules out a platform-wide coincidence.",
+      "falsifiableBy": "Cross-platform data showing total attention, including migration, did not fall.",
+      "evidence": [
+        {
+          "id": "ocm_claim_jhaver_deplatform_reduces_ev1",
+          "sourceId": "src_ocm_jhaver_blog_2021",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Unique users posting about them fell 89.51%. (Results)"
+        },
+        {
+          "id": "ocm_claim_jhaver_deplatform_reduces_ev2",
+          "sourceId": "src_ocm_jhaver_blog_2021",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Some ideas grew more prevalent; a small group of supporters became more toxic. (Paragraph 'deplatforming increased the prevalence')"
+        },
+        {
+          "id": "ocm_claim_jhaver_deplatform_reduces_ev3",
+          "sourceId": "src_ocm_horta_ribeiro_2024",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Platform-agnostic attention also falls. (Abstract)"
+        },
+        {
+          "id": "ocm_claim_jhaver_deplatform_reduces_ev4",
+          "sourceId": "src_ocm_ali_websci_2021",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Bannees became more toxic on Gab. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_chandrasekharan_reddit_ban",
+      "parentClaimId": "ocm_claim_jhaver_deplatform_reduces",
+      "stance": "supports",
+      "text": "Reddit's 2015 ban 'worked': users who stayed cut hate-word use by over 80%, and subreddits that received migrants saw no rise in hate speech.",
+      "claimant": {
+        "id": "claimant_eshwar_chandrasekharan",
+        "name": "Eshwar Chandrasekharan",
+        "kind": "person",
+        "description": "Lead author, with Pavalanathan, Srinivasan, Glynn, Eisenstein and Gilbert.",
+        "source": "src_ocm_chandrasekharan_blog_2018"
+      },
+      "madeAt": 2017,
+      "steelman": "Causal methods on 100M+ posts with matched controls show the ban reduced hate speech without spreading it.",
+      "falsifiableBy": "Evidence of off-Reddit hate speech that outweighs the on-site drop.",
+      "evidence": [
+        {
+          "id": "ocm_claim_chandrasekharan_reddit_ban_ev1",
+          "sourceId": "src_ocm_chandrasekharan_blog_2018",
+          "direction": "for",
+          "relevance": 1,
+          "note": "On-Reddit effects only. The authors limit the result to 'small, specific groups'. (User-level and community-level sections)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_mccabe_spillover",
+      "parentClaimId": "ocm_claim_jhaver_deplatform_reduces",
+      "stance": "supports",
+      "text": "Twitter's post-January 6 ban of more than 70,000 accounts reduced misinformation sharing by followers who stayed. In a panel of about 550,000 users checked against voter registration records, the roughly 600 'super sharers' (the top 0.1% of misinformation sharers) fell by more than half, per the UC Riverside release.",
+      "claimant": {
+        "id": "claimant_stefan_d_mccabe_diogo_ferrari_jon_green_david_m_j_lazer_kevi",
+        "name": "Stefan D. McCabe, Diogo Ferrari, Jon Green, David M. J. Lazer, Kevin M. Esterling",
+        "kind": "person",
+        "description": "Authors of the Nature study.",
+        "source": "src_ocm_ucr_mccabe_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "A voter-matched panel of about 550,000 users captures spillover onto people who were not banned.",
+      "falsifiableBy": "Reanalysis attributing the drop to other events around Jan 6.",
+      "evidence": [
+        {
+          "id": "ocm_claim_mccabe_spillover_ev1",
+          "sourceId": "src_ocm_ucr_mccabe_2024",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Esterling: 'There was a spillover effect.' QAnon sharers fell from about 650 to about 200. (Release body)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_horta_ribeiro_attention_drop",
+      "parentClaimId": "ocm_claim_jhaver_deplatform_reduces",
+      "stance": "supports",
+      "text": "Across 165 deplatforming events, attention to banned influencers fell an estimated 63% on Google and 43% on Wikipedia after 12 months, for temporary and permanent bans alike.",
+      "claimant": {
+        "id": "claimant_manoel_horta_ribeiro_shagun_jhaver_jordi_cluet_i_martinell_m",
+        "name": "Manoel Horta Ribeiro, Shagun Jhaver, Jordi Cluet i Martinell, Marie Reignier-Tayar, Robert West",
+        "kind": "person",
+        "description": "Authors of the preprint.",
+        "source": "src_ocm_horta_ribeiro_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Platform-agnostic measures answer the objection that banned influencers simply move elsewhere.",
+      "falsifiableBy": "Evidence that the measures miss audiences gained on alternative platforms such as Rumble or Telegram.",
+      "evidence": [
+        {
+          "id": "ocm_claim_horta_ribeiro_attention_drop_ev1",
+          "sourceId": "src_ocm_horta_ribeiro_2024",
+          "direction": "for",
+          "relevance": 1,
+          "note": "95% CIs: [-75%,-46%] and [-57%,-24%]. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_ali_migration_toxicity",
+      "parentClaimId": "ocm_claim_jhaver_deplatform_reduces",
+      "stance": "opposes",
+      "text": "Users banned on Twitter or Reddit show increased activity and toxicity on Gab, although their potential audience decreases.",
+      "claimant": {
+        "id": "claimant_shiza_ali_mohammad_hammas_saeed_esraa_aldreabi_jeremy_blackb",
+        "name": "Shiza Ali, Mohammad Hammas Saeed, Esraa Aldreabi, Jeremy Blackburn, Emiliano De Cristofaro, Savvas Zannettou, Gianluca Stringhini",
+        "kind": "person",
+        "description": "Authors of the WebSci '21 paper.",
+        "source": "src_ocm_ali_websci_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "Counting only the banning platform hides the costs, because a smaller audience on a laxer site can be a more extreme one.",
+      "falsifiableBy": "Linked-account studies finding no rise in toxicity or harm after migration.",
+      "evidence": [
+        {
+          "id": "ocm_claim_ali_migration_toxicity_ev1",
+          "sourceId": "src_ocm_ali_websci_2021",
+          "direction": "for",
+          "relevance": 1,
+          "note": "The authors warn of 'potential adverse effects of banning users'. (Abstract)"
+        },
+        {
+          "id": "ocm_claim_ali_migration_toxicity_ev2",
+          "sourceId": "src_ocm_horta_ribeiro_2024",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Overall attention still falls. (Abstract)"
+        },
+        {
+          "id": "ocm_claim_ali_migration_toxicity_ev3",
+          "sourceId": "src_ocm_jhaver_blog_2021",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "On-platform supporter toxicity fell. (Results)"
         }
       ]
     }

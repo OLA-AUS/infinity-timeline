@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_study_mccabe_nature_2024",
+  "title": "Nature study on Twitter's post-January 6 deplatforming",
+  "summary": "McCabe et al. reported that Twitter's ban of more than 70,000 accounts reduced misinformation sharing by remaining users who had followed them.",
+  "field": "technology",
+  "date": {
+    "earliest": 2024.42623,
+    "latest": 2024.428962,
+    "best": 2024.427596,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_ucr_mccabe_2024"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_deplatforming"
+  ],
+  "place": "United States",
+  "dateNote": "Nature publication date per the UCR release.",
+  "tags": [
+    "deplatforming",
+    "misinformation",
+    "study"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_study_ali_websci_2021",
+  "title": "WebSci study tracks Twitter and Reddit bannees on Gab",
+  "summary": "Ali et al. found that users banned on Twitter or Reddit became more active and toxic on Gab, while their potential audience shrank.",
+  "field": "technology",
+  "date": {
+    "earliest": 2021,
+    "latest": 2022,
+    "best": 2021.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ocm_ali_websci_2021"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_deplatforming"
+  ],
+  "dateNote": "WebSci '21. A snippet gave June 21, 2021; unverified.",
+  "tags": [
+    "deplatforming",
+    "gab",
+    "study"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

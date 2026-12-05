@@ -1,0 +1,687 @@
+{
+  "bundle": "online-commentators-media",
+  "researchedAt": "2026-12-05",
+  "scope": "delta 23c: polls and studies on commentator reach, deplatforming effects, trust in legacy versus online media, and how creators are funded, paid or sponsored.",
+  "sources": [
+    {
+      "id": "src_ocm_pew_news_influencers_2024",
+      "title": "America's News Influencers",
+      "type": "primary_document",
+      "authors": [
+        "Galen Stocking",
+        "Luxuan Wang",
+        "Michael Lipka",
+        "Katerina Eva Matsa",
+        "Regina Widjaya",
+        "Emily Tomasik",
+        "Jacob Liedke"
+      ],
+      "publisher": "Pew Research Center",
+      "publishedAt": 2024,
+      "url": "https://www.pewresearch.org/journalism/2024/11/18/americas-news-influencers/",
+      "isbn": null,
+      "doi": null,
+      "funders": [
+        "The Pew Charitable Trusts",
+        "John S. and James L. Knight Foundation"
+      ],
+      "notes": "ATP survey July 15-Aug 4, 2024, n=10,658. 500 influencers with 100,000+ followers; 104,786 posts analysed."
+    },
+    {
+      "id": "src_ocm_gallup_trust_2025",
+      "title": "Trust in Media at New Low of 28% in U.S.",
+      "type": "primary_document",
+      "authors": [
+        "Megan Brenan"
+      ],
+      "publisher": "Gallup",
+      "publishedAt": 2025,
+      "url": "https://news.gallup.com/poll/695762/trust-media-new-low.aspx",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Phone poll by ReconMR, Sept 2-16, 2025, n=1,000, +/-4. No external funder named."
+    },
+    {
+      "id": "src_ocm_gallup_trust_2026",
+      "title": "U.S. Media Trust: Edges Up From Record Low",
+      "type": "primary_document",
+      "authors": [
+        "Lydia Saad"
+      ],
+      "publisher": "Gallup",
+      "publishedAt": 2026,
+      "url": "https://news.gallup.com/poll/714938/trust-news-media-edges-slightly-higher.aspx",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Governance poll, phone, Sept 1-17, 2026, n=1,000, +/-4."
+    },
+    {
+      "id": "src_ocm_pew_trust_2025",
+      "title": "How Americans' trust in information from news organizations and social media sites has changed over time",
+      "type": "primary_document",
+      "authors": [],
+      "publisher": "Pew Research Center",
+      "publishedAt": 2025,
+      "url": "https://www.pewresearch.org/short-reads/2025/10/29/how-americans-trust-in-information-from-news-organizations-and-social-media-sites-has-changed-over-time/",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Oct 29, 2025 text rendered. Field dates and n were not in the rendered text. The same address now opens Pew's 2 Nov 2026 update (per the research reply, not opened): national news 62%, local 75%, social media 38%."
+    },
+    {
+      "id": "src_ocm_reuters_dnr_2025",
+      "title": "Overview and key findings of the 2025 Digital News Report",
+      "type": "primary_document",
+      "authors": [
+        "Nic Newman"
+      ],
+      "publisher": "Reuters Institute for the Study of Journalism",
+      "publishedAt": 2025,
+      "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/dnr-executive-summary",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "June 17, 2025. Covers 48 markets. Funders not listed in the summary."
+    },
+    {
+      "id": "src_ocm_dartmouth_chen_2023",
+      "title": "Subscriptions Drive Views of Extremist Videos on YouTube",
+      "type": "primary_document",
+      "authors": [],
+      "publisher": "Dartmouth College",
+      "publishedAt": 2023,
+      "url": "https://home.dartmouth.edu/news/2023/09/subscriptions-drive-views-extremist-videos-youtube",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Release on Chen, Nyhan, Reifler, Robertson and Wilson, Science Advances 2023, doi 10.1126/sciadv.add8080."
+    },
+    {
+      "id": "src_ocm_jhaver_blog_2021",
+      "title": "Evaluating the Effectiveness of Deplatforming as a Moderation Strategy on Twitter",
+      "type": "primary_document",
+      "authors": [
+        "Shagun Jhaver"
+      ],
+      "publisher": "Medium (author summary)",
+      "publishedAt": 2021,
+      "url": "https://medium.com/%40shagunjhaver/evaluating-the-effectiveness-of-deplatforming-as-a-moderation-strategy-on-twitter-39a4265ccbe4",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Summary of Jhaver, Boylston, Yang and Bruckman, Proc. ACM HCI 5 CSCW2 Art. 381, doi 10.1145/3479525."
+    },
+    {
+      "id": "src_ocm_chandrasekharan_blog_2018",
+      "title": "You Can't Stay Here: The Efficacy of Reddit's 2015 Ban Examined Through Hate Speech",
+      "type": "primary_document",
+      "authors": [
+        "Eshwar Chandrasekharan"
+      ],
+      "publisher": "ACM CSCW (Medium)",
+      "publishedAt": 2018,
+      "url": "https://medium.com/acm-cscw/you-cant-stay-here-the-efficacy-of-reddit-s-2015-ban-examined-through-hate-speech-93f22b140f26",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Author summary of the CSCW 2017 paper, doi 10.1145/3134666."
+    },
+    {
+      "id": "src_ocm_ucr_mccabe_2024",
+      "title": "Banning false information traffickers online improved public discourse",
+      "type": "primary_document",
+      "authors": [],
+      "publisher": "UC Riverside via EurekAlert",
+      "publishedAt": 2024,
+      "url": "https://www.eurekalert.org/news-releases/1047128",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Release on McCabe, Ferrari, Green, Lazer and Esterling, Nature 630:132-140, doi 10.1038/s41586-024-07524-8. COI: none."
+    },
+    {
+      "id": "src_ocm_ali_websci_2021",
+      "title": "Understanding the Effect of Deplatforming on Social Networks",
+      "type": "peer_reviewed",
+      "authors": [
+        "Shiza Ali",
+        "Mohammad Hammas Saeed",
+        "Esraa Aldreabi",
+        "Jeremy Blackburn",
+        "Emiliano De Cristofaro",
+        "Savvas Zannettou",
+        "Gianluca Stringhini"
+      ],
+      "publisher": "ACM WebSci '21 (UCL Discovery)",
+      "publishedAt": 2021,
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10131747/",
+      "isbn": "978-1-4503-8330-1",
+      "doi": "10.1145/3447535.3462637",
+      "funders": [],
+      "notes": "Abstract rendered; pp. 187-195."
+    },
+    {
+      "id": "src_ocm_horta_ribeiro_2024",
+      "title": "Deplatforming Norm-Violating Influencers on Social Media Reduces Overall Online Attention Toward Them",
+      "type": "preprint",
+      "authors": [
+        "Manoel Horta Ribeiro",
+        "Shagun Jhaver",
+        "Jordi Cluet i Martinell",
+        "Marie Reignier-Tayar",
+        "Robert West"
+      ],
+      "publisher": "arXiv",
+      "publishedAt": 2024,
+      "url": "https://arxiv.org/abs/2401.01253",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "v1 dated Jan 2, 2024. The later ACM version (doi 10.1145/3710960) was seen only in a snippet."
+    },
+    {
+      "id": "src_ocm_doj_tenet_2024",
+      "title": "Two RT Employees Indicted For Covertly Funding And Directing U.S. Company That Published Thousands Of Videos In Furtherance Of Russian Interests",
+      "type": "primary_document",
+      "authors": [],
+      "publisher": "US Attorney's Office, SDNY",
+      "publishedAt": 2024,
+      "url": "https://www.justice.gov/usao-sdny/pr/two-rt-employees-indicted-covertly-funding-and-directing-us-company-published",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Sept 4, 2024. Allegations only; names no commentators."
+    },
+    {
+      "id": "src_ocm_rumble_10k_fy2025",
+      "title": "Rumble Inc. Form 10-K for fiscal year 2025",
+      "type": "primary_document",
+      "authors": [],
+      "publisher": "Rumble Inc. / US SEC",
+      "publishedAt": 2026,
+      "url": "https://www.sec.gov/Archives/edgar/data/1830081/000121390026047256/ea0287342-03.pdf",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "The cover rendered. The creator-guarantee passage came from the search-indexed text of the same PDF."
+    },
+    {
+      "id": "src_ocm_axios_substack_2024",
+      "title": "Substack says it now has more than 3 million paid subscriptions",
+      "type": "journalism",
+      "authors": [],
+      "publisher": "Axios",
+      "publishedAt": 2024,
+      "url": "https://www.axios.com/2024/02/22/substack-3-million-paid-subscriptions",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Feb 22, 2024. Self-reported company figures."
+    },
+    {
+      "id": "src_ocm_wapo_influencer_money_2024",
+      "title": "The new dark money: How influencers get paid big bucks to court your vote",
+      "type": "journalism",
+      "authors": [
+        "Cat Zakrzewski"
+      ],
+      "publisher": "The Washington Post (via Portland Press Herald)",
+      "publishedAt": 2024,
+      "url": "https://www.pressherald.com/2024/10/26/the-new-dark-money-how-influencers-get-paid-big-bucks-to-court-your-vote/",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Oct 26, 2024. Author name taken from the CLC petition's citation."
+    },
+    {
+      "id": "src_ocm_clc_petition_2025",
+      "title": "Petition for Rulemaking to Require Disclaimers on Paid Political Communications Created or Promoted by Influencers",
+      "type": "primary_document",
+      "authors": [],
+      "publisher": "Campaign Legal Center",
+      "publishedAt": 2025,
+      "url": "https://campaignlegal.org/sites/default/files/2025-10/Influencer%20Rulemaking%20Petition%20%28Final%29.pdf",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Advocacy petition to the FEC, Oct 23, 2025."
+    }
+  ],
+  "events": [
+    {
+      "id": "ocm_study_chandrasekharan_reddit_2017",
+      "title": "Study finds Reddit's 2015 subreddit bans cut hate speech",
+      "summary": "Chandrasekharan et al. reported that hate-word use by remaining r/fatpeoplehate and r/CoonTown users fell by over 80% relative to controls after the ban, with no rise in the subreddits they moved to.",
+      "field": "technology",
+      "kind": "release",
+      "date": {
+        "earliest": "2017-11-01",
+        "latest": "2017-11-30",
+        "precision": "month"
+      },
+      "end": null,
+      "dateNote": "CSCW issue dated November 2017.",
+      "place": "United States",
+      "wikidata": null,
+      "sources": [
+        "src_ocm_chandrasekharan_blog_2018"
+      ],
+      "tags": [
+        "deplatforming",
+        "reddit",
+        "study"
+      ]
+    },
+    {
+      "id": "ocm_study_ali_websci_2021",
+      "title": "WebSci study tracks Twitter and Reddit bannees on Gab",
+      "summary": "Ali et al. found that users banned on Twitter or Reddit became more active and toxic on Gab, while their potential audience shrank.",
+      "field": "technology",
+      "kind": "release",
+      "date": {
+        "earliest": "2021-01-01",
+        "latest": "2021-12-31",
+        "precision": "year"
+      },
+      "end": null,
+      "dateNote": "WebSci '21. A snippet gave June 21, 2021; unverified.",
+      "place": null,
+      "wikidata": null,
+      "sources": [
+        "src_ocm_ali_websci_2021"
+      ],
+      "tags": [
+        "deplatforming",
+        "gab",
+        "study"
+      ]
+    },
+    {
+      "id": "ocm_study_jhaver_deplatforming_2021",
+      "title": "CSCW study of deplatforming Alex Jones, Milo Yiannopoulos and Owen Benjamin",
+      "summary": "Jhaver et al. found that posts about the three influencers fell by 91.77% on average after their Twitter bans, and that supporters' toxicity fell.",
+      "field": "technology",
+      "kind": "release",
+      "date": {
+        "earliest": "2021-10-01",
+        "latest": "2021-10-31",
+        "precision": "month"
+      },
+      "end": null,
+      "dateNote": "CSCW2 issue dated October 2021.",
+      "place": "United States",
+      "wikidata": null,
+      "sources": [
+        "src_ocm_jhaver_blog_2021"
+      ],
+      "tags": [
+        "deplatforming",
+        "twitter",
+        "study"
+      ]
+    },
+    {
+      "id": "ocm_study_chen_youtube_2023",
+      "title": "Science Advances study on viewers of alternative and extremist YouTube channels",
+      "summary": "Chen, Nyhan and co-authors reported that exposure to extremist YouTube channels in 2020 was rare and concentrated among resentful subscribers, not driven by recommendations.",
+      "field": "technology",
+      "kind": "release",
+      "date": {
+        "earliest": "2023-08-01",
+        "latest": "2023-09-30",
+        "precision": "month"
+      },
+      "end": null,
+      "dateNote": "Article Aug 30, 2023 (per search metadata); release Sept 11, 2023.",
+      "place": "United States",
+      "wikidata": null,
+      "sources": [
+        "src_ocm_dartmouth_chen_2023"
+      ],
+      "tags": [
+        "youtube",
+        "rabbit_hole",
+        "study"
+      ]
+    },
+    {
+      "id": "ocm_study_horta_ribeiro_2024",
+      "title": "Preprint finds deplatforming cuts online attention to influencers",
+      "summary": "Across 165 deplatforming events, the authors estimate attention to banned influencers fell 63% on Google and 43% on Wikipedia after 12 months.",
+      "field": "technology",
+      "kind": "release",
+      "date": {
+        "earliest": "2024-01-02",
+        "latest": "2024-01-02",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "arXiv v1.",
+      "place": null,
+      "wikidata": null,
+      "sources": [
+        "src_ocm_horta_ribeiro_2024"
+      ],
+      "tags": [
+        "deplatforming",
+        "study",
+        "preprint"
+      ]
+    },
+    {
+      "id": "ocm_study_mccabe_nature_2024",
+      "title": "Nature study on Twitter's post-January 6 deplatforming",
+      "summary": "McCabe et al. reported that Twitter's ban of more than 70,000 accounts reduced misinformation sharing by remaining users who had followed them.",
+      "field": "technology",
+      "kind": "release",
+      "date": {
+        "earliest": "2024-06-05",
+        "latest": "2024-06-05",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "Nature publication date per the UCR release.",
+      "place": "United States",
+      "wikidata": null,
+      "sources": [
+        "src_ocm_ucr_mccabe_2024"
+      ],
+      "tags": [
+        "deplatforming",
+        "misinformation",
+        "study"
+      ]
+    },
+    {
+      "id": "ocm_poll_pew_news_influencers_2024",
+      "title": "Pew releases 'America's News Influencers'",
+      "summary": "The Pew-Knight report found that 21% of US adults, and 37% of under-30s, regularly get news from influencers on social media.",
+      "field": "culture",
+      "kind": "release",
+      "date": {
+        "earliest": "2024-11-18",
+        "latest": "2024-11-18",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "Fielded July 15-Aug 4, 2024.",
+      "place": "United States",
+      "wikidata": null,
+      "sources": [
+        "src_ocm_pew_news_influencers_2024"
+      ],
+      "tags": [
+        "poll",
+        "news_influencers",
+        "youth"
+      ]
+    },
+    {
+      "id": "ocm_poll_reuters_dnr_2025",
+      "title": "Reuters Institute Digital News Report 2025",
+      "summary": "The report found that 22% of its US sample came across Joe Rogan's news or commentary in one week, and that 47% across markets named influencers as a biggest misinformation threat.",
+      "field": "culture",
+      "kind": "release",
+      "date": {
+        "earliest": "2025-06-17",
+        "latest": "2025-06-17",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "Release date.",
+      "place": null,
+      "wikidata": null,
+      "sources": [
+        "src_ocm_reuters_dnr_2025"
+      ],
+      "tags": [
+        "poll",
+        "news_influencers",
+        "trust"
+      ]
+    },
+    {
+      "id": "ocm_poll_gallup_trust_2025",
+      "title": "Gallup records 28% trust in mass media, a record low",
+      "summary": "Gallup found 28% of US adults trusted the mass media a great deal or a fair amount, down from 31%; Republicans were at 8%.",
+      "field": "culture",
+      "kind": "milestone",
+      "date": {
+        "earliest": "2025-10-02",
+        "latest": "2025-10-02",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "Fieldwork Sept 2-16, 2025.",
+      "place": "United States",
+      "wikidata": null,
+      "sources": [
+        "src_ocm_gallup_trust_2025"
+      ],
+      "tags": [
+        "poll",
+        "media_trust"
+      ]
+    },
+    {
+      "id": "ocm_poll_pew_trust_2025",
+      "title": "Pew finds under-30s trust social media about as much as national news",
+      "summary": "Pew reported that 56% of adults trusted national news organizations, down 11 points since March 2025, with under-30s at 51% for national news and 50% for social media.",
+      "field": "culture",
+      "kind": "release",
+      "date": {
+        "earliest": "2025-10-29",
+        "latest": "2025-10-29",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "Short-read date.",
+      "place": "United States",
+      "wikidata": null,
+      "sources": [
+        "src_ocm_pew_trust_2025"
+      ],
+      "tags": [
+        "poll",
+        "media_trust",
+        "youth"
+      ]
+    },
+    {
+      "id": "ocm_poll_gallup_trust_2026",
+      "title": "Gallup: media trust edges up to 33%",
+      "summary": "Gallup found trust in mass media at 33% in Sept 2026, mainly because Republican trust rose from 8% to 22%.",
+      "field": "culture",
+      "kind": "release",
+      "date": {
+        "earliest": "2026-09-29",
+        "latest": "2026-09-29",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "Fieldwork Sept 1-17, 2026.",
+      "place": "United States",
+      "wikidata": null,
+      "sources": [
+        "src_ocm_gallup_trust_2026"
+      ],
+      "tags": [
+        "poll",
+        "media_trust"
+      ]
+    },
+    {
+      "id": "ocm_tenet_indictment_2024",
+      "title": "DOJ unseals indictment of two RT employees over covert funding of a US content company",
+      "summary": "SDNY charged Kostiantyn Kalashnikov and Elena Afanasyeva, alleging RT employees 'Deployed Nearly $10 Million' (including about $9.7 million in wires) through a Tennessee content company; U.S. Attorney Damian Williams called it a scheme of 'secretly planting and financing a content creation company on U.S. soil.' The release named no commentators.",
+      "field": "politics",
+      "kind": "law",
+      "date": {
+        "earliest": "2024-09-04",
+        "latest": "2024-09-04",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "Release date; wires sent Oct 2023-Aug 2024.",
+      "place": "New York, United States",
+      "wikidata": null,
+      "sources": [
+        "src_ocm_doj_tenet_2024"
+      ],
+      "tags": [
+        "funding",
+        "foreign_influence",
+        "fara"
+      ]
+    },
+    {
+      "id": "ocm_substack_3m_paid_2024",
+      "title": "Substack reports more than 3 million paid subscriptions",
+      "summary": "Substack told Axios it had passed 3 million paid subscriptions, up from 2 million in 2023. It takes a 10% cut.",
+      "field": "economics",
+      "kind": "milestone",
+      "date": {
+        "earliest": "2024-02-22",
+        "latest": "2024-02-22",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "Axios report date.",
+      "place": null,
+      "wikidata": null,
+      "sources": [
+        "src_ocm_axios_substack_2024"
+      ],
+      "tags": [
+        "funding",
+        "substack"
+      ]
+    },
+    {
+      "id": "ocm_wapo_influencer_money_2024",
+      "title": "Washington Post maps campaign money flowing to influencers",
+      "summary": "The Post reported that the DNC and the Harris campaign had paid nearly $4 million to Village Marketing Agency since March 2023, and that no federal rule requires influencers to disclose paid political posts.",
+      "field": "politics",
+      "kind": "other",
+      "date": {
+        "earliest": "2024-10-26",
+        "latest": "2024-10-26",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "Publication date.",
+      "place": "United States",
+      "wikidata": null,
+      "sources": [
+        "src_ocm_wapo_influencer_money_2024"
+      ],
+      "tags": [
+        "funding",
+        "political_ads",
+        "fec"
+      ]
+    },
+    {
+      "id": "ocm_clc_influencer_petition_2025",
+      "title": "Campaign Legal Center petitions FEC for influencer ad disclaimers",
+      "summary": "CLC asked the FEC to require disclaimers on political content that influencers create or promote for a fee.",
+      "field": "politics",
+      "kind": "other",
+      "date": {
+        "earliest": "2025-10-23",
+        "latest": "2025-10-23",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "Petition date.",
+      "place": "Washington, DC, United States",
+      "wikidata": null,
+      "sources": [
+        "src_ocm_clc_petition_2025"
+      ],
+      "tags": [
+        "funding",
+        "fec",
+        "disclosure"
+      ]
+    },
+    {
+      "id": "ocm_rumble_10k_fy2025",
+      "title": "Rumble's FY2025 10-K discloses creator minimum guarantees",
+      "summary": "Rumble disclosed minimum guaranteed earnings, equity and cash for a limited number of creators, with $45 million in minimum content commitments as of Dec 31, 2025.",
+      "field": "economics",
+      "kind": "other",
+      "date": {
+        "earliest": "2026-03-01",
+        "latest": "2026-03-31",
+        "precision": "month"
+      },
+      "end": null,
+      "dateNote": "The cover cites share counts as of March 1, 2026; the filing day was not verified.",
+      "place": "Longboat Key, Florida, United States",
+      "wikidata": null,
+      "sources": [
+        "src_ocm_rumble_10k_fy2025"
+      ],
+      "tags": [
+        "funding",
+        "rumble",
+        "sec_filing"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "ocm_study_horta_ribeiro_2024",
+      "to": "ocm_study_jhaver_deplatforming_2021",
+      "type": "response_to",
+      "note": "The preprint, co-authored by Jhaver, says earlier studies were inconclusive and extends the analysis to 165 events.",
+      "sources": [
+        "src_ocm_horta_ribeiro_2024"
+      ]
+    },
+    {
+      "from": "ocm_clc_influencer_petition_2025",
+      "to": "ocm_poll_pew_news_influencers_2024",
+      "type": "response_to",
+      "note": "The petition cites Pew's 37% under-30 figure.",
+      "sources": [
+        "src_ocm_clc_petition_2025"
+      ]
+    },
+    {
+      "from": "ocm_clc_influencer_petition_2025",
+      "to": "ocm_wapo_influencer_money_2024",
+      "type": "response_to",
+      "note": "The petition cites the Post's reporting.",
+      "sources": [
+        "src_ocm_clc_petition_2025"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "ocm_studies",
+      "title": "Polls and studies on online commentators",
+      "description": "Release events for the polls and studies used in the reach, deplatforming, trust and funding debates.",
+      "eventIds": [
+        "ocm_study_chandrasekharan_reddit_2017",
+        "ocm_study_ali_websci_2021",
+        "ocm_study_jhaver_deplatforming_2021",
+        "ocm_study_chen_youtube_2023",
+        "ocm_study_horta_ribeiro_2024",
+        "ocm_study_mccabe_nature_2024",
+        "ocm_poll_pew_news_influencers_2024",
+        "ocm_poll_reuters_dnr_2025",
+        "ocm_poll_gallup_trust_2025",
+        "ocm_poll_pew_trust_2025",
+        "ocm_poll_gallup_trust_2026"
+      ]
+    }
+  ],
+  "topics": [],
+  "claims": [],
+  "openQuestions": []
+}

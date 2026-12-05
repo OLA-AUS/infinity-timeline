@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_poll_pew_trust_2025",
+  "title": "Pew finds under-30s trust social media about as much as national news",
+  "summary": "Pew reported that 56% of adults trusted national news organizations, down 11 points since March 2025, with under-30s at 51% for national news and 50% for social media.",
+  "field": "culture",
+  "date": {
+    "earliest": 2025.824658,
+    "latest": 2025.827397,
+    "best": 2025.826027,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_pew_trust_2025"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_media_trust"
+  ],
+  "place": "United States",
+  "dateNote": "Short-read date.",
+  "tags": [
+    "poll",
+    "media_trust",
+    "youth"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}
