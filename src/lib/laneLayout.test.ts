@@ -18,6 +18,14 @@ describe('lane layout', () => {
     expect(L.sideWater).not.toBeNull();
   });
 
+  it('draws only the chosen world lines, in the chosen order, centred', () => {
+    const L = laneLayout(spaces, null, undefined, 0, false, ['culture', 'politics']);
+    expect(L.lines.filter((l) => !l.name).map((l) => l.key)).toEqual(['culture', 'politics']);
+    expect(L.xOf({ id: 'c', field: 'culture' })).toBeLessThan(0);
+    expect(L.xOf(worldEvent)).toBeGreaterThan(0);
+    expect(L.xOf(item('f1', spaces[0]))).toBe(laneX(item('f1', spaces[0]))); // personal lanes unchanged
+  });
+
   it('focusing Friends: world and Family become single lines on the left, Work on the right', () => {
     const L = laneLayout(spaces, 'friends', new Map([['p1', 2], ['p2', -1]]), 6);
     const at = (key: string) => L.lines.find((l) => l.key === key)!.offset;

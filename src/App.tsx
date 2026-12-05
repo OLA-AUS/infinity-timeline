@@ -21,7 +21,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { seed } from './data/seed';
 import { loadRepoData, mergeDatasets } from './data/repoData';
-import type { Dataset, FuzzyDate } from './types';
+import type { Dataset, Field, FuzzyDate } from './types';
 import { FIELDS } from './types';
 import { River, type ViewRequest } from './components/River';
 import { ClaimMap, type Focus, type TrailStep } from './components/ClaimMap';
@@ -32,7 +32,10 @@ import { SearchBar } from './components/SearchBar';
 import { SpacesPanel } from './components/SpacesPanel';
 import { SuggestEvent } from './components/SuggestEvent';
 import { usePersonalSpaces } from './lib/usePersonalSpaces';
-import { parsePid, pid, votePersonal, withSpaces } from './lib/personal';
+import { parsePid, pid, PERSONAL_PREFIX, updateSpace, votePersonal, withSpaces } from './lib/personal';
+import { useRiverLines } from './lib/useRiverLines';
+import { isOffRiver, visibleLines } from './lib/riverLines';
+import { LinesSheet } from './components/LinesSheet';
 import { familyLayout } from './lib/lifelines';
 import { presetFor } from './lib/spacePresets';
 import { resultsDataset, resultYears, riverLabel, type ResultsRiver } from './lib/resultsRiver';
@@ -81,11 +84,15 @@ export default function App() {
   // Personal spaces, only on this device, merged in as extra lanes.
   const personal = usePersonalSpaces();
   const laneTags = useMemo<SpaceTag[]>(() => personal.spaces.filter((s) => !s.hidden).map((s, lane) => ({ id: s.id, name: s.name, color: s.color, lane })), [personal.spaces]);
+  // Which world lines the river shows, and their order (chosen on this device; src/lib/riverLines.ts).
+  const lines = useRiverLines();
+  const shownFields = useMemo(() => visibleLines(lines.prefs, lines.peek), [lines.prefs, lines.peek]);
+  const [linesOpen, setLinesOpen] = useState(false);
   const [spacesOpen, setSpacesOpen] = useState(false);
   // Where the My rivers drawer opens: a space and one of its Add forms (null = the list).
   const [spacesStart, setSpacesStart] = useState<{ spaceId: string; add?: 'event' | 'person' | 'source' | 'resource' } | null>(null);
   const [suggestOpen, setSuggestOpen] = useState(false);
-  const openSpaces = (start: typeof spacesStart = null) => { setSuggestOpen(false); setSpacesStart(start); setSpacesOpen(true); };
+  const openSpaces = (start: typeof spacesStart = null) => { setSuggestOpen(false); setLinesOpen(false); setSpacesStart(start); setSpacesOpen(true); };
   // A space chosen from its chip (shown as the full river, its people as lifelines; the world and
   // other spaces shrink to single lines beside it), 'world' = back to the main river, or null =
   // the camera follows the highlighted item.
@@ -96,13 +103,13 @@ export default function App() {
   // A family is drawn as lifelines; a diary is one line with every entry on it.
   const family = useMemo(() => (focusSpace && !presetFor(focusSpace.kind).line ? familyLayout(focusSpace.people, focusSpace.events, new Date().getFullYear()) : null), [focusSpace]);
   const lanes = useMemo(() => {
-    if (focusSpace && presetFor(focusSpace.kind).line) return laneLayout(laneTags, focusSpace.id, new Map(), 1, true);
-    if (!focusSpace || !family) return laneLayout(laneTags, null);
+    if (focusSpace && presetFor(focusSpace.kind).line) return laneLayout(laneTags, focusSpace.id, new Map(), 1, true, shownFields);
+    if (!focusSpace || !family) return laneLayout(laneTags, null, undefined, 0, false, shownFields);
     const slots = new Map<string, number>();
     family.eventSlot.forEach((v, k) => slots.set(pid(focusSpace.id, k), v));
     family.personSlot.forEach((v, k) => slots.set(pid(focusSpace.id, k), v));
-    return laneLayout(laneTags, focusSpace.id, slots, family.width);
-  }, [laneTags, focusSpace, family]);
+    return laneLayout(laneTags, focusSpace.id, slots, family.width, false, shownFields);
+  }, [laneTags, focusSpace, family, shownFields]);
   const sideFocus = laneFocus ? 0 : null;
   const plainLanes = useMemo(() => laneLayout([], null), []);
   // Opening a space as the full river travels to its own time (the middle of its dates), so a
@@ -129,8 +136,15 @@ export default function App() {
   const bulk = useBulkData(onScreen, worldIds);
   const withBulk = useMemo(() => mergeDatasets(world, bulk.data), [world, bulk.data]);
   const data = useMemo(() => withSpaces(withBulk, personal.spaces), [withBulk, personal.spaces]);
-  // What the river draws: everything, or only a search's results.
-  const riverData = useMemo(() => (resultsRiver ? resultsDataset(data, resultsRiver) : data), [data, resultsRiver]);
+  // What the river draws: only a search's results (on every line), or everything on the lines
+  // that are showing. Hidden lines are still searched and still open in claim maps.
+  const offRiver = useMemo(() => new Set<Field>(lines.prefs.hidden.filter((f) => isOffRiver(lines.prefs, lines.peek, f))), [lines.prefs, lines.peek]);
+  const riverData = useMemo(() => {
+    if (resultsRiver) return resultsDataset(data, resultsRiver);
+    if (!offRiver.size) return data;
+    const on = (x: { field: Field; space?: unknown }) => !!x.space || !offRiver.has(x.field);
+    return { ...data, events: data.events.filter(on), entities: data.entities.filter(on) };
+  }, [data, resultsRiver, offRiver]);
   // A results river is centred sideways on the lanes its results are in (all of a group's
   // expulsions are in the Politics lane, at the river's edge, half off a phone's screen).
   const resultsSide = useMemo(() => {
@@ -342,9 +356,23 @@ export default function App() {
     flyToEvent(eventId, [{ kind: 'event', id: eventId }, { kind: 'topic', id: claim.topicId }, ...chain]);
   }, [data, flyToEvent]);
 
+  /** Opening something on a hidden line shows that line for now (it isn't saved). */
+  const revealLine = useCallback((field: Field | undefined, id: string) => {
+    if (field && !id.startsWith(PERSONAL_PREFIX) && offRiver.has(field)) lines.showForNow(field);
+  }, [offRiver, lines]);
+
+  // Whatever the river is sent to (a search pick, a link, a hot list, a jump to a person) shows
+  // its line for now if that line is hidden, so the camera never lands on nothing.
+  useEffect(() => {
+    if (!highlight) return;
+    const it = data.events.find((e) => e.id === highlight) ?? data.entities.find((e) => e.id === highlight);
+    if (it && !it.space) revealLine(it.field, highlight);
+  }, [highlight]); // eslint-disable-line react-hooks/exhaustive-deps
+
   /** A search result was picked. */
   const onPick = useCallback((r: SearchResult) => {
     setPanel(null);
+    revealLine(r.field, r.id);
     // From the bulk import and not loaded yet: fetch its tile first, then come back here.
     const loaded = r.kind === 'event' ? data.events.some((e) => e.id === r.id) : r.kind === 'entity' ? data.entities.some((e) => e.id === r.id) : true;
     if (!loaded && r.tile !== undefined) {
@@ -358,7 +386,7 @@ export default function App() {
       return;
     }
     openClaim(r.id, r.eventId!); // a claim: fly to its event, then open the map at the claim
-  }, [flyToEvent, jumpToEntity, openClaim, data, bulk]);
+  }, [flyToEvent, jumpToEntity, openClaim, data, bulk, revealLine]);
 
   // Finish a pick once its tile has arrived and the item is on the river.
   const [pendingPick, setPendingPick] = useState<SearchResult | null>(null);
@@ -512,15 +540,24 @@ export default function App() {
               onPick={onPick}
               onOpenPanel={bulk.loadSearch}
               onShowRiver={showResultsRiver}
-              onContribute={(what) => (what === 'world' ? (setSpacesOpen(false), setSuggestOpen(true)) : openSpaces())}
+              onContribute={(what) => (what === 'world' ? (setSpacesOpen(false), setLinesOpen(false), setSuggestOpen(true)) : openSpaces())}
               bulkRows={bulk.searchRows}
-              onOpenEvent={(id) => flyToEvent(id, [{ kind: 'event', id }])}
-              onOpenClaim={openClaim}
+              onOpenEvent={(id) => { revealLine(data.events.find((e) => e.id === id)?.field, id); flyToEvent(id, [{ kind: 'event', id }]); }}
+              onOpenClaim={(c, id) => { revealLine(data.events.find((e) => e.id === id)?.field, id); openClaim(c, id); }}
+              offRiver={offRiver}
+              onOpenLines={() => { setSpacesOpen(false); setSuggestOpen(false); setLinesOpen(true); }}
+              linesNote={`${shownFields.length} of ${lines.prefs.order.length} lines showing`}
               help={mobile
                 ? 'Swipe the river to travel · pick a scale at the top · tap overlapping bubbles to list them and expand their period · tap near a small dot or ◆ to see what it is (◆ = people & organisations)'
                 : 'Scroll or drag to travel · pick a scale under the date (or + / −) · click overlapping bubbles to fan them out and expand them · ◆ = people & organisations · press / to search'}
             />
           </div>
+          {!resultsRiver && lines.peek.map((f) => (
+            <div key={f} className="results-chip peek-chip" role="status">
+              <span><i style={{ background: FIELD_COLOR[f] }} />{f[0].toUpperCase() + f.slice(1)} line shown for now</span>
+              <span className="peek-actions"><button onClick={() => lines.keep(f)}>Keep it</button><button onClick={() => lines.unpeek(f)}>Hide again</button></span>
+            </div>
+          ))}
           {resultsRiver && (
             <button className="results-chip" onClick={leaveResultsRiver} title="Back to the full river">
               <span>🌊 {riverLabel(resultsRiver)}</span> <b>✕ Close</b>
@@ -555,7 +592,8 @@ export default function App() {
               Object.entries(FAMILY_KIND_COLOR).map(([k, c]) => <span key={k}><i style={{ background: c }} />{k}</span>)
             ) : (
               <>
-                {FIELDS.map((f) => <span key={f}><i style={{ background: FIELD_COLOR[f] }} />{f}</span>)}
+                {(resultsRiver ? FIELDS : shownFields).map((f) => <span key={f}><i style={{ background: FIELD_COLOR[f] }} />{f}</span>)}
+                {!resultsRiver && shownFields.length < FIELDS.length && <button className="lane-chip" onClick={() => setLinesOpen(true)}>{FIELDS.length - shownFields.length} hidden</button>}
                 <span><i className="span-swatch" />uncertain date</span>
                 <span><i className="span-swatch disputed" />disputed date</span>
                 <span title={mobile ? 'Tap near one to see who it is' : 'Hover over one to see who it is'}><b className="entity-swatch" aria-hidden>◆</b>people &amp; organisations</span>
@@ -608,6 +646,7 @@ export default function App() {
             trail,
             onTrailJump: trailJump,
             onVoteLink: voteLink,
+            offRiver,
           } : undefined}
         />
       )}
@@ -623,6 +662,19 @@ export default function App() {
           onShowEvent={setShowPending}
           onGoToLane={(id) => { setLaneFocus(id); if (mobile) setSpacesOpen(false); }}
           onClose={() => setSpacesOpen(false)}
+        />
+      )}
+
+      {linesOpen && !path && (
+        <LinesSheet
+          prefs={lines.prefs}
+          peek={lines.peek}
+          onToggle={lines.toggle}
+          onMove={lines.move}
+          onReset={lines.reset}
+          spaces={personal.spaces}
+          onToggleSpace={(id, show) => personal.update(id, (s) => updateSpace(s, { hidden: !show }, new Date().toISOString()))}
+          onClose={() => setLinesOpen(false)}
         />
       )}
 

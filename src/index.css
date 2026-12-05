@@ -641,3 +641,23 @@ a.btn.primary { background: #2f6bff; border-color: #2f6bff; color: #fff; }
 .preset-explain p { margin: 0 0 6px; }
 .preset-explain ul { margin: 0 0 6px; padding-left: 18px; font-size: 13px; line-height: 1.45; }
 .read-anyway summary { cursor: pointer; font-size: 12px; color: var(--muted, #9aa4bf); }
+
+/* River lines sheet (LinesSheet.tsx) and the "shown for now" chip. */
+.lines-btn { display: flex; align-items: baseline; gap: 8px; width: 100%; min-height: 44px; margin: 0 0 12px; padding: 8px 12px; border-radius: 12px; border: 1px solid #5cc8ff66; background: #5cc8ff14; color: #cdeeff; font-weight: 600; text-align: left; cursor: pointer; }
+.lines-btn small { font-weight: 400; color: #c9cfdb; }
+.lines-list { list-style: none; margin: 8px 0 14px; padding: 0; display: grid; gap: 6px; }
+.lines-list li { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 44px; padding: 4px 8px; border-radius: 10px; background: #ffffff0a; }
+.lines-list li.off { opacity: 0.55; }
+.lines-list .toggle { display: flex; align-items: center; gap: 8px; text-transform: capitalize; }
+.lines-list .toggle i { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+.lines-list .toggle small { text-transform: none; color: #ffd166; }
+.lines-list .moves { display: flex; gap: 6px; }
+.lines-list .moves button { min-width: 44px; min-height: 40px; }
+.search-results .hidden-line { display: block; color: #ffd166; }
+.peek-chip { cursor: default; }
+.peek-chip span:first-child i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; }
+.peek-actions { display: flex; gap: 6px; flex: none; }
+.peek-actions button { min-height: 36px; padding: 4px 10px; border-radius: 8px; border: 1px solid #ffffff33; background: #ffffff14; color: #fff; cursor: pointer; }
+.event-links .on-hidden-line { opacity: 0.6; }
+.event-links .hidden-line-tag { color: #ffd166; }
+.lines-sheet > p.muted:first-of-type { padding-right: 44px; }
