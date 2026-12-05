@@ -34,7 +34,13 @@
     "ep_chomsky_wsj_transfer_report_2023",
     "ep_bannon_files_release_2026",
     "ep_black_contempt_2026",
-    "ep_ruemmler_resignation_2026"
+    "ep_ruemmler_resignation_2026",
+    "ep_apollo_black_departure_2021",
+    "ep_ganieva_appeal_affirmed_2025",
+    "ep_wyden_black_letter_2023",
+    "ep_fca_staley_final_notice",
+    "ep_trump_doj_hoffman_probe_2025",
+    "ep_botstein_retirement_2026"
   ],
   "claims": [
     {
@@ -644,6 +650,13 @@
           "direction": "for",
           "relevance": 0.7,
           "note": "'There is no evidence that Epstein ever introduced Black, or offered to introduce Black, to any underage woman.' (finding 1) Also: 'from 2012 to 2017, Epstein provided professional services to Black as well.' (finding 3)"
+        },
+        {
+          "id": "ep_claim_black_account_ev2",
+          "sourceId": "src_ep_npr_black_contempt_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'A business relationship' section: Black told the committee he paid Epstein over $100M for tax and estate work and denies wrongdoing."
         }
       ]
     },
@@ -676,6 +689,13 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Interested-party review found no involvement. (finding 1)"
+        },
+        {
+          "id": "ep_claim_wyden_black_ev3",
+          "sourceId": "src_ep_senfin_wyden_black_letter_2023",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "pp. 1-2: Dechert's $158M figure and gift-tax questions."
         }
       ]
     },
@@ -724,6 +744,13 @@
           "direction": "for",
           "relevance": 0.8,
           "note": "'misleading statements as to the nature of his relationship with Jeffrey Epstein and the time they were last in contact' (para 1)"
+        },
+        {
+          "id": "ep_claim_staley_regulatory_finding_ev2",
+          "sourceId": "src_ep_fca_staley_final_notice_2025",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Paras 1.1-2.3: final penalty and prohibition."
         }
       ]
     },
@@ -868,6 +895,13 @@
           "direction": "for",
           "relevance": 0.6,
           "note": "'I helped to repair his reputation and perpetuate injustice. For this, I am deeply regretful.' (quoted email)"
+        },
+        {
+          "id": "ep_claim_hoffman_account_ev2",
+          "sourceId": "src_ep_fortune_hoffman_2025",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Fortune: documents show Epstein was giving advice to Hoffman as late as 2017."
         }
       ]
     },
@@ -1220,6 +1254,316 @@
           "direction": "for",
           "relevance": 0.3,
           "note": "Wolff: 'Steve Bannon, who we will probably never hear from again, was obsessed with how handsome you are'. (final paras)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_ruemmler_contact",
+      "text": "Emails show Kathryn Ruemmler had a personal relationship with Epstein in private practice (2014-2019), calling him 'Uncle Jeffrey' and accepting gifts after his 2008 conviction. Category (4) social/business contact; no accusation of a crime is reported.",
+      "claimant": {
+        "id": "claimant_associated_press_via_npr",
+        "name": "Associated Press (via NPR)",
+        "kind": "institution",
+        "description": "News agency reporting the emails",
+        "source": "src_ep_npr_ruemmler_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "The emails are her own words, and the gifts came after Epstein was a registered sex offender, which matters for a firm's chief lawyer given Goldman's gift-preapproval code.",
+      "falsifiableBy": "Full DOJ email set showing the 'Kathy Ruemmler' correspondent is someone else, or that the gifts were reported or approved.",
+      "evidence": [
+        {
+          "id": "ep_claim_ruemmler_contact_ev1",
+          "sourceId": "src_ep_npr_ruemmler_2026",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'So lovely and thoughtful! Thank you to Uncle Jeffrey!!!' (2018 email); gifts included handbags and a fur coat. (paras 4, 8-9)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_ruemmler_account",
+      "parentClaimId": "ep_claim_ruemmler_contact",
+      "stance": "refines",
+      "text": "Ruemmler's side: she has called Epstein a 'monster', a Goldman spokesperson said she 'regrets ever knowing him', and her resignation statement said her 'responsibility is to put Goldman Sachs' interests first.'",
+      "claimant": {
+        "id": "claimant_kathryn_ruemmler",
+        "name": "Kathryn Ruemmler",
+        "kind": "person",
+        "description": "Goldman Sachs CLO/GC 2020-2026; White House counsel to Obama",
+        "source": "src_ep_npr_ruemmler_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "She resigned without admitting wrongdoing; no law-enforcement or regulator finding against her is reported.",
+      "falsifiableBy": "A regulator or employer finding that she broke gift or conduct rules.",
+      "evidence": [
+        {
+          "id": "ep_claim_ruemmler_account_ev1",
+          "sourceId": "src_ep_npr_ruemmler_2026",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Claimant-only: her statement and Goldman's. Solomon: 'I accepted her resignation, and I respect her decision.' (paras 5-7)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_black_contempt",
+      "parentClaimId": "ep_claim_black_account",
+      "stance": "refines",
+      "text": "The House found Leon Black in contempt of Congress for defying two Oversight subpoenas (a sworn deposition and NDAs, including any with survivors) and referred him to DOJ. This fits none of the five categories: it is a congressional referral, not a charge or conviction. Nearest is (5) not charged, pending a DOJ decision.",
+      "claimant": {
+        "id": "claimant_james_comer",
+        "name": "James Comer",
+        "kind": "person",
+        "description": "Republican chair, House Oversight Committee",
+        "source": "src_ep_npr_black_contempt_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "Black walked out of his June interview and declined NDA questions; a bipartisan House acted.",
+      "falsifiableBy": "A court ruling in Black's suit that the subpoenas exceeded committee authority, or DOJ declining to prosecute.",
+      "evidence": [
+        {
+          "id": "ep_claim_black_contempt_ev1",
+          "sourceId": "src_ep_npr_black_contempt_2026",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Comer: 'Mr. Black is hiding behind litigation to delay having to provide answers to the American people.' (paras 1-6)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_black_contempt_retaliation",
+      "parentClaimId": "ep_claim_black_contempt",
+      "stance": "opposes",
+      "text": "Black's lawyers say the resolution was 'politically motivated and completely retaliatory' and that he cooperated by sitting for the June transcribed interview. Black denies any wrongdoing in his Epstein relationship.",
+      "claimant": {
+        "id": "claimant_susan_estrich_and_aaron_cutler_counsel_to_leon_black",
+        "name": "Susan Estrich and Aaron Cutler (counsel to Leon Black)",
+        "kind": "person",
+        "description": "Black's attorneys",
+        "source": "src_ep_npr_black_contempt_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "He appeared voluntarily once and is litigating the scope of the subpoenas rather than ignoring them outright.",
+      "falsifiableBy": "Court ruling upholding the subpoenas; evidence that he refused questions unrelated to NDAs.",
+      "evidence": [
+        {
+          "id": "ep_claim_black_contempt_retaliation_ev1",
+          "sourceId": "src_ep_npr_black_contempt_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Claimant-only side. 'This [is] an outrageous action that ignores the facts and the truth about Mr. Black.' (para 9-10, 'A business relationship' section)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_black_apollo_exit",
+      "parentClaimId": "ep_claim_black_account",
+      "stance": "refines",
+      "text": "Apollo's 8-K says Black's March 2021 exit as CEO, director and chairman 'was not the result of any dispute or disagreement with the Company' and was part of a succession process first announced in January 2021.",
+      "claimant": {
+        "id": "claimant_apollo_global_management_inc",
+        "name": "Apollo Global Management, Inc.",
+        "kind": "institution",
+        "description": "Issuer; interested party",
+        "source": "src_ep_sec_apollo_8k_mar2021"
+      },
+      "madeAt": 2021,
+      "steelman": "A sworn-equivalent securities disclosure carries liability for misstatement.",
+      "falsifiableBy": "Board minutes or litigation records showing a dispute drove the departure.",
+      "evidence": [
+        {
+          "id": "ep_claim_black_apollo_exit_ev1",
+          "sourceId": "src_ep_sec_apollo_8k_mar2021",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Filing does not mention Epstein or Dechert. (Item 5.02, 'Departure of Directors')"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_ganieva_nda_ruling",
+      "parentClaimId": "ep_claim_black_account",
+      "stance": "refines",
+      "text": "Guzel Ganieva (an adult suing publicly under her own name) accused Black of abuse in court filings, which is category (3); Black denies her allegations. The Appellate Division affirmed dismissal because her 2015 NDA released her claims, not on the merits.",
+      "claimant": {
+        "id": "claimant_ny_appellate_division_first_department",
+        "name": "NY Appellate Division, First Department",
+        "kind": "institution",
+        "description": "State appellate court",
+        "source": "src_ep_justia_ganieva_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "The court found she received 'approximately $9 million', including a $100,000 stipend 'every month', and accepted payments 'over a five-and-a-half-year period' without protest, suing 'three months after the payments ceased', so it held she ratified the NDA.",
+      "falsifiableBy": "Reversal by the NY Court of Appeals.",
+      "evidence": [
+        {
+          "id": "ep_claim_ganieva_nda_ruling_ev1",
+          "sourceId": "src_ep_justia_ganieva_2025",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'Supreme Court properly concluded that terms of the nondisclosure agreement (NDA) covered all of plaintiff's claims'. A dissent exists (not read). Black's denial is in Reuters, not opened. (slip op. paras 1-3)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_wyden_dechert_figure",
+      "parentClaimId": "ep_claim_wyden_black",
+      "stance": "refines",
+      "text": "Wyden's 24 Jul 2023 letter relies on Dechert's finding that Black paid Epstein $158 million in 2012-2017 and says Black's 'inadequate responses' raise questions about gift-tax treatment.",
+      "claimant": {
+        "id": "claimant_ron_wyden",
+        "name": "Ron Wyden",
+        "kind": "person",
+        "description": "Democratic chair, Senate Finance Committee (2023)",
+        "source": "src_ep_senfin_wyden_black_letter_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "Payments of $23-26 million a year to a non-CPA, non-lawyer far exceeded what Black paid other advisers.",
+      "falsifiableBy": "IRS or audit records showing proper characterization of the payments.",
+      "evidence": [
+        {
+          "id": "ep_claim_wyden_dechert_figure_ev1",
+          "sourceId": "src_ep_senfin_wyden_black_letter_2023",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Claimant document. 'the inadequate responses you have provided the Committee only raise more questions than answers'. Black's 'cooperated extensively' reply is in the Daily Beast, not opened. (pp. 1-2)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_staley_final_notice",
+      "parentClaimId": "ep_claim_staley_regulatory_finding",
+      "stance": "refines",
+      "text": "FCA Final Notice JXS02208 (23 Jul 2025) imposes a GBP 1,107,306.92 penalty and a prohibition order for recklessly approving a Barclays letter that contained two misleading statements about his Epstein relationship. This is a regulatory finding, not a criminal one, and none of the five categories fits; the nearest is (5) not charged.",
+      "claimant": {
+        "id": "claimant_financial_conduct_authority",
+        "name": "Financial Conduct Authority",
+        "kind": "institution",
+        "description": "UK financial regulator; party to the case",
+        "source": "src_ep_fca_staley_final_notice_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Upper Tribunal reviewed the case and dismissed the reference on the prohibition; the penalty cut reflects Barclays withholding deferred shares, not exoneration.",
+      "falsifiableBy": "Successful appeal (time to seek permission expired 10 Jul 2025 per the FCA, not opened).",
+      "evidence": [
+        {
+          "id": "ep_claim_staley_final_notice_ev1",
+          "sourceId": "src_ep_fca_staley_final_notice_2025",
+          "direction": "for",
+          "relevance": 1,
+          "note": "'contained two misleading statements, about the nature of his relationship with Jeffrey Epstein and the point of their last contact'. Decision Notice was GBP 1,812,000. (paras 1.1, 2.1-2.3)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_hoffman_doj_inquiry",
+      "parentClaimId": "ep_claim_hoffman_account",
+      "stance": "refines",
+      "text": "President Trump said DOJ is 'looking at various Democrat operatives (Bill Clinton, Reid Hoffman, Larry Summers, etc.)' and their Epstein ties, and Bondi called Hoffman 'one of Epstein's closest confidants'. The inquiry was opened; no charge is reported (nearest category 5).",
+      "claimant": {
+        "id": "claimant_donald_trump",
+        "name": "Donald Trump",
+        "kind": "person",
+        "description": "U.S. President (Republican)",
+        "source": "src_ep_fortune_hoffman_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Fortune reports emails showing Epstein was giving Hoffman advice as late as 2017, later than Hoffman's 2019 account of last contact in 2015.",
+      "falsifiableBy": "DOJ closing the inquiry without action; release of the FBI material Hoffman cites.",
+      "evidence": [
+        {
+          "id": "ep_claim_hoffman_doj_inquiry_ev1",
+          "sourceId": "src_ep_fortune_hoffman_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Claimant statements (Trump, White House, Bondi). The White House said the administration 'has done more for the victims than Democrats ever have.' (paras 3-6)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_hoffman_persecution",
+      "parentClaimId": "ep_claim_hoffman_doj_inquiry",
+      "stance": "opposes",
+      "text": "Hoffman says the calls to investigate him are 'nothing more than political persecution and slander', that he was never Epstein's client and dealt with him only to fundraise for MIT, and he asks for all files to be released.",
+      "claimant": {
+        "id": "claimant_reid_hoffman",
+        "name": "Reid Hoffman",
+        "kind": "person",
+        "description": "LinkedIn co-founder; Democratic donor",
+        "source": "src_ep_fortune_hoffman_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Fortune notes Trump's own Epstein ties were in the same release, and no prosecutor has accused Hoffman of a crime.",
+      "falsifiableBy": "Documents showing non-MIT dealings, or a DOJ finding.",
+      "evidence": [
+        {
+          "id": "ep_claim_hoffman_persecution_ev1",
+          "sourceId": "src_ep_fortune_hoffman_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Claimant-only side; same verbs used as for Trump ('said'). X post 14 Nov 2025 not opened. (para 5)"
+        },
+        {
+          "id": "ep_claim_hoffman_persecution_ev2",
+          "sourceId": "src_ep_fortune_hoffman_2025",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Fortune: 'Documents show Epstein was giving advice to Hoffman as late as 2017.' (dek; 'When Hoffman met Epstein')"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_botstein_review",
+      "text": "A WilmerHale review commissioned by Bard trustees found Leon Botstein did nothing illegal but 'minimized and was not fully accurate' about his Epstein relationship. Epstein steered $150,000 to him in 2016. Category (4) contact; the review was private, not law enforcement.",
+      "claimant": {
+        "id": "claimant_wilmerhale_summary_released_by_bard_college",
+        "name": "WilmerHale (summary released by Bard College)",
+        "kind": "institution",
+        "description": "Law firm hired by Bard trustees (interested commissioning party)",
+        "source": "src_ep_npr_botstein_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "DOJ-released emails show multiple meetings, a 2013 commencement invitation and references to 'friendship'.",
+      "falsifiableBy": "Publication of the full review; records showing the $150,000 reached Bard.",
+      "evidence": [
+        {
+          "id": "ep_claim_botstein_review_ev1",
+          "sourceId": "src_ep_npr_botstein_2026",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "AP: 'Botstein was not accused of any involvement in Epstein's exploitation and abuse of girls and women.' (paras 7-11)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_botstein_account",
+      "parentClaimId": "ep_claim_botstein_review",
+      "stance": "opposes",
+      "text": "Botstein says his contacts with Epstein were about fundraising for Bard, not personal, and that he donated the $150,000 to the college.",
+      "claimant": {
+        "id": "claimant_leon_botstein",
+        "name": "Leon Botstein",
+        "kind": "person",
+        "description": "Bard College president 1975-2026",
+        "source": "src_ep_npr_botstein_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "The review quotes his view: 'I would take money from Satan if it permitted me to do God's work.'",
+      "falsifiableBy": "Emails showing non-fundraising personal dealings; Bard records of the donation.",
+      "evidence": [
+        {
+          "id": "ep_claim_botstein_account_ev1",
+          "sourceId": "src_ep_npr_botstein_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Claimant-only side. (para 8)"
+        },
+        {
+          "id": "ep_claim_botstein_account_ev2",
+          "sourceId": "src_ep_npr_botstein_2026",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Review: he 'minimized and was not fully accurate'. (para 10)"
         }
       ]
     }
