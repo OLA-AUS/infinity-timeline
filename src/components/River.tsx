@@ -1033,8 +1033,8 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void; do
   // Focused on a space: only its items are drawn; the world and other spaces are single lines.
   const focus = props.lanes.focus;
   const events = useMemo(
-    () => data.events.filter((e) => (focus ? e.space?.id === focus : showImported || e.provenance?.importedFrom !== 'wikidata')),
-    [data.events, showImported, focus],
+    () => data.events.filter((e) => (focus ? (props.lanes.inFocus?.(e) ?? e.space?.id === focus) : showImported || e.provenance?.importedFrom !== 'wikidata')),
+    [data.events, showImported, focus, props.lanes],
   );
   const win = display.window;
   const outside = useMemo(() => new Set(events.filter((e) => !inside(win, resolved.get(e.id)!.date.best)).map((e) => e.id)), [events, resolved, win]);
@@ -1154,7 +1154,7 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void; do
   // thousands from the Wikidata import, only the most-covered few in view do (plus a highlighted
   // one) and the rest are faint markers, so the river stays fast on a phone.
   const { entityNodes, entityDots } = useMemo(() => {
-    const dated = data.entities.filter((en) => !en.space?.undated && !en.undated /* no birth date: nowhere to draw them */ && (!focus || en.space?.id === focus));
+    const dated = data.entities.filter((en) => !en.space?.undated && !en.undated /* no birth date: nowhere to draw them */ && (!focus || (props.lanes.inFocus?.(en) ?? en.space?.id === focus)));
     const imported = (en: Dataset['entities'][number]) => en.provenance?.importedFrom === 'wikidata';
     const bulk = showImported ? dated.filter(imported) : [];
     const budget = level === 'full' ? ENTITY_BUDGET.full : ENTITY_BUDGET.expanded;
@@ -1170,7 +1170,7 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void; do
       entityNodes: [...dated.filter((en) => !imported(en)), ...bulk.filter((en) => major.has(en.id))],
       entityDots: bulk.filter((en) => !major.has(en.id)),
     };
-  }, [data.entities, showImported, level, win, highlightId, focus]);
+  }, [data.entities, showImported, level, win, highlightId, focus, props.lanes]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const faint = useMemo(() => new Set(plan.faint), [plan]);
   const selectedEv = selectedId ? byId.get(selectedId) : undefined;

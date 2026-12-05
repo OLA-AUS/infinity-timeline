@@ -648,9 +648,9 @@ a.btn.primary { background: #2f6bff; border-color: #2f6bff; color: #fff; }
 .lines-list { list-style: none; margin: 8px 0 14px; padding: 0; display: grid; gap: 6px; }
 .lines-list li { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 44px; padding: 4px 8px; border-radius: 10px; background: #ffffff0a; }
 .lines-list li.off { opacity: 0.55; }
-.lines-list .toggle { display: flex; align-items: center; gap: 8px; text-transform: capitalize; }
+.lines-list .toggle { display: flex; align-items: center; gap: 8px; }
 .lines-list .toggle i { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
-.lines-list .toggle small { text-transform: none; color: #ffd166; }
+.lines-list .toggle small { color: #ffd166; }
 .lines-list .moves { display: flex; gap: 6px; }
 .lines-list .moves button { min-width: 44px; min-height: 40px; }
 .search-results .hidden-line { display: block; color: #ffd166; }
@@ -661,3 +661,4 @@ a.btn.primary { background: #2f6bff; border-color: #2f6bff; color: #fff; }
 .event-links .on-hidden-line { opacity: 0.6; }
 .event-links .hidden-line-tag { color: #ffd166; }
 .lines-sheet > p.muted:first-of-type { padding-right: 44px; }
+.lines-count { margin: 4px 0 0; color: #cdeeff; }

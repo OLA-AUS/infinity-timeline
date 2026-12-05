@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { FIELDS } from '../types';
-import { DEFAULT_LINES, isDefaultLines, isOffRiver, LINE_GAP, lineOffsets, moveLine, normaliseLines, toggleLine, visibleLines } from './riverLines';
+import { DEFAULT_LINES, defaultLinesFor, MAX_LINES, overLimit, isDefaultLines, isOffRiver, LINE_GAP, lineOffsets, moveLine, normaliseLines, toggleLine, visibleLines } from './riverLines';
 
 describe('normaliseLines', () => {
   it('gives the standard lines when nothing was saved, with sports and viral moments hidden', () => {
@@ -68,5 +68,24 @@ describe('visible lines and offsets', () => {
   it('knows the standard set-up', () => {
     expect(isDefaultLines(DEFAULT_LINES)).toBe(true);
     expect(isDefaultLines(toggleLine(DEFAULT_LINES, 'science'))).toBe(false);
+  });
+});
+
+describe('line limits', () => {
+  it("won't switch on more lines than the limit", () => {
+    const p = toggleLine(DEFAULT_LINES, 'sports', 7); // seven already on
+    expect(p).toBe(DEFAULT_LINES);
+    expect(toggleLine(DEFAULT_LINES, 'sports', 9).hidden).not.toContain('sports');
+  });
+  it('shows only the first lines on a phone, plus any shown for now', () => {
+    expect(visibleLines(DEFAULT_LINES, [], MAX_LINES.mobile)).toEqual(['politics', 'conflict', 'science', 'medicine', 'economics']);
+    expect(visibleLines(DEFAULT_LINES, ['viral'], MAX_LINES.mobile)).toHaveLength(6);
+    expect(overLimit(DEFAULT_LINES, MAX_LINES.mobile)).toEqual(['technology', 'culture']);
+  });
+  it("a phone's first visit starts with only its first five lines on", () => {
+    const p = defaultLinesFor(MAX_LINES.mobile);
+    expect(visibleLines(p)).toEqual(['politics', 'conflict', 'science', 'medicine', 'economics']);
+    expect(overLimit(p, MAX_LINES.mobile)).toEqual([]);
+    expect(defaultLinesFor(MAX_LINES.desktop)).toBe(DEFAULT_LINES);
   });
 });
