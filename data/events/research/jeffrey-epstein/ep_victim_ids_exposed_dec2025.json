@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_victim_ids_exposed_dec2025",
+  "title": "Victim identities left unredacted in DOJ releases (reported)",
+  "summary": "Survivors said victims' identities were left visible in DOJ's December 2025 release. In March 2026 House Democrats wrote that DOJ had released thousands of pages with survivors' names, photos and personal information visible; no names are recorded here.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.964384,
+    "latest": 2026.213699,
+    "best": 2026.089041,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ep_abc_victims_dec2025",
+      "src_ep_raskin_letter_2026"
+    ]
+  },
+  "topicIds": [],
+  "place": "Washington, D.C., USA",
+  "dateNote": "First reported 22 Dec 2025; alleged as continuing on 19 Mar 2026. DOJ's explanation unopened.",
+  "tags": [
+    "redaction-failure",
+    "victims",
+    "privacy"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

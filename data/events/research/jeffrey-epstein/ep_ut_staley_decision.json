@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_ut_staley_decision",
+  "title": "Upper Tribunal decides Staley v FCA",
+  "summary": "The Upper Tribunal dismissed Staley's reference and upheld the FCA's ban on him holding senior roles, agreeing he acted recklessly in approving the letter. It reduced the penalty from £1.8m to about £1.1m (£1,107,306.92) because Barclays withheld deferred shares.",
+  "field": "economics",
+  "date": {
+    "earliest": 2025.482192,
+    "latest": 2025.484932,
+    "best": 2025.483562,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_ut_staley_2025",
+      "src_ep_fca_staley_ut_2025"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_banks"
+  ],
+  "links": [
+    {
+      "to": "ep_fca_staley_final_notice",
+      "type": "led_to",
+      "note": "Final Notice followed the tribunal decision once the appeal window closed.",
+      "sources": [
+        "src_ep_fca_staley_ut_2025"
+      ]
+    }
+  ],
+  "place": "London, UK",
+  "dateNote": "Hearings March-April 2025; decision released 26 Jun 2025.",
+  "tags": [
+    "tribunal",
+    "fca",
+    "staley"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

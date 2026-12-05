@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_victims_statement_dec2025",
+  "title": "19 women accuse DOJ of violating the Act",
+  "summary": "A statement by 19 women (including two Jane Does) said the release was a fraction of the files with unexplained redactions and no financial documents. It said 119 pages of court-approved grand-jury minutes were fully blacked out.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.972603,
+    "latest": 2025.975342,
+    "best": 2025.973973,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_abc_victims_dec2025"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_client_list"
+  ],
+  "links": [
+    {
+      "to": "ep_doj_release_dec19",
+      "type": "response_to",
+      "note": "The statement criticised the 19 Dec release.",
+      "sources": [
+        "src_ep_abc_victims_dec2025"
+      ]
+    }
+  ],
+  "place": "USA",
+  "tags": [
+    "victims",
+    "redactions",
+    "efta-dispute"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

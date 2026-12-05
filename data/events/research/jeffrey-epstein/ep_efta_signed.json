@@ -2,7 +2,7 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "ep_efta_signed",
   "title": "Trump signs the Epstein Files Transparency Act",
-  "summary": "The President signed H.R. 4405, which requires the Attorney General to release DOJ records relating to Epstein within 30 days.",
+  "summary": "The President signed H.R. 4405 (Public Law 119-38). It requires the Attorney General to publish all unclassified DOJ Epstein records within 30 days and bars withholding for embarrassment, reputational harm or political sensitivity. It permits narrow withholdings (victim PII, CSAM, active investigations, images of death or injury, properly classified material) and requires a report to the Judiciary Committees within 15 days of completing release.",
   "field": "politics",
   "date": {
     "earliest": 2025.882192,
@@ -11,7 +11,8 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_ep_wh_efta_signed_2025"
+      "src_ep_wh_efta_signed_2025",
+      "src_ep_efta_plaw_2025"
     ]
   },
   "topicIds": [
@@ -27,5 +28,24 @@
     "importedFrom": "research",
     "bundle": "jeffrey-epstein",
     "researchedAt": "2026-12-05"
-  }
+  },
+  "links": [
+    {
+      "to": "ep_smith_fl_gj_order",
+      "type": "led_to",
+      "note": "Smith granted the renewed request after the Act, holding it overrides Rule 6.",
+      "sources": [
+        "src_ep_cnn_smith_order_2025"
+      ]
+    },
+    {
+      "to": "ep_doj_release_dec19",
+      "type": "led_to",
+      "note": "The Act set the 19 Dec 2025 deadline.",
+      "sources": [
+        "src_ep_abc_victims_dec2025",
+        "src_ep_efta_plaw_2025"
+      ]
+    }
+  ]
 }

@@ -11,7 +11,8 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_ep_axios_efta2_2026"
+      "src_ep_axios_efta2_2026",
+      "src_ep_abc_efta2_2026"
     ]
   },
   "topicIds": [
@@ -25,10 +26,18 @@
       "sources": [
         "src_ep_axios_efta2_2026"
       ]
+    },
+    {
+      "to": "ep_efta2_senate_passed",
+      "type": "led_to",
+      "note": "Senate passed the House bill the next day.",
+      "sources": [
+        "src_ep_abc_efta2_2026"
+      ]
     }
   ],
   "place": "Washington, DC, USA",
-  "dateNote": "Senate passage on 2 Dec 2026 was reported by the research chat (ABC News) but not confirmed here.",
+  "dateNote": "Passed under suspension; ABC dates the discharge petition's 218th signature to 11 Nov 2026. The Senate passed it on 2 Dec (ep_efta2_senate_passed).",
   "tags": [
     "efta",
     "massie",

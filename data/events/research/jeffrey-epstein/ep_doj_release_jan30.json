@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_doj_release_jan30",
+  "title": "DOJ releases over 3 million more pages (30 Jan 2026)",
+  "summary": "DOJ published over 3 million more pages; Blanche said about 3 million of about 6 million total pages were being made public. DOJ said nearly 3 million pages were withheld (reasons including CSAM and survivors' rights) and another 200,000 over legal privileges.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.079452,
+    "latest": 2026.082192,
+    "best": 2026.080822,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_ap_ksat_jan2026",
+      "src_ep_abc_efta2_2026"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_client_list"
+  ],
+  "place": "Washington, D.C., USA",
+  "dateNote": "Video and image counts come only via the sub-agent (openQuestions).",
+  "tags": [
+    "release",
+    "efta",
+    "withholding",
+    "privilege"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

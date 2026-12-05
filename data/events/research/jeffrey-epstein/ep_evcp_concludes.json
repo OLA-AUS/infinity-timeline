@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_evcp_concludes",
+  "title": "Epstein Victims' Compensation Program concludes",
+  "summary": "The estate-funded program closed; Al Jazeera reported about $125m distributed to about 150 eligible people. The estate's lawyer later said more than $121m had been paid to 136 individuals.",
+  "field": "economics",
+  "date": {
+    "earliest": 2021.60274,
+    "latest": 2021.605479,
+    "best": 2021.60411,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_aljazeera_evcp_2021",
+      "src_ep_npr_usvi_estate_2022"
+    ]
+  },
+  "topicIds": [],
+  "place": "USA",
+  "dateNote": "Figures differ by source. Per the administrator's statement (reported, unopened): about 225 claims; 92% of eligible claimants accepted; more than $121m paid; nearly $125m was offered. The gap is offers not accepted. Final report not opened.",
+  "tags": [
+    "victims",
+    "compensation",
+    "estate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

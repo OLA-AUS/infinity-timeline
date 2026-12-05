@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_staley_ut_reference",
+  "title": "Staley refers FCA decision to the Upper Tribunal",
+  "summary": "Staley referred the FCA's decision to the Upper Tribunal, denying that the letter contained misleading statements.",
+  "field": "economics",
+  "date": {
+    "earliest": 2023.482192,
+    "latest": 2023.484932,
+    "best": 2023.483562,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_ut_staley_2025"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "ep_ut_staley_decision",
+      "type": "led_to",
+      "note": "Reference decided 26 Jun 2025.",
+      "sources": [
+        "src_ep_ut_staley_2025"
+      ]
+    }
+  ],
+  "place": "London, UK",
+  "tags": [
+    "fca",
+    "staley",
+    "tribunal"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

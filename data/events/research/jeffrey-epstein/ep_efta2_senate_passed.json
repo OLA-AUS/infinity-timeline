@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_efta2_senate_passed",
+  "title": "Senate passes EFTA II unanimously; sent to Trump",
+  "summary": "The Senate passed EFTA II without objection after Sen. Merkley brought it to the floor. The White House said it would review the bill on receipt.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.917808,
+    "latest": 2026.920548,
+    "best": 2026.919178,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_abc_efta2_2026"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_client_list"
+  ],
+  "place": "Washington, D.C., USA",
+  "dateNote": "ABC says 'Wednesday' (2 Dec); its dateline reads 1 Dec 2026. Signature unconfirmed as of 5 Dec.",
+  "tags": [
+    "efta2",
+    "congress"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

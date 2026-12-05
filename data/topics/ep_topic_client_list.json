@@ -18,7 +18,13 @@
     "ep_wsj_suit_dismissed",
     "ep_efta2_house_passed",
     "ep_giuffre_docs_unsealed",
-    "ep_fbi_memo_video"
+    "ep_fbi_memo_video",
+    "ep_doj_release_dec19",
+    "ep_doj_release_jan30",
+    "ep_massie_khanna_review_feb9",
+    "ep_raskin_garcia_jayapal_letter",
+    "ep_efta2_senate_passed",
+    "ep_victims_statement_dec2025"
   ],
   "claims": [
     {
@@ -136,6 +142,27 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Blanche: \"We did not protect President Trump. We did not protect or not protect anybody.\" Members may view unredacted files. (Zoom out)"
+        },
+        {
+          "id": "ep_claim_withholding_ev5",
+          "sourceId": "src_ep_abc_efta2_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "January-figures paras, DOJ itself said nearly 3 million pages withheld plus 200,000 on privileges"
+        },
+        {
+          "id": "ep_claim_withholding_ev6",
+          "sourceId": "src_ep_axios_six_men_2026",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "'The intrigue', Massie said many files were still redacted and some taken-down files unavailable"
+        },
+        {
+          "id": "ep_claim_withholding_ev7",
+          "sourceId": "src_ep_raskin_letter_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "p. 1, claimant letter alleging FD-302s absent and documents taken down without explanation"
         }
       ]
     },
@@ -238,6 +265,123 @@
           "direction": "for",
           "relevance": 0.4,
           "note": "After 3.5 million pages, Axios reports \"Trump has not been accused of wrongdoing.\" (Flashback)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_efta_violated",
+      "parentClaimId": "ep_claim_withholding",
+      "stance": "supports",
+      "text": "DOJ is violating the Epstein Files Transparency Act by withholding about 3 million pages, redacting on privileges the Act rejects, and exposing survivors' information.",
+      "claimant": {
+        "id": "claimant_jamie_raskin_robert_garcia_and_pramila_jayapal",
+        "name": "Jamie Raskin, Robert Garcia and Pramila Jayapal",
+        "kind": "institution",
+        "description": "Ranking House Democrats on Judiciary and Oversight",
+        "source": "src_ep_raskin_letter_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "The Act lists only narrow withholdings and no privilege exception; DOJ's own figures show millions of pages withheld and about 200,000 on privilege grounds, while survivors report exposed identities.",
+      "falsifiableBy": "A court ruling that DOJ's withholdings fit Section 2(c), or independent verification that withheld pages are duplicates or lawfully exempt.",
+      "evidence": [
+        {
+          "id": "ep_claim_efta_violated_ev1",
+          "sourceId": "src_ep_raskin_letter_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Claimant's own letter: 'DOJ has withheld 3 million pages' and redacted on 'privileges expressly rejected by Congress'. (p. 1)"
+        },
+        {
+          "id": "ep_claim_efta_violated_ev2",
+          "sourceId": "src_ep_abc_efta2_2026",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Independent report of DOJ figures: 'Another 200,000 pages were withheld over legal privileges'. (paras on January figures)"
+        },
+        {
+          "id": "ep_claim_efta_violated_ev3",
+          "sourceId": "src_ep_abc_victims_dec2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Survivors: '119 full pages blacked out' of court-approved grand-jury minutes. (survivors' statement)"
+        },
+        {
+          "id": "ep_claim_efta_violated_ev4",
+          "sourceId": "src_ep_axios_six_men_2026",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "DOJ letter: review will 'demonstrate the Department's good faith work'. ('The other side')"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_doj_good_faith",
+      "parentClaimId": "ep_claim_efta_violated",
+      "stance": "opposes",
+      "text": "DOJ has processed an enormous volume of documents in good faith and lawfully withheld material to protect victims and privileges.",
+      "claimant": {
+        "id": "claimant_u_s_department_of_justice_assistant_ag_patrick_davis",
+        "name": "U.S. Department of Justice (Assistant AG Patrick Davis)",
+        "kind": "government",
+        "description": "DOJ Office of Legislative Affairs",
+        "source": "src_ep_axios_six_men_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "The Act permits withholding victim PII and CSAM; the volume ran to millions of pages, and DOJ offered members unredacted access.",
+      "falsifiableBy": "Court findings of unlawful withholding, or documented non-duplicate records withheld with no Section 2(c) basis.",
+      "evidence": [
+        {
+          "id": "ep_claim_doj_good_faith_ev1",
+          "sourceId": "src_ep_axios_six_men_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "DOJ: 'good faith work to appropriately process an enormous volume of documents in a very short time'. ('The other side')"
+        },
+        {
+          "id": "ep_claim_doj_good_faith_ev2",
+          "sourceId": "src_ep_efta_plaw_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Act permits withholding victims' PII and CSAM. (Sec. 2(c)(1)(A)-(B))"
+        },
+        {
+          "id": "ep_claim_doj_good_faith_ev3",
+          "sourceId": "src_ep_efta_plaw_2025",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "No privilege category among permitted withholdings; redactions need Federal Register justification. (Sec. 2(b)-(c))"
+        },
+        {
+          "id": "ep_claim_doj_good_faith_ev4",
+          "sourceId": "src_ep_abc_victims_dec2025",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Survivors: 'numerous victim identities were left unredacted, causing real and immediate harm'. (survivors' statement)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_six_men_redacted",
+      "parentClaimId": "ep_claim_withholding",
+      "stance": "supports",
+      "text": "DOJ redacted at least six men who are 'likely incriminated' by their inclusion in the files.",
+      "claimant": {
+        "id": "claimant_thomas_massie_and_ro_khanna",
+        "name": "Thomas Massie and Ro Khanna",
+        "kind": "institution",
+        "description": "Co-authors of the Act (R-Ky., D-Calif.)",
+        "source": "src_ep_axios_six_men_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "Two hours of review surfaced redacted names with no stated Section 2(c) basis, suggesting broader over-redaction.",
+      "falsifiableBy": "DOJ showing each redaction had a lawful basis, or that the people named have no connection to Epstein's conduct.",
+      "evidence": [
+        {
+          "id": "ep_claim_six_men_redacted_ev1",
+          "sourceId": "src_ep_axios_six_men_2026",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Lawmakers' claim; Axios: they 'didn't elaborate on what they meant or specify the conduct at issue'. (lead and bullets)"
         }
       ]
     }

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_jpm_victims_settlement_approved",
+  "title": "Court approves JPMorgan's $290m victims' settlement",
+  "summary": "Judge Rakoff gave final approval to JPMorgan's $290m class settlement covering more than 100 women who said Epstein abused them. JPMorgan did not admit wrongdoing.",
+  "field": "economics",
+  "date": {
+    "earliest": 2023.854795,
+    "latest": 2023.857534,
+    "best": 2023.856164,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_cnbc_jpm_approval_2023"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_banks"
+  ],
+  "place": "New York, USA",
+  "dateNote": "Preliminary approval June 2023.",
+  "tags": [
+    "bank",
+    "settlement",
+    "jpmorgan"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}
