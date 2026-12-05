@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_ev_rsf_icc1",
+  "title": "RSF files first ICC complaint over journalists killed in Gaza",
+  "summary": "RSF filed its first post-7 October complaint with the International Criminal Court concerning journalists killed in Gaza.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.830137,
+    "latest": 2023.835616,
+    "best": 2023.832877,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gj_rsf_icc4"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "gj_ev_rsf_icc4",
+      "type": "led_to",
+      "note": "Fourth in RSF's series of post-7 October complaints.",
+      "sources": [
+        "src_gj_rsf_icc4"
+      ]
+    }
+  ],
+  "place": "The Hague",
+  "dateNote": "RSF pages give both 31 Oct and 1 Nov 2023.",
+  "tags": [
+    "icc",
+    "rsf"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-05"
+  }
+}

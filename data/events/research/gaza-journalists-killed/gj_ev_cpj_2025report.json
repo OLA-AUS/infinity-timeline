@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_ev_cpj_2025report",
+  "title": "CPJ annual report: record 129 press killings in 2025",
+  "summary": "CPJ reported a record 129 journalists and media workers killed worldwide in 2025 and attributed two-thirds to Israel. Reuters coverage (Japan Times, 26 Feb 2026) reported CPJ's finding that Israeli fire killed 86 in 2025, including 31 workers at a Houthi media center in Yemen.",
+  "field": "culture",
+  "date": {
+    "earliest": 2026.150685,
+    "latest": 2026.153425,
+    "best": 2026.152055,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gj_cpj_2025report"
+    ]
+  },
+  "topicIds": [
+    "gj_topic_counts"
+  ],
+  "place": "New York",
+  "dateNote": "Date from news coverage of the release.",
+  "tags": [
+    "count",
+    "cpj"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-05"
+  }
+}

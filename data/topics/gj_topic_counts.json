@@ -1,0 +1,265 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "gj_topic_counts",
+  "title": "Counts of journalists killed",
+  "question": "How many journalists and media workers have been killed in the Gaza war, according to whom?",
+  "summary": "Published totals range from UNESCO's 81 work-related cases to the Hamas-run media office's 263, because bodies differ on scope, definition and verification. CPJ's Gaza-only line (187 at 2 Dec 2026) sits below its five-theatre total (245).",
+  "eventIds": [
+    "gj_ev_ifj_2023",
+    "gj_ev_rsf_2025",
+    "gj_ev_unesco_81",
+    "gj_ev_cpj_2025report",
+    "gj_ev_gmo_263",
+    "gj_ev_cpj_dec2026"
+  ],
+  "claims": [
+    {
+      "id": "gj_cl_cpj_count",
+      "text": "As of 2 Dec 2026, CPJ documented at least 245 journalists and media workers killed in Gaza, Yemen, Lebanon, Israel and Iran; CPJ attributes 239 to Israel, including 187 Palestinians killed in Gaza in the Israel-Gaza war and 2 in Israeli detention, and 4 Israelis to Hamas.",
+      "claimant": {
+        "id": "claimant_committee_to_protect_journalists",
+        "name": "Committee to Protect Journalists",
+        "kind": "institution",
+        "description": "New York-based press-freedom NGO",
+        "source": "src_gj_cpj_live"
+      },
+      "madeAt": 2026,
+      "steelman": "CPJ investigates each case, publishes names and corrections, and splits its totals by place, perpetrator and journalist/media-worker status.",
+      "falsifiableBy": "Case-level evidence that listed individuals were not press members or were killed by another party, which CPJ's own removal policy would act on.",
+      "evidence": [
+        {
+          "id": "gj_cl_cpj_count_ev1",
+          "sourceId": "src_gj_cpj_live",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "Breakdown by theatre and perpetrator. (top summary and breakdown)"
+        },
+        {
+          "id": "gj_cl_cpj_count_ev2",
+          "sourceId": "src_gj_cpj_review",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "CPJ itself removed names after Hamas/PIJ obituaries; earlier totals were higher. (summary)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_cpj_review",
+      "parentClaimId": "gj_cl_cpj_count",
+      "stance": "refines",
+      "text": "CPJ reviewed its list in 2026; as of 25 Jun 2026 it put the number killed by Israel in Gaza and Israeli detention at 209. Its external audit (cpj.org PDF, current to 28 Aug 2026, not opened by author) says 22 cases were removed (19 for combat or militant-wing membership, three whose press roles could not be established), six reinstated and 12 reclassified, and concludes Israel was responsible for 191 deaths in Israel and the occupied Palestinian territory; two more were removed in Dec 2026 for combat engagement.",
+      "claimant": {
+        "id": "claimant_committee_to_protect_journalists",
+        "name": "Committee to Protect Journalists",
+        "kind": "institution",
+        "description": "New York-based press-freedom NGO",
+        "source": "src_gj_cpj_review"
+      },
+      "madeAt": 2026,
+      "steelman": "Public removals show the list is self-correcting rather than inflated by design.",
+      "falsifiableBy": "Further obituaries or documents showing remaining listed people were combatants.",
+      "evidence": [
+        {
+          "id": "gj_cl_cpj_review_ev1",
+          "sourceId": "src_gj_cpj_review",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "209 as of 25 Jun 2026. (search excerpt of page)"
+        },
+        {
+          "id": "gj_cl_cpj_review_ev2",
+          "sourceId": "src_gj_cpj_live",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "December 2026 removals of two names. (Clarifications and corrections)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_cpj_annual",
+      "parentClaimId": "gj_cl_cpj_count",
+      "stance": "refines",
+      "text": "CPJ's 2025 annual report says a record 129 journalists and media workers were killed worldwide in 2025 and that Israel was responsible for two-thirds. Reuters coverage (Japan Times, 26 Feb 2026) reports CPJ found Israeli fire killed 86 in 2025, including 31 workers at a Houthi media center in Yemen, and 38 of the 47 killings CPJ classed as 'murder'; Al Jazeera reported 84.",
+      "claimant": {
+        "id": "claimant_committee_to_protect_journalists",
+        "name": "Committee to Protect Journalists",
+        "kind": "institution",
+        "description": "New York-based press-freedom NGO",
+        "source": "src_gj_cpj_2025report"
+      },
+      "madeAt": 2026,
+      "steelman": "Annual totals let readers isolate single years rather than war-long cumulative figures.",
+      "falsifiableBy": "Revisions to the 2025 database after the 2026 review.",
+      "evidence": [
+        {
+          "id": "gj_cl_cpj_annual_ev1",
+          "sourceId": "src_gj_cpj_2025report",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Per-year Gaza splits (78 in 2023, 85 in 2024, 86 by Israel in 2025) seen only in search excerpts. (metadata summary)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_rsf_count",
+      "text": "RSF says the Israeli army has killed nearly 220 journalists in Gaza since 7 Oct 2023, at least 65 of them due to their work, and 29 Palestinian journalists in Gaza because of their profession between 1 Dec 2024 and 1 Dec 2025.",
+      "claimant": {
+        "id": "claimant_reporters_without_borders",
+        "name": "Reporters Without Borders",
+        "kind": "institution",
+        "description": "Paris-based press-freedom NGO",
+        "source": "src_gj_rsf_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "RSF separates all deaths from those it can conclusively link to work, giving a conservative core figure.",
+      "falsifiableBy": "Evidence that work-related cases were combat deaths, or that more deaths were work-related than RSF could establish.",
+      "evidence": [
+        {
+          "id": "gj_cl_rsf_count_ev1",
+          "sourceId": "src_gj_rsf_2025",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "Key numbers and Gaza section. (pp. 4-6)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_ifj_count",
+      "text": "IFJ recorded 94 journalists and media workers killed worldwide in 2023 and said the Gaza war's pace of killing was without precedent.",
+      "claimant": {
+        "id": "claimant_international_federation_of_journalists",
+        "name": "International Federation of Journalists",
+        "kind": "institution",
+        "description": "Global federation of journalists' unions",
+        "source": "src_gj_ifj_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "As a union federation with a Palestinian member union, IFJ has direct reporting channels in Gaza.",
+      "falsifiableBy": "Revisions to IFJ's named lists; IFJ's running Gaza figures have varied between pages.",
+      "evidence": [
+        {
+          "id": "gj_cl_ifj_count_ev1",
+          "sourceId": "src_gj_ifj_2023",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "94 in 2023. (metadata summary)"
+        },
+        {
+          "id": "gj_cl_ifj_count_ev2",
+          "sourceId": "src_gj_itic_2025",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "ITIC cites IFJ: at least 225 killed in Gaza as of 23 Nov 2025 (secondhand). (Background)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_unesco_count",
+      "text": "UNESCO had reported at least 81 journalists and media workers killed in the line of work in Palestine since October 2023, excluding deaths still under verification.",
+      "claimant": {
+        "id": "claimant_unesco",
+        "name": "UNESCO",
+        "kind": "institution",
+        "description": "UN agency; counts killings its Director-General condemns",
+        "source": "src_gj_unesco_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "Only cases the Director-General formally condemns as work-related are included, so the figure is a verified floor.",
+      "falsifiableBy": "Later DG condemnations raising the tally; it rose from 44 (Dec 2024) to 62-63 (Aug 2025) in excerpts.",
+      "evidence": [
+        {
+          "id": "gj_cl_unesco_count_ev1",
+          "sourceId": "src_gj_unesco_2026",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "81 figure. (closing paragraph (search excerpt))"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_gmo_count",
+      "text": "The Gaza Government Media Office, run by Hamas, says Israel killed 263 journalists and media workers during the war.",
+      "claimant": {
+        "id": "claimant_gaza_government_media_office_ismail_al_thawabta",
+        "name": "Gaza Government Media Office (Ismail al-Thawabta)",
+        "kind": "institution",
+        "description": "Hamas-run government media office in Gaza; party to the conflict",
+        "source": "src_gj_anews_gmo"
+      },
+      "madeAt": 2026,
+      "steelman": "The office has local access to names and families that outside monitors lack.",
+      "falsifiableBy": "Name-by-name checks against armed-group obituaries and employment records.",
+      "evidence": [
+        {
+          "id": "gj_cl_gmo_count_ev1",
+          "sourceId": "src_gj_anews_gmo",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Claimant's own figure, relayed by Anadolu. ('263 media workers killed')"
+        },
+        {
+          "id": "gj_cl_gmo_count_ev2",
+          "sourceId": "src_gj_itic_2025",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "ITIC examined the GMO list and says about 60% were affiliated with armed groups. (Findings)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_pjs",
+      "text": "The Palestinian Journalists Syndicate estimates Gaza had about 1,200 journalists and says more than a fifth have been killed, including 27 women.",
+      "claimant": {
+        "id": "claimant_palestinian_journalists_syndicate",
+        "name": "Palestinian Journalists Syndicate",
+        "kind": "institution",
+        "description": "Palestinian journalists' union, IFJ member",
+        "source": "src_gj_anews_gmo"
+      },
+      "madeAt": 2026,
+      "steelman": "The union knows its membership and the local press corps.",
+      "falsifiableBy": "Membership records or independent verification of the ~1,200 baseline.",
+      "evidence": [
+        {
+          "id": "gj_cl_pjs_ev1",
+          "sourceId": "src_gj_anews_gmo",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Relayed statements. ('More than a fifth of journalists killed')"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_itic",
+      "parentClaimId": "gj_cl_gmo_count",
+      "stance": "opposes",
+      "text": "The Meir Amit center says at least 157 (about 60%) of 266 people described as journalists or media personnel killed in Gaza to 30 Nov 2025 were operatives of or affiliated with terrorist organizations: 104 identified as Hamas members (at least 47 of them members and/or military operatives) and 45 as PIJ.",
+      "claimant": {
+        "id": "claimant_meir_amit_intelligence_and_terrorism_information_center",
+        "name": "Meir Amit Intelligence and Terrorism Information Center",
+        "kind": "institution",
+        "description": "Israeli research center close to Israel's intelligence community",
+        "source": "src_gj_itic_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Under the laws of war, journalists who take part in hostilities lose civilian protection, so affiliation matters for interpreting counts.",
+      "falsifiableBy": "Showing that 'affiliation' rests mainly on employment by a group-linked outlet rather than combat roles.",
+      "evidence": [
+        {
+          "id": "gj_cl_itic_ev1",
+          "sourceId": "src_gj_itic_2025",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Affiliation includes employment by an organization's media outlet. (Overview; Findings)"
+        },
+        {
+          "id": "gj_cl_itic_ev2",
+          "sourceId": "src_gj_cpj_live",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "CPJ removed far fewer names as combatants after its review. (corrections)"
+        }
+      ]
+    }
+  ]
+}

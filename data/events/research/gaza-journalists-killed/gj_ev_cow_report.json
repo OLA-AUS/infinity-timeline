@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_ev_cow_report",
+  "title": "Costs of War publishes 'News Graveyards'",
+  "summary": "Brown University's Costs of War project published Nick Turse's paper comparing Gaza journalist deaths with past wars.",
+  "field": "culture",
+  "date": {
+    "earliest": 2025.246575,
+    "latest": 2025.249315,
+    "best": 2025.247945,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gj_cow_2025"
+    ]
+  },
+  "topicIds": [
+    "gj_topic_deadliest"
+  ],
+  "place": "Providence, RI",
+  "tags": [
+    "count",
+    "academic"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-05"
+  }
+}

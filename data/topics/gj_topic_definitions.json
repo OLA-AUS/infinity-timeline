@@ -1,0 +1,120 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "gj_topic_definitions",
+  "title": "Definitions behind the counts",
+  "question": "What counts as a journalist killed, and why do the counts differ?",
+  "summary": "CPJ counts all journalists and media workers killed and separately flags 'murders'; RSF and UNESCO count only work-related deaths. Israel-aligned analysts reject the inclusion of people they say were affiliated with armed groups.",
+  "eventIds": [
+    "gj_ev_rsf_2025",
+    "gj_ev_unesco_81",
+    "gj_ev_itic_study",
+    "gj_ev_cpj_review"
+  ],
+  "claims": [
+    {
+      "id": "gj_cl_def_cpj",
+      "text": "CPJ lists journalists and media workers separately, separates motive-confirmed 'murders' (74: 58 journalists, 16 media workers) from other deaths, and removes people shown to have engaged in combat.",
+      "claimant": {
+        "id": "claimant_committee_to_protect_journalists",
+        "name": "Committee to Protect Journalists",
+        "kind": "institution",
+        "description": "New York-based press-freedom NGO",
+        "source": "src_gj_cpj_live"
+      },
+      "madeAt": 2026,
+      "steelman": "Category splits let readers choose the narrowest or broadest measure.",
+      "falsifiableBy": "Inconsistent application of the categories across cases.",
+      "evidence": [
+        {
+          "id": "gj_cl_def_cpj_ev1",
+          "sourceId": "src_gj_cpj_live",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Motive confirmed/unconfirmed and journalist/media worker filters. (Targeted murder of journalists; database filters)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_def_rsf",
+      "parentClaimId": "gj_cl_def_cpj",
+      "stance": "refines",
+      "text": "RSF's round-up list includes only journalists it can conclusively establish were killed due to their work, which is why its work-related Gaza figure (at least 65) is far below its all-deaths figure (nearly 220).",
+      "claimant": {
+        "id": "claimant_reporters_without_borders",
+        "name": "Reporters Without Borders",
+        "kind": "institution",
+        "description": "Paris-based press-freedom NGO",
+        "source": "src_gj_rsf_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "A strict work-link test avoids counting journalists killed off duty in general bombardment.",
+      "falsifiableBy": "Evidence that excluded cases were work-related.",
+      "evidence": [
+        {
+          "id": "gj_cl_def_rsf_ev1",
+          "sourceId": "src_gj_rsf_2025",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Definition stated. (p. 4 key numbers note)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_def_unesco",
+      "parentClaimId": "gj_cl_def_cpj",
+      "stance": "refines",
+      "text": "UNESCO counts only killings in the line of work that its Director-General has condemned, excluding deaths unrelated to the profession or still under verification.",
+      "claimant": {
+        "id": "claimant_unesco",
+        "name": "UNESCO",
+        "kind": "institution",
+        "description": "UN agency",
+        "source": "src_gj_unesco_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "Formal condemnation requires verification, producing a conservative floor.",
+      "falsifiableBy": "Cases verified as work-related but never condemned.",
+      "evidence": [
+        {
+          "id": "gj_cl_def_unesco_ev1",
+          "sourceId": "src_gj_unesco_2026",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Scope sentence. (closing paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_def_itic",
+      "parentClaimId": "gj_cl_def_cpj",
+      "stance": "opposes",
+      "text": "The Meir Amit center argues that media workers employed by Hamas-run or affiliated outlets, or holding dual military roles, should not be treated as independent journalists.",
+      "claimant": {
+        "id": "claimant_meir_amit_intelligence_and_terrorism_information_center",
+        "name": "Meir Amit Intelligence and Terrorism Information Center",
+        "kind": "institution",
+        "description": "Israeli research center",
+        "source": "src_gj_itic_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Dual roles blur civilian status and can make journalists targets under the laws of war.",
+      "falsifiableBy": "Showing that employment by a party-linked outlet does not equal taking direct part in hostilities, as press-freedom groups argue.",
+      "evidence": [
+        {
+          "id": "gj_cl_def_itic_ev1",
+          "sourceId": "src_gj_itic_2025",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Two affiliation criteria. (Methodology)"
+        },
+        {
+          "id": "gj_cl_def_itic_ev2",
+          "sourceId": "src_gj_rsf_2025",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "RSF calls Israeli terrorist accusations against Palestinian journalists 'baseless'. (Security predators)"
+        }
+      ]
+    }
+  ]
+}

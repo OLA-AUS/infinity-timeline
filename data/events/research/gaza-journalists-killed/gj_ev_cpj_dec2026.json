@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_ev_cpj_dec2026",
+  "title": "CPJ live count: 245 killed, 239 attributed to Israel",
+  "summary": "CPJ's live page, as of 2 Dec 2026, listed 245 journalists and media workers killed across five territories. It also recorded two further removals after finding combat engagement.",
+  "field": "culture",
+  "date": {
+    "earliest": 2026.917808,
+    "latest": 2026.920548,
+    "best": 2026.919178,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gj_cpj_live"
+    ]
+  },
+  "topicIds": [
+    "gj_topic_counts",
+    "gj_topic_deadliest"
+  ],
+  "place": "New York",
+  "tags": [
+    "count",
+    "cpj"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-05"
+  }
+}
