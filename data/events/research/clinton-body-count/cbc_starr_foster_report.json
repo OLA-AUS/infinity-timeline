@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_starr_foster_report",
+  "title": "Starr report reaffirms Foster's suicide",
+  "summary": "On 10 Oct 1997 Starr's office reported suicide, citing Henry Lee and Alan Berman ('100 percent degree of medical certainty'), the gun's ownership, lead traces and blood spatter. Foster's sister agreed but faulted the delay, which let theories 'proffered by those with a profit or political motive' flourish.",
+  "field": "politics",
+  "date": {
+    "earliest": 1997.772603,
+    "latest": 1997.775342,
+    "best": 1997.773973,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_wapo_starr_1997",
+      "src_cbc_oic_madison_foster_docs"
+    ]
+  },
+  "topicIds": [
+    "cbc_topic_foster"
+  ],
+  "place": "Washington, D.C., USA",
+  "tags": [
+    "foster",
+    "official_finding"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-05"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cbc_topic_foster",
+  "title": "Death of Vince Foster",
+  "question": "How did Vince Foster die?",
+  "summary": "The Park Police (1993), Fiske (1994), two congressional panels and Starr (1997) all found suicide. The dissent came mainly from Christopher Ruddy, whose reporting was funded by Scaife, and from former prosecutor Miquel Rodriguez, whose letter is NOT OPENED.",
+  "eventIds": [
+    "cbc_foster_death",
+    "cbc_park_police_finding",
+    "cbc_fiske_report",
+    "cbc_congress_foster_panels",
+    "cbc_ruddy_scaife_reporting",
+    "cbc_starr_foster_report"
+  ],
+  "claims": [
+    {
+      "id": "cbc_claim_foster_suicide",
+      "text": "Vince Foster died by suicide in Fort Marcy Park on 20 July 1993.",
+      "claimant": {
+        "id": "claimant_office_of_independent_counsel_kenneth_w_starr",
+        "name": "Office of Independent Counsel (Kenneth W. Starr)",
+        "kind": "institution",
+        "description": "Whitewater independent counsel; report of 10 Oct 1997",
+        "source": "src_cbc_wapo_starr_1997"
+      },
+      "madeAt": 1997,
+      "steelman": "Successive inquiries agree, and Starr added independent forensic experts and physical evidence.",
+      "falsifiableBy": "Forensic evidence that the body was moved, that the gun was not Foster's, or of wounds inconsistent with suicide.",
+      "evidence": [
+        {
+          "id": "cbc_claim_foster_suicide_ev1",
+          "sourceId": "src_cbc_wapo_starr_1997",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Lee and Berman findings; gun ownership; unsmudged blood spatter. (paragraphs 2-7)"
+        },
+        {
+          "id": "cbc_claim_foster_suicide_ev2",
+          "sourceId": "src_cbc_oic_madison_foster_docs",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The Park Police, Fiske and Starr all concluded suicide. (pp. 146-148)"
+        }
+      ]
+    },
+    {
+      "id": "cbc_claim_foster_murder",
+      "parentClaimId": "cbc_claim_foster_suicide",
+      "stance": "opposes",
+      "text": "Foster could have been murdered to cover up alleged Whitewater wrongdoing.",
+      "claimant": {
+        "id": "claimant_christopher_ruddy",
+        "name": "Christopher Ruddy",
+        "kind": "person",
+        "description": "Reporter at the New York Post, then the Scaife-owned Pittsburgh Tribune-Review; author of The Strange Death of Vincent Foster (1997)",
+        "source": "src_cbc_eoa_arkansas_project"
+      },
+      "madeAt": 1994,
+      "steelman": "Foster held Whitewater-related records, files left his office before investigators saw them, and his note surfaced six days after his death.",
+      "falsifiableBy": "Physical evidence that he died where he was found, by his own hand.",
+      "evidence": [
+        {
+          "id": "cbc_claim_foster_murder_ev1",
+          "sourceId": "src_cbc_eoa_arkansas_project",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Records that Ruddy made the suggestion; it describes the claim rather than providing evidence for it. (paragraph 4)"
+        },
+        {
+          "id": "cbc_claim_foster_murder_ev2",
+          "sourceId": "src_cbc_wapo_starr_1997",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "Forensic details 'refute' the theories. (paragraphs 2-7)"
+        },
+        {
+          "id": "cbc_claim_foster_murder_ev3",
+          "sourceId": "src_cbc_oic_madison_foster_docs",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Successive suicide findings. (pp. 145-148)"
+        }
+      ]
+    },
+    {
+      "id": "cbc_claim_fiske_biased",
+      "parentClaimId": "cbc_claim_foster_suicide",
+      "stance": "opposes",
+      "text": "Fiske was chosen at Nussbaum's suggestion: 'It's like putting Hillary Clinton in there.'",
+      "claimant": {
+        "id": "claimant_jerry_falwell",
+        "name": "Jerry Falwell",
+        "kind": "person",
+        "description": "Televangelist; promoted and, per Salon, co-financed the videos",
+        "source": "src_cbc_cr_1994"
+      },
+      "madeAt": 1994,
+      "steelman": "An investigator chosen through the administration's own channels may face a conflict of interest.",
+      "falsifiableBy": "Records of how Fiske was selected, and whether later investigators reached a different result.",
+      "evidence": [
+        {
+          "id": "cbc_claim_fiske_biased_ev1",
+          "sourceId": "src_cbc_cr_1994",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Nussbaum testified he never mentioned Fiske to Reno; Fiske was a Republican. (section 'foster's death')"
+        },
+        {
+          "id": "cbc_claim_fiske_biased_ev2",
+          "sourceId": "src_cbc_wapo_starr_1997",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Starr reached the same result. ('fourth and most definitive investigation')"
+        }
+      ]
+    }
+  ]
+}

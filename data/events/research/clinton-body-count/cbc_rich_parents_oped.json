@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_rich_parents_oped",
+  "title": "Seth Rich's parents ask outlets to stop politicizing his murder",
+  "summary": "In a Washington Post op-ed, Mary and Joel Rich wrote that their son's death 'has been turned into a political football'. They described the 'pain and anguish' that each 'conspiratorial flare-up' caused them.",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.389041,
+    "latest": 2017.394521,
+    "best": 2017.391781,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_jta_rich_2017"
+    ]
+  },
+  "topicIds": [
+    "cbc_topic_pattern"
+  ],
+  "place": "USA",
+  "tags": [
+    "seth_rich",
+    "family_statement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-05"
+  }
+}

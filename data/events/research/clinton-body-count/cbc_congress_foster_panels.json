@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_congress_foster_panels",
+  "title": "Two congressional panels find suicide",
+  "summary": "The Washington Post reported 'bipartisan findings by two congressional panels' agreeing with Fiske. The panels' own reports were not opened.",
+  "field": "politics",
+  "date": {
+    "earliest": 1994.610959,
+    "latest": 1995.008219,
+    "best": 1994.809589,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cbc_wapo_starr_1997"
+    ]
+  },
+  "topicIds": [
+    "cbc_topic_foster"
+  ],
+  "place": "Washington, D.C., USA",
+  "dateNote": "Per the enricher, quoting the Starr report (NOT OPENED by me): Clinger minority report, 12 Aug 1994; Senate Banking Committee report, 3 Jan 1995.",
+  "tags": [
+    "foster",
+    "official_finding"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-05"
+  }
+}

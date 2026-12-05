@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_ron_brown_crash",
+  "title": "Ron Brown killed in Air Force CT-43 crash near Dubrovnik",
+  "summary": "On 3 April 1996 a jet carrying Commerce Secretary Brown and 34 others hit a mountainside. The Air Force board (findings announced 7 June 1996) blamed failure of command, aircrew error and an improperly designed approach, and found that weather was not a substantial factor.",
+  "field": "politics",
+  "date": {
+    "earliest": 1996.254098,
+    "latest": 1996.256831,
+    "best": 1996.255464,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_defense_brown_1996"
+    ]
+  },
+  "topicIds": [
+    "cbc_topic_pattern"
+  ],
+  "place": "near Dubrovnik, Croatia",
+  "tags": [
+    "case",
+    "official_finding"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-05"
+  }
+}

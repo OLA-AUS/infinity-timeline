@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_clinton_chronicles",
+  "title": "'The Clinton Chronicles' released, with Falwell's help",
+  "summary": "The 1994 sequel, narrated by Nichols, repeated the drug-smuggling and Foster allegations and 'insinuated' that Clinton's adversaries met suspicious deaths. Salon reported that Falwell co-financed and distributed it; Matrisciana said more than 150,000 copies were sold.",
+  "field": "culture",
+  "date": {
+    "earliest": 1994,
+    "latest": 1995,
+    "best": 1994.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cbc_salon_1998",
+      "src_cbc_cr_1994"
+    ]
+  },
+  "topicIds": [
+    "cbc_topic_origins"
+  ],
+  "place": "USA",
+  "dateNote": "Salon names 'Jeremiah Productions' as one of the payers of Nichols.",
+  "tags": [
+    "origins",
+    "falwell",
+    "nichols"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-05"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_ashe_politifact",
+  "title": "PolitiFact rates False the claim linking John Ashe's death to the Clintons",
+  "summary": "A 17 June 2017 Conservative Politicus post said that former UN General Assembly president John Ashe, 'set to testify against the Clintons', may not have died by accident. PolitiFact rated the claim False on 30 June 2017, calling it a rumor revived 'from the Clinton body count archives'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.493151,
+    "latest": 2017.49589,
+    "best": 2017.494521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_politifact_ashe_2017"
+    ]
+  },
+  "topicIds": [
+    "cbc_topic_pattern"
+  ],
+  "dateNote": "Ashe died on 22 Jun 2016. Per the enricher, Westchester Magazine (NOT OPENED by me) reports the Westchester County ME found 'traumatic asphyxia with laryngeal cartilage fractures' and ruled it an accident.",
+  "tags": [
+    "case",
+    "ashe",
+    "fact_check"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-05"
+  }
+}

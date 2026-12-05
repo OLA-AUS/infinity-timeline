@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_seth_rich_death",
+  "title": "DNC staffer Seth Rich shot dead; police suspect a robbery",
+  "summary": "Seth Rich, 27, was shot dead while walking home before dawn on 10 July 2016; police speculated he was the victim of a robbery gone awry. His death was later added to body-count lists.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.521858,
+    "latest": 2016.52459,
+    "best": 2016.523224,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_jta_rich_2017"
+    ]
+  },
+  "topicIds": [
+    "cbc_topic_pattern"
+  ],
+  "place": "Washington, D.C., USA",
+  "dateNote": "The enricher cites an NPR snippet (NOT OPENED, unverified) quoting a DC police spokeswoman: 'no indication that Seth Rich's death is connected to his employment at the DNC.'",
+  "tags": [
+    "case",
+    "seth_rich"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-05"
+  }
+}

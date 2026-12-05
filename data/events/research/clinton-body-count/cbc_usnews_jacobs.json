@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_usnews_jacobs",
+  "title": "Jacobs enters U.S. News debunking into the Congressional Record",
+  "summary": "On 12 Aug 1994 Rep. Andrew Jacobs inserted the U.S. News article, which checked Dannemeyer's names one by one (a ski accident, a heart attack, a witnessed suicide, a helicopter part failure). He called the attacks 'character assassination'.",
+  "field": "politics",
+  "date": {
+    "earliest": 1994.610959,
+    "latest": 1994.613699,
+    "best": 1994.612329,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_cr_1994"
+    ]
+  },
+  "topicIds": [
+    "cbc_topic_pattern",
+    "cbc_topic_origins"
+  ],
+  "links": [
+    {
+      "to": "cbc_dannemeyer_letter",
+      "type": "response_to",
+      "note": "The article tested the list case by case.",
+      "sources": [
+        "src_cbc_cr_1994"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., USA",
+  "tags": [
+    "fact_check"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-05"
+  }
+}

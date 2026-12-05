@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_park_police_finding",
+  "title": "Park Police conclude self-inflicted gunshot",
+  "summary": "On 10 Aug 1993 the Park Police, through Chief Robert Langston, concluded that Foster's death was caused by a self-inflicted gunshot wound. DOJ and the FBI found insufficient evidence of obstruction over the torn note, which was found on 26 July and handed over 27 hours later.",
+  "field": "politics",
+  "date": {
+    "earliest": 1993.605479,
+    "latest": 1993.608219,
+    "best": 1993.606849,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_oic_madison_foster_docs"
+    ]
+  },
+  "topicIds": [
+    "cbc_topic_foster"
+  ],
+  "place": "Washington, D.C., USA",
+  "dateNote": "The enricher (NOT OPENED by me) quotes Langston from the Starr report: 'Our investigation has found no evidence of foul play.'",
+  "tags": [
+    "foster",
+    "official_finding"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-05"
+  }
+}

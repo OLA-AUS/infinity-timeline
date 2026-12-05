@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_fiske_report",
+  "title": "Fiske report: Foster's death was a suicide",
+  "summary": "On 30 June 1994 Independent Counsel Robert Fiske concluded that Foster's death was a suicide, finding 'no evidence' that Whitewater, Madison or CMS issues played a part. Falwell said Fiske was chosen at Nussbaum's suggestion; Nussbaum testified he never mentioned Fiske to Reno.",
+  "field": "politics",
+  "date": {
+    "earliest": 1994.493151,
+    "latest": 1994.49589,
+    "best": 1994.494521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_oic_madison_foster_docs",
+      "src_cbc_cr_1994"
+    ]
+  },
+  "topicIds": [
+    "cbc_topic_foster"
+  ],
+  "place": "Washington, D.C., USA",
+  "dateNote": "The enricher (NOT OPENED by me) quotes Fiske via the Starr report: 'overwhelming weight of the evidence compels the conclusion'.",
+  "tags": [
+    "foster",
+    "official_finding"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-05"
+  }
+}

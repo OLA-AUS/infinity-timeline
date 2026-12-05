@@ -1,0 +1,57 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_foster_death",
+  "title": "Vincent Foster found dead in Fort Marcy Park",
+  "summary": "Deputy White House Counsel Vincent W. Foster Jr. died on 20 July 1993; the US Park Police investigated, with help from the FBI and DOJ. Every later official inquiry found suicide.",
+  "field": "politics",
+  "date": {
+    "earliest": 1993.547945,
+    "latest": 1993.550685,
+    "best": 1993.549315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_oic_madison_foster_docs",
+      "src_cbc_wapo_starr_1997"
+    ]
+  },
+  "topicIds": [
+    "cbc_topic_foster"
+  ],
+  "links": [
+    {
+      "to": "cbc_park_police_finding",
+      "type": "led_to",
+      "note": "Park Police had jurisdiction.",
+      "sources": [
+        "src_cbc_oic_madison_foster_docs"
+      ]
+    },
+    {
+      "to": "cbc_fiske_report",
+      "type": "led_to",
+      "note": "Fiske opened a new inquiry in 1994.",
+      "sources": [
+        "src_cbc_oic_madison_foster_docs"
+      ]
+    },
+    {
+      "to": "cbc_starr_foster_report",
+      "type": "led_to",
+      "note": "Starr reinvestigated after his appointment in August 1994.",
+      "sources": [
+        "src_cbc_oic_madison_foster_docs"
+      ]
+    }
+  ],
+  "place": "Fort Marcy Park, Virginia, USA",
+  "tags": [
+    "foster",
+    "case"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-05"
+  }
+}

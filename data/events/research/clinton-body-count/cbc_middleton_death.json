@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_middleton_death",
+  "title": "Former Clinton aide Mark Middleton found dead at Heifer Ranch",
+  "summary": "Middleton, who had signed Epstein into the Clinton White House several times, was found on 7 May 2022 hanging from a tree with a gunshot wound to the chest. A sheriff's sergeant reported a 12-gauge shotgun about 30 feet away and no evidence that anyone else was present.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.345205,
+    "latest": 2022.347945,
+    "best": 2022.346575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_epoch_middleton_2023",
+      "src_cbc_adg_middleton_2022"
+    ]
+  },
+  "topicIds": [
+    "cbc_topic_pattern"
+  ],
+  "links": [
+    {
+      "to": "cbc_middleton_photos_sealed",
+      "type": "led_to",
+      "note": "The family sued, citing harassment.",
+      "sources": [
+        "src_cbc_adg_middleton_2022"
+      ]
+    }
+  ],
+  "place": "Perryville, Arkansas, USA",
+  "tags": [
+    "case",
+    "middleton"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-05"
+  }
+}

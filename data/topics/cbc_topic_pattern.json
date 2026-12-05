@@ -1,0 +1,242 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cbc_topic_pattern",
+  "title": "Clinton body count: is there a pattern?",
+  "question": "Is there an unusual pattern of deaths linked to the Clintons?",
+  "summary": "Proponents from Thompson and Dannemeyer (1994) to Terrence K. Williams (2019) point to the number of deaths. In every case covered by the opened sources, investigators found suicide, accident or an unrelated crime, and none implicated the Clintons. U.S. News (1994), PolitiFact (2017) and Skeptoid (2016) attribute the apparent pattern to tenuous links and a very large network of acquaintances.",
+  "eventIds": [
+    "cbc_thompson_list",
+    "cbc_dannemeyer_letter",
+    "cbc_usnews_jacobs",
+    "cbc_ron_brown_crash",
+    "cbc_seth_rich_death",
+    "cbc_rich_parents_oped",
+    "cbc_ashe_politifact",
+    "cbc_skeptoid_base_rate",
+    "cbc_trump_retweet_2019",
+    "cbc_middleton_death",
+    "cbc_middleton_autopsy",
+    "cbc_middleton_no_weapon_claim"
+  ],
+  "claims": [
+    {
+      "id": "cbc_claim_pattern",
+      "text": "An unusual number of people with ties to the Clintons have died under suspicious circumstances.",
+      "claimant": {
+        "id": "claimant_linda_thompson",
+        "name": "Linda Thompson",
+        "kind": "person",
+        "description": "Indianapolis lawyer; ran the for-profit American Justice Federation",
+        "source": "src_cbc_cr_1994"
+      },
+      "madeAt": 1993,
+      "steelman": "Many people in the Clintons' orbit died violently or unexpectedly near scandals: Foster amid Whitewater, Ashe while under indictment, Middleton after the Epstein visitor logs. Official handling sometimes looked opaque, such as the 27-hour delay in handing over Foster's note and the sealing of Middleton's photos.",
+      "falsifiableBy": "A base-rate comparison with a similarly large network, or any finding that a listed death was a homicide linked to the Clintons.",
+      "evidence": [
+        {
+          "id": "cbc_claim_pattern_ev1",
+          "sourceId": "src_cbc_cr_1994",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "Thompson: 'no direct evidence'; many victims had 'only the most tenuous ties'. (section 'the clinton body count')"
+        },
+        {
+          "id": "cbc_claim_pattern_ev2",
+          "sourceId": "src_cbc_skeptoid_525",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Base-rate argument. ('So why does the Clinton Body Count sound so plausible?')"
+        },
+        {
+          "id": "cbc_claim_pattern_ev3",
+          "sourceId": "src_cbc_cr_1994",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Assertion only: the 'number goes beyond coincidence'. (Dannemeyer paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "cbc_claim_dannemeyer_coincidence",
+      "parentClaimId": "cbc_claim_pattern",
+      "stance": "supports",
+      "text": "The number of deaths goes beyond coincidence and warrants hearings.",
+      "claimant": {
+        "id": "claimant_william_dannemeyer",
+        "name": "William Dannemeyer",
+        "kind": "person",
+        "description": "Former Republican congressman; appears in The Clinton Chronicles urging impeachment (per Salon)",
+        "source": "src_cbc_cr_1994"
+      },
+      "madeAt": 1994,
+      "steelman": "Public hearings would test the cases openly; asking for an inquiry is not an accusation.",
+      "falsifiableBy": "Case-by-case official findings.",
+      "evidence": [
+        {
+          "id": "cbc_claim_dannemeyer_coincidence_ev1",
+          "sourceId": "src_cbc_cr_1994",
+          "direction": "against",
+          "relevance": 0.85,
+          "note": "A ski accident with Clinton 'nowhere near'; a heart attack per the coroner; a suicide with a witness; a widow who calls the plane crash 'purely an accident'. (Wilhite, Tully, Walker, Friday paragraphs)"
+        }
+      ]
+    },
+    {
+      "id": "cbc_claim_thompson_controllers",
+      "parentClaimId": "cbc_claim_pattern",
+      "stance": "refines",
+      "text": "The deaths were probably caused by 'people trying to control the president'; the claims seem groundless only because the media had not dug enough.",
+      "claimant": {
+        "id": "claimant_linda_thompson",
+        "name": "Linda Thompson",
+        "kind": "person",
+        "description": "Compiler of the original list",
+        "source": "src_cbc_cr_1994"
+      },
+      "madeAt": 1994,
+      "steelman": "A lack of evidence may reflect a lack of investigation.",
+      "falsifiableBy": "Naming the alleged controllers, or a reinvestigation that finds ordinary causes.",
+      "evidence": [
+        {
+          "id": "cbc_claim_thompson_controllers_ev1",
+          "sourceId": "src_cbc_cr_1994",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "She 'refuses to say who they were'; on the helicopter crash she said: 'I don't know what Clinton's motive was.' (section 'the clinton body count')"
+        }
+      ]
+    },
+    {
+      "id": "cbc_claim_ashe_testify",
+      "parentClaimId": "cbc_claim_pattern",
+      "stance": "supports",
+      "text": "John Ashe, set to testify against the Clintons, may not have died by accident.",
+      "claimant": {
+        "id": "claimant_conservative_politicus",
+        "name": "Conservative Politicus",
+        "kind": "publication",
+        "description": "Self-described conservative blog",
+        "source": "src_cbc_politifact_ashe_2017"
+      },
+      "madeAt": 2017,
+      "steelman": "Ashe died alone, in an unusual way, while facing federal bribery charges.",
+      "falsifiableBy": "Court records on whether any part of his case involved the Clintons; the medical examiner's findings.",
+      "evidence": [
+        {
+          "id": "cbc_claim_ashe_testify_ev1",
+          "sourceId": "src_cbc_politifact_ashe_2017",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Rated False. (rating box; first paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "cbc_claim_epstein_williams",
+      "parentClaimId": "cbc_claim_pattern",
+      "stance": "supports",
+      "text": "Epstein 'had information on Bill Clinton & now he's dead'; people with information on the Clintons 'end up dead'.",
+      "claimant": {
+        "id": "claimant_terrence_k_williams",
+        "name": "Terrence K. Williams",
+        "kind": "person",
+        "description": "Conservative commentator and comedian; retweeted by Trump on 10 Aug 2019",
+        "source": "src_cbc_nbc_trump_2019"
+      },
+      "madeAt": 2019,
+      "steelman": "Epstein died in federal custody a day after documents naming powerful associates were unsealed.",
+      "falsifiableBy": "Official findings on Epstein's death (Bundle 18, ep_topic_death).",
+      "evidence": [
+        {
+          "id": "cbc_claim_epstein_williams_ev1",
+          "sourceId": "src_cbc_nbc_trump_2019",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "NBC: the claim was made 'without evidence', and the claim that Epstein was on suicide watch was false. (paragraphs 1 and 4)"
+        }
+      ]
+    },
+    {
+      "id": "cbc_claim_middleton_no_weapon",
+      "parentClaimId": "cbc_claim_pattern",
+      "stance": "supports",
+      "text": "Middleton's death was ruled a suicide 'despite no sign of weapon'.",
+      "claimant": {
+        "id": "claimant_daily_mail",
+        "name": "Daily Mail",
+        "kind": "publication",
+        "description": "British tabloid; first obtained the deputy's report",
+        "source": "src_cbc_epoch_middleton_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "A hanging combined with a gunshot is unusual, the photos were sealed, and the ruling took nine months.",
+      "falsifiableBy": "The scene memos and the autopsy.",
+      "evidence": [
+        {
+          "id": "cbc_claim_middleton_no_weapon_ev1",
+          "sourceId": "src_cbc_epoch_middleton_2023",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "Shotgun found about 30 feet away; gunpowder residue on the left hand; no sign of a struggle; the autopsy ruled suicide. (Sgt. Keenan Carter memos)"
+        },
+        {
+          "id": "cbc_claim_middleton_no_weapon_ev2",
+          "sourceId": "src_cbc_adg_middleton_2022",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "The family accepts the suicide finding; he was being treated for depression. (relatives paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "cbc_claim_rich_no_link",
+      "parentClaimId": "cbc_claim_pattern",
+      "stance": "opposes",
+      "text": "Seth Rich's murder had no connection to his politics.",
+      "claimant": {
+        "id": "claimant_mary_rich_and_joel_rich",
+        "name": "Mary Rich and Joel Rich",
+        "kind": "person",
+        "description": "Seth Rich's parents (Washington Post op-ed, May 2017)",
+        "source": "src_cbc_jta_rich_2017"
+      },
+      "madeAt": 2017,
+      "steelman": "Investigators briefed the family, and his belongings were left behind at the scene.",
+      "falsifiableBy": "Evidence in the unsolved case tying the killing to his DNC work.",
+      "evidence": [
+        {
+          "id": "cbc_claim_rich_no_link_ev1",
+          "sourceId": "src_cbc_jta_rich_2017",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Police speculated a robbery gone awry. Claimant-adjacent: the article reports the family's own statement. (paragraphs 2-4)"
+        }
+      ]
+    },
+    {
+      "id": "cbc_claim_base_rate",
+      "parentClaimId": "cbc_claim_pattern",
+      "stance": "opposes",
+      "text": "The pattern is a base-rate artifact of the Clintons' very large network built up over decades.",
+      "claimant": {
+        "id": "claimant_brian_dunning",
+        "name": "Brian Dunning",
+        "kind": "person",
+        "description": "Skeptoid host",
+        "source": "src_cbc_skeptoid_525"
+      },
+      "madeAt": 2016,
+      "steelman": "Their long list of offices (attorney general, governor, president and more) produced an exceptionally large circle of acquaintances.",
+      "falsifiableBy": "A quantified comparison with comparable networks.",
+      "evidence": [
+        {
+          "id": "cbc_claim_base_rate_ev1",
+          "sourceId": "src_cbc_skeptoid_525",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Qualitative argument; no numbers are computed. Claimant-only. ('So why does the Clinton Body Count sound so plausible?')"
+        }
+      ]
+    }
+  ]
+}
