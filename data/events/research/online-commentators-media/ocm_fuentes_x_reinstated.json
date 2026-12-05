@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_fuentes_x_reinstated",
+  "title": "X reinstates Fuentes's account",
+  "summary": "Elon Musk said on 2 May 2024 that Fuentes \"will be reinstated, provided he does not violate the law, and let him be crushed by the comments and Community Notes.\" The account Twitter suspended in 2021 was restored the next day. It had been briefly restored in January 2023 and suspended again within a day.",
+  "field": "technology",
+  "date": {
+    "earliest": 2024.333333,
+    "latest": 2024.338798,
+    "best": 2024.336066,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_axios_musk_2024",
+      "src_ocm_dailydot_2024",
+      "src_ocm_denvergazette_2024",
+      "src_ocm_gpahe_2025"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_deplatforming"
+  ],
+  "dateNote": "Announced Thursday 2 May (Axios); restored 3 May (Daily Dot). The Jewish Chronicle (not opened) gives Saturday 4 May.",
+  "tags": [
+    "platform_action",
+    "reinstatement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

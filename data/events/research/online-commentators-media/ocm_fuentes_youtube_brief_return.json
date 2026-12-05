@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_fuentes_youtube_brief_return",
+  "title": "YouTube briefly lets Fuentes back, then bans him again",
+  "summary": "GPAHE reports YouTube allowed Fuentes back in September 2025 and banned him again within hours.",
+  "field": "technology",
+  "date": {
+    "earliest": 2025.665753,
+    "latest": 2025.747945,
+    "best": 2025.706849,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ocm_gpahe_2025"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_deplatforming"
+  ],
+  "dateNote": "Unopened source: The Independent (Josh Marcus) says a new Fuentes channel was 'taken down hours after [its] creation' on 25 Sep 2025, after Alphabet offered a route back to creators banned under retired COVID-19 and election policies. Fuentes's reply: 'I've been banned since February 2020.' YouTube's stated reason is not in any opened source.",
+  "tags": [
+    "platform_action",
+    "youtube"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

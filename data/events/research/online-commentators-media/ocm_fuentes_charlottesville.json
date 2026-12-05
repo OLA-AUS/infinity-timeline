@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_fuentes_charlottesville",
+  "title": "Fuentes attends the Unite the Right rally",
+  "summary": "Fuentes drove to the Charlottesville rally days before starting at Boston University. Newsweek reports he called it 'incredible' on Facebook.",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.608219,
+    "latest": 2017.613699,
+    "best": 2017.610959,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_gpahe_2025",
+      "src_ocm_newsweek_2021"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_fuentes_label"
+  ],
+  "place": "Charlottesville, Virginia, United States",
+  "dateNote": "Attendance acknowledged in his own post, per Newsweek.",
+  "tags": [
+    "fuentes",
+    "charlottesville"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  },
+  "links": [
+    {
+      "to": "unite_the_right_rally",
+      "type": "part_of",
+      "note": "Links to the existing 6b event.",
+      "sources": [
+        "src_ocm_gpahe_2025",
+        "src_ocm_newsweek_2021"
+      ]
+    }
+  ]
+}

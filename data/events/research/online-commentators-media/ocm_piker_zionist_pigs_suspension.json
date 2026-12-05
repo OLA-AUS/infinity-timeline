@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_piker_zionist_pigs_suspension",
+  "title": "Twitch suspends Piker after 'Zionist pigs' remark",
+  "summary": "His channel became 'temporarily unavailable due to a violation of Twitch's Community Guidelines or Terms of Service' after he used the phrase 'Zionist pigs.' Piker said he was 'banned for criticizing Israel' and streamed on YouTube.",
+  "field": "technology",
+  "date": {
+    "earliest": 2026.076712,
+    "latest": 2026.082192,
+    "best": 2026.079452,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_newsweek_2026"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_piker_israel",
+    "ocm_topic_deplatforming"
+  ],
+  "dateNote": "Rule applied unconfirmed; Twitch did not comment.",
+  "tags": [
+    "platform_action",
+    "twitch"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

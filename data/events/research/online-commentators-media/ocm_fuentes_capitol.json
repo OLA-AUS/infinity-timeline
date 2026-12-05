@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_fuentes_capitol",
+  "title": "Fuentes on Capitol grounds on 6 January",
+  "summary": "The House committee says Fuentes was 'present on the Capitol grounds'; Naper Today reports he rallied followers outside and the ADL said he did not enter. Newsweek quotes him later calling the riot 'awesome.'",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.013699,
+    "latest": 2021.016438,
+    "best": 2021.015068,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_house_j6_2022",
+      "src_ocm_napertoday_2026",
+      "src_ocm_newsweek_2021"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_fuentes_label"
+  ],
+  "place": "Washington, D.C., United States",
+  "tags": [
+    "fuentes",
+    "january_6"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

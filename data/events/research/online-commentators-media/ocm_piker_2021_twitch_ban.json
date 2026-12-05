@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_piker_2021_twitch_ban",
+  "title": "Twitch bans Piker for a week after he says \"cracker\"",
+  "summary": "Piker was banned after his 13 December stream, in which he defended two moderators banned for using \"cracker\". He said it was \"for exactly what you think it is\" and that the ban was for seven days; Twitch gave no public reason. He was back a week later. NBC describes it as a temporary removal for using a derogatory term for white people.",
+  "field": "technology",
+  "date": {
+    "earliest": 2021.947945,
+    "latest": 2021.950685,
+    "best": 2021.949315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_vice_cracker_2021",
+      "src_ocm_kotaku_cracker_2021",
+      "src_ocm_nbc_2024"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "VICE calls it his third Twitch ban; the first was a week in 2019 over the 9/11 remark.",
+  "tags": [
+    "platform_action",
+    "twitch"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

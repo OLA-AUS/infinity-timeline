@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "ocm_topic_funding",
+  "title": "Who pays for independent online media",
+  "question": "Who funds independent online media?",
+  "summary": "In 23a only the House committee's note on Bitcoin donations to Fuentes comes from an opened primary source; other figures are leads. Covered in 23c.",
+  "eventIds": [
+    "ocm_fuentes_j6_subpoena"
+  ],
+  "claims": [
+    {
+      "id": "ocm_claim_j6_bitcoin",
+      "text": "Per public reports, Fuentes and Casey 'received tens of thousands of dollars in Bitcoin from a French computer programmer', funds the FBI scrutinized.",
+      "claimant": {
+        "id": "claimant_house_select_committee_on_the_january_6th_attack",
+        "name": "House Select Committee on the January 6th Attack",
+        "kind": "institution",
+        "description": "U.S. House investigative committee",
+        "source": "src_ocm_house_j6_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "Large anonymous crypto donations to movement leaders weeks before 6 Jan warranted scrutiny.",
+      "falsifiableBy": "Findings that the funds were unrelated to illegal activity; the release alleges none.",
+      "evidence": [
+        {
+          "id": "ocm_claim_j6_bitcoin_ev1",
+          "sourceId": "src_ocm_house_j6_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Relies on 'public reports'. (final paragraph)"
+        }
+      ]
+    }
+  ]
+}

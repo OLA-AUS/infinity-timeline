@@ -1,0 +1,228 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "ocm_topic_piker_israel",
+  "title": "Piker, Israel, Hamas and 9/11",
+  "question": "Have Hasan Piker's statements on Israel, Hamas and 9/11 crossed into extremism, as critics say?",
+  "summary": "Rep. Ritchie Torres and the ADL say Piker amplifies antisemitism and celebrates Hamas and Hezbollah. Piker says he is anti-Zionist, not antisemitic, and is clipped out of context; he called his 9/11 line badly worded.",
+  "eventIds": [
+    "ocm_piker_911_remark",
+    "ocm_piker_911_clarification",
+    "ocm_torres_letter",
+    "ocm_twitch_zionist_policy",
+    "ocm_piker_zionist_pigs_suspension",
+    "ocm_piker_el_sayed_rallies"
+  ],
+  "claims": [
+    {
+      "id": "ocm_claim_torres_piker",
+      "text": "Piker 'has emerged as the poster child for the post-October 7th outbreak of antisemitism in America.'",
+      "claimant": {
+        "id": "claimant_ritchie_torres",
+        "name": "Ritchie Torres",
+        "kind": "person",
+        "description": "Democratic U.S. Representative, New York",
+        "source": "src_ocm_jta_2026"
+      },
+      "madeAt": 2024,
+      "steelman": "Piker has said 'Hamas is 1,000 times better' than Israel and 'I don't have an issue' with Hezbollah to millions; Torres cites him calling Orthodox Jews 'inbred'.",
+      "falsifiableBy": "Full-context review showing the cited remarks targeted Israeli policy, not Jews, with no pattern of praise for armed groups.",
+      "evidence": [
+        {
+          "id": "ocm_claim_torres_piker_ev1",
+          "sourceId": "src_ocm_jta_2026",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "His statements on Hamas, Hezbollah, Houthis, 'liberal Nazis'. (paragraphs 6-7)"
+        },
+        {
+          "id": "ocm_claim_torres_piker_ev2",
+          "sourceId": "src_ocm_nbc_2024",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Letter alleges 'antisemitic rhetoric'. (opening)"
+        },
+        {
+          "id": "ocm_claim_torres_piker_ev3",
+          "sourceId": "src_ocm_nbc_2024",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Clips out of context; criticizing the Israeli government. (Piker interview)"
+        },
+        {
+          "id": "ocm_claim_torres_piker_ev4",
+          "sourceId": "src_ocm_jta_2026",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Condemns attacks on synagogues; apologized for 'inbred'. (antisemitism section)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_greenblatt_piker",
+      "parentClaimId": "ocm_claim_torres_piker",
+      "stance": "supports",
+      "text": "Piker is 'one of the most outspoken, virulent antisemitic influencers in the world.'",
+      "claimant": {
+        "id": "claimant_jonathan_greenblatt",
+        "name": "Jonathan Greenblatt",
+        "kind": "person",
+        "description": "CEO of the ADL",
+        "source": "src_ocm_jta_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "ADL's Oren Segal says Piker is 'celebrating' Hamas and Hezbollah, not analysing them, normalizing them for young viewers.",
+      "falsifiableBy": "Content analysis finding critical rather than celebratory treatment of those groups.",
+      "evidence": [
+        {
+          "id": "ocm_claim_greenblatt_piker_ev1",
+          "sourceId": "src_ocm_jta_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'his favorite flag is Hezbollah'. (Segal quotes)"
+        },
+        {
+          "id": "ocm_claim_greenblatt_piker_ev2",
+          "sourceId": "src_ocm_jta_2026",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Says such groups fuel antisemitism by tying American Jews to Israel. (Piker on ADL)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_piker_denial",
+      "parentClaimId": "ocm_claim_torres_piker",
+      "stance": "opposes",
+      "text": "Piker says he has 'actually combated antisemitism' and critics 'clip stuff in 15-second increments' to invert his meaning.",
+      "claimant": {
+        "id": "claimant_hasan_piker",
+        "name": "Hasan Piker",
+        "kind": "person",
+        "description": "Left-wing Twitch streamer",
+        "source": "src_ocm_nbc_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Anti-Zionism is a position about a state; treating it as antisemitism conflates Jews with Israel, which he argues itself fuels antisemitism.",
+      "falsifiableBy": "Full-context statements targeting Jews as a people.",
+      "evidence": [
+        {
+          "id": "ocm_claim_piker_denial_ev1",
+          "sourceId": "src_ocm_nbc_2024",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Denial in his words. (Piker interview)"
+        },
+        {
+          "id": "ocm_claim_piker_denial_ev2",
+          "sourceId": "src_ocm_jta_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Says no one should fear attacks on worship. (antisemitism section)"
+        },
+        {
+          "id": "ocm_claim_piker_denial_ev3",
+          "sourceId": "src_ocm_jta_2026",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Zionism 'a racist ideology'; walked back nothing. (paragraph 6)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_klein_piker",
+      "parentClaimId": "ocm_claim_torres_piker",
+      "stance": "opposes",
+      "text": "Piker is an anti-Zionist, not a 'Jew hater', and Democrats should engage with him.",
+      "claimant": {
+        "id": "claimant_ezra_klein",
+        "name": "Ezra Klein",
+        "kind": "person",
+        "description": "New York Times columnist",
+        "source": "src_ocm_jta_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "Engagement reaches young, disaffected voters; exclusion cedes them.",
+      "falsifiableBy": "Evidence of hostility to Jews as such in his output.",
+      "evidence": [
+        {
+          "id": "ocm_claim_klein_piker_ev1",
+          "sourceId": "src_ocm_jta_2026",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Summary of Klein's NYT column (not opened). (liberal pundits paragraph)"
+        },
+        {
+          "id": "ocm_claim_klein_piker_ev2",
+          "sourceId": "src_ocm_jta_2026",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Yehuda Kurtzer: 'changing of the goalposts in the acceptability of Jew-hatred'. (next paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_uygur_911",
+      "parentClaimId": "ocm_claim_torres_piker",
+      "stance": "refines",
+      "text": "Piker's 2019 statement that 'America deserved 9/11' was 'wrong.'",
+      "claimant": {
+        "id": "claimant_cenk_uygur",
+        "name": "Cenk Uygur",
+        "kind": "person",
+        "description": "TYT founder; Piker's uncle and then employer",
+        "source": "src_ocm_fox_2019"
+      },
+      "madeAt": 2019,
+      "steelman": "Calling a mass killing of civilians deserved crosses a moral line whatever the policy critique; the rebuke came from his own employer.",
+      "falsifiableBy": "A value judgment; evidence of satirical intent bears only on interpretation.",
+      "evidence": [
+        {
+          "id": "ocm_claim_uygur_911_ev1",
+          "sourceId": "src_ocm_fox_2019",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Uygur called the comments 'wrong'. (paragraph 9)"
+        },
+        {
+          "id": "ocm_claim_uygur_911_ev2",
+          "sourceId": "src_ocm_fox_2019",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Piker: 'obviously' did not mean it; 'a horrific tragedy.' (paragraphs 8-11)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_twitch_zionist",
+      "parentClaimId": "ocm_claim_torres_piker",
+      "stance": "refines",
+      "text": "Using 'Zionist' 'to attack or demean' people on the basis of background or religion breaks Twitch rules; political use does not.",
+      "claimant": {
+        "id": "claimant_twitch",
+        "name": "Twitch",
+        "kind": "institution",
+        "description": "Amazon-owned livestreaming platform",
+        "source": "src_ocm_newsweek_2026"
+      },
+      "madeAt": 2024,
+      "steelman": "The rule targets coded slurs, not criticism of Israel, which stays allowed 'in a supportive or critical way.'",
+      "falsifiableBy": "Enforcement records of suspensions for purely political uses.",
+      "evidence": [
+        {
+          "id": "ocm_claim_twitch_zionist_ev1",
+          "sourceId": "src_ocm_newsweek_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Policy text. (memo quotation)"
+        },
+        {
+          "id": "ocm_claim_twitch_zionist_ev2",
+          "sourceId": "src_ocm_newsweek_2026",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Piker: 'banned for criticizing Israel.' (final section)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "ocm_topic_fuentes_label",
+  "title": "Describing Fuentes and the groypers",
+  "question": "How should Nick Fuentes and the groypers be described?",
+  "summary": "The ADL, GPAHE and AP call Fuentes a white supremacist or white nationalist and a Holocaust denier, citing his on-air words. Fuentes calls himself an 'American nationalist' and 'paleo-conservative'. Piker, from the left, calls him a neo-Nazi.",
+  "eventIds": [
+    "ocm_fuentes_charlottesville",
+    "ocm_fuentes_leaves_bu",
+    "ocm_fuentes_capitol",
+    "ocm_maralago_dinner",
+    "ocm_trump_didnt_know",
+    "ocm_fuentes_your_body_post",
+    "ocm_tucker_fuentes_interview",
+    "ocm_heritage_roberts_video"
+  ],
+  "claims": [
+    {
+      "id": "ocm_claim_adl_fuentes",
+      "text": "Fuentes is 'a white supremacist influencer' whose ideology 'blends white supremacy, antisemitism, Christian nationalism, and misogyny.'",
+      "claimant": {
+        "id": "claimant_anti_defamation_league",
+        "name": "Anti-Defamation League",
+        "kind": "institution",
+        "description": "Anti-hate advocacy group",
+        "source": "src_ocm_adl_fuentes"
+      },
+      "madeAt": 2026,
+      "steelman": "The label rests on his own repeated statements, such as calling pro-Israel American Jews 'our overlords' and 'traitors', not on association.",
+      "falsifiableBy": "A review of his broadcasts showing the quotes are misattributed, isolated or retracted.",
+      "evidence": [
+        {
+          "id": "ocm_claim_adl_fuentes_ev1",
+          "sourceId": "src_ocm_adl_fuentes",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "ADL characterization with quotes. (Key Points; Introduction)"
+        },
+        {
+          "id": "ocm_claim_adl_fuentes_ev2",
+          "sourceId": "src_ocm_newsweek_2021",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Quotes him: 'people have got to get racist.' (Capitol riot paragraphs)"
+        },
+        {
+          "id": "ocm_claim_adl_fuentes_ev3",
+          "sourceId": "src_ocm_gpahe_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "28 Mar 2025 Rumble quote 'Jews are running society' (via Media Matters). (epigraph)"
+        },
+        {
+          "id": "ocm_claim_adl_fuentes_ev4",
+          "sourceId": "src_ocm_newsweek_2021",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Self-description as 'American nationalist', 'paleo-conservative'. (third paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_fuentes_self",
+      "parentClaimId": "ocm_claim_adl_fuentes",
+      "stance": "opposes",
+      "text": "Fuentes calls himself an 'American nationalist' and 'paleo-conservative', not a white nationalist, and has said his Holocaust-denying remarks were a joke.",
+      "claimant": {
+        "id": "claimant_nick_fuentes",
+        "name": "Nick Fuentes",
+        "kind": "person",
+        "description": "Host of America First",
+        "source": "src_ocm_newsweek_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "Much of his program overlaps with older paleoconservative positions, and his ironic style is often read literally by critics.",
+      "falsifiableBy": "Unscripted statements endorsing a racially defined nation, or 'joke' claims contradicted by repetition.",
+      "evidence": [
+        {
+          "id": "ocm_claim_fuentes_self_ev1",
+          "sourceId": "src_ocm_newsweek_2021",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'he later said he was kidding'. (third and fifth paragraphs)"
+        },
+        {
+          "id": "ocm_claim_fuentes_self_ev2",
+          "sourceId": "src_ocm_adl_fuentes",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Says he 'minimizes the Holocaust'. (Introduction)"
+        },
+        {
+          "id": "ocm_claim_fuentes_self_ev3",
+          "sourceId": "src_ocm_billboard_2022",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "AP calls him Holocaust-denying. (lead)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_ap_holocaust",
+      "parentClaimId": "ocm_claim_adl_fuentes",
+      "stance": "refines",
+      "text": "Fuentes is a 'Holocaust-denying white nationalist' who uses his platform 'to spew antisemitic and white nationalist rhetoric.'",
+      "claimant": {
+        "id": "claimant_associated_press",
+        "name": "Associated Press",
+        "kind": "publication",
+        "description": "Wire service, text carried by Billboard",
+        "source": "src_ocm_billboard_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "A wire service using the label in its own voice signals the record was judged sufficient without attribution.",
+      "falsifiableBy": "Evidence the remarks were consistently disavowed satire.",
+      "evidence": [
+        {
+          "id": "ocm_claim_ap_holocaust_ev1",
+          "sourceId": "src_ocm_billboard_2022",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Label in AP's voice. (lead)"
+        },
+        {
+          "id": "ocm_claim_ap_holocaust_ev2",
+          "sourceId": "src_ocm_newsweek_2021",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "He said he was kidding. (fifth paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_piker_on_fuentes",
+      "parentClaimId": "ocm_claim_adl_fuentes",
+      "stance": "supports",
+      "text": "'Nick Fuentes, we both know, is a neo-Nazi. He's a Holocaust denier.'",
+      "claimant": {
+        "id": "claimant_hasan_piker",
+        "name": "Hasan Piker",
+        "kind": "person",
+        "description": "Left-wing Twitch streamer",
+        "source": "src_ocm_jta_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "A critic from the opposite pole reaching the same label suggests it is not merely partisan.",
+      "falsifiableBy": "As for the parent claim; no new evidence offered.",
+      "evidence": [
+        {
+          "id": "ocm_claim_piker_on_fuentes_ev1",
+          "sourceId": "src_ocm_jta_2026",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Assertion only. (Fuentes comparison section)"
+        },
+        {
+          "id": "ocm_claim_piker_on_fuentes_ev2",
+          "sourceId": "src_ocm_newsweek_2021",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Fuentes's self-description. (third paragraph)"
+        }
+      ]
+    }
+  ]
+}

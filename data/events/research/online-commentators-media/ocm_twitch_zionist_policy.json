@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_twitch_zionist_policy",
+  "title": "Twitch bars using 'Zionist' to demean people",
+  "summary": "A Twitch memo said using 'Zionist' to attack or demean people on the basis of background or religion breaks its rules, while political use is allowed. Its stated goal: 'to prevent coded hate.'",
+  "field": "technology",
+  "date": {
+    "earliest": 2024.833333,
+    "latest": 2024.915301,
+    "best": 2024.874317,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ocm_newsweek_2026"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_piker_israel"
+  ],
+  "links": [
+    {
+      "to": "ocm_piker_zionist_pigs_suspension",
+      "type": "led_to",
+      "note": "Newsweek cites the memo as the relevant rule; Twitch did not confirm.",
+      "sources": [
+        "src_ocm_newsweek_2026"
+      ]
+    }
+  ],
+  "dateNote": "Newsweek: 'A November 2024 memo from Twitch'.",
+  "tags": [
+    "platform_action",
+    "policy"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

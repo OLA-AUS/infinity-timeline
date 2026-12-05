@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_piker_911_remark",
+  "title": "Piker says 'America deserved 9/11' on stream",
+  "summary": "Reacting to Rep. Dan Crenshaw on a Twitch livestream, Piker said 'America deserved 9/11' and mocked Crenshaw's war injury.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019.632877,
+    "latest": 2019.638356,
+    "best": 2019.635616,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_fox_2019"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_piker_israel"
+  ],
+  "links": [
+    {
+      "to": "ocm_piker_911_clarification",
+      "type": "led_to",
+      "note": "Clarification two days later on TYT.",
+      "sources": [
+        "src_ocm_fox_2019"
+      ]
+    }
+  ],
+  "dateNote": "Fox: 'Tuesday night'. VICE (Dec 2021, not opened) reports Twitch suspended him for a week over the remark.",
+  "tags": [
+    "piker",
+    "9_11"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}
