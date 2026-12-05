@@ -283,3 +283,16 @@ export function assignItems(picks, { skip = new Set() } = {}) {
   }
   return out;
 }
+
+/**
+ * Links from bulk events to events already filed in data/events/ must use those events' own ids:
+ * researched and landmark events aren't named "wd_Q…" (the Nakba event is
+ * nakba_refugee_displacement_1947_1949, not wd_Q13220089). `curatedIds` maps Q-id → file id.
+ * Returns a new list; links to other bulk events are left as they are.
+ */
+export function repointToCurated(links, curatedIds) {
+  return links.map((l) => {
+    const qid = /^wd_(Q\d+)$/.exec(l.to)?.[1];
+    return qid && curatedIds.has(qid) ? { ...l, to: curatedIds.get(qid) } : l;
+  });
+}

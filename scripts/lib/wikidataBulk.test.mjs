@@ -2,7 +2,7 @@
 // shape Wikidata's item API (wbgetentities) returns, so nothing here touches the network.
 import { describe, expect, it } from 'vitest';
 import { relationsToLinks } from './wikidata.mjs';
-import { JULIAN, assignItems, chunks, excludedByDescription, excludedByTitle, jdnToGregorian, julianToJdn, toGregorianTime, entityToEntity, entityToEvent, labelMatches, parseSelectionRows, relationBindings, scaled, selectionQuery, slug, statements } from './wikidataBulk.mjs';
+import { JULIAN, assignItems, chunks, excludedByDescription, excludedByTitle, jdnToGregorian, julianToJdn, toGregorianTime, entityToEntity, entityToEvent, labelMatches, parseSelectionRows, relationBindings, repointToCurated, scaled, selectionQuery, slug, statements } from './wikidataBulk.mjs';
 import { checkEntity, checkEvent } from './validate.mjs';
 
 /** A time statement as the item API returns it. */
@@ -227,5 +227,18 @@ describe('round 4: states and inventions', () => {
   it('prefers end time over dissolved when both exist', () => {
     const e = entity('Q9', 'War', { P580: [time('+1914-07-28T00:00:00Z', 11)], P582: [time('+1918-11-11T00:00:00Z', 11)], P576: [time('+1920-01-01T00:00:00Z', 9)] });
     expect(Math.floor(entityToEvent(e, { ...opts, field: 'politics' }).end.best)).toBe(1918);
+  });
+});
+
+describe('links to events already in data/events/', () => {
+  it("point at the curated event's own id, not wd_Q…", () => {
+    const links = [
+      { to: 'wd_Q13220089', type: 'part_of', sources: ['wikidata:Q3297456'] },
+      { to: 'wd_Q5', type: 'led_to', sources: ['wikidata:Q3297456'] },
+    ];
+    const out = repointToCurated(links, new Map([['Q13220089', 'nakba_refugee_displacement_1947_1949']]));
+    expect(out.map((l) => l.to)).toEqual(['nakba_refugee_displacement_1947_1949', 'wd_Q5']);
+    expect(out[0].sources).toEqual(['wikidata:Q3297456']);
+    expect(links[0].to).toBe('wd_Q13220089'); // the input is left alone
   });
 });

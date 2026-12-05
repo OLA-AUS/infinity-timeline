@@ -45,6 +45,7 @@ import {
   lineId,
   parseSelectionRows,
   relationBindings,
+  repointToCurated,
   scaled,
   selectionQuery,
   slug,
@@ -135,8 +136,8 @@ function existingQids(dir) {
       else {
         const m = /^(?:wd_)?(Q\d+)\.json$/.exec(f.name); // the WW2 files are "Q….json", bulk files "wd_Q….json"
         if (m) found.set(m[1], p);
-        else if (f.name.endsWith('.json') && /[\\/]research[\\/]/.test(p)) {
-          // Researched events name the Wikidata item they cover in provenance.qid.
+        else if (f.name.endsWith('.json') && /[\\/](research|landmarks)[\\/]/.test(p)) {
+          // Researched and landmark events name the Wikidata item they cover in provenance.qid.
           const qid = JSON.parse(fs.readFileSync(p, 'utf8')).provenance?.qid;
           if (qid) found.set(qid, p);
         }
@@ -230,9 +231,12 @@ async function importEvents(alreadyHave) {
   // Links between imported events (and to the events already in data/events/).
   const known = new Set([...events.keys(), ...alreadyHave.keys()]);
   const links = relationsToLinks(relationBindings([...events.keys()].map((q) => items.get(q))), known);
+  // A link to an event already in data/events/ uses that event's own id (researched and landmark
+  // events aren't named wd_Q…).
+  const curatedIds = new Map([...alreadyHave].map(([q, p]) => [q, JSON.parse(fs.readFileSync(p, 'utf8')).id]));
   for (const [qid, item] of events) {
     const l = links.get(qid);
-    if (l?.length) item.ev.links = l;
+    if (l?.length) item.ev.links = repointToCurated(l, curatedIds);
   }
   // "Caused" and "led to" links whose dates run backwards get a "needs review" note
   // (scripts/lib/linkCheck.mjs) rather than being dropped or flipped.
