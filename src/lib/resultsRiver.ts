@@ -112,3 +112,45 @@ export function clusterRiver(events: TimelineEvent[], dates: Map<string, FuzzyDa
   const results: SearchResult[] = events.map((e) => ({ kind: 'event' as const, id: e.id, title: e.title, detail: e.place ?? '', field: e.field, date: dates.get(e.id) ?? e.date, score: 1 }));
   return { ...riverResults(results, ''), label };
 }
+
+/** Bundle names that need their own spelling when shown as a theme. */
+const BUNDLE_NAMES: Record<string, string> = { 'covid-19': 'COVID-19' };
+const SHORT_CAPS = new Set(['us', 'uk', 'eu', 'un', 'who', 'nato']);
+
+/** "us-israel-relationship" → "US Israel Relationship". */
+export function bundleName(slug: string): string {
+  if (BUNDLE_NAMES[slug]) return BUNDLE_NAMES[slug];
+  return slug.split('-').filter(Boolean).map((w) => (SHORT_CAPS.has(w) ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1))).join(' ');
+}
+
+/**
+ * What a cluster of events is about, for the bar over its own river ("COVID-19 · 3 events").
+ * The first that fits: a group holding all of them, a debate most of them share, the research
+ * bundle they all come from, the one line they're all on; otherwise the most important event's
+ * title "and N more".
+ */
+export function clusterTheme(events: TimelineEvent[], data: Pick<Dataset, 'groups' | 'topics'>, fieldName: (f: Field) => string = (f) => f): string {
+  const n = events.length;
+  if (!n) return '';
+  const ids = events.map((e) => e.id);
+  const group = (data.groups ?? []).filter((g) => ids.every((id) => g.eventIds.includes(id))).sort((a, b) => a.eventIds.length - b.eventIds.length)[0];
+  if (group) return group.title;
+  const counts = new Map<string, number>();
+  for (const e of events) for (const t of new Set(e.topicIds)) counts.set(t, (counts.get(t) ?? 0) + 1);
+  const [topTopic, topCount] = [...counts.entries()].sort((a, b) => b[1] - a[1])[0] ?? [];
+  if (topTopic && topCount! >= Math.max(2, Math.ceil(n / 2))) {
+    const t = data.topics.find((x) => x.id === topTopic);
+    if (t) return t.title;
+  }
+  const bundles = new Set(events.map((e) => e.provenance?.bundle));
+  if (bundles.size === 1 && [...bundles][0]) return bundleName([...bundles][0]!);
+  const fields = new Set(events.map((e) => e.field));
+  if (fields.size === 1) {
+    const f = fieldName(events[0].field);
+    return f.charAt(0).toUpperCase() + f.slice(1);
+  }
+  return n === 1 ? events[0].title : `${events[0].title} and ${n - 1} more`;
+}
+
+/** The bar's text for a cluster's own river: "COVID-19 · 3 events" (its dates are on the breadcrumb). */
+export const clusterLabel = (theme: string, n: number) => `${theme} · ${n} event${n === 1 ? '' : 's'}`;

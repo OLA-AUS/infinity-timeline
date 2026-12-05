@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { seed } from '../data/seed';
-import { clusterRiver, groupRiver, matchingGroups, MAX_ON_RIVER, resultsDataset, resultYears, riverLabel, riverResults, stubEvent } from './resultsRiver';
+import { bundleName, clusterLabel, clusterRiver, clusterTheme, groupRiver, matchingGroups, MAX_ON_RIVER, resultsDataset, resultYears, riverLabel, riverResults, stubEvent } from './resultsRiver';
 import type { SearchResult } from './search';
 import type { FuzzyDate } from '../types';
 
@@ -65,5 +65,23 @@ describe('clusterRiver', () => {
     expect(r.results.map((x) => x.id)).toEqual(['b', 'a']);
     expect(riverLabel(r)).toBe('2 events · 1946 – 1949');
     expect(resultYears(r)).toEqual([1946, 1949]);
+  });
+});
+
+describe('clusterTheme', () => {
+  const ev = (id: string, extra: Partial<import('../types').TimelineEvent> = {}) => ({ id, title: `Event ${id}`, summary: '', field: 'politics' as const, date: { earliest: 2016, latest: 2016, best: 2016, precision: 'year' as const, method: 'documented' as const, sources: [] }, topicIds: [], ...extra });
+  const data = { groups: [{ id: 'g', title: 'Brexit', description: '', eventIds: ['a', 'b', 'c'] }], topics: [{ id: 't', title: 'Masks', question: '', eventIds: [], claimIds: [] }] } as unknown as Parameters<typeof clusterTheme>[1];
+  it('names a group that holds them all', () => {
+    expect(clusterTheme([ev('a'), ev('b')], data)).toBe('Brexit');
+  });
+  it('then a debate most of them share, then their bundle, then their line', () => {
+    expect(clusterTheme([ev('x', { topicIds: ['t'] }), ev('y', { topicIds: ['t'] }), ev('z')], data)).toBe('Masks');
+    expect(clusterTheme([ev('x', { provenance: { importedFrom: 'research', bundle: 'covid-19' } }), ev('y', { provenance: { importedFrom: 'research', bundle: 'covid-19' } })], data)).toBe('COVID-19');
+    expect(clusterTheme([ev('x'), ev('y')], data)).toBe('Politics');
+    expect(clusterTheme([ev('x'), ev('y', { field: 'science' })], data)).toBe('Event x and 1 more');
+  });
+  it('labels the bar with the theme and the count', () => {
+    expect(clusterLabel('COVID-19', 3)).toBe('COVID-19 · 3 events');
+    expect(bundleName('us-israel-relationship')).toBe('US Israel Relationship');
   });
 });

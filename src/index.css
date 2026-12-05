@@ -690,3 +690,13 @@ a.btn.primary { background: #2f6bff; border-color: #2f6bff; color: #fff; }
 .results-chip.biz-chip { border-color: #e8a87c; background: #2a1d14e6; }
 .ok-note { color: #3ddc97; }
 .space-form .radio { display: flex; align-items: center; gap: 8px; min-height: 36px; }
+
+/* "2 events here": bubbles drawn on top of each other (River.tsx EventNode). */
+.ev-label .stack-badge { display: inline-block; margin-right: 6px; padding: 0 6px; border-radius: 999px; background: #ffe066; color: #1a1400; font-size: 0.85em; font-weight: 800; }
+
+/* "Leaving the selected events": scrolling past a results river (App.tsx). */
+.leave-dim { position: fixed; inset: 0; z-index: 1200; display: grid; place-items: center; background: #05070fb3; backdrop-filter: blur(2px); padding: 16px; }
+.leave-dialog { max-width: 420px; width: 100%; padding: 18px 18px 14px; border-radius: 14px; background: #0f1527; border: 1px solid #7aa2ff; box-shadow: 0 12px 40px #000c; }
+.leave-dialog h3 { margin: 0 0 6px; }
+.leave-buttons { display: flex; gap: 10px; justify-content: flex-end; margin-top: 12px; }
+.leave-buttons button { min-height: 44px; padding: 8px 16px; }

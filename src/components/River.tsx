@@ -83,6 +83,8 @@ interface Props {
   onShowCluster: (eventIds: string[]) => void;
   /** "Expand everything in this period": the whole river between their earliest and latest dates. */
   onExpandCluster: (eventIds: string[]) => void;
+  /** Say "N events here" on labels of bubbles drawn on top of each other (on a results river, where every event counts). */
+  countOverlaps?: boolean;
   /** End caps: slide the window along (+1 forwards, −1 back), or go back a step. */
   onContinue: (dir: 1 | -1) => void;
   onCollapse: () => void;
@@ -399,7 +401,7 @@ function EndCaps({ scale, mobile, onContinue, onCollapse }: { scale: TimeScale; 
  * One event as its own bubble. On desktop it swells as the cursor comes near, and shows its
  * label then too. Outside the expanded window it's drawn faded, with no label.
  */
-function EventNode({ ev, resolved, scale, onClick, highlighted, selected, showLabel, mobile, cursor }: {
+function EventNode({ ev, resolved, scale, onClick, highlighted, selected, showLabel, mobile, cursor, together = 1 }: {
   ev: TimelineEvent;
   resolved: ResolvedDate;
   scale: TimeScale;
@@ -409,6 +411,8 @@ function EventNode({ ev, resolved, scale, onClick, highlighted, selected, showLa
   showLabel: boolean;
   mobile: boolean;
   cursor: Cursor;
+  /** How many bubbles sit on top of each other here (this one included). Over 1, the label says so. */
+  together?: number;
 }) {
   const [near, setNear] = useState(false);
   const group = useRef<THREE.Group>(null);
@@ -458,6 +462,7 @@ function EventNode({ ev, resolved, scale, onClick, highlighted, selected, showLa
       {(showLabel || near || highlighted || selected) && (
         <Html position={[0, radius * mag.current + 0.6, 0]} center distanceFactor={14} zIndexRange={[5, 0]} style={{ pointerEvents: 'none' }}>
           <div className={`ev-label ${hasMap ? 'has-map' : ''} ${highlighted || selected ? 'highlighted' : ''} ${imported ? 'imported' : ''} ${ev.space ? 'personal' : ''}`} style={ev.space ? { borderColor: ev.space.color } : undefined}>
+            {together > 1 && <b className="stack-badge">{together} events here</b>}
             <span>{formatShort(resolved.date)}</span> {ev.title}
             {resolved.disputed && <em className="disputed"> · date disputed</em>}
             {hasMap && <em> · {debates} debate{debates > 1 ? 's' : ''}</em>}
@@ -1211,9 +1216,12 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void; do
         const ev = byId.get(id);
         if (!ev || outside.has(id)) return null;
         const r = resolved.get(id)!;
+        // Bubbles drawn on top of each other look like one: the label counts them, so a tap that
+        // opens a list of two doesn't look like one went missing.
+        const together = props.countOverlaps && showLabel ? overlapping(plan, id).length : 0;
         return (
           <group key={id}>
-            <EventNode ev={ev} resolved={r} scale={display} onClick={() => bubbleClick(id)} highlighted={highlightId === id} selected={selectedId === id} showLabel={showLabel} mobile={mobile} cursor={cursor} />
+            <EventNode ev={ev} resolved={r} scale={display} onClick={() => bubbleClick(id)} highlighted={highlightId === id} selected={selectedId === id} showLabel={showLabel} mobile={mobile} cursor={cursor} together={together} />
             {spanVisible(r.date, display) && <UncertaintySpan resolved={r} lane={props.lanes.xOf(ev)} color={colorOf(ev)} y={0.6} scale={display} dim={!!ev.provenance} />}
           </group>
         );

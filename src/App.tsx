@@ -42,10 +42,11 @@ import { LinesSheet } from './components/LinesSheet';
 import { familyLayout } from './lib/lifelines';
 import { presetFor } from './lib/spacePresets';
 import { formatShort } from './lib/dates';
-import { clusterRiver, resultsDataset, resultYears, riverLabel, type ResultsRiver } from './lib/resultsRiver';
+import { clusterLabel, clusterRiver, clusterTheme, resultsDataset, resultYears, riverLabel, type ResultsRiver } from './lib/resultsRiver';
 import { laneLayout, MINE, MINE_COLOR } from './lib/laneLayout';
 import type { SpaceTag } from './types';
 import { FAMILY_KIND_COLOR, FIELD_COLOR, fieldLabel, laneX } from './lib/time';
+import { importanceMap } from './lib/importance';
 import { resolveEventDate } from './lib/dateDispute';
 import { formatForWindow, makeScale, SCALE_LEVELS, type ScaleLevel } from './lib/timeScale';
 import {
@@ -53,6 +54,7 @@ import {
   collapse,
   continueWindow,
   followTarget,
+  FOLLOW_MARGIN,
   crumbs,
   currentLevel,
   currentWindow,
@@ -110,6 +112,10 @@ export default function App() {
   const [laneFocus, setLaneFocus] = useState<string | null>(null);
   // "Show all N on their own river" from search: the river shows only those results.
   const [resultsRiver, setResultsRiver] = useState<ResultsRiver | null>(null);
+  /** The span a results river was opened over (its events, plus a little either side). */
+  const [riverWindow, setRiverWindow] = useState<{ start: number; end: number } | null>(null);
+  /** Set while asking "leaving the selected events?": the time the river was scrolled to. */
+  const [leaving, setLeaving] = useState<number | null>(null);
   const focusSpace = personal.spaces.find((s) => s.id === laneFocus && !s.hidden);
   // A family is drawn as lifelines; a diary is one line with every entry on it.
   const family = useMemo(() => (focusSpace && !presetFor(focusSpace.kind).line ? familyLayout(focusSpace.people, focusSpace.events, new Date().getFullYear()) : null), [focusSpace]);
@@ -220,10 +226,24 @@ export default function App() {
   // 1830s → 1840s going forward, → 1820s going back. It goes by where the camera is heading
   // (not where it is), so a tap on the overview bar opens the block around the tapped time.
   // Not while a claim map is open: the main river isn't being travelled then.
+  // On a results river (search results, a cluster's events, a business's own river) scrolling past
+  // its events doesn't open the next block: the river pauses at the edge and asks whether to
+  // close the events or go back to them (`leaving` holds the time you scrolled to).
   useEffect(() => {
     if (path || !window_) return;
-    apply(followTarget(stack, scale.toYear(targetS)));
-  }, [targetS, stack, scale, window_, path, apply]);
+    const at = scale.toYear(targetS);
+    if (resultsRiver && riverWindow) {
+      const margin = (riverWindow.end - riverWindow.start) * FOLLOW_MARGIN;
+      const outside = at < riverWindow.start - margin || at > riverWindow.end + margin;
+      if (leaving !== null || outside) {
+        if (leaving === null) setLeaving(at);
+        const edge = Math.min(riverWindow.end, Math.max(riverWindow.start, at));
+        if (Math.abs(edge - at) > 1e-9) setTargetS(sFor(scale, edge)); // hold the river at the edge while the question is open
+        return;
+      }
+    }
+    apply(followTarget(stack, at));
+  }, [targetS, stack, scale, window_, path, apply, resultsRiver, riverWindow, leaving, sFor]);
 
   const selectedYear = () => {
     const ev = selected ? data.events.find((e) => e.id === selected) : undefined;
@@ -435,13 +455,30 @@ export default function App() {
     setLaneFocus(null);
     setResultsRiver(r);
     setRiverBack(back);
-    apply(expandCluster(FULL_RIVER, resultYears(r)));
+    setLeaving(null);
+    const change = expandCluster(FULL_RIVER, resultYears(r));
+    setRiverWindow(change ? currentWindow(change.stack) : null);
+    apply(change);
   }, [apply]);
   const leaveResultsRiver = useCallback(() => {
     setResultsRiver(null);
+    setLeaving(null);
     apply(riverBack ?? { stack: FULL_RIVER, anchor: { at: year } });
     setRiverBack(null);
   }, [apply, year, riverBack]);
+  /** "Close events" after scrolling past them: the main river at the time you scrolled to. */
+  const closeEventsAt = useCallback((at: number) => {
+    setResultsRiver(null);
+    setRiverBack(null);
+    setLeaving(null);
+    apply({ stack: FULL_RIVER, anchor: { at } });
+  }, [apply]);
+  /** "Go to events": back to the first event on the results river. */
+  const backToEvents = useCallback(() => {
+    setLeaving(null);
+    const first = resultsRiver ? Math.min(...resultYears(resultsRiver)) : year;
+    setTargetS(sFor(scale, first));
+  }, [resultsRiver, year, scale, sFor]);
 
   /** "Expand these N events" on a fanned-out cluster: just those events, on a river of their own
    *  (each on its own line, at its true date, from the earliest). ✕ Close comes back here. */
@@ -450,8 +487,10 @@ export default function App() {
     const events = ids.map((id) => byId.get(id)).filter((e): e is TimelineEvent => !!e);
     if (!events.length) return;
     const dates = new Map(events.map((e) => [e.id, resolveEventDate(e, riverData).date]));
-    const sorted = [...dates.values()].sort((a, b) => a.best - b.best);
-    const label = `${events.length} event${events.length === 1 ? '' : 's'} · ${formatShort(sorted[0])} – ${formatShort(sorted[sorted.length - 1])}`;
+    // Most important first, so the fallback theme names the event that matters most.
+    const imp = importanceMap({ ...riverData, events });
+    const ranked = [...events].sort((a, b) => (imp.get(b.id)?.score ?? 0) - (imp.get(a.id)?.score ?? 0));
+    const label = clusterLabel(clusterTheme(ranked, data, fieldLabel), events.length);
     showResultsRiver(clusterRiver(events, dates, label), { stack, anchor: { at: year } });
   };
 
@@ -542,6 +581,7 @@ export default function App() {
         mobile={mobile}
         showImported={showImported || !!resultsRiver}
         onShowCluster={onShowCluster}
+        countOverlaps={!!resultsRiver}
         onExpandCluster={onExpandCluster}
         onContinue={(dir) => apply(continueWindow(stack, dir))}
         onCollapse={() => apply(collapse(stack))}
@@ -743,6 +783,18 @@ export default function App() {
 
       {suggestOpen && !path && <SuggestEvent onClose={() => setSuggestOpen(false)} onOpenSpaces={() => openSpaces()} />}
       {businessFormOpen && !path && <BusinessForm onClose={() => setBusinessFormOpen(false)} />}
+      {leaving !== null && resultsRiver && !path && (
+        <div className="leave-dim" role="presentation">
+          <div className="leave-dialog" role="alertdialog" aria-labelledby="leave-title">
+            <h3 id="leave-title">Leaving the selected events</h3>
+            <p className="muted">You've scrolled {leaving < (riverWindow?.start ?? 0) ? 'before' : 'past'} the events on this river. Going on closes them{resultsRiver.business ? ` (${riverLabel(resultsRiver)})` : ''}.</p>
+            <div className="leave-buttons">
+              <button onClick={() => closeEventsAt(leaving)}>Close events</button>
+              <button className="primary" onClick={backToEvents}>Go to events</button>
+            </div>
+          </div>
+        </div>
+      )}
       {bizPanel && !path && (() => {
         const b = data.businesses?.find((x) => x.id === bizPanel.id);
         if (!b) return null;
