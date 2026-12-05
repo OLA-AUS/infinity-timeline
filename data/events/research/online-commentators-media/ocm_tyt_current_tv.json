@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_tyt_current_tv",
+  "title": "TYT weeknight show on Current TV",
+  "summary": "A weeknight TV edition of The Young Turks ran on Current TV from December 2011, to low viewership, until all live Current TV programming ended on 15 August 2013.",
+  "field": "culture",
+  "date": {
+    "earliest": 2011.915068,
+    "latest": 2012,
+    "best": 2011.957534,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ocm_wiki_uygur"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_funding"
+  ],
+  "dateNote": "End date marked 'citation needed' on Wikipedia.",
+  "tags": [
+    "tyt",
+    "television",
+    "funding"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

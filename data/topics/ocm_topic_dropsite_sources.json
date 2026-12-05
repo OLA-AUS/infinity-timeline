@@ -1,0 +1,90 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "ocm_topic_dropsite_sources",
+  "title": "Drop Site's Gaza sourcing and Hamas interviews",
+  "question": "Is Drop Site News doing journalism or giving Hamas a platform when it interviews Hamas officials?",
+  "summary": "Debate over Drop Site publishing Hamas officials and whether it challenges their claims.",
+  "eventIds": [
+    "ocm_dropsite_hamas_interviews",
+    "ocm_instagram_removes_dropsite_interview",
+    "ocm_ewaida_scahill_criticism"
+  ],
+  "claims": [
+    {
+      "id": "ocm_claim_ewaida_apologist",
+      "text": "Jeremy Scahill acts as an apologist for Hamas.",
+      "claimant": {
+        "id": "claimant_abdal_karim_ewaida",
+        "name": "Abdal Karim Ewaida",
+        "kind": "person",
+        "description": "Palestinian ambassador to Cote d'Ivoire (PA diplomat).",
+        "source": "src_ocm_algemeiner_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Drop Site prints Hamas officials at length, and its framing of 7 October and of the PA tends to echo Hamas's positions without equal challenge.",
+      "falsifiableBy": "Drop Site pieces that robustly challenge Hamas claims or report Hamas abuses with equal prominence.",
+      "evidence": [
+        {
+          "id": "ocm_claim_ewaida_apologist_ev1",
+          "sourceId": "src_ocm_algemeiner_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Reports Ewaida's charge. (headline and lede)"
+        },
+        {
+          "id": "ocm_claim_ewaida_apologist_ev2",
+          "sourceId": "src_ocm_dropsite_2024",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Article opens with a framing of 7 October as an 'armed insurrection' that spurred global solidarity. (intro)"
+        },
+        {
+          "id": "ocm_claim_ewaida_apologist_ev3",
+          "sourceId": "src_ocm_cjr_2025",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Grim to CJR: 'you speak to the different sides of the conflict... That's just Journalism 101.' (para 3)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_grim_journalism101",
+      "parentClaimId": "ocm_claim_ewaida_apologist",
+      "stance": "opposes",
+      "text": "Interviewing Hamas officials is standard practice: in a conflict you speak to the different sides.",
+      "claimant": {
+        "id": "claimant_ryan_grim",
+        "name": "Ryan Grim",
+        "kind": "person",
+        "description": "Drop Site co-founder.",
+        "source": "src_ocm_cjr_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Readers cannot judge a war's aims without hearing from those who launched it; Scahill also interviewed Palestinians, Israelis and international sources.",
+      "falsifiableBy": "Evidence Drop Site routinely omits Israeli or critical voices beyond token comment requests.",
+      "evidence": [
+        {
+          "id": "ocm_claim_grim_journalism101_ev1",
+          "sourceId": "src_ocm_cjr_2025",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Grim quote. (para 3)"
+        },
+        {
+          "id": "ocm_claim_grim_journalism101_ev2",
+          "sourceId": "src_ocm_dropsite_2024",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Says he spoke to Palestinians, Israelis and international sources. (method para)"
+        },
+        {
+          "id": "ocm_claim_grim_journalism101_ev3",
+          "sourceId": "src_ocm_cjr_2025",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Beyond asking the Israeli military for comment, editors 'don't seek more out'. (para 4)"
+        }
+      ]
+    }
+  ]
+}

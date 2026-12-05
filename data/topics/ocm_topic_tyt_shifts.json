@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "ocm_topic_tyt_shifts",
+  "title": "TYT founders' political shifts and past writings",
+  "question": "Have the TYT founders changed their politics, and do their past writings still matter?",
+  "summary": "Uygur's conservative-era writings and apologies, and the 2024-25 shifts attributed to Uygur and Kasparian.",
+  "eventIds": [
+    "ocm_uygur_leaves_justice_democrats",
+    "ocm_uygur_presidential_run"
+  ],
+  "claims": [
+    {
+      "id": "ocm_claim_uygur_posts",
+      "text": "Uygur's offensive early writings came from his conservative, immature period; he has apologised for and retracted them.",
+      "claimant": {
+        "id": "claimant_cenk_uygur",
+        "name": "Cenk Uygur",
+        "kind": "person",
+        "description": "TYT co-creator and CEO.",
+        "source": "src_ocm_wiki_uygur"
+      },
+      "madeAt": 2017,
+      "steelman": "He documented a real political conversion (Iraq war) and publicly recanted the Armenian genocide denial and the sexist posts years before they resurfaced.",
+      "falsifiableBy": "Similar remarks by Uygur after his stated conversion, around 2007.",
+      "evidence": [
+        {
+          "id": "ocm_claim_uygur_posts_ev1",
+          "sourceId": "src_ocm_wiki_uygur",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'he has apologized for and retracted these remarks'. (lead)"
+        },
+        {
+          "id": "ocm_claim_uygur_posts_ev2",
+          "sourceId": "src_ocm_wiki_uygur",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Controversy over comments about women, LGBTQ people, religious Jews and Muslims, not limited to one period. (lead)"
+        }
+      ]
+    }
+  ]
+}

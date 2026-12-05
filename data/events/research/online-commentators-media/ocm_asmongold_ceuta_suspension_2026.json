@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_asmongold_ceuta_suspension_2026",
+  "title": "Second 14-day Twitch ban over Ceuta migrant remarks",
+  "summary": "He received a 14-day ban days after a 3 August stream about migrants, including children, crossing from Morocco into Ceuta, in which he suggested they could be shot. Twitch gave no reason. He said Twitch 'has never communicated to me what the thing is that I did wrong' and 'I apologize for absolutely nothing' (Kotaku).",
+  "field": "technology",
+  "date": {
+    "earliest": 2026.594521,
+    "latest": 2026.6,
+    "best": 2026.59726,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_kotaku_asmon_2026",
+      "src_ocm_levelup_asmon_2026",
+      "src_ocm_wiki_asmongold"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_asmongold_palestine",
+    "ocm_topic_deplatforming"
+  ],
+  "dateNote": "The remarks were on a 3 Aug 2026 stream. LevelUp gives Thursday 6 Aug; other reports 7 Aug.",
+  "tags": [
+    "asmongold",
+    "twitch",
+    "platform_action",
+    "suspension",
+    "migration"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

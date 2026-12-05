@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_bp_launch",
+  "title": "Breaking Points launches",
+  "summary": "Breaking Points launched on YouTube on 7 June 2021 and reached 285,000 channel subscribers by 11 June. It is distributed on YouTube, Rumble, Apple Podcasts, iHeartRadio and Spotify, with most revenue from premium subscribers, whose memberships Podcast News Daily (3 Jun 2026) says moved back to Supercast after two years on Rumble's Locals.",
+  "field": "culture",
+  "date": {
+    "earliest": 2021.430137,
+    "latest": 2021.432877,
+    "best": 2021.431507,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_wiki_breaking_points",
+      "src_ocm_wiki_enjeti"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_funding"
+  ],
+  "place": "Washington, D.C., US",
+  "tags": [
+    "breaking_points",
+    "founding",
+    "subscriptions"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

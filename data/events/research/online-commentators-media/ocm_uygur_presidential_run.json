@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_uygur_presidential_run",
+  "title": "Uygur enters 2024 Democratic presidential primaries",
+  "summary": "In October 2023 Uygur announced a primary run to pressure Joe Biden to withdraw, despite not being a natural-born citizen as constitutionally required. He suspended the campaign in March 2024.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.747945,
+    "latest": 2023.832877,
+    "best": 2023.790411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ocm_wiki_uygur"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_tyt_shifts"
+  ],
+  "dateNote": "Suspended March 2024 (day not given).",
+  "tags": [
+    "tyt",
+    "uygur",
+    "election"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

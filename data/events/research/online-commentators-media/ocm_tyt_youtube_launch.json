@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_tyt_youtube_launch",
+  "title": "TYT begins daily YouTube show",
+  "summary": "TYT began a daily news video show on YouTube in 2005 and claims to have been the first on the service. Armenian-American groups, including ANCA's Aram Hamparian, have criticised the show's name.",
+  "field": "culture",
+  "date": {
+    "earliest": 2005,
+    "latest": 2006,
+    "best": 2005.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ocm_wiki_uygur"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "'First' is TYT's own claim.",
+  "tags": [
+    "tyt",
+    "youtube"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

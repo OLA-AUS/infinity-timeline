@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_asmongold_apology_steps_back",
+  "title": "Asmongold apologises and steps away from OTK and Starforge leadership",
+  "summary": "In a longer apology he said he had been 'slowly devolving into the most mean-spirited, rude, nasty, callous, psychopathic version' of himself and would take a break. He stepped away from leadership at OTK and Starforge Systems. Game Developer reported he was also stepping away from the publisher Mad Mushroom.",
+  "field": "culture",
+  "date": {
+    "earliest": 2024.789617,
+    "latest": 2024.79235,
+    "best": 2024.790984,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_gamedev_asmon_2024",
+      "src_ocm_wiki_asmongold"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_asmongold_palestine"
+  ],
+  "links": [
+    {
+      "to": "ocm_asmongold_leaves_otk",
+      "type": "led_to",
+      "note": "Sequence documented; his stated reasons for the Feb 2025 exit were not opened.",
+      "sources": [
+        "src_ocm_wiki_asmongold",
+        "src_ocm_wiki_otk"
+      ]
+    }
+  ],
+  "dateNote": "Game Developer reported it on 17 Oct 2024.",
+  "tags": [
+    "asmongold",
+    "apology",
+    "otk"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

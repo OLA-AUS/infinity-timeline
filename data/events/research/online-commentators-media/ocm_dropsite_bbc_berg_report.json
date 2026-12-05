@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_dropsite_bbc_berg_report",
+  "title": "Drop Site story on BBC Middle East editor",
+  "summary": "In December 2024 Owen Jones reported for Drop Site, citing 13 anonymous BBC staff, that Middle East editor Raffi Berg skewed Gaza coverage toward Israel; the BBC denied it. In November 2025 Berg sued Jones for libel and Jones said he would 'vigorously' defend the reporting.",
+  "field": "culture",
+  "date": {
+    "earliest": 2024.915301,
+    "latest": 2025,
+    "best": 2024.95765,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ocm_wiki_drop_site"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_media_trust"
+  ],
+  "place": "London, UK",
+  "dateNote": "Lawsuit outcome not researched.",
+  "tags": [
+    "drop_site",
+    "bbc",
+    "libel"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

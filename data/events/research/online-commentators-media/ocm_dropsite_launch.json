@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_dropsite_launch",
+  "title": "Drop Site News launches",
+  "summary": "Ryan Grim and Jeremy Scahill left The Intercept and launched Drop Site News on Substack with founding editor Nausicaa Renner, with startup funding from The Intercept and their podcasts Intercepted and Deconstructed. Scahill called it 'non-aligned' and asked readers for paid subscriptions and donations.",
+  "field": "culture",
+  "date": {
+    "earliest": 2024.516393,
+    "latest": 2024.519126,
+    "best": 2024.51776,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_wiki_drop_site",
+      "src_ocm_scahill_2024",
+      "src_ocm_cjr_2025"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "ocm_dropsite_pakistan_block",
+      "type": "led_to",
+      "note": "Block followed July 2024 reporting on the Pakistan Army operation.",
+      "sources": [
+        "src_ocm_wiki_drop_site",
+        "src_ocm_cjr_2025"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., US",
+  "dateNote": "The Intercept's board had rejected an offer by Grim and Scahill to take over the company.",
+  "tags": [
+    "drop_site",
+    "founding",
+    "substack"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

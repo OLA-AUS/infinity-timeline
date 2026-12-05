@@ -5,7 +5,14 @@
   "question": "Who funds independent online media?",
   "summary": "In 23a only the House committee's note on Bitcoin donations to Fuentes comes from an opened primary source; other figures are leads. Covered in 23c.",
   "eventIds": [
-    "ocm_fuentes_j6_subpoena"
+    "ocm_fuentes_j6_subpoena",
+    "ocm_tyt_20m_round",
+    "ocm_wolf_pac_founded",
+    "ocm_tyt_current_tv",
+    "ocm_bp_launch",
+    "ocm_osf_grant_dropsite",
+    "ocm_dropsite_soon_shiong_publisher",
+    "ocm_dropsite_cjr_profile_300k"
   ],
   "claims": [
     {
@@ -28,6 +35,66 @@
           "direction": "for",
           "relevance": 0.6,
           "note": "Relies on 'public reports'. (final paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_bp_subscriber_funded",
+      "text": "Breaking Points is independent and funded mainly by premium subscribers.",
+      "claimant": {
+        "id": "claimant_breaking_points_krystal_ball_and_saagar_enjeti",
+        "name": "Breaking Points (Krystal Ball and Saagar Enjeti)",
+        "kind": "institution",
+        "description": "Show hosts and owners.",
+        "source": "src_ocm_wiki_breaking_points"
+      },
+      "madeAt": 2021,
+      "steelman": "With a small contractor crew and about $1M yearly costs (2022), subscriber revenue alone can sustain it without investors.",
+      "falsifiableBy": "Disclosure of outside equity investors or political funders.",
+      "evidence": [
+        {
+          "id": "ocm_claim_bp_subscriber_funded_ev1",
+          "sourceId": "src_ocm_wiki_breaking_points",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Most revenue from premium subscribers, plus YouTube and podcast ads (New Yorker, Semafor). (Format)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_dropsite_reader_funded",
+      "text": "Drop Site is built from the bottom up on reader support.",
+      "claimant": {
+        "id": "claimant_jeremy_scahill",
+        "name": "Jeremy Scahill",
+        "kind": "person",
+        "description": "Drop Site co-founder.",
+        "source": "src_ocm_scahill_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Paid subscriptions and small donations make up the largest revenue share, and content is free to read.",
+      "falsifiableBy": "Disclosed accounts showing grants or a single funder exceeding reader revenue.",
+      "evidence": [
+        {
+          "id": "ocm_claim_dropsite_reader_funded_ev1",
+          "sourceId": "src_ocm_cjr_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Subscribers and individual donors are a bit more than half of revenue. (para 8)"
+        },
+        {
+          "id": "ocm_claim_dropsite_reader_funded_ev2",
+          "sourceId": "src_ocm_cjr_2025",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Remainder from foundation grants. (para 8)"
+        },
+        {
+          "id": "ocm_claim_dropsite_reader_funded_ev3",
+          "sourceId": "src_ocm_wiki_drop_site",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Startup funding from The Intercept; $250,000 OSF grant via fiscal sponsor (Free Beacon). (Funding)"
         }
       ]
     }

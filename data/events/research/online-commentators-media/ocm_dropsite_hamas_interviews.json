@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_dropsite_hamas_interviews",
+  "title": "Drop Site publishes on-record interviews with Hamas officials",
+  "summary": "Scahill published interviews with Hamas political officials Basem Naim and Ghazi Hamad, part of a launch-week series that also covered Palestinian Islamic Jihad. He wrote that some would call publishing them 'propaganda' but the public must understand those who 'initiated the attack'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.519126,
+    "latest": 2024.521858,
+    "best": 2024.520492,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_dropsite_2024",
+      "src_ocm_scahill_2024",
+      "src_ocm_cjr_2025"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_dropsite_sources",
+    "ocm_topic_media_trust"
+  ],
+  "links": [
+    {
+      "to": "ocm_dropsite_launch",
+      "type": "part_of",
+      "note": "Launch-week series.",
+      "sources": [
+        "src_ocm_scahill_2024"
+      ]
+    },
+    {
+      "to": "ocm_instagram_removes_dropsite_interview",
+      "type": "led_to",
+      "note": "Removed clip was an interview about these Hamas interviews.",
+      "sources": [
+        "src_ocm_wiki_drop_site"
+      ]
+    }
+  ],
+  "tags": [
+    "drop_site",
+    "hamas",
+    "gaza",
+    "sources"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

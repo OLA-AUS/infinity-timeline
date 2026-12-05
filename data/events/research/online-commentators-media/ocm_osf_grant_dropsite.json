@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_osf_grant_dropsite",
+  "title": "Open Society grant for a Drop Site MENA desk",
+  "summary": "According to the Washington Free Beacon, the Open Society Foundations awarded $250,000 to the Social Security Works Education Fund, Drop Site's fiscal sponsor, to establish a Drop Site MENA desk.",
+  "field": "economics",
+  "date": {
+    "earliest": 2025.832877,
+    "latest": 2025.915068,
+    "best": 2025.873973,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ocm_wiki_drop_site"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_funding"
+  ],
+  "dateNote": "Month is when the Free Beacon reported it; grant date may differ.",
+  "tags": [
+    "drop_site",
+    "funding",
+    "grant"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

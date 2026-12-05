@@ -6,7 +6,35 @@
   "summary": "Defined here; polls and studies come in 23c. Audience figures in 23a measure reach, not persuasion.",
   "eventIds": [
     "ocm_aoc_among_us",
-    "ocm_tucker_fuentes_interview"
+    "ocm_tucker_fuentes_interview",
+    "ocm_asmongold_2m_followers",
+    "ocm_bp_1m_subscribers",
+    "ocm_bp_iheart_award",
+    "ocm_dropsite_cjr_profile_300k"
   ],
-  "claims": []
+  "claims": [
+    {
+      "id": "ocm_claim_mm_asmongold_bridge",
+      "text": "Asmongold has praised Nick Fuentes and Tommy Robinson for risking their platforms and described himself as a bridge between far-right figures and mainstream audiences.",
+      "claimant": {
+        "id": "claimant_media_matters_for_america",
+        "name": "Media Matters for America",
+        "kind": "institution",
+        "description": "Progressive media watchdog; quoted via Wikipedia.",
+        "source": "src_ocm_wiki_asmongold"
+      },
+      "madeAt": 2026,
+      "steelman": "His audience is large and mainstream gaming-adjacent, so endorsing fringe figures' courage can move them into wider view.",
+      "falsifiableBy": "Full clips showing the praise was sarcastic or the 'bridge' description was about something else.",
+      "evidence": [
+        {
+          "id": "ocm_claim_mm_asmongold_bridge_ev1",
+          "sourceId": "src_ocm_wiki_asmongold",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Reports Media Matters' July 2026 findings; no Asmongold reply cited. (Political views)"
+        }
+      ]
+    }
+  ]
 }

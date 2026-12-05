@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_dropsite_pakistan_block",
+  "title": "Drop Site blocked in Pakistan",
+  "summary": "Drop Site reported in September 2024 that it was blocked in Pakistan after July reporting on a secret Pakistan Army online operation. Per Drop Site, the military followed with legal threats and an accusation of foreign-lobby funding; this is government action, not a platform decision.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.666667,
+    "latest": 2024.748634,
+    "best": 2024.70765,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ocm_wiki_drop_site",
+      "src_ocm_cjr_2025"
+    ]
+  },
+  "topicIds": [],
+  "place": "Pakistan",
+  "dateNote": "Sourced to Drop Site's own report via Wikipedia (flagged 'non-primary source needed').",
+  "tags": [
+    "drop_site",
+    "censorship",
+    "government"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}
