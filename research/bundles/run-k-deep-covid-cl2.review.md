@@ -4,7 +4,7 @@ Imported from `run-k-deep-covid-cl2.raw.md` into the `covid-19` bundle.
 
 ## Added
 - 6 events: IHME/Lancet 18.2m excess deaths (2022), ONS method change (20 Feb 2024), Dowd's *Cause Unknown* (2022), AstraZeneca's High Court defence admitting very rare TTS (Feb 2024), Pallari/Demetriou IJE study (2025), H.R. 9672 introduced (14 Jul 2026).
-- 9 new sources. Two of the reply's sources were already on file under other ids, so they are used instead: `src_cov_hrsa_cicp_data` (HRSA CICP data) and `src_cov_abc_vaccine_claims_2024` (ABC, 16 Nov 2024).
+- 9 new sources. The Our World in Data chart link returned 404 in CI, so that source points to OWID's excess-mortality page, which describes the same Economist model. Two of the reply's sources were already on file under other ids, so they are used instead: `src_cov_hrsa_cicp_data` (HRSA CICP data) and `src_cov_abc_vaccine_claims_2024` (ABC, 16 Nov 2024).
 - New topic `cov_cl2_topic_compensation` (with the existing `cov_au_vaccine_claims_closed_2024`).
 - 15 claims across excess deaths, vaccine safety, efficacy, mandates and compensation; 9 evidence lines added to existing claims.
 - 1 link: EMA's April 2021 TTS update led to AstraZeneca's defence.
