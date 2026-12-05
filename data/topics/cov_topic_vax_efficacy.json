@@ -19,7 +19,10 @@
     "cov_fda_eua_pfizer_2020",
     "cov_watson_lancet_id_2022",
     "cov_eu_dcc_regulation_2021",
-    "cov_bozio_mmwr_2021"
+    "cov_bozio_mmwr_2021",
+    "cov_cl_cavanaugh_mmwr_2021",
+    "cov_cl_makary_herd_april_2021",
+    "cov_cl_makary_nejm_framework_2025"
   ],
   "claims": [
     {
@@ -265,6 +268,27 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "BA.1 re-infection protection 45·3% (UI 17·3–76·1). (Findings)"
+        },
+        {
+          "id": "cov_claim_eff_natural_ev4",
+          "sourceId": "src_cov_cl_mmwr_cavanaugh",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": ""
+        },
+        {
+          "id": "cov_claim_eff_natural_ev5",
+          "sourceId": "src_cov_cl_makary_natimm_wsj",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Makary (WSJ, Jan 2022): natural immunity superior to vaccinated immunity."
+        },
+        {
+          "id": "cov_claim_eff_natural_ev6",
+          "sourceId": "src_cov_cl_healthexec_makary_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "FDA framework (2025): natural immunity against severe disease appears robust."
         }
       ]
     },
@@ -295,6 +319,88 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Authors' own caveat: estimates are 'further challenged by the incomplete picture of the COVID-19 pandemic that is obtained from reported deaths'. No independent critique was opened. (Discussion)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl_claim_cavanaugh_vax_after_infection",
+      "parentClaimId": "cov_claim_eff_natural",
+      "stance": "opposes",
+      "text": "Among people infected in 2020, being unvaccinated meant 2.34 times the odds of reinfection (95% CI 1.58-3.47).",
+      "claimant": {
+        "id": "claimant_alyson_m_cavanaugh",
+        "name": "Alyson M. Cavanaugh",
+        "kind": "person",
+        "description": "CDC EIS officer, lead author of the MMWR report.",
+        "source": "src_cov_cl_mmwr_cavanaugh"
+      },
+      "madeAt": 2021,
+      "steelman": "Consistent with laboratory data on weak variant neutralization after infection alone.",
+      "falsifiableBy": "Prospective cohorts showing no added protection from vaccination after infection.",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_cavanaugh_vax_after_infection_ev1",
+          "sourceId": "src_cov_cl_mmwr_cavanaugh",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "246 case-patients, 492 controls. (Results)"
+        },
+        {
+          "id": "cov_cl_claim_cavanaugh_vax_after_infection_ev2",
+          "sourceId": "src_cov_cl_mmwr_cavanaugh",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "No sequencing; possible testing bias; one state over 2 months; 'cannot be used to infer causation'. (Limitations)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl_claim_makary_herd_april_2021",
+      "parentClaimId": "cov_claim_eff_natural",
+      "stance": "supports",
+      "text": "Widespread natural immunity plus vaccination would make Covid 'mostly gone' in the US by April 2021.",
+      "claimant": {
+        "id": "claimant_marty_makary",
+        "name": "Marty Makary",
+        "kind": "person",
+        "description": "Johns Hopkins surgeon",
+        "source": "src_cov_cl_makary_herd_april_copy"
+      },
+      "madeAt": 2021,
+      "steelman": "Testing missed most infections, so true prior infection was far higher than confirmed counts. Combined with fast vaccination, population immunity could sharply suppress transmission by spring.",
+      "falsifiableBy": "US case and hospitalisation counts in April to summer 2021 (Delta), or seroprevalence surveys from early 2021 below his estimate.",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_makary_herd_april_2021_ev1",
+          "sourceId": "src_cov_cl_makary_herd_april_copy",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'At the current trajectory, I expect Covid will be mostly gone by April, allowing Americans to resume normal life.' The copy says he estimated 55% had natural immunity. (Quoted passage)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl_claim_makary_fda_natimm_robust_2025",
+      "parentClaimId": "cov_claim_eff_natural",
+      "stance": "supports",
+      "text": "Natural immunity from COVID-19 against severe disease appears robust, which supports limiting routine boosters for healthy people under 65.",
+      "claimant": {
+        "id": "claimant_vinay_prasad_and_marty_makary_fda",
+        "name": "Vinay Prasad and Marty Makary (FDA)",
+        "kind": "person",
+        "description": "FDA CBER director and FDA Commissioner",
+        "source": "src_cov_cl_healthexec_makary_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "With nearly universal prior infection or vaccination, the marginal benefit of yet another dose in a healthy, repeatedly exposed adult is unproven and should be shown in randomised trials.",
+      "falsifiableBy": "RCTs showing meaningful reductions in severe outcomes from additional doses in healthy previously infected adults under 65.",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_makary_fda_natimm_robust_2025_ev1",
+          "sourceId": "src_cov_cl_healthexec_makary_2025",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'Third, natural immunity from COVID-19 against severe disease appears robust.' (Quoted framework text)"
         }
       ]
     }

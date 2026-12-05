@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl_together_ivm_nejm_2022",
+  "title": "TOGETHER trial: ivermectin did not reduce Covid-19 hospitalization (NEJM)",
+  "summary": "Reis et al. reported that ivermectin did not reduce hospitalization or prolonged emergency observation versus placebo in high-risk Brazilian outpatients. The trial was funded by FastGrants and the Rainwater Charitable Foundation.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2022.339726,
+    "latest": 2022.342466,
+    "best": 2022.341096,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl_together_umn"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_early_treatment"
+  ],
+  "place": "Brazil",
+  "dateNote": "Print issue date.",
+  "tags": [
+    "ivermectin",
+    "rct"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-05"
+  }
+}

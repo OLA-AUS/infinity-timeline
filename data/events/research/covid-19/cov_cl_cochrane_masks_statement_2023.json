@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl_cochrane_masks_statement_2023",
+  "title": "Cochrane statement says masks review 'widely misinterpreted'",
+  "summary": "Cochrane's editor-in-chief said 'masks don't work' was a misleading reading and that the review addressed mask-promotion interventions. She said Cochrane would seek changes to the summary.",
+  "field": "science",
+  "date": {
+    "earliest": 2023.186301,
+    "latest": 2023.189041,
+    "best": 2023.187671,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl_cochrane_statement"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_masks"
+  ],
+  "tags": [
+    "masks",
+    "cochrane"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-05"
+  },
+  "links": [
+    {
+      "to": "cov_cochrane_masks_review_2023",
+      "type": "response_to",
+      "sources": [
+        "src_cov_cl_cochrane_statement"
+      ]
+    }
+  ]
+}

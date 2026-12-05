@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl_who_mask_guidance_2020_06",
+  "title": "WHO updates mask guidance, including non-medical masks for the public",
+  "summary": "WHO's 5 Jun 2020 interim guidance replaced the 6 Apr version, adding risk-based advice on non-medical (fabric) masks for the general public.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.42623,
+    "latest": 2020.428962,
+    "best": 2020.427596,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl_who_masks_20200605"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_masks"
+  ],
+  "dateNote": "The 29 Jan and 6 Apr 2020 texts were not opened.",
+  "tags": [
+    "masks",
+    "policy_change"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-05"
+  }
+}

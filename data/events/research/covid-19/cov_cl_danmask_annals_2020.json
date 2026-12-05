@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl_danmask_annals_2020",
+  "title": "DANMASK-19 published: result inconclusive",
+  "summary": "Bundgaard et al. found that recommending surgical masks did not cut wearers' infection by more than 50% (1.8% vs 2.1%). The trial was funded by the Salling Foundations.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.879781,
+    "latest": 2020.882514,
+    "best": 2020.881148,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl_danmask_dtu"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_masks"
+  ],
+  "place": "Denmark",
+  "dateNote": "Online date per search snippet.",
+  "tags": [
+    "masks",
+    "rct"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-05"
+  }
+}

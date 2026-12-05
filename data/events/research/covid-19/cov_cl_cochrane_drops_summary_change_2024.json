@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl_cochrane_drops_summary_change_2024",
+  "title": "Cochrane stops seeking changes to masks review summary",
+  "summary": "After engaging with the authors, Cochrane decided the changes would not affect scientific integrity and stopped seeking them.",
+  "field": "science",
+  "date": {
+    "earliest": 2024.415301,
+    "latest": 2024.497268,
+    "best": 2024.456284,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl_cochrane_statement"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_masks"
+  ],
+  "links": [
+    {
+      "to": "cov_cl_cochrane_masks_statement_2023",
+      "type": "response_to",
+      "sources": [
+        "src_cov_cl_cochrane_statement"
+      ]
+    }
+  ],
+  "dateNote": "The page labels it a 'June 2024 update'.",
+  "tags": [
+    "masks",
+    "cochrane"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-05"
+  }
+}

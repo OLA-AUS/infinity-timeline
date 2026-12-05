@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl_principle_ivm_2024",
+  "title": "PRINCIPLE reports ivermectin results in community COVID-19",
+  "summary": "The Oxford-led platform trial found a modest two-day shorter time to self-reported recovery, below its pre-set threshold for meaningful benefit. It found no reduction in hospitalisations or deaths.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2024.161202,
+    "latest": 2024.163934,
+    "best": 2024.162568,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl_principle_news"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_early_treatment"
+  ],
+  "place": "United Kingdom",
+  "dateNote": "Published online 29 Feb 2024 (accepted 22 Feb 2024) in J Infect 88(4), article 106130, per the Journal of Infection article page and Oxford's ORA record. The press release page shows no date.",
+  "tags": [
+    "ivermectin",
+    "rct",
+    "early_treatment"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-05"
+  }
+}

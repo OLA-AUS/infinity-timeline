@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl_bryant_ivm_eoc_2022",
+  "title": "American Journal of Therapeutics issues Expression of Concern on Bryant ivermectin meta-analysis",
+  "summary": "Editor Peter Manu cited allegations of inaccurate data in at least two primary sources and said excluding suspicious data appears to invalidate the mortality finding. He added that this does not imply the authors' methodology was incorrect.",
+  "field": "science",
+  "date": {
+    "earliest": 2022.10137,
+    "latest": 2022.131507,
+    "best": 2022.116438,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl_bryant_eoc"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_early_treatment"
+  ],
+  "dateNote": "17 Feb 2022 per PMC and Crossref. An ahead-of-print version with an incorrect DOI may date from about 7 Feb.",
+  "tags": [
+    "ivermectin",
+    "meta_analysis",
+    "research_integrity"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-05"
+  },
+  "links": [
+    {
+      "to": "cov_elgazzar_withdrawal_2021",
+      "type": "response_to",
+      "note": "The EoC concerns suspicious primary data.",
+      "sources": [
+        "src_cov_cl_bryant_eoc"
+      ]
+    }
+  ]
+}

@@ -11,7 +11,8 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_cov_reason_scotus_2022"
+      "src_cov_reason_scotus_2022",
+      "src_cov_cl_biden_v_missouri"
     ]
   },
   "topicIds": [
@@ -25,6 +26,13 @@
       "sources": [
         "src_cov_reason_scotus_2022"
       ]
+    },
+    {
+      "to": "cov_cl_cms_staff_vax_rule_2021",
+      "type": "response_to",
+      "sources": [
+        "src_cov_cl_biden_v_missouri"
+      ]
     }
   ],
   "place": "Washington, D.C., USA",
@@ -36,6 +44,7 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "covid-19",
-    "researchedAt": "2026-12-04"
+    "researchedAt": "2026-12-04",
+    "manualEdits": true
   }
 }

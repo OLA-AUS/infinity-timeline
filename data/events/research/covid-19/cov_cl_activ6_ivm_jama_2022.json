@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl_activ6_ivm_jama_2022",
+  "title": "ACTIV-6 ivermectin vs placebo: no improvement in time to recovery (JAMA 2022)",
+  "summary": "Naggie et al. reported that ivermectin did not significantly improve time to sustained recovery in US outpatients. The ACTIV-6 platform is funded by NIH (NCATS).",
+  "field": "medicine",
+  "date": {
+    "earliest": 2022.80274,
+    "latest": 2022.816438,
+    "best": 2022.809589,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl_activ6_umn"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_early_treatment"
+  ],
+  "place": "United States",
+  "dateNote": "Online 21 Oct; issue dated 25 Oct 2022.",
+  "tags": [
+    "ivermectin",
+    "rct"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-05"
+  }
+}

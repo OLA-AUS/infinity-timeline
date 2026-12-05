@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl_chikina_bangladesh_reanalysis_2022",
+  "title": "Trials publishes reanalysis of the Bangladesh mask trial",
+  "summary": "Chikina, Pegden and Recht reported that staff behaviour produced significant imbalances in population sizes between arms. They argued these denominator differences complicate causal inference.",
+  "field": "science",
+  "date": {
+    "earliest": 2022.70411,
+    "latest": 2022.706849,
+    "best": 2022.705479,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl_chikina_trials"
+    ]
+  },
+  "topicIds": [
+    "cov_topic_masks"
+  ],
+  "links": [
+    {
+      "to": "cov_cl_bangladesh_science_2022",
+      "type": "response_to",
+      "note": "Reanalysis of the CL1 Bangladesh trial event.",
+      "sources": [
+        "src_cov_cl_chikina_trials"
+      ]
+    }
+  ],
+  "dateNote": "Online date per publisher page.",
+  "tags": [
+    "masks",
+    "bangladesh",
+    "reanalysis"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-05"
+  }
+}
