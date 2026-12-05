@@ -666,3 +666,27 @@ a.btn.primary { background: #2f6bff; border-color: #2f6bff; color: #fff; }
 .event-links .hidden-line-tag { color: #ffd166; }
 .lines-sheet > p.muted:first-of-type { padding-right: 44px; }
 .lines-count { margin: 4px 0 0; color: #cdeeff; }
+
+/* ---- Business rivers (src/components/BusinessPanel.tsx, BusinessForm.tsx) ---- */
+.biz-banner { margin: 8px 0 12px; padding: 10px 12px; border-radius: 10px; border: 1px solid #e8a87c88; background: #e8a87c1a; color: #f3d9c6; font-size: 13px; line-height: 1.45; }
+.biz-verified summary { cursor: pointer; color: #3ddc97; font-weight: 700; font-size: 13.5px; list-style: none; }
+.biz-verified summary::-webkit-details-marker { display: none; }
+.biz-map { position: relative; width: min(100%, 330px); aspect-ratio: 1; margin: 6px auto 4px; }
+.biz-map-lines { position: absolute; inset: 0; width: 100%; height: 100%; }
+.biz-map-lines line { stroke: #e8a87c66; stroke-width: 1.2; }
+.biz-map-centre { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 34%; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; text-align: center; padding: 6px;
+  background: #2a1d14; border: 2px solid #e8a87c; color: #fff; font-weight: 700; font-size: 12.5px; line-height: 1.2; }
+.biz-bubble { position: absolute; transform: translate(-50%, -50%); width: 27%; min-width: 74px; aspect-ratio: 1; border-radius: 50%; padding: 4px; font-size: 12px; line-height: 1.15; font-weight: 600;
+  background: #141b2e; border: 1px solid #e8a87c99; color: var(--text); display: grid; place-items: center; text-align: center; min-height: 44px; }
+.biz-bubble.on, .biz-bubble:hover { background: #e8a87c; color: #1c120a; }
+.biz-detail { margin: 6px 0 10px; padding: 10px 12px; border-radius: 10px; background: #0f1527; border: 1px solid #ffffff1a; }
+.biz-detail h4 { margin: 0 0 4px; }
+.biz-detail p { margin: 0 0 6px; white-space: pre-wrap; }
+.biz-links { list-style: none; padding: 0; margin: 6px 0; display: flex; flex-direction: column; gap: 6px; }
+.biz-links a { color: #8fc3ff; }
+.biz-tag { margin-left: 8px; padding: 1px 6px; border-radius: 6px; border: 1px solid #ffffff2a; color: var(--muted); font-size: 11px; }
+.biz-river { width: 100%; margin: 8px 0 10px; }
+.biz-code code { font-size: 15px; padding: 2px 8px; border-radius: 6px; background: #0b1020; border: 1px solid #e8a87c88; user-select: all; }
+.results-chip.biz-chip { border-color: #e8a87c; background: #2a1d14e6; }
+.ok-note { color: #3ddc97; }
+.space-form .radio { display: flex; align-items: center; gap: 8px; min-height: 36px; }

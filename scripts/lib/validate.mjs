@@ -1,4 +1,5 @@
 import { linkDateProblem } from './linkCheck.mjs';
+import { domainOf, LIMITS, registryFor, reviewSite } from './businessRules.mjs';
 // Checks for the JSON data files in data/. Used by scripts/validate-data.mjs (and CI on
 // every pull request) so that a typo in a data edit is caught before it reaches the site.
 // Each check returns plain-English messages; an empty list means the file is fine.
@@ -75,6 +76,7 @@ function checkProvenance(p) {
 export function checkEvent(ev, fileBase) {
   const errs = [];
   if (!isStr(ev.id) || !ID.test(ev.id)) errs.push('id must be letters, digits and underscores, starting with a letter');
+  if (typeof ev.id === 'string' && ev.id.startsWith('biz_')) errs.push('ids starting "biz_" are kept for business listings (data/businesses/)');
   if (!isStr(ev.title)) errs.push('title is required');
   if (typeof ev.summary !== 'string') errs.push('summary must be text (it can be empty: "")');
   if (!FIELDS.includes(ev.field)) errs.push(`field must be one of ${FIELDS.join(', ')}`);
@@ -185,6 +187,74 @@ export function checkGroup(g, fileBase) {
   if (fileBase && fileBase !== g.id) errs.push(`file name should be ${g.id}.json`);
   errs.push(...unknownKeys(g, GROUP_KEYS, 'group'));
   errs.push(...personalIdErrors(g));
+  return errs;
+}
+
+const BUSINESS_KEYS = ['$schema', 'id', 'name', 'kind', 'country', 'registry', 'charityRegister', 'domain', 'verification', 'founded', 'place', 'status', 'map', 'plan', 'website', 'events', 'submittedAt', 'issue'];
+const BUSINESS_EVENT_KEYS = ['id', 'title', 'date', 'summary', 'link', 'ideas'];
+const DAY = /^\d{4}-\d{2}-\d{2}$/;
+const isHttps = (v) => typeof v === 'string' && /^https:\/\/\S+$/i.test(v);
+
+/**
+ * A verified business listing (data/businesses/, docs/BUSINESSES.md). It must name a real
+ * register entry (number passes its check digit), the domain it proved it controls, the dates
+ * both were checked, and stay within the limits every business shares. Review links must be on
+ * verified review sites.
+ */
+export function checkBusiness(b, fileBase) {
+  const errs = [];
+  if (!isStr(b.id) || !ID.test(b.id)) errs.push('id must be letters, digits and underscores, starting with a letter');
+  if (fileBase && fileBase !== b.id) errs.push(`file name should be ${b.id}.json`);
+  if (!isStr(b.name)) errs.push('name is required');
+  if (!['business', 'not_for_profit', 'charity'].includes(b.kind)) errs.push('kind must be business, not_for_profit or charity');
+  const reg = registryFor(b.country, b.registry?.type);
+  if (!reg) errs.push(`registry: "${b.registry?.type}" in "${b.country}" isn't a register we check (scripts/lib/businessRules.mjs)`);
+  else if (!reg.check(b.registry.number)) errs.push(`registry.number isn't a valid ${reg.label}`);
+  if (!isStr(b.registry?.name)) errs.push('registry.name: the name exactly as the register shows it');
+  if (!DAY.test(b.registry?.checkedAt ?? '')) errs.push('registry.checkedAt: the day a reviewer confirmed it on the register (YYYY-MM-DD)');
+  if (!isStr(b.domain) || domainOf(b.domain) !== b.domain) errs.push('domain must be a bare domain like acme.com.au');
+  if (!['file', 'dns'].includes(b.verification?.method)) errs.push('verification.method must be file or dns');
+  if (!isStr(b.verification?.code)) errs.push('verification.code is required');
+  if (!DAY.test(b.verification?.checkedAt ?? '')) errs.push('verification.checkedAt: the day a reviewer saw the code live (YYYY-MM-DD)');
+  errs.push(...checkFuzzyDate(b.founded, 'founded'));
+  if (!['operating', 'closed', 'unknown'].includes(b.status?.state)) errs.push('status.state must be operating, closed or unknown');
+  if (!DAY.test(b.status?.checkedAt ?? '')) errs.push('status.checkedAt must be a day (YYYY-MM-DD)');
+  if (b.status?.closed) errs.push(...checkFuzzyDate(b.status.closed, 'status.closed'));
+  const m = b.map ?? {};
+  if (!isStr(m.story) || m.story.length > LIMITS.story) errs.push(`map.story is required (at most ${LIMITS.story} characters)`);
+  if (!isStr(m.what) || m.what.length > LIMITS.what) errs.push(`map.what is required (at most ${LIMITS.what} characters)`);
+  const creds = Array.isArray(m.credentials) ? m.credentials : [];
+  if (creds.length > LIMITS.credentials) errs.push(`map.credentials: at most ${LIMITS.credentials}`);
+  creds.forEach((c, i) => { if (!isStr(c?.label) || !isHttps(c?.url)) errs.push(`map.credentials[${i}] needs a label and an https:// url`); });
+  const reviews = Array.isArray(m.reviews) ? m.reviews : [];
+  if (reviews.length > LIMITS.reviews) errs.push(`map.reviews: at most ${LIMITS.reviews}`);
+  reviews.forEach((r, i) => { if (!reviewSite(r?.url ?? '')) errs.push(`map.reviews[${i}]: ${r?.url} isn't on a verified review site`); });
+  if (b.plan?.free && b.kind === 'business') errs.push('plan.free is only for charities and not-for-profits');
+  if (b.plan?.linksUntil !== undefined && !DAY.test(b.plan.linksUntil)) errs.push('plan.linksUntil must be a day (YYYY-MM-DD)');
+  if (b.kind === 'charity' && b.country === 'AU' && !isHttps(b.charityRegister ?? '')) errs.push('an Australian charity needs charityRegister: its ACNC register page');
+  if (b.website !== undefined && b.website !== '' && !isHttps(b.website)) errs.push('website must start with https://');
+  if (b.website && domainOf(b.website) !== b.domain) errs.push(`website must be on the verified domain ${b.domain}`);
+  if (!DAY.test(b.submittedAt ?? '')) errs.push('submittedAt must be a day (YYYY-MM-DD)');
+  const events = Array.isArray(b.events) ? b.events : [];
+  if (!Array.isArray(b.events)) errs.push('events must be a list (can be empty: [])');
+  if (events.length > LIMITS.events) errs.push(`events: at most ${LIMITS.events}`);
+  events.forEach((e, i) => {
+    const w = `events[${i}]`;
+    if (!isStr(e?.id) || !ID.test(e.id) || !e.id.startsWith(`${b.id}_`)) errs.push(`${w}.id must start with "${b.id}_"`);
+    if (!isStr(e?.title)) errs.push(`${w}.title is required`);
+    if (!isStr(e?.summary) || e.summary.length > LIMITS.summary) errs.push(`${w}.summary is required (at most ${LIMITS.summary} characters)`);
+    errs.push(...checkFuzzyDate(e?.date, `${w}.date`));
+    if (e?.link !== undefined && !isHttps(e.link)) errs.push(`${w}.link must start with https://`);
+    const ideas = Array.isArray(e?.ideas) ? e.ideas : [];
+    if (ideas.length > LIMITS.ideas) errs.push(`${w}.ideas: at most ${LIMITS.ideas} (the same for every business)`);
+    ideas.forEach((x, j) => {
+      if (!isStr(x?.title) || !isStr(x?.text)) errs.push(`${w}.ideas[${j}] needs a title and text`);
+      if (x?.link !== undefined && !isHttps(x.link)) errs.push(`${w}.ideas[${j}].link must start with https://`);
+    });
+    if (e && typeof e === 'object') errs.push(...unknownKeys(e, BUSINESS_EVENT_KEYS, w));
+  });
+  errs.push(...unknownKeys(b, BUSINESS_KEYS, 'business'));
+  errs.push(...personalIdErrors(b));
   return errs;
 }
 

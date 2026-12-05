@@ -36,8 +36,8 @@ interface Props {
   onOpenPanel?: () => void;
   /** Every item of the bulk import (loaded or not), searched after the loaded data. */
   bulkRows?: SearchRow[] | null;
-  /** "Contribute" buttons before you type: suggest a world event, or add to your own rivers. */
-  onContribute?: (what: 'world' | 'mine') => void;
+  /** "Contribute" buttons before you type: suggest a world event, add to your own rivers, or list a business. */
+  onContribute?: (what: 'world' | 'mine' | 'business') => void;
   /** "Show all N on their own river": every result, oldest first (src/lib/resultsRiver.ts). */
   onShowRiver?: (river: ResultsRiver) => void;
   /** World lines hidden from the river (their results are still listed, tagged). */
@@ -199,6 +199,7 @@ export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help
                   <div className="contribute">
                     <button onClick={() => { setOpen(false); onContribute('mine'); }}>＋ Add to my rivers <small>family, friends, work · private</small></button>
                     <button onClick={() => { setOpen(false); onContribute('world'); }}>＋ Suggest a world event <small>needs a source · reviewed</small></button>
+                    <button onClick={() => { setOpen(false); onContribute('business'); }}>＋ List your business <small>verified · your own river</small></button>
                   </div>
                 )}
                 {onOpenLines && (

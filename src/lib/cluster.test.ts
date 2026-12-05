@@ -24,7 +24,8 @@ describe('importance', () => {
     const ww2 = eventImportance(all.events.find((e) => e.id === 'ev_ww2')!, all).score;
     const imported = all.events.filter((e) => e.provenance).map((e) => eventImportance(e, all).score);
     expect(ww2).toBeGreaterThan(Math.max(...imported));
-    for (const ev of seed.events) expect(eventImportance(ev, all).score).toBeGreaterThanOrEqual(LOD_THRESHOLD.full);
+    // (A business's founding is listed by the business, not a landmark: it never gets a head start.)
+    for (const ev of seed.events.filter((e) => !e.business)) expect(eventImportance(ev, all).score).toBeGreaterThanOrEqual(LOD_THRESHOLD.full);
   });
 
   it('only the best-covered imports get a bubble on the full river', () => {

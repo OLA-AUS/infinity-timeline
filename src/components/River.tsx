@@ -380,7 +380,7 @@ function EndCaps({ scale, mobile, onContinue, onCollapse }: { scale: TimeScale; 
             <Line points={[[x - 10.5, 0.03, -s], [x + 10.5, 0.03, -s]]} color="#7aa2ff" lineWidth={3} transparent opacity={0.95} />
             {/* Beside the river on desktop; in the middle of it on phones, where the river is wider than the screen. Fixed size, so it stays readable from afar. */}
             <Html position={[x + (mobile ? 0 : 13.5), 0.4, -s]} center zIndexRange={[8, 7]}>
-              <div className={`end-cap ${edge}`}>
+              <div className={`end-cap ${edge}`} onPointerDown={(e) => e.stopPropagation()}>
                 <div className="ec-title">{edge === 'start' ? 'Start of period' : 'End of period'} · <b>{when}</b></div>
                 <div className="ec-buttons">
                   <button onClick={() => onContinue(dir)}>{dir < 0 ? '← Continue' : 'Continue →'}</button>
@@ -755,7 +755,7 @@ function FanRing({ events, resolved, at, onPick, onExpand, onExpandAll }: {
 
   return (
     <Html position={at} center zIndexRange={[1000, 999]} style={{ pointerEvents: 'none' }}>
-      <div className="fan" style={{ width: box, height: box }} role="menu" aria-label={`${n} overlapping events`}>
+      <div className="fan" style={{ width: box, height: box }} role="menu" aria-label={`${n} overlapping events`} onPointerDown={(e) => e.stopPropagation()}>
         <svg className="fan-lines" width={box} height={box} aria-hidden>
           {pos.map((p, i) => <line key={i} x1={half} y1={half} x2={half + p.x + dx} y2={half + p.y + dy} />)}
         </svg>
@@ -942,12 +942,14 @@ function BubbleMenu({ ev, resolved, at, onOpen, onClose }: {
   const dx = Math.max(0, half - sx) - Math.max(0, sx + half - size.width);
   return (
     <Html position={[at[0], at[1] + 1.4, at[2]]} center zIndexRange={[31, 0]}>
-      <div className="bubble-menu" role="dialog" aria-label={ev.title} style={{ transform: `translateX(${dx}px)` }}>
+      {/* Clicks on the menu stop here, so they never fall through to a bubble behind it. */}
+      <div className="bubble-menu" role="dialog" aria-label={ev.title} style={{ transform: `translateX(${dx}px)` }} onPointerDown={(e) => e.stopPropagation()}>
         <div className="bm-head">
           <span><small>{formatShort(resolved.date)}</small><b>{ev.title}</b></span>
           <button className="x" onClick={onClose} aria-label="Close">✕</button>
         </div>
-        <button className="primary" onClick={onOpen}>{ev.topicIds.length ? `Open debates (${ev.topicIds.length})` : 'Open details & links'}</button>
+        <button className="primary" onClick={onOpen}>{ev.business ? (ev.business.founding ? 'Open business map' : 'Open details') : ev.topicIds.length ? `Open debates (${ev.topicIds.length})` : 'Open details & links'}</button>
+        {ev.business && <small className="bm-hint">Told by the business itself (verified).</small>}
         <small className="bm-hint">Pick Years, Months, Weeks or Days on the scale bar to expand time around this event.</small>
       </div>
     </Html>

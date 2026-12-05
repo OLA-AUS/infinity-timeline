@@ -17,7 +17,8 @@
     "check": "npm run validate:data && npm test && npm run build",
     "date": "node scripts/make-date.mjs",
     "import:all": "node scripts/import-wikidata-all.mjs",
-    "tiles": "node scripts/build-tiles.mjs"
+    "tiles": "node scripts/build-tiles.mjs",
+    "check:businesses": "node scripts/check-businesses.mjs"
   },
   "license": "AGPL-3.0-or-later",
   "dependencies": {

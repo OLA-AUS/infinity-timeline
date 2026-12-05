@@ -3,16 +3,16 @@ import { FIELDS } from '../types';
 import { DEFAULT_LINES, defaultLinesFor, MAX_LINES, overLimit, isDefaultLines, isOffRiver, LINE_GAP, lineOffsets, moveLine, normaliseLines, toggleLine, visibleLines } from './riverLines';
 
 describe('normaliseLines', () => {
-  it('gives the standard lines when nothing was saved, with sports and viral moments hidden', () => {
+  it('gives the standard lines when nothing was saved, with sports, viral moments and business hidden', () => {
     expect(normaliseLines(undefined)).toEqual(DEFAULT_LINES);
     expect(normaliseLines('junk')).toEqual(DEFAULT_LINES);
-    expect(DEFAULT_LINES.hidden).toEqual(['sports', 'viral']);
+    expect(DEFAULT_LINES.hidden).toEqual(['sports', 'viral', 'business']);
   });
-  it('adds lines new to a saved set-up: conflict shows, sports and viral moments start hidden', () => {
+  it('adds lines new to a saved set-up: conflict shows, sports, viral moments and business start hidden', () => {
     const old = { order: ['politics', 'science', 'medicine', 'economics', 'technology', 'culture'], hidden: ['medicine'] };
     const p = normaliseLines(old);
     expect(visibleLines(p)).toContain('conflict');
-    expect(p.hidden).toEqual(['medicine', 'sports', 'viral']);
+    expect(p.hidden).toEqual(['medicine', 'sports', 'viral', 'business']);
     expect(p.order.slice(0, 6)).toEqual(old.order);
   });
   it('keeps a saved order, drops unknown lines and repeats, and appends missing ones', () => {

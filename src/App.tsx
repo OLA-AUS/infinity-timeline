@@ -31,6 +31,9 @@ import { Breadcrumb, OverviewBar, ScaleBar } from './components/TimeNav';
 import { SearchBar } from './components/SearchBar';
 import { SpacesPanel } from './components/SpacesPanel';
 import { SuggestEvent } from './components/SuggestEvent';
+import { BusinessForm } from './components/BusinessForm';
+import { BusinessPanel } from './components/BusinessPanel';
+import { ownRiver } from './lib/business';
 import { usePersonalSpaces } from './lib/usePersonalSpaces';
 import { parsePid, pid, PERSONAL_PREFIX, updateSpace, votePersonal, withSpaces } from './lib/personal';
 import { useRiverLines } from './lib/useRiverLines';
@@ -97,7 +100,10 @@ export default function App() {
   // Where the My rivers drawer opens: a space and one of its Add forms (null = the list).
   const [spacesStart, setSpacesStart] = useState<{ spaceId: string; add?: 'event' | 'person' | 'source' | 'resource' } | null>(null);
   const [suggestOpen, setSuggestOpen] = useState(false);
-  const openSpaces = (start: typeof spacesStart = null) => { setSuggestOpen(false); setLinesOpen(false); setSpacesStart(start); setSpacesOpen(true); };
+  const [businessFormOpen, setBusinessFormOpen] = useState(false);
+  // A business's map (its founding mind map, or an event on its own river): src/lib/business.ts.
+  const [bizPanel, setBizPanel] = useState<{ id: string; eventId?: string } | null>(null);
+  const openSpaces = (start: typeof spacesStart = null) => { setSuggestOpen(false); setBusinessFormOpen(false); setLinesOpen(false); setSpacesStart(start); setSpacesOpen(true); };
   // A space chosen from its chip (shown as the full river, its people as lifelines; the world and
   // other spaces shrink to single lines beside it), 'world' = back to the main river, or null =
   // the camera follows the highlighted item.
@@ -119,6 +125,8 @@ export default function App() {
   }, [laneTags, focusSpace, family, shownFields, laneFocus, maxL]);
   const sideFocus = laneFocus ? 0 : null;
   const plainLanes = useMemo(() => laneLayout([], null), []);
+  // A business's own river has one line: its own.
+  const businessLanes = useMemo(() => laneLayout([], null, undefined, 0, false, ['business']), []);
   // Opening a space as the full river travels to its own time (the middle of its dates), so a
   // family that lived in the 1800s isn't off-screen while the camera sits in 1900.
   useEffect(() => {
@@ -156,8 +164,9 @@ export default function App() {
   // expulsions are in the Politics lane, at the river's edge, half off a phone's screen).
   const resultsSide = useMemo(() => {
     if (!resultsRiver || !riverData.events.length) return null;
+    if (resultsRiver.business) return riverData.events.reduce((s, e) => s + businessLanes.xOf(e), 0) / riverData.events.length;
     return riverData.events.reduce((s, e) => s + laneX(e), 0) / riverData.events.length;
-  }, [resultsRiver, riverData]);
+  }, [resultsRiver, riverData, businessLanes]);
   const [selected, setSelected] = useState<string | null>(null); // the selected bubble on the main river
   const [path, setPath] = useState<Focus[] | null>(null); // open claim map breadcrumb, or null = river
   const [panel, setPanel] = useState<PanelTarget | null>(null); // open source/entity panel
@@ -258,6 +267,13 @@ export default function App() {
 
   /** Open the claim map on an event, with that event's topic river behind it. */
   const openMap = useCallback((eventId: string, openPath?: Focus[]) => {
+    // A business's events open its own map, not a claim map: it's the business's story, not a debate.
+    const bizEv = (resultsRiver?.events ?? []).find((e) => e.id === eventId) ?? data.events.find((e) => e.id === eventId && e.business);
+    if (bizEv?.business) {
+      setBizPanel({ id: bizEv.business.id, eventId: bizEv.business.founding ? undefined : eventId });
+      setHighlight(eventId);
+      return;
+    }
     const r = topicRiver(eventId, data, getGraph(), relevance);
     gliding.current = false;
     setAnchor(eventId);
@@ -265,7 +281,7 @@ export default function App() {
     setTrail([{ eventId, anchorId: eventId, via: 'start' }]);
     setPath(openPath ?? [{ kind: 'event', id: eventId }]);
     setHighlight(eventId);
-  }, [data, getGraph, relevance]);
+  }, [data, getGraph, relevance, resultsRiver]);
 
   /** Make another event the centre and swap in its topic river (a linked bubble, or a branch point). */
   const switchTo = useCallback((eventId: string, via: 'click' | 'branch') => {
@@ -533,7 +549,7 @@ export default function App() {
         topic={path && river ? { data, river, pos: topicPos, mobile, onPick: goToStop, onBranch: (id) => switchTo(id, 'branch') } : undefined}
         spaces={resultsRiver ? [] : laneTags}
         sideFocus={resultsRiver ? resultsSide : sideFocus}
-        lanes={resultsRiver ? plainLanes : lanes}
+        lanes={resultsRiver?.business ? businessLanes : resultsRiver ? plainLanes : lanes}
         lifelines={family?.lines}
         onPickLane={(key) => setLaneFocus(key)}
       />
@@ -569,7 +585,13 @@ export default function App() {
               onPick={onPick}
               onOpenPanel={bulk.loadSearch}
               onShowRiver={showResultsRiver}
-              onContribute={(what) => (what === 'world' ? (setSpacesOpen(false), setLinesOpen(false), setSuggestOpen(true)) : openSpaces())}
+              onContribute={(what) => {
+                if (what === 'mine') return openSpaces();
+                setSpacesOpen(false);
+                setLinesOpen(false);
+                setSuggestOpen(what === 'world');
+                setBusinessFormOpen(what === 'business');
+              }}
               bulkRows={bulk.searchRows}
               onOpenEvent={(id) => { revealLine(data.events.find((e) => e.id === id)?.field, id); flyToEvent(id, [{ kind: 'event', id }]); }}
               onOpenClaim={(c, id) => { revealLine(data.events.find((e) => e.id === id)?.field, id); openClaim(c, id); }}
@@ -587,9 +609,14 @@ export default function App() {
               <span className="peek-actions">{linesOn < maxL ? <button onClick={() => lines.keep(f)}>Keep it</button> : <button onClick={() => setLinesOpen(true)} title={`Up to ${maxL} lines on this screen: turn one off to keep this`}>Swap a line</button>}<button onClick={() => lines.unpeek(f)}>Hide again</button></span>
             </div>
           ))}
-          {resultsRiver && (
+          {resultsRiver && !resultsRiver.business && (
             <button className="results-chip" onClick={leaveResultsRiver} title="Back to the full river">
               <span>🌊 {riverLabel(resultsRiver)}</span> <b>✕ Close</b>
+            </button>
+          )}
+          {resultsRiver?.business && (
+            <button className="results-chip biz-chip" onClick={leaveResultsRiver} title="Back to the main river">
+              <span>🏢 {riverLabel(resultsRiver)}</span> <b>✕ Close</b>
             </button>
           )}
         </header>
@@ -626,7 +653,7 @@ export default function App() {
               Object.entries(FAMILY_KIND_COLOR).map(([k, c]) => <span key={k}><i style={{ background: c }} />{k}</span>)
             ) : (
               <>
-                {(resultsRiver ? FIELDS : shownFields).map((f) => <span key={f}><i style={{ background: FIELD_COLOR[f] }} />{fieldLabel(f)}</span>)}
+                {(resultsRiver?.business ? (['business'] as Field[]) : resultsRiver ? FIELDS : shownFields).map((f) => <span key={f}><i style={{ background: FIELD_COLOR[f] }} />{fieldLabel(f)}</span>)}
                 {!resultsRiver && shownFields.length < FIELDS.length && <button className="lane-chip" onClick={() => setLinesOpen(true)}>{FIELDS.length - shownFields.length} more lines</button>}
                 <span><i className="span-swatch" />uncertain date</span>
                 <span><i className="span-swatch disputed" />disputed date</span>
@@ -715,6 +742,21 @@ export default function App() {
       )}
 
       {suggestOpen && !path && <SuggestEvent onClose={() => setSuggestOpen(false)} onOpenSpaces={() => openSpaces()} />}
+      {businessFormOpen && !path && <BusinessForm onClose={() => setBusinessFormOpen(false)} />}
+      {bizPanel && !path && (() => {
+        const b = data.businesses?.find((x) => x.id === bizPanel.id);
+        if (!b) return null;
+        const inOwnRiver = resultsRiver?.business === b.id;
+        return (
+          <BusinessPanel
+            key={`${b.id}:${bizPanel.eventId ?? ''}`}
+            business={b}
+            eventId={bizPanel.eventId}
+            onClose={() => setBizPanel(null)}
+            onOpenRiver={inOwnRiver ? undefined : () => { setBizPanel(null); showResultsRiver(ownRiver(b), { stack, anchor: { at: year } }); }}
+          />
+        );
+      })()}
 
       {panel && (
         <SourcePanel data={data} target={panel} onOpen={setPanel} onJump={(id) => { setPanel(null); jumpToEntity(id); }} onClose={() => setPanel(null)} />

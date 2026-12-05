@@ -50,10 +50,11 @@ export type Field =
   | 'technology'
   | 'culture'
   | 'sports' // tournaments, games, records, athletes
-  | 'viral'; // viral moments: memes, viral videos and posts
+  | 'viral' // viral moments: memes, viral videos and posts
+  | 'business'; // verified businesses' founding dates, listed by the businesses themselves (src/lib/business.ts)
 
-/** Every lane, in the standard order. Sports and viral moments start hidden (src/lib/riverLines.ts). */
-export const FIELDS: Field[] = ['politics', 'conflict', 'science', 'medicine', 'economics', 'technology', 'culture', 'sports', 'viral'];
+/** Every lane, in the standard order. Sports, viral moments and business start hidden (src/lib/riverLines.ts). */
+export const FIELDS: Field[] = ['politics', 'conflict', 'science', 'medicine', 'economics', 'technology', 'culture', 'sports', 'viral', 'business'];
 
 export type EntityKind = 'person' | 'institution' | 'company' | 'government' | 'funder' | 'publication';
 
@@ -119,7 +120,7 @@ export interface FundingEdge {
 
 /** Where an event came from, when it was loaded from a file in data/ rather than the demo seed. */
 export interface EventProvenance {
-  importedFrom: 'wikidata' | 'manual' | 'research';
+  importedFrom: 'wikidata' | 'manual' | 'research' | 'business';
   /** For researched items: the research bundle it came from (research/bundles/) and when. */
   bundle?: string;
   researchedAt?: string;
@@ -163,6 +164,8 @@ export interface TimelineEvent {
   peopleIds?: string[];
   /** Set only for events in a personal space. They get their own lane and stay on this device. */
   space?: SpaceTag;
+  /** Set only for events from a verified business's own listing (data/businesses/). */
+  business?: { id: string; founding: boolean };
 }
 
 /**
@@ -354,6 +357,65 @@ export interface Dataset {
   stories?: Story[];
   /** Sets of events to open as their own river ("Expulsions of Jewish communities"). */
   groups?: EventGroup[];
+  /** Verified businesses that list themselves (data/businesses/, src/lib/business.ts). */
+  businesses?: Business[];
+}
+
+/** What sort of organisation a listing is. Charities and not-for-profits get links free. */
+export type BusinessKind = 'business' | 'not_for_profit' | 'charity';
+
+/** A link a business adds: a licence, register entry, award, or (paid) its own pages. */
+export interface BusinessLink {
+  label: string;
+  url: string;
+}
+
+/** One of the up-to-five ideas on an event's mind map in a business's own river (paid). */
+export interface BusinessIdea {
+  title: string;
+  text: string;
+  link?: string;
+}
+
+/** An event a business adds to its own river. Only shown inside that river, never on the main one. */
+export interface BusinessEvent {
+  id: string;
+  title: string;
+  date: FuzzyDate;
+  summary: string;
+  link?: string; // shown while links are active (paid, or free for charities)
+  ideas?: BusinessIdea[]; // its mind map, shown while links are active
+}
+
+/**
+ * A verified business, charity or not-for-profit that lists itself (data/businesses/<id>.json).
+ * Its founding date goes on the main river's business line; everything else is its own river,
+ * run by the business: its own story, not the sourced public record.
+ */
+export interface Business {
+  id: string;
+  name: string;
+  kind: BusinessKind;
+  country: string; // ISO code, e.g. "AU"
+  /** The government register entry that proves it exists (ABN, ACN, NZBN, Companies House…). */
+  registry: { type: string; number: string; name: string; checkedAt: string };
+  /** For charities: the charity regulator's page (ACNC in Australia). */
+  charityRegister?: string;
+  /** The website domain the business proved it controls. */
+  domain: string;
+  verification: { method: 'file' | 'dns'; code: string; checkedAt: string };
+  founded: FuzzyDate;
+  place?: string;
+  status: { state: 'operating' | 'closed' | 'unknown'; checkedAt: string; closed?: FuzzyDate };
+  /** The founding mind map's bubbles. */
+  map: { story: string; what: string; credentials: BusinessLink[]; reviews: BusinessLink[] };
+  /** Paid links run until this date (YYYY-MM-DD); charities and not-for-profits have free: true. */
+  plan?: { linksUntil?: string; free?: boolean };
+  website?: string; // the link on the founding event (while links are active)
+  events: BusinessEvent[];
+  submittedAt: string;
+  issue?: number; // the GitHub issue it came from
+  demo?: boolean; // a made-up example (seed only)
 }
 
 /** A named set of events (data/groups/), found by search and opened as their own river. */
