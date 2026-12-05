@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_acosta_transcript_release",
+  "title": "House Oversight releases Acosta interview transcript",
+  "summary": "The House Oversight Committee published former U.S. Attorney Alexander Acosta's transcribed interview as part of its review of the Epstein and Maxwell cases.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.791781,
+    "latest": 2025.794521,
+    "best": 2025.793151,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_oversight_acosta_2025"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_intelligence_asset"
+  ],
+  "place": "Washington, DC, USA",
+  "dateNote": "Interview held 19 Sep 2025 per the committee's Nov 2026 report seen in snippets.",
+  "tags": [
+    "house_oversight",
+    "acosta",
+    "release"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

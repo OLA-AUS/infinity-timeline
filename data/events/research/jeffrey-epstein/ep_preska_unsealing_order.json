@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_preska_unsealing_order",
+  "title": "Judge Preska orders unsealing of Giuffre v. Maxwell records",
+  "summary": "Judge Loretta Preska ordered unsealing of names and records from the settled Giuffre v. Maxwell defamation case, with releases expected in the new year. Reporting said more than 170 people might be identified, including associates and victims.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.961644,
+    "latest": 2023.964384,
+    "best": 2023.963014,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_preska_order_2023",
+      "src_ep_globalnews_preska_2023"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "ep_giuffre_docs_unsealed",
+      "type": "led_to",
+      "note": "Filing of the records unsealed by the 18 Dec order began on 3 Jan 2024.",
+      "sources": [
+        "src_ep_preska_jan3_order_2024"
+      ]
+    }
+  ],
+  "place": "New York, USA",
+  "dateNote": "Order dated 18 Dec 2023 (Doc. 1315), stayed 14 days for any Doe to appeal.",
+  "tags": [
+    "giuffre_v_maxwell",
+    "unsealing",
+    "court"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

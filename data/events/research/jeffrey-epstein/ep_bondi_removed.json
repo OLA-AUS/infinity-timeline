@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_bondi_removed",
+  "title": "Trump removes Pam Bondi as Attorney General",
+  "summary": "Trump said Bondi was out as Attorney General and named Deputy AG Todd Blanche acting Attorney General. AP reported the move followed months of scrutiny over DOJ's handling of the Epstein files.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.249315,
+    "latest": 2026.252055,
+    "best": 2026.250685,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_ap_bondi_out_2026"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_client_list"
+  ],
+  "place": "Washington, DC, USA",
+  "tags": [
+    "bondi",
+    "blanche",
+    "doj"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

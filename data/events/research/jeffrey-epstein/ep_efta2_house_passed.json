@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_efta2_house_passed",
+  "title": "House passes the Epstein Files Transparency Act II",
+  "summary": "The House voted 419-4 for a follow-up bill letting victims and state prosecutors sue to force release of the remaining Epstein files, which lawmakers say DOJ is unlawfully withholding.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.915068,
+    "latest": 2026.917808,
+    "best": 2026.916438,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_axios_efta2_2026"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_client_list"
+  ],
+  "links": [
+    {
+      "to": "ep_efta_signed",
+      "type": "response_to",
+      "note": "Lawmakers say DOJ has not complied with the 2025 Act.",
+      "sources": [
+        "src_ep_axios_efta2_2026"
+      ]
+    }
+  ],
+  "place": "Washington, DC, USA",
+  "dateNote": "Senate passage on 2 Dec 2026 was reported by the research chat (ABC News) but not confirmed here.",
+  "tags": [
+    "efta",
+    "massie",
+    "khanna"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

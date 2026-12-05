@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_memo_backlash",
+  "title": "Backlash, including from Trump's base, after DOJ/FBI memo",
+  "summary": "The July 2025 DOJ/FBI memo, which said no further Epstein materials would be made public, set off public outrage, including from Trump's MAGA base.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.512329,
+    "latest": 2025.580822,
+    "best": 2025.546575,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ep_npr_engelmayer_2025"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_client_list"
+  ],
+  "links": [
+    {
+      "to": "ep_doj_gj_motions",
+      "type": "led_to",
+      "note": "NPR: Trump asked Bondi to seek grand-jury unsealing 'in an effort to contain the fallout'.",
+      "sources": [
+        "src_ep_npr_engelmayer_2025"
+      ]
+    }
+  ],
+  "place": "USA",
+  "dateNote": "The reported Bongino–Bondi dispute in this period was not verified in an opened source (see openQuestions).",
+  "tags": [
+    "backlash",
+    "memo",
+    "maga"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_bondi_desk_remark",
+  "title": "Bondi says Epstein 'client list' is 'sitting on my desk'",
+  "summary": "Asked on Fox News whether DOJ would release Epstein's client list, Attorney General Pam Bondi said it was on her desk for review at President Trump's direction.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.139726,
+    "latest": 2025.142466,
+    "best": 2025.141096,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_fox_bondi_2025"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_client_list"
+  ],
+  "place": "Washington, DC, USA",
+  "tags": [
+    "client_list",
+    "bondi",
+    "dated_position"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

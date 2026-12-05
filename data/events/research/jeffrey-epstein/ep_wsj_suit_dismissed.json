@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_wsj_suit_dismissed",
+  "title": "Judge dismisses Trump's suit against the WSJ, then dismisses it with prejudice",
+  "summary": "Judge Darrin Gayles first dismissed the suit with leave to amend, finding no plausible claim of actual malice, then dismissed the amended complaint with prejudice, saying it was \"grasping at straws\". He did not rule on whether Trump wrote the letter.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.279452,
+    "latest": 2026.282192,
+    "best": 2026.280822,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_npr_wsj_dismissed_2026",
+      "src_ep_bloomberg_wsj_dismissed_2026",
+      "src_ep_pbs_wsj_prejudice_2026"
+    ]
+  },
+  "end": {
+    "earliest": 2026.830137,
+    "latest": 2026.832877,
+    "best": 2026.831507,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_npr_wsj_dismissed_2026",
+      "src_ep_bloomberg_wsj_dismissed_2026",
+      "src_ep_pbs_wsj_prejudice_2026"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_client_list"
+  ],
+  "links": [
+    {
+      "to": "ep_wsj_birthday_letter",
+      "type": "response_to",
+      "note": "Ruling on Trump's suit over the story.",
+      "sources": [
+        "src_ep_pbs_wsj_prejudice_2026"
+      ]
+    }
+  ],
+  "place": "Miami, Florida, USA",
+  "dateNote": "First dismissal 13 Apr 2026 (NPR, Bloomberg Law); with prejudice 31 Oct 2026 (AP).",
+  "tags": [
+    "wsj",
+    "trump",
+    "defamation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

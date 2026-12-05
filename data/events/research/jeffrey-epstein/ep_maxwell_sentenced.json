@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_maxwell_sentenced",
+  "title": "Ghislaine Maxwell sentenced to 20 years",
+  "summary": "Maxwell was sentenced in Manhattan federal court to 20 years in prison for conspiring with Epstein to sexually abuse minors. This is a criminal conviction (category 1).",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.487671,
+    "latest": 2022.490411,
+    "best": 2022.489041,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_sdny_maxwell_sentence_2022",
+      "src_ep_scotusblog_cert_2025"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "ep_maxwell_2cir_affirmed",
+      "type": "led_to",
+      "note": "Appeal from conviction and sentence.",
+      "sources": [
+        "src_ep_scotusblog_cert_2025"
+      ]
+    }
+  ],
+  "place": "New York, USA",
+  "tags": [
+    "maxwell",
+    "sentence",
+    "us_v_maxwell"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}
