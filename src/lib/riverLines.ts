@@ -20,8 +20,8 @@ export interface LinePrefs {
   hidden: Field[];
 }
 
-/** New lines that start hidden for everyone (none yet; Sports will be the first). */
-export const DEFAULT_HIDDEN: Field[] = [];
+/** Lines that start hidden for everyone: shown once someone switches them on, or for now from search. */
+export const DEFAULT_HIDDEN: Field[] = ['sports', 'viral'];
 
 /** Space between neighbouring lines, in world units (the same as the original fixed lanes). */
 export const LINE_GAP = 2.2;

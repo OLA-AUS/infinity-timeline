@@ -4,7 +4,7 @@ import { linkDateProblem } from './linkCheck.mjs';
 // Each check returns plain-English messages; an empty list means the file is fine.
 // The same rules are written as JSON Schema in data/schema/ for editor autocomplete.
 
-export const FIELDS = ['politics', 'science', 'medicine', 'economics', 'technology', 'culture'];
+export const FIELDS = ['politics', 'conflict', 'science', 'medicine', 'economics', 'technology', 'culture', 'sports', 'viral'];
 export const PRECISIONS = ['day', 'month', 'year', 'decade', 'century', 'millennium'];
 export const METHODS = ['documented', 'contemporary_accounts', 'archaeological', 'radiocarbon', 'scholarly_estimate', 'wikidata', 'community'];
 export const ENTITY_KINDS = ['person', 'institution', 'company', 'government', 'funder', 'publication'];

@@ -79,11 +79,11 @@ export const seed: Dataset = {
     { id: 'ev_writing', title: 'Earliest writing, Mesopotamia', date: between(-3400, -3100, -3200, 'century', { method: 'archaeological' }), field: 'culture', summary: 'Cuneiform emerges in Sumer, usually dated to about 3400–3100 BCE.', topicIds: [] },
     { id: 'ev_print', title: 'Gutenberg’s printing press', date: between(1436, 1451, 1440, 'decade'), field: 'technology', summary: 'Movable-type printing in Mainz; the exact year it first worked is not recorded.', topicIds: [] },
     { id: 'ev_principia', title: 'Newton publishes Principia', date: onDay(1687, 7, 5), field: 'science', summary: 'Laws of motion and universal gravitation.', topicIds: [] },
-    { id: 'ev_ww1', title: 'World War I begins', date: onDay(1914, 7, 28), field: 'politics', summary: 'Austria-Hungary declares war on Serbia, 28 July 1914.', topicIds: [] },
+    { id: 'ev_ww1', title: 'World War I begins', date: onDay(1914, 7, 28), field: 'conflict', summary: 'Austria-Hungary declares war on Serbia, 28 July 1914.', topicIds: [] },
     { id: 'ev_penicillin', title: 'Penicillin discovered', date: inMonth(1928, 9), field: 'medicine', summary: 'Alexander Fleming notices mould killing bacteria, September 1928.', topicIds: [] },
     // This event's date is itself disputed — see topic t_ww2_start below.
-    { id: 'ev_ww2', title: 'World War II begins', date: onDay(1939, 9, 1), field: 'politics', summary: 'Germany invades Poland, 1 September 1939 — the usual start date. Some historians start the war in Asia, earlier.', topicIds: ['t_ww2_start', 't_ukwin', 't_churchill'] },
-    { id: 'ev_ww2end', title: 'World War II ends', date: onDay(1945, 9, 2), field: 'politics', summary: 'Japan signs the Instrument of Surrender, 2 September 1945.', topicIds: [] },
+    { id: 'ev_ww2', title: 'World War II begins', date: onDay(1939, 9, 1), field: 'conflict', summary: 'Germany invades Poland, 1 September 1939 — the usual start date. Some historians start the war in Asia, earlier.', topicIds: ['t_ww2_start', 't_ukwin', 't_churchill'] },
+    { id: 'ev_ww2end', title: 'World War II ends', date: onDay(1945, 9, 2), field: 'conflict', summary: 'Japan signs the Instrument of Surrender, 2 September 1945.', topicIds: [] },
     // Famine dates are usually given as 1943–44; uncited here, like the other seed dates.
     { id: 'ev_bengal', title: 'Bengal famine', date: between(1943, 1945, 1943.6, 'year'), field: 'politics', summary: 'Famine in Bengal, British India, during the Second World War.', topicIds: [] },
     { id: 'ev_india', title: 'Indian independence', date: onDay(1947, 8, 15), field: 'politics', summary: '15 August 1947.', topicIds: [] },

@@ -11,7 +11,7 @@
     "id": { "type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_]*$" },
     "title": { "type": "string", "minLength": 1 },
     "summary": { "type": "string", "description": "One or two plain sentences. Don't paste text from Wikipedia (licence)." },
-    "field": { "enum": ["politics", "science", "medicine", "economics", "technology", "culture"], "description": "Which lane of the river it sits in." },
+    "field": { "enum": ["politics", "conflict", "science", "medicine", "economics", "technology", "culture", "sports", "viral"], "description": "Which lane of the river it sits in." },
     "date": { "$ref": "fuzzy-date.schema.json", "description": "When it happened (or began)." },
     "end": { "$ref": "fuzzy-date.schema.json", "description": "When it ended, for things that lasted a while." },
     "topicIds": { "type": "array", "items": { "type": "string" } },

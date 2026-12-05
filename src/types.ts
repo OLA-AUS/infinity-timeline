@@ -43,13 +43,17 @@ export interface FuzzyDate {
 /** The parallel strands ("lanes") of the river. Each event and entity lives in one lane. */
 export type Field =
   | 'politics'
+  | 'conflict' // wars, battles, sieges, massacres, armed operations
   | 'science'
   | 'medicine'
   | 'economics'
   | 'technology'
-  | 'culture';
+  | 'culture'
+  | 'sports' // tournaments, games, records, athletes
+  | 'viral'; // viral moments: memes, viral videos and posts
 
-export const FIELDS: Field[] = ['politics', 'science', 'medicine', 'economics', 'technology', 'culture'];
+/** Every lane, in the standard order. Sports and viral moments start hidden (src/lib/riverLines.ts). */
+export const FIELDS: Field[] = ['politics', 'conflict', 'science', 'medicine', 'economics', 'technology', 'culture', 'sports', 'viral'];
 
 export type EntityKind = 'person' | 'institution' | 'company' | 'government' | 'funder' | 'publication';
 
