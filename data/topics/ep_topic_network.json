@@ -20,7 +20,21 @@
     "ep_vance_grape_soda_remarks",
     "ep_mandelson_arrest",
     "ep_andrew_military_titles_returned",
-    "ep_wsj_suit_dismissed"
+    "ep_wsj_suit_dismissed",
+    "ep_wexner_letter_2019",
+    "ep_wexner_house_deposition_2026",
+    "ep_dechert_black_review_2021",
+    "ep_wyden_black_referral_2026",
+    "ep_ut_staley_decision",
+    "ep_dershowitz_giuffre_settlement_2022",
+    "ep_brunel_death_2022",
+    "ep_hoffman_apology_2019",
+    "ep_gates_9news_interview_2026",
+    "ep_lutnick_senate_testimony_2026",
+    "ep_chomsky_wsj_transfer_report_2023",
+    "ep_bannon_files_release_2026",
+    "ep_black_contempt_2026",
+    "ep_ruemmler_resignation_2026"
   ],
   "claims": [
     {
@@ -110,6 +124,13 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "In 2008 Mandelson wrote: 'Your friends stay with you and love you.' This shows contact after the charges, not knowledge of the abuse. (final paras)"
+        },
+        {
+          "id": "ep_claim_contact_not_knowledge_ev5",
+          "sourceId": "src_ep_nbc_bannon_2026",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "'Bannon has not been accused of any wrongdoing in connection with Epstein's crimes'"
         }
       ]
     },
@@ -495,6 +516,710 @@
           "direction": "against",
           "relevance": 0.2,
           "note": "Describes the mentions as 'literal, figurative, or just plain strange'. A weak counterpoint. (intro)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_wexner_account",
+      "text": "Wexner's account: Epstein managed his money under a power of attorney, misappropriated family funds and was cut off in 2007; Wexner knew nothing of Epstein's crimes.",
+      "claimant": {
+        "id": "claimant_les_wexner",
+        "name": "Les Wexner",
+        "kind": "person",
+        "description": "L Brands founder",
+        "source": "src_ep_cnbc_wexner_letter_2019"
+      },
+      "madeAt": 2019,
+      "steelman": "Power of attorney was normal for the arrangement; Wexner recovered some funds.",
+      "falsifiableBy": "Dealings after 2007, or a witness to his knowledge.",
+      "evidence": [
+        {
+          "id": "ep_claim_wexner_account_ev1",
+          "sourceId": "src_ep_cnbc_wexner_letter_2019",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'We discovered that he had misappropriated vast sums of money from me and my family.' (letter text)"
+        },
+        {
+          "id": "ep_claim_wexner_account_ev2",
+          "sourceId": "src_ep_axios_wexner_depo_2026",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'I was naive, foolish, and gullible to put any trust in Jeffrey Epstein. He was a con man.' ('The other side')"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_wexner_townhouse",
+      "parentClaimId": "ep_claim_wexner_account",
+      "stance": "refines",
+      "text": "Wexner disputes that he gave Epstein the Manhattan townhouse. He testified that Epstein bought it at what Wexner was told was the appraised value.",
+      "claimant": {
+        "id": "claimant_les_wexner",
+        "name": "Les Wexner",
+        "kind": "person",
+        "description": "Deponent",
+        "source": "src_ep_axios_wexner_depo_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "A sale at appraised value is not a gift.",
+      "falsifiableBy": "Deed records showing nominal consideration.",
+      "evidence": [
+        {
+          "id": "ep_claim_wexner_townhouse_ev1",
+          "sourceId": "src_ep_axios_wexner_depo_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'Epstein purchased it for what Wexner was told was the appraised value.' Wexner's own account; no deed was opened. ('The other side')"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_wexner_democrats_doubt",
+      "parentClaimId": "ep_claim_wexner_account",
+      "stance": "opposes",
+      "text": "House Oversight Democrats say Wexner downplayed the relationship.",
+      "claimant": {
+        "id": "claimant_robert_garcia",
+        "name": "Robert Garcia",
+        "kind": "person",
+        "description": "Ranking Member (D-CA), House Oversight",
+        "source": "src_ep_axios_wexner_depo_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "An FBI document in the files labels Wexner a 'co-conspirator'.",
+      "falsifiableBy": "Full transcript; DOJ explaining the label.",
+      "evidence": [
+        {
+          "id": "ep_claim_wexner_democrats_doubt_ev1",
+          "sourceId": "src_ep_axios_wexner_depo_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'[Wexner] denied everything'. Partisan claimant. Axios: he 'has not been charged with a crime'. (lede)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_giuffre_wexner",
+      "parentClaimId": "ep_claim_wexner_account",
+      "stance": "opposes",
+      "text": "Giuffre claimed in court documents that she was trafficked to Wexner. Wexner denies ever meeting her.",
+      "claimant": {
+        "id": "claimant_virginia_giuffre",
+        "name": "Virginia Giuffre",
+        "kind": "person",
+        "description": "Adult public accuser (d. 2025)",
+        "source": "src_ep_axios_wexner_depo_2026"
+      },
+      "madeAt": 2019,
+      "steelman": "The claim was made in litigation.",
+      "falsifiableBy": "Records placing Wexner elsewhere.",
+      "evidence": [
+        {
+          "id": "ep_claim_giuffre_wexner_ev1",
+          "sourceId": "src_ep_axios_wexner_depo_2026",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "'Wexner has denied ever meeting her, according to multiple news outlets.' Filing not opened; the year is approximate. ('Catch up quick')"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_black_account",
+      "text": "Black's account, as accepted by the Dechert review: he paid Epstein for tax, estate and family-office advice from 2012 to 2017 and had no role in Epstein's crimes.",
+      "claimant": {
+        "id": "claimant_dechert_llp_for_apollo_conflicts_committee",
+        "name": "Dechert LLP for Apollo Conflicts Committee",
+        "kind": "institution",
+        "description": "Commissioned reviewer",
+        "source": "src_ep_sec_dechert_memo_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "More than 60,000 documents and more than 20 witnesses reviewed.",
+      "falsifiableBy": "Payments for other purposes, or Black's knowledge of the abuse.",
+      "evidence": [
+        {
+          "id": "ep_claim_black_account_ev1",
+          "sourceId": "src_ep_sec_dechert_memo_2021",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'There is no evidence that Epstein ever introduced Black, or offered to introduce Black, to any underage woman.' (finding 1) Also: 'from 2012 to 2017, Epstein provided professional services to Black as well.' (finding 3)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_wyden_black",
+      "parentClaimId": "ep_claim_black_account",
+      "stance": "opposes",
+      "text": "Wyden says Black paid Epstein $170M, has given no credible explanation, and that Epstein appears to have paid women on Black's behalf.",
+      "claimant": {
+        "id": "claimant_ron_wyden",
+        "name": "Ron Wyden",
+        "kind": "person",
+        "description": "Ranking Member (D-OR), Senate Finance",
+        "source": "src_ep_senfin_black_referral_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "Dechert itself found, as quoted in Wyden's 24 Jul 2023 letter, that Black's payments to Epstein 'far exceeded any amounts Black paid to his other professional advisors'.",
+      "falsifiableBy": "Documented tax savings; reconciled bank records.",
+      "evidence": [
+        {
+          "id": "ep_claim_wyden_black_ev1",
+          "sourceId": "src_ep_senfin_black_referral_2026",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'I do not believe Black has provided a credible explanation'. The 'for' side rests on this claimant alone. (quoted letter)"
+        },
+        {
+          "id": "ep_claim_wyden_black_ev2",
+          "sourceId": "src_ep_sec_dechert_memo_2021",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Interested-party review found no involvement. (finding 1)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_black_usvi_settlement",
+      "parentClaimId": "ep_claim_black_account",
+      "stance": "refines",
+      "text": "Black paid the USVI $62M ($62.5M per Reuters, 21 Jul 2023, citing the NYT; settlement reached January 2023) in a settlement that, according to Wyden, avoided criminal prosecution in the territory.",
+      "claimant": {
+        "id": "claimant_ron_wyden",
+        "name": "Ron Wyden",
+        "kind": "person",
+        "description": "Senate Finance",
+        "source": "src_ep_senfin_black_referral_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "Settled with a government, not an accuser; Black was not charged.",
+      "falsifiableBy": "Settlement text (admission terms).",
+      "evidence": [
+        {
+          "id": "ep_claim_black_usvi_settlement_ev1",
+          "sourceId": "src_ep_senfin_black_referral_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'Black paid $62 million to avoid criminal prosecution in the U.S. territory.' Settlement not opened. (quoted letter)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_staley_regulatory_finding",
+      "text": "REGULATORY finding: the Upper Tribunal held that Staley recklessly, and without integrity, approved a letter to the FCA that misstated his Epstein relationship and when they last had contact.",
+      "claimant": {
+        "id": "claimant_upper_tribunal_staley_v_fca_2025_ukut_00203_tcc",
+        "name": "Upper Tribunal, Staley v FCA [2025] UKUT 00203 (TCC)",
+        "kind": "institution",
+        "description": "UK tribunal; not criminal",
+        "source": "src_ep_mishcon_staley_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Concerns honesty to a regulator, not Epstein's crimes.",
+      "falsifiableBy": "A successful appeal (none known).",
+      "evidence": [
+        {
+          "id": "ep_claim_staley_regulatory_finding_ev1",
+          "sourceId": "src_ep_mishcon_staley_2025",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'misleading statements as to the nature of his relationship with Jeffrey Epstein and the time they were last in contact' (para 1)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_staley_ban_scope",
+      "parentClaimId": "ep_claim_staley_regulatory_finding",
+      "stance": "refines",
+      "text": "The ban covers senior management and significant influence functions under FSMA s56. It is not a criminal conviction.",
+      "claimant": {
+        "id": "claimant_mishcon_de_reya",
+        "name": "Mishcon de Reya",
+        "kind": "institution",
+        "description": "Law firm",
+        "source": "src_ep_mishcon_staley_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Scope matters for fair labelling.",
+      "falsifiableBy": "FCA Final Notice (not opened).",
+      "evidence": [
+        {
+          "id": "ep_claim_staley_ban_scope_ev1",
+          "sourceId": "src_ep_mishcon_staley_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'any senior management or significant influence function in relation to any regulated person' (para 1)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_giuffre_dubin",
+      "text": "In a 2016 deposition, unsealed 9 Aug 2019, Giuffre listed Dubin among men she alleges Maxwell and Epstein directed her to have sex with.",
+      "claimant": {
+        "id": "claimant_virginia_giuffre",
+        "name": "Virginia Giuffre",
+        "kind": "person",
+        "description": "Adult public accuser (d. 2025)",
+        "source": "src_ep_crimson_dubin_2019"
+      },
+      "madeAt": 2016,
+      "steelman": "Testimony under oath.",
+      "falsifiableBy": "Flight records the Dubins cite.",
+      "evidence": [
+        {
+          "id": "ep_claim_giuffre_dubin_ev1",
+          "sourceId": "src_ep_crimson_dubin_2019",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'The available court record contains no direct evidence substantiating the allegations against Dubin' (para 4)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_dubin_denial",
+      "parentClaimId": "ep_claim_giuffre_dubin",
+      "stance": "opposes",
+      "text": "The Dubins deny the allegations.",
+      "claimant": {
+        "id": "claimant_glenn_dubin_spokesperson",
+        "name": "Glenn Dubin (spokesperson)",
+        "kind": "person",
+        "description": "Highbridge co-founder",
+        "source": "src_ep_crimson_dubin_2019"
+      },
+      "madeAt": 2019,
+      "steelman": "No charges or suits against him.",
+      "falsifiableBy": "Corroborating evidence.",
+      "evidence": [
+        {
+          "id": "ep_claim_dubin_denial_ev1",
+          "sourceId": "src_ep_crimson_dubin_2019",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'Glenn and Eva Dubin are outraged by the allegations against them in the unsealed court records and categorically reject them' (para 5)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_gates_account",
+      "text": "Gates says he met Epstein from 2011 only at dinners, hoping for philanthropic donations, never went to the island, and that Epstein's 2013 draft emails are false.",
+      "claimant": {
+        "id": "claimant_bill_gates",
+        "name": "Bill Gates",
+        "kind": "person",
+        "description": "Microsoft co-founder",
+        "source": "src_ep_abc_gates_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "The emails are unsent drafts Epstein wrote to himself; ABC calls their claims 'unfounded'.",
+      "falsifiableBy": "Records placing him on the island.",
+      "evidence": [
+        {
+          "id": "ep_claim_gates_account_ev1",
+          "sourceId": "src_ep_abc_gates_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'It's factually true that I was only at dinners. I never went to the island, I never met any women'. Claimant's own words. (para 9)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_french_gates_questions",
+      "parentClaimId": "ep_claim_gates_account",
+      "stance": "refines",
+      "text": "Melinda French Gates says the men named, including her ex-husband, should answer the remaining questions.",
+      "claimant": {
+        "id": "claimant_melinda_french_gates",
+        "name": "Melinda French Gates",
+        "kind": "person",
+        "description": "Philanthropist; ex-wife",
+        "source": "src_ep_abc_gates_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "She does not allege wrongdoing.",
+      "falsifiableBy": "N/A.",
+      "evidence": [
+        {
+          "id": "ep_claim_french_gates_questions_ev1",
+          "sourceId": "src_ep_abc_gates_2026",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "'those questions are for those people, and for even my ex-husband' (para 5)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_hoffman_account",
+      "text": "Hoffman says his contacts with Epstein were MIT Media Lab fundraising at Joi Ito's request, ended in 2015, and helped repair Epstein's reputation, which he regrets.",
+      "claimant": {
+        "id": "claimant_reid_hoffman",
+        "name": "Reid Hoffman",
+        "kind": "person",
+        "description": "LinkedIn co-founder; Democratic donor",
+        "source": "src_ep_axios_hoffman_2019"
+      },
+      "madeAt": 2019,
+      "steelman": "Ito told him Epstein had cleared MIT vetting.",
+      "falsifiableBy": "Contact after 2015 or for non-fundraising purposes.",
+      "evidence": [
+        {
+          "id": "ep_claim_hoffman_account_ev1",
+          "sourceId": "src_ep_axios_hoffman_2019",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'I helped to repair his reputation and perpetuate injustice. For this, I am deeply regretful.' (quoted email)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_hoffman_ito_vetting",
+      "parentClaimId": "ep_claim_hoffman_account",
+      "stance": "refines",
+      "text": "Hoffman says he invited Epstein to an August 2015 Palo Alto dinner only because Ito vouched for him.",
+      "claimant": {
+        "id": "claimant_reid_hoffman",
+        "name": "Reid Hoffman",
+        "kind": "person",
+        "description": "LinkedIn co-founder",
+        "source": "src_ep_axios_hoffman_2019"
+      },
+      "madeAt": 2019,
+      "steelman": "MIT's president also said his office 'accepted Joi's assessment'.",
+      "falsifiableBy": "MIT Goodwin Procter report (not opened).",
+      "evidence": [
+        {
+          "id": "ep_claim_hoffman_ito_vetting_ev1",
+          "sourceId": "src_ep_axios_hoffman_2019",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Axios: 'Hoffman, here, is blaming Ito for vouching for Epstein.' ('The big picture')"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_lutnick_account",
+      "text": "Lutnick says he barely had anything to do with Epstein, his neighbour, but acknowledges a one-hour family lunch on the island in 2012.",
+      "claimant": {
+        "id": "claimant_howard_lutnick",
+        "name": "Howard Lutnick",
+        "kind": "person",
+        "description": "U.S. Commerce Secretary",
+        "source": "src_ep_yahoo_cbs_lutnick_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "Family and nannies were present.",
+      "falsifiableBy": "Documents showing a sustained relationship.",
+      "evidence": [
+        {
+          "id": "ep_claim_lutnick_account_ev1",
+          "sourceId": "src_ep_yahoo_cbs_lutnick_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'We had lunch on the island, that is true, for an hour.' (paras 4-5)"
+        },
+        {
+          "id": "ep_claim_lutnick_account_ev2",
+          "sourceId": "src_ep_yahoo_cbs_lutnick_2026",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Documents show 'they were in business together as recently as 2014, and emailed as recently as 2018'. (para 2)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_vanhollen_lutnick",
+      "parentClaimId": "ep_claim_lutnick_account",
+      "stance": "opposes",
+      "text": "Senate Democrats say Lutnick's earlier statements that he cut off contact in 2005 were misleading.",
+      "claimant": {
+        "id": "claimant_chris_van_hollen",
+        "name": "Chris Van Hollen",
+        "kind": "person",
+        "description": "U.S. Senator (D-MD)",
+        "source": "src_ep_yahoo_cbs_lutnick_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "The visit and the Adfin deal post-date 2005.",
+      "falsifiableBy": "Evidence the earlier statements meant social contact only.",
+      "evidence": [
+        {
+          "id": "ep_claim_vanhollen_lutnick_ev1",
+          "sourceId": "src_ep_yahoo_cbs_lutnick_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'your statements were at best highly misleading'. Partisan claimant. (para 3)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_giuffre_dershowitz",
+      "text": "Giuffre's 2019 suit alleged that Dershowitz was one of the men to whom Epstein lent her out for sex.",
+      "claimant": {
+        "id": "claimant_virginia_giuffre",
+        "name": "Virginia Giuffre",
+        "kind": "person",
+        "description": "Adult public accuser (d. 2025)",
+        "source": "src_ep_nbc_dershowitz_2022"
+      },
+      "madeAt": 2019,
+      "steelman": "Pleaded in federal court.",
+      "falsifiableBy": "Evidence they never met.",
+      "evidence": [
+        {
+          "id": "ep_claim_giuffre_dershowitz_ev1",
+          "sourceId": "src_ep_nbc_dershowitz_2022",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Complaint: 'one of the men to whom Epstein lent out Plaintiff for sex'. (para 3)"
+        },
+        {
+          "id": "ep_claim_giuffre_dershowitz_ev2",
+          "sourceId": "src_ep_nbc_dershowitz_2022",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "'I now recognize I may have made a mistake in identifying Mr. Dershowitz.' (Giuffre statement)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_dershowitz_denial",
+      "parentClaimId": "ep_claim_giuffre_dershowitz",
+      "stance": "opposes",
+      "text": "Dershowitz denies any sexual contact with Giuffre.",
+      "claimant": {
+        "id": "claimant_alan_dershowitz",
+        "name": "Alan Dershowitz",
+        "kind": "person",
+        "description": "Harvard Law emeritus",
+        "source": "src_ep_nbc_dershowitz_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "Consistent denial; no payment was made.",
+      "falsifiableBy": "Corroborated evidence of contact.",
+      "evidence": [
+        {
+          "id": "ep_claim_dershowitz_denial_ev1",
+          "sourceId": "src_ep_nbc_dershowitz_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'As I have said from the beginning, I never had sex with Ms. Giuffre.' (Dershowitz statement)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_giuffre_dershowitz_mistake",
+      "parentClaimId": "ep_claim_giuffre_dershowitz",
+      "stance": "refines",
+      "text": "In the 2022 settlement Giuffre said she 'may have made a mistake'. Dershowitz said he believed she believed her accusation at the time. No money was paid.",
+      "claimant": {
+        "id": "claimant_giuffre_dershowitz_boies_joint",
+        "name": "Giuffre, Dershowitz, Boies (joint)",
+        "kind": "institution",
+        "description": "Settling parties",
+        "source": "src_ep_nbc_dershowitz_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "Both sides are recorded exactly.",
+      "falsifiableBy": "N/A.",
+      "evidence": [
+        {
+          "id": "ep_claim_giuffre_dershowitz_mistake_ev1",
+          "sourceId": "src_ep_nbc_dershowitz_2022",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "No 'payment of any money \"by anyone or anything else.\"' (final para)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_brunel_charges",
+      "text": "Paris prosecutors charged Brunel in December 2020 with rape of minors over 15 and sexual harassment. He died before trial, so there is no verdict.",
+      "claimant": {
+        "id": "claimant_paris_prosecutor_s_office",
+        "name": "Paris prosecutor's office",
+        "kind": "institution",
+        "description": "French prosecutor",
+        "source": "src_ep_abc_brunel_2022"
+      },
+      "madeAt": 2020,
+      "steelman": "Formal charges were filed.",
+      "falsifiableBy": "N/A: no trial took place.",
+      "evidence": [
+        {
+          "id": "ep_claim_brunel_charges_ev1",
+          "sourceId": "src_ep_abc_brunel_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'charged with rape of minors over the age of 15 and sexual harassment'. A charge is not a verdict. (para 5)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_brunel_denial",
+      "parentClaimId": "ep_claim_brunel_charges",
+      "stance": "opposes",
+      "text": "Brunel's lawyers say he always denied abusing anyone.",
+      "claimant": {
+        "id": "claimant_brunel_s_lawyers",
+        "name": "Brunel's lawyers",
+        "kind": "person",
+        "description": "Defence counsel",
+        "source": "src_ep_abc_brunel_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "He was presumed innocent and never tried.",
+      "falsifiableBy": "N/A.",
+      "evidence": [
+        {
+          "id": "ep_claim_brunel_denial_ev1",
+          "sourceId": "src_ep_abc_brunel_2022",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'Our client firmly asserted he never abused any women.' (lawyers' statement)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_chomsky_transfer",
+      "text": "The WSJ reported that $270,000 reached Chomsky in 2018 from an Epstein-linked account.",
+      "claimant": {
+        "id": "claimant_the_wall_street_journal",
+        "name": "The Wall Street Journal",
+        "kind": "institution",
+        "description": "Newspaper (original not opened)",
+        "source": "src_ep_toi_chomsky_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "Chomsky confirmed the transfer.",
+      "falsifiableBy": "Bank records.",
+      "evidence": [
+        {
+          "id": "ep_claim_chomsky_transfer_ev1",
+          "sourceId": "src_ep_toi_chomsky_2023",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Chomsky says 'none of the $270,000 transferred to him from the Epstein-linked account belonged to the disgraced financier'. (paras 1-2)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_chomsky_account",
+      "parentClaimId": "ep_claim_chomsky_transfer",
+      "stance": "refines",
+      "text": "Chomsky says the money was his own, moved with Epstein's help after his first wife's death.",
+      "claimant": {
+        "id": "claimant_noam_chomsky",
+        "name": "Noam Chomsky",
+        "kind": "person",
+        "description": "MIT linguist",
+        "source": "src_ep_toi_chomsky_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "The funds moved between accounts in his own name.",
+      "falsifiableBy": "Records showing Epstein-owned money.",
+      "evidence": [
+        {
+          "id": "ep_claim_chomsky_account_ev1",
+          "sourceId": "src_ep_toi_chomsky_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'The simplest way seemed to be to transfer funds from one account in my name to another, by way of his office.' (para 3)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_bannon_files",
+      "text": "The DOJ release shows about 18 months of Bannon-Epstein texts (Jan 2018 to Jul 2019), including an April 2019 offer to 'rebuild your image' through a documentary.",
+      "claimant": {
+        "id": "claimant_nbc_news",
+        "name": "NBC News",
+        "kind": "institution",
+        "description": "News analysis",
+        "source": "src_ep_nbc_bannon_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "The material comes from the government release itself.",
+      "falsifiableBy": "Full footage showing a different purpose.",
+      "evidence": [
+        {
+          "id": "ep_claim_bannon_files_ev1",
+          "sourceId": "src_ep_nbc_bannon_2026",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'In April 2019, Bannon texted Epstein offering to \"rebuild your image\" in part by producing a documentary.' (para 4)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_bannon_no_wrongdoing",
+      "parentClaimId": "ep_claim_bannon_files",
+      "stance": "refines",
+      "text": "Bannon is not accused of wrongdoing in Epstein's crimes. Mark Epstein says Bannon recorded about 15 hours of interviews; two hours are in the release.",
+      "claimant": {
+        "id": "claimant_nbc_news",
+        "name": "NBC News",
+        "kind": "institution",
+        "description": "News outlet",
+        "source": "src_ep_nbc_bannon_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "The 15-hour figure comes from an interested party.",
+      "falsifiableBy": "Bannon's own statement or the full footage.",
+      "evidence": [
+        {
+          "id": "ep_claim_bannon_no_wrongdoing_ev1",
+          "sourceId": "src_ep_nbc_bannon_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'Bannon has not been accused of any wrongdoing in connection with Epstein's crimes.' He did not respond to NBC. (mid-article)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_wolff_files",
+      "text": "New matter, beyond part 1: DOJ-release emails show Wolff sent Epstein a pre-publication excerpt of 'Siege' and emailed him about Bannon in January 2018.",
+      "claimant": {
+        "id": "claimant_nbc_news",
+        "name": "NBC News",
+        "kind": "institution",
+        "description": "News analysis",
+        "source": "src_ep_nbc_bannon_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "Journalist-source contact.",
+      "falsifiableBy": "Wolff's account (not opened).",
+      "evidence": [
+        {
+          "id": "ep_claim_wolff_files_ev1",
+          "sourceId": "src_ep_nbc_bannon_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'Wolff sent the relevant book excerpt to Epstein before publication, according to an email in the Epstein files.' (late section)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_wolff_bannon_intro",
+      "parentClaimId": "ep_claim_wolff_files",
+      "stance": "refines",
+      "text": "Regular Bannon-Epstein contact began within weeks of Wolff's January 2018 email. NBC does not say Wolff introduced them.",
+      "claimant": {
+        "id": "claimant_nbc_news",
+        "name": "NBC News",
+        "kind": "institution",
+        "description": "News outlet",
+        "source": "src_ep_nbc_bannon_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "The sequence is documented; causation is not.",
+      "falsifiableBy": "Earlier Bannon-Epstein correspondence.",
+      "evidence": [
+        {
+          "id": "ep_claim_wolff_bannon_intro_ev1",
+          "sourceId": "src_ep_nbc_bannon_2026",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Wolff: 'Steve Bannon, who we will probably never hear from again, was obsessed with how handsome you are'. (final paras)"
         }
       ]
     }

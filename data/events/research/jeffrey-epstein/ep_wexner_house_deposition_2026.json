@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_wexner_house_deposition_2026",
+  "title": "Wexner deposed by House Oversight in Ohio",
+  "summary": "Under subpoena, Wexner gave a six-hour deposition at his home. He called Epstein a 'con man' and denied knowledge of Epstein's crimes.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.131507,
+    "latest": 2026.134247,
+    "best": 2026.132877,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_axios_wexner_depo_2026"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_network"
+  ],
+  "place": "New Albany, Ohio, US",
+  "tags": [
+    "wexner",
+    "house_oversight"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

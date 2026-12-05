@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_wyden_black_referral_2026",
+  "title": "Wyden refers Leon Black findings to House Oversight",
+  "summary": "Senate Finance ranking member Wyden referred his four-year inquiry to House Oversight, citing $170M in payments to Epstein and a $62M USVI settlement. He said Black had given no credible explanation.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.421918,
+    "latest": 2026.424658,
+    "best": 2026.423288,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_senfin_black_referral_2026"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_network"
+  ],
+  "links": [
+    {
+      "to": "ep_dechert_black_review_2021",
+      "type": "response_to",
+      "note": "Wyden disputes the tax-advice explanation that the Dechert review accepted.",
+      "sources": [
+        "src_ep_senfin_black_referral_2026"
+      ]
+    }
+  ],
+  "place": "Washington, DC, US",
+  "tags": [
+    "leon_black",
+    "senate_finance"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}
