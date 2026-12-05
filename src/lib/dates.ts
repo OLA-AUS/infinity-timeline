@@ -111,6 +111,22 @@ export const spanYears = (d: FuzzyDate) => d.latest - d.earliest;
 export const hasWideRange = (d: FuzzyDate) => spanYears(d) > PRECISION_YEARS[d.precision] * 1.01;
 
 /** Year as text, with BCE for negative years. */
+/**
+ * When a claim was made, as research files write it: a year (2021), or a date as text
+ * ("2021", "2021-03", "2021-03-31"). Anything else (missing, null, unreadable) gives null.
+ * Text years used to be added to like numbers ("2024" + 0.5 = "20240.5"), which broke rivers.
+ */
+export function dateFromMadeAt(v: unknown, extra: Extra = {}): FuzzyDate | null {
+  if (typeof v === 'number' && Number.isFinite(v)) return inYear(Math.floor(v), extra);
+  if (typeof v !== 'string') return null;
+  const m = v.trim().match(/^(-?\d{1,4})(?:-(\d{2})(?:-(\d{2}))?)?$/);
+  if (!m) return null;
+  const [y, mo, d] = [Number(m[1]), m[2] ? Number(m[2]) : 0, m[3] ? Number(m[3]) : 0];
+  if (mo && (mo < 1 || mo > 12)) return null;
+  if (d && (d < 1 || d > 31)) return null;
+  return d ? onDay(y, mo, d, extra) : mo ? inMonth(y, mo, extra) : inYear(y, extra);
+}
+
 export function formatYear(y: Year): string {
   const r = Math.floor(y);
   return r < 0 ? `${-r} BCE` : `${r}`;

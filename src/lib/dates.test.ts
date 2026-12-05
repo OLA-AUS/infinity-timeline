@@ -1,7 +1,7 @@
 // Tests for uncertain dates and date disputes.
 import { describe, expect, it } from 'vitest';
 import { seed } from '../data/seed';
-import { between, formatDate, hasWideRange, inMonth, inYear, onDay, yearToYmd, ymdToYear } from './dates';
+import { between, dateFromMadeAt, formatDate, hasWideRange, inMonth, inYear, onDay, yearToYmd, ymdToYear } from './dates';
 import { resolveEventDate } from './dateDispute';
 import type { Dataset } from '../types';
 
@@ -86,5 +86,17 @@ describe('date disputes', () => {
     const r = resolveEventDate(ww2, mob);
     expect(r.contenders.find((c) => c.claim.id === 'c_start_1931')!.status).toBe('Fringe');
     expect(r.date.earliest).toBeGreaterThan(1932);
+  });
+});
+
+describe('dateFromMadeAt', () => {
+  it('reads years and dates written as text, and nothing else', () => {
+    expect(dateFromMadeAt(2021)?.precision).toBe('year');
+    expect(Math.floor(dateFromMadeAt('2024')!.best)).toBe(2024); // not "20240.5"
+    expect(dateFromMadeAt('2023-01')?.precision).toBe('month');
+    expect(dateFromMadeAt('2025-03-31')?.precision).toBe('day');
+    expect(dateFromMadeAt(null)).toBeNull();
+    expect(dateFromMadeAt('last spring')).toBeNull();
+    expect(dateFromMadeAt('2025-13-01')).toBeNull();
   });
 });

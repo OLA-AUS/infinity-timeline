@@ -40,6 +40,8 @@ export function riverResults(all: SearchResult[], query: string, fields?: Field[
   const seen = new Set<string>();
   const out: SearchResult[] = [];
   for (const r of all) {
+    // Something with no usable date can't be placed on a river (one bad date once made the whole river blank).
+    if (!Number.isFinite(r.date?.best) || r.date.best < -20000 || r.date.best > 3000) continue;
     const id = r.kind === 'claim' ? r.eventId : r.id;
     if (!id || seen.has(id)) continue;
     seen.add(id);

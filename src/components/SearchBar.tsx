@@ -10,7 +10,9 @@
 //     opening one shows its line for now (App.tsx).
 //   • "River lines": a button that opens the sheet for choosing lines (LinesSheet.tsx)
 // Picking anything flies the river there (App.tsx does the flying) and closes the panel.
-// Keyboard: "/" opens it, ↑/↓ move through results, Enter picks, Esc closes.
+// Keyboard: "/" opens it, ↑/↓ move through results, Enter picks the one you moved to, Esc closes.
+// Enter (or the keyboard's Search key, or the 🔍) without moving through the list just puts the
+// keyboard away and keeps every result in view, so a phone shows the whole list.
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Dataset, Field } from '../types';
 import { FIELDS } from '../types';
@@ -133,10 +135,23 @@ export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help
     onPick(r);
     close();
   };
+  // Set once ↑/↓ moves through the results: only then does Enter pick one.
+  const moved = useRef(false);
+  useEffect(() => { moved.current = false; }, [query, fields]);
+  /** Put the keyboard away and show every result (top of the list first). */
+  const showAll = () => {
+    setOpen(true);
+    input.current?.blur();
+    panel.current?.scrollTo({ top: 0 });
+  };
   const onKey = (e: React.KeyboardEvent) => {
-    if (e.key === 'ArrowDown') { e.preventDefault(); setActive((a) => Math.min(a + 1, results.length - 1)); }
-    if (e.key === 'ArrowUp') { e.preventDefault(); setActive((a) => Math.max(a - 1, 0)); }
-    if (e.key === 'Enter' && results[active]) pick(results[active]);
+    if (e.key === 'ArrowDown') { e.preventDefault(); moved.current = true; setActive((a) => Math.min(a + 1, results.length - 1)); }
+    if (e.key === 'ArrowUp') { e.preventDefault(); moved.current = true; setActive((a) => Math.max(a - 1, 0)); }
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      if (moved.current && results[active]) pick(results[active]);
+      else showAll();
+    }
     if (e.key === 'Escape') close();
   };
 
@@ -232,10 +247,16 @@ export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help
       )}
 
       <div className="search-row">
-        <span className="search-icon" aria-hidden>🔍</span>
+        <button
+          className="search-icon"
+          onMouseDown={(e) => e.preventDefault()}
+          onClick={() => (query.trim() ? showAll() : (setOpen(true), input.current?.focus()))}
+          aria-label={query.trim() ? 'Show all results' : 'Search'}
+        >🔍</button>
         <input
           ref={input}
           type="search"
+          enterKeyHint="search"
           value={query}
           placeholder="Search events, people, claims…"
           aria-label="Search events, people and claims"
