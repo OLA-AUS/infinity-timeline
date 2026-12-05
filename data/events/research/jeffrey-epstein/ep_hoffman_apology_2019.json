@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_hoffman_apology_2019",
+  "title": "Reid Hoffman apologizes for MIT Media Lab fundraising role",
+  "summary": "Hoffman told Axios his contacts with Epstein were for MIT Media Lab fundraising at Joi Ito's request. He said he had helped 'repair his reputation'.",
+  "field": "science",
+  "date": {
+    "earliest": 2019.69589,
+    "latest": 2019.69863,
+    "best": 2019.69726,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_axios_hoffman_2019"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_network"
+  ],
+  "place": "US",
+  "tags": [
+    "hoffman",
+    "mit_media_lab"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_bannon_files_release_2026",
+  "title": "DOJ files show Bannon-Epstein texts and two hours of interview video",
+  "summary": "Texts in the 30 Jan 2026 DOJ release show Bannon offering in April 2019 to 'rebuild your image' via a documentary. The release includes two hours of interview video.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.079452,
+    "latest": 2026.10137,
+    "best": 2026.090411,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_nbc_bannon_2026"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_network"
+  ],
+  "place": "US",
+  "dateNote": "Release 30 Jan; NBC analysis early Feb (exact date not shown).",
+  "tags": [
+    "bannon",
+    "wolff"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  },
+  "links": [
+    {
+      "to": "ep_doj_release_jan30",
+      "type": "part_of",
+      "note": "The texts and video come from the 30 Jan release.",
+      "sources": [
+        "src_ep_nbc_bannon_2026"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_brunel_death_2022",
+  "title": "Jean-Luc Brunel dies in Paris custody before trial",
+  "summary": "Brunel had been charged in December 2020 with rape of minors over 15 and sexual harassment. He was found dead at La Sante prison and was never tried.",
+  "field": "culture",
+  "date": {
+    "earliest": 2022.134247,
+    "latest": 2022.136986,
+    "best": 2022.135616,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_abc_brunel_2022"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_network"
+  ],
+  "place": "Paris, France",
+  "tags": [
+    "brunel",
+    "no_verdict"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

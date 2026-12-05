@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_gates_9news_interview_2026",
+  "title": "Gates says he regrets Epstein dinners after DOJ release",
+  "summary": "Speaking to 9News Australia after the DOJ release, Gates said he met Epstein from 2011 'only at dinners'. He called Epstein's 2013 draft emails about him false.",
+  "field": "technology",
+  "date": {
+    "earliest": 2026.093151,
+    "latest": 2026.09589,
+    "best": 2026.094521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_abc_gates_2026"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_network"
+  ],
+  "place": "Australia",
+  "tags": [
+    "gates"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  },
+  "links": [
+    {
+      "to": "ep_doj_release_jan30",
+      "type": "response_to",
+      "note": "Gates was responding to the 2013 draft emails in the 30 Jan release.",
+      "sources": [
+        "src_ep_abc_gates_2026"
+      ]
+    }
+  ]
+}

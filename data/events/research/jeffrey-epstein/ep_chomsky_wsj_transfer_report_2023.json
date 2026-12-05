@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_chomsky_wsj_transfer_report_2023",
+  "title": "WSJ reports $270,000 moved to Chomsky via Epstein-linked account",
+  "summary": "The WSJ reported, and Chomsky confirmed, a $270,000 transfer to him from an Epstein-linked account. Chomsky says the money was his own funds.",
+  "field": "science",
+  "date": {
+    "earliest": 2023.375342,
+    "latest": 2023.380822,
+    "best": 2023.378082,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_toi_chomsky_2023"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_network"
+  ],
+  "place": "US",
+  "dateNote": "WSJ 18 May; ToI 19 May 2023.",
+  "tags": [
+    "chomsky",
+    "wsj"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}
