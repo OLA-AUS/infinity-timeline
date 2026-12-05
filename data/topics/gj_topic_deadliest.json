@@ -1,0 +1,119 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "gj_topic_deadliest",
+  "title": "Deadliest conflict for journalists?",
+  "question": "Is the Gaza war the deadliest conflict for journalists on record?",
+  "summary": "CPJ, IFJ and Costs of War each say the war is the deadliest they have documented. Dissent comes from Israel-aligned groups disputing who counts as a journalist, and CPJ itself corrected an early comparison.",
+  "eventIds": [
+    "gj_ev_ifj_2023",
+    "gj_ev_cow_report",
+    "gj_ev_cpj_dec2026"
+  ],
+  "claims": [
+    {
+      "id": "gj_cl_deadliest_cpj",
+      "text": "CPJ says more press members have died in the combined Israel-Gaza and related regional conflicts than in any other war it has documented, and that Israel has killed more journalists and media workers than any other government since 1992.",
+      "claimant": {
+        "id": "claimant_committee_to_protect_journalists",
+        "name": "Committee to Protect Journalists",
+        "kind": "institution",
+        "description": "New York-based press-freedom NGO",
+        "source": "src_gj_cpj_live"
+      },
+      "madeAt": 2026,
+      "steelman": "CPJ's database since 1992 gives a consistent baseline for comparison.",
+      "falsifiableBy": "Removals reducing the total below another documented war's toll.",
+      "evidence": [
+        {
+          "id": "gj_cl_deadliest_cpj_ev1",
+          "sourceId": "src_gj_cpj_live",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "CPJ's own comparison. (opening paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_deadliest_cow",
+      "parentClaimId": "gj_cl_deadliest_cpj",
+      "stance": "supports",
+      "text": "Costs of War says the Gaza war has killed more journalists than the US Civil War, both World Wars, Korea, Vietnam, the Yugoslav wars and the post-9/11 Afghanistan war combined.",
+      "claimant": {
+        "id": "claimant_costs_of_war_project_nick_turse",
+        "name": "Costs of War Project (Nick Turse)",
+        "kind": "institution",
+        "description": "Brown University research project",
+        "source": "src_gj_cow_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Even conservative tallies exceed historical totals.",
+      "falsifiableBy": "Historical tallies using the same inclusion rules (the paper's 232 relied on Al Jazeera and CPJ).",
+      "evidence": [
+        {
+          "id": "gj_cl_deadliest_cow_ev1",
+          "sourceId": "src_gj_cow_2025",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Comparison stated. (landing page)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_deadliest_ifj",
+      "parentClaimId": "gj_cl_deadliest_cpj",
+      "stance": "supports",
+      "text": "IFJ said in 2023 that the Gaza war's loss of media lives came at a scale and pace without precedent.",
+      "claimant": {
+        "id": "claimant_international_federation_of_journalists",
+        "name": "International Federation of Journalists",
+        "kind": "institution",
+        "description": "Global federation of journalists' unions",
+        "source": "src_gj_ifj_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "IFJ has kept lists since 1990.",
+      "falsifiableBy": "Comparison with IFJ data for Iraq or Syria.",
+      "evidence": [
+        {
+          "id": "gj_cl_deadliest_ifj_ev1",
+          "sourceId": "src_gj_ifj_2023",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'without precedent'. (metadata summary)"
+        }
+      ]
+    },
+    {
+      "id": "gj_cl_deadliest_dissent",
+      "parentClaimId": "gj_cl_deadliest_cpj",
+      "stance": "opposes",
+      "text": "The Meir Amit center contends that most of those counted were affiliated with armed groups, implying record-toll comparisons overstate the number of journalists killed.",
+      "claimant": {
+        "id": "claimant_meir_amit_intelligence_and_terrorism_information_center",
+        "name": "Meir Amit Intelligence and Terrorism Information Center",
+        "kind": "institution",
+        "description": "Israeli research center",
+        "source": "src_gj_itic_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Comparisons are only valid if the same exclusion of combatants is applied.",
+      "falsifiableBy": "Showing that even CPJ's post-review list exceeds prior wars' tolls.",
+      "evidence": [
+        {
+          "id": "gj_cl_deadliest_dissent_ev1",
+          "sourceId": "src_gj_itic_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Affiliation claim. (Overview)"
+        },
+        {
+          "id": "gj_cl_deadliest_dissent_ev2",
+          "sourceId": "src_gj_cpj_live",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "CPJ maintains the record after its review. (opening paragraph)"
+        }
+      ]
+    }
+  ]
+}

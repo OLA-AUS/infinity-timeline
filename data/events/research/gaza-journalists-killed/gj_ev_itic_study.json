@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_ev_itic_study",
+  "title": "Meir Amit center study of 266 media personnel killed in Gaza",
+  "summary": "The Israeli Meir Amit center said at least 157 (about 60%) of 266 people it examined, described as journalists or media personnel killed in Gaza, were operatives of or affiliated with armed groups. It identified 104 as Hamas members and 45 as PIJ.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.915068,
+    "latest": 2026,
+    "best": 2025.957534,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_gj_itic_2025"
+    ]
+  },
+  "topicIds": [
+    "gj_topic_definitions"
+  ],
+  "place": "Israel",
+  "dateNote": "Data to 30 Nov 2025; publication in December 2025 per press reports.",
+  "tags": [
+    "dispute",
+    "israel-aligned"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-05"
+  }
+}

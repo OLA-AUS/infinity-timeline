@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_ev_unesco_81",
+  "title": "UNESCO tally reaches at least 81 in Palestine",
+  "summary": "Condemning killings on 21 Jan 2026, UNESCO's Director-General put its count at no fewer than 81 journalists and media workers killed in the line of work in Palestine since October 2023.",
+  "field": "culture",
+  "date": {
+    "earliest": 2026.060274,
+    "latest": 2026.063014,
+    "best": 2026.061644,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gj_unesco_2026"
+    ]
+  },
+  "topicIds": [
+    "gj_topic_counts",
+    "gj_topic_definitions"
+  ],
+  "place": "Paris",
+  "tags": [
+    "count",
+    "un"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-05"
+  }
+}

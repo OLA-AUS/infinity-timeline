@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_ev_war_start",
+  "title": "Israel-Gaza war begins",
+  "summary": "The Israel-Gaza war began on 7 October 2023. CPJ, RSF and the other counting bodies date their counts from this day.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.764384,
+    "latest": 2023.767123,
+    "best": 2023.765753,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gj_cpj_live"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "gj_ev_ifj_2023",
+      "type": "led_to",
+      "note": "IFJ attributes most 2023 deaths to the Gaza war.",
+      "sources": [
+        "src_gj_ifj_2023"
+      ]
+    }
+  ],
+  "place": "Gaza Strip and Israel",
+  "dateNote": "Context event only.",
+  "tags": [
+    "context"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-05"
+  }
+}

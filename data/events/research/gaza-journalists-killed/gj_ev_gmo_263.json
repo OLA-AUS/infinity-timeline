@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_ev_gmo_263",
+  "title": "Gaza Government Media Office cites 263 killed",
+  "summary": "The Hamas-run office's director told Anadolu that Israel had killed 263 journalists and media workers during the war.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.764384,
+    "latest": 2026.767123,
+    "best": 2026.765753,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gj_anews_gmo"
+    ]
+  },
+  "topicIds": [
+    "gj_topic_counts"
+  ],
+  "place": "Gaza Strip",
+  "dateNote": "Wikipedia (weak source, not opened) dates the office's 263 figure to 30 Sep 2026.",
+  "tags": [
+    "count",
+    "gmo"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-05"
+  }
+}

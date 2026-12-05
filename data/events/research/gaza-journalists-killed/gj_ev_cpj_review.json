@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_ev_cpj_review",
+  "title": "CPJ announces review of its Israel-Gaza killed list",
+  "summary": "CPJ began a full review of its Israel-Gaza database after Hamas and PIJ published obituaries naming as combatants people CPJ had listed as journalists.",
+  "field": "culture",
+  "date": {
+    "earliest": 2026.479452,
+    "latest": 2026.482192,
+    "best": 2026.480822,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gj_cpj_review"
+    ]
+  },
+  "topicIds": [
+    "gj_topic_definitions"
+  ],
+  "links": [
+    {
+      "to": "gj_ev_cpj_dec2026",
+      "type": "led_to",
+      "note": "The live page records the review's removals and reinstatements.",
+      "sources": [
+        "src_gj_cpj_live"
+      ]
+    }
+  ],
+  "place": "New York",
+  "tags": [
+    "dispute",
+    "cpj"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-05"
+  }
+}
