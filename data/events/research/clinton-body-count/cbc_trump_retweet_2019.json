@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_trump_retweet_2019",
+  "title": "Trump retweets #ClintonBodyCount post after Epstein's death",
+  "summary": "On 10 Aug 2019 President Trump retweeted Terrence K. Williams, who wrote that Epstein 'had information on Bill Clinton & now he's dead'. NBC News said the post alleged a Clinton connection 'without evidence'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019.605479,
+    "latest": 2019.608219,
+    "best": 2019.606849,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_nbc_trump_2019"
+    ]
+  },
+  "topicIds": [
+    "cbc_topic_pattern",
+    "cbc_topic_origins"
+  ],
+  "tags": [
+    "revival",
+    "epstein"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-05"
+  },
+  "links": [
+    {
+      "to": "ep_death",
+      "type": "response_to",
+      "note": "Trump retweeted the post on the day Epstein was found dead (NBC News).",
+      "sources": [
+        "src_cbc_nbc_trump_2019"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_middleton_no_weapon_claim",
+  "title": "Daily Mail: Middleton ruled suicide 'despite no sign of weapon'",
+  "summary": "The Daily Mail, which first obtained the deputy's report, framed the ruling as made without a weapon being found. The Epoch Times, citing the sergeant's memos, reported that a shotgun was found about 30 feet away.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.084932,
+    "latest": 2023.145205,
+    "best": 2023.115068,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cbc_epoch_middleton_2023"
+    ]
+  },
+  "topicIds": [
+    "cbc_topic_pattern"
+  ],
+  "tags": [
+    "middleton",
+    "dispute"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-05"
+  }
+}

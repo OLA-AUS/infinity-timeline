@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_middleton_autopsy",
+  "title": "Autopsy rules Middleton's death a suicide",
+  "summary": "Dr. Theodore Brown's autopsy report of 5 Aug 2022 gave the cause as 'contact shotgun wound of chest and hanging' and the manner as suicide; no drugs were detected. The records became public in February 2023.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.591781,
+    "latest": 2022.594521,
+    "best": 2022.593151,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_epoch_middleton_2023"
+    ]
+  },
+  "topicIds": [
+    "cbc_topic_pattern"
+  ],
+  "links": [
+    {
+      "to": "cbc_middleton_no_weapon_claim",
+      "type": "led_to",
+      "note": "Release of the suicide ruling prompted the Daily Mail's framing.",
+      "sources": [
+        "src_cbc_epoch_middleton_2023"
+      ]
+    }
+  ],
+  "place": "Arkansas, USA",
+  "tags": [
+    "middleton",
+    "official_finding"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-05"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cbc_topic_origins",
+  "title": "Origins and spread of the 'Clinton body count'",
+  "question": "Where did the 'Clinton body count' claim come from and how did it spread?",
+  "summary": "The claim began with Thompson's 1993 list. In 1994 Dannemeyer and Falwell-promoted videos amplified it; the group behind the videos paid people who made allegations. It was revived in 2016-17, in 2019 and in 2022-23.",
+  "eventIds": [
+    "cbc_thompson_list",
+    "cbc_circle_of_power_video",
+    "cbc_clinton_chronicles",
+    "cbc_dannemeyer_letter",
+    "cbc_usnews_jacobs",
+    "cbc_ruddy_scaife_reporting",
+    "cbc_salon_falwell_connection",
+    "cbc_trump_retweet_2019"
+  ],
+  "claims": [
+    {
+      "id": "cbc_claim_paid_propaganda",
+      "text": "The body-count narrative spread in the 1990s through a financed effort that paid people making allegations and sold videos for profit.",
+      "claimant": {
+        "id": "claimant_salon_murray_waas",
+        "name": "Salon (Murray Waas)",
+        "kind": "publication",
+        "description": "1998 investigation",
+        "source": "src_cbc_salon_1998"
+      },
+      "madeAt": 1998,
+      "steelman": "Ledgers show more than $200,000 in payments, a staged interview, and more than 150,000 copies sold.",
+      "falsifiableBy": "Evidence that the ledgers were inauthentic, or independent corroboration of the paid allegations.",
+      "evidence": [
+        {
+          "id": "cbc_claim_paid_propaganda_ev1",
+          "sourceId": "src_cbc_salon_1998",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Matrisciana confirmed the payments and the staged interview. (opening; infomercial passage)"
+        },
+        {
+          "id": "cbc_claim_paid_propaganda_ev2",
+          "sourceId": "src_cbc_cr_1994",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Thompson's group was 'a for-profit group'. (section 'the clinton body count')"
+        },
+        {
+          "id": "cbc_claim_paid_propaganda_ev3",
+          "sourceId": "src_cbc_salon_1998",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Matrisciana: 'We did not pay people to tell lies.' (Matrisciana quote)"
+        }
+      ]
+    }
+  ]
+}

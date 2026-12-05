@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_skeptoid_base_rate",
+  "title": "Skeptoid's base-rate argument",
+  "summary": "Brian Dunning argued that the many deaths that can be connected to the Clintons reflect 'mathematics': their decades-long careers gave them an unusually large circle of acquaintances. He also rebutted specific Thompson claims about Foster.",
+  "field": "culture",
+  "date": {
+    "earliest": 2016.489071,
+    "latest": 2016.491803,
+    "best": 2016.490437,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_skeptoid_525"
+    ]
+  },
+  "topicIds": [
+    "cbc_topic_pattern"
+  ],
+  "tags": [
+    "analysis",
+    "statistics"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-05"
+  }
+}

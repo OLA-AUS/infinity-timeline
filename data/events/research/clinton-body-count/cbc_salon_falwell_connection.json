@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_salon_falwell_connection",
+  "title": "Salon documents paid sources behind the anti-Clinton videos",
+  "summary": "Salon reported that Citizens for Honest Government paid more than $200,000 (1994-96) to people making allegations about Clinton, including more than $89,000 to Nichols. Matrisciana admitted he was the silhouetted 'investigative reporter' in Falwell's infomercial and said: 'I doubt our lives were actually ever in any real danger.'",
+  "field": "politics",
+  "date": {
+    "earliest": 1998.189041,
+    "latest": 1998.191781,
+    "best": 1998.190411,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_salon_1998"
+    ]
+  },
+  "topicIds": [
+    "cbc_topic_origins"
+  ],
+  "links": [
+    {
+      "to": "cbc_clinton_chronicles",
+      "type": "response_to",
+      "note": "Salon examined how the video was financed.",
+      "sources": [
+        "src_cbc_salon_1998"
+      ]
+    }
+  ],
+  "place": "USA",
+  "tags": [
+    "origins",
+    "interests"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-05"
+  }
+}

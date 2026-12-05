@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_thompson_list",
+  "title": "Linda Thompson compiles 'The Clinton Body Count: Coincidence or the Kiss of Death?'",
+  "summary": "Thompson, an Indianapolis lawyer running the for-profit American Justice Federation, kept a list updated every two weeks; it had 34 names by August 1994. She told U.S. News she had 'no direct evidence' of Clinton killing anyone.",
+  "field": "politics",
+  "date": {
+    "earliest": 1993,
+    "latest": 1994.60274,
+    "best": 1993.80137,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cbc_cr_1994",
+      "src_cbc_skeptoid_525"
+    ]
+  },
+  "topicIds": [
+    "cbc_topic_pattern",
+    "cbc_topic_origins"
+  ],
+  "links": [
+    {
+      "to": "cbc_dannemeyer_letter",
+      "type": "led_to",
+      "note": "Dannemeyer's list 'is taken largely from one compiled by Linda Thompson'.",
+      "sources": [
+        "src_cbc_cr_1994"
+      ]
+    }
+  ],
+  "place": "Indianapolis, Indiana, USA",
+  "dateNote": "Skeptoid dates the list's start to 1993.",
+  "tags": [
+    "origins"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-05"
+  }
+}
