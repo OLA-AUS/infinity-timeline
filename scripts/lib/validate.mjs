@@ -334,3 +334,26 @@ export function checkReferences(files) {
   }
   return errs;
 }
+
+/**
+ * data/landmarks.json: the short list of landmark world events (see its $comment). Each line is
+ * { qid, title }; Q-ids look like Q123 and appear once; and each must be an event we actually have
+ * (a data/events file or a bulk import with that Q-id), or the landmark would show nothing.
+ * `knownQids` is every event Q-id in data/. Returns problem messages.
+ */
+export function checkLandmarks(file, knownQids) {
+  const errs = [];
+  if (!file || !Array.isArray(file.landmarks)) return ['must have a "landmarks" list'];
+  const seen = new Set();
+  file.landmarks.forEach((l, i) => {
+    const at = `landmarks[${i}]`;
+    if (!l || typeof l !== 'object') return errs.push(`${at} must be { qid, title }`);
+    for (const k of Object.keys(l)) if (!['qid', 'title'].includes(k)) errs.push(`${at}: unknown field "${k}"`);
+    if (!/^Q\d+$/.test(l.qid ?? '')) errs.push(`${at}: qid must look like Q12345`);
+    if (!isStr(l.title)) errs.push(`${at}: title is required`);
+    if (seen.has(l.qid)) errs.push(`${at}: ${l.qid} is listed twice`);
+    seen.add(l.qid);
+    if (/^Q\d+$/.test(l.qid ?? '') && !knownQids.has(l.qid)) errs.push(`${at}: no event in data/ has Q-id ${l.qid} (${l.title}). Add one (e.g. data/events/landmarks/) or remove the line.`);
+  });
+  return errs;
+}

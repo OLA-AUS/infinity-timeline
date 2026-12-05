@@ -61,6 +61,7 @@ Status marks (updated 5 Dec 2026): ✅ implemented · 🟡 partly · ⬜ not yet
 - Speed: per-tile caching, lazy relatedness graph, idle prefetch
 
 ## Asked for by the owner (from the project notes), with status
+- ✅ The biggest historical events (e.g. WW2) visible on the river even before they're researched, even with only a Wikipedia link — the landmark list (`data/landmarks.json`, 38 events) and `data/events/landmarks/` (Dec 2026)
 - ⬜ Rename the site to "EverRiver: An Infinity Timeline" (header and tab still say "Infinity Timeline — prototype")
 - 🟡 A human discussion and event board that records everything, including controversial and suppressed topics — recording ✅ (researched bundles), discussion and comments ⬜ (needs the backend)
 - 🟡 Accounts; a never-deleted public river; private encrypted family/diary rivers shared by explicit permission with owner-set write access; family groups run by member moderators (2+ to approve invites, a majority for deletions) — never-delete ✅ (PRs + git history), private rivers ✅ on the device only, accounts/encryption/sharing/moderators ⬜

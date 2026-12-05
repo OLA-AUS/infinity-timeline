@@ -418,6 +418,11 @@ export function ClaimMap({ data, path, setPath, onClose, onOpenSource, onOpenEnt
               {focusEvent?.provenance?.importedFrom === 'research' && (
                 <p className="small muted">From researched data ({focusEvent.provenance.bundle}, {focusEvent.provenance.researchedAt}); every source is listed with the date.</p>
               )}
+              {focusEvent?.landmark && !focusEvent.topicIds.length && (
+                <p className="small landmark-note">
+                  🏛 A landmark world event, shown on the full river even though nobody has researched it here yet. So far it has only its Wikipedia and Wikidata links: no claims, evidence or debates. Suggest research or add sources to give it more.
+                </p>
+              )}
               {focusEvent && <WikiAbout provenance={focusEvent.provenance} />}
               {focusEvent?.space && personal && <PersonalEventPanel data={data} event={focusEvent} personal={personal} onOpenStory={(id) => push({ kind: 'story', id })} />}
               {focusEvent && topic && (

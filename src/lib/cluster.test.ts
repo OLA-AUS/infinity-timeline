@@ -28,6 +28,18 @@ describe('importance', () => {
     for (const ev of seed.events.filter((e) => !e.business)) expect(eventImportance(ev, all).score).toBeGreaterThanOrEqual(LOD_THRESHOLD.full);
   });
 
+  it('landmark world events (data/landmarks.json) get a bubble on the full river even before any research', () => {
+    const ww2 = all.events.find((e) => e.id === 'lm_world_war_ii')!;
+    expect(ww2.landmark).toBe(true);
+    expect(ww2.topicIds).toEqual([]);
+    const r = eventImportance(ww2, all);
+    expect(r.factors.map((f) => f.label)).toContain('Landmark world event (on the landmark list)');
+    expect(r.score).toBeGreaterThanOrEqual(LOD_THRESHOLD.full);
+    // Every landmark file is on the list, and only listed events are marked.
+    for (const e of all.events.filter((x) => x.id.startsWith('lm_'))) expect(e.landmark).toBe(true);
+    for (const e of all.events.filter((x) => x.landmark)) expect(e.provenance?.qid).toMatch(/^Q\d+$/);
+  });
+
   it('only the best-covered imports get a bubble on the full river', () => {
     const shown = all.events.filter((e) => e.provenance && eventImportance(e, all).score >= LOD_THRESHOLD.full);
     expect(shown.length).toBeGreaterThan(5);
@@ -76,9 +88,13 @@ describe('bubbles, stacks and fan-out', () => {
     expect(p.stacks).toEqual([['found', 'big']]);
   });
 
-  it('hides labels that would overlap, keeping the more important one', () => {
-    const p = planScreen([item('a', 0, 5), item('b', 40, 9)], opts); // bubbles clear, 80px labels clash
-    expect(p.bubbles).toEqual([{ id: 'b', showLabel: true }, { id: 'a', showLabel: false }]);
+  it('moves a clashing label below its bubble, and hides it only when below clashes too', () => {
+    // Bubbles clear, but 80px labels above them clash: the less important one goes below.
+    const p = planScreen([item('a', 0, 5), item('b', 40, 9)], opts);
+    expect(p.bubbles).toEqual([{ id: 'b', showLabel: true }, { id: 'a', showLabel: true, labelBelow: true }]);
+    // A third, least important, has no room above or below.
+    const q = planScreen([item('a', 0, 5), item('b', 40, 9), item('c', 60, 1)], opts);
+    expect(q.bubbles.find((x) => x.id === 'c')).toEqual({ id: 'c', showLabel: false });
   });
 
   it('a minimum radius means tiny bubbles closer than a fingertip count as overlapping', () => {
@@ -123,8 +139,8 @@ describe('search', () => {
   });
 
   it('needs every word, in any order', () => {
-    expect(search(all, 'moon landing')[0].id).toBe('ev_moon');
-    expect(search(all, 'landing moon')[0].id).toBe('ev_moon');
+    // The demo Moon landing and the real landmark (Apollo 11) both match, in either word order.
+    for (const q of ['moon landing', 'landing moon']) expect(search(all, q).slice(0, 2).map((r) => r.id).sort()).toEqual(['ev_moon', 'lm_apollo_11']);
     expect(search(all, 'moon zzzz')).toEqual([]);
   });
 

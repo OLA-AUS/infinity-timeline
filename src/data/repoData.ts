@@ -15,6 +15,10 @@
 import type { Business, Claim, Dataset, Entity, EventGroup, EventLink, Evidence, Source, TimelineEvent, Topic } from '../types';
 import { mainRiverEvents } from '../lib/business';
 import { dateFromMadeAt, inYear } from '../lib/dates';
+import landmarkFile from '../../data/landmarks.json';
+
+/** Wikidata Q-ids of landmark world events (data/landmarks.json). */
+export const LANDMARK_QIDS = new Set<string>((landmarkFile as { landmarks: { qid: string }[] }).landmarks.map((l) => l.qid));
 
 type EventFile = Omit<TimelineEvent, 'provenance'> & { $schema?: string; provenance?: TimelineEvent['provenance'] };
 type EntityFile = Entity & { $schema?: string };
@@ -126,7 +130,8 @@ export function loadRepoData(): RepoData {
     .filter(([, file]) => !file.sameAs)
     .map(([key, file]) => {
       const { $schema: _schema, ...ev } = file;
-      return { ...ev, topicIds: ev.topicIds ?? [], provenance: { importedFrom: 'manual' as const, ...ev.provenance, file: repoPath(key) } };
+      const landmark = !!ev.provenance?.qid && LANDMARK_QIDS.has(ev.provenance.qid);
+      return { ...ev, topicIds: ev.topicIds ?? [], ...(landmark ? { landmark } : {}), provenance: { importedFrom: 'manual' as const, ...ev.provenance, file: repoPath(key) } };
     })
     .sort((a, b) => a.date.best - b.date.best);
 

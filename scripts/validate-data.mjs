@@ -8,7 +8,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { checkBusiness, checkEntity, checkEvent, checkGroup, checkReferences, checkSource, checkTopic } from './lib/validate.mjs';
+import { checkBusiness, checkEntity, checkEvent, checkGroup, checkLandmarks, checkReferences, checkSource, checkTopic } from './lib/validate.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(ROOT, 'data');
@@ -53,6 +53,17 @@ for (const { kind, dir, check } of KINDS) {
   }
 }
 problems.push(...checkReferences(files));
+
+// The landmark list (data/landmarks.json): every Q-id must be an event we have.
+const LANDMARKS = path.join(DATA, 'landmarks.json');
+if (fs.existsSync(LANDMARKS)) {
+  const knownQids = new Set(files.filter((f) => f.kind === 'event' && f.data.provenance?.qid).map((f) => f.data.provenance.qid));
+  try {
+    for (const message of checkLandmarks(JSON.parse(fs.readFileSync(LANDMARKS, 'utf8')), knownQids)) problems.push({ path: 'data/landmarks.json', message });
+  } catch (e) {
+    problems.push({ path: 'data/landmarks.json', message: `not valid JSON: ${e.message}` });
+  }
+}
 
 for (const p of problems) {
   if (inCI) console.log(`::error file=${p.path}::${p.message}`);

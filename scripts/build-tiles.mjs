@@ -12,7 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildTiles, withCurated } from './lib/tiles.mjs';
+import { buildTiles, markLandmarks, withCurated } from './lib/tiles.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const BULK = path.join(ROOT, 'data/bulk');
@@ -41,7 +41,9 @@ for (const f of walk(path.join(ROOT, 'data/events'))) {
 const { items, hidden } = withCurated(bulkItems, curated);
 if (hidden.length) console.log(`Left out ${hidden.length} Wikidata event(s) already in data/events: ${hidden.slice(0, 8).join(', ')}${hidden.length > 8 ? ' …' : ''}`);
 
-const { manifest, files, searchRows } = buildTiles(items);
+// Landmark world events (data/landmarks.json): marked, and always in the always-loaded tier.
+const landmarkQids = new Set(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/landmarks.json'), 'utf8')).landmarks.map((l) => l.qid));
+const { manifest, files, searchRows } = buildTiles(markLandmarks(items, landmarkQids));
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, 'manifest.json'), JSON.stringify(manifest));

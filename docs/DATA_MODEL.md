@@ -34,7 +34,9 @@ Each result includes a plain-English `reason`, shown in the event's "Explain thi
 ## Event importance (what shows when the river is crowded)
 Computed, never stored: `src/lib/importance.ts → eventImportance()` returns a score plus its factors, shown under "River importance" beside each event.
 
-`importance = 10 × debates + 3 × opinion charts linking to it + 2 × distinct date sources + 4 × log2(1 + sitelinks) + 25 if hand-picked`
+`importance = 10 × debates + 3 × opinion charts linking to it + 2 × distinct date sources + 4 × log2(1 + sitelinks) + 40 if a landmark + 25 if a hand-picked demo event`
+
+**Landmarks.** `data/landmarks.json` is a short, PR-governed list of Wikidata Q-ids for the very biggest events in history (the world wars, the Black Death, the Moon landing…). An event with a listed Q-id gets `landmark: true` when the data loads (repo files in `repoData.ts`, bulk tiles in `build-tiles.mjs`, which also always puts them in tier 0) and the "Landmark world event" factor, so it has a bubble on the full river before anyone researches it. Landmarks the importer missed live in `data/events/landmarks/` with only their Wikipedia article as a source; their panel says so. The list only changes visibility: never a date, a status, a trust score or a link strength. The validator requires every listed Q-id to have an event, and `npm run check:qids` (CI) requires each to name the right Wikidata item.
 
 `provenance.sitelinks` (how many Wikipedia language editions cover an item) is written by the Wikidata importer. `LOD_THRESHOLD` sets the minimum importance for a bubble at each level of expansion: 25 on the full river; at any other level (a period, years, months, weeks or days), everything gets one. Below it an event is a faint dot. Like trust weights, changing these is a governance decision.
 

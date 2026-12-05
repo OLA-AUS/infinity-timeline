@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema/event.schema.json",
+  "id": "lm_thirty_years_war",
+  "title": "Thirty Years' War",
+  "summary": "War fought mainly in Central Europe from 1618, ended by the Peace of Westphalia in 1648.",
+  "field": "conflict",
+  "date": {
+    "earliest": 1618,
+    "latest": 1619,
+    "best": 1618.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_wp_thirty_years_war"
+    ]
+  },
+  "end": {
+    "earliest": 1648,
+    "latest": 1649,
+    "best": 1648.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_wp_thirty_years_war"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "manual",
+    "qid": "Q2487",
+    "wikipedia": "https://en.wikipedia.org/wiki/Thirty_Years%27_War"
+  }
+}

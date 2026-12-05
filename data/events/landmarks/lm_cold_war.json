@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema/event.schema.json",
+  "id": "lm_cold_war",
+  "title": "Cold War",
+  "summary": "Geopolitical rivalry between the United States and the Soviet Union and their allies, from the aftermath of World War II to the dissolution of the Soviet Union in 1991. Its start year is debated.",
+  "field": "politics",
+  "date": {
+    "earliest": 1945,
+    "latest": 1948,
+    "best": 1947.5,
+    "precision": "year",
+    "method": "scholarly_estimate",
+    "sources": [
+      "src_wp_cold_war"
+    ]
+  },
+  "end": {
+    "earliest": 1991.983562,
+    "latest": 1991.986301,
+    "best": 1991.984932,
+    "precision": "day",
+    "method": "scholarly_estimate",
+    "sources": [
+      "src_wp_cold_war"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "manual",
+    "qid": "Q8683",
+    "wikipedia": "https://en.wikipedia.org/wiki/Cold_War"
+  }
+}

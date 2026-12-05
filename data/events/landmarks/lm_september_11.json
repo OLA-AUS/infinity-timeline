@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/event.schema.json",
+  "id": "lm_september_11",
+  "title": "September 11 attacks",
+  "summary": "Coordinated terrorist attacks on the United States on 11 September 2001.",
+  "field": "conflict",
+  "date": {
+    "earliest": 2001.693151,
+    "latest": 2001.69589,
+    "best": 2001.694521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wp_september_11"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "manual",
+    "qid": "Q10806",
+    "wikipedia": "https://en.wikipedia.org/wiki/September_11_attacks"
+  }
+}

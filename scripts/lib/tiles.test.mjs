@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildTiles, compact, withCurated } from './tiles.mjs';
+import { buildTiles, compact, markLandmarks, withCurated } from './tiles.mjs';
 
 const date = (best) => ({ earliest: best - 0.5, latest: best + 0.5, best, precision: 'year', method: 'wikidata', sources: [] });
 const ev = (n, year, sitelinks) => ({ kind: 'event', data: { $schema: 'x', id: `wd_Q${n}`, title: `E${n}`, summary: '', field: 'politics', date: date(year), topicIds: [], provenance: { importedFrom: 'wikidata', qid: `Q${n}`, sitelinks, manualEdits: false } } });
@@ -75,5 +75,19 @@ describe('curated events win over their Wikidata copies', () => {
     expect(out.map((i) => i.data.id)).toEqual(['wd_Q1985449', 'wd_Q46057x']);
     expect(out[0].data.links.map((l) => l.to)).toEqual(['arab_revolt_1936_1939', 'wd_Q1']);
     expect(items[1].data.links[0].to).toBe('wd_Q46057'); // the input isn't changed
+  });
+});
+
+describe('landmark events', () => {
+  it('are marked and always go in the always-loaded tier, however few Wikipedias cover them', () => {
+    const items = [];
+    for (let i = 0; i < 30; i++) items.push(ev(i, 1000 + i, 100 - i));
+    const marked = markLandmarks(items, new Set(['Q29', 'Q999']));
+    expect(marked.filter((i) => i.data.landmark).map((i) => i.data.id)).toEqual(['wd_Q29']);
+    const { manifest, files } = buildTiles(marked, { tier0Events: 5, tier0Entities: 0, tier1: 10, tileSize: 10 });
+    const t0 = files.get(manifest.tiles.find((t) => t.tier === 0).file);
+    expect(t0.events.map((e) => e.id)).toContain('wd_Q29'); // the least covered, but a landmark
+    expect(t0.events).toHaveLength(5);
+    expect(t0.events.find((e) => e.id === 'wd_Q29').landmark).toBe(true);
   });
 });

@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema/event.schema.json",
+  "id": "lm_napoleonic_wars",
+  "title": "Napoleonic Wars",
+  "summary": "Wars between Napoleon's France and shifting European coalitions, 18 May 1803 to 20 November 1815.",
+  "field": "conflict",
+  "date": {
+    "earliest": 1803.375342,
+    "latest": 1803.378082,
+    "best": 1803.376712,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wp_napoleonic_wars"
+    ]
+  },
+  "end": {
+    "earliest": 1815.884932,
+    "latest": 1815.887671,
+    "best": 1815.886301,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wp_napoleonic_wars"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "manual",
+    "qid": "Q78994",
+    "wikipedia": "https://en.wikipedia.org/wiki/Napoleonic_Wars"
+  }
+}

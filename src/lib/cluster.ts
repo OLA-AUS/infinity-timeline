@@ -12,7 +12,8 @@
 //   1. Events below the level's importance threshold are faint (src/lib/importance.ts).
 //   2. Everything else gets a bubble. Bubbles that touch (directly or through a chain of
 //      touching bubbles) form a stack, most important first.
-//   3. Labels are placed most-important first and skipped if they'd overlap another label.
+//   3. Labels are placed most-important first: above the bubble, or below it if above would
+//      overlap a label already placed; skipped if both would.
 //      A "pinned" event (one you searched for or jumped to) always shows its label.
 
 export interface ScreenItem {
@@ -30,7 +31,8 @@ export interface ScreenItem {
 }
 
 export interface RiverPlan {
-  bubbles: { id: string; showLabel: boolean }[];
+  /** labelBelow: the label goes under the bubble because the space above was taken. */
+  bubbles: { id: string; showLabel: boolean; labelBelow?: boolean }[];
   faint: string[];
   /** Groups of 2+ bubbles that overlap on screen, each sorted most important first. */
   stacks: string[][];
@@ -80,10 +82,19 @@ export function planScreen(items: ScreenItem[], { minRadius, gap, maxBubbles = I
     !placed.some((p) => Math.abs(p.x - b.x) * 2 < p.w + b.w && Math.abs(p.y - b.y) * 2 < p.h + b.h);
   const bubbles = shown.map((it) => {
     const r = Math.max(it.r, minRadius);
-    const box = { x: it.x, y: it.y - (it.labelLift ?? r + it.labelH / 2 + 4), w: it.labelW, h: it.labelH };
-    const showLabel = !!it.pinned || (placed.length < maxLabels && fits(box));
-    if (showLabel) placed.push(box);
-    return { id: it.id, showLabel };
+    const lift = it.labelLift ?? r + it.labelH / 2 + 4;
+    const above = { x: it.x, y: it.y - lift, w: it.labelW, h: it.labelH };
+    const below = { ...above, y: it.y + lift };
+    const room = placed.length < maxLabels;
+    if (it.pinned || (room && fits(above))) {
+      placed.push(above);
+      return { id: it.id, showLabel: true };
+    }
+    if (room && fits(below)) {
+      placed.push(below);
+      return { id: it.id, showLabel: true, labelBelow: true };
+    }
+    return { id: it.id, showLabel: false };
   });
   const spots = Object.fromEntries(shown.map((it) => [it.id, { x: it.x, y: it.y, r: Math.max(it.r, minRadius) }]));
   return { bubbles, faint, stacks, spots };
@@ -106,7 +117,7 @@ export function overlapping(plan: RiverPlan, id: string, gap = 0): string[] {
 
 /** A short fingerprint of a plan, so the river only re-renders when the plan really changes. */
 export function planKey(p: RiverPlan): string {
-  return [p.bubbles.map((b) => b.id + (b.showLabel ? '+' : '')).join(','), p.faint.length, p.stacks.map((s) => s.join('.')).join(',')].join('|');
+  return [p.bubbles.map((b) => b.id + (b.showLabel ? (b.labelBelow ? '-' : '+') : '')).join(','), p.faint.length, p.stacks.map((s) => s.join('.')).join(',')].join('|');
 }
 
 /** Height of one fanned-out button plus a little space, in pixels (44px tap target). */

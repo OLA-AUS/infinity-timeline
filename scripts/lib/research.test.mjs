@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { bundleFolder, claimantId, convertBundles, evidenceDirection, mergeBundleVersions, repairBundleText, toFuzzyDate } from './research.mjs';
-import { checkEvent, checkSource, checkTopic, checkGroup } from './validate.mjs';
+import { checkEvent, checkSource, checkTopic, checkGroup, checkLandmarks } from './validate.mjs';
 
 // A tiny made-up bundle in the research-prompt format (not real data).
 const bundle = (over = {}) => ({
@@ -237,3 +237,18 @@ describe('merging a revised bundle with the earlier version', () => {
     expect(JSON.parse(bundles[0]).bundle).toBe('b');
     expect(fixes).toContain('skipped the notes before the bundle');
   });
+
+describe('the landmark list (data/landmarks.json)', () => {
+  const known = new Set(['Q362', 'Q361']);
+  it('accepts Q-ids we have an event for', () => {
+    expect(checkLandmarks({ landmarks: [{ qid: 'Q362', title: 'World War II' }, { qid: 'Q361', title: 'World War I' }] }, known)).toEqual([]);
+  });
+  it('rejects bad, repeated or unknown Q-ids and stray fields', () => {
+    const errs = checkLandmarks({ landmarks: [{ qid: 'Q362', title: 'World War II' }, { qid: 'Q362', title: 'again' }, { qid: 'X1', title: 'bad' }, { qid: 'Q5', title: 'missing', why: 'x' }] }, known);
+    expect(errs.join(' | ')).toMatch(/listed twice/);
+    expect(errs.join(' | ')).toMatch(/must look like Q12345/);
+    expect(errs.join(' | ')).toMatch(/no event in data\/ has Q-id Q5/);
+    expect(errs.join(' | ')).toMatch(/unknown field "why"/);
+    expect(checkLandmarks({}, known)).toEqual(['must have a "landmarks" list']);
+  });
+});

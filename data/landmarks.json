@@ -1,0 +1,162 @@
+{
+  "$comment": [
+    "Landmark world events: the few biggest events in history, shown on the full river even before anyone has researched them.",
+    "Each line is a Wikidata Q-id and a name. The event itself is either a Wikidata import (data/bulk/) or a file in data/events/ (often data/events/landmarks/, which holds landmarks the importer missed, with only a Wikipedia link as their source).",
+    "Being on this list raises an event's importance (src/lib/importance.ts: the factor says so in its Explain breakdown) so it gets a bubble on the full river and its bulk copy is always loaded. It never changes a date, a claim's status, a trust score or a link's strength.",
+    "Changing the list is a governance decision, like the importance weights: open a pull request saying why. Keep it short: a landmark is an event most history courses anywhere would cover. CI checks every Q-id exists and its name looks like the line's name (npm run check:qids)."
+  ],
+  "landmarks": [
+    {
+      "qid": "Q42005",
+      "title": "Black Death"
+    },
+    {
+      "qid": "Q83224",
+      "title": "Battle of Hastings"
+    },
+    {
+      "qid": "Q6271",
+      "title": "Second Punic War"
+    },
+    {
+      "qid": "Q33745",
+      "title": "Peloponnesian War"
+    },
+    {
+      "qid": "Q1025466",
+      "title": "assassination of Julius Caesar"
+    },
+    {
+      "qid": "Q2092093",
+      "title": "Mongol invasions and conquests"
+    },
+    {
+      "qid": "Q12551",
+      "title": "Hundred Years' War"
+    },
+    {
+      "qid": "Q160077",
+      "title": "Fall of Constantinople"
+    },
+    {
+      "qid": "Q33143",
+      "title": "Seven Years' War"
+    },
+    {
+      "qid": "Q192769",
+      "title": "American Revolution"
+    },
+    {
+      "qid": "Q6534",
+      "title": "French Revolution"
+    },
+    {
+      "qid": "Q689128",
+      "title": "Haitian Revolution"
+    },
+    {
+      "qid": "Q8676",
+      "title": "American Civil War"
+    },
+    {
+      "qid": "Q192050",
+      "title": "assassination of Archduke Franz Ferdinand"
+    },
+    {
+      "qid": "Q8729",
+      "title": "Russian Revolution"
+    },
+    {
+      "qid": "Q8698",
+      "title": "Great Depression"
+    },
+    {
+      "qid": "Q2763",
+      "title": "The Holocaust"
+    },
+    {
+      "qid": "Q179975",
+      "title": "Chinese Civil War"
+    },
+    {
+      "qid": "Q8663",
+      "title": "Korean War"
+    },
+    {
+      "qid": "Q193484",
+      "title": "assassination of John F. Kennedy"
+    },
+    {
+      "qid": "Q8690",
+      "title": "Cultural Revolution"
+    },
+    {
+      "qid": "Q8740",
+      "title": "Vietnam War"
+    },
+    {
+      "qid": "Q126065",
+      "title": "Iranian Revolution"
+    },
+    {
+      "qid": "Q37643",
+      "title": "Gulf War"
+    },
+    {
+      "qid": "Q545449",
+      "title": "Iraq War"
+    },
+    {
+      "qid": "Q33761",
+      "title": "Arab Spring"
+    },
+    {
+      "qid": "Q81068910",
+      "title": "COVID-19 pandemic"
+    },
+    {
+      "qid": "Q43653",
+      "title": "Apollo 11 Moon landing"
+    },
+    {
+      "qid": "Q8683",
+      "title": "Cold War"
+    },
+    {
+      "qid": "Q69163529",
+      "title": "Fall of the Berlin Wall"
+    },
+    {
+      "qid": "Q703203",
+      "title": "Atomic bombing of Hiroshima"
+    },
+    {
+      "qid": "Q2269",
+      "title": "Industrial Revolution"
+    },
+    {
+      "qid": "Q78994",
+      "title": "Napoleonic Wars"
+    },
+    {
+      "qid": "Q10806",
+      "title": "September 11 attacks"
+    },
+    {
+      "qid": "Q178275",
+      "title": "Spanish flu (1918–1920 influenza pandemic)"
+    },
+    {
+      "qid": "Q2487",
+      "title": "Thirty Years' War"
+    },
+    {
+      "qid": "Q361",
+      "title": "World War I"
+    },
+    {
+      "qid": "Q362",
+      "title": "World War II"
+    }
+  ]
+}
