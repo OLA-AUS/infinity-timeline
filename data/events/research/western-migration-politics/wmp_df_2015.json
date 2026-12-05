@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wmp_df_2015",
+  "title": "Danish People's Party wins 21.1% in Folketing election",
+  "summary": "Dansk Folkeparti received 741,746 votes (21.1%) and 37 seats in the 18 June 2015 election, according to Danmarks Statistik's final count. Party classification labels are left unsourced here (see openQuestions).",
+  "field": "politics",
+  "date": {
+    "earliest": 2015.460274,
+    "latest": 2015.463014,
+    "best": 2015.461644,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_wmp_dst_2015"
+    ]
+  },
+  "topicIds": [
+    "wmp_topic_counterwave"
+  ],
+  "place": "Denmark",
+  "tags": [
+    "Dansk Folkeparti",
+    "election",
+    "counter-wave"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-migration-politics",
+    "researchedAt": "2026-12-05"
+  }
+}

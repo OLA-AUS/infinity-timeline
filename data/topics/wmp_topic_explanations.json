@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "wmp_topic_explanations",
+  "title": "Explaining parallel movement",
+  "question": "Why did Western immigration politics move in similar directions?",
+  "summary": "Umbrella for 16b. Only roots are seeded here: capacity/housing arguments made by governments, and selection-not-volume arguments made by scholars.",
+  "eventIds": [
+    "wmp_demig_wp_2014"
+  ],
+  "claims": [
+    {
+      "id": "wmp_claim_capacity",
+      "text": "Immigration intake must be matched to absorptive capacity, especially housing; the 2024 Canadian cuts were justified on this ground.",
+      "claimant": {
+        "id": "claimant_immigration_refugees_and_citizenship_canada",
+        "name": "Immigration, Refugees and Citizenship Canada",
+        "kind": "institution",
+        "description": "Canadian federal immigration department",
+        "source": "src_wmp_ircc_ollo2024"
+      },
+      "madeAt": 2024,
+      "steelman": "In 2023 Canada's population grew 3.2%, the fastest since 1957, with immigration accounting for almost 98% of that growth, while the housing supply lagged.",
+      "falsifiableBy": "Evidence that the cuts do not narrow the housing gap; IRCC's forecast of about 670,000 fewer units of shortfall by end-2027 is a projection, not an outcome.",
+      "evidence": [
+        {
+          "id": "wmp_claim_capacity_ev1",
+          "sourceId": "src_wmp_ircc_ollo2024",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "A government statement of its rationale (the claimant's own source, not independent). (Key Messages; Supplementary Information)"
+        }
+      ]
+    }
+  ]
+}

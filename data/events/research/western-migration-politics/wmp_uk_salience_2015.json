@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wmp_uk_salience_2015",
+  "title": "Immigration salience in Britain peaks at 56% (Ipsos)",
+  "summary": "In the Ipsos Issues Index, 56% named immigration as an important issue in September 2015, the highest point in the series, in the year before the EU referendum. During 2020 only around 5% mentioned it.",
+  "field": "politics",
+  "date": {
+    "earliest": 2015.665753,
+    "latest": 2015.747945,
+    "best": 2015.706849,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_wmp_migobs_opinion"
+    ]
+  },
+  "topicIds": [
+    "wmp_topic_opinion_gap"
+  ],
+  "links": [
+    {
+      "to": "wmp_english_thermostat_2019",
+      "type": "led_to",
+      "note": "English's thermostatic account is built on the post-2015 fall in UK hostility and salience that the Ipsos series records.",
+      "sources": [
+        "src_wmp_english_lse2019",
+        "src_wmp_migobs_opinion"
+      ]
+    }
+  ],
+  "place": "United Kingdom",
+  "tags": [
+    "Ipsos",
+    "salience",
+    "UK"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-migration-politics",
+    "researchedAt": "2026-12-05"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "wmp_topic_counterwave",
+  "title": "The anti-immigration electoral counter-wave",
+  "question": "Why did anti-immigration parties rise across the West from 2014?",
+  "summary": "Official results show record shares for several parties campaigning for lower immigration between 2015 and 2025. 16a records the shares; explanatory claims are deferred to 16b. Related: gr_topic_demographic_change (Bundle 13).",
+  "eventIds": [
+    "wmp_df_2015",
+    "wmp_sd_2022",
+    "wmp_reform_2024",
+    "wmp_fpo_2024",
+    "mig_bt2025"
+  ],
+  "claims": [
+    {
+      "id": "wmp_claim_partisan_salience",
+      "text": "In Britain, immigration concern is concentrated among Reform UK and Conservative voters, which gives parties campaigning on it a motivated electorate.",
+      "claimant": {
+        "id": "claimant_migration_observatory",
+        "name": "Migration Observatory",
+        "kind": "institution",
+        "description": "Research unit at COMPAS, University of Oxford",
+        "source": "src_wmp_migobs_opinion"
+      },
+      "madeAt": 2026,
+      "steelman": "In June 2026, 51% of Reform supporters named immigration as the single most important issue, against 9% of Labour supporters.",
+      "falsifiableBy": "Polling showing immigration salience evenly spread across party electorates.",
+      "evidence": [
+        {
+          "id": "wmp_claim_partisan_salience_ev1",
+          "sourceId": "src_wmp_migobs_opinion",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "51% of Reform and 35% of Conservative supporters said immigration was the most important issue (June 2026). ('political preference' section)"
+        },
+        {
+          "id": "wmp_claim_partisan_salience_ev2",
+          "sourceId": "src_wmp_ukparl_ge2024",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Reform UK received 14.3% in 2024. (party table)"
+        }
+      ]
+    }
+  ]
+}
