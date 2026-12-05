@@ -334,6 +334,9 @@ ul.plain li { margin-bottom: 4px; }
   padding: 9px 16px; border-radius: 999px; background: #ffe066; border-color: #ffe066; color: #1a1400; box-shadow: 0 8px 28px #000c, 0 0 18px #ffe06655;
   animation: fanin 0.18s ease-out; }
 .fan-expand:hover { background: #fff0a8; }
+/* "Expand everything in this period" — the whole river between the cluster's dates. */
+.fan-expand.fan-expand-all { background: #5eead4; border-color: #5eead4; color: #04211d; box-shadow: 0 8px 28px #000c, 0 0 18px #5eead455; }
+.fan-expand.fan-expand-all:hover { background: #99f6e4; }
 
 /* End caps at each edge of an expanded window. */
 .end-cap { display: flex; flex-direction: column; gap: 6px; padding: 8px 10px; border-radius: 10px; background: #0b1020ee; border: 1px solid #7aa2ff; box-shadow: 0 6px 20px #0009; white-space: nowrap; font-size: 13px; }
@@ -497,6 +500,7 @@ button.danger { margin-top: 12px; background: #2a1016; border-color: #ff5c6c88; 
 .fs-lines { position: absolute; inset: 0; pointer-events: none; }
 .fs-lines line { stroke: #ffffff55; stroke-width: 1.5; }
 .fs-lines line.to-expand { stroke: #ffe066aa; stroke-width: 2; }
+.fs-lines line.to-expand-all { stroke: #5eead4aa; stroke-width: 2; }
 .fs-hub { position: absolute; z-index: 2; transform: translate(-50%, -50%); width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center;
   font-weight: 800; font-size: 15px; background: #0b1020; border: 2px solid #7aa2ff; box-shadow: 0 0 16px #7aa2ff66; pointer-events: none; }
 .fs-scroll { position: absolute; inset: 0; z-index: 1; overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; scrollbar-width: none; }

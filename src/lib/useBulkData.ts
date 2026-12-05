@@ -3,13 +3,15 @@
 //
 //   • manifest + tier 0 (the most important items of all history) load at start-up
 //   • as the years on screen change, the tiles for them are fetched (more detail the narrower)
+//   • once the view settles, the tiles just ahead of and behind it are fetched quietly in the
+//     background (one at a time, when the browser is idle), so scrolling on doesn't wait
 //   • tiles no longer needed stay in a small cache for a while, so going back is instant
 //   • the search list (every item's title) loads the first time search opens
 //   • ensureTile() fetches a specific tile, e.g. for a search result that isn't loaded yet
 //
 // If there's no bulk data (or a fetch fails) the river simply shows what it already has.
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { tilesFor, tilesToData, type BulkManifest, type BulkTileFile, type SearchRow, type YearRange } from './bulk';
+import { neighbourTiles, tilesFor, tilesToData, type BulkManifest, type BulkTileFile, type SearchRow, type YearRange } from './bulk';
 
 const BASE = `${import.meta.env.BASE_URL}tiles/`;
 /** Tiles kept in memory beyond the ones on screen (most recently used kept). */
@@ -17,6 +19,16 @@ const CACHE_TILES = 32;
 /** How long the view must stay put before fetching (avoids fetching mid-swipe). */
 const SETTLE_MS = 250;
 const EMPTY = { events: [], entities: [], sources: [], links: [] };
+/** Run `fn` when the browser has a spare moment (or soon, where requestIdleCallback is missing). */
+const whenIdle = (fn: () => void): (() => void) => {
+  const w = window as Window & { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number; cancelIdleCallback?: (id: number) => void };
+  if (w.requestIdleCallback) {
+    const id = w.requestIdleCallback(fn, { timeout: 2000 });
+    return () => w.cancelIdleCallback?.(id);
+  }
+  const id = window.setTimeout(fn, 200);
+  return () => window.clearTimeout(id);
+};
 
 export function useBulkData(range: YearRange, known: Set<string>) {
   const [manifest, setManifest] = useState<BulkManifest | null>(null);
@@ -80,6 +92,33 @@ export function useBulkData(range: YearRange, known: Set<string>) {
     }, SETTLE_MS);
     return () => clearTimeout(timer);
   }, [manifest, wantedKey, fetchTile]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Once the river has what it needs, quietly fetch the stretches either side of it, one tile at
+  // a time while the browser is idle. They go in the cache only (nothing on the river changes), so
+  // scrolling into them later doesn't wait for the network.
+  const activeKeyForPrefetch = active.join(',');
+  const rangeRef = useRef(range);
+  rangeRef.current = range;
+  useEffect(() => {
+    if (!manifest || loading || !active.length) return;
+    const queue = neighbourTiles(manifest, rangeRef.current).filter((i) => !cache.current.has(i) && !inFlight.current.has(i));
+    let cancel = () => {};
+    let stopped = false;
+    const next = () => {
+      const i = queue.shift();
+      if (i === undefined || stopped) return;
+      cancel = whenIdle(() => {
+        if (stopped) return;
+        fetchTile(i).then(() => {
+          // Keep the cache from growing past its limit with tiles nobody has looked at.
+          if (cache.current.size > CACHE_TILES + active.length) cache.current.delete(i);
+          else next();
+        });
+      });
+    };
+    next();
+    return () => { stopped = true; cancel(); };
+  }, [manifest, loading, activeKeyForPrefetch, fetchTile]); // eslint-disable-line react-hooks/exhaustive-deps
 
   /** Load one tile and keep it on the river (e.g. to open a search result). */
   const ensureTile = useCallback(

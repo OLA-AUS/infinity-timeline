@@ -37,6 +37,21 @@ export interface ResolvedDate {
 
 const SETTLED: ClaimStatus[] = ['Established', 'Later confirmed'];
 
+/**
+ * Every event's resolved date at once (an id → result map), for the river. Only events with a
+ * date-dispute topic need the full check; the rest keep their own date, so tens of thousands of
+ * imported events don't each search the topic list.
+ */
+export function resolveAllDates(data: Dataset): Map<string, ResolvedDate> {
+  const disputed = new Set(data.topics.map((t) => t.dateOf).filter((id): id is string => !!id));
+  return new Map(
+    data.events.map((e) => [
+      e.id,
+      disputed.has(e.id) ? resolveEventDate(e, data) : { date: e.date, disputed: false, contenders: [], topicId: undefined, reason: 'Nobody has disputed this date yet.' },
+    ]),
+  );
+}
+
 export function resolveEventDate(event: TimelineEvent, data: Dataset): ResolvedDate {
   const topic = data.topics.find((t) => t.dateOf === event.id);
   const claims = (topic?.claimIds ?? [])

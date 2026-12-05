@@ -8,7 +8,7 @@
 // field). Tapping one fetches its tile for the full details.
 //
 // Pure, tested in resultsRiver.test.ts.
-import type { Dataset, EventGroup, Field, TimelineEvent } from '../types';
+import type { Dataset, EventGroup, Field, FuzzyDate, TimelineEvent } from '../types';
 import { normalise } from './search';
 import type { SearchResult } from './search';
 
@@ -24,6 +24,8 @@ export interface ResultsRiver {
   results: SearchResult[];
   /** How many matched in all, before leaving out claims and anything over MAX_ON_RIVER. */
   total: number;
+  /** Shown in the bar instead of "N results for …" (e.g. a cluster's "5 events · 1946 – 1949"). */
+  label?: string;
 }
 
 /**
@@ -71,6 +73,7 @@ export const resultYears = (river: ResultsRiver) => river.results.map((r) => r.d
 
 /** "109 results for “expulsion jews”" (+ "· politics" when filtered). */
 export function riverLabel(river: ResultsRiver): string {
+  if (river.label) return river.label;
   const n = river.results.length;
   const more = river.total > n ? ` (of ${river.total})` : '';
   return `${n.toLocaleString()} result${n === 1 ? '' : 's'}${more} for “${river.query}”${river.fields?.length ? ` · ${river.fields.join(', ')}` : ''}`;
@@ -94,4 +97,14 @@ export function groupRiver(data: Dataset, g: EventGroup): ResultsRiver {
     .filter((e): e is TimelineEvent => !!e)
     .map((e) => ({ kind: 'event' as const, id: e.id, title: e.title, detail: e.place ?? '', field: e.field, date: e.date, score: 1 }));
   return riverResults(results, g.title);
+}
+
+/**
+ * "Expand these N events" on a fanned-out cluster: just those events on a river of their own,
+ * each on its own line at its true date, starting at the earliest. `dates` are the dates the
+ * river shows them at (after any date dispute), by event id.
+ */
+export function clusterRiver(events: TimelineEvent[], dates: Map<string, FuzzyDate>, label: string): ResultsRiver {
+  const results: SearchResult[] = events.map((e) => ({ kind: 'event' as const, id: e.id, title: e.title, detail: e.place ?? '', field: e.field, date: dates.get(e.id) ?? e.date, score: 1 }));
+  return { ...riverResults(results, ''), label };
 }

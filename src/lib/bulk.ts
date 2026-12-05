@@ -5,6 +5,7 @@
 // This file is the pure logic, tested in bulk.test.ts:
 //   • visibleRange   — which years are on screen right now
 //   • tilesFor       — which tiles to load for those years (more detail the narrower the view)
+//   • neighbourTiles — the tiles just ahead of and behind those, to fetch quietly in the background
 //   • tilesToData    — loaded tiles → events, entities, links and sources the river understands
 //   • searchBulk     — search every item, loaded or not
 import type { Dataset, Entity, EventLink, Field, Source, TimelineEvent, Year } from '../types';
@@ -100,39 +101,75 @@ export function tilesFor(manifest: BulkManifest | null, range: YearRange, curren
   return out.sort((a, b) => a - b);
 }
 
+/** How far ahead and behind to prefetch, as a share of the span of years on screen. */
+const PREFETCH_SHIFT = 0.6;
+
+/** The tiles for the stretches just ahead of and behind `range` (nearest first). */
+export function neighbourTiles(manifest: BulkManifest, range: YearRange): number[] {
+  const span = range.to - range.from;
+  const shift = span * PREFETCH_SHIFT;
+  const focus = range.focus ?? (range.from + range.to) / 2;
+  const ahead = tilesFor(manifest, { from: range.from + shift, to: range.to + shift, focus: focus + shift });
+  const behind = tilesFor(manifest, { from: range.from - shift, to: range.to - shift, focus: focus - shift });
+  return [...new Set([...ahead, ...behind])];
+}
+
 /**
  * Loaded tiles → the same shapes repoData.ts gives the rest of the app. Links are kept only when
  * both ends are loaded (or already on the river, `known`), so nothing points at a missing event.
  */
 export function tilesToData(files: BulkTileFile[], known: Set<string> = new Set()): Pick<Dataset, 'events' | 'entities' | 'sources' | 'links'> {
-  const events: TimelineEvent[] = files.flatMap((f) => f.events.map((e) => ({ ...e, topicIds: e.topicIds ?? [] })));
-  const entities: Entity[] = files.flatMap((f) => f.entities);
-  const here = new Set([...known, ...events.map((e) => e.id)]);
+  const parts = files.map(convertTile);
+  const events = parts.flatMap((p) => p.events);
+  const here = new Set(known);
+  for (const e of events) here.add(e.id);
+  const sources = new Map<string, Source>();
+  for (const p of parts) for (const s of p.sources) if (!sources.has(s.id)) sources.set(s.id, s);
+  return {
+    events,
+    entities: parts.flatMap((p) => p.entities),
+    sources: [...sources.values()],
+    links: parts.flatMap((p) => p.links.filter((l) => here.has(l.to))), // only links whose far end is loaded
+  };
+}
 
+interface ConvertedTile {
+  events: TimelineEvent[];
+  entities: Entity[];
+  sources: Source[];
+  links: EventLink[]; // every link the tile has, before checking the far end is loaded
+}
+
+/** Each tile is converted once and remembered, so loading one more tile doesn't redo the rest. */
+const converted = new WeakMap<BulkTileFile, ConvertedTile>();
+
+function convertTile(f: BulkTileFile): ConvertedTile {
+  const done = converted.get(f);
+  if (done) return done;
+  const events: TimelineEvent[] = f.events.map((e) => ({ ...e, topicIds: e.topicIds ?? [] }));
   const sources = new Map<string, Source>();
   const addSource = (id: string, owner: { title: string; provenance?: TimelineEvent['provenance'] }) => {
     if (id.startsWith(WIKIDATA_SOURCE_PREFIX) && !sources.has(id)) sources.set(id, wikidataSource(id, owner));
   };
   for (const e of events) for (const id of [...e.date.sources, ...(e.end?.sources ?? [])]) addSource(id, e);
-  for (const en of entities) for (const id of [...en.founded.sources, ...(en.ended?.sources ?? [])]) addSource(id, { title: en.name, provenance: en.provenance });
-
+  for (const en of f.entities) for (const id of [...en.founded.sources, ...(en.ended?.sources ?? [])]) addSource(id, { title: en.name, provenance: en.provenance });
   const links: EventLink[] = events.flatMap((e) =>
-    (e.links ?? [])
-      .filter((l) => here.has(l.to))
-      .map((l) => ({
-        id: linkId(e.id, l.type, l.to),
-        from: e.id,
-        to: l.to,
-        type: l.type,
-        note: l.note,
-        ...(l.review ? { review: l.review } : {}),
-        sources: l.sources ?? [],
-        origin: 'wikidata' as const,
-        wellSourced: { up: 0, down: 0 },
-        agree: { up: 0, down: 0 },
-      })),
+    (e.links ?? []).map((l) => ({
+      id: linkId(e.id, l.type, l.to),
+      from: e.id,
+      to: l.to,
+      type: l.type,
+      note: l.note,
+      ...(l.review ? { review: l.review } : {}),
+      sources: l.sources ?? [],
+      origin: 'wikidata' as const,
+      wellSourced: { up: 0, down: 0 },
+      agree: { up: 0, down: 0 },
+    })),
   );
-  return { events, entities, sources: [...sources.values()], links };
+  const out = { events, entities: f.entities, sources: [...sources.values()], links };
+  converted.set(f, out);
+  return out;
 }
 
 const KIND_LABEL: Record<string, string> = { event: 'event', person: 'person · born', institution: 'institution · founded', company: 'company · founded', government: 'government body · founded', funder: 'funder · founded', publication: 'publication · founded' };

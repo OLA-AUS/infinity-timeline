@@ -31,12 +31,12 @@ export const IMPORTANCE_WEIGHTS = { debate: 10, link: 3, source: 2, sitelinks: 4
  */
 export const LOD_THRESHOLD: Record<ScaleLevel, number> = { full: 25, period: 0, years: 0, months: 0, weeks: 0, days: 0 };
 
-export function eventImportance(ev: TimelineEvent, data: Dataset): ImportanceResult {
+export function eventImportance(ev: TimelineEvent, data: Dataset, opinionLinks?: Map<string, number>): ImportanceResult {
   const w = IMPORTANCE_WEIGHTS;
   const factors: Factor[] = [];
   const debates = ev.topicIds.length;
   if (debates) factors.push({ label: `${debates} debate${debates > 1 ? 's' : ''}`, delta: debates * w.debate });
-  const links = data.opinions.filter((o) => o.linkedEventIds.includes(ev.id)).length;
+  const links = opinionLinks ? opinionLinks.get(ev.id) ?? 0 : data.opinions.filter((o) => o.linkedEventIds.includes(ev.id)).length;
   if (links) factors.push({ label: `Linked from ${links} opinion chart${links > 1 ? 's' : ''}`, delta: links * w.link });
   const sources = new Set([...ev.date.sources, ...(ev.end?.sources ?? [])]).size;
   if (sources) factors.push({ label: `${sources} source${sources > 1 ? 's' : ''} for its date`, delta: sources * w.source });
@@ -50,7 +50,10 @@ export function eventImportance(ev: TimelineEvent, data: Dataset): ImportanceRes
 
 /** Importance for every event at once (an id → result map), for the river. */
 export function importanceMap(data: Dataset): Map<string, ImportanceResult> {
-  return new Map(data.events.map((e) => [e.id, eventImportance(e, data)]));
+  // Count opinion-chart links once, rather than scanning every chart for every event.
+  const opinionLinks = new Map<string, number>();
+  for (const o of data.opinions) for (const id of new Set(o.linkedEventIds)) opinionLinks.set(id, (opinionLinks.get(id) ?? 0) + 1);
+  return new Map(data.events.map((e) => [e.id, eventImportance(e, data, opinionLinks)]));
 }
 
 const round = (n: number) => Math.round(n * 10) / 10;
