@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_apollo_black_departure_2021",
+  "title": "Leon Black steps down as Apollo CEO, director and chairman (8-K)",
+  "summary": "Apollo's 8-K reports that Black told the board on 21 Mar 2021 he was stepping down as CEO, director and chairman, effective immediately, with Marc Rowan becoming CEO. The filing says the decision was not the result of any dispute with the company.",
+  "field": "economics",
+  "date": {
+    "earliest": 2021.216438,
+    "latest": 2021.221918,
+    "best": 2021.219178,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_sec_apollo_8k_mar2021"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_network"
+  ],
+  "place": "New York, United States",
+  "dateNote": "Event 21 Mar 2021; 8-K filed 22 Mar 2021. The planned retirement first announced 25 Jan 2021 is referenced in the 8-K; the January 8-K itself was not opened.",
+  "tags": [
+    "leon_black",
+    "apollo",
+    "sec_filing"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}
