@@ -14,7 +14,9 @@
     "pz_reddit_summary_post",
     "pz_comet_shooting",
     "pz_jones_apology",
-    "pz_welch_plea"
+    "pz_welch_plea",
+    "pz_motherjones_epstein_pizza_2026",
+    "pz_snopes_vance_factcheck_2026"
   ],
   "claims": [
     {
@@ -58,6 +60,20 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "Fact-check rates the claims unfounded. (body)"
+        },
+        {
+          "id": "pz_claim_pizza_code_ev5",
+          "sourceId": "src_pz_tuters_2018",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Introduction, the narrative was assembled by /pol/ users over 25 hours from 3 Nov 2016"
+        },
+        {
+          "id": "pz_claim_pizza_code_ev6",
+          "sourceId": "src_pz_nyt_tiktok_2020",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "origin para., 'A 4chan participant then connected the phrase \"cheese pizza\" to pedophiles'"
         }
       ]
     },
@@ -168,6 +184,45 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "Prosecutors: the rumours were unfounded. (body)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_epstein_confirms_pizzagate",
+      "parentClaimId": "pz_claim_pizza_code",
+      "stance": "supports",
+      "text": "Fringe claim (2026): 'pizza' and 'grape soda' references in the DOJ Epstein files show that Pizzagate's code-word reading was right.",
+      "claimant": {
+        "id": "claimant_tucker_carlson",
+        "name": "Tucker Carlson",
+        "kind": "person",
+        "description": "Commentator; tweeted that 'it looks like Pizzagate is basically real' (as quoted by Mother Jones)",
+        "source": "src_ep_motherjones_pizza_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "Epstein was a real, convicted sex offender with elite contacts, and his files contain nearly 1,500 'pizza' mentions. Some texts from his urologist paired 'pizza and grape soda' with coordination of erectile-dysfunction medication, which reads oddly out of context. Pizzagate's 'pizza' lexicon had already been publicised, so any overlap looks significant to believers.",
+      "falsifiableBy": "Reading each mention in context. Mother Jones and Snopes found food, stock trades, menus, a youth-soccer party and photos of literal pizza and grape soda. Any document showing a coded use would support the claim.",
+      "evidence": [
+        {
+          "id": "pz_claim_epstein_confirms_pizzagate_ev1",
+          "sourceId": "src_ep_motherjones_pizza_2026",
+          "direction": "for",
+          "relevance": 0.2,
+          "note": "Documents that the claim is circulating (Carlson, Rogan, Boebert) and that food chat was 'overlaid with' medication coordination. (paras 4-6 and Fisch section)"
+        },
+        {
+          "id": "pz_claim_epstein_confirms_pizzagate_ev2",
+          "sourceId": "src_ep_motherjones_pizza_2026",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "'Fisch shared photos of the food he mentioned throughout, including one of literal pizza and actual grape soda.' (Fisch section)"
+        },
+        {
+          "id": "pz_claim_epstein_confirms_pizzagate_ev3",
+          "sourceId": "src_ep_snopes_vance_2026",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "Rated False; 'No credible evidence shows that anyone named in the documents used the words \"pizza\" or \"grape soda\"' as code. (Claim/Rating box; 'In short' para.)"
         }
       ]
     }

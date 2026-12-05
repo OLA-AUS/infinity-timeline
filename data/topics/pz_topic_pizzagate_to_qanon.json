@@ -24,7 +24,12 @@
     "pz_pew_qanon_poll",
     "pz_facebook_qanon_ban",
     "pz_youtube_conspiracy_policy",
-    "pz_welch_death"
+    "pz_welch_death",
+    "pz_8chan_move",
+    "pz_reddit_cbts_ban_2018",
+    "pz_tiktok_pizzagate_revival_2020",
+    "pz_tiktok_hashtag_block",
+    "pz_savethechildren_hashtag_2020"
   ],
   "claims": [
     {
@@ -84,6 +89,20 @@
           "direction": "for",
           "relevance": 0.3,
           "note": "20% described QAnon as about child abuse/trafficking. (fact 4)"
+        },
+        {
+          "id": "pz_claim_qanon_roots_pizzagate_ev4",
+          "sourceId": "src_pz_nbc_three_qanon_2018",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'The anons', the earliest Q amplifier had produced Pizzagate videos"
+        },
+        {
+          "id": "pz_claim_qanon_roots_pizzagate_ev5",
+          "sourceId": "src_pz_firstmonday_normiefication_2020",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Introduction, 'Big Budget Sequel to Pizzagate' framing; QAnon subsumes predecessor's elements"
         }
       ]
     },
@@ -185,6 +204,155 @@
           "direction": "for",
           "relevance": 0.9,
           "note": "Stated reason. (intro)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_nbc_early_promoters",
+      "parentClaimId": "pz_claim_qanon_roots_pizzagate",
+      "stance": "supports",
+      "text": "NBC News reported that QAnon's early spread traces to three promoters: YouTuber Tracy Diaz and 4chan moderators Coleman Rogers ('Pamphlet Anon') and Paul Furber ('BaruchtheScribe'). They moved discussion to Reddit and solicited donations; Diaz had earlier made videos on Pizzagate.",
+      "claimant": {
+        "id": "claimant_nbc_news_brandy_zadrozny_ben_collins",
+        "name": "NBC News (Brandy Zadrozny, Ben Collins)",
+        "kind": "publication",
+        "description": "U.S. broadcast news organisation",
+        "source": "src_pz_nbc_three_qanon_2018"
+      },
+      "madeAt": 2018,
+      "steelman": "Based on YouTube videos, Reddit archives, blog posts, Furber's own email confirmation and public records. The claim concerns amplification and monetisation, not authorship: NBC says there is no direct proof any of them wrote Q.",
+      "falsifiableBy": "Archived records showing that large-scale Q discussion on Reddit or YouTube predates the three people's activity, or showing that they did not solicit donations.",
+      "evidence": [
+        {
+          "id": "pz_claim_nbc_early_promoters_ev1",
+          "sourceId": "src_pz_nbc_three_qanon_2018",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Diaz's 3 Nov 2017 video; CBTS_Stream; Patreon/PayPal appeals; Diaz had covered 'pizzagate'. (sections 'The anons' and 'Building a movement')"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_qanon_subsumes_pizzagate",
+      "parentClaimId": "pz_claim_qanon_roots_pizzagate",
+      "stance": "supports",
+      "text": "Scholarship describes QAnon as emerging on 4chan/pol/ like Pizzagate and absorbing Pizzagate's conspiratorial elements.",
+      "claimant": {
+        "id": "claimant_first_monday_tracing_normiefication",
+        "name": "First Monday ('Tracing normiefication')",
+        "kind": "publication",
+        "description": "Peer-reviewed internet-studies journal",
+        "source": "src_pz_firstmonday_normiefication_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Both narratives were built on the same board with the same 'general thread' technique (Tuters 2018). Both accuse Democratic elites of child abuse. Early Q promoters came from Pizzagate content (NBC).",
+      "falsifiableBy": "Content analysis showing little thematic or personnel overlap between Pizzagate and early Q communities.",
+      "evidence": [
+        {
+          "id": "pz_claim_qanon_subsumes_pizzagate_ev1",
+          "sourceId": "src_pz_firstmonday_normiefication_2020",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'QAnon subsumes many conspiratorial elements already present in its predecessor'. (Introduction, para. 2)"
+        },
+        {
+          "id": "pz_claim_qanon_subsumes_pizzagate_ev2",
+          "sourceId": "src_pz_tuters_2018",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Pizzagate built on /pol/ over 25 hours from 3 Nov 2016. (Introduction; 'Grammatised Collective Action')"
+        },
+        {
+          "id": "pz_claim_qanon_subsumes_pizzagate_ev3",
+          "sourceId": "src_pz_evans_rothschild_review_2021",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Reviewer summarising Rothschild: Q's narrative 'was very similar to Pizzagate'. (paras 8-9)"
+        },
+        {
+          "id": "pz_claim_qanon_subsumes_pizzagate_ev4",
+          "sourceId": "src_pz_nbc_three_qanon_2018",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Diaz's earlier Pizzagate videos. ('The anons')"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_uscinski_no_rise",
+      "parentClaimId": "pz_claim_qanon_roots_pizzagate",
+      "stance": "refines",
+      "text": "Qualification: belief in conspiracy theories, QAnon included, has not measurably increased over time, so the visible online spread from Pizzagate to QAnon should not be read as rising belief.",
+      "claimant": {
+        "id": "claimant_joseph_uscinski",
+        "name": "Joseph Uscinski",
+        "kind": "person",
+        "description": "Political scientist, University of Miami",
+        "source": "src_pz_uscinski_plos_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "Repeated survey measures across decades and countries capture belief directly, whereas platform engagement counts capture visibility, which journalists and lawmakers may mistake for adoption. First Monday makes the same distinction between spread and belief.",
+      "falsifiableBy": "Repeated probability-sample surveys showing statistically significant growth in QAnon or Pizzagate-type beliefs over comparable periods.",
+      "evidence": [
+        {
+          "id": "pz_claim_uscinski_no_rise_ev1",
+          "sourceId": "src_pz_uscinski_plos_2022",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Frames the paper against the view that 'beliefs in conspiracy theories are increasing'. Results not read by me (see SUBAGENT-REPORTED). (PMC front matter/description)"
+        },
+        {
+          "id": "pz_claim_uscinski_no_rise_ev2",
+          "sourceId": "src_pz_firstmonday_normiefication_2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'normiefication does not necessarily signify a wider acceptance of fringe ideas'. ('Normiefication' section)"
+        },
+        {
+          "id": "pz_claim_uscinski_no_rise_ev3",
+          "sourceId": "src_pz_nyt_tiktok_2020",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "June 2020 engagement of more than 800,000 (Facebook) and nearly 600,000 (Instagram), against 512,000 and 93,000 in December 2016. This measures engagement, not belief. (para. on CrowdTangle)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_revival_less_partisan",
+      "parentClaimId": "pz_claim_qanon_roots_pizzagate",
+      "stance": "refines",
+      "text": "The NYT reported that the 2020 Pizzagate revival had morphed: it no longer centred on Clinton, took on 'less of a political bent', and targeted a broad 'global elite' of celebrities and businesspeople.",
+      "claimant": {
+        "id": "claimant_the_new_york_times_cecilia_kang_sheera_frenkel",
+        "name": "The New York Times (Cecilia Kang, Sheera Frenkel)",
+        "kind": "publication",
+        "description": "U.S. newspaper",
+        "source": "src_pz_nyt_tiktok_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "New targets named in 2020 include Bieber, Gates, DeGeneres, Winfrey and Teigen, and spread reached Italy, Brazil and Turkey. Teen TikTok users, not 2016's right-wing forums, drove much of the activity.",
+      "falsifiableBy": "Content analysis of 2020 #PizzaGate posts showing that Clinton and Democratic targets still dominated.",
+      "evidence": [
+        {
+          "id": "pz_claim_revival_less_partisan_ev1",
+          "sourceId": "src_pz_nyt_tiktok_2020",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'PizzaGate no longer focuses on Clinton and has taken on less of a political bent.' (paras 6-7)"
+        },
+        {
+          "id": "pz_claim_revival_less_partisan_ev2",
+          "sourceId": "src_pz_politifact_stc_2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Viral posts listed the Clintons alongside Oprah and Bieber. (opening paras)"
+        },
+        {
+          "id": "pz_claim_revival_less_partisan_ev3",
+          "sourceId": "src_pz_politifact_stc_2020",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "The QAnon and Pizzagate theories had used #SaveTheChildren 'since at least early 2017', showing continuity with the original movement. ('If your time is short')"
         }
       ]
     }

@@ -17,7 +17,11 @@
     "pz_netyksho_indictment",
     "pz_trump_helsinki",
     "pz_ssci_vol5",
-    "pz_fox_rich_settlement"
+    "pz_fox_rich_settlement",
+    "pz_gru_big_archive_transfer",
+    "pz_wasserman_schultz_resigns",
+    "pz_wikileaks_seth_rich_reward",
+    "pz_pilger_assange_interview"
   ],
   "claims": [
     {
@@ -40,6 +44,13 @@
           "direction": "for",
           "relevance": 0.7,
           "note": "Verified email 2986: \"we can verify this email and most of the rest\". The pizza emails were not individually checked. (body)"
+        },
+        {
+          "id": "pz_claim_emails_authentic_ev2",
+          "sourceId": "src_pz_mueller_vol1_2019",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Vol. I p.48, 'over 50,000 documents stolen from Podesta's personal email account' in 33 tranches, 7 Oct-7 Nov 2016"
         }
       ]
     },
@@ -91,6 +102,13 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "Russia 'vehemently denied'. (para 4)"
+        },
+        {
+          "id": "pz_claim_gru_hacked_podesta_ev6",
+          "sourceId": "src_pz_mueller_vol1_2019",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Vol. I pp.36-37 and p.48, GRU accessed Podesta's account; last released Podesta email dated 21 Mar 2016, two days after the spearphish"
         }
       ]
     },
@@ -123,6 +141,13 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "Kremlin denial. (para 3)"
+        },
+        {
+          "id": "pz_claim_usic_confident_oct2016_ev3",
+          "sourceId": "src_pz_mueller_vol1_2019",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Vol. I p.7, quotes the 7 Oct DHS/ODNI statement; Podesta release came 'less than an hour' after the Access Hollywood video"
         }
       ]
     },
@@ -179,7 +204,7 @@
           "sourceId": "src_pz_ssci_vol5_stmt_2020",
           "direction": "for",
           "relevance": 1,
-          "note": "'very likely knew'. (Key Findings)"
+          "note": "'very likely knew'. (Key Findings) Also: Key Findings bullet 2, 'very likely knew it was assisting a Russian intelligence influence effort'"
         },
         {
           "id": "pz_claim_ssci_wikileaks_knew_ev2",
@@ -226,6 +251,13 @@
           "direction": "against",
           "relevance": 0.8,
           "note": "Persona attributed to the GRU. (Key Judgments)"
+        },
+        {
+          "id": "pz_claim_guccifer_lone_hacker_ev3",
+          "sourceId": "src_pz_mueller_vol1_2019",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "Vol. I p.42, first Guccifer 2.0 post attributed the hack to 'a lone Romanian hacker' after GRU officers searched the same phrases"
         }
       ]
     },
@@ -265,6 +297,20 @@
           "direction": "against",
           "relevance": 0.8,
           "note": "'very likely knew'. (Key Findings)"
+        },
+        {
+          "id": "pz_claim_assange_not_state_ev4",
+          "sourceId": "src_pz_mueller_vol1_2019",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "Vol. I pp.46 and 48, big-archive transfer; WikiLeaks statements 'dissembling about the source'"
+        },
+        {
+          "id": "pz_claim_assange_not_state_ev5",
+          "sourceId": "src_pz_rt_pilger_2016",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'Russian government not the source' section, replaces the Murray relay as the primary evidence for Assange's position"
         }
       ]
     },
@@ -368,6 +414,13 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Mueller: Russian-linked hackers. (para 6)"
+        },
+        {
+          "id": "pz_claim_murray_insider_leak_ev4",
+          "sourceId": "src_pz_mueller_vol1_2019",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Vol. I pp.48-49, file-transfer evidence discredits the claims; Assange's 'inside job' remark reported. Also for, 0.3, p.47, 'cannot rule out' intermediaries who visited in summer 2016"
         }
       ]
     },
@@ -400,6 +453,13 @@
           "direction": "against",
           "relevance": 0.7,
           "note": "Alleged GRU transfer. (para 47)"
+        },
+        {
+          "id": "pz_claim_seth_rich_leaker_ev3",
+          "sourceId": "src_pz_mueller_vol1_2019",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "Vol. I p.48, 'implied falsely that he had been the source'"
         }
       ]
     },
@@ -514,6 +574,116 @@
           "direction": "for",
           "relevance": 0.8,
           "note": "Hedged acceptance. (Washington)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_assange_own_denial_2016",
+      "parentClaimId": "pz_claim_assange_not_state",
+      "stance": "refines",
+      "text": "In his own words, Julian Assange denied that the Russian government was the source of WikiLeaks' 2016 Clinton-related publications.",
+      "claimant": {
+        "id": "claimant_julian_assange",
+        "name": "Julian Assange",
+        "kind": "person",
+        "description": "WikiLeaks founder and editor",
+        "source": "src_pz_rt_pilger_2016"
+      },
+      "madeAt": 2016,
+      "steelman": "WikiLeaks normally neither confirms nor denies sources, so an explicit denial is costly if false. The Special Counsel itself 'cannot rule out' a transfer through intermediaries (p.47). Read narrowly, 'the Russian government is not the source' could be technically true if the immediate supplier was a persona or cut-out rather than a state official.",
+      "falsifiableBy": "Records of the material passing from Russian-government-controlled accounts to WikiLeaks, such as the 14 Jul 2016 Guccifer 2.0 'big archive' email (Mueller p.46), or an independent forensic chain showing a non-state origin.",
+      "evidence": [
+        {
+          "id": "pz_claim_assange_own_denial_2016_ev1",
+          "sourceId": "src_pz_rt_pilger_2016",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Assange: 'That is false; we can say that the Russian government is not the source.' (section 'Russian government not the source of Clinton leaks')"
+        },
+        {
+          "id": "pz_claim_assange_own_denial_2016_ev2",
+          "sourceId": "src_pz_mueller_vol1_2019",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "'GRU officers used a Guccifer 2.0 email account to send WikiLeaks an email bearing the subject \"big archive\"'. (Vol. I p.46) Also: File-transfer evidence 'discredit[s] WikiLeaks's claims about the source of material that it posted'. (Vol. I p.48, section III.B.3.d)"
+        },
+        {
+          "id": "pz_claim_assange_own_denial_2016_ev3",
+          "sourceId": "src_pz_ssci_vol5_stmt_2020",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "WikiLeaks 'very likely knew it was assisting a Russian intelligence influence effort'. (Key Findings, bullet 2)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_mueller_gru_transfer",
+      "parentClaimId": "pz_claim_assange_not_state",
+      "stance": "opposes",
+      "text": "The Special Counsel found that the GRU, posing as Guccifer 2.0 and DCLeaks, transferred stolen DNC and Podesta documents to WikiLeaks, including a DNC archive sent on 14 Jul 2016.",
+      "claimant": {
+        "id": "claimant_special_counsel_s_office_robert_s_mueller_iii",
+        "name": "Special Counsel's Office (Robert S. Mueller III)",
+        "kind": "institution",
+        "description": "U.S. DOJ Special Counsel investigating 2016 Russian interference",
+        "source": "src_pz_mueller_vol1_2019"
+      },
+      "madeAt": 2019,
+      "steelman": "The finding rests on grand-jury evidence: an email titled 'big archive' carrying an encrypted 'wk dnc link1.txt.gpg' file, and WikiLeaks' 18 Jul DM confirming it had 'the 1Gb or so archive'. A release followed four days later. It agrees with the Netyksho indictment and with SSCI Vol. 5.",
+      "falsifiableBy": "Showing that the archive WikiLeaks published differs from what the GRU sent, or authenticated evidence of a separate non-GRU supplier. Mueller notes that an earlier GRU attempt on 29 Jun appears to have been undelivered.",
+      "evidence": [
+        {
+          "id": "pz_claim_mueller_gru_transfer_ev1",
+          "sourceId": "src_pz_mueller_vol1_2019",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "14 Jul email 'big archive'; 18 Jul DM confirming receipt; 22 Jul release. (Vol. I p.46)"
+        },
+        {
+          "id": "pz_claim_mueller_gru_transfer_ev2",
+          "sourceId": "src_pz_ssci_vol5_stmt_2020",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Bipartisan committee finding consistent with the transfer. (Key Findings, bullet 2)"
+        },
+        {
+          "id": "pz_claim_mueller_gru_transfer_ev3",
+          "sourceId": "src_pz_rt_pilger_2016",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Assange's denial (an interested party). (section 'Russian government not the source')"
+        },
+        {
+          "id": "pz_claim_mueller_gru_transfer_ev4",
+          "sourceId": "src_pz_mueller_vol1_2019",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Self-qualification: 'cannot rule out that stolen documents were transferred to WikiLeaks through intermediaries'. Concerns route, not origin. (Vol. I p.47)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_mueller_rich_false",
+      "parentClaimId": "pz_claim_seth_rich_leaker",
+      "stance": "opposes",
+      "text": "The Special Counsel concluded that statements by Assange and WikiLeaks about Seth Rich falsely implied he was the source of the stolen DNC emails.",
+      "claimant": {
+        "id": "claimant_special_counsel_s_office_robert_s_mueller_iii",
+        "name": "Special Counsel's Office (Robert S. Mueller III)",
+        "kind": "institution",
+        "description": "U.S. DOJ Special Counsel",
+        "source": "src_pz_mueller_vol1_2019"
+      },
+      "madeAt": 2019,
+      "steelman": "The documented GRU-to-WikiLeaks transfer (p.46) leaves no evidentiary room for a DNC-insider source of the same archive. WikiLeaks' reward offer and Assange's remarks pointed toward Rich without asserting it, which the report treats as dissembling.",
+      "falsifiableBy": "Authenticated evidence that Rich transmitted DNC data to WikiLeaks, such as communications or transfer logs.",
+      "evidence": [
+        {
+          "id": "pz_claim_mueller_rich_false_ev1",
+          "sourceId": "src_pz_mueller_vol1_2019",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'The statements about Rich implied falsely that he had been the source of the stolen DNC emails.' (Vol. I p.48) Also: The DNC archive was transferred by GRU officers via the Guccifer 2.0 persona. (Vol. I p.46)"
         }
       ]
     }

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_wasserman_schultz_resigns",
+  "title": "Debbie Wasserman Schultz announces she will step down as DNC chair",
+  "summary": "Two days after WikiLeaks released DNC emails, DNC chair Debbie Wasserman Schultz announced on 24 Jul 2016 that she would step down after the convention. Donna Brazile was named interim chair.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.560109,
+    "latest": 2016.562842,
+    "best": 2016.561475,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_npr_dws_2016"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_hack_leak"
+  ],
+  "dateNote": "NPR, 24 Jul 2016.",
+  "tags": [
+    "DNC",
+    "resignation",
+    "email leak"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

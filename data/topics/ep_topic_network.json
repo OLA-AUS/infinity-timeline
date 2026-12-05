@@ -488,8 +488,8 @@
           "id": "ep_claim_grape_soda_code_ev3",
           "sourceId": "src_ep_snopes_vance_2026",
           "direction": "against",
-          "relevance": 0.7,
-          "note": "Rated 'False'. Fisch's messages included photos of actual pizza and grape soda (EFTA01616226). (rating)"
+          "relevance": 0.9,
+          "note": "Rated 'False'. Fisch's messages included photos of actual pizza and grape soda (EFTA01616226). (rating) Also: rating box, rated False"
         }
       ]
     },
@@ -513,8 +513,8 @@
           "id": "ep_claim_grape_soda_food_ev1",
           "sourceId": "src_ep_snopes_vance_2026",
           "direction": "for",
-          "relevance": 0.7,
-          "note": "'No credible evidence shows that anyone named ... used the words ... to refer to anything other than food.' (para 5)"
+          "relevance": 0.9,
+          "note": "'No credible evidence shows that anyone named ... used the words ... to refer to anything other than food.' (para 5) Also: Fisch para., photos of actual pizza and grape soda"
         },
         {
           "id": "ep_claim_grape_soda_food_ev2",
@@ -522,6 +522,13 @@
           "direction": "against",
           "relevance": 0.2,
           "note": "Describes the mentions as 'literal, figurative, or just plain strange'. A weak counterpoint. (intro)"
+        },
+        {
+          "id": "ep_claim_grape_soda_food_ev3",
+          "sourceId": "src_ep_motherjones_pizza_2026",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Fisch section, literal pizza and grape soda photos"
         }
       ]
     },

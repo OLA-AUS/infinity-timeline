@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_reddit_cbts_ban_2018",
+  "title": "Reddit shuts down CBTS_Stream",
+  "summary": "Reddit closed the QAnon board CBTS_Stream, which NBC said 'boasted some 20,000 subscribers', for 'encouraging or inciting violence and posting personal and confidential information', and banned its moderators. This was a platform decision; no government action is reported.",
+  "field": "technology",
+  "date": {
+    "earliest": 2018.161644,
+    "latest": 2018.246575,
+    "best": 2018.20411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_pz_nbc_three_qanon_2018"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "dateNote": "NBC says only 'In March'. A more exact date of 14 Mar 2018 comes from Aliapoulios, Papasavva et al., 'The Gospel According to Q' (ICWSM; arXiv 2101.08750), which says the board 'eventually ceases on March 14th 2018, when it was banned by Reddit for inciting violence' and cites the Daily Dot (Wyrich, 15 Mar 2018). That wording is from the enricher's search extract and was not opened by me, so precision stays at month.",
+  "tags": [
+    "QAnon",
+    "Reddit",
+    "platform moderation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

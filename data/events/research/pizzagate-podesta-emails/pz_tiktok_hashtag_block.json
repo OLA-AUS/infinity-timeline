@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_tiktok_hashtag_block",
+  "title": "TikTok removes the #PizzaGate hashtag",
+  "summary": "TikTok removed the #PizzaGate hashtag and all content searchable with the term, saying it violated its guidelines. This was the platform's own choice; no government request is reported.",
+  "field": "technology",
+  "date": {
+    "earliest": 2020.478142,
+    "latest": 2020.480874,
+    "best": 2020.479508,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_nyt_tiktok_2020"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "dateNote": "Derived date. The NYT text of 27 Jun 2020 says 'Wednesday', which is 24 Jun 2020. That sentence comes from the search extract of this URL; the loaded body was cut off before it. The subagent reports that Paul Bleakley, 'Panic, pizza and mainstreaming the alt-right…', Current Sociology 71(3): 509–525 (online 29 Jul 2021; doi 10.1177/00113921211034896), dates the ban to 24 June 2020. The enricher confirmed the citation: a thematic analysis of 767 tweets, including '168 posts in the days around the TikTok ban', citing Ovide (NYT, 29 Jun 2020). The 24 June passage itself remains unverified and was not opened by me.",
+  "tags": [
+    "TikTok",
+    "platform moderation",
+    "hashtag ban"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}
