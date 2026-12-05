@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_asmongold_twitch_suspension_2024",
+  "title": "Twitch suspends Asmongold's zackrawrr account",
+  "summary": "Twitch suspended his zackrawrr account the day after the stream. Journalist Rod Breslau's sources gave the length as 14 days; Twitch told IGN only that it acts on guideline violations, 'including our hateful conduct policy'. He first replied on X: 'my bad'.",
+  "field": "technology",
+  "date": {
+    "earliest": 2024.786885,
+    "latest": 2024.789617,
+    "best": 2024.788251,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_kotaku_asmon_2024",
+      "src_ocm_pcgamer_asmon_2024",
+      "src_ocm_wiki_asmongold"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_asmongold_palestine",
+    "ocm_topic_deplatforming"
+  ],
+  "dateNote": "Kotaku updated its story on 15 Oct 2024 with the 14-day figure from Rod Breslau's sources; Twitch did not state the length.",
+  "tags": [
+    "asmongold",
+    "twitch",
+    "platform_action",
+    "suspension"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

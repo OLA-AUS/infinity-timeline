@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_asmongold_twitch_start",
+  "title": "Asmongold active as a Twitch streamer",
+  "summary": "Zack, known online as Asmongold, is listed as active on Twitch from 2014 and on YouTube from 2008, first as a World of Warcraft streamer.",
+  "field": "culture",
+  "date": {
+    "earliest": 2014,
+    "latest": 2015,
+    "best": 2014.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ocm_wiki_asmongold"
+    ]
+  },
+  "topicIds": [],
+  "place": "Austin, Texas, US",
+  "dateNote": "Infobox 'years active'; exact first stream not given.",
+  "tags": [
+    "asmongold",
+    "twitch",
+    "youtube"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

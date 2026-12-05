@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_asmongold_2m_followers",
+  "title": "Asmongold passes 2 million Twitch followers",
+  "summary": "By August 2021 he was one of Twitch's largest streamers with over 2 million followers.",
+  "field": "culture",
+  "date": {
+    "earliest": 2021.580822,
+    "latest": 2021.665753,
+    "best": 2021.623288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ocm_wiki_asmongold"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_reach"
+  ],
+  "dateNote": "Figure as reported by Wikipedia's cited source, not Twitch directly.",
+  "tags": [
+    "asmongold",
+    "audience"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

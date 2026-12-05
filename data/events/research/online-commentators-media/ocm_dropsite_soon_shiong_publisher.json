@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_dropsite_soon_shiong_publisher",
+  "title": "Nika Soon-Shiong named Drop Site publisher",
+  "summary": "In September 2025 Grim announced Nika Soon-Shiong, daughter of Los Angeles Times owner Patrick Soon-Shiong, as Drop Site's publisher.",
+  "field": "economics",
+  "date": {
+    "earliest": 2025.665753,
+    "latest": 2025.747945,
+    "best": 2025.706849,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ocm_wiki_drop_site"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_funding"
+  ],
+  "dateNote": "Any financial stake not disclosed in sources read.",
+  "tags": [
+    "drop_site",
+    "ownership"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

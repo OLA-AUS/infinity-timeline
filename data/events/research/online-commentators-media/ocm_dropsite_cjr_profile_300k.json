@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_dropsite_cjr_profile_300k",
+  "title": "CJR: Drop Site passes 300,000 subscribers",
+  "summary": "CJR reported Drop Site had more than 300,000 subscribers, about 9,000 paying, with eight remote staff. In CJR's words, 'Subscribers and individual donors account for a bit more than half of Drop Site's revenue; the rest comes from foundation grants.'",
+  "field": "economics",
+  "date": {
+    "earliest": 2025.10137,
+    "latest": 2025.10411,
+    "best": 2025.10274,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_cjr_2025"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_funding",
+    "ocm_topic_reach"
+  ],
+  "dateNote": "Figures supplied by Drop Site to CJR.",
+  "tags": [
+    "drop_site",
+    "audience",
+    "funding"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

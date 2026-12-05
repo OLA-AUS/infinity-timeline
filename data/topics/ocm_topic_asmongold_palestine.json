@@ -1,0 +1,85 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "ocm_topic_asmongold_palestine",
+  "title": "Asmongold's Palestine remarks and Twitch enforcement",
+  "question": "Were Asmongold's remarks about Palestinians and migrants racist, and did his apology hold?",
+  "summary": "Whether the Oct 2024 remarks were racist, how Twitch enforced its rules, and whether his apology held.",
+  "eventIds": [
+    "ocm_asmongold_palestine_remarks",
+    "ocm_asmongold_twitch_suspension_2024",
+    "ocm_asmongold_apology_steps_back",
+    "ocm_asmongold_ceuta_suspension_2026",
+    "ocm_asmongold_april_2026_ban"
+  ],
+  "claims": [
+    {
+      "id": "ocm_claim_asmongold_racist",
+      "text": "Asmongold's 14 October 2024 remarks about Palestinians expressed racist attitudes.",
+      "claimant": {
+        "id": "claimant_pc_gamer",
+        "name": "PC Gamer",
+        "kind": "publication",
+        "description": "Gaming publication; quoted via Wikipedia.",
+        "source": "src_ocm_pcgamer_asmon_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Calling an entire people 'terrible people' from 'an inferior culture' assigns moral inferiority by group identity, the core of ethnic prejudice, and Twitch acted under its hateful-conduct rules.",
+      "falsifiableBy": "Full stream context showing the words targeted only Hamas or a named policy rather than Palestinians as a people.",
+      "evidence": [
+        {
+          "id": "ocm_claim_asmongold_racist_ev1",
+          "sourceId": "src_ocm_pcgamer_asmon_2024",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Quotes the stream; calls it a racist tirade. (body)"
+        },
+        {
+          "id": "ocm_claim_asmongold_racist_ev2",
+          "sourceId": "src_ocm_wiki_asmongold",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Quotes 'terrible people' and 'an inferior culture'; 14-day ban for hateful conduct. (2024 section) Also: His own apology calls his recent self 'mean-spirited ... callous'. (2024 section)"
+        }
+      ]
+    },
+    {
+      "id": "ocm_claim_asmongold_devolving",
+      "parentClaimId": "ocm_claim_asmongold_racist",
+      "stance": "refines",
+      "text": "The remarks reflected a period of personal decline, not a considered view; he apologised and stepped away from leadership.",
+      "claimant": {
+        "id": "claimant_asmongold",
+        "name": "Asmongold",
+        "kind": "person",
+        "description": "Streamer, OTK co-founder.",
+        "source": "src_ocm_wiki_asmongold"
+      },
+      "madeAt": 2024,
+      "steelman": "He apologised twice, said no one deserves to have their life destroyed, stepped back from OTK and Starforge, and took a break, which are costly signals of contrition.",
+      "falsifiableBy": "Repeat group-based remarks with no apology after Oct 2024.",
+      "evidence": [
+        {
+          "id": "ocm_claim_asmongold_devolving_ev1",
+          "sourceId": "src_ocm_wiki_asmongold",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'slowly devolving' apology; stepped down from leadership. (2024 section)"
+        },
+        {
+          "id": "ocm_claim_asmongold_devolving_ev2",
+          "sourceId": "src_ocm_wiki_asmongold",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Aug 2026 14-day ban over Ceuta migrants; refused to apologise. (2026 section) Also: Media Matters (Jul 2026) quotes his goal to 'radicalize people as much as possible'. (Political views)"
+        },
+        {
+          "id": "ocm_claim_asmongold_devolving_ev3",
+          "sourceId": "src_ocm_kotaku_asmon_2026",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Aug 2026: \"I apologize for absolutely nothing.\" (body)"
+        }
+      ]
+    }
+  ]
+}

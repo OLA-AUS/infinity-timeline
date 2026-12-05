@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_otk_founded",
+  "title": "One True King (OTK) founded",
+  "summary": "OTK Media Inc. was formed on 11 October 2020 by Asmongold, Mizkif, Esfand, Rich Campbell and Tips Out as a creator-owned media company in Austin. Wikipedia notes it lacked major corporate backing, unlike traditional esports teams.",
+  "field": "culture",
+  "date": {
+    "earliest": 2020.775956,
+    "latest": 2020.778689,
+    "best": 2020.777322,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_wiki_otk",
+      "src_ocm_wiki_asmongold"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "ocm_starforge_launch",
+      "type": "led_to",
+      "note": "Starforge launched as an OTK company.",
+      "sources": [
+        "src_ocm_wiki_asmongold"
+      ]
+    }
+  ],
+  "place": "Austin, Texas, US",
+  "tags": [
+    "asmongold",
+    "otk",
+    "ownership"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

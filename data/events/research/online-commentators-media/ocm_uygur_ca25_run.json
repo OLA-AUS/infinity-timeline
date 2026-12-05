@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_uygur_ca25_run",
+  "title": "Uygur runs for California's 25th district",
+  "summary": "Uygur ran unsuccessfully as a Democrat in both the special and regular 2020 elections for CA-25 on a Medicare for All, Green New Deal and anti-Citizens United platform.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020,
+    "latest": 2021,
+    "best": 2020.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ocm_wiki_uygur",
+      "src_ocm_iatse_2020"
+    ]
+  },
+  "topicIds": [],
+  "place": "California, US",
+  "tags": [
+    "tyt",
+    "uygur",
+    "election"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_bp_1m_subscribers",
+  "title": "Breaking Points passes 1 million YouTube subscribers",
+  "summary": "Breaking Points reached one million YouTube subscribers in 2023.",
+  "field": "culture",
+  "date": {
+    "earliest": 2023,
+    "latest": 2024,
+    "best": 2023.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ocm_wiki_enjeti"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_reach"
+  ],
+  "tags": [
+    "breaking_points",
+    "audience"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_instagram_removes_dropsite_interview",
+  "title": "Instagram removes Democracy Now! clip of Scahill on Hamas interviews",
+  "summary": "Instagram took down Democracy Now! Gaza posts, including Amy Goodman's interview with Scahill about his Hamas interviews. Its notice cited 'symbols, praise, or support of people and organizations we define as dangerous'.",
+  "field": "technology",
+  "date": {
+    "earliest": 2024.497268,
+    "latest": 2024.581967,
+    "best": 2024.539617,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ocm_wiki_drop_site"
+    ]
+  },
+  "topicIds": [
+    "ocm_topic_dropsite_sources",
+    "ocm_topic_deplatforming"
+  ],
+  "dateNote": "Wikipedia gives 8 July 2024; ordering relative to the 9 July article is unclear. Drop Site's reply not located.",
+  "tags": [
+    "drop_site",
+    "instagram",
+    "platform_action",
+    "removal"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}

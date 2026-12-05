@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ocm_bp_hosts_leave_rising",
+  "title": "Krystal Ball and Saagar Enjeti leave The Hill's Rising",
+  "summary": "On 28 May 2021 Ball and Enjeti announced they were leaving The Hill's Rising, citing subtle corporate pressure and bureaucracy.",
+  "field": "culture",
+  "date": {
+    "earliest": 2021.40274,
+    "latest": 2021.405479,
+    "best": 2021.40411,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ocm_wiki_breaking_points"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "ocm_bp_launch",
+      "type": "led_to",
+      "note": "Hosts left Rising to go independent.",
+      "sources": [
+        "src_ocm_wiki_breaking_points"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., US",
+  "tags": [
+    "breaking_points",
+    "rising"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "online-commentators-media",
+    "researchedAt": "2026-12-05"
+  }
+}
