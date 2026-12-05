@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_first_q_post",
+  "title": "QAnon emerges on 4chan",
+  "summary": "NBC News reported that QAnon 'first gained traction' online in October 2017 and 'draws its roots from Pizzagate'.",
+  "field": "culture",
+  "date": {
+    "earliest": 2017.747945,
+    "latest": 2017.832877,
+    "best": 2017.790411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_pz_cnbc_twitter_2020"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "place": "Online (4chan /pol/)",
+  "dateNote": "The ADL backgrounder 'QAnon' (NOT OPENED by me; enricher snippet) dates the first post to 28 Oct 2017 on 4chan /pol/. It counts 4,953 Q posts up to 8 Dec 2020. The move to 8chan/8kun was not covered.",
+  "tags": [
+    "qanon",
+    "origin"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

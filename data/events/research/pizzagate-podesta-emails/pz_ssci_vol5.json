@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_ssci_vol5",
+  "title": "Senate Intelligence Committee Russia report, Vol. 5",
+  "summary": "The final volume found WikiLeaks 'very likely knew it was assisting a Russian intelligence influence effort'. It also found 'irrefutable evidence of Russian meddling'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.628415,
+    "latest": 2020.631148,
+    "best": 2020.629781,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_ssci_vol5_stmt_2020"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_hack_leak"
+  ],
+  "place": "Washington, D.C.",
+  "tags": [
+    "senate",
+    "wikileaks"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

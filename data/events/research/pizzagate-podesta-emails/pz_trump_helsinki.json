@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_trump_helsinki",
+  "title": "Trump at Helsinki on attribution, then correction",
+  "summary": "On 16 Jul 2018 Trump said 'I don't see any reason why it would be' Russia. On 17 Jul he said he meant 'wouldn't' and accepted the IC conclusion.",
+  "field": "politics",
+  "date": {
+    "earliest": 2018.536986,
+    "latest": 2018.539726,
+    "best": 2018.538356,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_politifact_helsinki_2018"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_hack_leak"
+  ],
+  "links": [
+    {
+      "to": "pz_netyksho_indictment",
+      "type": "response_to",
+      "note": "Trump cited Putin's offer about 'the 12 people'.",
+      "sources": [
+        "src_pz_politifact_helsinki_2018"
+      ]
+    }
+  ],
+  "place": "Helsinki; Washington, D.C.",
+  "tags": [
+    "trump"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

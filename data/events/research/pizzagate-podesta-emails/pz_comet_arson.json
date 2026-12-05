@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_comet_arson",
+  "title": "Arson at Comet Ping Pong",
+  "summary": "On 23 Jan 2019 a man set the back-bar curtains alight with lighter fluid while diners, including children, were inside; staff put the fire out and no one was hurt. The convicted defendant, Ryan Jaselskis, later pleaded guilty; prosecutors stated no motive.",
+  "field": "culture",
+  "date": {
+    "earliest": 2019.060274,
+    "latest": 2019.063014,
+    "best": 2019.061644,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_doj_arson_2020"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "place": "Comet Ping Pong, Washington, D.C.",
+  "tags": [
+    "comet-ping-pong",
+    "arson"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

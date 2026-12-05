@@ -14,7 +14,17 @@
     "pz_comet_shooting",
     "pz_flynn_jr_removed",
     "pz_ppp_poll",
-    "pz_yougov_poll"
+    "pz_yougov_poll",
+    "pz_first_q_post",
+    "pz_comet_arson",
+    "pz_fbi_phoenix_bulletin",
+    "pz_comet_arson_sentence",
+    "pz_wayfair_claim",
+    "pz_twitter_qanon_action",
+    "pz_pew_qanon_poll",
+    "pz_facebook_qanon_ban",
+    "pz_youtube_conspiracy_policy",
+    "pz_welch_death"
   ],
   "claims": [
     {
@@ -37,6 +47,144 @@
           "direction": "for",
           "relevance": 0.8,
           "note": "1,224 registered voters, 6-7 Dec 2016. (question text and crosstab)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_qanon_roots_pizzagate",
+      "text": "QAnon 'draws its roots from Pizzagate'.",
+      "claimant": {
+        "id": "claimant_nbc_news_ben_collins_brandy_zadrozny",
+        "name": "NBC News (Ben Collins, Brandy Zadrozny)",
+        "kind": "publication",
+        "description": "NBC disinformation reporters",
+        "source": "src_pz_cnbc_twitter_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Not stated by the claimant.",
+      "falsifiableBy": "Network analysis showing no overlap between early QAnon and Pizzagate promoters.",
+      "evidence": [
+        {
+          "id": "pz_claim_qanon_roots_pizzagate_ev1",
+          "sourceId": "src_pz_cnbc_twitter_2020",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Also reports 'QAnon and Pizzagate accounts' harassing Teigen. (para 8)"
+        },
+        {
+          "id": "pz_claim_qanon_roots_pizzagate_ev2",
+          "sourceId": "src_pz_youtube_blog_2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Groups the two together. (policy)"
+        },
+        {
+          "id": "pz_claim_qanon_roots_pizzagate_ev3",
+          "sourceId": "src_pz_pew_qanon_2020",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "20% described QAnon as about child abuse/trafficking. (fact 4)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_fbi_qanon_threat",
+      "parentClaimId": "pz_claim_qanon_roots_pizzagate",
+      "stance": "refines",
+      "text": "QAnon is a potential domestic terrorism threat.",
+      "claimant": {
+        "id": "claimant_fbi_field_office_bulletin_per_reports",
+        "name": "FBI (field-office bulletin, per reports)",
+        "kind": "institution",
+        "description": "Bulletin not opened",
+        "source": "src_pz_cnbc_twitter_2020"
+      },
+      "madeAt": 2019,
+      "steelman": "Not stated by the claimant.",
+      "falsifiableBy": "Incident data.",
+      "evidence": [
+        {
+          "id": "pz_claim_fbi_qanon_threat_ev1",
+          "sourceId": "src_pz_cnbc_twitter_2020",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Secondhand. (para 10)"
+        },
+        {
+          "id": "pz_claim_fbi_qanon_threat_ev2",
+          "sourceId": "src_pz_aljazeera_fb_2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Secondhand. (para 7)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_twitter_offline_harm",
+      "text": "QAnon activity is 'coordinated harmful activity' with 'an escalating degree of harm'.",
+      "claimant": {
+        "id": "claimant_twitter",
+        "name": "Twitter",
+        "kind": "institution",
+        "description": "Unnamed spokesperson",
+        "source": "src_pz_cnbc_twitter_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Not stated by the claimant.",
+      "falsifiableBy": "N/A (a stated position).",
+      "evidence": [
+        {
+          "id": "pz_claim_twitter_offline_harm_ev1",
+          "sourceId": "src_pz_cnbc_twitter_2020",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Stated reason; platform choice. (paras 3-5)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_facebook_real_world_harm",
+      "text": "QAnon content is 'tied to different forms of real world harm'.",
+      "claimant": {
+        "id": "claimant_facebook",
+        "name": "Facebook",
+        "kind": "institution",
+        "description": "Blog post via Reuters",
+        "source": "src_pz_aljazeera_fb_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Not stated by the claimant.",
+      "falsifiableBy": "N/A (a stated position).",
+      "evidence": [
+        {
+          "id": "pz_claim_facebook_real_world_harm_ev1",
+          "sourceId": "src_pz_aljazeera_fb_2020",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Cites claims about the wildfires. (paras 5-6)"
+        }
+      ]
+    },
+    {
+      "id": "pz_claim_youtube_justify_violence",
+      "text": "Conspiracy content such as QAnon or Pizzagate is 'used to justify real-world violence'.",
+      "claimant": {
+        "id": "claimant_youtube",
+        "name": "YouTube",
+        "kind": "institution",
+        "description": "Official blog",
+        "source": "src_pz_youtube_blog_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Not stated by the claimant.",
+      "falsifiableBy": "N/A (a stated position).",
+      "evidence": [
+        {
+          "id": "pz_claim_youtube_justify_violence_ev1",
+          "sourceId": "src_pz_youtube_blog_2020",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Stated reason. (intro)"
         }
       ]
     }

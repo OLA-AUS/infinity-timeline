@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_nation_vips_note",
+  "title": "The Nation adds editor's note to VIPS 'leak not hack' article",
+  "summary": "The note said conclusions should have been 'presented as possibilities, not as certainties'. The article was not withdrawn.",
+  "field": "culture",
+  "date": {
+    "earliest": 2017.60274,
+    "latest": 2017.747945,
+    "best": 2017.675342,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_pz_hill_nation_note_2017"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_hack_leak"
+  ],
+  "place": "New York",
+  "dateNote": "Article early Aug 2017; note added on a Friday in early Sept (The Hill).",
+  "tags": [
+    "vips"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

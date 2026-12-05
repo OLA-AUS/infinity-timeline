@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_netyksho_indictment",
+  "title": "Indictment of 12 GRU officers (U.S. v. Netyksho)",
+  "summary": "A DC grand jury charged 12 officers of GRU Units 26165 and 74455 on 11 counts, including staging releases 'to interfere with the 2016 U.S. presidential election'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2018.528767,
+    "latest": 2018.531507,
+    "best": 2018.530137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_doj_netyksho_pr_2018",
+      "src_pz_netyksho_indictment_2018"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_hack_leak"
+  ],
+  "links": [
+    {
+      "to": "pz_podesta_spearphish",
+      "type": "response_to",
+      "note": "The charges cover spearphishing of the chairman.",
+      "sources": [
+        "src_pz_doj_netyksho_pr_2018"
+      ]
+    }
+  ],
+  "place": "Washington, D.C.",
+  "tags": [
+    "indictment",
+    "mueller"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

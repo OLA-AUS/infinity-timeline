@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_youtube_conspiracy_policy",
+  "title": "YouTube bars content targeting people with violence-linked conspiracies",
+  "summary": "YouTube began 'removing more conspiracy theory content used to justify real-world violence', naming 'QAnon or Pizzagate'. It said recommended views to prominent Q channels had 'dropped by over 80% since January 2019'.",
+  "field": "technology",
+  "date": {
+    "earliest": 2020.786885,
+    "latest": 2020.789617,
+    "best": 2020.788251,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_youtube_blog_2020"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "place": "Online",
+  "tags": [
+    "platform-removal",
+    "youtube"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

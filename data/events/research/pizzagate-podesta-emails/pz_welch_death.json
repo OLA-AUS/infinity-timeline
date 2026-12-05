@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_welch_death",
+  "title": "Edgar Maddison Welch shot by police in Kannapolis, NC",
+  "summary": "Police said Welch, a passenger in a car stopped over his felony probation-violation warrant, pointed a handgun at an officer and was shot by two officers. He died two days later. This is the police account; the State Bureau of Investigation is reviewing it.",
+  "field": "culture",
+  "date": {
+    "earliest": 2025.008219,
+    "latest": 2025.010959,
+    "best": 2025.009589,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_npr_welch_2025",
+      "src_pz_salisburypost_welch_2025"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "place": "Kannapolis, North Carolina",
+  "dateNote": "Shot about 10 p.m. on Saturday 4 Jan 2025; died 6 Jan (Kannapolis Police, via the Salisbury Post). The NC State Bureau of Investigation is reviewing the shooting.",
+  "tags": [
+    "welch"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

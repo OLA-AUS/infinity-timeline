@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_wayfair_claim",
+  "title": "Wayfair child-trafficking claim trends",
+  "summary": "QAnon promoters falsely claimed on Twitter, Reddit and TikTok that Wayfair shipped trafficked children. Wayfair was the top US Twitter trend on 10 Jul 2020.",
+  "field": "culture",
+  "date": {
+    "earliest": 2020.521858,
+    "latest": 2020.52459,
+    "best": 2020.523224,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_cnbc_twitter_2020"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "place": "Online",
+  "tags": [
+    "wayfair",
+    "tiktok"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}
