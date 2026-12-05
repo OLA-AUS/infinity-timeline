@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_ev_ghoul_rifi",
+  "title": "Ismail al-Ghoul and Rami al-Rifi killed in strike on their car",
+  "summary": "Al Jazeera correspondent Ismail Al Ghoul and camera operator Rami Al Refee were killed by an Israeli strike near Gaza City. The IDF said Al Ghoul was a Hamas engineer and Nukhba member who took part in 7 Oct; Al Jazeera called the claim baseless, and CPJ noted the IDF had detained and released him in March 2024.",
+  "field": "conflict",
+  "date": {
+    "earliest": 2024.579235,
+    "latest": 2024.581967,
+    "best": 2024.580601,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gj_cpj_smearing_2024"
+    ]
+  },
+  "topicIds": [
+    "gj_topic_targeting"
+  ],
+  "place": "Al-Shati refugee camp, Gaza City",
+  "tags": [
+    "Al Jazeera",
+    "case"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-05"
+  }
+}

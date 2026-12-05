@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_ev_reuters_nasser_inv",
+  "title": "Reuters investigation says the camera Israel struck at Nasser was Reuters'",
+  "summary": "Reuters reviewed more than 100 videos and photos and interviewed more than two dozen people, concluding that the camera the army described belonged to Reuters. CPJ, quoted in coverage, said Israel has never published a formal investigation of journalist killings.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.734247,
+    "latest": 2025.739726,
+    "best": 2025.736986,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gj_aje_reuters_nasser"
+    ]
+  },
+  "topicIds": [
+    "gj_topic_targeting"
+  ],
+  "dateNote": "Reuters original (26 Sep) not opened; Al Jazeera write-up dated 27 Sep.",
+  "tags": [
+    "investigation",
+    "Reuters"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-05"
+  }
+}

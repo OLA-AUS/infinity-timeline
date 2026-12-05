@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_ev_reuters_abdallah_inv",
+  "title": "Reuters, AFP, Amnesty and HRW publish findings on the Abdallah strike",
+  "summary": "Reuters reported that two 120 mm Israeli tank rounds hit the journalists, and Amnesty said Israeli forces 'knew or should have known' they were civilians. The Israeli military said it was investigating but had issued no findings.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.931507,
+    "latest": 2023.934247,
+    "best": 2023.932877,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gj_npr_abdallah"
+    ]
+  },
+  "topicIds": [
+    "gj_topic_targeting"
+  ],
+  "place": "Beirut, Lebanon",
+  "dateNote": "UNIFIL's seven-page report dated 27 Feb 2024, reported by Reuters on 13 Mar 2024, found two 120 mm Merkava rounds were fired after more than 40 minutes without cross-border fire, and called the firing at 'clearly identifiable journalists' a violation of UNSCR 1701 and international law (Reuters report seen via search text; not opened).",
+  "tags": [
+    "investigation",
+    "Reuters",
+    "Amnesty",
+    "HRW"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-05"
+  }
+}

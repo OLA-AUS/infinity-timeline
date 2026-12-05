@@ -3,7 +3,7 @@
   "id": "gj_ev_war_start",
   "title": "Israel-Gaza war begins",
   "summary": "The Israel-Gaza war began on 7 October 2023. CPJ, RSF and the other counting bodies date their counts from this day.",
-  "field": "politics",
+  "field": "conflict",
   "date": {
     "earliest": 2023.764384,
     "latest": 2023.767123,
@@ -23,6 +23,14 @@
       "sources": [
         "src_gj_ifj_2023"
       ]
+    },
+    {
+      "to": "gj_ev_fpa_petition",
+      "type": "led_to",
+      "note": "Israel closed Gaza to independent foreign press on 7 Oct 2023, per the petitioners.",
+      "sources": [
+        "src_gj_fpa_joint_apr2026"
+      ]
     }
   ],
   "place": "Gaza Strip and Israel",
@@ -33,6 +41,7 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "gaza-journalists-killed",
-    "researchedAt": "2026-12-05"
+    "researchedAt": "2026-12-05",
+    "manualEdits": true
   }
 }

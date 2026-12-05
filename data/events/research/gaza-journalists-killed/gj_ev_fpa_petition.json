@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_ev_fpa_petition",
+  "title": "Foreign Press Association files petition for independent Gaza access",
+  "summary": "The FPA petitioned Israel's Supreme Court for independent foreign-media access to Gaza, which Israel had closed to the international press since 7 Oct 2023. After a 26 Jan 2026 hearing, Justices Noam Sohlberg, Chaled Kabub and Ruth Ronen again deferred a ruling and asked the state for an update by 31 Mar 2026.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.691257,
+    "latest": 2024.693989,
+    "best": 2024.692623,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gj_fpa_joint_apr2026"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "gj_ev_state_response_jan2026",
+      "type": "led_to",
+      "note": "The court set 4 Jan 2026 as the state's deadline.",
+      "sources": [
+        "src_gj_aje_fpa_jan2026"
+      ]
+    }
+  ],
+  "place": "Jerusalem",
+  "dateNote": "An earlier FPA petition was rejected in Jan 2024 (Times of Israel snippet; lead).",
+  "tags": [
+    "press access",
+    "FPA",
+    "Supreme Court"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-05"
+  }
+}

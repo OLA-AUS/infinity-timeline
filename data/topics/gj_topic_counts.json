@@ -10,7 +10,8 @@
     "gj_ev_unesco_81",
     "gj_ev_cpj_2025report",
     "gj_ev_gmo_263",
-    "gj_ev_cpj_dec2026"
+    "gj_ev_cpj_dec2026",
+    "gj_ev_press_files"
   ],
   "claims": [
     {
@@ -40,6 +41,20 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "CPJ itself removed names after Hamas/PIJ obituaries; earlier totals were higher. (summary)"
+        },
+        {
+          "id": "gj_cl_cpj_count_ev3",
+          "sourceId": "src_gj_vin_pressfiles",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "IDF says 170 killed media personnel were armed-wing members."
+        },
+        {
+          "id": "gj_cl_cpj_count_ev4",
+          "sourceId": "src_gj_972_shehada",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Shehada: 59 Press Files entries contain no evidence."
         }
       ]
     },
@@ -72,6 +87,20 @@
           "direction": "for",
           "relevance": 0.8,
           "note": "December 2026 removals of two names. (Clarifications and corrections)"
+        },
+        {
+          "id": "gj_cl_cpj_review_ev3",
+          "sourceId": "src_gj_cpj_audit_pdf",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "22 removed (19 combat or membership, 3 role not established), 6 reinstated, 12 reclassified; 191 attributed to Israel; database 196 after changes, 212 before."
+        },
+        {
+          "id": "gj_cl_cpj_review_ev4",
+          "sourceId": "src_gj_hr_audit_aug2026",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "HonestReporting: 120 of 209 names with 'some terrorism affiliation'."
         }
       ]
     },
@@ -120,6 +149,13 @@
           "direction": "for",
           "relevance": 0.95,
           "note": "Key numbers and Gaza section. (pp. 4-6)"
+        },
+        {
+          "id": "gj_cl_rsf_count_ev2",
+          "sourceId": "src_gj_fpa_joint_apr2026",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "FPA, CPJ, RSF and UJI: over 220 Palestinian journalists killed, at least 70 targeted because of their work."
         }
       ]
     },
@@ -258,6 +294,13 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "CPJ removed far fewer names as combatants after its review. (corrections)"
+        },
+        {
+          "id": "gj_cl_itic_ev3",
+          "sourceId": "src_gj_cpj_audit_pdf",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "CPJ removed five members of military media units."
         }
       ]
     }

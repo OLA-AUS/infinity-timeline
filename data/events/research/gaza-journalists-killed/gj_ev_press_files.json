@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_ev_press_files",
+  "title": "IDF publishes 'The Press Files' naming 170 killed media personnel",
+  "summary": "The IDF said 170 Gazans killed in the war and presented as journalists served in armed wings: 118 in Hamas, 49 in PIJ, 1 in Lords of the Desert and 2 in the Popular Resistance Committees, with 17 crossing into Israel on 7 Oct. It cited intelligence, open-source material and documents recovered in Gaza.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.747945,
+    "latest": 2026.750685,
+    "best": 2026.749315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gj_vin_pressfiles"
+    ]
+  },
+  "topicIds": [
+    "gj_topic_targeting",
+    "gj_topic_counts"
+  ],
+  "links": [
+    {
+      "to": "gj_ev_shehada_rebuttal",
+      "type": "led_to",
+      "note": "Rebuttal written in response to the IDF release.",
+      "sources": [
+        "src_gj_972_shehada"
+      ]
+    }
+  ],
+  "place": "Israel (idf.il)",
+  "dateNote": "Expanded an earlier IDF posting of 10 names (per VINnews).",
+  "tags": [
+    "IDF",
+    "count dispute"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-05"
+  }
+}
