@@ -110,6 +110,20 @@
           "direction": "against",
           "relevance": 0.7,
           "note": "Observational test-negative study: 5.49-fold higher adjusted odds (95% CI 2.75-10.99) in previously infected unvaccinated adults. (Summary box)"
+        },
+        {
+          "id": "cov_claim_mandates_low_risk_unethical_ev4",
+          "sourceId": "src_cov_cl2_inquiry_summary_2024",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "p.14, mandates reduced some people's motivation to vaccinate"
+        },
+        {
+          "id": "cov_claim_mandates_low_risk_unethical_ev5",
+          "sourceId": "src_cov_cl2_inquiry_summary_2024",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "p.14, panel judged critical-care mandates justified"
         }
       ]
     },
@@ -204,6 +218,61 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "The Court upheld the rule's requirement for employees with 'natural immunity'. (Per curiam, Part II-B)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl2_claim_inquiry_mandates",
+      "parentClaimId": "cov_claim_mandates_low_risk_unethical",
+      "stance": "refines",
+      "text": "Vaccine mandates in critical care, introduced when only 10% of staff were fully vaccinated, were justified and helped contain spread, but research indicates mandates reduced some people's motivation to vaccinate and led to ongoing reluctance.",
+      "claimant": {
+        "id": "claimant_commonwealth_covid_19_response_inquiry_panel_robyn_kruk_cath",
+        "name": "Commonwealth COVID-19 Response Inquiry panel (Robyn Kruk, Catherine Bennett, Angela Jackson)",
+        "kind": "institution",
+        "description": "Independent panel; report released 29 Oct 2024.",
+        "source": "src_cov_cl2_inquiry_summary_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Mandates protect vulnerable patients in care settings, but coercion beyond them erodes voluntary uptake that future programs depend on.",
+      "falsifiableBy": "Survey or uptake data showing no decline in vaccination willingness attributable to mandates.",
+      "evidence": [
+        {
+          "id": "cov_cl2_claim_inquiry_mandates_ev1",
+          "sourceId": "src_cov_cl2_inquiry_summary_2024",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Panel also flags falling childhood vaccination and rising measles and whooping cough. (Minimising harm, 'Vaccines', p.14)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl2_claim_inquiry_trust",
+      "text": "Trust in governments and in science waned as a result of the pandemic and government responses; rebuilding it must be an immediate and ongoing priority.",
+      "claimant": {
+        "id": "claimant_commonwealth_covid_19_response_inquiry_panel_robyn_kruk_cath",
+        "name": "Commonwealth COVID-19 Response Inquiry panel (Robyn Kruk, Catherine Bennett, Angela Jackson)",
+        "kind": "institution",
+        "description": "Independent panel.",
+        "source": "src_cov_cl2_pm_release_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "People excluded from work or activities by vaccine status became distrustful, and the public is a key partner in any pandemic response.",
+      "falsifiableBy": "Longitudinal trust surveys showing trust in government and science at or above pre-pandemic levels.",
+      "evidence": [
+        {
+          "id": "cov_cl2_claim_inquiry_trust_ev1",
+          "sourceId": "src_cov_cl2_pm_release_2024",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Government summary of the Inquiry's trust finding. (Media release, 29 Oct 2024)"
+        },
+        {
+          "id": "cov_cl2_claim_inquiry_trust_ev2",
+          "sourceId": "src_cov_cl2_inquiry_summary_2024",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Those excluded by vaccine status 'became increasingly distrustful of public health orders'. (Vaccine rollout phase, p.8)"
         }
       ]
     }

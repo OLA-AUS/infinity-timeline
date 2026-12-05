@@ -1,0 +1,127 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cov_cl2_topic_compensation",
+  "title": "COVID-19 vaccine-injury compensation",
+  "question": "How have governments compensated COVID-19 vaccine injuries?",
+  "summary": "Covers no-fault and litigation routes: US CICP (not VICP) for COVID-19 countermeasures, UK Vaccine Damage Payment Scheme (one-off GBP 120,000), Australia's time-limited COVID-19 Vaccine Claims Scheme, and product-liability claims against AstraZeneca, with claimants' and officials' positions.",
+  "eventIds": [
+    "cov_cl2_az_defence_2024",
+    "cov_cl2_hr9672_2026",
+    "cov_au_vaccine_claims_closed_2024"
+  ],
+  "claims": [
+    {
+      "id": "cov_cl2_claim_cicp_standard",
+      "text": "CICP compensates only serious injuries shown by compelling, reliable, valid medical and scientific evidence to be directly caused by a covered countermeasure; temporal association alone is not sufficient.",
+      "claimant": {
+        "id": "claimant_health_resources_and_services_administration_hrsa",
+        "name": "Health Resources and Services Administration (HRSA)",
+        "kind": "institution",
+        "description": "US HHS agency administering CICP, which covers COVID-19 countermeasures under the PREP Act (VICP does not).",
+        "source": "src_cov_hrsa_cicp_data"
+      },
+      "madeAt": 2026,
+      "steelman": "A strict causation standard protects a limited fund and avoids paying for coincidental illness after mass vaccination.",
+      "falsifiableBy": "Independent review finding a substantial share of denied claims met the stated evidentiary standard.",
+      "evidence": [
+        {
+          "id": "cov_cl2_claim_cicp_standard_ev1",
+          "sourceId": "src_cov_hrsa_cicp_data",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "14,250 COVID-19 claims filed; 8,369 decisions; 120 eligible; 66 compensated; 8,249 denied (3,585 missing records, 1,670 standard of proof, 2,730 late). The live page later showed, as of 1 Nov 2026: 14,270 claims filed, 8,542 decisions, 124 eligible, 70 compensated, 8,418 denied. ('CICP data for COVID-19 claims (as of October 1, 2026)')"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl2_claim_scott_family",
+      "text": "AstraZeneca took three years to admit what clinicians accepted about VITT, and affected families need an apology and fair compensation.",
+      "claimant": {
+        "id": "claimant_kate_scott_wife_of_claimant_jamie_scott",
+        "name": "Kate Scott (wife of claimant Jamie Scott)",
+        "kind": "person",
+        "description": "Spoke publicly to The Telegraph; Jamie Scott is the lead claimant in the UK High Court action.",
+        "source": "src_cov_cl2_telegraph_az_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "If causation is generically admitted and the state indemnified the maker, a fixed GBP 120,000 VDPS payment and slow litigation leave injured families under-compensated.",
+      "falsifiableBy": "Court or settlement outcomes showing timely, full compensation for proven VITT cases.",
+      "evidence": [
+        {
+          "id": "cov_cl2_claim_scott_family_ev1",
+          "sourceId": "src_cov_cl2_telegraph_az_2024",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'We need an apology, fair compensation for our family and other families who have been affected.' Alleged victims call GBP 120,000 inadequate. (Kate Scott and Leigh Day (Sarah Moore) quotes)"
+        },
+        {
+          "id": "cov_cl2_claim_scott_family_ev2",
+          "sourceId": "src_cov_cl2_telegraph_az_2024",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Official response: sympathy, 'acceptable safety profile'; causation in each case is for expert evidence. (AstraZeneca statement)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl2_claim_hunder",
+      "text": "'There are huge issues with the vaccine injury compensation program in that nobody is eligible.' 'It's a sham.'",
+      "claimant": {
+        "id": "claimant_michelle_grace_hunder",
+        "name": "Michelle Grace Hunder",
+        "kind": "person",
+        "description": "Melbourne music photographer who has spoken publicly to ABC and SBS about her own vaccine injury; class-action member.",
+        "source": "src_cov_abc_vaccine_claims_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Eligibility hinged on hospital admission, so people turned away from hospital were excluded regardless of diagnosis; burden of proof and waits were heavy.",
+      "falsifiableBy": "Scheme data showing high approval rates for eligible-condition claims from non-admitted applicants.",
+      "evidence": [
+        {
+          "id": "cov_cl2_claim_hunder_ev1",
+          "sourceId": "src_cov_abc_vaccine_claims_2024",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "ABC: she was ineligible because she had never been admitted to hospital. (Hunder quotes; eligibility paragraph)"
+        },
+        {
+          "id": "cov_cl2_claim_hunder_ev2",
+          "sourceId": "src_cov_abc_vaccine_claims_2024",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Scheme approved 418 of 4,941 claims, paying $38.6 million, with 1,057 still processing (ABC, 16 Nov 2024). Later, ABC 7.30 (24 Sep 2025, search-result text): of 4,962 claims lodged by the Sept 2024 cut-off, 522 approved, 'more than $40 million in payouts', 2,482 denied. (Services Australia figures cited by ABC)"
+        },
+        {
+          "id": "cov_cl2_claim_hunder_ev3",
+          "sourceId": "src_cov_cl2_inquiry_summary_2024",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Inquiry: scheme 'is yet to be reviewed to assess its effectiveness'. (Vaccines, p.14)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl2_claim_inquiry_review_vcs",
+      "text": "The COVID-19 Vaccine Claims Scheme compensated those impacted by adverse events but has not been reviewed; it should be reviewed to inform future indemnity schemes for a wider profile of vaccines and treatments (Action 2).",
+      "claimant": {
+        "id": "claimant_commonwealth_covid_19_response_inquiry_panel_robyn_kruk_cath",
+        "name": "Commonwealth COVID-19 Response Inquiry panel (Robyn Kruk, Catherine Bennett, Angela Jackson)",
+        "kind": "institution",
+        "description": "Independent panel; 9 guiding recommendations and 26 actions.",
+        "source": "src_cov_cl2_inquiry_summary_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "A time-limited scheme designed in crisis needs evaluation before it is reused in the next emergency.",
+      "falsifiableBy": "A completed review finding the scheme accessible and fit for future use without change.",
+      "evidence": [
+        {
+          "id": "cov_cl2_claim_inquiry_review_vcs_ev1",
+          "sourceId": "src_cov_cl2_inquiry_summary_2024",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Panel finding and action. (Vaccines p.14; Immediate action 2, p.18)"
+        }
+      ]
+    }
+  ]
+}

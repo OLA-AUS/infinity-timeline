@@ -31,6 +31,27 @@
           "direction": "for",
           "relevance": 0.8,
           "note": "Model: overdispersed Poisson with Bayesian inference predicting expected deaths where data are missing. 14.83M excess deaths, 2.74x the 5.42M reported. Includes indirect deaths; does not apportion causes. (Abstract; Main paras 3-4)"
+        },
+        {
+          "id": "cov_claim_excess_deaths_pandemic_ev2",
+          "sourceId": "src_cov_cl2_wang_lancet_eprints",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Abstract Findings, IHME 18.2m excess 2020-21 (higher than WHO's estimate)"
+        },
+        {
+          "id": "cov_claim_excess_deaths_pandemic_ev3",
+          "sourceId": "src_cov_cl2_owid_economist",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Sources and processing, Economist model finds official counts underestimate deaths"
+        },
+        {
+          "id": "cov_claim_excess_deaths_pandemic_ev4",
+          "sourceId": "src_cov_cl2_pallari_ije_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Abstract, excess persisted in all 21 countries in 2022"
         }
       ]
     },
@@ -70,6 +91,20 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "Observational age-standardised rates; non-COVID mortality not higher in boosted people. (Main points)"
+        },
+        {
+          "id": "cov_claim_vaccines_drove_excess_deaths_ev4",
+          "sourceId": "src_cov_cl2_pallari_ije_2025",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Abstract Conclusion, vaccination associated with lower excess; ecological-fallacy caveat"
+        },
+        {
+          "id": "cov_claim_vaccines_drove_excess_deaths_ev5",
+          "sourceId": "src_cov_cl2_sciencefeedback_dowd",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Review section 1, excess spikes mirror COVID waves"
         }
       ]
     },
@@ -109,6 +144,178 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Attributes most of the 2022 excess to COVID-19 and its after-effects. (Executive Summary)"
+        },
+        {
+          "id": "cov_claim_excess_spike_track_vax_status_ev4",
+          "sourceId": "src_cov_cl2_pallari_ije_2025",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Abstract Results and Table 1, ecological: vaccinations associated with reduced 2022 excess (beta -0.49)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl2_claim_ihme_18m",
+      "parentClaimId": "cov_claim_excess_deaths_pandemic",
+      "stance": "refines",
+      "text": "An estimated 18.2 million people (95% UI 17.1-19.6 million) died worldwide because of the pandemic, measured as excess mortality, 1 Jan 2020 to 31 Dec 2021; reported COVID-19 deaths were 5.94 million.",
+      "claimant": {
+        "id": "claimant_covid_19_excess_mortality_collaborators_ihme_university_of_w",
+        "name": "COVID-19 Excess Mortality Collaborators (IHME, University of Washington)",
+        "kind": "institution",
+        "description": "Institute for Health Metrics and Evaluation-led collaboration; lead author Haidong Wang.",
+        "source": "src_cov_cl2_wang_lancet_eprints"
+      },
+      "madeAt": 2022,
+      "steelman": "Testing and death registration were weak in many countries, so reported COVID-19 deaths miss many direct and indirect deaths; all-cause excess against a modelled baseline captures them.",
+      "falsifiableBy": "Complete vital-registration data for 2020-21 in heavily modelled countries (e.g. India) showing far lower excess than modelled.",
+      "evidence": [
+        {
+          "id": "cov_cl2_claim_ihme_18m_ev1",
+          "sourceId": "src_cov_cl2_wang_lancet_eprints",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "18.2 million excess vs 5.94 million reported; global rate 120.3 per 100,000. Funders per PubMed 35279232 abstract: Bill & Melinda Gates Foundation, J Stanton, T Gillespie, J and E Nordstrom. (Abstract, Findings)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl2_claim_economist_model",
+      "parentClaimId": "cov_claim_excess_deaths_pandemic",
+      "stance": "supports",
+      "text": "A statistical/machine-learning model relating all-cause mortality to demographic and socioeconomic indicators can estimate excess deaths for 223 countries and regions, and shows official COVID-19 counts underestimate fatalities.",
+      "claimant": {
+        "id": "claimant_the_economist",
+        "name": "The Economist",
+        "kind": "publication",
+        "description": "British weekly; model by Sondre Solstad, code published on GitHub, updated daily.",
+        "source": "src_cov_cl2_owid_economist"
+      },
+      "madeAt": 2021,
+      "steelman": "Trained on places with reliable death registration, the model predicts excess where data are missing and reports wide 95% ranges rather than overconfident point estimates.",
+      "falsifiableBy": "Later-released vital statistics for modelled countries falling well outside the model's 95% ranges.",
+      "evidence": [
+        {
+          "id": "cov_cl2_claim_economist_model_ev1",
+          "sourceId": "src_cov_cl2_owid_economist",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "OWID summarises method and caveats. Latest cumulative global total not captured; the Lancet (Wang et al.) gives The Economist's total for 1 Jan 2020-27 Dec 2021 as 18.0 million (95% UI 12.9-21.0). (Sources and processing: The Economist - Excess Deaths Model)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl2_claim_ons_method",
+      "text": "Excess deaths are better estimated with a quasi-Poisson model of age-sex-region death counts that accounts for population growth, ageing and mortality trends, than with a simple five-year average.",
+      "claimant": {
+        "id": "claimant_office_for_national_statistics",
+        "name": "Office for National Statistics",
+        "kind": "institution",
+        "description": "UK national statistical institute; led a cross-UK working group with NISRA and NRS.",
+        "source": "src_cov_cl2_ons_method_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "A five-year average ignores larger, older populations and long-run mortality trends, and dropping all of 2020 from baselines is crude; a model gives additive breakdowns and confidence intervals.",
+      "falsifiableBy": "Back-testing on pre-pandemic years showing the new model predicts observed deaths no better than the five-year average.",
+      "evidence": [
+        {
+          "id": "cov_cl2_claim_ons_method_ev1",
+          "sourceId": "src_cov_cl2_ons_method_2024",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Removes only pandemic-affected weeks/months from baselines; common method for all four UK nations. (Section 1 Main changes; Section 2 Statistical modelling)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl2_claim_dowd",
+      "parentClaimId": "cov_claim_vaccines_drove_excess_deaths",
+      "stance": "supports",
+      "text": "COVID-19 vaccines caused the rise in sudden and excess deaths among working-age people in 2021-22, and 'sudden adult death syndrome' was a new label used to normalise it.",
+      "claimant": {
+        "id": "claimant_edward_dowd",
+        "name": "Edward Dowd",
+        "kind": "person",
+        "description": "Former BlackRock portfolio manager; author of 'Cause Unknown' (Skyhorse, 2022).",
+        "source": "src_cov_cl2_sciencefeedback_dowd"
+      },
+      "madeAt": 2022,
+      "steelman": "US excess deaths among 25-44-year-olds rose in 2021-22 after rollout and mandates; all-cause data are hard to fake, so an unexplained working-age signal deserves cause-of-death investigation.",
+      "falsifiableBy": "Linked mortality by vaccination status showing no higher death rates in the vaccinated, and excess spikes tracking COVID waves rather than dose timing.",
+      "evidence": [
+        {
+          "id": "cov_cl2_claim_dowd_ev1",
+          "sourceId": "src_cov_cl2_sciencefeedback_dowd",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Excess spikes mirror Delta and Omicron death waves; SADS reports date to the 1990s. Records Dowd: 'a new term called sudden adult death syndrome'. (Review: 'Excess deaths are likely due to COVID-19 directly or indirectly')"
+        },
+        {
+          "id": "cov_cl2_claim_dowd_ev2",
+          "sourceId": "src_cov_cl2_pallari_ije_2025",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Ecological: total vaccinations negatively associated with 2022 excess (beta -0.49, P=0.005). (Abstract, Results; Table 1)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl2_claim_pallari_2025",
+      "text": "All 21 countries and regions studied had excess mortality in 2022, mainly non-COVID-19, likely from displaced mortality or wider effects of the pandemic response; vaccination was associated with lower excess mortality in 2022.",
+      "claimant": {
+        "id": "claimant_pallari_demetriou_et_al_c_mor_consortium",
+        "name": "Pallari, Demetriou et al. (C-MOR consortium)",
+        "kind": "institution",
+        "description": "Multinational consortium led from University of Nicosia Medical School; corresponding author Christiana A. Demetriou.",
+        "source": "src_cov_cl2_pallari_ije_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Uses consolidated national vital statistics compiled mid-2023, age-standardised rates against 2015-19 baselines, and multilevel models across 21 settings.",
+      "falsifiableBy": "Individual-level linked data showing higher mortality with vaccination after adjustment, or 2022 excess explained by baseline misspecification.",
+      "evidence": [
+        {
+          "id": "cov_cl2_claim_pallari_2025_ev1",
+          "sourceId": "src_cov_cl2_pallari_ije_2025",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Range 8.6 (Peru) to 116.2 (Georgia) per 100,000; rates not directly comparable. Funders not rendered. (Abstract; Results 'Cumulative excess mortality in 2022')"
+        },
+        {
+          "id": "cov_cl2_claim_pallari_2025_ev2",
+          "sourceId": "src_cov_cl2_pallari_ije_2025",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Authors acknowledge 'a potential residual risk of ecological fallacy'. (Discussion, 'Impact of vaccination')"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl2_claim_delayed_care",
+      "text": "Pandemic disruption to usual care (paused cancer screening, suspended elective surgery, reduced chronic-disease management) caused lasting harm expected to add deaths, including 1,186 extra colorectal cancer deaths to 2030 per independent modelling.",
+      "claimant": {
+        "id": "claimant_commonwealth_covid_19_response_inquiry_panel_robyn_kruk_cath",
+        "name": "Commonwealth COVID-19 Response Inquiry panel (Robyn Kruk, Catherine Bennett, Angela Jackson)",
+        "kind": "institution",
+        "description": "Independent panel appointed 21 Sep 2023; report released 29 Oct 2024.",
+        "source": "src_cov_cl2_inquiry_summary_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Screening pauses and backlogs shift diagnoses to later stages, so deaths accrue years later and appear as non-COVID excess.",
+      "falsifiableBy": "Cancer-registry stage and mortality data through 2030 showing no excess colorectal deaths attributable to screening disruption.",
+      "evidence": [
+        {
+          "id": "cov_cl2_claim_delayed_care_ev1",
+          "sourceId": "src_cov_cl2_inquiry_summary_2024",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Cites Australian modelling of 1,186 additional colorectal cancer deaths to 2030; elective-surgery backlogs remain. (Minimising harm, 'Broader health impacts', pp.14-15)"
+        },
+        {
+          "id": "cov_cl2_claim_delayed_care_ev2",
+          "sourceId": "src_cov_cl2_pallari_ije_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Care-access disruptions and overburdened systems contributed to excess mortality even post pandemic. (Discussion, 'Patterns of excess mortality')"
         }
       ]
     }

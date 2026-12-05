@@ -403,6 +403,29 @@
           "note": "'Third, natural immunity from COVID-19 against severe disease appears robust.' (Quoted framework text)"
         }
       ]
+    },
+    {
+      "id": "cov_cl2_claim_inquiry_vax_protective",
+      "text": "Vaccine effectiveness against infection waned after a few months, but vaccines continued to protect against severe disease and death and against long COVID.",
+      "claimant": {
+        "id": "claimant_commonwealth_covid_19_response_inquiry_panel_robyn_kruk_cath",
+        "name": "Commonwealth COVID-19 Response Inquiry panel (Robyn Kruk, Catherine Bennett, Angela Jackson)",
+        "kind": "institution",
+        "description": "Independent panel.",
+        "source": "src_cov_cl2_inquiry_summary_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Protection against severe outcomes, not infection, was the rollout's goal and allowed transition to endemic settings.",
+      "falsifiableBy": "Well-controlled studies showing no reduction in severe disease or death among vaccinated people during Delta/Omicron.",
+      "evidence": [
+        {
+          "id": "cov_cl2_claim_inquiry_vax_protective_ev1",
+          "sourceId": "src_cov_cl2_inquiry_summary_2024",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Panel statement; underlying studies not opened. (Vaccine rollout phase, p.8)"
+        }
+      ]
     }
   ]
 }
