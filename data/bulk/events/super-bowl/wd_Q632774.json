@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q632774",
+  "title": "Super Bowl XII",
+  "summary": "1978 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 1978.038356,
+    "latest": 1978.041096,
+    "best": 1978.039726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q632774"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q632774",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_XII",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q632786",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q632774"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q625210",
+  "title": "Super Bowl XXXV",
+  "summary": "2001 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 2001.073973,
+    "latest": 2001.076712,
+    "best": 2001.075342,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q625210"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q625210",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_XXXV",
+    "sitelinks": 19,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1073479",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q1073479"
+      ]
+    }
+  ]
+}

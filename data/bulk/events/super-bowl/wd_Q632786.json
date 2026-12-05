@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q632786",
+  "title": "Super Bowl XIII",
+  "summary": "1979 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 1979.054795,
+    "latest": 1979.057534,
+    "best": 1979.056164,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q632786"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q632786",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_XIII",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q585801",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q585801"
+      ]
+    }
+  ]
+}

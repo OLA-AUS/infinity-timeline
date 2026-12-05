@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q389690",
+  "title": "Super Bowl XI",
+  "summary": "1977 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 1977.021918,
+    "latest": 1977.024658,
+    "best": 1977.023288,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q389690"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q389690",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_XI",
+    "sitelinks": 18,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q632774",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q389690"
+      ]
+    }
+  ]
+}

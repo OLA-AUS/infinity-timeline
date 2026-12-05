@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q54196525",
+  "title": "Super Bowl LVIII",
+  "summary": "2024 National Football League championship game",
+  "field": "sports",
+  "date": {
+    "earliest": 2024.112022,
+    "latest": 2024.114754,
+    "best": 2024.113388,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q54196525"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q54196525",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_LVIII",
+    "sitelinks": 23,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q91157899",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q54196525"
+      ]
+    }
+  ]
+}

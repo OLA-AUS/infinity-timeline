@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q15633579",
+  "title": "Super Bowl LII",
+  "summary": "2018 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 2018.093151,
+    "latest": 2018.09589,
+    "best": 2018.094521,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q15633579"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q15633579",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_LII",
+    "sitelinks": 28,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q20204362",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q15633579"
+      ]
+    }
+  ]
+}

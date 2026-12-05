@@ -28,7 +28,7 @@
   "provenance": {
     "importedFrom": "wikidata",
     "qid": "Q189266",
-    "retrievedAt": "2026-11-29",
+    "retrievedAt": "2026-12-05",
     "wikipedia": "https://en.wikipedia.org/wiki/Eastern_Front_(World_War_II)",
     "sitelinks": 90,
     "manualEdits": false
@@ -73,6 +73,13 @@
     },
     {
       "to": "wd_Q842794",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q189266"
+      ]
+    },
+    {
+      "to": "lm_cold_war",
       "type": "caused",
       "sources": [
         "wikidata:Q189266"

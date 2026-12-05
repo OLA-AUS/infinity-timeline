@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q20204363",
+  "title": "Super Bowl LIV",
+  "summary": "2020 NFL championship game, held in Miami, Florida",
+  "field": "sports",
+  "date": {
+    "earliest": 2020.087432,
+    "latest": 2020.090164,
+    "best": 2020.088798,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q20204363"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q20204363",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_LIV",
+    "sitelinks": 24,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q24233824",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q20204363"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../schema/entity.schema.json",
+  "id": "wd_Q692183",
+  "name": "Arne Borg",
+  "kind": "person",
+  "field": "sports",
+  "founded": {
+    "earliest": 1901.627397,
+    "latest": 1901.79726,
+    "best": 1901.628767,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q692183"
+    ]
+  },
+  "ended": {
+    "earliest": 1987.846575,
+    "latest": 1987.852055,
+    "best": 1987.847945,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q692183"
+    ]
+  },
+  "description": "Swedish swimmer (1901-1987)",
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q692183",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Arne_Borg",
+    "sitelinks": 24,
+    "conflictingValues": [
+      "+1901-08-1",
+      "+1901-10-1"
+    ],
+    "manualEdits": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1188005",
+  "title": "Super Bowl IX",
+  "summary": "1975 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 1975.030137,
+    "latest": 1975.032877,
+    "best": 1975.031507,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1188005"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1188005",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_IX",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q620277",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q1188005"
+      ]
+    }
+  ]
+}

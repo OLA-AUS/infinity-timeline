@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1808572",
+  "title": "Super Bowl XXI",
+  "summary": "1987 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 1987.065753,
+    "latest": 1987.068493,
+    "best": 1987.067123,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1808572"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1808572",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_XXI",
+    "sitelinks": 19,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q474760",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q474760"
+      ]
+    }
+  ]
+}

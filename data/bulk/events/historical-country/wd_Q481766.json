@@ -5,9 +5,19 @@
   "summary": "former country",
   "field": "politics",
   "date": {
-    "earliest": 1380,
-    "latest": 1381,
-    "best": 1380.5,
+    "earliest": -1380,
+    "latest": -1379,
+    "best": -1379.5,
+    "precision": "year",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q481766"
+    ]
+  },
+  "end": {
+    "earliest": -1200,
+    "latest": -1199,
+    "best": -1199.5,
     "precision": "year",
     "method": "wikidata",
     "sources": [
@@ -18,9 +28,9 @@
   "provenance": {
     "importedFrom": "wikidata",
     "qid": "Q481766",
-    "retrievedAt": "2026-11-29",
+    "retrievedAt": "2026-12-05",
     "wikipedia": "https://en.wikipedia.org/wiki/Amurru_kingdom",
-    "sitelinks": 25,
+    "sitelinks": 26,
     "manualEdits": false
   }
 }

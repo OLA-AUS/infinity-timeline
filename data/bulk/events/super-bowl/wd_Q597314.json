@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q597314",
+  "title": "Super Bowl XLII",
+  "summary": "2008 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 2008.090164,
+    "latest": 2008.092896,
+    "best": 2008.09153,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q597314"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q597314",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_XLII",
+    "sitelinks": 23,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q853768",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q597314"
+      ]
+    }
+  ]
+}

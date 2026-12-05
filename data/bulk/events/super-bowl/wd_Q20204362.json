@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q20204362",
+  "title": "Super Bowl LIII",
+  "summary": "2019 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 2019.090411,
+    "latest": 2019.093151,
+    "best": 2019.091781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q20204362"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q20204362",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_LIII",
+    "sitelinks": 24,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q20204363",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q20204362"
+      ]
+    }
+  ]
+}

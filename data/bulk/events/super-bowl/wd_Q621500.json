@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q621500",
+  "title": "Super Bowl XXVIII",
+  "summary": "1994 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 1994.079452,
+    "latest": 1994.082192,
+    "best": 1994.080822,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q621500"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q621500",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_XXVIII",
+    "sitelinks": 19,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1064815",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q621500"
+      ]
+    }
+  ]
+}

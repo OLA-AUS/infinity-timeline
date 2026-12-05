@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q939802",
+  "title": "Super Bowl XXXVII",
+  "summary": "2003 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 2003.068493,
+    "latest": 2003.071233,
+    "best": 2003.069863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q939802"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q939802",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_XXXVII",
+    "sitelinks": 20,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1049630",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q1049630"
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "wd_Q19429045",
   "title": "Liberation of Belgium",
-  "summary": "1944 emancipation and attainment of Belgium's sovereignty",
+  "summary": "1944–1945 emancipation and attainment of Belgium's sovereignty",
   "field": "conflict",
   "date": {
     "earliest": 1944.669399,
@@ -28,9 +28,18 @@
   "provenance": {
     "importedFrom": "wikidata",
     "qid": "Q19429045",
-    "retrievedAt": "2026-11-28",
+    "retrievedAt": "2026-12-05",
     "wikipedia": "https://en.wikipedia.org/wiki/Liberation_of_Belgium",
     "sitelinks": 11,
     "manualEdits": false
-  }
+  },
+  "links": [
+    {
+      "to": "lm_world_war_ii",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q19429045"
+      ]
+    }
+  ]
 }

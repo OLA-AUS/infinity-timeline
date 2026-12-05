@@ -5,9 +5,9 @@
   "summary": "1914 murder in Sarajevo, Austria-Hungary",
   "field": "politics",
   "date": {
-    "earliest": 1914.490411,
-    "latest": 1914.493151,
-    "best": 1914.491781,
+    "earliest": 1914.487671,
+    "latest": 1914.490411,
+    "best": 1914.489041,
     "precision": "day",
     "method": "wikidata",
     "sources": [
@@ -18,9 +18,18 @@
   "provenance": {
     "importedFrom": "wikidata",
     "qid": "Q192050",
-    "retrievedAt": "2026-11-28",
+    "retrievedAt": "2026-12-05",
     "wikipedia": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand",
     "sitelinks": 66,
     "manualEdits": false
-  }
+  },
+  "links": [
+    {
+      "to": "lm_world_war_i",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q192050"
+      ]
+    }
+  ]
 }

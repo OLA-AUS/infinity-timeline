@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1073454",
+  "title": "Super Bowl XX",
+  "summary": "1986 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 1986.068493,
+    "latest": 1986.071233,
+    "best": 1986.069863,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1073454"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1073454",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_XX",
+    "sitelinks": 20,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1808572",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q1073454"
+      ]
+    }
+  ]
+}
