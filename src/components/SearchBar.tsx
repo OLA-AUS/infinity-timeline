@@ -5,7 +5,10 @@
 // a phone's keyboard (so nothing hides behind it) and scrolled to the top:
 //   • before you type — "what's hot": the busiest debates, contested claims and disputed
 //     dates (src/lib/trending.ts), plus a one-line reminder of how to get around
-//   • once you type   — results as you type (src/lib/search.ts), with field filters
+//   • once you type   — results as you type (src/lib/search.ts), with field filters. Results on
+//     a line the person has hidden (src/lib/riverLines.ts) are still listed, tagged as such;
+//     opening one shows its line for now (App.tsx).
+//   • "River lines": a button that opens the sheet for choosing lines (LinesSheet.tsx)
 // Picking anything flies the river there (App.tsx does the flying) and closes the panel.
 // Keyboard: "/" opens it, ↑/↓ move through results, Enter picks, Esc closes.
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -16,6 +19,7 @@ import { search, type SearchResult } from '../lib/search';
 import { trending } from '../lib/trending';
 import { formatYear } from '../lib/dates';
 import { mergeResults, searchBulk, type SearchRow } from '../lib/bulk';
+import { PERSONAL_PREFIX } from '../lib/personal';
 import { groupRiver, matchingGroups, MAX_ON_RIVER, MIN_FOR_RIVER, riverResults, type ResultsRiver } from '../lib/resultsRiver';
 
 interface Props {
@@ -36,11 +40,16 @@ interface Props {
   onContribute?: (what: 'world' | 'mine') => void;
   /** "Show all N on their own river": every result, oldest first (src/lib/resultsRiver.ts). */
   onShowRiver?: (river: ResultsRiver) => void;
+  /** World lines hidden from the river (their results are still listed, tagged). */
+  offRiver?: Set<Field>;
+  /** Open the River lines sheet, with a note such as "5 of 6 lines showing". */
+  onOpenLines?: () => void;
+  linesNote?: string;
 }
 
 const KIND_ICON: Record<SearchResult['kind'], string> = { event: '●', entity: '◆', claim: '❝' };
 
-export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help, onOpenPanel, bulkRows, onContribute, onShowRiver }: Props) {
+export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help, onOpenPanel, bulkRows, onContribute, onShowRiver, offRiver, onOpenLines, linesNote }: Props) {
   const [query, setQuery] = useState('');
   const [fields, setFields] = useState<Field[]>([]); // empty = all fields
   const [open, setOpen] = useState(false);
@@ -177,6 +186,7 @@ export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help
                     <span className="text">
                       <b>{r.title}</b>
                       <small>{r.detail}</small>
+                      {offRiver?.has(r.field) && !r.id.startsWith(PERSONAL_PREFIX) && <small className="hidden-line">On the hidden {r.field} line · opening it shows the line for now</small>}
                     </span>
                   </button>
                 </li>
@@ -190,6 +200,9 @@ export function SearchBar({ data, mobile, onPick, onOpenEvent, onOpenClaim, help
                     <button onClick={() => { setOpen(false); onContribute('mine'); }}>＋ Add to my rivers <small>family, friends, work · private</small></button>
                     <button onClick={() => { setOpen(false); onContribute('world'); }}>＋ Suggest a world event <small>needs a source · reviewed</small></button>
                   </div>
+                )}
+                {onOpenLines && (
+                  <button className="lines-btn" onClick={() => { setOpen(false); onOpenLines(); }}>☰ River lines <small>{linesNote ?? 'choose lines and their order'}</small></button>
                 )}
                 {/* Labelled by what it really is: busiest by votes, not "trending this week". */}
                 <HotList title="Hot debates" note="most votes" items={hot.hotDebates.map((d) => ({

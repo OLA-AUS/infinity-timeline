@@ -4,7 +4,7 @@
 //   • "Well sourced?" — moves the link's strength (and so what appears on topic rivers)
 //   • "Agree?"        — public opinion, shown but never used
 // Tapping the other event makes it the centre and swaps in its topic river.
-import type { Dataset } from '../types';
+import type { Dataset, Field } from '../types';
 import { LINK_WORDS, linkStrength, type RelatedEvent } from '../lib/related';
 import { LINK_COLOR } from './TopicRiver';
 
@@ -15,6 +15,8 @@ interface Props {
   onRiver?: RelatedEvent;
   onSwitchEvent: (id: string) => void;
   onVoteLink: (id: string, kind: 'agree' | 'well_sourced', value: 1 | -1) => void;
+  /** World lines hidden from the main river: a link to an event on one is marked (still listed). */
+  offRiver?: Set<Field>;
 }
 
 /** "wikidata:Q524189" → a link to that Wikidata entry, so a reviewer can check what it says. */
@@ -28,12 +30,13 @@ function SourceRef({ id, last }: { id: string; last: boolean }) {
   );
 }
 
-export function EventLinks({ data, eventId, onRiver, onSwitchEvent, onVoteLink }: Props) {
+export function EventLinks({ data, eventId, onRiver, onSwitchEvent, onVoteLink, offRiver }: Props) {
   const links = data.links
     .filter((l) => l.from === eventId || l.to === eventId)
     .map((l) => ({ l, s: linkStrength(l) }))
     .sort((a, b) => b.s.score - a.s.score);
   const title = (id: string) => data.events.find((e) => e.id === id)?.title;
+  const hiddenLine = (id: string) => { const e = data.events.find((x) => x.id === id); return e && !e.space && offRiver?.has(e.field) ? e.field : null; };
 
   return (
     <section className="event-links">
@@ -53,7 +56,8 @@ export function EventLinks({ data, eventId, onRiver, onSwitchEvent, onVoteLink }
             <li key={l.id} className={l.review ? 'needs-review' : undefined}>
               <div className="link-line">
                 <span className="link-type" style={{ color: LINK_COLOR[l.type] }}>{outgoing ? `${LINK_WORDS[l.type].out} →` : `← ${LINK_WORDS[l.type].in}`}</span>{' '}
-                <a onClick={() => onSwitchEvent(other)}>{title(other)}</a>
+                <a onClick={() => onSwitchEvent(other)} className={hiddenLine(other) ? 'on-hidden-line' : undefined}>{title(other)}</a>
+                {hiddenLine(other) && <small className="hidden-line-tag"> · on the hidden {hiddenLine(other)} line</small>}
                 {l.demo && <span className="demo-flag">demo</span>}
               </div>
               {l.note && <small className="muted">{l.note}</small>}

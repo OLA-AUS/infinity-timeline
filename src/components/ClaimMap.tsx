@@ -20,7 +20,7 @@
 // and sources as bubbles, and the side panel lets you add stories, link the event to world
 // history and propose dates (PersonalEventPanel.tsx). A story bubble opens the story itself.
 import { useEffect, useMemo, useRef, useState, type RefObject } from 'react';
-import type { Claim, Dataset } from '../types';
+import type { Claim, Dataset, Field } from '../types';
 import { claimStatus, STATUS_COLOR } from '../lib/status';
 import { sourceTrust } from '../lib/trust';
 import { formatDate, formatShort } from '../lib/dates';
@@ -61,6 +61,8 @@ export interface TopicControls {
   trail: TrailStep[];
   onTrailJump: (index: number) => void;
   onVoteLink: (id: string, kind: 'agree' | 'well_sourced', value: 1 | -1) => void;
+  /** World lines hidden from the main river: links to events on them are marked. */
+  offRiver?: Set<Field>;
 }
 
 interface Props {
@@ -425,6 +427,7 @@ export function ClaimMap({ data, path, setPath, onClose, onOpenSource, onOpenEnt
                   onRiver={topic.river.stops.find((st) => st.eventId === focusEvent.id)}
                   onSwitchEvent={(id) => topic.onSwitchEvent(id, 'click')}
                   onVoteLink={topic.onVoteLink}
+                  offRiver={topic.offRiver}
                 />
               )}
               {focusEvent && <DateExplain data={data} event={focusEvent} onOpenSource={onOpenSource} onOpenTopic={(id) => push({ kind: 'topic', id })} />}

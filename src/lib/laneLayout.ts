@@ -10,7 +10,8 @@
 //
 // Pure, tested in laneLayout.test.ts. River.tsx asks `xOf(item)` for every item's sideways spot.
 import type { Field, SpaceTag } from '../types';
-import { laneOffset, laneX, PERSONAL_LANE_GAP, personalLaneOffset } from './time';
+import { PERSONAL_LANE_GAP, personalLaneOffset } from './time';
+import { lineOffsets } from './riverLines';
 import { FIELDS } from '../types';
 import { FIELD_COLOR } from './time';
 
@@ -47,16 +48,19 @@ export interface LaneLayout {
  * @param focusWidth how many threads wide the focused space is.
  * @param singleLine the focused space is one line down the middle (a diary), drawn here, rather
  *                   than lifelines drawn by the river.
+ * @param fields     the world lines showing, left to right (src/lib/riverLines.ts); every line by
+ *                   default. Hidden lines aren't drawn, and their items are left off the river.
  */
-export function laneLayout(spaces: SpaceTag[], focus: string | null, focusSlots?: Map<string, number>, focusWidth = 0, singleLine = false): LaneLayout {
+export function laneLayout(spaces: SpaceTag[], focus: string | null, focusSlots?: Map<string, number>, focusWidth = 0, singleLine = false, fields: Field[] = FIELDS): LaneLayout {
   const focused = focus ? spaces.find((s) => s.id === focus) : undefined;
   if (!focused) {
     const edge = spaces.length ? personalLaneOffset(spaces.length - 1) + PERSONAL_LANE_GAP / 2 : 0;
+    const offset = lineOffsets(fields);
     return {
       focus: null,
-      xOf: laneX,
+      xOf: (item) => (item.space ? personalLaneOffset(item.space.lane) : offset[item.field]),
       lines: [
-        ...FIELDS.map((f) => ({ key: f, color: FIELD_COLOR[f], offset: laneOffset(f), width: 1.5, opacity: 0.55 })),
+        ...fields.map((f) => ({ key: f, color: FIELD_COLOR[f], offset: offset[f], width: 1.5, opacity: 0.55 })),
         ...spaces.map((sp) => ({ key: sp.id, name: sp.name, color: sp.color, offset: personalLaneOffset(sp.lane), width: 2.2, opacity: 0.75 })),
       ],
       water: { left: -8, right: 8 },
