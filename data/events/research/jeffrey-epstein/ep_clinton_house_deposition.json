@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_clinton_house_deposition",
+  "title": "Bill Clinton deposed by House Oversight",
+  "summary": "The first former president compelled to testify to Congress, Clinton said he had no knowledge of Epstein's crimes.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.156164,
+    "latest": 2026.158904,
+    "best": 2026.157534,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_pbs_clinton_deposition_2026"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_network"
+  ],
+  "place": "Chappaqua, New York, USA",
+  "tags": [
+    "deposition"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

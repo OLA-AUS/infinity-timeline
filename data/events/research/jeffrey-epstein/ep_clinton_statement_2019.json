@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_clinton_statement_2019",
+  "title": "Clinton spokesperson: four trips on Epstein's plane, no knowledge of crimes",
+  "summary": "A spokesperson said Clinton knew nothing of Epstein's crimes and took four trips on his plane in 2002–2003. The Hill noted that flight logs published by Gawker in 2015 show more flights.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019.515068,
+    "latest": 2019.517808,
+    "best": 2019.516438,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_thehill_clinton_2019"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_network"
+  ],
+  "place": "USA",
+  "dateNote": "The Hill says 'on Monday' after Epstein's arrest.",
+  "tags": [
+    "statement",
+    "flight-logs"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

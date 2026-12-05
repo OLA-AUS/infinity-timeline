@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_mandelson_met_investigation",
+  "title": "Met Police open misconduct-in-public-office investigation into Mandelson",
+  "summary": "After the January 2026 DOJ release, the Met opened an investigation into 'a former government minister'. Mandelson quit Labour and retired from the Lords.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.090411,
+    "latest": 2026.093151,
+    "best": 2026.091781,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_npr_mandelson_2026"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_network"
+  ],
+  "links": [
+    {
+      "to": "ep_mandelson_arrest",
+      "type": "led_to",
+      "note": "The arrest followed the Met investigation and searches.",
+      "sources": [
+        "src_ep_fortune_mandelson_arrest_2026"
+      ]
+    }
+  ],
+  "place": "London, UK",
+  "dateNote": "Left Labour 1 Feb; Lords retirement effective 4 Feb (NPR).",
+  "tags": [
+    "consequence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

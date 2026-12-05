@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_andrew_arrest",
+  "title": "Andrew Mountbatten-Windsor arrested on suspicion of misconduct in public office",
+  "summary": "Thames Valley Police arrested him over a claim that he shared confidential trade-envoy documents with Epstein in 2010. He was released 'under investigation' the same day.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.134247,
+    "latest": 2026.136986,
+    "best": 2026.135616,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_nbc_andrew_arrest_2026",
+      "src_ep_reuters_andrew_probe_2026"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_network"
+  ],
+  "place": "Norfolk, UK",
+  "dateNote": "Released under investigation the same day. On 22 May 2026 police said the investigation would be lengthy (Reuters); no charge reported as of then.",
+  "tags": [
+    "consequence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}
