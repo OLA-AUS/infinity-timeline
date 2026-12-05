@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl_adams_stop_buying_masks_2020",
+  "title": "Surgeon General Adams: 'Seriously people- STOP BUYING MASKS!'",
+  "summary": "Adams tweeted that masks are not effective for the general public and that shortages put health workers at risk.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.161202,
+    "latest": 2020.163934,
+    "best": 2020.162568,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl_hill_adams_2020"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Saturday 29 Feb 2020.",
+  "tags": [
+    "masks",
+    "policy_change"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-05"
+  }
+}

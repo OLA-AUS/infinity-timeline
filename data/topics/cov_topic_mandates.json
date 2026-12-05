@@ -109,6 +109,100 @@
           "note": "Observational test-negative study: 5.49-fold higher adjusted odds (95% CI 2.75-10.99) in previously infected unvaccinated adults. (Summary box)"
         }
       ]
+    },
+    {
+      "id": "cov_cl_claim_eo14043_no_prior_infection_exemption",
+      "parentClaimId": "cov_claim_mandates_low_risk_unethical",
+      "stance": "opposes",
+      "text": "All federal employees must be vaccinated 'with exceptions only as required by law'; prior infection is not listed as an exception.",
+      "claimant": {
+        "id": "claimant_joseph_r_biden_jr",
+        "name": "Joseph R. Biden Jr.",
+        "kind": "person",
+        "description": "US President; EO 14043.",
+        "source": "src_cov_cl_eo14043"
+      },
+      "madeAt": 2021,
+      "steelman": "The order relies on CDC's finding that vaccination is the best defense against the Delta variant.",
+      "falsifiableBy": "Evidence that previously infected unvaccinated workers posed no greater risk.",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_eo14043_no_prior_infection_exemption_ev1",
+          "sourceId": "src_cov_cl_eo14043",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Order text. (Sec. 2)"
+        },
+        {
+          "id": "cov_cl_claim_eo14043_no_prior_infection_exemption_ev2",
+          "sourceId": "src_cov_cl_mmwr_cavanaugh",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Higher reinfection odds without vaccination. (Results)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl_claim_scotus_cms_natimm_not_arbitrary",
+      "text": "The CMS rule was lawful and not arbitrary, including its requirement that staff with natural immunity from prior infection be vaccinated.",
+      "claimant": {
+        "id": "claimant_supreme_court_of_the_united_states_per_curiam_majority",
+        "name": "Supreme Court of the United States (per curiam majority)",
+        "kind": "institution",
+        "description": "5-4 majority in Biden v. Missouri",
+        "source": "src_cov_cl_biden_v_missouri"
+      },
+      "madeAt": 2022,
+      "steelman": "Arbitrary-and-capricious review asks only whether the agency stayed within a zone of reasonableness, and the record showed staff-to-patient spread and patient avoidance of care.",
+      "falsifiableBy": "A merits ruling finding that the rulemaking record ignored prior-infection evidence. This is a legal claim, not an empirical claim about immunity.",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_scotus_cms_natimm_not_arbitrary_ev1",
+          "sourceId": "src_cov_cl_biden_v_missouri",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'it cannot be maintained that the Secretary failed to examine the relevant data and articulate a satisfactory explanation for' his decisions. (Per curiam, Part II-B)"
+        },
+        {
+          "id": "cov_cl_claim_scotus_cms_natimm_not_arbitrary_ev2",
+          "sourceId": "src_cov_cl_biden_v_missouri",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The dissent disputes statutory authority, not natural immunity: 'the Government has effectively mandated vaccination for 10 million healthcare workers.' (Thomas, J., dissenting)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl_claim_makary_natimm_superior_2022",
+      "parentClaimId": "cov_cl_claim_scotus_cms_natimm_not_arbitrary",
+      "stance": "opposes",
+      "text": "Natural immunity is superior to vaccine immunity, so firing naturally immune workers under mandates was wrong and they should be reinstated with an apology.",
+      "claimant": {
+        "id": "claimant_marty_makary",
+        "name": "Marty Makary",
+        "kind": "person",
+        "description": "Johns Hopkins surgeon; later FDA Commissioner",
+        "source": "src_cov_cl_makary_natimm_wsj"
+      },
+      "madeAt": 2022,
+      "steelman": "If prior infection protects against hospitalisation at least as well as vaccination, mandates that ignore it remove low-risk staff, worsen shortages and waste scarce doses, with no safety gain for patients.",
+      "falsifiableBy": "Comparative cohort data showing previously infected, unvaccinated staff transmitted or were hospitalised at materially higher rates than vaccinated staff over the mandate period.",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_makary_natimm_superior_2022_ev1",
+          "sourceId": "src_cov_cl_makary_natimm_wsj",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'after two years of accruing data, the superiority of natural immunity over vaccinated immunity is clear.' Makary's reading of CDC data: 2.8 times as effective against hospitalisation. (Paras 1-2)"
+        },
+        {
+          "id": "cov_cl_claim_makary_natimm_superior_2022_ev2",
+          "sourceId": "src_cov_cl_biden_v_missouri",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The Court upheld the rule's requirement for employees with 'natural immunity'. (Per curiam, Part II-B)"
+        }
+      ]
     }
   ]
 }

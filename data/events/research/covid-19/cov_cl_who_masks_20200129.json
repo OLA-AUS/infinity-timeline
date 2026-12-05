@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl_who_masks_20200129",
+  "title": "WHO interim mask advice: medical mask not required for well people in community",
+  "summary": "WHO said a medical mask was not required for people without symptoms, citing no evidence of benefit for non-sick persons. It said cloth masks were not recommended under any circumstance.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.076503,
+    "latest": 2020.079235,
+    "best": 2020.077869,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl_who_masks_20200129"
+    ]
+  },
+  "topicIds": [],
+  "tags": [
+    "masks",
+    "who",
+    "guidance"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-05"
+  }
+}

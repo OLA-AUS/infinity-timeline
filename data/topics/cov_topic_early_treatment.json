@@ -58,6 +58,13 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "publication-integrity finding, not new efficacy data"
+        },
+        {
+          "id": "cov_claim_hcq_effective_ev4",
+          "sourceId": "src_cov_cl_recovery_hcq_abstract",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "RECOVERY: 27.0% vs 25.0% 28-day mortality, rate ratio 1.09 (0.97–1.23)."
         }
       ]
     },
@@ -132,6 +139,34 @@
           "direction": "against",
           "relevance": 0.8,
           "note": "independent RCT"
+        },
+        {
+          "id": "cov_claim_ivermectin_effective_ev5",
+          "sourceId": "src_cov_cl_together_umn",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": ""
+        },
+        {
+          "id": "cov_claim_ivermectin_effective_ev6",
+          "sourceId": "src_cov_cl_principle_news",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "PRINCIPLE: about two days faster recovery, below its threshold for meaningful benefit; no fewer hospitalisations or deaths."
+        },
+        {
+          "id": "cov_claim_ivermectin_effective_ev7",
+          "sourceId": "src_cov_cl_bryant_eoc",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Expression of Concern: excluding suspicious data appears to invalidate the mortality finding."
+        },
+        {
+          "id": "cov_claim_ivermectin_effective_ev8",
+          "sourceId": "src_cov_cl_merck_statement_copy",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Merck, 4 Feb 2021: no meaningful evidence of clinical efficacy."
         }
       ]
     },
@@ -231,6 +266,278 @@
           "direction": "against",
           "relevance": 0.8,
           "note": "Independent RCT, n=1,206: hazard ratio 1.02 (95% CrI 0.92-1.13); 'did not improve time to sustained recovery'. (Abstract, Results)"
+        },
+        {
+          "id": "cov_claim_together_unreliable_ev3",
+          "sourceId": "src_cov_cl_together_umn",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "modified ITT and per-protocol results consistent with primary"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl_claim_activ6_ivm_no_benefit",
+      "parentClaimId": "cov_claim_ivermectin_effective",
+      "stance": "opposes",
+      "text": "In ACTIV-6 (JAMA 2022), ivermectin did not significantly improve time to sustained recovery (HR 1.07, 95% CrI 0.96-1.17).",
+      "claimant": {
+        "id": "claimant_susanna_naggie_and_the_activ_6_study_group",
+        "name": "Susanna Naggie and the ACTIV-6 Study Group",
+        "kind": "institution",
+        "description": "NCATS-funded outpatient platform trial.",
+        "source": "src_cov_cl_activ6_umn"
+      },
+      "madeAt": 2022,
+      "steelman": "Double-blind trial of 1,591 participants; hospitalization or death was 10 vs 9.",
+      "falsifiableBy": "A trial of earlier treatment showing benefit.",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_activ6_ivm_no_benefit_ev1",
+          "sourceId": "src_cov_cl_activ6_umn",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Median time to recovery 12 vs 13 days. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl_claim_cochrane_ivm_no_evidence",
+      "parentClaimId": "cov_claim_ivermectin_effective",
+      "stance": "opposes",
+      "text": "Cochrane (2022) found no evidence to support ivermectin for treating COVID-19 or preventing infection.",
+      "claimant": {
+        "id": "claimant_maria_popp_and_stephanie_weibel_cochrane",
+        "name": "Maria Popp and Stephanie Weibel (Cochrane)",
+        "kind": "institution",
+        "description": "Authors of Cochrane review CD015017.pub3.",
+        "source": "src_cov_cl_cochrane_ivm_news"
+      },
+      "madeAt": 2022,
+      "steelman": "The update excluded trials that were not prospectively registered or not randomized.",
+      "falsifiableBy": "Ongoing trials showing benefit.",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_cochrane_ivm_no_evidence_ev1",
+          "sourceId": "src_cov_cl_cochrane_ivm_news",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'We found no evidence to support the use of ivermectin' (Key messages)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl_claim_bryant_robust_after_elgazzar",
+      "parentClaimId": "cov_claim_ivermectin_effective",
+      "stance": "supports",
+      "text": "Removing the disputed Elgazzar study leaves the meta-analysis' mortality benefit (aRR 0.51) and prophylaxis benefit (aRR 0.13) intact.",
+      "claimant": {
+        "id": "claimant_andrew_bryant_theresa_a_lawrie_and_edmund_j_fordham",
+        "name": "Andrew Bryant, Theresa A. Lawrie and Edmund J. Fordham",
+        "kind": "person",
+        "description": "Meta-analysis authors; Lawrie founded the BIRD Group.",
+        "source": "src_cov_cl_bryant_reply_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "Leave-one-out sensitivity analysis is standard practice, and the authors pledged a correction if the data proved unreliable.",
+      "falsifiableBy": "Also removing other flagged trials eliminates the benefit, as the Feb 2022 Expression of Concern (not opened) reportedly states.",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_bryant_robust_after_elgazzar_ev1",
+          "sourceId": "src_cov_cl_bryant_reply_2021",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'robust to the removal of the study by Elgazzar' (Letter)"
+        },
+        {
+          "id": "cov_cl_claim_bryant_robust_after_elgazzar_ev2",
+          "sourceId": "src_cov_cl_together_umn",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Large null RCT: RR 0.90 (0.70-1.16). (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl_claim_recovery_dexa_mortality",
+      "text": "Dexamethasone lowered 28-day mortality in hospitalized Covid-19 patients (22.9% vs 25.7%; rate ratio 0.83), with benefit in those on oxygen or ventilation.",
+      "claimant": {
+        "id": "claimant_recovery_collaborative_group",
+        "name": "RECOVERY Collaborative Group",
+        "kind": "institution",
+        "description": "Oxford-led UK platform trial funded by MRC/UKRI and NIHR among others.",
+        "source": "src_cov_cl_recovery_dexa_gla"
+      },
+      "madeAt": 2021,
+      "steelman": "Large randomized trial with a hard mortality endpoint.",
+      "falsifiableBy": "Replication trials showing no mortality benefit.",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_recovery_dexa_mortality_ev1",
+          "sourceId": "src_cov_cl_recovery_dexa_gla",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "95% CI 0.75-0.93. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl_claim_abim_misinfo_sanctionable",
+      "parentClaimId": "cov_claim_early_treatment_doctors_wrongly_sanctioned",
+      "stance": "opposes",
+      "text": "Board-certified physicians who give false or inaccurate COVID-19 information to patients or the public act unprofessionally and may lose certification.",
+      "claimant": {
+        "id": "claimant_american_board_of_internal_medicine",
+        "name": "American Board of Internal Medicine",
+        "kind": "institution",
+        "description": "Private physician certifying body (not a licensing or government authority)",
+        "source": "src_cov_cl_abim_policy_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "Certification is a public signal of expertise. Physicians who use it to spread claims contrary to strong evidence during an emergency undermine that signal, and the board says it still allows legitimate scientific debate.",
+      "falsifiableBy": "Normative claim. Testable in part by whether the statements sanctioned were later supported by high-quality evidence.",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_abim_misinfo_sanctionable_ev1",
+          "sourceId": "src_cov_cl_abim_policy_2021",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'Providing false or inaccurate information to patients or the public is unprofessional and unethical.' (Policy text)"
+        },
+        {
+          "id": "cov_cl_claim_abim_misinfo_sanctionable_ev2",
+          "sourceId": "src_cov_cl_abim_joint_2021",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Such conduct 'may prompt their respective board to take action that could put their certification at risk.' (Para 1)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl_claim_principle_ivm_not_meaningful",
+      "parentClaimId": "cov_claim_ivermectin_effective",
+      "stance": "opposes",
+      "text": "In a largely vaccinated UK community population, ivermectin gave no clinically meaningful benefit in recovery and did not reduce hospitalisation or death.",
+      "claimant": {
+        "id": "claimant_principle_trial_collaborative_group_butler_hobbs_et_al",
+        "name": "PRINCIPLE Trial Collaborative Group (Butler, Hobbs et al.)",
+        "kind": "institution",
+        "description": "Oxford-led adaptive platform trial; funded via UK DHSC rapid research response fund",
+        "source": "src_cov_cl_principle_news"
+      },
+      "madeAt": 2024,
+      "steelman": "A large randomised trial with a pre-registered threshold found only a small effect on a self-reported, open-label outcome and no effect on hard outcomes.",
+      "falsifiableBy": "A blinded RCT in a comparable population showing reduced hospitalisation or death, or recovery benefit above the pre-specified threshold.",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_principle_ivm_not_meaningful_ev1",
+          "sourceId": "src_cov_cl_principle_news",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "A 'modest two-day reduction in symptom duration, from 16 days to 14 days'. HR 1.14 per the press release; the published abstract (J Infect 2024;88(4):106130) gives HR 1.15 (95% Bayesian CrI 1.07 to 1.23), against a pre-specified 1.2 threshold. 94% of participants were vaccinated. (Results paragraph)"
+        },
+        {
+          "id": "cov_cl_claim_principle_ivm_not_meaningful_ev2",
+          "sourceId": "src_cov_cl_principle_news",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Recovery time was statistically significantly shorter, which proponents cite as benefit. (Results paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl_claim_recovery_hcq_no_benefit",
+      "parentClaimId": "cov_claim_hcq_effective",
+      "stance": "opposes",
+      "text": "Hospitalised COVID-19 patients given hydroxychloroquine did not have lower 28-day mortality than those given usual care.",
+      "claimant": {
+        "id": "claimant_recovery_collaborative_group",
+        "name": "RECOVERY Collaborative Group",
+        "kind": "institution",
+        "description": "UK platform trial; funded by UKRI and NIHR among others",
+        "source": "src_cov_cl_recovery_hcq_abstract"
+      },
+      "madeAt": 2020,
+      "steelman": "A large randomised comparison with mortality as the primary outcome gives the most direct test. The estimate points toward harm, and results were consistent across subgroups.",
+      "falsifiableBy": "A comparably powered RCT showing a mortality benefit in hospitalised patients.",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_recovery_hcq_no_benefit_ev1",
+          "sourceId": "src_cov_cl_recovery_hcq_abstract",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "421/1561 (27.0%) vs 790/3155 (25.0%); rate ratio 1.09 (95% CI 0.97 to 1.23); P=0.15. (Abstract, Results)"
+        },
+        {
+          "id": "cov_cl_claim_recovery_hcq_no_benefit_ev2",
+          "sourceId": "src_cov_cl_recovery_hcq_abstract",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Hospitalised patients only. Proponents argue for early outpatient use, which this trial did not test. (Population)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl_claim_bryant_eoc_invalidates",
+      "parentClaimId": "cov_cl_claim_bryant_robust_after_elgazzar",
+      "stance": "opposes",
+      "text": "Excluding suspicious primary data appears to invalidate the Bryant meta-analysis finding that ivermectin reduces COVID-19 mortality.",
+      "claimant": {
+        "id": "claimant_peter_manu",
+        "name": "Peter Manu",
+        "kind": "person",
+        "description": "Editor, American Journal of Therapeutics",
+        "source": "src_cov_cl_bryant_eoc"
+      },
+      "madeAt": 2022,
+      "steelman": "A pooled mortality estimate is only as good as its inputs. If key trials carry data-integrity allegations, the pooled result cannot be relied on.",
+      "falsifiableBy": "A completed investigation clearing the flagged trials, or a re-analysis without them that keeps a significant mortality reduction.",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_bryant_eoc_invalidates_ev1",
+          "sourceId": "src_cov_cl_bryant_eoc",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'The exclusion of the suspicious data appears to invalidate the findings regarding the ivermectin's potential to decrease the mortality of COVID-19 infection.' (EoC text)"
+        },
+        {
+          "id": "cov_cl_claim_bryant_eoc_invalidates_ev2",
+          "sourceId": "src_cov_cl_bryant_eoc",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The investigation was 'incomplete and inconclusive', and the EoC does not imply the methodology was incorrect. (EoC text)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl_claim_merck_no_basis",
+      "parentClaimId": "cov_claim_ivermectin_effective",
+      "stance": "opposes",
+      "text": "Available data showed no scientific basis or meaningful clinical evidence for ivermectin in COVID-19 and a concerning lack of safety data.",
+      "claimant": {
+        "id": "claimant_merck_co",
+        "name": "Merck & Co.",
+        "kind": "institution",
+        "description": "Original developer of ivermectin",
+        "source": "src_cov_cl_merck_statement_copy"
+      },
+      "madeAt": 2021,
+      "steelman": "The manufacturer knows the drug's pharmacology best. In February 2021 the trials were small and of low quality, and use beyond approved indications lacked safety data.",
+      "falsifiableBy": "Large, well-conducted RCTs showing clinical efficacy (later trials in this bundle did not).",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_merck_no_basis_ev1",
+          "sourceId": "src_cov_cl_merck_statement_copy",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'No meaningful evidence for clinical activity or clinical efficacy in patients with COVID-19 disease.' (Statement bullets)"
+        },
+        {
+          "id": "cov_cl_claim_merck_no_basis_ev2",
+          "sourceId": "src_cov_cl_merck_statement_copy",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "FLCCC: Merck's view is 'in striking contrast with the findings reported by multiple expert group's systematic reviews'. (FLCCC response)"
         }
       ]
     }

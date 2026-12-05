@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl_recovery_hcq_nejm_2020",
+  "title": "NEJM publishes RECOVERY hydroxychloroquine results",
+  "summary": "Among 4,716 randomised hospitalised patients, 28-day mortality was 27.0% with hydroxychloroquine vs 25.0% with usual care. The rate ratio was 1.09 (95% CI 0.97 to 1.23).",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.882514,
+    "latest": 2020.885246,
+    "best": 2020.88388,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl_recovery_hcq_abstract"
+    ]
+  },
+  "topicIds": [],
+  "place": "United Kingdom",
+  "dateNote": "Issue date. Online-first on 8 Oct 2020, per the PubMed record (PMID 33031652: 'Epub 2020 Oct 8').",
+  "tags": [
+    "hydroxychloroquine",
+    "rct",
+    "mortality"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-05"
+  }
+}

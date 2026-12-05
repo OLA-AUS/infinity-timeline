@@ -35,6 +35,20 @@
           "direction": "for",
           "relevance": 0.5,
           "note": "letter"
+        },
+        {
+          "id": "cov_claim_masks_community_inconclusive_ev3",
+          "sourceId": "src_cov_cl_danmask_dtu",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": ""
+        },
+        {
+          "id": "cov_claim_masks_community_inconclusive_ev4",
+          "sourceId": "src_cov_cl_who_masks_20200129",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "WHO, 29 Jan 2020: no evidence a medical mask protects well people in the community."
         }
       ]
     },
@@ -60,6 +74,184 @@
           "direction": "for",
           "relevance": 0.5,
           "note": "CORR cites the statement. Jefferson's reply (via secondary reports, not opened): Cochrane threw its own researchers 'under the bus'. (reference 9)"
+        },
+        {
+          "id": "cov_claim_cochrane_masks_misread_ev2",
+          "sourceId": "src_cov_cl_cochrane_statement",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Cochrane editor-in-chief: the review was widely misinterpreted."
+        },
+        {
+          "id": "cov_claim_cochrane_masks_misread_ev3",
+          "sourceId": "src_cov_cl_demasi_2023",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Jefferson: Cochrane threw its researchers under the bus; the conclusions stand."
+        }
+      ]
+    },
+    {
+      "id": "cov_cl_claim_danmask_inconclusive",
+      "parentClaimId": "cov_claim_masks_community_inconclusive",
+      "stance": "supports",
+      "text": "Recommending surgical masks did not cut wearers' infection by more than 50% (OR 0.82, CI 0.54-1.23).",
+      "claimant": {
+        "id": "claimant_henning_bundgaard_danmask_19",
+        "name": "Henning Bundgaard (DANMASK-19)",
+        "kind": "person",
+        "description": "Lead author of the Salling Foundations-funded trial.",
+        "source": "src_cov_cl_danmask_dtu"
+      },
+      "madeAt": 2020,
+      "steelman": "The only first-wave RCT of masks for wearer protection, and its limits were stated.",
+      "falsifiableBy": "A larger RCT showing significant wearer protection.",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_danmask_inconclusive_ev1",
+          "sourceId": "src_cov_cl_danmask_dtu",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'compatible with a 46% reduction to a 23% increase in infection' (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl_claim_bangladesh_surgical_masks",
+      "parentClaimId": "cov_claim_masks_community_inconclusive",
+      "stance": "opposes",
+      "text": "Community mask promotion reduced symptomatic infection, especially with surgical masks (aPR 0.89; 0.65 at age 60+).",
+      "claimant": {
+        "id": "claimant_jason_abaluck_and_ahmed_mushfiq_mobarak",
+        "name": "Jason Abaluck and Ahmed Mushfiq Mobarak",
+        "kind": "person",
+        "description": "Lead investigators of the Bangladesh trial.",
+        "source": "src_cov_cl_bangladesh_pmc"
+      },
+      "madeAt": 2022,
+      "steelman": "Preregistered trial of 342,183 adults with a serology-confirmed endpoint.",
+      "falsifiableBy": "The effect vanishing after correcting enrollment imbalance (Chikina et al., Trials 2022).",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_bangladesh_surgical_masks_ev1",
+          "sourceId": "src_cov_cl_bangladesh_pmc",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Overall aPR 0.91 (0.82-1.00). (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl_claim_soares_weiser_misread",
+      "parentClaimId": "cov_claim_cochrane_masks_misread",
+      "stance": "supports",
+      "text": "Saying the Cochrane review shows 'masks don't work' is inaccurate and misleading; the review's wording was open to misinterpretation.",
+      "claimant": {
+        "id": "claimant_karla_soares_weiser",
+        "name": "Karla Soares-Weiser",
+        "kind": "person",
+        "description": "Editor-in-Chief, Cochrane Library.",
+        "source": "src_cov_cl_demasi_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "The trials tested promotion of masks, with low adherence, rather than wearing itself.",
+      "falsifiableBy": "High-adherence trials showing no effect.",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_soares_weiser_misread_ev1",
+          "sourceId": "src_cov_cl_demasi_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Jefferson replied that it was a 'colossal mistake'. (Quoted statement)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl_claim_chikina_bangladesh_bias",
+      "parentClaimId": "cov_cl_claim_bangladesh_surgical_masks",
+      "stance": "opposes",
+      "text": "Enrollment imbalances caused by unblinded staff behaviour, not mask promotion, may account for the outcome rate differences in the Bangladesh trial.",
+      "claimant": {
+        "id": "claimant_maria_chikina_wesley_pegden_and_benjamin_recht",
+        "name": "Maria Chikina, Wesley Pegden and Benjamin Recht",
+        "kind": "person",
+        "description": "Computational biologist, mathematician and computer scientist",
+        "source": "src_cov_cl_chikina_trials"
+      },
+      "madeAt": 2022,
+      "steelman": "If unblinded staff enrolled more people in treatment villages, the denominators differ for reasons unrelated to masks, and a small rate gap cannot be read as a causal effect without assuming borderline enrollees resembled typical villagers.",
+      "falsifiableBy": "A re-analysis restricted to blinded baseline-enumerated households showing the same effect size, or evidence that the extra enrollees had similar infection risk.",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_chikina_bangladesh_bias_ev1",
+          "sourceId": "src_cov_cl_chikina_trials",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'staff behavior in both unblinded and supposedly blinded steps caused large and statistically significant imbalances in population sizes.' (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl_claim_jefferson_cochrane_capitulated",
+      "parentClaimId": "cov_cl_claim_soares_weiser_misread",
+      "stance": "opposes",
+      "text": "Cochrane's 10 March statement bypassed the review authors and bowed to media pressure; the review's conclusions stand.",
+      "claimant": {
+        "id": "claimant_tom_jefferson",
+        "name": "Tom Jefferson",
+        "kind": "person",
+        "description": "Lead author, Cochrane physical interventions review",
+        "source": "src_cov_cl_demasi_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "Post-publication criticism belongs in formal comments handled with the authors. An editor's public apology for wording, without consulting the authors, signals that reviews can be reshaped by outside pressure.",
+      "falsifiableBy": "Evidence that the authors were consulted beforehand, or that Cochrane required substantive changes to the review's conclusions.",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_jefferson_cochrane_capitulated_ev1",
+          "sourceId": "src_cov_cl_demasi_2023",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'Cochrane has thrown its own researchers under the bus again.' (Jefferson's reaction)"
+        },
+        {
+          "id": "cov_cl_claim_jefferson_cochrane_capitulated_ev2",
+          "sourceId": "src_cov_cl_cochrane_statement",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'Cochrane is no longer seeking updates to the plain language summary and abstract of this version of the review.' (June 2024 update)"
+        },
+        {
+          "id": "cov_cl_claim_jefferson_cochrane_capitulated_ev3",
+          "sourceId": "src_cov_cl_cochrane_statement",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The review 'has been widely misinterpreted'. (Original statement)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl_claim_who_jan2020_masks_not_needed",
+      "parentClaimId": "cov_claim_masks_community_inconclusive",
+      "stance": "supports",
+      "text": "People without respiratory symptoms do not need a medical mask, as there was no evidence of its usefulness for non-sick persons.",
+      "claimant": {
+        "id": "claimant_world_health_organization",
+        "name": "World Health Organization",
+        "kind": "institution",
+        "description": "UN health agency",
+        "source": "src_cov_cl_who_masks_20200129"
+      },
+      "madeAt": 2020,
+      "steelman": "Without evidence of benefit, mass masking adds cost, strains supply for health workers, and can create a false sense of security.",
+      "falsifiableBy": "Community RCTs showing reduced infection among well mask wearers.",
+      "evidence": [
+        {
+          "id": "cov_cl_claim_who_jan2020_masks_not_needed_ev1",
+          "sourceId": "src_cov_cl_who_masks_20200129",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'a medical mask is not required, as no evidence is available on its usefulness to protect non-sick persons.' (Community setting)"
         }
       ]
     }

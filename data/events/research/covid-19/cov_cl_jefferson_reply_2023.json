@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl_jefferson_reply_2023",
+  "title": "Jefferson rejects Cochrane's statement on masks review",
+  "summary": "Lead author Tom Jefferson said the authors got little notice and that the apology came from Soares-Weiser, not the review team. He said the authors, as copyright holders, would not change the review for the media.",
+  "field": "science",
+  "date": {
+    "earliest": 2023.2,
+    "latest": 2023.20274,
+    "best": 2023.20137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl_demasi_2023"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "cov_cl_cochrane_masks_statement_2023",
+      "type": "response_to",
+      "sources": [
+        "src_cov_cl_demasi_2023"
+      ]
+    }
+  ],
+  "dateNote": "Date of the Demasi article carrying the quotes.",
+  "tags": [
+    "masks",
+    "cochrane",
+    "jefferson"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-05"
+  }
+}

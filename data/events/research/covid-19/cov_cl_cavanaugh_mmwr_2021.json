@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl_cavanaugh_mmwr_2021",
+  "title": "MMWR: unvaccinated previously infected Kentuckians had higher odds of reinfection",
+  "summary": "Cavanaugh et al. found 2.34 times the odds of reinfection without vaccination among Kentuckians infected in 2020.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2021.594521,
+    "latest": 2021.59726,
+    "best": 2021.59589,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl_mmwr_cavanaugh"
+    ]
+  },
+  "topicIds": [],
+  "place": "Kentucky, United States",
+  "dateNote": "Weekly issue 13 Aug 2021.",
+  "tags": [
+    "natural_immunity"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-05"
+  }
+}

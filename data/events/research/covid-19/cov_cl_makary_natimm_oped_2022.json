@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl_makary_natimm_oped_2022",
+  "title": "Makary WSJ op-ed: 'The High Cost of Disparaging Natural Immunity to Covid'",
+  "summary": "Makary argued that natural immunity outperformed vaccination and that workers fired under mandates should be reinstated with an apology. He criticised the CMS rule and the CDC's framing of its reinfection data.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2022.068493,
+    "latest": 2022.071233,
+    "best": 2022.069863,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl_makary_natimm_wsj"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Print edition 27 Jan 2022.",
+  "tags": [
+    "natural_immunity",
+    "mandates",
+    "op_ed"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-05"
+  },
+  "links": [
+    {
+      "to": "cov_biden_v_missouri_2022",
+      "type": "response_to",
+      "note": "The op-ed cites the 13 Jan ruling.",
+      "sources": [
+        "src_cov_cl_makary_natimm_wsj"
+      ]
+    }
+  ]
+}
