@@ -28,7 +28,7 @@ The code is in `src/lib/business.ts` (pure, tested), `src/components/BusinessPan
 
 ## Paid links
 
-Set `SUB_URL` in `src/lib/business.ts` to a payment link (for example a Stripe Payment Link for A$10 a year). Until then the site says payments open soon. When a business pays, set `plan.linksUntil` to a year from the payment date. When it runs out, its links simply stop showing; nothing is deleted. Charities and not-for-profits get `plan: { "free": true }` (the validator refuses `free` for a plain business).
+Set `SUB_URL` in `src/lib/business.ts` to a payment link (for example a Stripe Payment Link for A$10 a year). Until then the site says payments open soon. (Both this and the `ABR_GUID` secret are on the owner's to-do list in `docs/ROADMAP.md` → Phase 1, for when the backend is built.) When a business pays, set `plan.linksUntil` to a year from the payment date. When it runs out, its links simply stop showing; nothing is deleted. Charities and not-for-profits get `plan: { "free": true }` (the validator refuses `free` for a plain business).
 
 ## "This business is mine"
 

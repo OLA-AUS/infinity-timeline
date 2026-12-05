@@ -25,6 +25,9 @@ Status marks (updated 5 Dec 2026): ✅ implemented · 🟡 partly · ⬜ not yet
 - ⬜ Backend: Postgres + append-only edit log + REST/GraphQL API
 - ⬜ Auth (pseudonymous accounts), voting (agree vs well-sourced), edit history UI — voting works only as a local demo
 - 🟡 Importers: ✅ Wikidata (WW2, then all of history as streamed tiles), ✅ researched bundles (`npm run import:research`), ⬜ OpenAlex (papers, authors, funders), ⬜ public enforcement records (penalties)
+- ⬜ **Business setup for the working version (owner's to-do, do these when the backend is built):**
+  - **Stripe payment link** for the A$10-a-year business subscription: create a Stripe Payment Link (or Stripe Checkout once there's a backend) and put its URL in `SUB_URL` in `src/lib/business.ts`. Until then the site says "payments open soon". With a backend, a Stripe webhook should set `plan.linksUntil` to a year from payment automatically (today a maintainer sets it by PR), and the 6-months-free start for new businesses can be applied at the same time.
+  - **ABR_GUID** (Australian Business Register web-services key, free from https://abr.business.gov.au/Tools/WebServices): add it as a GitHub repository secret named `ABR_GUID` (Settings → Secrets and variables → Actions). CI's `npm run check:businesses` then checks each Australian listing's ABN/ACN is active under that name. With a backend, use the same key server-side to check ABNs when a business signs up, plus the email checks.
 - ✅ ~500 hand-checked entities and claims — far more: thousands of researched events, ~150 topics and their claims, ~2,000 checked sources
 
 ## Personal spaces
