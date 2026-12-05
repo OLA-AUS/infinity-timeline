@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_nydfs_db_consent_order",
+  "title": "NYDFS consent order fines Deutsche Bank $150m",
+  "summary": "New York's Department of Financial Services fined Deutsche Bank $150m under a consent order covering its Epstein relationship and two correspondent-banking relationships. It found the bank failed to monitor Epstein's accounts despite public information about his crimes.",
+  "field": "economics",
+  "date": {
+    "earliest": 2020.513661,
+    "latest": 2020.516393,
+    "best": 2020.515027,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_cnbc_db_nydfs_2020"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_banks"
+  ],
+  "place": "New York, USA",
+  "tags": [
+    "bank",
+    "regulator",
+    "deutsche-bank"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

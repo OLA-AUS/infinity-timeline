@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_db_victims_settlement_approved",
+  "title": "Court approves Deutsche Bank's $75m victims' settlement",
+  "summary": "Judge Jed Rakoff gave final approval to a $75m settlement between Epstein accusers and Deutsche Bank, where Epstein banked after JPMorgan.",
+  "field": "economics",
+  "date": {
+    "earliest": 2023.8,
+    "latest": 2023.80274,
+    "best": 2023.80137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_cnbc_jpm_approval_2023"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_banks"
+  ],
+  "place": "New York, USA",
+  "dateNote": "Agreement reached May 2023 (unopened sources).",
+  "tags": [
+    "bank",
+    "settlement",
+    "deutsche-bank"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

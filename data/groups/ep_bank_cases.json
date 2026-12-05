@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/group.schema.json",
+  "id": "ep_bank_cases",
+  "title": "Bank cases, regulator actions and estate settlements",
+  "description": "Regulatory actions and civil settlements over banks' and the estate's dealings with Epstein. Settlements are category 2 unless an admission is recorded.",
+  "eventIds": [
+    "ep_nydfs_db_consent_order",
+    "ep_evcp_concludes",
+    "ep_usvi_estate_settlement",
+    "ep_fca_staley_decision_notice",
+    "ep_staley_ut_reference",
+    "ep_jpm_usvi_settlement",
+    "ep_jpm_staley_settlement",
+    "ep_db_victims_settlement_approved",
+    "ep_jpm_victims_settlement_approved",
+    "ep_ut_staley_decision",
+    "ep_fca_staley_final_notice"
+  ]
+}

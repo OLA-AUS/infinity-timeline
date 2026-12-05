@@ -1,0 +1,126 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "ep_topic_banks",
+  "title": "Did banks enable Epstein?",
+  "question": "Did JPMorgan, Deutsche Bank or their executives enable or benefit from Epstein's trafficking, or were these compliance failures resolved without admissions?",
+  "summary": "A New York regulator found Deutsche Bank's monitoring failed; JPMorgan settled without admitting liability, and Deutsche Bank's admission terms are unverified. Plaintiffs and the USVI allege knowing facilitation; the banks describe regrettable association or process failure.",
+  "eventIds": [
+    "ep_nydfs_db_consent_order",
+    "ep_jpm_usvi_settlement",
+    "ep_jpm_victims_settlement_approved",
+    "ep_db_victims_settlement_approved",
+    "ep_fca_staley_decision_notice",
+    "ep_ut_staley_decision",
+    "ep_fca_staley_final_notice"
+  ],
+  "claims": [
+    {
+      "id": "ep_claim_banks_enabled",
+      "text": "JPMorgan facilitated and benefited from Epstein's sex trafficking, ignoring red flags to keep his business.",
+      "claimant": {
+        "id": "claimant_government_of_the_u_s_virgin_islands",
+        "name": "Government of the U.S. Virgin Islands",
+        "kind": "government",
+        "description": "Plaintiff in USVI v. JPMorgan (S.D.N.Y.)",
+        "source": "src_ep_cnbc_jpm_usvi_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "Epstein's 2008 conviction was public, yet JPMorgan kept him until 2013; after his death the bank reported over $1 billion in transactions it linked to trafficking.",
+      "falsifiableBy": "Trial findings that the bank lacked knowledge or did not benefit; no trial occurred because the case settled.",
+      "evidence": [
+        {
+          "id": "ep_claim_banks_enabled_ev1",
+          "sourceId": "src_ep_cnbc_jpm_usvi_2023",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "JPMorgan attorney said bank told Treasury of 'more than $1 billion in transactions' related to 'human trafficking'. (paras on Rakoff hearing)"
+        },
+        {
+          "id": "ep_claim_banks_enabled_ev2",
+          "sourceId": "src_ep_cnbc_jpm_approval_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Reports 'embarrassing disclosures that JPMorgan ignored internal warnings and overlooked red flags'. (para 4)"
+        },
+        {
+          "id": "ep_claim_banks_enabled_ev3",
+          "sourceId": "src_ep_cnbc_db_nydfs_2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Regulator (on Deutsche Bank, not JPMorgan): transactions 'should have prompted additional scrutiny'. (paras 2-3)"
+        },
+        {
+          "id": "ep_claim_banks_enabled_ev4",
+          "sourceId": "src_ep_cnbc_jpm_usvi_2023",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "JPMorgan: 'would never have continued doing business with him if it believed' he used the bank for crimes. (JPMorgan statement)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_jpm_no_liability",
+      "parentClaimId": "ep_claim_banks_enabled",
+      "stance": "opposes",
+      "text": "JPMorgan's settlements involve no admission of liability; the bank regrets its association with Epstein.",
+      "claimant": {
+        "id": "claimant_jpmorgan_chase",
+        "name": "JPMorgan Chase",
+        "kind": "company",
+        "description": "Defendant bank",
+        "source": "src_ep_cnbc_jpm_usvi_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "Settling avoids trial costs, no court found liability, and the bank alleged in filings that the USVI itself was complicit.",
+      "falsifiableBy": "A court judgment or admission establishing knowing participation.",
+      "evidence": [
+        {
+          "id": "ep_claim_jpm_no_liability_ev1",
+          "sourceId": "src_ep_cnbc_jpm_usvi_2023",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'While the settlement does not involve admissions of liability, the firm deeply regrets any association'. (JPMorgan statement)"
+        },
+        {
+          "id": "ep_claim_jpm_no_liability_ev2",
+          "sourceId": "src_ep_cnbc_jpm_approval_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'JPMorgan did not admit wrongdoing in agreeing to settle.' (para 6)"
+        },
+        {
+          "id": "ep_claim_jpm_no_liability_ev3",
+          "sourceId": "src_ep_cnbc_jpm_usvi_2023",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Bank kept Epstein as client from 1998 until 2013, after his 2008 plea. (red-flag paras)"
+        }
+      ]
+    },
+    {
+      "id": "ep_claim_nydfs_db_failures",
+      "parentClaimId": "ep_claim_banks_enabled",
+      "stance": "supports",
+      "text": "Deutsche Bank failed to monitor Epstein's accounts despite knowing his criminal history, processing millions in suspicious transactions.",
+      "claimant": {
+        "id": "claimant_new_york_state_department_of_financial_services",
+        "name": "New York State Department of Financial Services",
+        "kind": "government",
+        "description": "State banking regulator",
+        "source": "src_ep_cnbc_db_nydfs_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "A consent order agreed by the bank documents payments to alleged co-conspirators, settlements and over $800,000 in cash withdrawals.",
+      "falsifiableBy": "Evidence the transactions were properly reviewed; none presented, as the bank consented.",
+      "evidence": [
+        {
+          "id": "ep_claim_nydfs_db_failures_ev1",
+          "sourceId": "src_ep_cnbc_db_nydfs_2020",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Superintendent: bank 'inexcusably failed to detect or prevent millions of dollars of suspicious transactions'. (Lacewell quote) Also: Deutsche Bank: onboarding Epstein in 2013 'was a critical mistake and should never have happened'. (bank spokesman; Sewing memo)"
+        }
+      ]
+    }
+  ]
+}

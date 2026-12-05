@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_fca_staley_final_notice",
+  "title": "FCA issues Final Notice on Staley",
+  "summary": "With no appeal sought by the 10 Jul deadline, the FCA issued its Final Notice making the ban and the reduced penalty final.",
+  "field": "economics",
+  "date": {
+    "earliest": 2025.556164,
+    "latest": 2025.558904,
+    "best": 2025.557534,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_fca_staley_final_notice_2025",
+      "src_ep_fca_staley_ut_2025"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_banks"
+  ],
+  "place": "London, UK",
+  "tags": [
+    "fca",
+    "staley"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

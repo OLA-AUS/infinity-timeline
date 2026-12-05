@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_raskin_garcia_jayapal_letter",
+  "title": "Raskin, Garcia and Jayapal letter on DOJ compliance and member surveillance",
+  "summary": "The ranking Democrats accused DOJ of violating the Act, withholding 3 million pages, and recording members' search terms, files reviewed and notes. They demanded five measures by 26 Mar 2026.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.210959,
+    "latest": 2026.213699,
+    "best": 2026.212329,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_raskin_letter_2026"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_client_list"
+  ],
+  "links": [
+    {
+      "to": "ep_doj_release_jan30",
+      "type": "response_to",
+      "note": "Disputes withholding of 3 million pages and the 3.5 million-page release.",
+      "sources": [
+        "src_ep_raskin_letter_2026"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., USA",
+  "tags": [
+    "congress",
+    "oversight",
+    "efta-dispute"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

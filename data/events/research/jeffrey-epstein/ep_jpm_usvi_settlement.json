@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_jpm_usvi_settlement",
+  "title": "JPMorgan settles USVI suit for $75m",
+  "summary": "JPMorgan agreed to pay $75m ($55m to USVI charities and anti-trafficking efforts, $20m legal fees) to settle the USVI's suit alleging it facilitated and benefited from Epstein's trafficking. JPMorgan said the settlement 'does not involve admissions of liability'.",
+  "field": "economics",
+  "date": {
+    "earliest": 2023.734247,
+    "latest": 2023.736986,
+    "best": 2023.735616,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_cnbc_jpm_usvi_2023"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_banks"
+  ],
+  "place": "New York, USA",
+  "tags": [
+    "bank",
+    "settlement",
+    "jpmorgan",
+    "usvi"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}
