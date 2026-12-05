@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { laneLayout, THREAD_SPACING } from './laneLayout';
+import { laneLayout, MINE, THREAD_SPACING } from './laneLayout';
 import { laneX } from './time';
 import type { SpaceTag } from '../types';
 import { FIELDS } from '../types';
@@ -72,5 +72,25 @@ describe('lane layout', () => {
     expect(l.lines.find((x) => x.key === 's2')).toMatchObject({ offset: 0 });
     expect(l.xOf({ id: 'p:s2:e1', field: 'culture', space: spaces[1] } as never)).toBe(0);
     expect(laneLayout(spaces, 's1', new Map(), 1).lines.some((x) => x.key === 's1')).toBe(false);
+  });
+
+  it('several rivers of your own share one "My rivers" line', () => {
+    const L = laneLayout(spaces, null, undefined, 0, false, FIELDS, { combine: true });
+    const named = L.lines.filter((l) => l.name);
+    expect(named.map((l) => l.key)).toEqual([MINE]);
+    expect(L.xOf(item('a', spaces[0]))).toBe(L.xOf(item('b', spaces[2])));
+    expect(laneLayout([spaces[0]], null, undefined, 0, false, FIELDS, { combine: true }).lines.some((l) => l.key === 'family')).toBe(true);
+  });
+
+  it('"My rivers" view: each river its own lane up to the limit, the world a line on the left', () => {
+    const L = laneLayout(spaces, MINE, undefined, 0, false, FIELDS, { maxLines: 2 });
+    const at = (key: string) => L.lines.find((l) => l.key === key)!.offset;
+    expect(at('world')).toBeLessThan(L.water.left);
+    expect(at('family')).toBeGreaterThan(L.water.left);
+    expect(at('friends')).toBeLessThan(L.water.right);
+    expect(at('work')).toBeGreaterThan(L.water.right); // over the limit: a single line on the right
+    expect(L.inFocus!(item('x', spaces[1]))).toBe(true);
+    expect(L.inFocus!(item('x', spaces[2]))).toBe(false);
+    expect(L.inFocus!({ space: undefined })).toBe(false);
   });
 });

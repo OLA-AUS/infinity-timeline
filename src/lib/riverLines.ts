@@ -23,6 +23,14 @@ export interface LinePrefs {
 /** Lines that start hidden for everyone: shown once someone switches them on, or for now from search. */
 export const DEFAULT_HIDDEN: Field[] = ['sports', 'viral'];
 
+/**
+ * Most world lines on the river at once: five on a phone, seven on a bigger screen. Your own
+ * rivers add one more line ("My rivers" when there are several). Lines shown "for now" from
+ * search are added on top until they're kept or hidden again.
+ */
+export const MAX_LINES = { mobile: 5, desktop: 7 } as const;
+export const maxLines = (mobile: boolean) => (mobile ? MAX_LINES.mobile : MAX_LINES.desktop);
+
 /** Space between neighbouring lines, in world units (the same as the original fixed lanes). */
 export const LINE_GAP = 2.2;
 
@@ -48,9 +56,15 @@ export function normaliseLines(raw: unknown): LinePrefs {
   return { order, hidden: order.filter((f) => hidden.has(f)) };
 }
 
-/** Show or hide a line. The last line showing can't be hidden. */
-export function toggleLine(p: LinePrefs, f: Field): LinePrefs {
-  if (p.hidden.includes(f)) return { ...p, hidden: p.hidden.filter((x) => x !== f) };
+/**
+ * Show or hide a line. The last line showing can't be hidden, and no more than `max` can be
+ * switched on (the same object comes back unchanged, so the sheet can say why).
+ */
+export function toggleLine(p: LinePrefs, f: Field, max = Infinity): LinePrefs {
+  if (p.hidden.includes(f)) {
+    if (p.order.filter((x) => !p.hidden.includes(x)).length >= max) return p;
+    return { ...p, hidden: p.hidden.filter((x) => x !== f) };
+  }
   if (p.order.filter((x) => !p.hidden.includes(x)).length <= 1) return p;
   return { ...p, hidden: [...p.hidden, f] };
 }
@@ -65,10 +79,23 @@ export function moveLine(p: LinePrefs, f: Field, by: -1 | 1): LinePrefs {
   return { ...p, order };
 }
 
-/** The lines on the river, in order: those not hidden, plus any shown "for now". */
-export function visibleLines(p: LinePrefs, peek: Field[] = []): Field[] {
-  return p.order.filter((f) => !p.hidden.includes(f) || peek.includes(f));
+/**
+ * The lines on the river, in order: the first `max` that are switched on, plus any shown
+ * "for now". A set-up saved on a bigger screen shows only its first `max` lines on a phone.
+ */
+export function visibleLines(p: LinePrefs, peek: Field[] = [], max = Infinity): Field[] {
+  const on = p.order.filter((f) => !p.hidden.includes(f)).slice(0, max);
+  return p.order.filter((f) => on.includes(f) || peek.includes(f));
 }
+
+/** The standard set-up for a screen: switched-on lines past its limit start off (a phone's first visit). */
+export function defaultLinesFor(max: number): LinePrefs {
+  const extra = overLimit(DEFAULT_LINES, max);
+  return extra.length ? { ...DEFAULT_LINES, hidden: DEFAULT_LINES.order.filter((f) => DEFAULT_LINES.hidden.includes(f) || extra.includes(f)) } : DEFAULT_LINES;
+}
+
+/** Lines switched on but beyond this screen's limit (they show on a bigger screen). */
+export function overLimit(p: LinePrefs, max: number) { return p.order.filter((f) => !p.hidden.includes(f)).slice(max); }
 
 /** Is this line off the river (hidden and not shown for now)? */
 export const isOffRiver = (p: LinePrefs, peek: Field[], f: Field) => p.hidden.includes(f) && !peek.includes(f);

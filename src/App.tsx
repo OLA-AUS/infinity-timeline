@@ -34,12 +34,12 @@ import { SuggestEvent } from './components/SuggestEvent';
 import { usePersonalSpaces } from './lib/usePersonalSpaces';
 import { parsePid, pid, PERSONAL_PREFIX, updateSpace, votePersonal, withSpaces } from './lib/personal';
 import { useRiverLines } from './lib/useRiverLines';
-import { isOffRiver, visibleLines } from './lib/riverLines';
+import { maxLines, visibleLines } from './lib/riverLines';
 import { LinesSheet } from './components/LinesSheet';
 import { familyLayout } from './lib/lifelines';
 import { presetFor } from './lib/spacePresets';
 import { resultsDataset, resultYears, riverLabel, type ResultsRiver } from './lib/resultsRiver';
-import { laneLayout } from './lib/laneLayout';
+import { laneLayout, MINE, MINE_COLOR } from './lib/laneLayout';
 import type { SpaceTag } from './types';
 import { FAMILY_KIND_COLOR, FIELD_COLOR, fieldLabel, laneX } from './lib/time';
 import { resolveEventDate } from './lib/dateDispute';
@@ -85,8 +85,12 @@ export default function App() {
   const personal = usePersonalSpaces();
   const laneTags = useMemo<SpaceTag[]>(() => personal.spaces.filter((s) => !s.hidden).map((s, lane) => ({ id: s.id, name: s.name, color: s.color, lane })), [personal.spaces]);
   // Which world lines the river shows, and their order (chosen on this device; src/lib/riverLines.ts).
-  const lines = useRiverLines();
-  const shownFields = useMemo(() => visibleLines(lines.prefs, lines.peek), [lines.prefs, lines.peek]);
+  const [mobile, setMobile] = useState(window.innerWidth < MOBILE_WIDTH);
+  // At most five world lines on a phone, seven on a bigger screen (plus your own rivers' line).
+  const maxL = maxLines(mobile);
+  const lines = useRiverLines(maxL);
+  const shownFields = useMemo(() => visibleLines(lines.prefs, lines.peek, maxL), [lines.prefs, lines.peek, maxL]);
+  const linesOn = lines.prefs.order.filter((f) => !lines.prefs.hidden.includes(f)).length;
   const [linesOpen, setLinesOpen] = useState(false);
   const [spacesOpen, setSpacesOpen] = useState(false);
   // Where the My rivers drawer opens: a space and one of its Add forms (null = the list).
@@ -103,13 +107,15 @@ export default function App() {
   // A family is drawn as lifelines; a diary is one line with every entry on it.
   const family = useMemo(() => (focusSpace && !presetFor(focusSpace.kind).line ? familyLayout(focusSpace.people, focusSpace.events, new Date().getFullYear()) : null), [focusSpace]);
   const lanes = useMemo(() => {
-    if (focusSpace && presetFor(focusSpace.kind).line) return laneLayout(laneTags, focusSpace.id, new Map(), 1, true, shownFields);
-    if (!focusSpace || !family) return laneLayout(laneTags, null, undefined, 0, false, shownFields);
+    const opts = { combine: true, maxLines: maxL };
+    if (laneFocus === MINE && laneTags.length > 1) return laneLayout(laneTags, MINE, undefined, 0, false, shownFields, opts);
+    if (focusSpace && presetFor(focusSpace.kind).line) return laneLayout(laneTags, focusSpace.id, new Map(), 1, true, shownFields, opts);
+    if (!focusSpace || !family) return laneLayout(laneTags, null, undefined, 0, false, shownFields, opts);
     const slots = new Map<string, number>();
     family.eventSlot.forEach((v, k) => slots.set(pid(focusSpace.id, k), v));
     family.personSlot.forEach((v, k) => slots.set(pid(focusSpace.id, k), v));
-    return laneLayout(laneTags, focusSpace.id, slots, family.width, false, shownFields);
-  }, [laneTags, focusSpace, family, shownFields]);
+    return laneLayout(laneTags, focusSpace.id, slots, family.width, false, shownFields, opts);
+  }, [laneTags, focusSpace, family, shownFields, laneFocus, maxL]);
   const sideFocus = laneFocus ? 0 : null;
   const plainLanes = useMemo(() => laneLayout([], null), []);
   // Opening a space as the full river travels to its own time (the middle of its dates), so a
@@ -138,7 +144,7 @@ export default function App() {
   const data = useMemo(() => withSpaces(withBulk, personal.spaces), [withBulk, personal.spaces]);
   // What the river draws: only a search's results (on every line), or everything on the lines
   // that are showing. Hidden lines are still searched and still open in claim maps.
-  const offRiver = useMemo(() => new Set<Field>(lines.prefs.hidden.filter((f) => isOffRiver(lines.prefs, lines.peek, f))), [lines.prefs, lines.peek]);
+  const offRiver = useMemo(() => new Set<Field>(lines.prefs.order.filter((f) => !shownFields.includes(f))), [lines.prefs, shownFields]);
   const riverData = useMemo(() => {
     if (resultsRiver) return resultsDataset(data, resultsRiver);
     if (!offRiver.size) return data;
@@ -155,7 +161,6 @@ export default function App() {
   const [path, setPath] = useState<Focus[] | null>(null); // open claim map breadcrumb, or null = river
   const [panel, setPanel] = useState<PanelTarget | null>(null); // open source/entity panel
   const [highlight, setHighlight] = useState<string>(); // event/entity to make glow after a jump
-  const [mobile, setMobile] = useState(window.innerWidth < MOBILE_WIDTH);
   const [showImported, setShowImported] = useState(true);
   const importedCount = useMemo(() => data.events.filter((e) => e.provenance?.importedFrom === 'wikidata').length, [data.events]);
 
@@ -555,7 +560,7 @@ export default function App() {
           {!resultsRiver && lines.peek.map((f) => (
             <div key={f} className="results-chip peek-chip" role="status">
               <span><i style={{ background: FIELD_COLOR[f] }} />{fieldLabel(f)[0].toUpperCase() + fieldLabel(f).slice(1)} line shown for now</span>
-              <span className="peek-actions"><button onClick={() => lines.keep(f)}>Keep it</button><button onClick={() => lines.unpeek(f)}>Hide again</button></span>
+              <span className="peek-actions">{linesOn < maxL ? <button onClick={() => lines.keep(f)}>Keep it</button> : <button onClick={() => setLinesOpen(true)} title={`Up to ${maxL} lines on this screen: turn one off to keep this`}>Swap a line</button>}<button onClick={() => lines.unpeek(f)}>Hide again</button></span>
             </div>
           ))}
           {resultsRiver && (
@@ -573,7 +578,12 @@ export default function App() {
           <div className="lanes">
             {/* In a focused space, the way back comes first. Then personal lanes, so they're always in
                 reach without swiping along the legend. */}
-            {focusSpace && <button className="lane-chip" onClick={() => setLaneFocus('world')}>↩ World</button>}
+            {(focusSpace || laneFocus === MINE) && <button className="lane-chip" onClick={() => setLaneFocus('world')}>↩ World</button>}
+            {!resultsRiver && laneTags.length > 1 && (
+              <button className={`lane-chip ${laneFocus === MINE ? 'on' : ''}`} onClick={() => setLaneFocus(laneFocus === MINE ? 'world' : MINE)} title="All your rivers side by side, only on this device">
+                <i style={{ background: MINE_COLOR }} />My rivers
+              </button>
+            )}
             {focusSpace && (
               <button className="lane-chip add" onClick={() => openSpaces({ spaceId: focusSpace.id, add: 'event' })}>＋ Add to {focusSpace.name}</button>
             )}
@@ -593,7 +603,7 @@ export default function App() {
             ) : (
               <>
                 {(resultsRiver ? FIELDS : shownFields).map((f) => <span key={f}><i style={{ background: FIELD_COLOR[f] }} />{fieldLabel(f)}</span>)}
-                {!resultsRiver && shownFields.length < FIELDS.length && <button className="lane-chip" onClick={() => setLinesOpen(true)}>{FIELDS.length - shownFields.length} hidden</button>}
+                {!resultsRiver && shownFields.length < FIELDS.length && <button className="lane-chip" onClick={() => setLinesOpen(true)}>{FIELDS.length - shownFields.length} more lines</button>}
                 <span><i className="span-swatch" />uncertain date</span>
                 <span><i className="span-swatch disputed" />disputed date</span>
                 <span title={mobile ? 'Tap near one to see who it is' : 'Hover over one to see who it is'}><b className="entity-swatch" aria-hidden>◆</b>people &amp; organisations</span>
@@ -669,6 +679,8 @@ export default function App() {
         <LinesSheet
           prefs={lines.prefs}
           peek={lines.peek}
+          max={maxL}
+          mobile={mobile}
           onToggle={lines.toggle}
           onMove={lines.move}
           onReset={lines.reset}
