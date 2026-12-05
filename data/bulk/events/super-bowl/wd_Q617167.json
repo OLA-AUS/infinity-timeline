@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q617167",
+  "title": "Super Bowl II",
+  "summary": "1968 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 1968.035519,
+    "latest": 1968.038251,
+    "best": 1968.036885,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q617167"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q617167",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_II",
+    "sitelinks": 22,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q939846",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q617167"
+      ]
+    }
+  ]
+}

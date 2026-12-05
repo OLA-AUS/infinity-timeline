@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q176843",
+  "title": "Super Bowl XXXIV",
+  "summary": "2000 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 2000.079235,
+    "latest": 2000.081967,
+    "best": 2000.080601,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q176843"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q176843",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_XXXIV",
+    "sitelinks": 22,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q625210",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q176843"
+      ]
+    }
+  ]
+}

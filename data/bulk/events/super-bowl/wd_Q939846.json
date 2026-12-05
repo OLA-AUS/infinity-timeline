@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q939846",
+  "title": "Super Bowl III",
+  "summary": "1969 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 1969.030137,
+    "latest": 1969.032877,
+    "best": 1969.031507,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q939846"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q939846",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_III",
+    "sitelinks": 20,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q376026",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q939846"
+      ]
+    }
+  ]
+}

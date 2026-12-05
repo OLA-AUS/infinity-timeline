@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q7642193",
+  "title": "Super Bowl 50",
+  "summary": "2016 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 2016.101093,
+    "latest": 2016.103825,
+    "best": 2016.102459,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7642193"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q7642193",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_50",
+    "sitelinks": 29,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q7642194",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q7642193"
+      ]
+    }
+  ]
+}

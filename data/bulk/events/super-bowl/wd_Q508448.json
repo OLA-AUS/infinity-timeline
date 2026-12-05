@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q508448",
+  "title": "Super Bowl XXXIII",
+  "summary": "1999 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 1999.082192,
+    "latest": 1999.084932,
+    "best": 1999.083562,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q508448"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q508448",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_XXXIII",
+    "sitelinks": 18,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q176843",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q176843"
+      ]
+    }
+  ]
+}

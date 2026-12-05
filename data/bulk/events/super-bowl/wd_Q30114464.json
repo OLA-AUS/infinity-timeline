@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q30114464",
+  "title": "Super Bowl LVI",
+  "summary": "NFL championship game in 2022",
+  "field": "sports",
+  "date": {
+    "earliest": 2022.117808,
+    "latest": 2022.120548,
+    "best": 2022.119178,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q30114464"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q30114464",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_LVI",
+    "sitelinks": 22,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q54196526",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q30114464"
+      ]
+    }
+  ]
+}

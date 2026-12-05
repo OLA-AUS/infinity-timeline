@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q371433",
+  "title": "Super Bowl XLV",
+  "summary": "2011 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 2011.09863,
+    "latest": 2011.10137,
+    "best": 2011.1,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q371433"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q371433",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_XLV",
+    "sitelinks": 25,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q849079",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q849079"
+      ]
+    }
+  ]
+}

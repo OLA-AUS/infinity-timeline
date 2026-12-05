@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q847827",
+  "title": "Super Bowl I",
+  "summary": "1967 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 1967.038356,
+    "latest": 1967.041096,
+    "best": 1967.039726,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q847827"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q847827",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_I",
+    "sitelinks": 25,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q617167",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q847827"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1463422",
+  "title": "Super Bowl XXVII",
+  "summary": "1993 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 1993.082192,
+    "latest": 1993.084932,
+    "best": 1993.083562,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1463422"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1463422",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_XXVII",
+    "sitelinks": 22,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q621500",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q1463422"
+      ]
+    }
+  ]
+}

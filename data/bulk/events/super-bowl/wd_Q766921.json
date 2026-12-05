@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q766921",
+  "title": "Super Bowl XV",
+  "summary": "1981 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 1981.065753,
+    "latest": 1981.068493,
+    "best": 1981.067123,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q766921"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q766921",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_XV",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q912929",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q766921"
+      ]
+    }
+  ]
+}

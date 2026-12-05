@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1073479",
+  "title": "Super Bowl XXXVI",
+  "summary": "2002 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 2002.090411,
+    "latest": 2002.093151,
+    "best": 2002.091781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1073479"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1073479",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_XXXVI",
+    "sitelinks": 21,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q939802",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q1073479"
+      ]
+    }
+  ]
+}

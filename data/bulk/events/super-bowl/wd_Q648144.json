@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q648144",
+  "title": "Super Bowl XXXII",
+  "summary": "1998 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 1998.065753,
+    "latest": 1998.068493,
+    "best": 1998.067123,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q648144"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q648144",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_XXXII",
+    "sitelinks": 18,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q508448",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q508448"
+      ]
+    }
+  ]
+}

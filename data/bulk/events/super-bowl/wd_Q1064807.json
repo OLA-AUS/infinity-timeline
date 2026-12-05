@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q1064807",
+  "title": "Super Bowl XXIV",
+  "summary": "1990 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 1990.073973,
+    "latest": 1990.076712,
+    "best": 1990.075342,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q1064807"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q1064807",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_XXIV",
+    "sitelinks": 19,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q1512351",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q1512351"
+      ]
+    }
+  ]
+}

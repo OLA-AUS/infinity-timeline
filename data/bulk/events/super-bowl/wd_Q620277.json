@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q620277",
+  "title": "Super Bowl X",
+  "summary": "1976 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 1976.046448,
+    "latest": 1976.04918,
+    "best": 1976.047814,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q620277"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q620277",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_X",
+    "sitelinks": 17,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q389690",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q389690"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q150701",
+  "title": "War of the Spanish Succession",
+  "summary": "major European conflict (1700–1714) after the death of Charles II",
+  "field": "conflict",
+  "date": {
+    "earliest": 1701.161644,
+    "latest": 1701.246575,
+    "best": 1701.20411,
+    "precision": "month",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q150701"
+    ]
+  },
+  "end": {
+    "earliest": 1714.682192,
+    "latest": 1714.684932,
+    "best": 1714.683562,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q150701"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q150701",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/War_of_the_Spanish_Succession",
+    "sitelinks": 78,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q154674",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q150701"
+      ]
+    },
+    {
+      "to": "wd_Q3360285",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q3360285"
+      ]
+    },
+    {
+      "to": "wd_Q688939",
+      "type": "caused",
+      "sources": [
+        "wikidata:Q150701"
+      ]
+    }
+  ]
+}

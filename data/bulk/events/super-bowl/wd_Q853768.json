@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q853768",
+  "title": "Super Bowl XLIII",
+  "summary": "2009 edition of the Super Bowl",
+  "field": "sports",
+  "date": {
+    "earliest": 2009.084932,
+    "latest": 2009.087671,
+    "best": 2009.086301,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q853768"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q853768",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl_XLIII",
+    "sitelinks": 21,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q268882",
+      "type": "led_to",
+      "sources": [
+        "wikidata:Q268882"
+      ]
+    }
+  ]
+}

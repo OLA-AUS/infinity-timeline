@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wd_Q7738879",
+  "title": "The Hardest Day",
+  "summary": "World War II air battle part of the greater Battle of Britain",
+  "field": "conflict",
+  "date": {
+    "earliest": 1940.628415,
+    "latest": 1940.631148,
+    "best": 1940.629781,
+    "precision": "day",
+    "method": "wikidata",
+    "sources": [
+      "wikidata:Q7738879"
+    ]
+  },
+  "topicIds": [],
+  "provenance": {
+    "importedFrom": "wikidata",
+    "qid": "Q7738879",
+    "retrievedAt": "2026-12-05",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Hardest_Day",
+    "sitelinks": 5,
+    "manualEdits": false
+  },
+  "links": [
+    {
+      "to": "wd_Q154720",
+      "type": "part_of",
+      "sources": [
+        "wikidata:Q7738879"
+      ]
+    }
+  ]
+}
