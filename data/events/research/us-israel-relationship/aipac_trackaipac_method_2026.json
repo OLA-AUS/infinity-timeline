@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aipac_trackaipac_method_2026",
+  "title": "Dispute over Track AIPAC's counting method",
+  "summary": "Track AIPAC began adding bundlers and major donors ($200 or more) to pro-Israel groups to its candidate totals, which also include J Street money. J Street and IfNotNow criticised the result, and Track AIPAC said it would break out J Street donations separately.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.161644,
+    "latest": 2026.246575,
+    "best": 2026.20411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_aipac_intercept_trackaipac"
+    ]
+  },
+  "topicIds": [
+    "aipac_topic_money_count"
+  ],
+  "place": "United States",
+  "dateNote": "As reported by The Intercept on 2026-03-26; the V3 method began in early 2026.",
+  "tags": [
+    "track-aipac",
+    "methodology"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-12-05"
+  }
+}

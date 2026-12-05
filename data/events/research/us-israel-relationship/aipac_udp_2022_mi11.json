@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aipac_udp_2022_mi11",
+  "title": "Haley Stevens defeats Andy Levin in MI-11 member-vs-member primary",
+  "summary": "UDP spent $3.88 million supporting Rep. Haley Stevens and $342,000 against Rep. Andy Levin. Stevens won.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.580822,
+    "latest": 2022.594521,
+    "best": 2022.587671,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_aipac_factcheck_2022"
+    ]
+  },
+  "topicIds": [
+    "aipac_topic_primaries"
+  ],
+  "place": "Michigan, United States",
+  "dateNote": "Early August 2022 primary; FactCheck.org reported the result on 2022-08-05.",
+  "tags": [
+    "udp",
+    "primary",
+    "2022"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-12-05"
+  }
+}

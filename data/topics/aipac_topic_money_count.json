@@ -1,0 +1,105 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "aipac_topic_money_count",
+  "title": "Counting 'AIPAC money'",
+  "question": "How should money attributed to AIPAC be counted?",
+  "summary": "FEC filings separate AIPAC PAC receipts and contributions from UDP independent expenditures. Track AIPAC adds money from all pro-Israel PACs, their IEs and, at times, their large donors. AIPAC and J Street call that misleading; Track AIPAC says it is needed because the spending is concealed.",
+  "eventIds": [
+    "aipac_pac_register",
+    "aipac_trackaipac_launch",
+    "aipac_trackaipac_method_2026",
+    "udp_register"
+  ],
+  "claims": [
+    {
+      "id": "aipac_claim_trackaipac_overstates",
+      "text": "Track AIPAC's totals overstate 'AIPAC money' by mixing in other pro-Israel PACs, including J Street, and individual donors.",
+      "claimant": {
+        "id": "claimant_aipac",
+        "name": "AIPAC",
+        "kind": "institution",
+        "description": "The subject organization; an interested party",
+        "source": "src_aipac_aipac_money"
+      },
+      "madeAt": 2026,
+      "steelman": "Track AIPAC's own FAQ defines its figures as career totals from all pro-Israel PACs and their large donors, and its co-founder calls the method as broad as possible by design.",
+      "falsifiableBy": "A reconciliation of Track AIPAC card totals against FEC line items for AIPAC PAC (C00797670) and UDP (C00799031) alone.",
+      "evidence": [
+        {
+          "id": "aipac_claim_trackaipac_overstates_ev1",
+          "sourceId": "src_aipac_aipac_money",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "\"Track AIPAC has admitted its methodology and standards are inconsistent and unreliable.\" (Track AIPAC FAQ items)"
+        },
+        {
+          "id": "aipac_claim_trackaipac_overstates_ev2",
+          "sourceId": "src_aipac_intercept_trackaipac",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Kennedy: \"It's as broad as possible, and that's by design.\" J Street's Tali deGroot calls it \"intellectually dishonest.\" (opening and Biss case)"
+        },
+        {
+          "id": "aipac_claim_trackaipac_overstates_ev3",
+          "sourceId": "src_aipac_trackaipac_faq",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Totals cover all pro-Israel PACs, direct and earmarked donations, and IEs. (What's included)"
+        },
+        {
+          "id": "aipac_claim_trackaipac_overstates_ev4",
+          "sourceId": "src_aipac_trackaipac_faq",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "The site labels its figures as 'Israel lobby totals', not AIPAC-only. (What's included)"
+        }
+      ]
+    },
+    {
+      "id": "aipac_claim_trackaipac_necessary",
+      "parentClaimId": "aipac_claim_trackaipac_overstates",
+      "stance": "opposes",
+      "text": "Broad counting is necessary because AIPAC hides its spending through front PACs and donor giving.",
+      "claimant": {
+        "id": "claimant_cory_archibald",
+        "name": "Cory Archibald",
+        "kind": "person",
+        "description": "Track AIPAC co-founder; former consultant to the Cori Bush and Jamaal Bowman campaigns (an interest)",
+        "source": "src_aipac_intercept_trackaipac"
+      },
+      "madeAt": 2026,
+      "steelman": "UDP routed money through pop-up PACs that disclosed donors only after elections, and AIPAC is shifting to member giving, so FEC lines for AIPAC PAC and UDP alone understate its influence.",
+      "falsifiableBy": "Evidence that pass-through and donor-direct money is small relative to AIPAC PAC and UDP direct spending.",
+      "evidence": [
+        {
+          "id": "aipac_claim_trackaipac_necessary_ev1",
+          "sourceId": "src_aipac_intercept_trackaipac",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "\"They're going underground, so we're going to have to go underground too.\" (Changing the Cards)"
+        },
+        {
+          "id": "aipac_claim_trackaipac_necessary_ev2",
+          "sourceId": "src_aipac_intercept_tally_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Pop-up PACs took UDP money and delayed donor disclosure until after the elections. (pop-up PAC section)"
+        },
+        {
+          "id": "aipac_claim_trackaipac_necessary_ev3",
+          "sourceId": "src_aipfin",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Over 40% of 2026 primary spending shielded. (Politico citation)"
+        },
+        {
+          "id": "aipac_claim_trackaipac_necessary_ev4",
+          "sourceId": "src_aipac_aipac_money",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "AIPAC says the label treats pro-Israel donors' participation as illegitimate. (Why is AIPAC money used as a criticism)"
+        }
+      ]
+    }
+  ]
+}

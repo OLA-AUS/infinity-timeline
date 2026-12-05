@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aipac_ends_endorsements",
+  "title": "AIPAC ends candidate endorsements, direct PAC contributions and earmarking",
+  "summary": "In a letter to members, AIPAC said endorsements, direct PAC contributions and earmarking would end, while UDP would keep operating and member giving would expand. The letter said AIPAC helped 290 pro-Israel candidates win in the cycle.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.80274,
+    "latest": 2026.805479,
+    "best": 2026.80411,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_aipac_jta_endorsements_2026",
+      "src_aipac_intercept_tally_2026"
+    ]
+  },
+  "topicIds": [
+    "aipac_topic_primaries"
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "First reported by Jewish Insider; JTA report the same day.",
+  "tags": [
+    "aipac",
+    "pac",
+    "strategy"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-12-05"
+  }
+}
