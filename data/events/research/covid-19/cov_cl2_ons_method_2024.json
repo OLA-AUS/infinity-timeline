@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl2_ons_method_2024",
+  "title": "ONS adopts model-based excess-deaths method for UK",
+  "summary": "ONS replaced the five-year-average baseline with a quasi-Poisson model accounting for population size, ageing and mortality trends. It now removes only pandemic-affected weeks and months instead of all of 2020.",
+  "field": "science",
+  "date": {
+    "earliest": 2024.136612,
+    "latest": 2024.139344,
+    "best": 2024.137978,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl2_ons_method_2024"
+    ]
+  },
+  "topicIds": [],
+  "place": "United Kingdom",
+  "tags": [
+    "excess deaths",
+    "ONS",
+    "methodology"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-05"
+  }
+}

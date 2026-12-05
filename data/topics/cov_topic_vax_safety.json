@@ -55,6 +55,13 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "'a higher risk and observed severity' of TTS in 50-59 year-olds. (Summary)"
+        },
+        {
+          "id": "cov_claim_safe_root_ev4",
+          "sourceId": "src_cov_cl2_telegraph_az_2024",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "AZ High Court defence, maker admits very rare TTS causation while asserting acceptable safety profile"
         }
       ]
     },
@@ -312,6 +319,54 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Observational: non-COVID mortality 'similar, though slightly lower' in boosted people; confounding possible. (Main points)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl2_claim_az_tts",
+      "parentClaimId": "cov_claim_safe_root",
+      "stance": "refines",
+      "text": "'It is admitted that the AZ vaccine can, in very rare cases, cause TTS. The causal mechanism is not known.'",
+      "claimant": {
+        "id": "claimant_astrazeneca",
+        "name": "AstraZeneca",
+        "kind": "institution",
+        "description": "Manufacturer of the AstraZeneca-Oxford COVID-19 vaccine; defendant in UK Consumer Protection Act claims.",
+        "source": "src_cov_cl2_telegraph_az_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "AstraZeneca says this is no about-turn: product information was updated in April 2021, and regulators judge benefits outweigh very rare risks.",
+      "falsifiableBy": "Not applicable as a general admission; individual causation is 'a matter for expert evidence' per AstraZeneca.",
+      "evidence": [
+        {
+          "id": "cov_cl2_claim_az_tts_ev1",
+          "sourceId": "src_cov_cl2_telegraph_az_2024",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Earlier (May 2023) AstraZeneca letter: 'we do not accept that TTS is caused by the vaccine at a generic level'. (Quoted High Court defence, Feb 2024)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl2_claim_inquiry_injury_tradeoff",
+      "text": "The Inquiry heard 'profoundly tragic personal stories of vaccine injury'; risk of adverse reaction must always be weighed against disease risk, hardest when the groups at risk differ.",
+      "claimant": {
+        "id": "claimant_commonwealth_covid_19_response_inquiry_panel_robyn_kruk_cath",
+        "name": "Commonwealth COVID-19 Response Inquiry panel (Robyn Kruk, Catherine Bennett, Angela Jackson)",
+        "kind": "institution",
+        "description": "Independent panel.",
+        "source": "src_cov_cl2_inquiry_summary_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Acknowledging real harms while comparing them with uncontrolled spread is the basis for credible future advice.",
+      "falsifiableBy": "Not directly falsifiable; a normative framing finding.",
+      "evidence": [
+        {
+          "id": "cov_cl2_claim_inquiry_injury_tradeoff_ev1",
+          "sourceId": "src_cov_cl2_inquiry_summary_2024",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Panel statement. (Minimising harm, 'Vaccines', p.14)"
         }
       ]
     }

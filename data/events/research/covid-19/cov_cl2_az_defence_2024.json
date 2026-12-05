@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl2_az_defence_2024",
+  "title": "AstraZeneca High Court defence admits vaccine can, in very rare cases, cause TTS",
+  "summary": "In a defence to Jamie Scott's High Court claim, AstraZeneca stated its vaccine 'can, in very rare cases, cause TTS', while contesting causation in individual cases. The Telegraph reported it in late April 2024 amid 51 lodged cases.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2024.084699,
+    "latest": 2024.163934,
+    "best": 2024.124317,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl2_telegraph_az_2024"
+    ]
+  },
+  "topicIds": [
+    "cov_cl2_topic_compensation"
+  ],
+  "place": "England and Wales",
+  "dateNote": "Filing dated February 2024 per The Telegraph; reported publicly late April 2024.",
+  "tags": [
+    "AstraZeneca",
+    "TTS",
+    "litigation",
+    "compensation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-05"
+  }
+}
