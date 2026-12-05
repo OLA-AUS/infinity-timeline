@@ -163,6 +163,7 @@ export function checkTopic(t, fileBase) {
     if (!isStr(c?.text)) errs.push(`${where}: text is required`);
     if (!isStr(c?.claimant?.name) || !isStr(c?.claimant?.id)) errs.push(`${where}: claimant needs a name and id`);
     if (c?.claimant?.kind && !ENTITY_KINDS.includes(c.claimant.kind)) errs.push(`${where}: claimant kind must be one of ${ENTITY_KINDS.join(', ')}`);
+    if (c?.madeAt != null && !(isNum(c.madeAt) || (typeof c.madeAt === 'string' && /^-?\d{1,4}(-\d{2}(-\d{2})?)?$/.test(c.madeAt)))) errs.push(`${where}: madeAt must be a year (2021) or a date as text ("2021", "2021-03", "2021-03-31")`);
     if (c?.stance !== undefined && !['supports', 'opposes', 'refines'].includes(c.stance)) errs.push(`${where}: stance must be supports, opposes or refines`);
     if (c?.parentClaimId && !claimIds.has(c.parentClaimId)) errs.push(`${where}: parentClaimId "${c.parentClaimId}" isn't a claim in this topic`);
     for (const e of Array.isArray(c?.evidence) ? c.evidence : []) {

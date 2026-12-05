@@ -14,6 +14,7 @@
 // and can be hosted on any static host (Render, GitHub Pages) with no server.
 import type { Business, Claim, Dataset, Entity, EventGroup, EventLink, Evidence, Source, TimelineEvent, Topic } from '../types';
 import { mainRiverEvents } from '../lib/business';
+import { dateFromMadeAt, inYear } from '../lib/dates';
 
 type EventFile = Omit<TimelineEvent, 'provenance'> & { $schema?: string; provenance?: TimelineEvent['provenance'] };
 type EntityFile = Entity & { $schema?: string };
@@ -40,7 +41,7 @@ interface TopicFile {
     stance?: Claim['stance'];
     text: string;
     claimant: { id: string; name: string; kind: Entity['kind']; description?: string; qid?: string; source?: string };
-    madeAt?: number;
+    madeAt?: number | string | null; // a year, or a date as text ("2021-03-31")
     steelman?: string;
     falsifiableBy?: string;
     evidence: { id: string; sourceId: string; direction: 'for' | 'against'; relevance: number; note: string }[];
@@ -90,7 +91,7 @@ export function topicsFromFiles(files: TopicFile[]): Pick<Dataset, 'topics' | 'c
           name: c.claimant.name,
           kind: c.claimant.kind,
           field: 'politics',
-          founded: { earliest: c.madeAt ?? 2000, latest: (c.madeAt ?? 2000) + 1, best: (c.madeAt ?? 2000) + 0.5, precision: 'year', method: 'documented', sources: c.claimant.source ? [c.claimant.source] : [] },
+          founded: dateFromMadeAt(c.madeAt, { sources: c.claimant.source ? [c.claimant.source] : [] }) ?? inYear(2000, { sources: c.claimant.source ? [c.claimant.source] : [] }),
           description: c.claimant.description ?? '',
           undated: true,
           ...(c.claimant.qid ? { provenance: { importedFrom: 'research' as const, qid: c.claimant.qid } } : {}),
