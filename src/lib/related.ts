@@ -75,31 +75,56 @@ export function linkStrength(link: EventLink): LinkStrength {
   return { score: round(score), factors };
 }
 
+/** Lookups by id for eventEntities, so a whole dataset can be walked without searching lists. */
+interface EntityIndex {
+  events: Map<string, Dataset['events'][number]>;
+  topics: Map<string, Dataset['topics'][number]>;
+  claims: Map<string, Dataset['claims'][number]>;
+  evidence: Map<string, Dataset['evidence']>;
+  sources: Map<string, Dataset['sources'][number]>;
+}
+
+function entityIndex(data: Dataset): EntityIndex {
+  const evidence = new Map<string, Dataset['evidence']>();
+  for (const e of data.evidence) {
+    const list = evidence.get(e.claimId);
+    if (list) list.push(e);
+    else evidence.set(e.claimId, [e]);
+  }
+  return {
+    events: new Map(data.events.map((e) => [e.id, e])),
+    topics: new Map(data.topics.map((t) => [t.id, t])),
+    claims: new Map(data.claims.map((c) => [c.id, c])),
+    evidence,
+    sources: new Map(data.sources.map((s) => [s.id, s])),
+  };
+}
+
 /** Everyone involved in an event's debates: claimants, plus authors, institutions and funders of the evidence. */
-export function eventEntities(eventId: string, data: Dataset): Set<string> {
+export function eventEntities(eventId: string, data: Dataset, index: EntityIndex = entityIndex(data)): Set<string> {
   const out = new Set<string>();
-  const ev = data.events.find((e) => e.id === eventId);
+  const ev = index.events.get(eventId);
   for (const tid of ev?.topicIds ?? []) {
-    const topic = data.topics.find((t) => t.id === tid);
-    for (const cid of topic?.claimIds ?? []) collectClaim(cid, data, out, new Set());
+    const topic = index.topics.get(tid);
+    for (const cid of topic?.claimIds ?? []) collectClaim(cid, index, out, new Set());
   }
   return out;
 }
 
-function collectClaim(claimId: string, data: Dataset, out: Set<string>, seen: Set<string>) {
+function collectClaim(claimId: string, index: EntityIndex, out: Set<string>, seen: Set<string>) {
   if (seen.has(claimId)) return;
   seen.add(claimId);
-  const c = data.claims.find((x) => x.id === claimId);
+  const c = index.claims.get(claimId);
   if (!c) return;
   out.add(c.claimantId);
-  for (const ev of data.evidence.filter((e) => e.claimId === c.id)) {
-    const s = data.sources.find((x) => x.id === ev.sourceId);
+  for (const ev of index.evidence.get(c.id) ?? []) {
+    const s = index.sources.get(ev.sourceId);
     if (!s) continue;
     s.authorIds.forEach((a) => out.add(a));
     if (s.institutionId) out.add(s.institutionId);
     s.funderIds.forEach((f) => out.add(f));
   }
-  c.childClaimIds.forEach((child) => collectClaim(child, data, out, seen));
+  c.childClaimIds.forEach((child) => collectClaim(child, index, out, seen));
 }
 
 /** One step from an event to a neighbour, and how to describe it. */
@@ -114,23 +139,33 @@ export interface Edge {
 
 /** Every event's neighbours (both link directions, plus shared entities). Build once per dataset. */
 export function buildGraph(data: Dataset): Map<string, Edge[]> {
-  const ids = new Set(data.events.map((e) => e.id));
-  const title = (id: string) => data.events.find((e) => e.id === id)?.title ?? id;
+  // Everything is looked up by id: with tens of thousands of events loaded, searching the lists
+  // for every link made this take seconds, and it runs each time the river loads a new stretch.
+  const index = entityIndex(data);
+  const title = (id: string) => index.events.get(id)?.title ?? id;
   const graph = new Map<string, Edge[]>(data.events.map((e) => [e.id, []]));
 
   for (const l of data.links) {
-    if (!ids.has(l.from) || !ids.has(l.to)) continue; // a link to something not loaded is ignored
+    if (!index.events.has(l.from) || !index.events.has(l.to)) continue; // a link to something not loaded is ignored
     const strength = linkStrength(l).score;
     graph.get(l.from)!.push({ to: l.to, strength, reason: `${LINK_WORDS[l.type].out} ${title(l.to)}`, linkId: l.id, type: l.type, direction: 'out' });
     graph.get(l.to)!.push({ to: l.from, strength, reason: `${LINK_WORDS[l.type].in} ${title(l.from)}`, linkId: l.id, type: l.type, direction: 'in' });
   }
 
-  // Shared entities — only events with debates have any, so this stays small.
-  const withPeople = data.events.filter((e) => e.topicIds.length).map((e) => ({ id: e.id, people: eventEntities(e.id, data) }));
+  // Shared entities — only events with debates have any. Each person or organisation lists the
+  // events it appears in, so only events with someone in common are compared.
+  const withPeople = data.events.filter((e) => e.topicIds.length).map((e) => ({ id: e.id, people: eventEntities(e.id, data, index) }));
+  const eventsOf = new Map<string, number[]>(); // entity → positions in withPeople, ascending
+  withPeople.forEach((w, i) => w.people.forEach((p) => {
+    const list = eventsOf.get(p);
+    if (list) list.push(i);
+    else eventsOf.set(p, [i]);
+  }));
   for (let i = 0; i < withPeople.length; i++) {
-    for (let j = i + 1; j < withPeople.length; j++) {
-      const shared = [...withPeople[i].people].filter((p) => withPeople[j].people.has(p)).length;
-      if (!shared) continue;
+    const counts = new Map<number, number>(); // later event → how many entities it shares with this one
+    for (const p of withPeople[i].people) for (const j of eventsOf.get(p)!) if (j > i) counts.set(j, (counts.get(j) ?? 0) + 1);
+    for (const j of [...counts.keys()].sort((a, b) => a - b)) {
+      const shared = counts.get(j)!;
       const strength = Math.min(SHARED_ENTITY_MAX, shared * SHARED_ENTITY_EACH);
       const reason = `shares ${shared} ${shared === 1 ? 'person or organisation' : 'people/organisations'}`;
       graph.get(withPeople[i].id)!.push({ to: withPeople[j].id, strength, reason: `${reason} with ${title(withPeople[j].id)}` });
@@ -140,7 +175,7 @@ export function buildGraph(data: Dataset): Map<string, Edge[]> {
   // Shared people — only events with peopleIds (personal spaces). Grouped by person, so we
   // only compare events that have someone in common.
   const byPerson = new Map<string, string[]>();
-  for (const e of data.events) for (const p of e.peopleIds ?? []) byPerson.set(p, [...(byPerson.get(p) ?? []), e.id]);
+  for (const e of data.events) for (const p of e.peopleIds ?? []) { const list = byPerson.get(p); if (list) list.push(e.id); else byPerson.set(p, [e.id]); }
   const shared = new Map<string, { a: string; b: string; people: string[] }>(); // each pair → who they share
   for (const [person, evs] of byPerson) {
     for (let i = 0; i < evs.length; i++) {
@@ -153,7 +188,8 @@ export function buildGraph(data: Dataset): Map<string, Edge[]> {
       }
     }
   }
-  const nameOf = (id: string) => data.entities.find((x) => x.id === id)?.name ?? 'someone';
+  const names = new Map(data.entities.map((x) => [x.id, x.name]));
+  const nameOf = (id: string) => names.get(id) ?? 'someone';
   for (const { a, b, people } of shared.values()) {
     const n = people.length;
     const strength = Math.min(SHARED_PERSON_MAX, SHARED_PERSON_FIRST + (n - 1) * SHARED_PERSON_EACH);

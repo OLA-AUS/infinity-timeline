@@ -22,7 +22,8 @@
 //
 // Clicking a bubble selects it (a small menu opens its claim map). Clicking where several
 // bubbles overlap dims the scene and fans them out in a ring, in date order clockwise from
-// the top, with a floating "Expand these N events" button: that expands exactly their span
+// the top, with a floating "Expand these N events" button (just those events, on a river of
+// their own) and an "Expand everything in this period" button: that expands exactly their span
 // into a period (and periods can be expanded again inside each other).
 //
 // Every change animates for about half a second with no jumps (src/lib/cameraAnchor.ts).
@@ -43,7 +44,7 @@ import { type LaneLayout, type LaneLine, THREAD_SPACING } from '../lib/laneLayou
 import type { Lifeline } from '../lib/lifelines';
 import { useFileUrl } from '../lib/useFileUrl';
 import { formatShort, formatYear } from '../lib/dates';
-import { resolveEventDate, type ResolvedDate } from '../lib/dateDispute';
+import { resolveAllDates, resolveEventDate, type ResolvedDate } from '../lib/dateDispute';
 import { importanceMap, LOD_THRESHOLD } from '../lib/importance';
 import { FAN_ROW, fanPositions, fanRadius, overlapping, planKey, planScreen, type RiverPlan, type ScreenItem } from '../lib/cluster';
 import { anchorMoments, cameraFrame, cameraTime, easeOut, EXPAND_MS, meander, RIG, transitionPose, type CameraPose } from '../lib/cameraAnchor';
@@ -78,7 +79,9 @@ interface Props {
   onSelect: (id: string | null) => void;
   mobile: boolean;
   showImported: boolean;
-  /** "Expand these N events": expand exactly their span into a period. */
+  /** "Expand these N events": just those events, on a river of their own. */
+  onShowCluster: (eventIds: string[]) => void;
+  /** "Expand everything in this period": the whole river between their earliest and latest dates. */
   onExpandCluster: (eventIds: string[]) => void;
   /** End caps: slide the window along (+1 forwards, −1 back), or go back a step. */
   onContinue: (dir: 1 | -1) => void;
@@ -711,12 +714,13 @@ function DotTap({ tapRef, events, faint, outside, resolved, entities, win, scale
  * from the top, each labelled with its date and title. Above the ring floats a button to
  * expand exactly their span. Picking one opens its menu.
  */
-function FanRing({ events, resolved, at, onPick, onExpand }: {
+function FanRing({ events, resolved, at, onPick, onExpand, onExpandAll }: {
   events: TimelineEvent[]; // already sorted by date
   resolved: Map<string, ResolvedDate>;
   at: [number, number, number];
   onPick: (id: string) => void;
-  onExpand: () => void;
+  onExpand: () => void; // just these events
+  onExpandAll: () => void; // everything in their period
 }) {
   const { camera, size } = useThree();
   const n = events.length;
@@ -736,8 +740,9 @@ function FanRing({ events, resolved, at, onPick, onExpand }: {
   const left = Math.min(...pos.map((p) => p.x - (p.side === 'left' ? LABEL : 13)));
   const right = Math.max(...pos.map((p) => p.x + (p.side === 'right' ? LABEL : 13)));
   const dx = Math.max(0, 8 - (sx + left)) - Math.max(0, sx + right - (size.width - 8));
-  const topY = -half - 50; // the expand button sits above the ring
-  const dy = Math.max(0, 8 - (sy + topY)) - Math.max(0, sy + half - (size.height - 8));
+  const topY = -half - 50; // "Expand these N events" sits above the ring…
+  const bottomY = half + 22; // …and "Expand everything in this period" below it
+  const dy = Math.max(0, 8 - (sy + topY)) - Math.max(0, sy + bottomY + 24 - (size.height - 8));
   const years = events.map((e) => resolved.get(e.id)!.date);
   const first = events[0];
   const last = events[n - 1];
@@ -755,8 +760,11 @@ function FanRing({ events, resolved, at, onPick, onExpand }: {
           {pos.map((p, i) => <line key={i} x1={half} y1={half} x2={half + p.x + dx} y2={half + p.y + dy} />)}
         </svg>
         <div className="fan-hub" style={{ left: half, top: half }}>{n}</div>
-        <button className="fan-expand" style={{ left: btnX, top: half + topY + dy, maxWidth: btnHalf * 2 }} onClick={onExpand}>
+        <button className="fan-expand" style={{ left: btnX, top: half + topY + dy, maxWidth: btnHalf * 2 }} onClick={onExpand} title="Just these events, on a river of their own">
           {expandText}
+        </button>
+        <button className="fan-expand fan-expand-all" style={{ left: btnX, top: half + bottomY + dy, maxWidth: btnHalf * 2 }} onClick={onExpandAll} title="The whole river between these dates">
+          Expand everything in this period · {formatShort(years[0])} – {formatShort(years[n - 1])}
         </button>
         {events.map((ev, i) => {
           const p = pos[i];
@@ -791,12 +799,13 @@ function FanRing({ events, resolved, at, onPick, onExpand }: {
  * The river stays locked while this is open; ✕, a tap on empty space, picking an event or
  * expanding closes it.
  */
-function FanSheet({ data, ids, onClose, onPick, onExpand }: {
+function FanSheet({ data, ids, onClose, onPick, onExpand, onExpandAll }: {
   data: Dataset;
   ids: string[]; // already sorted by date
   onClose: () => void;
   onPick: (id: string) => void;
-  onExpand: () => void;
+  onExpand: () => void; // just these events
+  onExpandAll: () => void; // everything in their period
 }) {
   const events = ids.map((id) => data.events.find((e) => e.id === id)).filter((e): e is TimelineEvent => !!e);
   const dates = events.map((e) => resolveEventDate(e, data).date);
@@ -806,12 +815,13 @@ function FanSheet({ data, ids, onClose, onPick, onExpand }: {
   // Where each row sits right now: how far out along the arc (x) and its middle (y), in sheet pixels.
   const [layout, setLayout] = useState<{ w: number; h: number; rows: { x: number; y: number; d: number }[] }>({ w: 0, h: 0, rows: [] });
 
-  // The expand box goes in the middle of the list.
+  // The two expand boxes go in the middle of the list: "these N events", then "everything in this period".
   const mid = Math.floor(events.length / 2);
-  type Row = { kind: 'event'; i: number } | { kind: 'expand' };
+  type Row = { kind: 'event'; i: number } | { kind: 'expand' } | { kind: 'expandAll' };
   const order: Row[] = [
     ...events.slice(0, mid).map((_, i): Row => ({ kind: 'event', i })),
     { kind: 'expand' },
+    { kind: 'expandAll' },
     ...events.slice(mid).map((_, i): Row => ({ kind: 'event', i: i + mid })),
   ];
   const expandRow = mid;
@@ -841,7 +851,8 @@ function FanSheet({ data, ids, onClose, onPick, onExpand }: {
   useLayoutEffect(() => {
     const sc = scroller.current;
     const row = rows.current[expandRow];
-    if (sc && row) sc.scrollTop = row.offsetTop + row.offsetHeight / 2 - sc.clientHeight / 2;
+    const below = rows.current[expandRow + 1];
+    if (sc && row) sc.scrollTop = (below ? (row.offsetTop + below.offsetTop + below.offsetHeight) / 2 : row.offsetTop + row.offsetHeight / 2) - sc.clientHeight / 2;
     measure();
   }, [expandRow, measure]);
 
@@ -876,7 +887,7 @@ function FanSheet({ data, ids, onClose, onPick, onExpand }: {
       {/* Lines from the hub to every row that's on screen. */}
       <svg className="fs-lines" width={layout.w} height={layout.h} aria-hidden>
         {layout.rows.map((r, i) =>
-          Math.abs(r.d) < 1.15 ? <line key={i} x1={HUB_X} y1={hubY} x2={r.x + 14} y2={r.y} className={order[i]?.kind === 'expand' ? 'to-expand' : ''} /> : null,
+          Math.abs(r.d) < 1.15 ? <line key={i} x1={HUB_X} y1={hubY} x2={r.x + 14} y2={r.y} className={order[i]?.kind === 'expand' ? 'to-expand' : order[i]?.kind === 'expandAll' ? 'to-expand-all' : ''} /> : null,
         )}
       </svg>
       <div className="fs-hub" style={{ left: HUB_X, top: hubY }} aria-hidden>{events.length}</div>
@@ -888,10 +899,15 @@ function FanSheet({ data, ids, onClose, onPick, onExpand }: {
           const x = pos?.x ?? HUB_X + 28;
           const style = { transform: `translateX(${x}px)`, maxWidth: Math.max(160, layout.w - x - 12), opacity: pos ? Math.max(0.25, 1 - Math.max(0, Math.abs(pos.d) - 0.85) * 2) : 1 };
           return (
-            <div key={row.kind === 'expand' ? 'expand' : events[row.i].id} className="fs-row" ref={(el) => { rows.current[k] = el; }}>
+            <div key={row.kind === 'event' ? events[row.i].id : row.kind} className="fs-row" ref={(el) => { rows.current[k] = el; }}>
               {row.kind === 'expand' ? (
                 <button className="fan-expand fs-expand" style={style} onClick={onExpand}>
                   ⤢ Expand these {events.length} events
+                  <small>{from} – {to}</small>
+                </button>
+              ) : row.kind === 'expandAll' ? (
+                <button className="fan-expand fan-expand-all fs-expand" style={style} onClick={onExpandAll}>
+                  ⤢ Expand everything in this period
                   <small>{from} – {to}</small>
                 </button>
               ) : (
@@ -1028,7 +1044,7 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void; do
   });
 
   // ---- Dates, importance and which events are drawn ----
-  const resolved = useMemo(() => new Map(data.events.map((e) => [e.id, resolveEventDate(e, data)])), [data]);
+  const resolved = useMemo(() => resolveAllDates(data), [data]);
   const importance = useMemo(() => importanceMap(data), [data]);
   // Focused on a space: only its items are drawn; the world and other spaces are single lines.
   const focus = props.lanes.focus;
@@ -1218,7 +1234,8 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void; do
           resolved={resolved}
           at={fan.at}
           onPick={(id) => { setFan(null); onSelect(id); }}
-          onExpand={() => { setFan(null); props.onExpandCluster(fan.ids); }}
+          onExpand={() => { setFan(null); props.onShowCluster(fan.ids); }}
+          onExpandAll={() => { setFan(null); props.onExpandCluster(fan.ids); }}
         />
       )}
       {selectedEv && !fan && (
@@ -1307,7 +1324,8 @@ export function River(props: Props) {
           ids={fan.ids}
           onClose={() => setFan(null)}
           onPick={(id) => { setFan(null); props.onSelect(id); }}
-          onExpand={() => { setFan(null); props.onExpandCluster(fan.ids); }}
+          onExpand={() => { setFan(null); props.onShowCluster(fan.ids); }}
+          onExpandAll={() => { setFan(null); props.onExpandCluster(fan.ids); }}
         />
       )}
     </div>

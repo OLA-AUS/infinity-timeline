@@ -21,11 +21,11 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { seed } from './data/seed';
 import { loadRepoData, mergeDatasets } from './data/repoData';
-import type { Dataset, Field, FuzzyDate } from './types';
+import type { Dataset, Field, FuzzyDate, TimelineEvent } from './types';
 import { FIELDS } from './types';
 import { River, type ViewRequest } from './components/River';
 import { ClaimMap, type Focus, type TrailStep } from './components/ClaimMap';
-import { buildGraph, topicRiver, type TopicRiver } from './lib/related';
+import { buildGraph, topicRiver, type Edge, type TopicRiver } from './lib/related';
 import { SourcePanel, type PanelTarget } from './components/SourcePanel';
 import { Breadcrumb, OverviewBar, ScaleBar } from './components/TimeNav';
 import { SearchBar } from './components/SearchBar';
@@ -38,7 +38,8 @@ import { maxLines, visibleLines } from './lib/riverLines';
 import { LinesSheet } from './components/LinesSheet';
 import { familyLayout } from './lib/lifelines';
 import { presetFor } from './lib/spacePresets';
-import { resultsDataset, resultYears, riverLabel, type ResultsRiver } from './lib/resultsRiver';
+import { formatShort } from './lib/dates';
+import { clusterRiver, resultsDataset, resultYears, riverLabel, type ResultsRiver } from './lib/resultsRiver';
 import { laneLayout, MINE, MINE_COLOR } from './lib/laneLayout';
 import type { SpaceTag } from './types';
 import { FAMILY_KIND_COLOR, FIELD_COLOR, fieldLabel, laneX } from './lib/time';
@@ -165,12 +166,18 @@ export default function App() {
   const importedCount = useMemo(() => data.events.filter((e) => e.provenance?.importedFrom === 'wikidata').length, [data.events]);
 
   // ---- Topic river state (only used while a claim map is open) ----
-  const graph = useMemo(() => buildGraph(data), [data]);
+  // The relatedness graph is only needed while a claim map is open, so it's built on first use
+  // (not every time the river loads a new stretch of events) and kept until the data changes.
+  const graphCache = useRef<{ data: Dataset; graph: Map<string, Edge[]> } | null>(null);
+  const getGraph = useCallback(() => {
+    if (graphCache.current?.data !== data) graphCache.current = { data, graph: buildGraph(data) };
+    return graphCache.current.graph;
+  }, [data]);
   const [anchor, setAnchor] = useState<string | null>(null); // the event whose topic river is shown
   const [relevance, setRelevance] = useState(DEFAULT_RELEVANCE); // 0 = direct links only, 1 = loose
   const [topicPos, setTopicPos] = useState(0); // where you are along the river, in stops
   const [trail, setTrail] = useState<TrailStep[]>([]);
-  const river = useMemo(() => (anchor ? topicRiver(anchor, data, graph, relevance) : null), [anchor, data, graph, relevance]);
+  const river = useMemo(() => (anchor ? topicRiver(anchor, data, getGraph(), relevance) : null), [anchor, data, getGraph, relevance]);
   const gliding = useRef(false); // true while the user is gliding (so the nearest stop takes over the centre)
   const snapTimer = useRef<number>();
   const riverRef = useRef(river);
@@ -224,7 +231,7 @@ export default function App() {
     if (next) chooseScale(next);
   };
 
-  /** "Expand these N events" on a fanned-out cluster. */
+  /** "Expand everything in this period" on a fanned-out cluster: the whole river between its dates. */
   const onExpandCluster = (ids: string[]) => {
     const years = ids.map((id) => riverData.events.find((e) => e.id === id)).filter(Boolean).map((e) => resolveEventDate(e!, riverData).date.best);
     if (years.length) apply(expandCluster(stack, years));
@@ -251,25 +258,25 @@ export default function App() {
 
   /** Open the claim map on an event, with that event's topic river behind it. */
   const openMap = useCallback((eventId: string, openPath?: Focus[]) => {
-    const r = topicRiver(eventId, data, graph, relevance);
+    const r = topicRiver(eventId, data, getGraph(), relevance);
     gliding.current = false;
     setAnchor(eventId);
     setTopicPos(stopOf(r, eventId));
     setTrail([{ eventId, anchorId: eventId, via: 'start' }]);
     setPath(openPath ?? [{ kind: 'event', id: eventId }]);
     setHighlight(eventId);
-  }, [data, graph, relevance]);
+  }, [data, getGraph, relevance]);
 
   /** Make another event the centre and swap in its topic river (a linked bubble, or a branch point). */
   const switchTo = useCallback((eventId: string, via: 'click' | 'branch') => {
-    const r = topicRiver(eventId, data, graph, relevance);
+    const r = topicRiver(eventId, data, getGraph(), relevance);
     gliding.current = false;
     setAnchor(eventId);
     setTopicPos(stopOf(r, eventId));
     setTrail((t) => [...t, { eventId, anchorId: eventId, via }].slice(-MAX_TRAIL));
     setPath([{ kind: 'event', id: eventId }]);
     setHighlight(eventId);
-  }, [data, graph, relevance]);
+  }, [data, getGraph, relevance]);
 
   /** Scroll / drag: glide along the river, then settle on the nearest stop once you stop moving. */
   const glide = useCallback((deltaStops: number) => {
@@ -322,14 +329,14 @@ export default function App() {
   const trailJump = useCallback((i: number) => {
     const step = trail[i];
     if (!step) return;
-    const r = topicRiver(step.anchorId, data, graph, relevance);
+    const r = topicRiver(step.anchorId, data, getGraph(), relevance);
     gliding.current = false;
     setAnchor(step.anchorId);
     setTopicPos(stopOf(r, step.eventId));
     setTrail((t) => t.slice(0, i + 1));
     setPath([{ kind: 'event', id: step.eventId }]);
     setHighlight(step.eventId);
-  }, [trail, data, graph, relevance]);
+  }, [trail, data, getGraph, relevance]);
 
   /** "Back to main river": close the map and land on the main river at the event you were on. */
   const backToMain = useCallback(() => {
@@ -404,17 +411,33 @@ export default function App() {
     }
   }, [pendingPick, data, onPick]);
 
-  /** Open a search's results as their own river, spread over their span, starting at the oldest. */
-  const showResultsRiver = useCallback((r: ResultsRiver) => {
+  /** Open a search's results as their own river, spread over their span, starting at the oldest.
+   *  `back` is where ✕ Close returns to (the full river at the current year if not given). */
+  const [riverBack, setRiverBack] = useState<ViewChange | null>(null);
+  const showResultsRiver = useCallback((r: ResultsRiver, back: ViewChange | null = null) => {
     setPanel(null);
     setLaneFocus(null);
     setResultsRiver(r);
+    setRiverBack(back);
     apply(expandCluster(FULL_RIVER, resultYears(r)));
   }, [apply]);
   const leaveResultsRiver = useCallback(() => {
     setResultsRiver(null);
-    apply({ stack: FULL_RIVER, anchor: { at: year } });
-  }, [apply, year]);
+    apply(riverBack ?? { stack: FULL_RIVER, anchor: { at: year } });
+    setRiverBack(null);
+  }, [apply, year, riverBack]);
+
+  /** "Expand these N events" on a fanned-out cluster: just those events, on a river of their own
+   *  (each on its own line, at its true date, from the earliest). ✕ Close comes back here. */
+  const onShowCluster = (ids: string[]) => {
+    const byId = new Map(riverData.events.map((e) => [e.id, e]));
+    const events = ids.map((id) => byId.get(id)).filter((e): e is TimelineEvent => !!e);
+    if (!events.length) return;
+    const dates = new Map(events.map((e) => [e.id, resolveEventDate(e, riverData).date]));
+    const sorted = [...dates.values()].sort((a, b) => a.best - b.best);
+    const label = `${events.length} event${events.length === 1 ? '' : 's'} · ${formatShort(sorted[0])} – ${formatShort(sorted[sorted.length - 1])}`;
+    showResultsRiver(clusterRiver(events, dates, label), { stack, anchor: { at: year } });
+  };
 
   // On a results river, a result that isn't loaded yet fetches its tile before its map opens.
   const [pendingOpen, setPendingOpen] = useState<string | null>(null);
@@ -502,6 +525,7 @@ export default function App() {
         onSelect={setSelected}
         mobile={mobile}
         showImported={showImported || !!resultsRiver}
+        onShowCluster={onShowCluster}
         onExpandCluster={onExpandCluster}
         onContinue={(dir) => apply(continueWindow(stack, dir))}
         onCollapse={() => apply(collapse(stack))}
@@ -646,7 +670,7 @@ export default function App() {
           personal={personal.loaded ? { spaces: personal.spaces, onUpdate: personal.update } : undefined}
           topic={river ? {
             river,
-            graph,
+            graph: getGraph(),
             pos: topicPos,
             relevance,
             setRelevance,

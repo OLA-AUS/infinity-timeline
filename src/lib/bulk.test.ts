@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { MAX_ACTIVE_TILES, mergeResults, searchBulk, tilesFor, tilesToData, visibleRange, type BulkManifest, type BulkTileFile, type SearchRow } from './bulk';
+import { MAX_ACTIVE_TILES, mergeResults, neighbourTiles, searchBulk, tilesFor, tilesToData, visibleRange, type BulkManifest, type BulkTileFile, type SearchRow } from './bulk';
 import { makeScale } from './timeScale';
 import type { FuzzyDate } from '../types';
 
@@ -127,5 +127,26 @@ describe('searching everything', () => {
     const merged = mergeResults(loaded, searchBulk(rows, 'curie'));
     expect(merged).toHaveLength(1);
     expect(merged[0].tile).toBeUndefined();
+  });
+});
+
+describe('neighbourTiles', () => {
+  const m: BulkManifest = {
+    version: 1,
+    counts: { events: 0, entities: 0 },
+    tiles: [
+      { index: 0, tier: 0, from: -3000, to: 2030, count: 1, file: 't0' },
+      { index: 1, tier: 2, from: 1900, to: 1920, count: 1, file: 'a' },
+      { index: 2, tier: 2, from: 1920, to: 1940, count: 1, file: 'b' },
+      { index: 3, tier: 2, from: 1940, to: 1960, count: 1, file: 'c' },
+      { index: 4, tier: 2, from: 1960, to: 1980, count: 1, file: 'd' },
+    ],
+  };
+  it('covers the stretches either side of the view', () => {
+    const n = neighbourTiles(m, { from: 1935, to: 1945, focus: 1940 });
+    expect(n).toContain(0);
+    expect(n).toContain(3); // ahead
+    expect(n).toContain(2); // behind
+    expect(n).not.toContain(4);
   });
 });

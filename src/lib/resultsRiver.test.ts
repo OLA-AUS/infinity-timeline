@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { seed } from '../data/seed';
-import { groupRiver, matchingGroups, MAX_ON_RIVER, resultsDataset, resultYears, riverLabel, riverResults, stubEvent } from './resultsRiver';
+import { clusterRiver, groupRiver, matchingGroups, MAX_ON_RIVER, resultsDataset, resultYears, riverLabel, riverResults, stubEvent } from './resultsRiver';
 import type { SearchResult } from './search';
 import type { FuzzyDate } from '../types';
 
@@ -54,5 +54,16 @@ describe('search results as their own river', () => {
     const r = groupRiver({ ...seed, groups }, groups[0]);
     expect(r.results.map((x) => x.id)).toEqual([seed.events[0], seed.events[2]].sort((a, b) => a.date.best - b.date.best).map((e) => e.id));
     expect(r.query).toBe('Expulsions of Jewish communities');
+  });
+});
+
+describe('clusterRiver', () => {
+  it('keeps only the given events, oldest first, with its own label', () => {
+    const ev = (id: string, y: number) => ({ id, title: id, summary: '', field: 'politics' as const, date: { earliest: y, latest: y, best: y, precision: 'year' as const, method: 'documented' as const, sources: [] }, topicIds: [] });
+    const a = ev('a', 1949), b = ev('b', 1946);
+    const r = clusterRiver([a, b], new Map([['a', a.date]]), '2 events · 1946 – 1949');
+    expect(r.results.map((x) => x.id)).toEqual(['b', 'a']);
+    expect(riverLabel(r)).toBe('2 events · 1946 – 1949');
+    expect(resultYears(r)).toEqual([1946, 1949]);
   });
 });
