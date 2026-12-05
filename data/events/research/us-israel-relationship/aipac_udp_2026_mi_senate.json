@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aipac_udp_2026_mi_senate",
+  "title": "Abdul El-Sayed beats UDP-backed Haley Stevens in Michigan Senate primary",
+  "summary": "UDP spent more than $30 million attacking El-Sayed or backing Rep. Haley Stevens in the Democratic Senate primary. El-Sayed won, and The Intercept called it the lobby's biggest primary investment and a disappointment.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.580822,
+    "latest": 2026.665753,
+    "best": 2026.623288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_aipac_intercept_tally_2026"
+    ]
+  },
+  "topicIds": [
+    "aipac_topic_primaries"
+  ],
+  "place": "Michigan, United States",
+  "dateNote": "Primary held 4 August 2026; AP called it 5 August; El-Sayed 48.5% to Stevens 47.5% (NBC News); The New Republic reported $31.9M from UDP; WLNS, citing AdImpact, about $30M (all via enricher, NOT OPENED).",
+  "tags": [
+    "udp",
+    "primary",
+    "2026",
+    "senate"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-12-05"
+  }
+}

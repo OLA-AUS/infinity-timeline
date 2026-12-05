@@ -1,0 +1,90 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "aipac_topic_fara",
+  "title": "AIPAC and the Foreign Agents Registration Act",
+  "question": "Should AIPAC register as a foreign agent?",
+  "summary": "Track AIPAC and some members of Congress want AIPAC registered under FARA. AIPAC says it is an American organization, neither directed nor funded by Israel. The 1963 Fulbright hearing examined Jewish Agency payments to the American Zionist Council. Legal analysis and the DOJ guidance remain to be opened.",
+  "eventIds": [
+    "aipac_fulbright_1963",
+    "aipac_predecessor",
+    "aipac_name"
+  ],
+  "claims": [
+    {
+      "id": "aipac_claim_fara_register",
+      "text": "AIPAC should be required to register with the Justice Department under the Foreign Agents Registration Act.",
+      "claimant": {
+        "id": "claimant_track_aipac",
+        "name": "Track AIPAC",
+        "kind": "institution",
+        "description": "Advocacy and endorsement project run with Citizens Against AIPAC Corruption; has a stated political interest",
+        "source": "src_aipac_trackaipac_faq"
+      },
+      "madeAt": 2026,
+      "steelman": "AIPAC advocates the policies of a foreign state, and its predecessor operated through funds the Senate traced to the Jewish Agency. Supporters argue registration would add transparency without banning advocacy.",
+      "falsifiableBy": "Evidence about whether AIPAC acts at the order, request, direction or control of a foreign principal, the statutory FARA test; a DOJ determination either way.",
+      "evidence": [
+        {
+          "id": "aipac_claim_fara_register_ev1",
+          "sourceId": "src_aipac_trackaipac_faq",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "\"We call for AIPAC and other associated foreign lobbying groups to be forced to register with the Department of Justice\". (About Us)"
+        },
+        {
+          "id": "aipac_claim_fara_register_ev2",
+          "sourceId": "src_aipac_intercept_trackaipac",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Kennedy: J Street and AIPAC \"are both working in favor of a foreign government within our government.\" (J Street section)"
+        },
+        {
+          "id": "aipac_claim_fara_register_ev3",
+          "sourceId": "src_aipac_jta_fulbright_1963",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Historical precedent: Jewish Agency paid $5,100,001.02 to the AZC in 1955-62; concerns the predecessor, not modern AIPAC. (Fulbright cites payments)"
+        },
+        {
+          "id": "aipac_claim_fara_register_ev4",
+          "sourceId": "src_aipac_aipac_money",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "\"AIPAC is not directed or funded by the Israeli government or any foreign source.\" (foreign government FAQ)"
+        }
+      ]
+    },
+    {
+      "id": "aipac_claim_fara_domestic",
+      "parentClaimId": "aipac_claim_fara_register",
+      "stance": "opposes",
+      "text": "AIPAC is an American organization funded by American citizens, so the foreign-agent framing is a mischaracterisation.",
+      "claimant": {
+        "id": "claimant_aipac",
+        "name": "AIPAC",
+        "kind": "institution",
+        "description": "The subject organization; an interested party",
+        "source": "src_aipac_aipac_money"
+      },
+      "madeAt": 2026,
+      "steelman": "FARA turns on foreign direction or control, not shared interests; AIPAC's donors are US citizens and its PAC contributions are disclosed to the FEC.",
+      "falsifiableBy": "Documented direction, control or funding of AIPAC by the Israeli government or a foreign principal.",
+      "evidence": [
+        {
+          "id": "aipac_claim_fara_domestic_ev1",
+          "sourceId": "src_aipac_aipac_money",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Calls the foreign-funding claim \"a deliberate mischaracterization frequently used in anti-Israel online rhetoric.\" (FAQ)"
+        },
+        {
+          "id": "aipac_claim_fara_domestic_ev2",
+          "sourceId": "src_aipac_jta_fulbright_1963",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Senate scrutiny of foreign funding of the predecessor network; weak for present-day AIPAC. (full dispatch)"
+        }
+      ]
+    }
+  ]
+}

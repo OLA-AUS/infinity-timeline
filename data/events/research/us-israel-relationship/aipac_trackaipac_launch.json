@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aipac_trackaipac_launch",
+  "title": "Track AIPAC launches",
+  "summary": "Track AIPAC, founded by Casey Kennedy and Cory Archibald, began publishing red and green cards rating politicians on pro-Israel lobby money. Citizens Against AIPAC Corruption, launched in May 2024, merged with it, letting the project endorse and fund candidates.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024,
+    "latest": 2025,
+    "best": 2024.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_aipac_intercept_trackaipac",
+      "src_aipac_trackaipac_faq"
+    ]
+  },
+  "topicIds": [
+    "aipac_topic_money_count"
+  ],
+  "links": [
+    {
+      "to": "aipac_trackaipac_method_2026",
+      "type": "led_to",
+      "note": "The method moved from OpenSecrets data, to FEC data plus IEs in 2025, to adding major donors in 2026.",
+      "sources": [
+        "src_aipac_intercept_trackaipac"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "The Intercept: started in 2024; the CAAC merger came soon after May 2024.",
+  "tags": [
+    "track-aipac",
+    "watchdog"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-12-05"
+  }
+}

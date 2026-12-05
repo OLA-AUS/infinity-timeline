@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aipac_pac_register",
+  "title": "AIPAC PAC registers with the FEC",
+  "summary": "The American Israel Public Affairs Committee Political Action Committee (FEC ID C00797670) registered as a membership-organization, lobbyist/registrant PAC. Its direct contributions to candidates are capped at $5,000 per election.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.953425,
+    "latest": 2021.956164,
+    "best": 2021.954795,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_aipac_fec_aipacpac",
+      "src_aipfin"
+    ]
+  },
+  "topicIds": [
+    "aipac_topic_money_count"
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "FEC registration date December 15, 2021.",
+  "tags": [
+    "aipac",
+    "fec",
+    "pac"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-12-05"
+  }
+}

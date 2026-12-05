@@ -1,0 +1,170 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "aipac_topic_primaries",
+  "title": "AIPAC spending and Democratic primaries",
+  "question": "Does AIPAC spending decide Democratic primaries?",
+  "summary": "UDP's targets lost in high-profile 2022 and 2024 races (Edwards, Levin, Bowman, Bush), but UDP also lost in 2022 (Lee, Thanedar) and in 2026 (El-Sayed, Mejia over Malinowski, Conyears-Ervin). The Intercept says AIPAC is weakened but still dominant. A Forward opinion piece says its win rate reflects backing incumbents and matches peer lobbies. Separate from why_us_aids_israel, which concerns aid policy.",
+  "eventIds": [
+    "aipac_udp_2022_pa12",
+    "aipac_udp_2022_md4",
+    "aipac_udp_2022_mi11",
+    "aipac_udp_2024_ny16",
+    "aipac_udp_2024_mo1",
+    "aipac_udp_2026_nj11",
+    "aipac_udp_2026_il7",
+    "aipac_udp_2026_mi_senate",
+    "aipac_ends_endorsements"
+  ],
+  "claims": [
+    {
+      "id": "aipac_claim_primaries_decisive",
+      "text": "AIPAC and UDP spending remains a dominant force that shapes which candidates win congressional primaries.",
+      "claimant": {
+        "id": "claimant_the_intercept_akela_lacy",
+        "name": "The Intercept (Akela Lacy)",
+        "kind": "publication",
+        "description": "Investigative outlet critical of AIPAC; ran its own 2026 spending tally",
+        "source": "src_aipac_intercept_tally_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "UDP outspent all rivals in targeted races, set a House record in NY-16, and its preferred candidates beat several high-profile critics; AIPAC or UDP spent on 333 of 473 seats and its candidates 'still won far more often than they lost'.",
+      "falsifiableBy": "A race-level comparison that controls for incumbency, polling before spending began, and candidate quality, and shows no added effect from UDP spending.",
+      "evidence": [
+        {
+          "id": "aipac_claim_primaries_decisive_ev1",
+          "sourceId": "src_aipac_intercept_tally_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "\"The data suggests that though the pro-Israel lobbying giant may be weakened, it's still dominant.\" (intro and 'The Direct Spending')"
+        },
+        {
+          "id": "aipac_claim_primaries_decisive_ev2",
+          "sourceId": "src_aipac_sludge_bowman",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "$14.5M+ in NY-16, more than any non-party group had spent on a House race; Bowman lost. (para 2-4)"
+        },
+        {
+          "id": "aipac_claim_primaries_decisive_ev3",
+          "sourceId": "src_aipac_factcheck_2022",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "UDP-backed Ivey and Stevens won after multimillion spending. (MD-4 and MI-11 paragraphs)"
+        },
+        {
+          "id": "aipac_claim_primaries_decisive_ev4",
+          "sourceId": "src_aipac_factcheck_2022",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "UDP lost: Summer Lee and Shri Thanedar won. (PA-12 and MI-13 paragraphs)"
+        },
+        {
+          "id": "aipac_claim_primaries_decisive_ev5",
+          "sourceId": "src_aipfin",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Conyears-Ervin (about $5M support) lost; Malinowski, opposed with over $2M, lost to a progressive. (race paragraphs)"
+        },
+        {
+          "id": "aipac_claim_primaries_decisive_ev6",
+          "sourceId": "src_aipac_intercept_tally_2026",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Over $30M in the Michigan Senate primary; El-Sayed won anyway. ('The Direct Spending')"
+        },
+        {
+          "id": "aipac_claim_primaries_decisive_ev7",
+          "sourceId": "src_aipac_forward_winrate",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "In tight primaries AIPAC wins about 79%; NRA 84%, Sierra Club 88%. (win-rate paragraphs)"
+        }
+      ]
+    },
+    {
+      "id": "aipac_claim_primaries_base_rate",
+      "parentClaimId": "aipac_claim_primaries_decisive",
+      "stance": "opposes",
+      "text": "AIPAC's high win rate mostly reflects backing incumbents and favourites, and is no better than other single-issue lobbies'; treating AIPAC as deciding races echoes an antisemitic trope.",
+      "claimant": {
+        "id": "claimant_dany_bahar_the_forward_opinion",
+        "name": "Dany Bahar (The Forward, opinion)",
+        "kind": "person",
+        "description": "Forward contributing columnist; associate professor of practice, Brown University Watson Institute (identification per enricher, NOT OPENED)",
+        "source": "src_aipac_forward_winrate"
+      },
+      "madeAt": 2026,
+      "steelman": "86% of AIPAC PAC endorsements went to sitting members and incumbents win about 95% of general elections; in 788 races its rates match the NRA, Sierra Club and Planned Parenthood.",
+      "falsifiableBy": "Evidence that UDP-backed non-incumbents in contested primaries win clearly more often than comparable peer-lobby picks, or that its targets fall in the polls after spending begins.",
+      "evidence": [
+        {
+          "id": "aipac_claim_primaries_base_rate_ev1",
+          "sourceId": "src_aipac_forward_winrate",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "\"AIPAC is, in this context, indistinguishable in terms of its win rate than all other lobbies.\" The piece also says the focus \"rhymes with the oldest antisemitic trope there is\". (analysis paragraphs)"
+        },
+        {
+          "id": "aipac_claim_primaries_base_rate_ev2",
+          "sourceId": "src_aipfin",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Several 2026 UDP bets lost despite large outlays. (race paragraphs)"
+        },
+        {
+          "id": "aipac_claim_primaries_base_rate_ev3",
+          "sourceId": "src_aipac_sludge_bowman",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Spending at a record scale unmatched by any non-party group cuts against the 'like any lobby' comparison. (summary)"
+        }
+      ]
+    },
+    {
+      "id": "aipac_claim_primaries_2026_shift",
+      "parentClaimId": "aipac_claim_primaries_decisive",
+      "stance": "refines",
+      "text": "By 2026 the AIPAC brand had become a liability, so the lobby moved to less visible spending (pop-up and pass-through PACs, member giving) rather than reducing its effort.",
+      "claimant": {
+        "id": "claimant_lara_friedman",
+        "name": "Lara Friedman",
+        "kind": "person",
+        "description": "President, Foundation for Middle East Peace, quoted by The Intercept",
+        "source": "src_aipac_intercept_tally_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "AIPAC dropped endorsements and direct PAC giving while keeping UDP, and Politico found more than 40% of UDP's 2026 primary spending was routed through pop-up or pass-through PACs.",
+      "falsifiableBy": "Post-election FEC data showing UDP's spending through other committees falling, or AIPAC resuming endorsements in 2028.",
+      "evidence": [
+        {
+          "id": "aipac_claim_primaries_2026_shift_ev1",
+          "sourceId": "src_aipac_intercept_tally_2026",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Friedman: \"its brand has become politically radioactive.\" (intro)"
+        },
+        {
+          "id": "aipac_claim_primaries_2026_shift_ev2",
+          "sourceId": "src_aipfin",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Cites Politico: over 40% of 2026 primary spending shielded through pop-up and pass-through PACs. (final paragraph)"
+        },
+        {
+          "id": "aipac_claim_primaries_2026_shift_ev3",
+          "sourceId": "src_aipac_jta_endorsements_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "\"Endorsements, direct PAC contributions, and earmarking will no longer be part of our approach\". (letter quotes)"
+        },
+        {
+          "id": "aipac_claim_primaries_2026_shift_ev4",
+          "sourceId": "src_aipac_jta_endorsements_2026",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "AIPAC: \"Our mission and strategy remain the same\"; says it helped 290 candidates win and stopped 29 \"detractors\". (Sousa statement)"
+        }
+      ]
+    }
+  ]
+}

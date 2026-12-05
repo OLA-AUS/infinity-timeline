@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aipac_udp_2024_mo1",
+  "title": "Wesley Bell unseats Cori Bush in MO-1 with AIPAC support",
+  "summary": "Rep. Cori Bush lost her 2024 primary to AIPAC-backed Wesley Bell. The Forward opinion piece says factors other than AIPAC (a federal investigation, Bell's name recognition) also shaped the result.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024,
+    "latest": 2025,
+    "best": 2024.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_aipac_forward_winrate",
+      "src_aipac_intercept_trackaipac"
+    ]
+  },
+  "topicIds": [
+    "aipac_topic_primaries"
+  ],
+  "place": "St. Louis, Missouri, United States",
+  "dateNote": "Primary held 6 August 2024 per Ballotpedia (via enricher, NOT OPENED); the UDP amount is in the RACE table as enricher leads.",
+  "tags": [
+    "udp",
+    "primary",
+    "2024"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-12-05"
+  }
+}

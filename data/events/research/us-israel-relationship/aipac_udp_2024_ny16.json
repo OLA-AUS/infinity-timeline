@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aipac_udp_2024_ny16",
+  "title": "George Latimer unseats Jamaal Bowman after record UDP outlay",
+  "summary": "UDP spent more than $14.5 million in the NY-16 Democratic primary as of 20 June 2024; Sludge found no non-party group had ever spent more on a House race. Latimer unseated Bowman.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.415301,
+    "latest": 2024.497268,
+    "best": 2024.456284,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_aipac_sludge_bowman",
+      "src_aipac_intercept_trackaipac"
+    ]
+  },
+  "topicIds": [
+    "aipac_topic_primaries"
+  ],
+  "place": "New York, United States",
+  "dateNote": "Primary held June 25, 2024; Latimer 58.6% to Bowman 41.4% per Ballotpedia (via enricher, NOT OPENED).",
+  "tags": [
+    "udp",
+    "primary",
+    "2024"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-12-05"
+  }
+}

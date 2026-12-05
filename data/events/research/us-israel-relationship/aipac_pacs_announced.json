@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aipac_pacs_announced",
+  "title": "AIPAC announces it will launch a PAC and a super PAC",
+  "summary": "AIPAC, which had historically refused to fund individual candidates, announced plans for a political action committee and a super PAC ahead of the 2022 cycle. They became AIPAC PAC and the United Democracy Project.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.915068,
+    "latest": 2022,
+    "best": 2021.957534,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_aipfin"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "aipac_pac_register",
+      "type": "led_to",
+      "note": "AIPAC PAC created Dec. 15, 2021 after the December 2021 announcement.",
+      "sources": []
+    },
+    {
+      "to": "udp_register",
+      "type": "led_to",
+      "note": "UDP established Jan. 3, 2022 as AIPAC's super PAC.",
+      "sources": [
+        "src_aipfin"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "FactCheck.org gives December 2021. Per Politico (Elena Schneider) and The Hill (Mychael Schnell), as relayed by the enricher (NOT OPENED), it was announced Thursday 16 Dec 2021 in an email to members from AIPAC President Betsy Berns Korn.",
+  "tags": [
+    "aipac",
+    "campaign-finance",
+    "super-pac"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-israel-relationship",
+    "researchedAt": "2026-12-05"
+  }
+}
