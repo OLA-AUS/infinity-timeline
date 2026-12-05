@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_summers_openai_resignation",
+  "title": "Larry Summers resigns from OpenAI board",
+  "summary": "Summers resigned from OpenAI's board after House-released messages showed years of correspondence with Epstein. Harvard opened a review the same day.",
+  "field": "economics",
+  "date": {
+    "earliest": 2025.882192,
+    "latest": 2025.884932,
+    "best": 2025.883562,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_crimson_summers_2025"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_network"
+  ],
+  "place": "USA",
+  "tags": [
+    "consequence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

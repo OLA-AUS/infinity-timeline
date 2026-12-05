@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_doj_fbi302_release_mar2026",
+  "title": "DOJ publishes withheld FBI summaries of an allegation against Trump",
+  "summary": "The DOJ posted 16 pages of 2019 FBI interview summaries (known as 302s) with an unnamed woman who alleged abuse by Trump when she was a minor. The DOJ said the pages had been wrongly coded as duplicates; the White House called the claims baseless.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.172603,
+    "latest": 2026.175342,
+    "best": 2026.173973,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_npr_fbi302_2026"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_network"
+  ],
+  "place": "Washington, DC, USA",
+  "dateNote": "NPR reported 37 pages still missing.",
+  "tags": [
+    "doj-release",
+    "unverified-allegation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  },
+  "links": [
+    {
+      "to": "ep_doj_release_jan30",
+      "type": "response_to",
+      "note": "Pages missing from the January release.",
+      "sources": [
+        "src_ep_npr_fbi302_2026"
+      ]
+    }
+  ]
+}

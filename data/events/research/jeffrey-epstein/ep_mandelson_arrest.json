@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_mandelson_arrest",
+  "title": "Peter Mandelson arrested on suspicion of misconduct in public office",
+  "summary": "The Metropolitan Police arrested a 72-year-old man in Camden, identified as Mandelson, after searches in Wiltshire and Camden. The claims concern passing sensitive government information to Epstein; he does not face allegations of sexual misconduct.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.145205,
+    "latest": 2026.147945,
+    "best": 2026.146575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_fortune_mandelson_arrest_2026",
+      "src_ep_pbs_mandelson_arrest_2026"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_network"
+  ],
+  "place": "London, UK",
+  "dateNote": "Category 5: arrested, not charged in the sources opened.",
+  "tags": [
+    "consequence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_andrew_military_titles_returned",
+  "title": "Andrew's military titles and patronages returned to the Queen",
+  "summary": "The day after Judge Kaplan refused to dismiss Giuffre's suit, Buckingham Palace said Andrew's military affiliations and royal patronages had been returned to the Queen. He stopped using \"HRH\" in any official capacity.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.032877,
+    "latest": 2022.035616,
+    "best": 2022.034247,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_royal_andrew_2022",
+      "src_ep_cbc_andrew_settlement_2022"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_network"
+  ],
+  "place": "London, UK",
+  "dateNote": "Palace statement 13 Jan 2022.",
+  "tags": [
+    "consequence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_andrew_giuffre_settlement",
+  "title": "Andrew and Giuffre settle civil suit without admission",
+  "summary": "A filing in the Southern District of New York (S.D.N.Y.) disclosed an out-of-court settlement for an undisclosed sum, including a donation to Giuffre's charity. Andrew made no admission and had denied the allegations.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.123288,
+    "latest": 2022.126027,
+    "best": 2022.124658,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_cbc_andrew_settlement_2022"
+    ]
+  },
+  "topicIds": [
+    "ep_topic_network"
+  ],
+  "place": "New York, USA",
+  "tags": [
+    "civil-settlement",
+    "category-2"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-05"
+  }
+}
