@@ -54,4 +54,5 @@ On Windows Git Bash, set `MSYS_NO_PATHCONV=1` when passing `BASE_PATH=/repo/` to
 4. OpenAlex importer (Wikidata WW2 importer done); topics/claims as data files so date disputes can be opened by PR.
 5. Researched bundles: importer done (`docs/IMPORTING.md`). Next: a group panel so dataset-level topics (e.g. `ajk_city_expulsion_counts`) have a home; further bundles as they arrive.
 7. The owner's own wish list, each marked implemented / partly / not yet: `docs/ROADMAP.md` → "Asked for by the owner" (and the status marks through the phases and `docs/IDEAS.md`). Check it before planning a feature.
+8. Business setup when the backend is built (owner's to-do, `docs/ROADMAP.md` Phase 1): a Stripe payment link in `SUB_URL` (src/lib/business.ts), later a Stripe webhook that sets `plan.linksUntil`; the `ABR_GUID` repository secret for ABN/ACN checks in CI, later used server-side at sign-up.
 6. Streaming of the bulk import is done (see `docs/IMPORTING.md`). Possible next steps: deep time before 3500 BCE; links from people/organisations to events and funding (P1027/P8324 etc.).
