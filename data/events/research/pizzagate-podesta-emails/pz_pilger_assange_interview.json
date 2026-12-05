@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_pilger_assange_interview",
+  "title": "Assange tells John Pilger 'the Russian government is not the source'",
+  "summary": "In a John Pilger interview broadcast by RT, Julian Assange denied that the Russian government was the source of WikiLeaks' Clinton-related publications. RT published a preview on 3 Nov and the full transcript on 5 Nov 2016.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.838798,
+    "latest": 2016.846995,
+    "best": 2016.842896,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_rt_pilger_2016"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_hack_leak"
+  ],
+  "place": "Ecuadorian Embassy, London",
+  "dateNote": "Preview 3 Nov (per search extracts); broadcast and transcript 5 Nov 2016 (RT page).",
+  "tags": [
+    "Assange",
+    "denial",
+    "RT"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

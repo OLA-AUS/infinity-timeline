@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_wikileaks_seth_rich_reward",
+  "title": "WikiLeaks announces $20k reward in Seth Rich murder",
+  "summary": "The @WikiLeaks account offered a US$20k reward over the killing of former DNC staffer Seth Rich. The Special Counsel later wrote that WikiLeaks' statements about Rich falsely implied he was its source.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.603825,
+    "latest": 2016.606557,
+    "best": 2016.605191,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_mueller_vol1_2019"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_hack_leak"
+  ],
+  "dateNote": "Mueller Vol. I p.48, quoting the 8/9/16 tweet.",
+  "tags": [
+    "Seth Rich",
+    "WikiLeaks",
+    "disinformation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

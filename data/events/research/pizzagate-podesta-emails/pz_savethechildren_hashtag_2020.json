@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_savethechildren_hashtag_2020",
+  "title": "#SaveTheChildren hashtag co-opted by QAnon/Pizzagate promoters",
+  "summary": "PolitiFact reported that, over the past month, #SaveTheChildren 'received tens of millions of likes, shares and comments on Facebook and Instagram, according to CrowdTangle', spreading unproven trafficking accusations. The hashtag is not affiliated with the charity Save the Children.",
+  "field": "culture",
+  "date": {
+    "earliest": 2020.497268,
+    "latest": 2020.614754,
+    "best": 2020.556011,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_pz_politifact_stc_2020"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "dateNote": "PolitiFact, 12 Aug 2020: posts 'started circulating last month'.",
+  "tags": [
+    "#SaveTheChildren",
+    "QAnon",
+    "Instagram",
+    "Facebook"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

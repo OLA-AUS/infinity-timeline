@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_8chan_move",
+  "title": "Q posts move from 4chan to 8chan",
+  "summary": "NBC News reported that Q's posts moved from 4chan to 8chan in November 2017, after a post claimed the original board had been 'infiltrated'. Early promoters also set up the Reddit community CBTS_Stream.",
+  "field": "technology",
+  "date": {
+    "earliest": 2017.832877,
+    "latest": 2017.915068,
+    "best": 2017.873973,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_pz_nbc_three_qanon_2018"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "dateNote": "NBC gives 'November' without a day; the first Q post was in late October 2017.",
+  "tags": [
+    "QAnon",
+    "8chan",
+    "4chan",
+    "Reddit"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

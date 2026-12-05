@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_tiktok_pizzagate_revival_2020",
+  "title": "Pizzagate revives on TikTok and Instagram, entangling Justin Bieber",
+  "summary": "After a May 2020 Instagram livestream in which Justin Bieber touched his beanie, users read the gesture as a Pizzagate signal and the theory resurged among younger users. The NYT counted more than 82 million #PizzaGate views on TikTok.",
+  "field": "culture",
+  "date": {
+    "earliest": 2020.330601,
+    "latest": 2020.489071,
+    "best": 2020.409836,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_pz_nyt_tiktok_2020"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_pizzagate_to_qanon"
+  ],
+  "links": [
+    {
+      "to": "pz_tiktok_hashtag_block",
+      "type": "led_to",
+      "note": "TikTok removed the hashtag during the June 2020 surge (NYT).",
+      "sources": [
+        "src_pz_nyt_tiktok_2020"
+      ]
+    }
+  ],
+  "dateNote": "The NYT (27 Jun 2020) says the Bieber video was posted 'last month'.",
+  "tags": [
+    "TikTok",
+    "Instagram",
+    "Bieber",
+    "revival"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_gru_big_archive_transfer",
+  "title": "GRU, posing as Guccifer 2.0, sends WikiLeaks the 'big archive'",
+  "summary": "The Special Counsel found that GRU officers used a Guccifer 2.0 email account to send WikiLeaks an encrypted 'big archive' of DNC files. WikiLeaks confirmed on 18 Jul that it had 'the 1Gb or so archive'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.532787,
+    "latest": 2016.535519,
+    "best": 2016.534153,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_mueller_vol1_2019"
+    ]
+  },
+  "topicIds": [
+    "pz_topic_hack_leak"
+  ],
+  "dateNote": "Mueller Vol. I p.46. Footnote 165 for the related Twitter DM is dated 6/27/16, an internal inconsistency in the report.",
+  "tags": [
+    "hack-and-leak",
+    "GRU",
+    "WikiLeaks",
+    "DNC"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-05"
+  },
+  "links": [
+    {
+      "to": "pz_wikileaks_dnc_release",
+      "type": "led_to",
+      "note": "Mueller p.46: WikiLeaks confirmed it had the archive on 18 Jul and released over 20,000 DNC documents on 22 Jul.",
+      "sources": [
+        "src_pz_mueller_vol1_2019"
+      ]
+    }
+  ]
+}
