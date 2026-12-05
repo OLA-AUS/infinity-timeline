@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wmp_gcm_hu_exit_2018",
+  "title": "Hungary pulls out of the Global Compact for Migration",
+  "summary": "The House of Commons Library records that Hungary pulled out in July 2018. At the UN General Assembly, Hungary called the text 'unbalanced, biased and pro-migration' (UN paraphrase).",
+  "field": "politics",
+  "date": {
+    "earliest": 2018.49589,
+    "latest": 2018.580822,
+    "best": 2018.538356,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_wmp_commons_gcm",
+      "src_wmp_un_ga12113"
+    ]
+  },
+  "topicIds": [
+    "wmp_topic_explanations"
+  ],
+  "links": [
+    {
+      "to": "wmp_gcm_unga_2018",
+      "type": "led_to",
+      "note": "Hungary voted against.",
+      "sources": [
+        "src_wmp_un_ga12113"
+      ]
+    }
+  ],
+  "place": "Budapest, Hungary",
+  "dateNote": "The source gives the month only.",
+  "tags": [
+    "gcm",
+    "withdrawal",
+    "hungary"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-migration-politics",
+    "researchedAt": "2026-12-05"
+  }
+}

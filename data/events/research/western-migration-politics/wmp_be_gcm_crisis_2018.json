@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wmp_be_gcm_crisis_2018",
+  "title": "Belgian government collapses over GCM participation",
+  "summary": "The House of Commons Library reports that a dispute within Belgium's ruling coalition over joining the Compact led the government to collapse in December 2018.",
+  "field": "politics",
+  "date": {
+    "earliest": 2018.915068,
+    "latest": 2019,
+    "best": 2018.957534,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_wmp_commons_gcm"
+    ]
+  },
+  "topicIds": [
+    "wmp_topic_explanations"
+  ],
+  "links": [
+    {
+      "to": "wmp_gcm_marrakech_2018",
+      "type": "response_to",
+      "note": "The coalition dispute concerned participation in the Compact.",
+      "sources": [
+        "src_wmp_commons_gcm"
+      ]
+    }
+  ],
+  "place": "Brussels, Belgium",
+  "dateNote": "The source gives the month only.",
+  "tags": [
+    "gcm",
+    "belgium",
+    "coalition"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-migration-politics",
+    "researchedAt": "2026-12-05"
+  }
+}

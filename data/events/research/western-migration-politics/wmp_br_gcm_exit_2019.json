@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "wmp_br_gcm_exit_2019",
+  "title": "Brazil withdraws from the GCM under Bolsonaro",
+  "summary": "Brazil voted for the GCM, but after taking office in January 2019 President Bolsonaro said Brazil would no longer be party to it, per the House of Commons Library.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019,
+    "latest": 2019.084932,
+    "best": 2019.042466,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_wmp_commons_gcm"
+    ]
+  },
+  "topicIds": [
+    "wmp_topic_explanations"
+  ],
+  "links": [
+    {
+      "to": "wmp_gcm_unga_2018",
+      "type": "response_to",
+      "note": "Brazil reversed its vote in favour after a change of government.",
+      "sources": [
+        "src_wmp_commons_gcm"
+      ]
+    }
+  ],
+  "place": "Brasilia, Brazil",
+  "dateNote": "The source gives the month only.",
+  "tags": [
+    "gcm",
+    "withdrawal",
+    "brazil"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-migration-politics",
+    "researchedAt": "2026-12-05"
+  }
+}

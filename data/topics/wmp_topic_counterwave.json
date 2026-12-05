@@ -9,7 +9,8 @@
     "wmp_sd_2022",
     "wmp_reform_2024",
     "wmp_fpo_2024",
-    "mig_bt2025"
+    "mig_bt2025",
+    "wmp_pvv_2023"
   ],
   "claims": [
     {
@@ -39,6 +40,193 @@
           "direction": "for",
           "relevance": 0.3,
           "note": "Reform UK received 14.3% in 2024. (party table)"
+        },
+        {
+          "id": "wmp_claim_partisan_salience_ev3",
+          "sourceId": "src_wmp_abouchadi2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Radical-right success causally shifts mainstream left and right parties' positions (regression discontinuity)."
+        }
+      ]
+    },
+    {
+      "id": "wmp_claim_brexit_globalisation",
+      "text": "Leave support in the 2016 referendum was driven by regional exposure to the Chinese import shock, not by local immigrant stocks or inflows; immigration attitudes track the import shock.",
+      "claimant": {
+        "id": "claimant_italo_colantone_and_piero_stanig",
+        "name": "Italo Colantone and Piero Stanig",
+        "kind": "person",
+        "description": "Bocconi University economists/political scientists",
+        "source": "src_wmp_colantone2016"
+      },
+      "madeAt": 2016,
+      "steelman": "Displacement by globalisation without compensation for its losers produced distress that voters expressed as anti-EU and anti-immigration sentiment.",
+      "falsifiableBy": "District-level evidence that EU-accession immigration predicts Leave share after controlling for import exposure.",
+      "evidence": [
+        {
+          "id": "wmp_claim_brexit_globalisation_ev1",
+          "sourceId": "src_wmp_colantone2016",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Finds 'neither stocks nor inflows of immigrants in a region are associated with support for the Leave option'. (Abstract)"
+        },
+        {
+          "id": "wmp_claim_brexit_globalisation_ev2",
+          "sourceId": "src_wmp_becker2017",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Finds EU exposure via immigration and trade has 'relatively little explanatory power'; education, manufacturing, low income and unemployment matter more. (Abstract)"
+        },
+        {
+          "id": "wmp_claim_brexit_globalisation_ev3",
+          "sourceId": "src_wmp_colantone2016",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Also finds 'attitudes towards immigration are strongly correlated with vote choice'. (Abstract)"
+        },
+        {
+          "id": "wmp_claim_brexit_globalisation_ev4",
+          "sourceId": "src_wmp_norris2019",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Offers a rival cultural account of authoritarian-populist support, including Brexit. (Description)"
+        },
+        {
+          "id": "wmp_claim_brexit_globalisation_ev5",
+          "sourceId": "src_wmp_migobs_determinants2017",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "A 2004 policy choice drove a large rise in A8 flows that preceded the 2016 referendum, a migration channel this claim discounts."
+        }
+      ]
+    },
+    {
+      "id": "wmp_claim_cultural_backlash",
+      "text": "Support for authoritarian-populist parties, Brexit and Trump is mainly a cultural backlash by older, socially conservative cohorts against a 'silent revolution' in liberal values.",
+      "claimant": {
+        "id": "claimant_pippa_norris_and_ronald_inglehart",
+        "name": "Pippa Norris and Ronald Inglehart",
+        "kind": "person",
+        "description": "Harvard Kennedy School and University of Michigan political scientists",
+        "source": "src_wmp_norris2019"
+      },
+      "madeAt": 2019,
+      "steelman": "The strongest predictors are age cohort and values rather than personal economic hardship; economic shocks act as accelerants of a values divide.",
+      "falsifiableBy": "Causal designs in which economic shocks raise radical-right voting without any change in values (cf. Colantone & Stanig).",
+      "evidence": [
+        {
+          "id": "wmp_claim_cultural_backlash_ev1",
+          "sourceId": "src_wmp_norris2019",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Authoritarian-populist parties' average European vote share 'has more than doubled since the 1960s and their share of seats tripled'. This describes the trend; it is not a causal test. (Description)"
+        },
+        {
+          "id": "wmp_claim_cultural_backlash_ev2",
+          "sourceId": "src_wmp_colantone2016",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "An instrumental-variables design attributes Leave support to the import shock. (Abstract)"
+        },
+        {
+          "id": "wmp_claim_cultural_backlash_ev3",
+          "sourceId": "src_wmp_becker2017",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Points to manufacturing dependence, low income and unemployment. The education finding fits either account. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "wmp_claim_refugee_exposure",
+      "text": "Sudden exposure to refugee arrivals, as on the Aegean islands in 2015, increases support for extreme-right parties.",
+      "claimant": {
+        "id": "claimant_elias_dinas_konstantinos_matakos_dimitrios_xefteris_and_domi",
+        "name": "Elias Dinas, Konstantinos Matakos, Dimitrios Xefteris and Dominik Hangartner",
+        "kind": "person",
+        "description": "Authors of the 2019 Political Analysis natural-experiment study",
+        "source": "src_wmp_dinas2019"
+      },
+      "madeAt": 2019,
+      "steelman": "Islands close to Turkey received large, transient inflows, while slightly farther islands with similar pre-crisis trends did not. The comparison isolates the effect of exposure.",
+      "falsifiableBy": "Replications that find no effect, or effects that reverse with sustained contact.",
+      "evidence": [
+        {
+          "id": "wmp_claim_refugee_exposure_ev1",
+          "sourceId": "src_wmp_dinas2019",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Natural experiment; placebo tests show near-identical pre-crisis trends. Per the Cambridge Core abstract (search snippet), Golden Dawn rose 'by 2 percentage points (a 44 percent increase at the average)' on islands exposed before the Sept 2015 election. (Abstract)"
+        },
+        {
+          "id": "wmp_claim_refugee_exposure_ev2",
+          "sourceId": "src_wmp_steinmayr2021",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Exposure to refugees passing through Upper Austrian border municipalities raised Far Right votes 'by about 1.5 percentage points'. (Abstract)"
+        },
+        {
+          "id": "wmp_claim_refugee_exposure_ev3",
+          "sourceId": "src_wmp_steinmayr2021",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Sustained contact in hosting municipalities lowered Far Right votes 'by about 4 percentage points'. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "wmp_claim_contact",
+      "parentClaimId": "wmp_claim_refugee_exposure",
+      "stance": "refines",
+      "text": "The political effect of refugees depends on the form of exposure: passing-through flows raise far-right voting, while sustained contact with hosted asylum seekers lowers it.",
+      "claimant": {
+        "id": "claimant_andreas_steinmayr",
+        "name": "Andreas Steinmayr",
+        "kind": "person",
+        "description": "Economist, University of Innsbruck",
+        "source": "src_wmp_steinmayr2021"
+      },
+      "madeAt": 2021,
+      "steelman": "This fits intergroup contact theory: brief visible flows signal loss of control, while repeated interaction reduces threat perceptions.",
+      "falsifiableBy": "Settings where long-term hosting raises far-right support.",
+      "evidence": [
+        {
+          "id": "wmp_claim_contact_ev1",
+          "sourceId": "src_wmp_steinmayr2021",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Finds both effects (about +1.5 points from exposure and about -4 points from contact) in the same state, Upper Austria, in 2015. (Abstract)"
+        },
+        {
+          "id": "wmp_claim_contact_ev2",
+          "sourceId": "src_wmp_dinas2019",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Transient exposure alone sufficed in Greece. This is consistent with the refinement, but it shows contact was absent rather than tested. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "wmp_claim_rr_contagion",
+      "text": "Radical-right electoral success causally shifts the positions of mainstream parties, both left and right, independent of public opinion.",
+      "claimant": {
+        "id": "claimant_tarik_abou_chadi_and_werner_krause",
+        "name": "Tarik Abou-Chadi and Werner Krause",
+        "kind": "person",
+        "description": "Political scientists; 2020 BJPolS regression-discontinuity study",
+        "source": "src_wmp_abouchadi2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Variation in electoral thresholds lets the study separate the effect of radical-right entry from shifts in voter opinion. This is an indirect policy channel even without office.",
+      "falsifiableBy": "Threshold designs in other periods that show no mainstream shift.",
+      "evidence": [
+        {
+          "id": "wmp_claim_rr_contagion_ev1",
+          "sourceId": "src_wmp_abouchadi2020",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'Radical right success, indeed, causally affects mainstream parties' positions', for both mainstream left and mainstream right. (Abstract)"
         }
       ]
     }
