@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "fe_hughes_launch_2018",
+  "title": "'Mad' Mike Hughes's steam-rocket launch",
+  "summary": "Hughes, who promoted himself as believing the Earth flat, flew his homemade steam rocket 'Liberty One' to 1,875 feet (572 m) above the Mojave Desert near Amboy, California, on 24 March 2018, per Space.com.",
+  "field": "technology",
+  "date": {
+    "earliest": 2018.224658,
+    "latest": 2018.227397,
+    "best": 2018.226027,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_fe_space_hughes_2018",
+      "src_fe_npr_hughes_2020"
+    ]
+  },
+  "topicIds": [
+    "fe_topic_shape"
+  ],
+  "links": [
+    {
+      "to": "fe_hughes_death_2020",
+      "type": "led_to",
+      "note": "The fatal flight was his next launch after 2018.",
+      "sources": [
+        "src_fe_npr_hughes_2020"
+      ]
+    }
+  ],
+  "place": "Mojave Desert, California, USA",
+  "tags": [
+    "hughes",
+    "rocket"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "flat-earth",
+    "researchedAt": "2026-12-06"
+  }
+}

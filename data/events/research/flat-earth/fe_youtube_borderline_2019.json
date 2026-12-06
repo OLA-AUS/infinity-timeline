@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "fe_youtube_borderline_2019",
+  "title": "YouTube to reduce recommendations of borderline content",
+  "summary": "YouTube said it would reduce recommendations of borderline content, naming flat-Earth claims, while leaving the videos available. This was a voluntary platform decision, not government action.",
+  "field": "technology",
+  "date": {
+    "earliest": 2019.065753,
+    "latest": 2019.068493,
+    "best": 2019.067123,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_fe_youtube_blog_2019"
+    ]
+  },
+  "topicIds": [
+    "fe_topic_spread"
+  ],
+  "place": "United States",
+  "tags": [
+    "youtube",
+    "platform policy"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "flat-earth",
+    "researchedAt": "2026-12-06"
+  }
+}

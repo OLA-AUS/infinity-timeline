@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "fe_btc_netflix_2019",
+  "title": "Behind the Curve streams on Netflix",
+  "summary": "The 2018 documentary following Mark Sargent and others was on Netflix by late February 2019. It shows two flat-Earther experiments that returned results consistent with a globe.",
+  "field": "culture",
+  "date": {
+    "earliest": 2019.084932,
+    "latest": 2019.161644,
+    "best": 2019.123288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_fe_newsweek_btc_2019"
+    ]
+  },
+  "topicIds": [
+    "fe_topic_shape",
+    "fe_topic_spread"
+  ],
+  "place": "Online (Netflix)",
+  "dateNote": "Newsweek (25 Feb 2019) says 'a 2018 documentary, now on Netflix'. POV Magazine (Maurie Alioff, 30 Apr 2018, not opened by lead) names the director as Daniel J. Clark, with a world premiere at Hot Docs, Toronto, on 30 Apr 2018.",
+  "tags": [
+    "documentary"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "flat-earth",
+    "researchedAt": "2026-12-06"
+  }
+}
