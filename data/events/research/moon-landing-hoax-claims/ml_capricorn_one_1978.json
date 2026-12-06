@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ml_capricorn_one_1978",
+  "title": "Capricorn One released",
+  "summary": "Per AFI, Peter Hyams's film about a faked NASA Mars mission opened in Los Angeles on 2 Jun 1978, made with NASA cooperation.",
+  "field": "culture",
+  "date": {
+    "earliest": 1978.416438,
+    "latest": 1978.419178,
+    "best": 1978.417808,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ml_afi_capricorn"
+    ]
+  },
+  "topicIds": [
+    "ml_topic_belief"
+  ],
+  "links": [
+    {
+      "to": "ml_fox_special_2001",
+      "type": "led_to",
+      "note": "Fox compared Apollo footage to the film.",
+      "sources": [
+        "src_ml_plait_fox2001"
+      ]
+    }
+  ],
+  "place": "Los Angeles",
+  "tags": [
+    "film"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "moon-landing-hoax-claims",
+    "researchedAt": "2026-12-05"
+  }
+}

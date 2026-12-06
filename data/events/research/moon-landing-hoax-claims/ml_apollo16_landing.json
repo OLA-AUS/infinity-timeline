@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ml_apollo16_landing",
+  "title": "Apollo 16 lands at Descartes",
+  "summary": "Per NASA NSSDCA, Apollo 16 landed at Descartes on 20 Apr 1972.",
+  "field": "science",
+  "date": {
+    "earliest": 1972.300546,
+    "latest": 1972.303279,
+    "best": 1972.301913,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ml_nssdc_apollo"
+    ]
+  },
+  "topicIds": [
+    "ml_topic_happened"
+  ],
+  "place": "Descartes highlands, Moon",
+  "tags": [
+    "apollo",
+    "moon"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "moon-landing-hoax-claims",
+    "researchedAt": "2026-12-05"
+  }
+}

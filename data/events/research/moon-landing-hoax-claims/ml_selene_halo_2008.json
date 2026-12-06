@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ml_selene_halo_2008",
+  "title": "SELENE images Apollo 15 blast halo",
+  "summary": "JAXA's SELENE (Kaguya) orbiter photographed the 'halo' left by the Apollo 15 lunar module's engine in May 2008, per VOA and Wikipedia. A 3D image from its data closely matches an Apollo 15 astronaut photo.",
+  "field": "science",
+  "date": {
+    "earliest": 2008.330601,
+    "latest": 2008.415301,
+    "best": 2008.372951,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ml_voa_rogozin2023",
+      "src_ml_wiki_thirdparty"
+    ]
+  },
+  "topicIds": [
+    "ml_topic_happened"
+  ],
+  "place": "Hadley Rille (from orbit)",
+  "tags": [
+    "japan",
+    "independent evidence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "moon-landing-hoax-claims",
+    "researchedAt": "2026-12-05"
+  }
+}

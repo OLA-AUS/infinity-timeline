@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ml_apollo15_landing",
+  "title": "Apollo 15 lands at Hadley Rille",
+  "summary": "Per NASA NSSDCA, Apollo 15 landed at Hadley Rille on 30 Jul 1971.",
+  "field": "science",
+  "date": {
+    "earliest": 1971.575342,
+    "latest": 1971.578082,
+    "best": 1971.576712,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ml_nssdc_apollo"
+    ]
+  },
+  "topicIds": [
+    "ml_topic_happened"
+  ],
+  "place": "Hadley Rille, Moon",
+  "tags": [
+    "apollo",
+    "moon"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "moon-landing-hoax-claims",
+    "researchedAt": "2026-12-05"
+  }
+}

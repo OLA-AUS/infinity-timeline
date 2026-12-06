@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ml_apollo_samples_complete_1973",
+  "title": "Last Apollo sample container logged",
+  "summary": "Per PSRD, the last Apollo sample container was logged on 30 Jan 1973, completing a collection of 2,196 samples weighing about 382 kg.",
+  "field": "science",
+  "date": {
+    "earliest": 1973.079452,
+    "latest": 1973.082192,
+    "best": 1973.080822,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ml_psrd_samples2009"
+    ]
+  },
+  "topicIds": [
+    "ml_topic_happened"
+  ],
+  "place": "NASA JSC, Houston",
+  "tags": [
+    "lunar samples"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "moon-landing-hoax-claims",
+    "researchedAt": "2026-12-05"
+  }
+}

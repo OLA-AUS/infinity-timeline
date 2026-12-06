@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ml_sibrel_aldrin_2002",
+  "title": "Aldrin punches Bart Sibrel in Beverly Hills",
+  "summary": "CBS reported that Aldrin punched Sibrel after Sibrel confronted him at a Beverly Hills hotel and demanded he swear on a Bible. Police said witnesses saw Sibrel aggressively poke Aldrin with the Bible.",
+  "field": "culture",
+  "date": {
+    "earliest": 2002.665753,
+    "latest": 2002.693151,
+    "best": 2002.679452,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ml_cbs_aldrin2002"
+    ]
+  },
+  "topicIds": [
+    "ml_topic_happened"
+  ],
+  "place": "Beverly Hills, California",
+  "dateNote": "CBS (11 Sep 2002) gives no day; 9 Sep is NOT OPENED.",
+  "tags": [
+    "sibrel",
+    "aldrin"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "moon-landing-hoax-claims",
+    "researchedAt": "2026-12-05"
+  }
+}

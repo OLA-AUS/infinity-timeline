@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ml_jodrell_luna15_1969",
+  "title": "Jodrell Bank tracks Eagle and Luna 15",
+  "summary": "Per a University of Manchester release, Jodrell Bank tracked Apollo 11's Eagle and Luna 15, which crashed at 15:50 on 21 Jul 1969.",
+  "field": "science",
+  "date": {
+    "earliest": 1969.550685,
+    "latest": 1969.553425,
+    "best": 1969.552055,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ml_sservi_jodrell2009"
+    ]
+  },
+  "topicIds": [
+    "ml_topic_happened"
+  ],
+  "place": "Jodrell Bank, UK",
+  "dateNote": "Recordings released in 2009.",
+  "tags": [
+    "tracking",
+    "independent evidence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "moon-landing-hoax-claims",
+    "researchedAt": "2026-12-05"
+  }
+}

@@ -1,0 +1,791 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "ml_topic_happened",
+  "title": "Did the Apollo Moon landings happen?",
+  "question": "Did the six Apollo crewed landings (1969-1972) actually take place?",
+  "summary": "Proponents argue that the technology was not ready and that the photos show studio artifacts. Each photo argument has a physical explanation, and evidence from outside NASA (Jodrell Bank, Australian reception, French ranging, Luna-matching samples, JAXA and ISRO imaging) confirms the landings.",
+  "eventIds": [
+    "ml_apollo12_landing",
+    "ml_apollo14_landing",
+    "ml_apollo15_landing",
+    "ml_apollo16_landing",
+    "ml_apollo17_landing",
+    "ml_a11_llrr_1969",
+    "ml_jodrell_luna15_1969",
+    "ml_australia_tv_1969",
+    "ml_apollo_samples_complete_1973",
+    "ml_kaysing_book_1976",
+    "ml_fox_special_2001",
+    "ml_sibrel_aldrin_2002",
+    "ml_selene_halo_2008",
+    "ml_tapes_report_2009",
+    "ml_lro_lowpass_2011",
+    "ml_chandrayaan2_a11_2021",
+    "ml_rogozin_doubt_2023",
+    "ml_lro_first_look_2009",
+    "lm_apollo_11",
+    "b7_apollo11_broadcast_1969"
+  ],
+  "claims": [
+    {
+      "id": "ml_claim_hoax",
+      "text": "The six Apollo landings were staged.",
+      "claimant": {
+        "id": "claimant_bill_kaysing",
+        "name": "Bill Kaysing",
+        "kind": "person",
+        "description": "Ex-Rocketdyne writer; author of We Never Went to the Moon (1976).",
+        "source": "src_ml_wiki_hoax"
+      },
+      "madeAt": "1976",
+      "steelman": "A Cold War crash program with few independent on-site witnesses, and NASA controlled most of the primary evidence.",
+      "falsifiableBy": "Non-NASA tracking, foreign orbital imaging, or laser returns from Apollo sites.",
+      "evidence": [
+        {
+          "id": "ml_claim_hoax_ev1",
+          "sourceId": "src_ml_wiki_hoax",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Book says it 'would have been easier for NASA to fake the Moon landings than to really go there'. (Origins)"
+        }
+      ]
+    },
+    {
+      "id": "ml_claim_kaysing_capability",
+      "parentClaimId": "ml_claim_hoax",
+      "stance": "supports",
+      "text": "From his Rocketdyne background, Kaysing argued that NASA lacked the capability, with only a 0.0017% chance of success.",
+      "claimant": {
+        "id": "claimant_bill_kaysing",
+        "name": "Bill Kaysing",
+        "kind": "person",
+        "description": "Headed Rocketdyne's technical publications unit until 1963.",
+        "source": "src_ml_wiki_hoax"
+      },
+      "madeAt": "1976",
+      "steelman": "Real failures such as the Apollo 1 fire made reliable lunar landings by 1969 doubtful to an insider.",
+      "falsifiableBy": "Independently tracked Saturn V and LM flights and returned lunar material.",
+      "evidence": [
+        {
+          "id": "ml_claim_kaysing_capability_ev1",
+          "sourceId": "src_ml_wiki_hoax",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'the chance of a successful crewed landing on the Moon was calculated to be 0.0017%'. (Origins)"
+        },
+        {
+          "id": "ml_claim_kaysing_capability_ev2",
+          "sourceId": "src_ml_plait_fox2001",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Fox: 'NASA did not have the technical capability of going to the Moon'. (intro)"
+        }
+      ]
+    },
+    {
+      "id": "ml_counter_capability",
+      "parentClaimId": "ml_claim_kaysing_capability",
+      "stance": "opposes",
+      "text": "A hoax would have needed hundreds of thousands of insiders and would quickly have leaked.",
+      "claimant": {
+        "id": "claimant_david_robert_grimes",
+        "name": "David Robert Grimes",
+        "kind": "person",
+        "description": "Physicist modelling conspiracy exposure (per Wikipedia).",
+        "source": "src_ml_grimes_plos2016"
+      },
+      "madeAt": "2016-01-26",
+      "steelman": "About 400,000 people worked on Apollo, and none from NASA has said it was a hoax.",
+      "falsifiableBy": "A credible insider confession or documentary proof of staging.",
+      "evidence": [
+        {
+          "id": "ml_counter_capability_ev1",
+          "sourceId": "src_ml_wiki_hoax",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "'would require the involvement of 411,000 people and would be exposed within 3.68 years'. madeAt 2016 per Grimes, PLOS ONE 11(1): e0147905, published 26 Jan 2016 (NOT OPENED). (Number of conspirators)"
+        },
+        {
+          "id": "ml_counter_capability_ev2",
+          "sourceId": "src_ml_grimes_plos2016",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Grimes models how quickly large conspiracies would be exposed; the Moon-landing estimate is in Tables 2 and 3. Author reports no funding. (Tables 2-3, Fig. 2a)"
+        }
+      ]
+    },
+    {
+      "id": "ml_claim_sibrel_footage",
+      "parentClaimId": "ml_claim_hoax",
+      "stance": "supports",
+      "text": "Sibrel claims the Apollo 11 footage was faked to fool the Soviets, who he says could not track deep space until 1972.",
+      "claimant": {
+        "id": "claimant_bart_sibrel",
+        "name": "Bart Sibrel",
+        "kind": "person",
+        "description": "Nashville filmmaker.",
+        "source": "src_ml_cbs_aldrin2002"
+      },
+      "madeAt": "2002",
+      "steelman": "If the USSR could not verify the landings, its silence proves nothing.",
+      "falsifiableBy": "Third-party tracking of Apollo in 1969.",
+      "evidence": [
+        {
+          "id": "ml_claim_sibrel_footage_ev1",
+          "sourceId": "src_ml_cbs_aldrin2002",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Film 'claims to prove that the Apollo 11 astronauts faked footage of their July 1969 trip to the moon'. (para. 11)"
+        },
+        {
+          "id": "ml_claim_sibrel_footage_ev2",
+          "sourceId": "src_ml_wiki_hoax",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "'the Soviets did not have the capability to track deep space craft until late in 1972'. (Space Race)"
+        }
+      ]
+    },
+    {
+      "id": "ml_counter_sibrel_tracking",
+      "parentClaimId": "ml_claim_sibrel_footage",
+      "stance": "opposes",
+      "text": "Jodrell Bank tracked Eagle in real time, and the USSR had deep-space tracking stations from 1962.",
+      "claimant": {
+        "id": "claimant_jodrell_bank_centre_for_astrophysics",
+        "name": "Jodrell Bank Centre for Astrophysics",
+        "kind": "institution",
+        "description": "UK observatory, University of Manchester.",
+        "source": "src_ml_sservi_jodrell2009"
+      },
+      "madeAt": "2009",
+      "steelman": "A third-country observatory tracked the US and Soviet craft at the same time.",
+      "falsifiableBy": "Showing the Jodrell recordings lack Apollo signals.",
+      "evidence": [
+        {
+          "id": "ml_counter_sibrel_tracking_ev1",
+          "sourceId": "src_ml_sservi_jodrell2009",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "'the telescopes at Jodrell Bank were tracking the American's Eagle Lander'. (para. 3)"
+        },
+        {
+          "id": "ml_counter_sibrel_tracking_ev2",
+          "sourceId": "src_ml_wiki_hoax",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "'deep space tracking facilities were introduced at IP-15 in Ussuriisk and IP-16 in Evpatoria'. (Space Race)"
+        }
+      ]
+    },
+    {
+      "id": "ml_claim_rene_lm_balance",
+      "parentClaimId": "ml_claim_hoax",
+      "stance": "supports",
+      "text": "Ralph Rene argued that astronauts shifting in the cabin would have unbalanced and crashed the lunar module.",
+      "claimant": {
+        "id": "claimant_ralph_rene",
+        "name": "Ralph Rene",
+        "kind": "person",
+        "description": "Hoax author featured in the Fox special.",
+        "source": "src_ml_plait_fox2001"
+      },
+      "madeAt": "2001",
+      "steelman": "The LM never flew on Earth, so its stability under shifting mass is a fair question.",
+      "falsifiableBy": "LM attitude-control documentation and flight data.",
+      "evidence": [
+        {
+          "id": "ml_claim_rene_lm_balance_ev1",
+          "sourceId": "src_ml_plait_fox2001",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "'claims that the astronauts shifting in the cabin would change the center of mass'. (Lander balance)"
+        }
+      ]
+    },
+    {
+      "id": "ml_counter_rene",
+      "parentClaimId": "ml_claim_rene_lm_balance",
+      "stance": "opposes",
+      "text": "A gimballed descent engine and attitude thrusters compensated for shifts in the center of mass.",
+      "claimant": {
+        "id": "claimant_phil_plait",
+        "name": "Phil Plait",
+        "kind": "person",
+        "description": "Astronomer, Bad Astronomy.",
+        "source": "src_ml_plait_fox2001"
+      },
+      "madeAt": "2001",
+      "steelman": "Every rocket must handle center-of-mass shifts as it burns fuel.",
+      "falsifiableBy": "LM design lacking such control.",
+      "evidence": [
+        {
+          "id": "ml_counter_rene_ev1",
+          "sourceId": "src_ml_plait_fox2001",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Apollo 16's Charlie Duke corrected a detail for Plait. (Lander balance)"
+        }
+      ]
+    },
+    {
+      "id": "ml_claim_percy_anomalies",
+      "parentClaimId": "ml_claim_hoax",
+      "stance": "refines",
+      "text": "Percy says Apollo imagery has anomalies; with Bennett he argues NASA would not have risked a death on live TV.",
+      "claimant": {
+        "id": "claimant_david_percy",
+        "name": "David Percy",
+        "kind": "person",
+        "description": "Photographer; co-author of Dark Moon (2001).",
+        "source": "src_ml_wiki_hoax"
+      },
+      "madeAt": "2001",
+      "steelman": "Even if men went, the publicity imagery may have been staged or enhanced.",
+      "falsifiableBy": "Original film showing the anomalies come from copying.",
+      "evidence": [
+        {
+          "id": "ml_claim_percy_anomalies_ev1",
+          "sourceId": "src_ml_wiki_hoax",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "'NASA would not risk broadcasting an astronaut getting sick or dying on live television'. (Funding and prestige)"
+        },
+        {
+          "id": "ml_claim_percy_anomalies_ev2",
+          "sourceId": "src_ml_plait_fox2001",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Percy 'does indeed believe that man went to the Moon' but sees anomalies. (note 18 Feb 2001)"
+        }
+      ]
+    },
+    {
+      "id": "ml_claim_fox_special",
+      "parentClaimId": "ml_claim_hoax",
+      "stance": "supports",
+      "text": "The Fox special concluded the landings were faked in Nevada because NASA lacked the capability.",
+      "claimant": {
+        "id": "claimant_fox_broadcasting_company",
+        "name": "Fox Broadcasting Company",
+        "kind": "institution",
+        "description": "Aired the special on 15 Feb 2001.",
+        "source": "src_ml_plait_fox2001"
+      },
+      "madeAt": "2001",
+      "steelman": "Public imagery deserves scrutiny; the show said 20% of Americans had doubts.",
+      "falsifiableBy": "Independent polling and physical explanations of each anomaly.",
+      "evidence": [
+        {
+          "id": "ml_claim_fox_special_ev1",
+          "sourceId": "src_ml_gallup_2001",
+          "direction": "for",
+          "relevance": 0.2,
+          "note": "Fox asked: 'Could the entire moon program have been an elaborate deception staged to fool the public?' (para. 1)"
+        }
+      ]
+    },
+    {
+      "id": "ml_counter_fox",
+      "parentClaimId": "ml_claim_fox_special",
+      "stance": "opposes",
+      "text": "Plait says the special was one-sided, overstated belief levels, and inverted the Capricorn One timeline.",
+      "claimant": {
+        "id": "claimant_phil_plait",
+        "name": "Phil Plait",
+        "kind": "person",
+        "description": "Astronomer, Bad Astronomy.",
+        "source": "src_ml_plait_fox2001"
+      },
+      "madeAt": "2001",
+      "steelman": "Polling showed 6%, not 20%, and the film postdated the landings.",
+      "falsifiableBy": "A source for the 20% figure.",
+      "evidence": [
+        {
+          "id": "ml_counter_fox_ev1",
+          "sourceId": "src_ml_plait_fox2001",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'The movie was made to look like the real thing'. (Capricorn 1 tie-in)"
+        },
+        {
+          "id": "ml_counter_fox_ev2",
+          "sourceId": "src_ml_gallup_2001",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "6% staged, Jul 1999. (table)"
+        }
+      ]
+    },
+    {
+      "id": "ml_claim_flag_wave",
+      "parentClaimId": "ml_claim_hoax",
+      "stance": "supports",
+      "text": "The flag waves although there is no air, implying a breeze or fans on a set.",
+      "claimant": {
+        "id": "claimant_bart_sibrel",
+        "name": "Bart Sibrel",
+        "kind": "person",
+        "description": "Hoax proponent; Kaysing made the same claim.",
+        "source": "src_ml_wiki_hoax"
+      },
+      "madeAt": "2001",
+      "steelman": "Flags normally move because of air; ripples in a vacuum look wrong.",
+      "falsifiableBy": "A vacuum-chamber flag test, and photo pairs showing no change.",
+      "evidence": [
+        {
+          "id": "ml_claim_flag_wave_ev1",
+          "sourceId": "src_ml_wiki_hoax",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "'Sibrel said that it may have been caused by indoor fans used to cool the astronauts'. (Environment 5)"
+        },
+        {
+          "id": "ml_claim_flag_wave_ev2",
+          "sourceId": "src_ml_plait_fox2001",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Per Plait, Kaysing blames 'an errant breeze on the set'. (Waving flag)"
+        }
+      ]
+    },
+    {
+      "id": "ml_counter_flag",
+      "parentClaimId": "ml_claim_flag_wave",
+      "stance": "opposes",
+      "text": "The flag moved only while the pole was twisted; it hangs from a rod and keeps its fold ripples. MythBusters tested this in a vacuum.",
+      "claimant": {
+        "id": "claimant_phil_plait",
+        "name": "Phil Plait",
+        "kind": "person",
+        "description": "Astronomer, Bad Astronomy.",
+        "source": "src_ml_plait_fox2001"
+      },
+      "madeAt": "2001",
+      "steelman": "Without air drag, a disturbed flag swings briefly, then stays still.",
+      "falsifiableBy": "Footage of the flag moving untouched.",
+      "evidence": [
+        {
+          "id": "ml_counter_flag_ev1",
+          "sourceId": "src_ml_plait_fox2001",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "The rod was not fully extended, leaving the ripple. (Waving flag)"
+        },
+        {
+          "id": "ml_counter_flag_ev2",
+          "sourceId": "src_ml_wiki_hoax",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "'further debunked on the MythBusters episode \"NASA Moon Landing\"'. (Environment 5)"
+        }
+      ]
+    },
+    {
+      "id": "ml_claim_shadows",
+      "parentClaimId": "ml_claim_hoax",
+      "stance": "supports",
+      "text": "Non-parallel shadows imply multiple studio lights.",
+      "claimant": {
+        "id": "claimant_fox_broadcasting_company",
+        "name": "Fox Broadcasting Company",
+        "kind": "institution",
+        "description": "The Fox special.",
+        "source": "src_ml_plait_fox2001"
+      },
+      "madeAt": "2001",
+      "steelman": "A single distant Sun should cast parallel shadows.",
+      "falsifiableBy": "Low-sun photos on Earth showing divergence; single shadows per object.",
+      "evidence": [
+        {
+          "id": "ml_claim_shadows_ev1",
+          "sourceId": "src_ml_plait_fox2001",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Program's claim. (Non-parallel shadows)"
+        }
+      ]
+    },
+    {
+      "id": "ml_counter_shadows",
+      "parentClaimId": "ml_claim_shadows",
+      "stance": "opposes",
+      "text": "Perspective and terrain make the shadows diverge; multiple lights would cast multiple shadows.",
+      "claimant": {
+        "id": "claimant_phil_plait",
+        "name": "Phil Plait",
+        "kind": "person",
+        "description": "Astronomer, Bad Astronomy.",
+        "source": "src_ml_plait_fox2001"
+      },
+      "madeAt": "2001",
+      "steelman": "A 3-D scene projected onto film produces the divergence; anyone can reproduce it outdoors.",
+      "falsifiableBy": "Multiple shadows per object in Apollo frames.",
+      "evidence": [
+        {
+          "id": "ml_counter_shadows_ev1",
+          "sourceId": "src_ml_plait_fox2001",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "'The shadows are not parallel in the images because of perspective.' (Non-parallel shadows)"
+        }
+      ]
+    },
+    {
+      "id": "ml_claim_no_stars",
+      "parentClaimId": "ml_claim_hoax",
+      "stance": "supports",
+      "text": "There are no stars in surface photos, allegedly because astronomers could have checked them.",
+      "claimant": {
+        "id": "claimant_bill_kaysing",
+        "name": "Bill Kaysing",
+        "kind": "person",
+        "description": "Argument also repeated by Fox.",
+        "source": "src_ml_wiki_hoax"
+      },
+      "madeAt": "1976",
+      "steelman": "An airless black sky should show stars.",
+      "falsifiableBy": "Correctly exposed star images taken from the surface.",
+      "evidence": [
+        {
+          "id": "ml_claim_no_stars_ev1",
+          "sourceId": "src_ml_wiki_hoax",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Conspiracists say star positions would expose the fake. (Photo oddities 4)"
+        }
+      ]
+    },
+    {
+      "id": "ml_counter_stars",
+      "parentClaimId": "ml_claim_no_stars",
+      "stance": "opposes",
+      "text": "Daylight exposures were too short to record stars; Apollo 16's UV camera did record stars in the correct positions.",
+      "claimant": {
+        "id": "claimant_phil_plait",
+        "name": "Phil Plait",
+        "kind": "person",
+        "description": "Astronomer, Bad Astronomy.",
+        "source": "src_ml_plait_fox2001"
+      },
+      "madeAt": "2001",
+      "steelman": "The same camera settings on Earth at night show no stars.",
+      "falsifiableBy": "Apollo star frames with star positions wrong for the date.",
+      "evidence": [
+        {
+          "id": "ml_counter_stars_ev1",
+          "sourceId": "src_ml_plait_fox2001",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "'The stars are there! They're just too faint to be seen.' (No stars)"
+        },
+        {
+          "id": "ml_counter_stars_ev2",
+          "sourceId": "src_ml_wiki_hoax",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Far Ultraviolet Camera on Apollo 16 imaged stars. (Photo oddities 4)"
+        }
+      ]
+    },
+    {
+      "id": "ml_claim_van_allen",
+      "parentClaimId": "ml_claim_hoax",
+      "stance": "supports",
+      "text": "Van Allen belt radiation would have made the trip impossible.",
+      "claimant": {
+        "id": "claimant_fox_broadcasting_company",
+        "name": "Fox Broadcasting Company",
+        "kind": "institution",
+        "description": "Fox raised 'the deadly radiation of space'.",
+        "source": "src_ml_plait_fox2001"
+      },
+      "madeAt": "2001",
+      "steelman": "The belts hold energetic protons; long unshielded exposure is dangerous.",
+      "falsifiableBy": "Measured crew doses and belt transit times.",
+      "evidence": [
+        {
+          "id": "ml_claim_van_allen_ev1",
+          "sourceId": "src_ml_wiki_hoax",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Radiation 'made such a trip impossible'. (Hoax claims)"
+        }
+      ]
+    },
+    {
+      "id": "ml_counter_van_allen",
+      "parentClaimId": "ml_claim_van_allen",
+      "stance": "opposes",
+      "text": "Apollo crossed the belts quickly on a trajectory chosen to limit exposure; James Van Allen rejected the claim.",
+      "claimant": {
+        "id": "claimant_james_van_allen",
+        "name": "James Van Allen",
+        "kind": "person",
+        "description": "Discoverer of the belts (per Wikipedia).",
+        "source": "src_ml_wiki_hoax"
+      },
+      "madeAt": "2004",
+      "steelman": "The belts' discoverer had no stake in a hoax.",
+      "falsifiableBy": "Dosimetry records showing lethal doses.",
+      "evidence": [
+        {
+          "id": "ml_counter_van_allen_ev1",
+          "sourceId": "src_ml_wiki_hoax",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Van Allen 'rebutted the claims that radiation levels were too harmful'; Plait cites under 1 rem. madeAt unverified. (Environment 1)"
+        }
+      ]
+    },
+    {
+      "id": "ml_claim_no_crater",
+      "parentClaimId": "ml_claim_hoax",
+      "stance": "supports",
+      "text": "There is no blast crater under the lunar module.",
+      "claimant": {
+        "id": "claimant_fox_broadcasting_company",
+        "name": "Fox Broadcasting Company",
+        "kind": "institution",
+        "description": "The Fox special.",
+        "source": "src_ml_plait_fox2001"
+      },
+      "madeAt": "2001",
+      "steelman": "Rockets scour their pads, and loose dust should show it.",
+      "falsifiableBy": "Throttle data and measured erosion under the LM.",
+      "evidence": [
+        {
+          "id": "ml_claim_no_crater_ev1",
+          "sourceId": "src_ml_plait_fox2001",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Program's claim. (No blast crater)"
+        }
+      ]
+    },
+    {
+      "id": "ml_counter_crater",
+      "parentClaimId": "ml_claim_no_crater",
+      "stance": "opposes",
+      "text": "The engine was throttled to about 3,000 lb and its exhaust spread to about 1.5 psi; 100-150 mm of regolith was eroded.",
+      "claimant": {
+        "id": "claimant_phil_plait",
+        "name": "Phil Plait",
+        "kind": "person",
+        "description": "Astronomer, Bad Astronomy.",
+        "source": "src_ml_plait_fox2001"
+      },
+      "madeAt": "2001",
+      "steelman": "Low pressure over a wide area on compact regolith leaves no deep crater.",
+      "falsifiableBy": "Data showing full thrust at touchdown.",
+      "evidence": [
+        {
+          "id": "ml_counter_crater_ev1",
+          "sourceId": "src_ml_plait_fox2001",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "'they throttled down to about 3000 pounds of thrust'. (No blast crater)"
+        },
+        {
+          "id": "ml_counter_crater_ev2",
+          "sourceId": "src_ml_wiki_hoax",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'eroded between 100 and 150mm (4 and 6in) of regolith'. (Mechanical 1)"
+        }
+      ]
+    },
+    {
+      "id": "ml_claim_lost_tapes",
+      "parentClaimId": "ml_claim_hoax",
+      "stance": "supports",
+      "text": "The missing Apollo 11 telemetry tapes suggest they never existed.",
+      "claimant": {
+        "id": "claimant_moon_hoax_proponents_per_wikipedia",
+        "name": "Moon-hoax proponents (per Wikipedia)",
+        "kind": "publication",
+        "description": "Wikipedia's summary of the claim.",
+        "source": "src_ml_wiki_hoax"
+      },
+      "madeAt": "2006",
+      "steelman": "Losing the best record of history's most important broadcast invites suspicion.",
+      "falsifiableBy": "A records trail showing routine reuse, plus independent recordings of the feed.",
+      "evidence": [
+        {
+          "id": "ml_claim_lost_tapes_ev1",
+          "sourceId": "src_ml_wiki_hoax",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "'Conspiracists see this as evidence that they never existed.' madeAt approximate. (Missing data)"
+        }
+      ]
+    },
+    {
+      "id": "ml_counter_tapes",
+      "parentClaimId": "ml_claim_lost_tapes",
+      "stance": "opposes",
+      "text": "The backup tapes were lost through records gaps; broadcast copies survive, and Australian stations saw the raw feed live.",
+      "claimant": {
+        "id": "claimant_richard_nafzger_and_search_team",
+        "name": "Richard Nafzger and search team",
+        "kind": "institution",
+        "description": "NASA GSFC-led team (NASA-funded).",
+        "source": "src_ml_tapes_report2009"
+      },
+      "madeAt": "2009",
+      "steelman": "The loss affects image quality, not whether the event happened.",
+      "falsifiableBy": "Evidence of deliberate destruction after content review.",
+      "evidence": [
+        {
+          "id": "ml_counter_tapes_ev1",
+          "sourceId": "src_ml_tapes_report2009",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "'the Apollo-era telemetry tapes no longer exist-anywhere.' (p. 2) Also: Goldstone, Honeysuckle Creek and Parkes 'saw the feed as it came directly from the moon'. (p. 4)"
+        }
+      ]
+    },
+    {
+      "id": "ml_claim_c_rock",
+      "parentClaimId": "ml_claim_hoax",
+      "stance": "supports",
+      "text": "A 'C' on a rock in an Apollo 16 photo marks a studio prop.",
+      "claimant": {
+        "id": "claimant_moon_hoax_proponents_per_wikipedia",
+        "name": "Moon-hoax proponents (per Wikipedia)",
+        "kind": "publication",
+        "description": "Cites photo AS16-107-17446.",
+        "source": "src_ml_wiki_hoax"
+      },
+      "madeAt": "2001",
+      "steelman": "A letter-like mark would be odd on a natural rock.",
+      "falsifiableBy": "Original film showing no 'C'.",
+      "evidence": [
+        {
+          "id": "ml_claim_c_rock_ev1",
+          "sourceId": "src_ml_wiki_hoax",
+          "direction": "for",
+          "relevance": 0.2,
+          "note": "Matching 'C's cited as prop labels. madeAt approximate. (Photo oddities 8)"
+        }
+      ]
+    },
+    {
+      "id": "ml_counter_c_rock",
+      "parentClaimId": "ml_claim_c_rock",
+      "stance": "opposes",
+      "text": "The 'C' is absent from the original film and is likely a print flaw or a hair.",
+      "claimant": {
+        "id": "claimant_wikipedia_editors",
+        "name": "Wikipedia editors",
+        "kind": "publication",
+        "description": "Reference-work summary.",
+        "source": "src_ml_wiki_hoax"
+      },
+      "madeAt": "2026",
+      "steelman": "An artifact that appears only in later prints points to copying.",
+      "falsifiableBy": "A 'C' on first-generation film.",
+      "evidence": [
+        {
+          "id": "ml_counter_c_rock_ev1",
+          "sourceId": "src_ml_wiki_hoax",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "'most likely printing imperfections and do not appear in the original film'. (Photo oddities 8)"
+        }
+      ]
+    },
+    {
+      "id": "ml_claim_rogozin_doubt",
+      "parentClaimId": "ml_claim_hoax",
+      "stance": "supports",
+      "text": "Ex-Roscosmos chief Rogozin doubts the US landings and says he was never shown proof.",
+      "claimant": {
+        "id": "claimant_dmitry_rogozin",
+        "name": "Dmitry Rogozin",
+        "kind": "person",
+        "description": "Former Roscosmos director general; government claimant.",
+        "source": "src_ml_wiki_hoax"
+      },
+      "madeAt": "2023-05-07",
+      "steelman": "A former agency head says his own agency could not give him proof.",
+      "falsifiableBy": "Soviet or Russian tracking or ranging records of Apollo.",
+      "evidence": [
+        {
+          "id": "ml_claim_rogozin_doubt_ev1",
+          "sourceId": "src_ml_voa_rogozin2023",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Records the claim: Rogozin's 7 May 2023 Telegram post said it was 'not clear to me how the United States' did it. (para. 1-2)"
+        },
+        {
+          "id": "ml_claim_rogozin_doubt_ev2",
+          "sourceId": "src_ml_wiki_hoax",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "'expressed doubt that U.S. astronauts landed on the Moon'. (Space Race)"
+        },
+        {
+          "id": "ml_claim_rogozin_doubt_ev3",
+          "sourceId": "src_ml_voa_rogozin2023",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "VOA rates the claim False, citing six crewed landings, the retroreflectors, SELENE (2008) and LRO (2009, 2011) imaging. (verdict)"
+        }
+      ]
+    },
+    {
+      "id": "ml_counter_independent_evidence",
+      "parentClaimId": "ml_claim_hoax",
+      "stance": "opposes",
+      "text": "Independent physical evidence confirms the landings: reflectors ranged from France and Texas, Luna-matching samples, and JAXA, ISRO and LRO imaging.",
+      "claimant": {
+        "id": "claimant_nasa_jpl_james_g_williams",
+        "name": "NASA JPL (James G. Williams)",
+        "kind": "institution",
+        "description": "Laser-ranging analysis (NASA-funded source).",
+        "source": "src_ml_jpl_llr2004"
+      },
+      "madeAt": "2004",
+      "steelman": "Several nations and methods converge on the same sites.",
+      "falsifiableBy": "No laser returns, non-Luna sample chemistry, or foreign imaging finding no hardware.",
+      "evidence": [
+        {
+          "id": "ml_counter_independent_evidence_ev1",
+          "sourceId": "src_ml_jpl_llr2004",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "McDonald and an observatory near Grasse 'regularly send a laser beam'. (para. 9)"
+        },
+        {
+          "id": "ml_counter_independent_evidence_ev2",
+          "sourceId": "src_ml_wiki_thirdparty",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Apollo rocks 'very close in composition to the samples returned by the independent Soviet Luna programme'. (Moon rocks)"
+        },
+        {
+          "id": "ml_counter_independent_evidence_ev3",
+          "sourceId": "src_ml_svs_lro2011",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "'The Lunar modules, astronaut track and various experiment equipments are clearly visible'. (description)"
+        },
+        {
+          "id": "ml_counter_independent_evidence_ev4",
+          "sourceId": "src_ml_psrd_samples2009",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Samples gifted to '135 foreign nations'. (Collection)"
+        },
+        {
+          "id": "ml_counter_independent_evidence_ev5",
+          "sourceId": "src_ml_voa_rogozin2023",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "SELENE (May 2008) photographed the Apollo 15 halo; LRO imaged five Apollo sites in 2009 and released more in 2011. (body)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ml_a11_llrr_1969",
+  "title": "Apollo 11 leaves laser retroreflector",
+  "summary": "Per NASA JPL, Apollo 11 left a 100-corner-cube laser reflector on 21 Jul 1969. Apollo 14 and 15 later added reflectors that observatories still range to.",
+  "field": "science",
+  "date": {
+    "earliest": 1969.550685,
+    "latest": 1969.553425,
+    "best": 1969.552055,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ml_jpl_llr2004"
+    ]
+  },
+  "topicIds": [
+    "ml_topic_happened"
+  ],
+  "place": "Sea of Tranquility, Moon",
+  "tags": [
+    "retroreflector",
+    "independent evidence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "moon-landing-hoax-claims",
+    "researchedAt": "2026-12-05"
+  },
+  "links": [
+    {
+      "to": "lm_apollo_11",
+      "type": "part_of",
+      "note": "The reflector was set up during the Apollo 11 moonwalk.",
+      "sources": [
+        "src_ml_jpl_llr2004"
+      ]
+    }
+  ]
+}

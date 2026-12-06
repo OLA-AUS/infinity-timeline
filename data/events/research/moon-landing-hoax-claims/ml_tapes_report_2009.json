@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ml_tapes_report_2009",
+  "title": "NASA final report on lost Apollo 11 telemetry tapes",
+  "summary": "A NASA-backed team found the raw slow-scan telemetry tapes no longer exist and secured NASA funding to restore the best surviving broadcast recordings.",
+  "field": "technology",
+  "date": {
+    "earliest": 2009,
+    "latest": 2010,
+    "best": 2009.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ml_tapes_report2009"
+    ]
+  },
+  "topicIds": [
+    "ml_topic_happened"
+  ],
+  "place": "NASA GSFC, Maryland",
+  "dateNote": "16 Jul 2009 press date NOT OPENED.",
+  "tags": [
+    "telemetry tapes"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "moon-landing-hoax-claims",
+    "researchedAt": "2026-12-05"
+  }
+}
