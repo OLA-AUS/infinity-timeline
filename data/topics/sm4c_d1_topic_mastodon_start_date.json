@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "sm4c_d1_topic_mastodon_start_date",
+  "title": "Mastodon start date",
+  "question": "When did Mastodon start: first code commit (March 2016) or public launch (5 October 2016)?",
+  "summary": "The Show HN post of 5 Oct 2016 is the documented public launch. The developer's comments in that thread show that the mastodon.social instance was already running. The first-commit date (16 Mar 2016) was not confirmed from an opened source.",
+  "eventIds": [
+    "mastodon_launch_2016"
+  ],
+  "claims": [
+    {
+      "id": "sm4c_d1_claim_mastodon_public_launch_2016_10_05",
+      "text": "Mastodon was publicly launched on 5 Oct 2016, when its developer posted 'Show HN: A new decentralized microblogging platform' on Hacker News.",
+      "claimant": {
+        "id": "claimant_eugen_rochko",
+        "name": "Eugen Rochko",
+        "kind": "person",
+        "description": "Mastodon developer, posting as gargron",
+        "source": "src_sm4c_d1_hn_12646083"
+      },
+      "madeAt": 2016,
+      "steelman": "The Show HN post is the first widely visible public announcement, and it is timestamped by Hacker News.",
+      "falsifiableBy": "An earlier public announcement of Mastodon, or a first-commit date being treated as the start.",
+      "evidence": [
+        {
+          "id": "sm4c_d1_claim_mastodon_public_launch_2016_10_05_ev1",
+          "sourceId": "src_sm4c_d1_hn_12646083",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "364 points by gargron on Oct 5, 2016; links github.com/Gargron/mastodon. (item header)"
+        }
+      ]
+    },
+    {
+      "id": "sm4c_d1_claim_mastodon_instance_predates_hn",
+      "parentClaimId": "sm4c_d1_claim_mastodon_public_launch_2016_10_05",
+      "stance": "refines",
+      "text": "The mastodon.social instance was already running when the 5 Oct 2016 Show HN was posted, so the software and server predate the public launch.",
+      "claimant": {
+        "id": "claimant_eugen_rochko",
+        "name": "Eugen Rochko",
+        "kind": "person",
+        "description": "Mastodon developer, posting as gargron",
+        "source": "src_sm4c_d1_hn_12646083"
+      },
+      "madeAt": 2016,
+      "steelman": "In the launch thread the developer pointed readers to a live mastodon.social profile and a demo video, showing a working service before the announcement.",
+      "falsifiableBy": "Evidence that mastodon.social was created on or after 5 Oct 2016.",
+      "evidence": [
+        {
+          "id": "sm4c_d1_claim_mastodon_instance_predates_hn_ev1",
+          "sourceId": "src_sm4c_d1_hn_12646083",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'Here is my profile: https://mastodon.social/users/Gargron' plus a demo video linked in the README. (comment by gargron, Oct 5, 2016)"
+        }
+      ]
+    }
+  ]
+}

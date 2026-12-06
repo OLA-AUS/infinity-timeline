@@ -12,11 +12,14 @@
     "method": "documented",
     "sources": [
       "src_joinmastodon_about",
-      "src_mastodon_blog_2018_anniversary"
+      "src_mastodon_blog_2018_anniversary",
+      "src_sm4c_d1_hn_12646083"
     ]
   },
-  "topicIds": [],
-  "dateNote": "Development began in March 2016 and the public launch came in October 2016. The 6 Oct 2016 date comes from Rochko's 2018 blog retrospective (src_mastodon_blog_2018_anniversary), and the month from joinmastodon.org/about (src_joinmastodon_about); both are project-reported by the same organisation, so they count as one source. An enrichment helper reports, but I did not open, that the HN Show HN item 12646083 shows 'Oct 5, 2016'. The range covers both dates until that is verified. Rochko's Patreon post of 8 Oct 2016 ('Show HN and trending on Product Hunt, GitHub') says he had posted the Show HN in the last few days, consistent with 5–6 Oct (seen via web search at import).",
+  "topicIds": [
+    "sm4c_d1_topic_mastodon_start_date"
+  ],
+  "dateNote": "Development began in March 2016 and the public launch came in October 2016. The 6 Oct 2016 date comes from Rochko's 2018 blog retrospective (src_mastodon_blog_2018_anniversary), and the month from joinmastodon.org/about (src_joinmastodon_about); both are project-reported by the same organisation, so they count as one source. An enrichment helper reports, but I did not open, that the HN Show HN item 12646083 shows 'Oct 5, 2016'. The range covers both dates until that is verified. Rochko's Patreon post of 8 Oct 2016 ('Show HN and trending on Product Hunt, GitHub') says he had posted the Show HN in the last few days, consistent with 5–6 Oct (seen via web search at import). Dec 2026: the Hacker News item itself (src_sm4c_d1_hn_12646083) was opened: 'Show HN: A new decentralized microblogging platform', 364 points, by gargron, dated Oct 5, 2016 (HN's US-based timestamp). That settles the Show HN as 5 October; the blog's 6 October is likely the same post in European time. The range is kept to show both.",
   "tags": [
     "mastodon",
     "fediverse",

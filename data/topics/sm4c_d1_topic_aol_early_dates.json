@@ -1,0 +1,80 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "sm4c_d1_topic_aol_early_dates",
+  "title": "AOL naming and IPO dates",
+  "question": "When did Quantum Computer Services become America Online, and when did it go public?",
+  "summary": "The 1989 vs 1991 split is service name versus company name: the America Online service launched in October 1989 and the company took the name in 1991 (Gale; Washington Post 2010). AT&T, Time Warner's successor, dates the Nasdaq listing to 19 March 1992 at $11.50, while Gale says the company first sold stock to the public in May 1992.",
+  "eventIds": [
+    "aol_america_online_launch_1989",
+    "aol_renamed_1991",
+    "aol_ipo_1992"
+  ],
+  "claims": [
+    {
+      "id": "sm4c_d1_claim_aol_renamed_1991",
+      "text": "Quantum Computer Services was renamed America Online Inc. in 1991; 'America Online' had been used for the company's service since October 1989.",
+      "claimant": {
+        "id": "claimant_the_washington_post",
+        "name": "The Washington Post",
+        "kind": "publication",
+        "description": "US newspaper; 2010 AOL timeline",
+        "source": "src_sm4c_d1_wapo_aol_2010"
+      },
+      "madeAt": 2010,
+      "steelman": "Separating the service name (1989) from the corporate name (1991) reconciles Britannica-style 1989 dates with 1991 dates from Gale and CNBC.",
+      "falsifiableBy": "Corporate filings showing the legal name change in 1989 or 1990.",
+      "evidence": [
+        {
+          "id": "sm4c_d1_claim_aol_renamed_1991_ev1",
+          "sourceId": "src_sm4c_d1_wapo_aol_2010",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'1991: Quantum is renamed America Online Inc.' (timeline entry 1991)"
+        },
+        {
+          "id": "sm4c_d1_claim_aol_renamed_1991_ev2",
+          "sourceId": "src_gale_aol",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "October 1989 network named America Online; 'Two years later, the company changed its name to that of its main offering.' (history section, para. on October 1989)"
+        }
+      ]
+    },
+    {
+      "id": "sm4c_d1_claim_aol_ipo_1992",
+      "text": "America Online became a publicly traded company on the Nasdaq on 19 March 1992 at an original price of $11.50 a share.",
+      "claimant": {
+        "id": "claimant_at_t_inc",
+        "name": "AT&T Inc.",
+        "kind": "company",
+        "description": "Successor to Time Warner (which merged with AOL); investor FAQ on Time Warner stock history",
+        "source": "src_sm4c_d1_att_tw_ipo"
+      },
+      "steelman": "Two independent outlets, a newspaper and the corporate successor's investor FAQ, agree on the $11.50 price and 1992, and AT&T gives the exact day.",
+      "falsifiableBy": "The 1992 prospectus or a contemporary listing notice showing another date or price.",
+      "evidence": [
+        {
+          "id": "sm4c_d1_claim_aol_ipo_1992_ev1",
+          "sourceId": "src_sm4c_d1_wapo_aol_2010",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'America Online goes public on Nasdaq Stock Market at initial price of $11.50.' (timeline entry 1992)"
+        },
+        {
+          "id": "sm4c_d1_claim_aol_ipo_1992_ev2",
+          "sourceId": "src_sm4c_d1_att_tw_ipo",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "NASDAQ listing March 19, 1992, at an original price of $11.50 (split-adjusted $0.09). (FAQ 'When was the company's IPO?')"
+        },
+        {
+          "id": "sm4c_d1_claim_aol_ipo_1992_ev3",
+          "sourceId": "src_gale_aol",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Gale says the company first sold stock to the public in May 1992, which conflicts with 19 March. (history section, para. beginning 'In May 1992')"
+        }
+      ]
+    }
+  ]
+}

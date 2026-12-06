@@ -1,0 +1,265 @@
+{
+  "bundle": "social-media-internet-4c-early-social-web",
+  "researchedAt": "2026-12-06",
+  "scope": "delta Run D part 1: leftovers for 4c - The WELL independent date (MicroTimes July 1985), AOL rename and IPO dates, Reddit launch, Twitter Feb 2016 ranked timeline post, Mastodon Show HN, Musical.ly/TikTok merger evidence; Pinterest, WeChat and CBBS primary texts attempted but not opened.",
+  "sources": [
+    {
+      "id": "src_sm4c_d1_microtimes_1985",
+      "title": "MicroTimes Volume 2 Number 7 (Northern Edition), July 1985 - full text (contents page)",
+      "type": "journalism",
+      "authors": [
+        "BAM Publications, Inc."
+      ],
+      "publisher": "BAM Publications (scan via Internet Archive)",
+      "publishedAt": 1985,
+      "url": "https://archive.org/stream/microtimesvolume00bamp_11/microtimesvolume00bamp_11_djvu.txt",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; OCR text rendered through the contents page and early pages (p. 4 contents lists p. 42 'The WELL: A New Dimension In Teleconferencing' by Laurie and Steve Foster). The article body itself was beyond the fetch limit and was not read."
+    },
+    {
+      "id": "src_sm4c_d1_twitter_blog_2016",
+      "title": "Never miss important Tweets from people you follow",
+      "type": "primary_document",
+      "authors": [
+        "Twitter, Inc."
+      ],
+      "publisher": "Twitter Blog (now blog.x.com)",
+      "publishedAt": 2016,
+      "url": "https://blog.x.com/en_us/a/2016/never-miss-important-tweets-from-people-you-follow",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; post body rendered. The rendered body omits the dateline; the same URL's listing shows Wednesday, 10 February 2016. The original blog.twitter.com URL redirects to blog.x.com."
+    },
+    {
+      "id": "src_sm4c_d1_huffpost_uk_2016",
+      "title": "Twitter Unveils New Optional Timeline That'll Put Important Tweets At The Top",
+      "type": "journalism",
+      "authors": [
+        "HuffPost UK"
+      ],
+      "publisher": "HuffPost UK",
+      "publishedAt": 2016,
+      "url": "https://www.huffingtonpost.co.uk/2016/02/10/twitter-unveils-new-optional-timeline-thatll-put-important-tweets-at-the-top_n_9201384.html",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; dated 10/02/2016 09:57 GMT. Says the feature is entirely opt-in."
+    },
+    {
+      "id": "src_sm4c_d1_hn_12646083",
+      "title": "Show HN: A new decentralized microblogging platform",
+      "type": "social_post",
+      "authors": [
+        "Eugen Rochko (gargron)"
+      ],
+      "publisher": "Hacker News (Y Combinator)",
+      "publishedAt": 2016,
+      "url": "https://news.ycombinator.com/item?id=12646083",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; thread rendered: 364 points by gargron on Oct 5, 2016, linking github.com/Gargron/mastodon; 146 comments."
+    },
+    {
+      "id": "src_sm4c_d1_wapo_aol_2010",
+      "title": "25 years of AOL: A timeline",
+      "type": "journalism",
+      "authors": [
+        "The Washington Post"
+      ],
+      "publisher": "The Washington Post",
+      "publishedAt": 2010,
+      "url": "https://www.washingtonpost.com/wp-dyn/content/article/2010/05/23/AR2010052303551.html",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; dated Sunday, May 23, 2010. Its listed sources are corp.aol.com and staff reports."
+    },
+    {
+      "id": "src_sm4c_d1_att_tw_ipo",
+      "title": "Time Warner Stock History (FAQ)",
+      "type": "primary_document",
+      "authors": [
+        "AT&T Inc. Investor Relations"
+      ],
+      "publisher": "AT&T Inc.",
+      "publishedAt": null,
+      "url": "https://investors.att.com/stockholder-services/time-warner-stockholders/frequently-asked-questions/stock-history",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; undated corporate investor FAQ from the successor to Time Warner. Says America Online listed on NASDAQ on March 19, 1992, at $11.50."
+    },
+    {
+      "id": "src_sm4c_d1_webdesignmuseum_reddit",
+      "title": "Reddit - 2005 June 23rd",
+      "type": "reference_work",
+      "authors": [
+        "Web Design Museum"
+      ],
+      "publisher": "Web Design Museum",
+      "publishedAt": null,
+      "url": "https://www.webdesignmuseum.org/web-design-history/reddit-2005",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; short entry dated 2005 June 23rd. A secondary reference site, not a Reddit primary source."
+    }
+  ],
+  "events": [],
+  "links": [],
+  "groups": [],
+  "topics": [
+    {
+      "id": "sm4c_d1_topic_mastodon_start_date",
+      "title": "Mastodon start date",
+      "question": "When did Mastodon start: first code commit (March 2016) or public launch (5 October 2016)?",
+      "eventIds": [
+        "mastodon_launch_2016"
+      ],
+      "summary": "The Show HN post of 5 Oct 2016 is the documented public launch. The developer's comments in that thread show that the mastodon.social instance was already running. The first-commit date (16 Mar 2016) was not confirmed from an opened source."
+    },
+    {
+      "id": "sm4c_d1_topic_aol_early_dates",
+      "title": "AOL naming and IPO dates",
+      "question": "When did Quantum Computer Services become America Online, and when did it go public?",
+      "eventIds": [
+        "aol_america_online_launch_1989",
+        "aol_renamed_1991",
+        "aol_ipo_1992"
+      ],
+      "summary": "The 1989 vs 1991 split is service name versus company name: the America Online service launched in October 1989 and the company took the name in 1991 (Gale; Washington Post 2010). AT&T, Time Warner's successor, dates the Nasdaq listing to 19 March 1992 at $11.50, while Gale says the company first sold stock to the public in May 1992."
+    }
+  ],
+  "claims": [
+    {
+      "id": "sm4c_d1_claim_mastodon_public_launch_2016_10_05",
+      "topicId": "sm4c_d1_topic_mastodon_start_date",
+      "parentClaimId": null,
+      "stance": null,
+      "text": "Mastodon was publicly launched on 5 Oct 2016, when its developer posted 'Show HN: A new decentralized microblogging platform' on Hacker News.",
+      "claimant": {
+        "name": "Eugen Rochko",
+        "kind": "person",
+        "wikidata": null,
+        "description": "Mastodon developer, posting as gargron",
+        "source": "src_sm4c_d1_hn_12646083"
+      },
+      "madeAt": 2016,
+      "steelman": "The Show HN post is the first widely visible public announcement, and it is timestamped by Hacker News.",
+      "falsifiableBy": "An earlier public announcement of Mastodon, or a first-commit date being treated as the start.",
+      "evidence": [
+        {
+          "sourceId": "src_sm4c_d1_hn_12646083",
+          "direction": "for",
+          "relevance": 0.9,
+          "locator": "item header",
+          "note": "364 points by gargron on Oct 5, 2016; links github.com/Gargron/mastodon."
+        }
+      ]
+    },
+    {
+      "id": "sm4c_d1_claim_mastodon_instance_predates_hn",
+      "topicId": "sm4c_d1_topic_mastodon_start_date",
+      "parentClaimId": "sm4c_d1_claim_mastodon_public_launch_2016_10_05",
+      "stance": "refines",
+      "text": "The mastodon.social instance was already running when the 5 Oct 2016 Show HN was posted, so the software and server predate the public launch.",
+      "claimant": {
+        "name": "Eugen Rochko",
+        "kind": "person",
+        "wikidata": null,
+        "description": "Mastodon developer, posting as gargron",
+        "source": "src_sm4c_d1_hn_12646083"
+      },
+      "madeAt": 2016,
+      "steelman": "In the launch thread the developer pointed readers to a live mastodon.social profile and a demo video, showing a working service before the announcement.",
+      "falsifiableBy": "Evidence that mastodon.social was created on or after 5 Oct 2016.",
+      "evidence": [
+        {
+          "sourceId": "src_sm4c_d1_hn_12646083",
+          "direction": "for",
+          "relevance": 0.6,
+          "locator": "comment by gargron, Oct 5, 2016",
+          "note": "'Here is my profile: https://mastodon.social/users/Gargron' plus a demo video linked in the README."
+        }
+      ]
+    },
+    {
+      "id": "sm4c_d1_claim_aol_renamed_1991",
+      "topicId": "sm4c_d1_topic_aol_early_dates",
+      "parentClaimId": null,
+      "stance": null,
+      "text": "Quantum Computer Services was renamed America Online Inc. in 1991; 'America Online' had been used for the company's service since October 1989.",
+      "claimant": {
+        "name": "The Washington Post",
+        "kind": "publication",
+        "wikidata": null,
+        "description": "US newspaper; 2010 AOL timeline",
+        "source": "src_sm4c_d1_wapo_aol_2010"
+      },
+      "madeAt": 2010,
+      "steelman": "Separating the service name (1989) from the corporate name (1991) reconciles Britannica-style 1989 dates with 1991 dates from Gale and CNBC.",
+      "falsifiableBy": "Corporate filings showing the legal name change in 1989 or 1990.",
+      "evidence": [
+        {
+          "sourceId": "src_sm4c_d1_wapo_aol_2010",
+          "direction": "for",
+          "relevance": 0.7,
+          "locator": "timeline entry 1991",
+          "note": "'1991: Quantum is renamed America Online Inc.'"
+        },
+        {
+          "sourceId": "src_gale_aol",
+          "direction": "for",
+          "relevance": 0.8,
+          "locator": "history section, para. on October 1989",
+          "note": "October 1989 network named America Online; 'Two years later, the company changed its name to that of its main offering.'"
+        }
+      ]
+    },
+    {
+      "id": "sm4c_d1_claim_aol_ipo_1992",
+      "topicId": "sm4c_d1_topic_aol_early_dates",
+      "parentClaimId": null,
+      "stance": null,
+      "text": "America Online became a publicly traded company on the Nasdaq on 19 March 1992 at an original price of $11.50 a share.",
+      "claimant": {
+        "name": "AT&T Inc.",
+        "kind": "company",
+        "wikidata": null,
+        "description": "Successor to Time Warner (which merged with AOL); investor FAQ on Time Warner stock history",
+        "source": "src_sm4c_d1_att_tw_ipo"
+      },
+      "madeAt": null,
+      "steelman": "Two independent outlets, a newspaper and the corporate successor's investor FAQ, agree on the $11.50 price and 1992, and AT&T gives the exact day.",
+      "falsifiableBy": "The 1992 prospectus or a contemporary listing notice showing another date or price.",
+      "evidence": [
+        {
+          "sourceId": "src_sm4c_d1_wapo_aol_2010",
+          "direction": "for",
+          "relevance": 0.6,
+          "locator": "timeline entry 1992",
+          "note": "'America Online goes public on Nasdaq Stock Market at initial price of $11.50.'"
+        },
+        {
+          "sourceId": "src_sm4c_d1_att_tw_ipo",
+          "direction": "for",
+          "relevance": 0.8,
+          "locator": "FAQ 'When was the company's IPO?'",
+          "note": "NASDAQ listing March 19, 1992, at an original price of $11.50 (split-adjusted $0.09)."
+        },
+        {
+          "sourceId": "src_gale_aol",
+          "direction": "against",
+          "relevance": 0.4,
+          "locator": "history section, para. beginning 'In May 1992'",
+          "note": "Gale says the company first sold stock to the public in May 1992, which conflicts with 19 March."
+        }
+      ]
+    }
+  ],
+  "openQuestions": []
+}
