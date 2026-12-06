@@ -2,7 +2,7 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "aol_ipo_1992",
   "title": "America Online goes public",
-  "summary": "America Online completed its initial public offering on 19 March 1992, and its shares began trading on Nasdaq, according to Encyclopaedia Britannica.",
+  "summary": "America Online completed its initial public offering on 19 March 1992 at $11.50 a share, and its shares began trading on Nasdaq, according to Britannica and AT&T's Time Warner stock history.",
   "field": "economics",
   "date": {
     "earliest": 1992.213115,
@@ -11,12 +11,16 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_britannica_aol"
+      "src_britannica_aol",
+      "src_sm4c_d1_att_tw_ipo",
+      "src_sm4c_d1_wapo_aol_2010"
     ]
   },
-  "topicIds": [],
+  "topicIds": [
+    "sm4c_d1_topic_aol_early_dates"
+  ],
   "place": "Vienna, Virginia, United States",
-  "dateNote": "Only one opened source (src_britannica_aol, tertiary). Two of its three statements agree on 1992: the dated sentence (March 19, 1992) and the milestone list (1992, Nasdaq). Its 'Corporate transitions' section says 'AOL went public in 1991'. An enrichment helper reports, but I did not open, a 1999 E-Commerce Times article giving the same IPO date at $11.50 a share; see openQuestions.",
+  "dateNote": "Two opened sources agree on 19 March 1992: Britannica (src_britannica_aol) and AT&T's investor FAQ on Time Warner stock history (src_sm4c_d1_att_tw_ipo: 'a publicly traded company on the NASDAQ on March 19, 1992, at an original price of $11.50'). The Washington Post's 2010 timeline (src_sm4c_d1_wapo_aol_2010) gives 1992 and $11.50. Gale's company history says AOL first sold stock to the public in May 1992, and Britannica's 'Corporate transitions' section says 1991; both are kept as conflicting statements (see sm4c_d1_topic_aol_early_dates).",
   "tags": [
     "aol",
     "ipo",
@@ -26,6 +30,7 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "social-media-internet-4c-early-social-web",
-    "researchedAt": "2026-12-02"
+    "researchedAt": "2026-12-02",
+    "manualEdits": true
   }
 }

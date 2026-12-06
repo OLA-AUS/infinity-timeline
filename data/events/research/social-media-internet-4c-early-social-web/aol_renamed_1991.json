@@ -11,12 +11,15 @@
     "precision": "year",
     "method": "documented",
     "sources": [
-      "src_gale_aol"
+      "src_gale_aol",
+      "src_sm4c_d1_wapo_aol_2010"
     ]
   },
-  "topicIds": [],
+  "topicIds": [
+    "sm4c_d1_topic_aol_early_dates"
+  ],
   "place": "Vienna, Virginia, United States",
-  "dateNote": "Gale says only 'two years later' than October 1989, i.e. 1991. CNBC's '19 famous companies that originally had different names' (26 May 2015) says Quantum was renamed America Online in October 1991, but that page was seen only as search text and is secondary, so the event stays at year precision (see openQuestions). Britannica (src_britannica_aol) instead dates the rename to 1989 ('Four years later' after 1985), which conflicts with Gale; the date is kept at 1991 until AOL's own filings or 1991 press coverage are opened.",
+  "dateNote": "Gale says only 'two years later' than October 1989, i.e. 1991. CNBC's '19 famous companies that originally had different names' (26 May 2015) says Quantum was renamed America Online in October 1991, but that page was seen only as search text and is secondary, so the event stays at year precision (see openQuestions). Britannica (src_britannica_aol) instead dates the rename to 1989 ('Four years later' after 1985), which conflicts with Gale; the date is kept at 1991 until AOL's own filings or 1991 press coverage are opened. Dec 2026: the Washington Post's 2010 timeline (src_sm4c_d1_wapo_aol_2010) also dates the rename to 1991 ('Quantum is renamed America Online Inc.'), a second source for the year; no month has yet been found in an opened source. Britannica's 1989 is the service name, not the company's (see sm4c_d1_topic_aol_early_dates).",
   "tags": [
     "aol",
     "rename",

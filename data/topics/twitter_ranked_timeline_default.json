@@ -55,6 +55,36 @@
           "note": "Opt-out rate 'low single digits' is a company-reported figure. (article description field)"
         }
       ]
+    },
+    {
+      "id": "sm4c_d1_claim_twitter_ranked_optin_2016",
+      "text": "On 10 Feb 2016 Twitter launched its 'best Tweets first' timeline as an opt-in setting and said it would turn the feature on for users in the coming weeks.",
+      "claimant": {
+        "id": "claimant_twitter_inc",
+        "name": "Twitter, Inc.",
+        "kind": "institution",
+        "description": "Operator of Twitter",
+        "source": "src_sm4c_d1_twitter_blog_2016"
+      },
+      "madeAt": 2016,
+      "steelman": "The post shows the opt-in launch and the planned default rollout announced together, which explains why sources give both an opt-in date and a later default date.",
+      "falsifiableBy": "A Twitter communication showing the feature was on by default from 10 Feb 2016, or that no default rollout followed.",
+      "evidence": [
+        {
+          "id": "sm4c_d1_claim_twitter_ranked_optin_2016_ev1",
+          "sourceId": "src_sm4c_d1_twitter_blog_2016",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'Then we'll be turning on the feature for you in coming weeks'; users could also turn it off in settings. (post body, paragraph 3)"
+        },
+        {
+          "id": "sm4c_d1_claim_twitter_ranked_optin_2016_ev2",
+          "sourceId": "src_sm4c_d1_huffpost_uk_2016",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "HuffPost UK, 10 Feb 2016: the new feature 'is entirely opt-in'. (paragraph 2)"
+        }
+      ]
     }
   ]
 }
