@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_uap_house_hearing_2023",
+  "title": "House Oversight UAP hearing (Grusch, Graves, Fravor)",
+  "summary": "David Grusch testified that the U.S. government had recovered biologics from craft of 'non-human' origin. Former Navy aviators Ryan Graves and David Fravor described UAP encounters.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.564384,
+    "latest": 2023.567123,
+    "best": 2023.565753,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_rollcall_grusch_2023",
+      "src_cg_nbc_uap_hearing_2023"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_uap"
+  ],
+  "place": "Washington, D.C., United States",
+  "tags": [
+    "uap"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

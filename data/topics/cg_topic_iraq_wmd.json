@@ -1,0 +1,141 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cg_topic_iraq_wmd",
+  "title": "Did Iraq have active WMD stockpiles in 2003?",
+  "question": "Were sceptics right that Iraq had no active WMD stockpiles or nuclear program?",
+  "summary": "The ISG found no stockpiles or production, matching the sceptics. It also reported Saddam's intent to reconstitute, which is read differently by different parties.",
+  "eventIds": [
+    "cg_iraq_bush_cincinnati_2002",
+    "cg_iraq_elbaradei_unsc_2003",
+    "cg_iraq_invasion_2003",
+    "cg_iraq_isg_duelfer_2004"
+  ],
+  "claims": [
+    {
+      "id": "cg_claim_iraq_elbaradei",
+      "text": "There was no evidence of a revived Iraqi nuclear program, and the Niger documents were not authentic.",
+      "claimant": {
+        "id": "claimant_mohamed_elbaradei",
+        "name": "Mohamed ElBaradei",
+        "kind": "person",
+        "description": "IAEA Director General",
+        "source": "src_cg_un_elbaradei2003"
+      },
+      "madeAt": 2003,
+      "steelman": "Three months of inspections plus outside experts.",
+      "falsifiableBy": "Post-war discovery of an active nuclear program.",
+      "evidence": [
+        {
+          "id": "cg_claim_iraq_elbaradei_ev1",
+          "sourceId": "src_cg_un_elbaradei2003",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "\"no evidence or plausible indication\". (para 2)"
+        },
+        {
+          "id": "cg_claim_iraq_elbaradei_ev2",
+          "sourceId": "src_cg_cnn_duelfer2004",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Nuclear program ended after 1991. (para 2)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_iraq_bush",
+      "text": "Iraq possesses and produces chemical and biological weapons and seeks nuclear weapons.",
+      "claimant": {
+        "id": "claimant_george_w_bush",
+        "name": "George W. Bush",
+        "kind": "person",
+        "description": "US President",
+        "source": "src_cg_cnn_duelfer2004"
+      },
+      "madeAt": 2002,
+      "steelman": "Iraq's history of WMD use and concealment.",
+      "falsifiableBy": "A thorough search finding no stockpiles.",
+      "evidence": [
+        {
+          "id": "cg_claim_iraq_bush_ev1",
+          "sourceId": "src_cg_cnn_duelfer2004",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "No stockpiles at the invasion. (para 1)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_iraq_isg_none",
+      "parentClaimId": "cg_claim_iraq_bush",
+      "stance": "opposes",
+      "text": "No WMD stockpiles in March 2003; programs essentially destroyed in 1991.",
+      "claimant": {
+        "id": "claimant_iraq_survey_group_charles_duelfer",
+        "name": "Iraq Survey Group (Charles Duelfer)",
+        "kind": "institution",
+        "description": "Post-war WMD search",
+        "source": "src_cg_cnn_duelfer2004"
+      },
+      "madeAt": 2004,
+      "steelman": "Draws on Saddam interviews. Per CNN, Sen. Carl Levin said 1,750 experts had visited 1,200 potential WMD sites.",
+      "falsifiableBy": "A significant stockpile; Duelfer put the chance below 5 percent.",
+      "evidence": [
+        {
+          "id": "cg_claim_iraq_isg_none_ev1",
+          "sourceId": "src_cg_cnn_duelfer2004",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "No mobile biological weapons capability. (paras 1-2)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_iraq_isg_intent",
+      "parentClaimId": "cg_claim_iraq_elbaradei",
+      "stance": "refines",
+      "text": "Saddam wanted to end sanctions while preserving the capability to reconstitute WMD.",
+      "claimant": {
+        "id": "claimant_iraq_survey_group_charles_duelfer",
+        "name": "Iraq Survey Group (Charles Duelfer)",
+        "kind": "institution",
+        "description": "Post-war WMD search",
+        "source": "src_cg_cnn_duelfer2004"
+      },
+      "madeAt": 2004,
+      "steelman": "Saddam believed WMD had saved his regime.",
+      "falsifiableBy": "Records showing the intent was abandoned.",
+      "evidence": [
+        {
+          "id": "cg_claim_iraq_isg_intent_ev1",
+          "sourceId": "src_cg_cnn_duelfer2004",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "\"preserving the capability to reconstitute\". (summary)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_iraq_rockefeller",
+      "text": "Wider claim: sanctions combined with inspections were working, and Saddam was restrained.",
+      "claimant": {
+        "id": "claimant_jay_rockefeller",
+        "name": "Jay Rockefeller",
+        "kind": "person",
+        "description": "Senate Intelligence vice chairman",
+        "source": "src_cg_cnn_duelfer2004"
+      },
+      "madeAt": 2004,
+      "steelman": "No stockpiles despite years of sanctions.",
+      "falsifiableBy": "Evasion enabling near-term production.",
+      "evidence": [
+        {
+          "id": "cg_claim_iraq_rockefeller_ev1",
+          "sourceId": "src_cg_cnn_duelfer2004",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Blair said sanctions were not working. (Blair paragraph)"
+        }
+      ]
+    }
+  ]
+}

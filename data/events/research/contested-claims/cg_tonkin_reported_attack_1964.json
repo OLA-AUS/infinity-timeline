@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_tonkin_reported_attack_1964",
+  "title": "Second attack reported on 4 August",
+  "summary": "Per Hanyok, the on-scene commander radioed CINCPAC within hours that he doubted many aspects of the \"attack.\"",
+  "field": "politics",
+  "date": {
+    "earliest": 1964.590164,
+    "latest": 1964.592896,
+    "best": 1964.59153,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_nsa_hanyok2001"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_tonkin"
+  ],
+  "links": [
+    {
+      "to": "cg_tonkin_johnson_address_1964",
+      "type": "led_to",
+      "note": "Johnson reacted.",
+      "sources": [
+        "src_cg_cfr_tonkin"
+      ]
+    }
+  ],
+  "place": "Gulf of Tonkin",
+  "tags": [
+    "tonkin"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

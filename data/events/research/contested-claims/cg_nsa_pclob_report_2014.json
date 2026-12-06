@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_nsa_pclob_report_2014",
+  "title": "PCLOB Section 215 report",
+  "summary": "Per PCLOB, the review was requested by 13 senators and by the President.",
+  "field": "politics",
+  "date": {
+    "earliest": 2014.060274,
+    "latest": 2014.063014,
+    "best": 2014.061644,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_pclob_215_2014"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_nsa"
+  ],
+  "place": "Washington, D.C.",
+  "tags": [
+    "nsa"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

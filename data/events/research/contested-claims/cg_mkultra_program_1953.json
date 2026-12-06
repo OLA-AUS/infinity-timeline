@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_mkultra_program_1953",
+  "title": "CIA runs Project MKULTRA",
+  "summary": "Per the 1977 hearing, MKULTRA was a CIA umbrella project, run 1953-1964, funding drug and behavioral-modification research.",
+  "field": "science",
+  "date": {
+    "earliest": 1953,
+    "latest": 1954,
+    "best": 1953.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cg_ssci_mkultra1977"
+    ]
+  },
+  "end": {
+    "earliest": 1964,
+    "latest": 1965,
+    "best": 1964.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cg_ssci_mkultra1977"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_mkultra"
+  ],
+  "place": "United States",
+  "tags": [
+    "mkultra"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

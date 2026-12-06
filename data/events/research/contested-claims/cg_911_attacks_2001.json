@@ -1,0 +1,47 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_911_attacks_2001",
+  "title": "9/11: WTC 7 burns and collapses",
+  "summary": "Per NIST, debris from WTC 1's collapse started fires on at least 10 floors of WTC 7. The fires burned out of control on six floors for about seven hours.",
+  "field": "politics",
+  "date": {
+    "earliest": 2001.693151,
+    "latest": 2001.69589,
+    "best": 2001.694521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_nist_sunder_2008"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_911_demolition"
+  ],
+  "links": [
+    {
+      "to": "cg_911_nist_wtc7_2008",
+      "type": "led_to",
+      "note": "NIST's congressionally funded investigation began in Aug 2002.",
+      "sources": [
+        "src_cg_nist_sunder_2008"
+      ]
+    },
+    {
+      "to": "lm_september_11",
+      "type": "part_of",
+      "note": "WTC 7 fell on the afternoon of the attacks.",
+      "sources": [
+        "src_cg_nist_sunder_2008"
+      ]
+    }
+  ],
+  "place": "New York City, United States",
+  "tags": [
+    "9-11"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

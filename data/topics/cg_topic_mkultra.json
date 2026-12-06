@@ -1,0 +1,88 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cg_topic_mkultra",
+  "title": "Did the CIA secretly drug Americans under MKUltra?",
+  "question": "What did MKULTRA do, and how much do surviving documents confirm?",
+  "summary": "The 1977 hearing record says the CIA drugged unwitting citizens and destroyed most records in 1973. Recovered finance files showed 86 institutions involved. Claims of working or continuing mind control are not confirmed.",
+  "eventIds": [
+    "cg_mkultra_program_1953",
+    "cg_mkultra_olson_death_1953",
+    "cg_mkultra_records_destroyed_1973",
+    "cg_hersh_nyt_1974",
+    "cg_church_final_report_1976",
+    "cg_mkultra_hearing_1977"
+  ],
+  "claims": [
+    {
+      "id": "cg_claim_mkultra_hersh",
+      "text": "The CIA ran a large domestic operation against Americans, violating its charter.",
+      "claimant": {
+        "id": "claimant_seymour_hersh",
+        "name": "Seymour Hersh",
+        "kind": "person",
+        "description": "NYT reporter",
+        "source": "src_cg_senate_church_history"
+      },
+      "madeAt": 1974,
+      "steelman": "The report triggered the 1975 inquiries.",
+      "falsifiableBy": "CIA records showing no domestic operations.",
+      "evidence": [
+        {
+          "id": "cg_claim_mkultra_hersh_ev1",
+          "sourceId": "src_cg_senate_church_history",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Cited as an origin of the Church Committee. (p. 1)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_mkultra_files_destroyed",
+      "text": "CIA account in 1975: all MKULTRA files had been destroyed in 1973.",
+      "claimant": {
+        "id": "claimant_central_intelligence_agency",
+        "name": "Central Intelligence Agency",
+        "kind": "institution",
+        "description": "US intelligence agency",
+        "source": "src_cg_ssci_mkultra1977"
+      },
+      "madeAt": 1975,
+      "steelman": "Searches of likely branches found nothing; Turner saw \"no attempt to conceal.\"",
+      "falsifiableBy": "Surviving files.",
+      "evidence": [
+        {
+          "id": "cg_claim_mkultra_files_destroyed_ev1",
+          "sourceId": "src_cg_ssci_mkultra1977",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "Seven boxes later found. (Turner statement)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_mkultra_hearing",
+      "parentClaimId": "cg_claim_mkultra_hersh",
+      "stance": "refines",
+      "text": "The CIA drugged citizens without consent and involved 86 institutions. This was drug testing, not the anti-war spying Hersh reported.",
+      "claimant": {
+        "id": "claimant_senate_select_committee_on_intelligence",
+        "name": "Senate Select Committee on Intelligence",
+        "kind": "institution",
+        "description": "With the Health Subcommittee",
+        "source": "src_cg_ssci_mkultra1977"
+      },
+      "madeAt": 1977,
+      "steelman": "Rests on the CIA's own records.",
+      "falsifiableBy": "Evidence that the vouchers did not concern human testing.",
+      "evidence": [
+        {
+          "id": "cg_claim_mkultra_hearing_ev1",
+          "sourceId": "src_cg_ssci_mkultra1977",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "\"drugged American citizens without their knowledge or consent\". (Kennedy statement)"
+        }
+      ]
+    }
+  ]
+}

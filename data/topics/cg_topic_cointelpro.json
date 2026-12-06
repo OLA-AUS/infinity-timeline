@@ -1,0 +1,116 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cg_topic_cointelpro",
+  "title": "Did the FBI secretly disrupt US political movements?",
+  "question": "Did the FBI run covert operations against dissident groups, and was the Hampton raid linked?",
+  "summary": "The Media files and the Church Committee confirmed COINTELPRO, including the targeting of King. Whether the FBI planned Hampton's killing is contested; the settlement conceded no wrongdoing.",
+  "eventIds": [
+    "cg_cointelpro_hampton_killing_1969",
+    "cg_cointelpro_media_burglary_1971",
+    "cg_church_final_report_1976",
+    "cg_cointelpro_hampton_settlement_1982"
+  ],
+  "claims": [
+    {
+      "id": "cg_claim_cointelpro_commission",
+      "text": "The FBI was secretly suppressing political dissent.",
+      "claimant": {
+        "id": "claimant_citizens_commission_to_investigate_the_fbi",
+        "name": "Citizens Commission to Investigate the FBI",
+        "kind": "institution",
+        "description": "Media burglars",
+        "source": "src_cg_ire_medsger"
+      },
+      "madeAt": 1971,
+      "steelman": "Backed by the FBI's own files.",
+      "falsifiableBy": "Files showing only lawful investigation.",
+      "evidence": [
+        {
+          "id": "cg_claim_cointelpro_commission_ev1",
+          "sourceId": "src_cg_ire_medsger",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Files revealed COINTELPRO. (intro)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_cointelpro_hanrahan",
+      "text": "Official account: the occupants attacked officers serving a weapons warrant.",
+      "claimant": {
+        "id": "claimant_edward_hanrahan",
+        "name": "Edward Hanrahan",
+        "kind": "person",
+        "description": "Cook County State's Attorney",
+        "source": "src_cg_history_hampton"
+      },
+      "madeAt": 1969,
+      "steelman": "Police were executing a weapons warrant.",
+      "falsifiableBy": "Ballistics showing police fired nearly all shots.",
+      "evidence": [
+        {
+          "id": "cg_claim_cointelpro_hanrahan_ev1",
+          "sourceId": "src_cg_history_hampton",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "All but one bullet came from police guns. (COINTELPRO section)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_cointelpro_church",
+      "parentClaimId": "cg_claim_cointelpro_commission",
+      "stance": "supports",
+      "text": "COINTELPRO was covert action to disrupt and discredit groups and individuals, including Martin Luther King Jr.",
+      "claimant": {
+        "id": "claimant_church_committee",
+        "name": "Church Committee",
+        "kind": "institution",
+        "description": "US Senate select committee",
+        "source": "src_cg_senate_church_history"
+      },
+      "madeAt": 1976,
+      "steelman": "Per the Senate Historical Office: 126 full committee meetings, 40 subcommittee hearings, some 800 witnesses and 110,000 documents.",
+      "falsifiableBy": "FBI records contradicting the program's described aims.",
+      "evidence": [
+        {
+          "id": "cg_claim_cointelpro_church_ev1",
+          "sourceId": "src_cg_senate_church_history",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "\"designed to disrupt and discredit\". (p. 3)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_cointelpro_taylor",
+      "text": "'The settlement is an admission of the conspiracy that existed between the FBI and Hanrahan's men to murder Fred Hampton.'",
+      "claimant": {
+        "id": "claimant_g_flint_taylor",
+        "name": "G. Flint Taylor",
+        "kind": "person",
+        "description": "Plaintiffs' attorney",
+        "source": "src_cg_history_hampton"
+      },
+      "madeAt": 1982,
+      "steelman": "The Seventh Circuit (1979) found evidence linking the FBI to a conspiracy 'to subvert and eliminate the Black Panther Party'; the FBI informant had supplied a floor plan of the apartment.",
+      "falsifiableBy": "Records showing the FBI did not shape the raid.",
+      "evidence": [
+        {
+          "id": "cg_claim_cointelpro_taylor_ev1",
+          "sourceId": "src_cg_history_hampton",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "The Court of Appeals linked the FBI to a conspiracy 'to subvert and eliminate the Black Panther Party and its members'. No court found a murder conspiracy proved; the case was settled. (COINTELPRO section)"
+        },
+        {
+          "id": "cg_claim_cointelpro_taylor_ev2",
+          "sourceId": "src_cg_history_hampton",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "A Justice Department attorney said the settlement did not concede wrongdoing. (Some Justice)"
+        }
+      ]
+    }
+  ]
+}

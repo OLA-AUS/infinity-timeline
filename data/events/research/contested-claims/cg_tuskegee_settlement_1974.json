@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_tuskegee_settlement_1974",
+  "title": "$10 million class-action settlement",
+  "summary": "Per CDC, a 1973 class action ended in a $10 million out-of-court settlement in 1974.",
+  "field": "medicine",
+  "date": {
+    "earliest": 1974,
+    "latest": 1975,
+    "best": 1974.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cg_cdc_tuskegee_timeline"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_tuskegee"
+  ],
+  "place": "Alabama",
+  "tags": [
+    "tuskegee"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

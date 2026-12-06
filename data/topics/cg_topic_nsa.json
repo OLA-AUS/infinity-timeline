@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cg_topic_nsa",
+  "title": "Was the NSA collecting Americans' phone records in bulk?",
+  "question": "Did the NSA collect metadata on most Americans' calls, and was it lawful?",
+  "summary": "The government confirmed the 2013 report. PCLOB and the Second Circuit found the program unauthorised by Section 215; constitutionality was not decided in the opened sources.",
+  "eventIds": [
+    "cg_nsa_guardian_verizon_2013",
+    "cg_nsa_pclob_report_2014",
+    "cg_nsa_aclu_v_clapper_2015"
+  ],
+  "claims": [
+    {
+      "id": "cg_claim_nsa_greenwald",
+      "text": "The NSA is collecting the phone records of millions of Verizon customers, including domestic calls.",
+      "claimant": {
+        "id": "claimant_glenn_greenwald",
+        "name": "Glenn Greenwald",
+        "kind": "person",
+        "description": "Guardian journalist",
+        "source": "src_cg_pclob_215_2014"
+      },
+      "madeAt": 2013,
+      "steelman": "Based on a leaked FISC order.",
+      "falsifiableBy": "A supported denial; the government instead confirmed it.",
+      "evidence": [
+        {
+          "id": "cg_claim_nsa_greenwald_ev1",
+          "sourceId": "src_cg_pclob_215_2014",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "\"the calls of most Americans\". (Part 1)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_nsa_fisc",
+      "text": "Official position: bulk collection was authorised under Section 215 by FISC orders.",
+      "claimant": {
+        "id": "claimant_foreign_intelligence_surveillance_court",
+        "name": "Foreign Intelligence Surveillance Court",
+        "kind": "institution",
+        "description": "Approved the program",
+        "source": "src_cg_pclob_215_2014"
+      },
+      "madeAt": 2013,
+      "steelman": "Repeated judicial reauthorisation; no call content collected.",
+      "falsifiableBy": "An appellate holding against it.",
+      "evidence": [
+        {
+          "id": "cg_claim_nsa_fisc_ev1",
+          "sourceId": "src_cg_justia_aclu_clapper2015",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "\"exceeds the scope of what Congress has authorized\". (summary)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_nsa_pclob",
+      "parentClaimId": "cg_claim_nsa_greenwald",
+      "stance": "supports",
+      "text": "The program existed, lacked an adequate Section 215 basis, and showed minimal value.",
+      "claimant": {
+        "id": "claimant_privacy_and_civil_liberties_oversight_board",
+        "name": "Privacy and Civil Liberties Oversight Board",
+        "kind": "institution",
+        "description": "Oversight agency",
+        "source": "src_cg_pclob_215_2014"
+      },
+      "madeAt": 2014,
+      "steelman": "Based on classified briefings; two members filed separate statements.",
+      "falsifiableBy": "Cases showing unique value.",
+      "evidence": [
+        {
+          "id": "cg_claim_nsa_pclob_ev1",
+          "sourceId": "src_cg_pclob_215_2014",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Conclusion seen in a snippet of this PDF. (Parts 5, 7)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_nsa_2nd_circuit",
+      "parentClaimId": "cg_claim_nsa_fisc",
+      "stance": "opposes",
+      "text": "Section 215 does not authorise the bulk telephone metadata program.",
+      "claimant": {
+        "id": "claimant_u_s_court_of_appeals_second_circuit",
+        "name": "U.S. Court of Appeals, Second Circuit",
+        "kind": "institution",
+        "description": "ACLU v. Clapper",
+        "source": "src_cg_justia_aclu_clapper2015"
+      },
+      "madeAt": 2015,
+      "steelman": "A statutory holding only.",
+      "falsifiableBy": "Supreme Court reversal.",
+      "evidence": [
+        {
+          "id": "cg_claim_nsa_2nd_circuit_ev1",
+          "sourceId": "src_cg_justia_aclu_clapper2015",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "Vacated and remanded. (summary)"
+        }
+      ]
+    }
+  ]
+}

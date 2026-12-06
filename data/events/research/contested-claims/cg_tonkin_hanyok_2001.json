@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_tonkin_hanyok_2001",
+  "title": "NSA historian's classified Tonkin study",
+  "summary": "Per the article, it drew on 122 SIGINT products and notes NSA had officially maintained the 4 Aug incident occurred.",
+  "field": "politics",
+  "date": {
+    "earliest": 2001,
+    "latest": 2002,
+    "best": 2001.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cg_nsa_hanyok2001"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_tonkin"
+  ],
+  "place": "Fort Meade, Maryland",
+  "dateNote": "NSA's first release came 30 Nov 2005 per secondary sources (Reporters Committee for Freedom of the Press, 6 Dec 2005); Hanyok reports a second release on 31 May 2006. Not opened.",
+  "tags": [
+    "tonkin"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

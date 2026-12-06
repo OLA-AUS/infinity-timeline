@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_tuskegee_clinton_apology_1997",
+  "title": "Clinton apologizes for the study",
+  "summary": "Per the transcript, Clinton called the study \"deeply, profoundly, morally wrong\" and apologized.",
+  "field": "politics",
+  "date": {
+    "earliest": 1997.369863,
+    "latest": 1997.372603,
+    "best": 1997.371233,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_clinton_apology1997"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_tuskegee"
+  ],
+  "place": "Washington, D.C.",
+  "tags": [
+    "tuskegee"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

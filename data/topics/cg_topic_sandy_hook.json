@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cg_topic_sandy_hook",
+  "title": "Was the Sandy Hook shooting staged?",
+  "question": "Was the 2012 Sandy Hook shooting a hoax?",
+  "summary": "No. Twenty children and six staff were killed. Courts held hoax promoters liable for defamation, and the US Supreme Court declined review in 2025.",
+  "eventIds": [
+    "cg_sh_shooting_2012",
+    "cg_sh_ct_default_2021",
+    "cg_sh_ct_verdict_2022",
+    "cg_sh_pozner_fetzer_appeal_2021",
+    "cg_sh_onion_auction_2024",
+    "cg_sh_scotus_denial_2025",
+    "cg_sh_onion_license_2026"
+  ],
+  "claims": [
+    {
+      "id": "cg_claim_sh_jones_hoax",
+      "text": "The Sandy Hook shooting was a hoax staged by crisis actors (AP's description of Jones's claims).",
+      "claimant": {
+        "id": "claimant_alex_jones",
+        "name": "Alex Jones",
+        "kind": "person",
+        "description": "Infowars host; defendant in Lafferty v. Jones and Heslin/Lewis v. Jones.",
+        "source": "src_cg_npr_scotus_jones_2025"
+      },
+      "madeAt": 2012,
+      "steelman": "His defence was procedural: he was held liable by default without a trial on the merits.",
+      "falsifiableBy": "Already falsified by court records and the documented killings.",
+      "evidence": [
+        {
+          "id": "cg_claim_sh_jones_hoax_ev1",
+          "sourceId": "src_cg_pozner_fetzer_2021",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "Twenty children and six staff were killed. (Para. 4)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_sh_courts_liability",
+      "parentClaimId": "cg_claim_sh_jones_hoax",
+      "stance": "opposes",
+      "text": "Jones and Free Speech Systems are liable to the families, and about $1.4 billion in judgments stands.",
+      "claimant": {
+        "id": "claimant_connecticut_superior_court",
+        "name": "Connecticut Superior Court",
+        "kind": "institution",
+        "description": "Trial court in Lafferty v. Jones; the US Supreme Court denied review on 14 Oct 2025.",
+        "source": "src_cg_npr_scotus_jones_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "The default followed Jones's repeated failures to comply with discovery, and juries heard damages evidence.",
+      "falsifiableBy": "Vacatur of the judgments on appeal.",
+      "evidence": [
+        {
+          "id": "cg_claim_sh_courts_liability_ev1",
+          "sourceId": "src_cg_npr_scotus_jones_2025",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "The jury awarded $965 million on 12 Oct 2022 (AP, NOT OPENED; NPR says $964 million), plus $473 million. (Paras. 1, 9-10)"
+        },
+        {
+          "id": "cg_claim_sh_courts_liability_ev2",
+          "sourceId": "src_cg_npr_onion_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "The families still await collection of nearly $1.3 billion. (Para. 2)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_sh_fetzer_hoax",
+      "text": "The shooting was an 'elaborate hoax' staged by government authorities, and a victim's death certificate was 'fake'.",
+      "claimant": {
+        "id": "claimant_james_fetzer",
+        "name": "James Fetzer",
+        "kind": "person",
+        "description": "Defendant in Pozner v. Fetzer; editor of 'Nobody Died at Sandy Hook'.",
+        "source": "src_cg_pozner_fetzer_2021"
+      },
+      "madeAt": 2016,
+      "steelman": "Fetzer argued that he published as 'media' and that negligence had to be proven.",
+      "falsifiableBy": "Already falsified: the court found the statements defamatory.",
+      "evidence": [
+        {
+          "id": "cg_claim_sh_fetzer_hoax_ev1",
+          "sourceId": "src_cg_pozner_fetzer_2021",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "The defamation ruling was affirmed. (Paras. 1, 5)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_sh_wi_court_defamed",
+      "parentClaimId": "cg_claim_sh_fetzer_hoax",
+      "stance": "opposes",
+      "text": "Fetzer's 'fake', 'forgery' and 'fabrication' statements are defamatory; the $450,000 award stands.",
+      "claimant": {
+        "id": "claimant_wisconsin_court_of_appeals",
+        "name": "Wisconsin Court of Appeals",
+        "kind": "institution",
+        "description": "District IV, 18 Mar 2021.",
+        "source": "src_cg_pozner_fetzer_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "The material facts were undisputed.",
+      "falsifiableBy": "Reversal on further review.",
+      "evidence": [
+        {
+          "id": "cg_claim_sh_wi_court_defamed_ev1",
+          "sourceId": "src_cg_pozner_fetzer_2021",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "All rulings affirmed. (Paras. 1-2)"
+        }
+      ]
+    }
+  ]
+}

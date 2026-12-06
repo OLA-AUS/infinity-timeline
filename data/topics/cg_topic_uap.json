@@ -1,0 +1,125 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cg_topic_uap",
+  "title": "Are UAP evidence of non-human technology?",
+  "question": "Do UAP include non-human craft held by the U.S. government?",
+  "summary": "That some sightings remain 'unidentified' is uncontested. The claim that they are 'non-human' rests on Grusch's secondhand testimony; AARO's 2024 historical review found no verifiable evidence for it.",
+  "eventIds": [
+    "cg_uap_kirkpatrick_nasa_2023",
+    "cg_uap_schumer_rounds_amendment_2023",
+    "cg_uap_house_hearing_2023",
+    "cg_uap_aaro_historical_2024"
+  ],
+  "claims": [
+    {
+      "id": "cg_claim_uap_grusch_crash_retrieval",
+      "text": "The U.S. runs a multi-decade UAP crash-retrieval and reverse-engineering program and recovered 'non-human' biologics.",
+      "claimant": {
+        "id": "claimant_david_grusch",
+        "name": "David Grusch",
+        "kind": "person",
+        "description": "Former U.S. intelligence official; testified under oath on 26 Jul 2023.",
+        "source": "src_cg_rollcall_grusch_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "He says he learned of it in the course of his official duties from people with direct knowledge, and that he gave the details to cleared investigators.",
+      "falsifiableBy": "Cleared congressional or IG access producing no craft, material or biologics.",
+      "evidence": [
+        {
+          "id": "cg_claim_uap_grusch_crash_retrieval_ev1",
+          "sourceId": "src_cg_rollcall_grusch_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Secondhand testimony, uncorroborated in public. (Opening paragraphs)"
+        },
+        {
+          "id": "cg_claim_uap_grusch_crash_retrieval_ev2",
+          "sourceId": "src_cg_nbc_uap_hearing_2023",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Grusch claimed 'intact and partially intact' vehicles. (Para. 2)"
+        },
+        {
+          "id": "cg_claim_uap_grusch_crash_retrieval_ev3",
+          "sourceId": "src_cg_npr_aaro_2024",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "AARO found no verifiable evidence for the reverse-engineering claims. (body)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_uap_graves_routine",
+      "text": "Aviators encounter unidentified objects routinely, a safety issue (an 'unidentified' claim, not a 'non-human' one).",
+      "claimant": {
+        "id": "claimant_ryan_graves",
+        "name": "Ryan Graves",
+        "kind": "person",
+        "description": "Former U.S. Navy pilot.",
+        "source": "src_cg_rollcall_grusch_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "Firsthand reports from 2014 off Virginia Beach describe repeated encounters, and under-reporting would hide a real airspace hazard.",
+      "falsifiableBy": "Sensor data resolving the objects as known aircraft, balloons or drones.",
+      "evidence": [
+        {
+          "id": "cg_claim_uap_graves_routine_ev1",
+          "sourceId": "src_cg_rollcall_grusch_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'These sightings are not rare or isolated, they are routine.' (Hearing coverage)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_uap_aaro_mundane",
+      "parentClaimId": "cg_claim_uap_grusch_crash_retrieval",
+      "stance": "opposes",
+      "text": "Most UAP sightings are mundane; about 2 to 5 percent show anomalous characteristics.",
+      "claimant": {
+        "id": "claimant_sean_kirkpatrick",
+        "name": "Sean Kirkpatrick",
+        "kind": "person",
+        "description": "AARO director in 2023.",
+        "source": "src_cg_nbc_uap_hearing_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "With sufficient data, cases resolve to prosaic objects; 'unidentified' reflects missing data.",
+      "falsifiableBy": "A well-instrumented case resisting all prosaic explanations, or physical evidence.",
+      "evidence": [
+        {
+          "id": "cg_claim_uap_aaro_mundane_ev1",
+          "sourceId": "src_cg_nbc_uap_hearing_2023",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Said before Grusch's testimony. (Final paragraphs)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_uap_aaro_no_evidence",
+      "parentClaimId": "cg_claim_uap_grusch_crash_retrieval",
+      "stance": "opposes",
+      "text": "There is no verifiable evidence that the US government or private companies have, or are reverse-engineering, extraterrestrial technology.",
+      "claimant": {
+        "id": "claimant_all_domain_anomaly_resolution_office_aaro",
+        "name": "All-domain Anomaly Resolution Office (AARO)",
+        "kind": "institution",
+        "description": "Pentagon office; Historical Record Report Vol. I, 8 Mar 2024.",
+        "source": "src_cg_npr_aaro_2024"
+      },
+      "madeAt": "2024-03-08",
+      "steelman": "It reviewed official investigations since 1945, classified and unclassified archives, and interviews.",
+      "falsifiableBy": "Physical material or documents from a crash-retrieval programme produced to cleared investigators.",
+      "evidence": [
+        {
+          "id": "cg_claim_uap_aaro_no_evidence_ev1",
+          "sourceId": "src_cg_npr_aaro_2024",
+          "direction": "for",
+          "relevance": 0.75,
+          "note": "Ryder: AARO 'has found no verifiable evidence' for the reverse-engineering claims. (body)"
+        }
+      ]
+    }
+  ]
+}

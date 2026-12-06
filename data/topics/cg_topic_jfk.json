@@ -1,0 +1,145 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cg_topic_jfk",
+  "title": "Was JFK killed by a lone gunman?",
+  "question": "Did Lee Harvey Oswald act alone in killing President Kennedy?",
+  "summary": "Both inquiries agree that Oswald fired the fatal shots. The HSCA's acoustics-based 'probable conspiracy' finding was rejected in 1982 by the National Research Council's Committee on Ballistic Acoustics, which found the sounds were recorded about a minute after the shooting. Record releases continue.",
+  "eventIds": [
+    "cg_jfk_assassination_1963",
+    "cg_jfk_warren_report_1964",
+    "cg_jfk_hsca_report_1979",
+    "cg_jfk_nrc_acoustics_1982",
+    "cg_jfk_eo14176_2025",
+    "cg_jfk_release_march_2025"
+  ],
+  "claims": [
+    {
+      "id": "cg_claim_jfk_warren_lone_gunman",
+      "text": "Lee Harvey Oswald alone killed President Kennedy.",
+      "claimant": {
+        "id": "claimant_warren_commission",
+        "name": "Warren Commission",
+        "kind": "institution",
+        "description": "President's Commission on the Assassination of President Kennedy.",
+        "source": "src_cg_hsca_summary_1979"
+      },
+      "madeAt": 1964,
+      "steelman": "Oswald's rifle, his presence on the sixth floor and the shots from behind all point to him; the HSCA affirmed that he fired the fatal shot.",
+      "falsifiableBy": "Authenticated evidence of a second shooter or of a directing co-conspirator.",
+      "evidence": [
+        {
+          "id": "cg_claim_jfk_warren_lone_gunman_ev1",
+          "sourceId": "src_cg_hsca_summary_1979",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Oswald fired three shots. (Findings I.A)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_jfk_hsca_conspiracy",
+      "parentClaimId": "cg_claim_jfk_warren_lone_gunman",
+      "stance": "opposes",
+      "text": "Kennedy was 'probably assassinated as a result of a conspiracy'; acoustics showed a high probability of two gunmen.",
+      "claimant": {
+        "id": "claimant_house_select_committee_on_assassinations",
+        "name": "House Select Committee on Assassinations",
+        "kind": "institution",
+        "description": "U.S. House select committee, 1976-79.",
+        "source": "src_cg_hsca_summary_1979"
+      },
+      "madeAt": 1979,
+      "steelman": "A committee with subpoena power and scientific consultants found acoustic evidence of a fourth shot.",
+      "falsifiableBy": "Showing that the dictabelt impulses were not gunshots or were recorded after the shooting (the 1982 NAS argument, not opened).",
+      "evidence": [
+        {
+          "id": "cg_claim_jfk_hsca_conspiracy_ev1",
+          "sourceId": "src_cg_hsca_summary_1979",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'high probability that two gunmen fired'. (Findings I.B-C)"
+        },
+        {
+          "id": "cg_claim_jfk_hsca_conspiracy_ev2",
+          "sourceId": "src_cg_nrc_ballistic_acoustics_1982",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The impulses were recorded about a minute after the shooting. (summary)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_jfk_hsca_warren_too_definitive",
+      "parentClaimId": "cg_claim_jfk_warren_lone_gunman",
+      "stance": "refines",
+      "text": "The Warren Commission acted in good faith but under-investigated conspiracy and was too definitive.",
+      "claimant": {
+        "id": "claimant_house_select_committee_on_assassinations",
+        "name": "House Select Committee on Assassinations",
+        "kind": "institution",
+        "description": "U.S. House select committee, 1976-79.",
+        "source": "src_cg_hsca_summary_1979"
+      },
+      "madeAt": 1979,
+      "steelman": "Agencies withheld relevant information from the Commission.",
+      "falsifiableBy": "Records showing the Commission received all relevant agency information on Oswald.",
+      "evidence": [
+        {
+          "id": "cg_claim_jfk_hsca_warren_too_definitive_ev1",
+          "sourceId": "src_cg_hsca_summary_1979",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The failure was 'attributable in part' to missing agency information. (Findings I.D.5)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_jfk_hsca_agencies_not_involved",
+      "text": "The Secret Service, FBI and CIA were not involved, though the CIA was deficient in collecting and sharing information.",
+      "claimant": {
+        "id": "claimant_house_select_committee_on_assassinations",
+        "name": "House Select Committee on Assassinations",
+        "kind": "institution",
+        "description": "U.S. House select committee, 1976-79.",
+        "source": "src_cg_hsca_summary_1979"
+      },
+      "madeAt": 1979,
+      "steelman": "Even the inquiry most open to conspiracy found agency failures but no agency guilt.",
+      "falsifiableBy": "Released records showing operational CIA involvement in the killing itself.",
+      "evidence": [
+        {
+          "id": "cg_claim_jfk_hsca_agencies_not_involved_ev1",
+          "sourceId": "src_cg_hsca_summary_1979",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "No agency involvement found. (Findings I.C.5, I.D.4)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_jfk_nrc_no_second_gunman",
+      "parentClaimId": "cg_claim_jfk_hsca_conspiracy",
+      "stance": "opposes",
+      "text": "Reliable acoustic data do not support a conclusion that there was a second gunman.",
+      "claimant": {
+        "id": "claimant_national_research_council_committee_on_ballistic_acoustics",
+        "name": "National Research Council Committee on Ballistic Acoustics",
+        "kind": "institution",
+        "description": "Panel of physicists and acoustics experts (the 'Ramsey panel'), 1982.",
+        "source": "src_cg_nrc_ballistic_acoustics_1982"
+      },
+      "madeAt": "1982",
+      "steelman": "The supposed shots were recorded about a minute after the assassination, so they cannot be the shots.",
+      "falsifiableBy": "A re-analysis showing the impulses align in time with the shooting.",
+      "evidence": [
+        {
+          "id": "cg_claim_jfk_nrc_no_second_gunman_ev1",
+          "sourceId": "src_cg_nrc_ballistic_acoustics_1982",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "'Therefore, reliable acoustic data do not support a conclusion that there was a second gunman.' (summary)"
+        }
+      ]
+    }
+  ]
+}

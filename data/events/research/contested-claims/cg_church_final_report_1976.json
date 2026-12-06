@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_church_final_report_1976",
+  "title": "Church Committee final report",
+  "summary": "Per the Senate Historical Office, the report found that agencies had undermined citizens' constitutional rights and made 96 recommendations.",
+  "field": "politics",
+  "date": {
+    "earliest": 1976.248634,
+    "latest": 1976.330601,
+    "best": 1976.289617,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cg_senate_church_history"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_mkultra",
+    "cg_topic_cointelpro"
+  ],
+  "links": [
+    {
+      "to": "cg_mkultra_hearing_1977",
+      "type": "led_to",
+      "note": "The hearing set out to add to the Church and Kennedy inquiries.",
+      "sources": [
+        "src_cg_ssci_mkultra1977"
+      ]
+    }
+  ],
+  "place": "Washington, D.C.",
+  "dateNote": "Senate Historical Office: final report published April 29, 1976; brief: 26 Apr.",
+  "tags": [
+    "church-committee"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

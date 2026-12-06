@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_jfk_eo14176_2025",
+  "title": "EO 14176 orders release of assassination records",
+  "summary": "Per the National Archives, EO 14176 was issued on 23 January 2025. It required the DNI and the Attorney General to present a plan for full release of the JFK records.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.060274,
+    "latest": 2025.063014,
+    "best": 2025.061644,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_nara_jfk_release_2025",
+      "src_cg_nara_jfk_faq"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_jfk"
+  ],
+  "links": [
+    {
+      "to": "cg_jfk_release_march_2025",
+      "type": "caused",
+      "note": "The release followed EO 14176.",
+      "sources": [
+        "src_cg_nara_jfk_release_2025"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., United States",
+  "tags": [
+    "jfk"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

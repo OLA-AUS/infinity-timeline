@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_cointelpro_hampton_killing_1969",
+  "title": "Police raid kills Fred Hampton and Mark Clark",
+  "summary": "Per HISTORY, police under State's Attorney Hanrahan fired more than 90 times, killing Hampton and Clark.",
+  "field": "politics",
+  "date": {
+    "earliest": 1969.923288,
+    "latest": 1969.926027,
+    "best": 1969.924658,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_history_hampton"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_cointelpro"
+  ],
+  "links": [
+    {
+      "to": "cg_cointelpro_hampton_settlement_1982",
+      "type": "led_to",
+      "note": "Civil suit.",
+      "sources": [
+        "src_cg_history_hampton"
+      ]
+    }
+  ],
+  "place": "Chicago",
+  "tags": [
+    "cointelpro"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

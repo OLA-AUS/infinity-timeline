@@ -1,0 +1,112 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cg_topic_tuskegee",
+  "title": "Did the US withhold treatment from Black men at Tuskegee?",
+  "question": "Did the USPHS study leave syphilis untreated without consent after penicillin was available?",
+  "summary": "CDC confirms a 1932-1972 study with no consent and no penicillin, ended after the 1972 AP story. CDC says the infected men already had syphilis when recruited, against claims of deliberate infection.",
+  "eventIds": [
+    "cg_tuskegee_study_begins_1932",
+    "cg_tuskegee_penicillin_1943",
+    "cg_tuskegee_ap_story_1972",
+    "cg_tuskegee_panel_stop_1972",
+    "cg_tuskegee_study_ends_1972",
+    "cg_tuskegee_settlement_1974",
+    "cg_tuskegee_clinton_apology_1997"
+  ],
+  "claims": [
+    {
+      "id": "cg_claim_tuskegee_heller",
+      "text": "The USPHS was running a decades-long study leaving Black men's syphilis untreated.",
+      "claimant": {
+        "id": "claimant_jean_heller",
+        "name": "Jean Heller",
+        "kind": "person",
+        "description": "AP reporter",
+        "source": "src_cg_nber_alsan_wanamaker"
+      },
+      "madeAt": 1972,
+      "steelman": "Based on study records.",
+      "falsifiableBy": "Records showing penicillin was offered.",
+      "evidence": [
+        {
+          "id": "cg_claim_tuskegee_heller_ev1",
+          "sourceId": "src_cg_cdc_tuskegee_timeline",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "\"not offered treatment\". (Spotlight)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_tuskegee_bad_blood",
+      "text": "USPHS account to participants: they were being treated for \"bad blood.\"",
+      "claimant": {
+        "id": "claimant_united_states_public_health_service",
+        "name": "United States Public Health Service",
+        "kind": "institution",
+        "description": "Federal health agency",
+        "source": "src_cg_cdc_tuskegee_timeline"
+      },
+      "madeAt": 1932,
+      "steelman": "\"Bad blood\" was a local term that included syphilis.",
+      "falsifiableBy": "Records of consent.",
+      "evidence": [
+        {
+          "id": "cg_claim_tuskegee_bad_blood_ev1",
+          "sourceId": "src_cg_clinton_apology1997",
+          "direction": "against",
+          "relevance": 0.85,
+          "note": "\"they were lied to by their government\". (remarks)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_tuskegee_panel",
+      "parentClaimId": "cg_claim_tuskegee_heller",
+      "stance": "supports",
+      "text": "The study was ethically unjustified and should stop.",
+      "claimant": {
+        "id": "claimant_tuskegee_syphilis_study_ad_hoc_advisory_panel",
+        "name": "Tuskegee Syphilis Study Ad Hoc Advisory Panel",
+        "kind": "institution",
+        "description": "HEW panel",
+        "source": "src_cg_cdc_tuskegee_timeline"
+      },
+      "madeAt": 1972,
+      "steelman": "Meagre results compared with the risks.",
+      "falsifiableBy": "Benefits outweighing the risks.",
+      "evidence": [
+        {
+          "id": "cg_claim_tuskegee_panel_ev1",
+          "sourceId": "src_cg_cdc_tuskegee_timeline",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "\"disproportionately meager compared with known risks\". (1972 to present)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_tuskegee_mistrust",
+      "text": "The 1972 disclosure cut life expectancy at 45 for Black men by up to 1.5 years through mistrust.",
+      "claimant": {
+        "id": "claimant_marcella_alsan",
+        "name": "Marcella Alsan",
+        "kind": "person",
+        "description": "Economist; co-author Marianne Wanamaker",
+        "source": "src_cg_nber_alsan_wanamaker"
+      },
+      "madeAt": 2016,
+      "steelman": "A triple-difference design using proximity to Macon County.",
+      "falsifiableBy": "Replication finding no differential post-1972 change.",
+      "evidence": [
+        {
+          "id": "cg_claim_tuskegee_mistrust_ev1",
+          "sourceId": "src_cg_nber_alsan_wanamaker",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Observed life expectancy at 45 is 23.7 years vs a counterfactual of 25.2, about 35% of the 1980 Black-white male gap. Same finding in the peer-reviewed QJE 133(1) 2018 version (PMID 30505005, not opened). The paper says \"correlated\". (abstract)"
+        }
+      ]
+    }
+  ]
+}

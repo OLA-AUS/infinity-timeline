@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_jfk_assassination_1963",
+  "title": "President Kennedy assassinated in Dallas",
+  "summary": "The HSCA found that Lee Harvey Oswald fired three shots at President Kennedy in Dallas on 22 November 1963, the third of which killed him.",
+  "field": "politics",
+  "date": {
+    "earliest": 1963.890411,
+    "latest": 1963.893151,
+    "best": 1963.891781,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_hsca_summary_1979"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_jfk"
+  ],
+  "place": "Dallas, Texas, United States",
+  "tags": [
+    "jfk"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06",
+    "qid": "Q193484"
+  }
+}

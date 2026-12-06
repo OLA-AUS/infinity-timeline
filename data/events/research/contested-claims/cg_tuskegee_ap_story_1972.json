@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_tuskegee_ap_story_1972",
+  "title": "AP exposes the study",
+  "summary": "Per CDC, an AP story was published in 1972; Alsan and Wanamaker identify it as Jean Heller's expose.",
+  "field": "medicine",
+  "date": {
+    "earliest": 1972,
+    "latest": 1973,
+    "best": 1972.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cg_cdc_tuskegee_timeline",
+      "src_cg_nber_alsan_wanamaker"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_tuskegee"
+  ],
+  "links": [
+    {
+      "to": "cg_tuskegee_panel_stop_1972",
+      "type": "led_to",
+      "note": "Panel appointed as a result.",
+      "sources": [
+        "src_cg_cdc_tuskegee_timeline"
+      ]
+    }
+  ],
+  "place": "United States",
+  "tags": [
+    "tuskegee"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

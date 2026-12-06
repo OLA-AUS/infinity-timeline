@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_sh_shooting_2012",
+  "title": "Sandy Hook Elementary School shooting",
+  "summary": "Per the Wisconsin Court of Appeals, a mass shooting at Sandy Hook Elementary School in Newtown on 14 December 2012 killed twenty children aged six and seven and six staff members.",
+  "field": "politics",
+  "date": {
+    "earliest": 2012.95082,
+    "latest": 2012.953552,
+    "best": 2012.952186,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_pozner_fetzer_2021"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_sandy_hook"
+  ],
+  "links": [
+    {
+      "to": "cg_sh_ct_default_2021",
+      "type": "led_to",
+      "note": "Families sued over Jones's hoax claims.",
+      "sources": [
+        "src_cg_npr_scotus_jones_2025"
+      ]
+    }
+  ],
+  "place": "Newtown, Connecticut, United States",
+  "tags": [
+    "sandy-hook"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

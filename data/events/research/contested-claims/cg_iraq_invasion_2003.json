@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_iraq_invasion_2003",
+  "title": "US-led invasion of Iraq",
+  "summary": "Per CNN, the U.S. invaded in March 2003.",
+  "field": "politics",
+  "date": {
+    "earliest": 2003.161644,
+    "latest": 2003.246575,
+    "best": 2003.20411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cg_cnn_duelfer2004"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_iraq_wmd"
+  ],
+  "links": [
+    {
+      "to": "cg_iraq_isg_duelfer_2004",
+      "type": "led_to",
+      "note": "Post-invasion search.",
+      "sources": [
+        "src_cg_cnn_duelfer2004"
+      ]
+    }
+  ],
+  "place": "Iraq",
+  "tags": [
+    "iraq"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06",
+    "qid": "Q107802"
+  }
+}

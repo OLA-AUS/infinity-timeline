@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_mkultra_olson_death_1953",
+  "title": "Frank Olson dies after unwitting LSD dosing",
+  "summary": "Per CIA Director Turner's 1977 statement, Frank Olson, an Army scientist, died about a week after he was unwittingly given LSD in a CIA experiment.",
+  "field": "science",
+  "date": {
+    "earliest": 1953,
+    "latest": 1954,
+    "best": 1953.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cg_ssci_mkultra1977"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_mkultra"
+  ],
+  "links": [
+    {
+      "to": "cg_mkultra_program_1953",
+      "type": "part_of",
+      "note": "CIA LSD experiment.",
+      "sources": [
+        "src_cg_ssci_mkultra1977"
+      ]
+    }
+  ],
+  "place": "New York City",
+  "dateNote": "Secondary sources (not opened) give the dosing as 19 Nov and the death as 28 Nov 1953.",
+  "tags": [
+    "mkultra"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}
