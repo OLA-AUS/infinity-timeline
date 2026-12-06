@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "fe_irving_columbus_1828",
+  "title": "Irving's Columbus biography invents the Salamanca flat-Earth scene",
+  "summary": "Per Russell, Irving's 1828 Columbus pictured the Salamanca council believing the Earth 'was flat like a plate'. Russell calls the scene fiction.",
+  "field": "culture",
+  "date": {
+    "earliest": 1828,
+    "latest": 1829,
+    "best": 1828.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_fe_russell_1997"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "fe_draper_conflict_1874",
+      "type": "led_to",
+      "note": "Russell: Irving's and Letronne's accounts were melded into the conflict narrative.",
+      "sources": [
+        "src_fe_russell_1997"
+      ]
+    }
+  ],
+  "place": "London and New York",
+  "tags": [
+    "flat earth myth",
+    "irving"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "flat-earth",
+    "researchedAt": "2026-12-06"
+  }
+}

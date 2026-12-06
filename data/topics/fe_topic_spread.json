@@ -1,0 +1,204 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "fe_topic_spread",
+  "title": "Why does flat-Earth belief spread?",
+  "question": "What social, psychological and platform factors explain the spread of flat-Earth belief?",
+  "summary": "The opened sources point to identity and community, distrust of institutions, and YouTube recommendations, which YouTube itself curbed in 2019; Chen et al. (2023) found exposure to fringe channels was driven more by users seeking them out. Landrum's peer-reviewed work was not opened.",
+  "eventIds": [
+    "fe_feic_raleigh_2017",
+    "fe_yougov_poll_2018",
+    "fe_btc_netflix_2019",
+    "fe_youtube_borderline_2019",
+    "fe_final_experiment_2024",
+    "ocm_study_chen_youtube_2023"
+  ],
+  "claims": [
+    {
+      "id": "fe_claim_identity",
+      "text": "Flat-Earth belief persists because it becomes an identity tied to a community, so leaving costs friends and self-definition.",
+      "claimant": {
+        "id": "claimant_per_espen_stoknes",
+        "name": "Per Espen Stoknes",
+        "kind": "person",
+        "description": "Psychologist interviewed in Behind the Curve.",
+        "source": "src_fe_newsweek_btc_2019"
+      },
+      "madeAt": "2018",
+      "steelman": "Changing a belief has social costs that people weigh against evidence.",
+      "falsifiableBy": "Believers with strong community ties updating as readily as isolated ones.",
+      "evidence": [
+        {
+          "id": "fe_claim_identity_ev1",
+          "sourceId": "src_fe_newsweek_btc_2019",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'It becomes a question of identity. Who am I in this world?' (closing)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_sargent_trapped",
+      "parentClaimId": "fe_claim_identity",
+      "stance": "supports",
+      "text": "The community would stop a leading figure from leaving.",
+      "claimant": {
+        "id": "claimant_mark_sargent",
+        "name": "Mark Sargent",
+        "kind": "person",
+        "description": "Flat-Earth YouTuber.",
+        "source": "src_fe_newsweek_btc_2019"
+      },
+      "madeAt": "2018",
+      "steelman": "A leader's first-hand account of community pressure.",
+      "falsifiableBy": "Prominent figures leaving without backlash.",
+      "evidence": [
+        {
+          "id": "fe_claim_sargent_trapped_ev1",
+          "sourceId": "src_fe_newsweek_btc_2019",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'So I couldn't, even if I wanted to.' (closing)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_knodel_motivated",
+      "parentClaimId": "fe_claim_identity",
+      "stance": "supports",
+      "text": "Commitment leads proponents to reject unwelcome results.",
+      "claimant": {
+        "id": "claimant_bob_knodel",
+        "name": "Bob Knodel",
+        "kind": "person",
+        "description": "Flat-Earth YouTube co-host.",
+        "source": "src_fe_newsweek_btc_2019"
+      },
+      "madeAt": "2018",
+      "steelman": "Checking a surprising result before announcing it is normal caution.",
+      "falsifiableBy": "Proponents publicly updating after their own tests.",
+      "evidence": [
+        {
+          "id": "fe_claim_knodel_motivated_ev1",
+          "sourceId": "src_fe_newsweek_btc_2019",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'We obviously were not willing to accept that'. (gyroscope section)"
+        },
+        {
+          "id": "fe_claim_knodel_motivated_ev2",
+          "sourceId": "src_fe_jpost_final_2024",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Campanella publicly conceded. (para 1)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_sargent_math",
+      "parentClaimId": "fe_claim_identity",
+      "stance": "refines",
+      "text": "Flat-Earthers win audiences with simple visual arguments while science 'throws math'.",
+      "claimant": {
+        "id": "claimant_mark_sargent",
+        "name": "Mark Sargent",
+        "kind": "person",
+        "description": "Flat-Earth YouTuber.",
+        "source": "src_fe_newsweek_btc_2019"
+      },
+      "madeAt": "2018",
+      "steelman": "Accessible visual claims spread more easily than technical rebuttals.",
+      "falsifiableBy": "Studies showing visual science explainers persuade as well.",
+      "evidence": [
+        {
+          "id": "fe_claim_sargent_math_ev1",
+          "sourceId": "src_fe_newsweek_btc_2019",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'The reason why we're winning against science is that science just throws math at us.' (para 3)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_distrust",
+      "parentClaimId": "fe_claim_identity",
+      "stance": "refines",
+      "text": "Flat-Earth belief is fused with distrust of government and space agencies.",
+      "claimant": {
+        "id": "claimant_charles_k_johnson",
+        "name": "Charles K. Johnson",
+        "kind": "person",
+        "description": "Flat Earth Society president.",
+        "source": "src_fe_npr_johnson_2001"
+      },
+      "madeAt": "2001",
+      "steelman": "Distrust of authority makes self-checked observation feel safer.",
+      "falsifiableBy": "Survey data showing no link between the belief and institutional distrust.",
+      "evidence": [
+        {
+          "id": "fe_claim_distrust_ev1",
+          "sourceId": "src_fe_npr_johnson_2001",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "NASA called 'an elaborate hoax perpetrated by the government'. (report)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_youtube_borderline",
+      "parentClaimId": "fe_claim_identity",
+      "stance": "refines",
+      "text": "Recommending borderline content such as flat-Earth videos can misinform users, so YouTube would reduce such recommendations without removing the videos.",
+      "claimant": {
+        "id": "claimant_youtube",
+        "name": "YouTube",
+        "kind": "institution",
+        "description": "Google-owned video platform; voluntary policy.",
+        "source": "src_fe_youtube_blog_2019"
+      },
+      "madeAt": "2019",
+      "steelman": "The platform implicitly accepts that recommendations shape exposure.",
+      "falsifiableBy": "Independent audits finding no change after January 2019.",
+      "evidence": [
+        {
+          "id": "fe_claim_youtube_borderline_ev1",
+          "sourceId": "src_fe_youtube_blog_2019",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'this will only affect recommendations of what videos to watch, not whether a video is available on YouTube'. (post body (search rendering))"
+        },
+        {
+          "id": "fe_claim_youtube_borderline_ev2",
+          "sourceId": "src_ocm_dartmouth_chen_2023",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Chen, Nyhan, Reifler, Robertson & Wilson (Science Advances, 2023; on file from Bundle 23): exposure to alternative and extremist YouTube channels was concentrated among users who sought it out, not driven by recommendations. Studies extremist channels, not flat-Earth content specifically. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_youth_skew",
+      "parentClaimId": "fe_claim_identity",
+      "stance": "refines",
+      "text": "Firm flat-Earth belief is rare in the US (2%) but twice as common among 18-24-year-olds (4%).",
+      "claimant": {
+        "id": "claimant_yougov",
+        "name": "YouGov",
+        "kind": "institution",
+        "description": "Pollster; ran and self-published the survey.",
+        "source": "src_fe_sciencealert_yougov_2018"
+      },
+      "madeAt": "2018",
+      "steelman": "An age gradient fits online, video-driven spread.",
+      "falsifiableBy": "Repeat polls showing no age gradient.",
+      "evidence": [
+        {
+          "id": "fe_claim_youth_skew_ev1",
+          "sourceId": "src_fe_sciencealert_yougov_2018",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'only 4 percent in the youngest age group expressed flat-Earther convictions'. (paras 3-6)"
+        }
+      ]
+    }
+  ]
+}

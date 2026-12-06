@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "fe_aristotle_de_caelo",
+  "title": "Aristotle argues for a spherical Earth (De Caelo II.14)",
+  "summary": "Aristotle cites the curved edge of the Earth's shadow in lunar eclipses and the change in visible stars with latitude. He also rebuts flat-Earth arguments of Anaximenes, Anaxagoras and Democritus.",
+  "field": "science",
+  "date": {
+    "earliest": -355,
+    "latest": -344,
+    "best": -349.5,
+    "precision": "decade",
+    "method": "documented",
+    "sources": [
+      "src_fe_aristotle_mit"
+    ]
+  },
+  "topicIds": [
+    "fe_topic_shape"
+  ],
+  "links": [
+    {
+      "to": "fe_eratosthenes_measure",
+      "type": "led_to",
+      "note": "Russell: by Eratosthenes' time all educated Greeks, following Aristotle and others, accepted sphericity.",
+      "sources": [
+        "src_fe_russell_1997"
+      ]
+    }
+  ],
+  "place": "Athens, Greece",
+  "dateNote": "MIT archive dates the work to 350 BCE; a decade window is used. Negative years denote BCE.",
+  "tags": [
+    "aristotle",
+    "lunar eclipse"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "flat-earth",
+    "researchedAt": "2026-12-06"
+  }
+}

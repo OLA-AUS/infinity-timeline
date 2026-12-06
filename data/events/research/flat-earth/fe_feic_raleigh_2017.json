@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "fe_feic_raleigh_2017",
+  "title": "Flat Earth International Conference, Raleigh",
+  "summary": "The first Flat Earth International Conference met in Raleigh, North Carolina, on 9-10 Nov 2017, organised by Robbie Davidson of Kryptoz Media. About 500 attended, he told Live Science. It is filmed in Behind the Curve, with Campanella and Sargent speaking.",
+  "field": "culture",
+  "date": {
+    "earliest": 2017.854795,
+    "latest": 2017.860274,
+    "best": 2017.857534,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_fe_livescience_feic_2017",
+      "src_fe_newsweek_btc_2019"
+    ]
+  },
+  "topicIds": [
+    "fe_topic_spread"
+  ],
+  "links": [
+    {
+      "to": "fe_btc_netflix_2019",
+      "type": "part_of",
+      "note": "Conference footage appears in the film.",
+      "sources": [
+        "src_fe_newsweek_btc_2019"
+      ]
+    }
+  ],
+  "place": "Raleigh, North Carolina, USA",
+  "dateNote": "Attendance: about 500 per the organiser to Live Science; he later told Newsweek about 600.",
+  "tags": [
+    "conference"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "flat-earth",
+    "researchedAt": "2026-12-06"
+  }
+}

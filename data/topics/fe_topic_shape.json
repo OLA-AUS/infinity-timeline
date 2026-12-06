@@ -1,0 +1,613 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "fe_topic_shape",
+  "title": "Is the Earth flat?",
+  "question": "Is the Earth a flat plane rather than an oblate spheroid?",
+  "summary": "Flat-Earth arguments rest on direct observation: level water, a horizon at eye level, long sightings and distrust of imagery. Every decisive test in the opened record favoured the globe, including the proponents' own tests.",
+  "eventIds": [
+    "fe_aristotle_de_caelo",
+    "fe_eratosthenes_measure",
+    "fe_rowbotham_zetetic_1865",
+    "fe_wallace_wager_1870",
+    "fe_johnson_death_2001",
+    "fe_hughes_launch_2018",
+    "fe_btc_netflix_2019",
+    "fe_final_experiment_2024"
+  ],
+  "claims": [
+    {
+      "id": "fe_claim_flat",
+      "text": "The Earth is a motionless plane, not a globe.",
+      "claimant": {
+        "id": "claimant_samuel_birley_rowbotham",
+        "name": "Samuel Birley Rowbotham",
+        "kind": "person",
+        "description": "English lecturer writing as 'Parallax'.",
+        "source": "src_fe_rowbotham_1865"
+      },
+      "madeAt": "1865",
+      "steelman": "If careful observation never shows the predicted curvature, experience should prevail over theory.",
+      "falsifiableBy": "Repeatable curvature measurements over water, or a gyroscope showing rotation at the predicted rate.",
+      "evidence": [
+        {
+          "id": "fe_claim_flat_ev1",
+          "sourceId": "src_fe_rowbotham_1865",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'instead of its being a globe, and moving in space, it is the directly contrary - A Plane'. (p. 7)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_zetetic_method",
+      "parentClaimId": "fe_claim_flat",
+      "stance": "supports",
+      "text": "The Earth's figure should be learned by direct inquiry, not assumed theory.",
+      "claimant": {
+        "id": "claimant_samuel_birley_rowbotham",
+        "name": "Samuel Birley Rowbotham",
+        "kind": "person",
+        "description": "Author of Zetetic Astronomy.",
+        "source": "src_fe_rowbotham_1865"
+      },
+      "madeAt": "1865",
+      "steelman": "Empiricism is sound; theories that ordinary observers cannot check deserve scrutiny.",
+      "falsifiableBy": "Zetetic experiments with controls for refraction and eye height returning globe results, as Wallace's did.",
+      "evidence": [
+        {
+          "id": "fe_claim_zetetic_method_ev1",
+          "sourceId": "src_fe_rowbotham_1865",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'the practice of theorising be given up, and the method of simple inquiry, the zetetic process be adopted'. (pp. 3-5)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_bedford_flat",
+      "parentClaimId": "fe_claim_flat",
+      "stance": "supports",
+      "text": "A boat's flag stayed visible over six miles of the Old Bedford canal to an eye 8 inches above the water, so the water is not convex.",
+      "claimant": {
+        "id": "claimant_samuel_birley_rowbotham",
+        "name": "Samuel Birley Rowbotham",
+        "kind": "person",
+        "description": "Reported the Old Bedford observation.",
+        "source": "src_fe_rowbotham_1865"
+      },
+      "madeAt": "1865",
+      "steelman": "On a globe the boat should be hidden by feet of water bulge.",
+      "falsifiableBy": "Markers at equal heights sighted with a levelled telescope in low-refraction conditions.",
+      "evidence": [
+        {
+          "id": "fe_claim_bedford_flat_ev1",
+          "sourceId": "src_fe_rowbotham_1865",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'the surface of standing water is not convex, and therefore that the Earth is not a Globe!' (pp. 10-13)"
+        },
+        {
+          "id": "fe_claim_bedford_flat_ev2",
+          "sourceId": "src_fe_brown_1908",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Wallace's equal-height markers on the same canal showed curvature. (p. 789)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_water_level",
+      "parentClaimId": "fe_claim_flat",
+      "stance": "supports",
+      "text": "Standing water always lies level; a globe would require convex water.",
+      "claimant": {
+        "id": "claimant_samuel_birley_rowbotham",
+        "name": "Samuel Birley Rowbotham",
+        "kind": "person",
+        "description": "Zetetic author.",
+        "source": "src_fe_rowbotham_1865"
+      },
+      "madeAt": "1865",
+      "steelman": "Water in everyday containers lies flat, and Rowbotham's framing makes the question testable.",
+      "falsifiableBy": "Long-distance levelling surveys detecting the predicted fall once refraction is corrected.",
+      "evidence": [
+        {
+          "id": "fe_claim_water_level_ev1",
+          "sourceId": "src_fe_rowbotham_1865",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'however irregular the land may be in form, the water must have a convex surface'. (p. 10)"
+        },
+        {
+          "id": "fe_claim_water_level_ev2",
+          "sourceId": "src_fe_aristotle_mit",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Water collects toward the centre until its surface is spherical. (Book II Part 4)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_horizon_eye",
+      "parentClaimId": "fe_claim_flat",
+      "stance": "supports",
+      "text": "The horizon always rises to eye level, even from balloons, so the surface is a plane.",
+      "claimant": {
+        "id": "claimant_samuel_birley_rowbotham",
+        "name": "Samuel Birley Rowbotham",
+        "kind": "person",
+        "description": "Zetetic author citing balloonists.",
+        "source": "src_fe_rowbotham_1865"
+      },
+      "madeAt": "1865",
+      "steelman": "To the eye the Earth looks flat; aeronauts he quotes saw it as concave.",
+      "falsifiableBy": "Instrument measurements of horizon dip that grow with altitude.",
+      "evidence": [
+        {
+          "id": "fe_claim_horizon_eye_ev1",
+          "sourceId": "src_fe_rowbotham_1865",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'It rises and falls with the observer, and is always on a level with his eye.' (pp. 16-20)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_long_distance",
+      "parentClaimId": "fe_claim_flat",
+      "stance": "supports",
+      "text": "Coasts are visible across 60 miles of the Irish Sea from low altitude, which a globe would forbid.",
+      "claimant": {
+        "id": "claimant_samuel_birley_rowbotham",
+        "name": "Samuel Birley Rowbotham",
+        "kind": "person",
+        "description": "Zetetic author.",
+        "source": "src_fe_rowbotham_1865"
+      },
+      "madeAt": "1865",
+      "steelman": "Globe geometry predicts hundreds of feet hidden.",
+      "falsifiableBy": "Visible height varying with weather and refraction, and less than a plane predicts.",
+      "evidence": [
+        {
+          "id": "fe_claim_long_distance_ev1",
+          "sourceId": "src_fe_rowbotham_1865",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'from an altitude not exceeding 100 feet the Great Orm's Head is visible in clear weather from Douglas Harbour'. (pp. 13-14)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_refraction",
+      "parentClaimId": "fe_claim_long_distance",
+      "stance": "opposes",
+      "text": "Refraction bends sight-lines and hides part of the curvature, by a variable amount, so long sightings cannot by themselves show flatness.",
+      "claimant": {
+        "id": "claimant_encyclopaedia_britannica",
+        "name": "Encyclopaedia Britannica",
+        "kind": "publication",
+        "description": "Article 'Levelling', quoted by Rowbotham himself.",
+        "source": "src_fe_rowbotham_1865"
+      },
+      "madeAt": "1865",
+      "steelman": "Surveyors routinely correct for refraction, which varies with conditions.",
+      "falsifiableBy": "Visibility of distant objects that is unaffected by temperature gradients.",
+      "evidence": [
+        {
+          "id": "fe_claim_refraction_ev1",
+          "sourceId": "src_fe_rowbotham_1865",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Refraction 'may at a mean compensate for about a seventh of the curvature of the earth'. (p. 10)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_rowbotham_icewall",
+      "parentClaimId": "fe_claim_flat",
+      "stance": "supports",
+      "text": "The North is the centre of a plane Earth; the South is a vast circular icy boundary.",
+      "claimant": {
+        "id": "claimant_samuel_birley_rowbotham",
+        "name": "Samuel Birley Rowbotham",
+        "kind": "person",
+        "description": "Zetetic author.",
+        "source": "src_fe_rowbotham_1865"
+      },
+      "madeAt": "1865",
+      "steelman": "Northward travel converges, and early Antarctic navigators reported confused reckoning.",
+      "falsifiableBy": "Short circumnavigations of Antarctica, or a 24-hour Sun in the far south.",
+      "evidence": [
+        {
+          "id": "fe_claim_rowbotham_icewall_ev1",
+          "sourceId": "src_fe_rowbotham_1865",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'the south is the vast icy boundary of the world'. (pp. 20-23)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_hampden_wager",
+      "parentClaimId": "fe_claim_bedford_flat",
+      "stance": "supports",
+      "text": "No one can prove that inland water is convex; Hampden staked 500 pounds on it.",
+      "claimant": {
+        "id": "claimant_john_hampden",
+        "name": "John Hampden",
+        "kind": "person",
+        "description": "Flat-Earth advocate who issued the 1870 wager.",
+        "source": "src_fe_brown_1908"
+      },
+      "madeAt": "1870",
+      "steelman": "A refereed public wager is a fair, falsifiable test.",
+      "falsifiableBy": "An agreed canal survey; in the event, Wallace's.",
+      "evidence": [
+        {
+          "id": "fe_claim_hampden_wager_ev1",
+          "sourceId": "src_fe_brown_1908",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Reported wager: 'the convexity of the surface of any inland water could not be proved'. (p. 789)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_wallace_convex",
+      "parentClaimId": "fe_claim_hampden_wager",
+      "stance": "opposes",
+      "text": "Equal-height markers along six miles of the canal showed the middle one raised, demonstrating convexity.",
+      "claimant": {
+        "id": "claimant_alfred_russel_wallace",
+        "name": "Alfred Russel Wallace",
+        "kind": "person",
+        "description": "Naturalist and trained surveyor.",
+        "source": "src_fe_brown_1908"
+      },
+      "madeAt": "1870",
+      "steelman": "Equal marker heights remove the eye-height error in Rowbotham's set-up.",
+      "falsifiableBy": "The same geometry showing the three marks in line.",
+      "evidence": [
+        {
+          "id": "fe_claim_wallace_convex_ev1",
+          "sourceId": "src_fe_brown_1908",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'An umpire, chosen to settle the difficulty, awarded the money to Wallace.' (p. 789)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_johnson_disc",
+      "parentClaimId": "fe_claim_flat",
+      "stance": "supports",
+      "text": "The Earth is a flat disc with the North Pole at its centre.",
+      "claimant": {
+        "id": "claimant_charles_k_johnson",
+        "name": "Charles K. Johnson",
+        "kind": "person",
+        "description": "International Flat Earth Society president to 2001.",
+        "source": "src_fe_npr_johnson_2001"
+      },
+      "madeAt": "2001",
+      "steelman": "The north-centred plane matches familiar azimuthal maps.",
+      "falsifiableBy": "Southern-hemisphere flight distances far shorter than such a map allows.",
+      "evidence": [
+        {
+          "id": "fe_claim_johnson_disc_ev1",
+          "sourceId": "src_fe_npr_johnson_2001",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'as flat and circular as a phonograph record, with the North Pole right in the middle'. (report)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_nasa_hoax",
+      "parentClaimId": "fe_claim_flat",
+      "stance": "supports",
+      "text": "NASA and space exploration are a government hoax.",
+      "claimant": {
+        "id": "claimant_charles_k_johnson",
+        "name": "Charles K. Johnson",
+        "kind": "person",
+        "description": "Flat Earth Society president.",
+        "source": "src_fe_npr_johnson_2001"
+      },
+      "madeAt": "2001",
+      "steelman": "Most people cannot check space imagery themselves.",
+      "falsifiableBy": "Non-US agency and amateur balloon imagery showing the same curvature.",
+      "evidence": [
+        {
+          "id": "fe_claim_nasa_hoax_ev1",
+          "sourceId": "src_fe_npr_johnson_2001",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Rejected NASA 'as an elaborate hoax perpetrated by the government'. (report)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_sargent_dome",
+      "parentClaimId": "fe_claim_flat",
+      "stance": "supports",
+      "text": "The Earth is an enclosed world under a dome, with the Sun and Moon circling above and Antarctica as an encircling ice wall.",
+      "claimant": {
+        "id": "claimant_mark_sargent",
+        "name": "Mark Sargent",
+        "kind": "person",
+        "description": "Flat-Earth YouTuber featured in Behind the Curve.",
+        "source": "src_fe_newsweek_btc_2019"
+      },
+      "madeAt": "2018",
+      "steelman": "A local circling Sun explains day and night; the wall explains why Antarctica seems inaccessible.",
+      "falsifiableBy": "A 24-hour Sun circling the Antarctic summer sky.",
+      "evidence": [
+        {
+          "id": "fe_claim_sargent_dome_ev1",
+          "sourceId": "src_fe_newsweek_btc_2019",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Newsweek: Antarctica is 'a giant ice wall' in Sargent's view. (paras 4-5)"
+        },
+        {
+          "id": "fe_claim_sargent_dome_ev2",
+          "sourceId": "src_fe_jpost_final_2024",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Campanella observed 24-hour sunlight in Antarctica. (para 1)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_sargent_skyline",
+      "parentClaimId": "fe_claim_long_distance",
+      "stance": "supports",
+      "text": "Seattle skyscrapers visible from Whidbey Island should be hidden by curvature.",
+      "claimant": {
+        "id": "claimant_mark_sargent",
+        "name": "Mark Sargent",
+        "kind": "person",
+        "description": "Flat-Earth YouTuber.",
+        "source": "src_fe_newsweek_btc_2019"
+      },
+      "madeAt": "2018",
+      "steelman": "A sighting anyone can repeat seems more trustworthy than authority.",
+      "falsifiableBy": "Measuring the hidden skyline height against globe predictions that include refraction.",
+      "evidence": [
+        {
+          "id": "fe_claim_sargent_skyline_ev1",
+          "sourceId": "src_fe_newsweek_btc_2019",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'he can see Seattle skyscrapers from his mother's home on Whidbey Island' (paraphrase). (para 3)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_campanella_flat",
+      "parentClaimId": "fe_claim_flat",
+      "stance": "supports",
+      "text": "Everyone intuitively knows the Earth is flat.",
+      "claimant": {
+        "id": "claimant_jeran_campanella",
+        "name": "Jeran Campanella",
+        "kind": "person",
+        "description": "Flat-Earth YouTuber (Jeranism).",
+        "source": "src_fe_newsweek_btc_2019"
+      },
+      "madeAt": "2017",
+      "steelman": "Daily experience gives no sense of curvature or motion.",
+      "falsifiableBy": "His own canal light test.",
+      "evidence": [
+        {
+          "id": "fe_claim_campanella_flat_ev1",
+          "sourceId": "src_fe_newsweek_btc_2019",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "'Deep down inside, I think everybody knows that it's flat'. (Light Experiment)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_light_test",
+      "parentClaimId": "fe_claim_campanella_flat",
+      "stance": "opposes",
+      "text": "In Campanella's own test, a light at hole height was invisible to the camera until it was raised well above head height, as curvature predicts.",
+      "claimant": {
+        "id": "claimant_jeran_campanella",
+        "name": "Jeran Campanella",
+        "kind": "person",
+        "description": "Ran the test shown in Behind the Curve.",
+        "source": "src_fe_newsweek_btc_2019"
+      },
+      "madeAt": "2018",
+      "steelman": "A proponent designed it as a fair test over about 4 miles.",
+      "falsifiableBy": "Repeating it and seeing the light at hole height.",
+      "evidence": [
+        {
+          "id": "fe_claim_light_test_ev1",
+          "sourceId": "src_fe_newsweek_btc_2019",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'Lift up your light, way above your head.' Then: 'That's interesting.' (Light Experiment)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_gyro_drift",
+      "parentClaimId": "fe_claim_flat",
+      "stance": "opposes",
+      "text": "A $20,000 ring-laser gyroscope bought by flat-Earthers registered 15 degrees per hour of drift, the Earth's rotation rate.",
+      "claimant": {
+        "id": "claimant_bob_knodel",
+        "name": "Bob Knodel",
+        "kind": "person",
+        "description": "Flat-Earth YouTube co-host.",
+        "source": "src_fe_newsweek_btc_2019"
+      },
+      "madeAt": "2018",
+      "steelman": "Proponents could argue the gyro senses a rotating sky; Knodel tried refinements.",
+      "falsifiableBy": "A shielded gyro showing no drift, or a drift that does not vary with latitude.",
+      "evidence": [
+        {
+          "id": "fe_claim_gyro_drift_ev1",
+          "sourceId": "src_fe_newsweek_btc_2019",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'we found that we were picking up a drift. A 15 degree per hour drift.' (gyroscope section)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_24h_sun",
+      "parentClaimId": "fe_claim_sargent_dome",
+      "stance": "opposes",
+      "text": "The Antarctic Sun stays up for 24 hours in December, which an ice-wall flat model cannot produce.",
+      "claimant": {
+        "id": "claimant_jeran_campanella",
+        "name": "Jeran Campanella",
+        "kind": "person",
+        "description": "Participant in The Final Experiment.",
+        "source": "src_fe_jpost_final_2024"
+      },
+      "madeAt": "2024",
+      "steelman": "Flat-Earthers had treated the absence of a 24-hour Sun as a decisive test.",
+      "falsifiableBy": "Unedited footage of the Sun setting daily in Antarctic midsummer.",
+      "evidence": [
+        {
+          "id": "fe_claim_24h_sun_ev1",
+          "sourceId": "src_fe_jpost_final_2024",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'I thought there wasn't 24-hour sunlight in Antarctica... But sometimes, you're wrong in life.' (para 1)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_ancient_flat",
+      "parentClaimId": "fe_claim_flat",
+      "stance": "supports",
+      "text": "The Earth is flat and stays still because, like a lid, it rests on the air beneath it.",
+      "claimant": {
+        "id": "claimant_anaxagoras",
+        "name": "Anaxagoras",
+        "kind": "person",
+        "description": "Presocratic philosopher; Aristotle groups him with Anaximenes and Democritus.",
+        "source": "src_fe_aristotle_mit"
+      },
+      "madeAt": "-450",
+      "steelman": "A flat body over trapped air could resist motion; the Sun's setting edge looks straight.",
+      "falsifiableBy": "Curved eclipse shadows and star fields that change with latitude.",
+      "evidence": [
+        {
+          "id": "fe_claim_ancient_flat_ev1",
+          "sourceId": "src_fe_aristotle_mit",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "'Anaximenes and Anaxagoras and Democritus give the flatness of the earth as the cause of its staying still.' (Book II Part 13)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_aristotle_sunset",
+      "parentClaimId": "fe_claim_ancient_flat",
+      "stance": "opposes",
+      "text": "The straight edge at sunset reflects distance and the Earth's size, not flatness.",
+      "claimant": {
+        "id": "claimant_aristotle",
+        "name": "Aristotle",
+        "kind": "person",
+        "description": "Author of On the Heavens.",
+        "source": "src_fe_aristotle_mit"
+      },
+      "madeAt": "-350",
+      "steelman": "A large circle seen locally looks straight.",
+      "falsifiableBy": "A visibly curved horizon over a small area at low altitude.",
+      "evidence": [
+        {
+          "id": "fe_claim_aristotle_sunset_ev1",
+          "sourceId": "src_fe_aristotle_mit",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'they leave out of account the great distance of the sun from the earth and the great size of the circumference'. (Book II Part 13)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_aristotle_eclipse",
+      "parentClaimId": "fe_claim_flat",
+      "stance": "opposes",
+      "text": "The Earth's shadow in lunar eclipses is always curved, so the Earth is spherical.",
+      "claimant": {
+        "id": "claimant_aristotle",
+        "name": "Aristotle",
+        "kind": "person",
+        "description": "Greek philosopher.",
+        "source": "src_fe_aristotle_mit"
+      },
+      "madeAt": "-350",
+      "steelman": "Only a sphere casts a round shadow from every angle.",
+      "falsifiableBy": "An eclipse showing a straight or elliptical shadow edge.",
+      "evidence": [
+        {
+          "id": "fe_claim_aristotle_eclipse_ev1",
+          "sourceId": "src_fe_aristotle_mit",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'in eclipses the outline is always curved'. (Book II Part 14)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_aristotle_stars",
+      "parentClaimId": "fe_claim_flat",
+      "stance": "opposes",
+      "text": "A short move north or south changes which stars are visible, showing a sphere of no great size.",
+      "claimant": {
+        "id": "claimant_aristotle",
+        "name": "Aristotle",
+        "kind": "person",
+        "description": "Greek philosopher.",
+        "source": "src_fe_aristotle_mit"
+      },
+      "madeAt": "-350",
+      "steelman": "On a plane under a distant sky, all observers would see the same stars.",
+      "falsifiableBy": "Identical star fields from Egypt and northern Greece.",
+      "evidence": [
+        {
+          "id": "fe_claim_aristotle_stars_ev1",
+          "sourceId": "src_fe_aristotle_mit",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'some stars seen in Egypt and in the neighbourhood of Cyprus which are not seen in the northerly regions'. (Book II Part 14)"
+        }
+      ]
+    },
+    {
+      "id": "fe_claim_eratosthenes",
+      "parentClaimId": "fe_claim_flat",
+      "stance": "opposes",
+      "text": "Different noon solstice shadows at Syene and Alexandria allow the circumference to be measured, which presupposes a curved Earth.",
+      "claimant": {
+        "id": "claimant_eratosthenes_of_cyrene",
+        "name": "Eratosthenes of Cyrene",
+        "kind": "person",
+        "description": "Third librarian at Alexandria.",
+        "source": "src_fe_mactutor_eratosthenes"
+      },
+      "madeAt": "-240",
+      "steelman": "Parallel sunlight on a curve gives shadow differences proportional to distance.",
+      "falsifiableBy": "Shadow differences across many cities that do not scale with north-south distance.",
+      "evidence": [
+        {
+          "id": "fe_claim_eratosthenes_ev1",
+          "sourceId": "src_fe_mactutor_eratosthenes",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "MacTutor credits the measurement; details truncated in rendering. (Biography)"
+        }
+      ]
+    }
+  ]
+}
