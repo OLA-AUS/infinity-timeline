@@ -1,0 +1,506 @@
+{
+  "bundle": "us-regime-change",
+  "researchedAt": "2026-12-06",
+  "scope": "delta 20e: before-and-after indicators for Iraq and Libya (plus Afghanistan/Syria if opened)",
+  "sources": [
+    {
+      "id": "src_us_wb_le_irq",
+      "title": "Life expectancy at birth, total (years) - Iraq (SP.DYN.LE00.IN), API JSON",
+      "type": "reference_work",
+      "authors": [
+        "World Bank"
+      ],
+      "publisher": "World Bank Open Data (WDI) API",
+      "publishedAt": 2026,
+      "url": "https://api.worldbank.org/v2/country/IRQ/indicator/SP.DYN.LE00.IN?format=json&per_page=70",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; data vintage: lastupdated 2026-11-11. Values 1960-2024; 2025 null."
+    },
+    {
+      "id": "src_us_wb_le_lby",
+      "title": "Life expectancy at birth, total (years) - Libya (SP.DYN.LE00.IN), API JSON",
+      "type": "reference_work",
+      "authors": [
+        "World Bank"
+      ],
+      "publisher": "World Bank Open Data (WDI) API",
+      "publishedAt": 2026,
+      "url": "https://api.worldbank.org/v2/country/LBY/indicator/SP.DYN.LE00.IN?format=json&per_page=70",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; data vintage: lastupdated 2026-11-11. Note 2011=69.95, 2022=74.462, 2023=69.339 as published; source gives no explanation."
+    },
+    {
+      "id": "src_us_wb_u5mr_irq_lby",
+      "title": "Mortality rate, under-5 (per 1,000 live births) - Iraq and Libya (SH.DYN.MORT), API JSON",
+      "type": "reference_work",
+      "authors": [
+        "World Bank"
+      ],
+      "publisher": "World Bank Open Data (WDI) API",
+      "publishedAt": 2026,
+      "url": "https://api.worldbank.org/v2/country/IRQ%3BLBY/indicator/SH.DYN.MORT?format=json&per_page=120&date=1979:2024",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; data vintage: lastupdated 2026-11-11. WDI republishes UN IGME estimates (IGME page itself NOT OPENED). Libya 2023=31.7 is a one-year spike vs 2022=10.4 and 2024=9.8; the API gives no reason."
+    },
+    {
+      "id": "src_us_wb_u5mr_afg_syr",
+      "title": "Mortality rate, under-5 (per 1,000 live births) - Afghanistan and Syria (SH.DYN.MORT), API JSON",
+      "type": "reference_work",
+      "authors": [
+        "World Bank"
+      ],
+      "publisher": "World Bank Open Data (WDI) API",
+      "publishedAt": 2026,
+      "url": "https://api.worldbank.org/v2/country/AFG%3BSYR/indicator/SH.DYN.MORT?format=json&per_page=60&date=2000:2024",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; data vintage: lastupdated 2026-11-11."
+    },
+    {
+      "id": "src_us_wb_gdppc_4c",
+      "title": "GDP per capita (current US$) - Iraq, Libya, Afghanistan, Syria (NY.GDP.PCAP.CD), API JSON",
+      "type": "reference_work",
+      "authors": [
+        "World Bank"
+      ],
+      "publisher": "World Bank Open Data (WDI) API",
+      "publishedAt": 2026,
+      "url": "https://api.worldbank.org/v2/country/IRQ%3BLBY%3BAFG%3BSYR/indicator/NY.GDP.PCAP.CD?format=json&per_page=200&date=1990:2024",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; data vintage: lastupdated 2026-11-11. Current US$, so exchange-rate and oil-price swings dominate; Iraq 1991=22.95 and 1992=30.25 as published. Afghanistan 1990-1999 null; Syria 2023-2024 null."
+    },
+    {
+      "id": "src_us_wb_gni_atlas_lby_irq",
+      "title": "GNI per capita, Atlas method (current US$) - Libya and Iraq (NY.GNP.PCAP.CD), API JSON",
+      "type": "reference_work",
+      "authors": [
+        "World Bank"
+      ],
+      "publisher": "World Bank Open Data (WDI) API",
+      "publishedAt": 2026,
+      "url": "https://api.worldbank.org/v2/country/LBY%3BIRQ/indicator/NY.GNP.PCAP.CD?format=json&per_page=60&date=2000:2024",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; data vintage: lastupdated 2026-11-11. Used to re-check the FAC income figures: Libya 2010=11550, 2014=9130."
+    },
+    {
+      "id": "src_us_undp_hdr25_t2",
+      "title": "Human Development Report 2025, Statistical Annex Table 2: Human Development Index trends, 1990-2023",
+      "type": "reference_work",
+      "authors": [
+        "UNDP Human Development Report Office"
+      ],
+      "publisher": "United Nations Development Programme",
+      "publishedAt": 2025,
+      "url": "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Trends_Table.pdf",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; data vintage HDR 2025 (values to 2023, back-calculated with consistent data). Table says use it for HDI values comparable across years. HDR25 ranks: Libya 115, Iraq 126, Syria 162, Afghanistan 181."
+    },
+    {
+      "id": "src_us_dyson_cetorelli_2017",
+      "title": "Changing views on child mortality and economic sanctions in Iraq: a history of lies, damned lies and statistics",
+      "type": "peer_reviewed",
+      "authors": [
+        "Tim Dyson",
+        "Valeria Cetorelli"
+      ],
+      "publisher": "BMJ Global Health 2(2):e000311 (via PubMed Central PMC5717930)",
+      "publishedAt": 2017,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5717930/",
+      "isbn": null,
+      "doi": "10.1136/bmjgh-2017-000311",
+      "funders": [],
+      "notes": "Opened full text. Funding statement not seen in opened portion. Reports IST 1991, FAO/Zaidi-Fawzi 1995, ICMMS 1999, ILCS 2004, MICS 2006/2011 figures."
+    },
+    {
+      "id": "src_us_ibc_database",
+      "title": "Iraq Body Count database: documented civilian deaths from violence, monthly table 2003 onwards",
+      "type": "reference_work",
+      "authors": [
+        "Iraq Body Count"
+      ],
+      "publisher": "Iraq Body Count",
+      "publishedAt": 2026,
+      "url": "https://www.iraqbodycount.org/database/",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened. Headline 200,065-226,628 documented civilian deaths from violence; full analysis to 28 Feb 2017, preliminary monthly data after. Donation-funded per its appeal banner; detailed funding page NOT OPENED."
+    },
+    {
+      "id": "src_us_fh_irq_2025",
+      "title": "Iraq: Freedom in the World 2025 Country Report",
+      "type": "reference_work",
+      "authors": [
+        "Freedom House"
+      ],
+      "publisher": "Freedom House",
+      "publishedAt": 2025,
+      "url": "https://freedomhouse.org/country/iraq/freedom-world/2025",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened. 31/100 Not Free (PR 16/40, CL 15/60); last year's score 30. Page states Freedom in the World is funded by nongovernmental sources (2025 edition, after US aid freeze)."
+    },
+    {
+      "id": "src_us_fh_lby_2025",
+      "title": "Libya: Freedom in the World 2025 Country Report",
+      "type": "reference_work",
+      "authors": [
+        "Freedom House"
+      ],
+      "publisher": "Freedom House",
+      "publishedAt": 2025,
+      "url": "https://freedomhouse.org/country/libya/freedom-world/2025",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened. 10/100 Not Free (PR 2/40, CL 8/60); last year's score 9. Same nongovernmental-funding statement for the FIW report."
+    },
+    {
+      "id": "src_us_vdem_funders",
+      "title": "Funders - V-Dem",
+      "type": "primary_document",
+      "authors": [
+        "V-Dem Institute"
+      ],
+      "publisher": "V-Dem Institute, University of Gothenburg",
+      "publishedAt": null,
+      "url": "https://v-dem.net/funders.html",
+      "isbn": null,
+      "doi": null,
+      "funders": [
+        "University of Gothenburg",
+        "Riksbankens Jubileumsfond",
+        "European Research Council",
+        "Knut and Alice Wallenberg Foundation",
+        "Swedish Research Council",
+        "National Science Foundation",
+        "Volkswagen Stiftung",
+        "Kellogg Institute, University of Notre Dame"
+      ],
+      "notes": "Opened (list truncated in our fetch). V-Dem country scores for Iraq/Libya NOT OPENED."
+    },
+    {
+      "id": "src_us_ab_irq_2024",
+      "title": "Amid Persistent Challenges, Iraqis Express Cautious Optimism in Latest Survey",
+      "type": "primary_document",
+      "authors": [
+        "Arab Barometer"
+      ],
+      "publisher": "Arab Barometer",
+      "publishedAt": 2024,
+      "url": "https://www.arabbarometer.org/media-news/amid-persistent-challenges-iraqis-express-cautious-optimism-in-latest-survey/",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened. Wave VIII Iraq, fieldwork 13 May-19 Jul 2024, n=2,408, face-to-face, MOE +/-2, by IIACSS; Duhok excluded."
+    },
+    {
+      "id": "src_us_ab_irq_pulse_2023",
+      "title": "Iraq's Pulse Twenty Years After The Invasion",
+      "type": "journalism",
+      "authors": [
+        "Michael Robbins"
+      ],
+      "publisher": "Arab Barometer (Arab Pulse blog)",
+      "publishedAt": 2023,
+      "url": "https://www.arabbarometer.org/2023/03/12780/",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened. Trend figures across Arab Barometer waves 2011-2022 for Iraq."
+    },
+    {
+      "id": "src_us_ab_lby_2023",
+      "title": "UN Envoy to Libya proposes a new initiative, what do Libyans want?",
+      "type": "journalism",
+      "authors": [
+        "Arab Barometer"
+      ],
+      "publisher": "Arab Barometer (Arab Pulse blog)",
+      "publishedAt": 2023,
+      "url": "https://www.arabbarometer.org/2023/03/un-envoy-to-libya-proposes-a-new-initiative-what-do-libyans-think/",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened. Reports Wave VII Libya, fieldwork Feb-Apr 2022."
+    },
+    {
+      "id": "src_us_britannica_afghan_war",
+      "title": "Afghanistan War",
+      "type": "reference_work",
+      "authors": [
+        "Encyclopaedia Britannica"
+      ],
+      "publisher": "Encyclopaedia Britannica",
+      "publishedAt": null,
+      "url": "https://www.britannica.com/event/Afghanistan-War",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened 6 Dec 2026 by the coding chat. The air campaign began on 7 Oct 2001; the US-British campaign toppled the Taliban within about two months; the US/NATO combat mission formally ended in December 2014."
+    }
+  ],
+  "events": [
+    {
+      "id": "us_ind_zaidi_lancet_1995",
+      "title": "Lancet letter by Zaidi and Smith Fawzi estimates 567,000 Iraqi child deaths from sanctions",
+      "summary": "A 1995 letter reporting an FAO survey in Baghdad gave under-5 mortality rising from 33 to around 245 per 1,000 and estimated 567,000 child deaths from sanctions. A 1997 follow-up letter reported many deaths were not confirmed on reinterview.",
+      "field": "medicine",
+      "kind": "release",
+      "sources": [
+        "src_us_dyson_cetorelli_2017"
+      ],
+      "wikidata": null,
+      "date": {
+        "earliest": "1995-01-01",
+        "latest": "1995-12-31",
+        "precision": "year"
+      },
+      "end": null,
+      "dateNote": null,
+      "place": null,
+      "tags": [
+        "indicators"
+      ]
+    },
+    {
+      "id": "us_ind_unicef_icmms_1999",
+      "title": "UNICEF releases preliminary Iraq Child and Maternal Mortality Survey (ICMMS) findings",
+      "summary": "UNICEF released preliminary ICMMS findings indicating children in centre/south Iraq were dying at over twice the rate of 10 years earlier. Its Executive Director said there would have been 500,000 fewer child deaths in 1991-1998 had 1980s declines continued.",
+      "field": "medicine",
+      "kind": "release",
+      "sources": [
+        "src_us_dyson_cetorelli_2017"
+      ],
+      "wikidata": null,
+      "date": {
+        "earliest": "1999-08-01",
+        "latest": "1999-08-31",
+        "precision": "month"
+      },
+      "end": null,
+      "dateNote": null,
+      "place": null,
+      "tags": [
+        "indicators"
+      ]
+    },
+    {
+      "id": "us_ind_dyson_bmj_2017",
+      "title": "Dyson and Cetorelli argue the 1999 Iraq child-mortality survey was manipulated",
+      "summary": "In BMJ Global Health, Dyson and Cetorelli argued that post-2003 surveys (ILCS 2004, MICS 2006, MICS 2011) show no huge rise in under-5 mortality after 1990. They concluded Saddam Hussein's government manipulated the 1999 ICMMS.",
+      "field": "medicine",
+      "kind": "release",
+      "sources": [
+        "src_us_dyson_cetorelli_2017"
+      ],
+      "wikidata": null,
+      "date": {
+        "earliest": "2017-07-24",
+        "latest": "2017-07-24",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": null,
+      "place": null,
+      "tags": [
+        "indicators"
+      ]
+    },
+    {
+      "id": "us_ind_ab_iraq_wave8_2024",
+      "title": "Arab Barometer releases Wave VIII Iraq findings",
+      "summary": "Arab Barometer released its Wave VIII Iraq survey (n=2,408, fieldwork May-July 2024), reporting trust in government at 34%, up 8 points since 2022. Armed forces (77%) and police (71%) were the only institutions with widespread confidence.",
+      "field": "politics",
+      "kind": "release",
+      "sources": [
+        "src_us_ab_irq_2024"
+      ],
+      "wikidata": null,
+      "date": {
+        "earliest": "2024-12-13",
+        "latest": "2024-12-13",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": null,
+      "place": null,
+      "tags": [
+        "indicators"
+      ]
+    },
+    {
+      "id": "us_afghanistan_war_begins_2001",
+      "title": "War in Afghanistan begins with a US-British air campaign",
+      "summary": "Triggered by the September 11 attacks, a US-British air campaign began on 7 October 2001 and toppled the Taliban within about two months. The US and NATO combat mission formally ended in December 2014; US forces left in August 2021 (not yet sourced here).",
+      "field": "politics",
+      "kind": "conflict",
+      "date": {
+        "earliest": "2001-10-07",
+        "latest": "2001-10-07",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": null,
+      "place": "Afghanistan",
+      "wikidata": "Q182865",
+      "sources": [
+        "src_us_britannica_afghan_war"
+      ],
+      "tags": [
+        "afghanistan",
+        "us-direct-action"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "us_ind_unicef_icmms_1999",
+      "to": "us_ind_dyson_bmj_2017",
+      "type": "response_to",
+      "note": "Dyson and Cetorelli re-examine the ICMMS results against later surveys.",
+      "sources": [
+        "src_us_dyson_cetorelli_2017"
+      ]
+    },
+    {
+      "from": "us_ind_zaidi_lancet_1995",
+      "to": "us_ind_dyson_bmj_2017",
+      "type": "response_to",
+      "note": "Dyson and Cetorelli review the 1995 letter and its 1997 partial withdrawal.",
+      "sources": [
+        "src_us_dyson_cetorelli_2017"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "us_country_indicators",
+      "title": "Country before-and-after indicator releases (Iraq, Libya, Afghanistan, Syria)",
+      "description": "Discrete data releases and findings used to compare conditions under the former leader with the period since.",
+      "eventIds": [
+        "us_ind_zaidi_lancet_1995",
+        "us_ind_unicef_icmms_1999",
+        "us_ind_dyson_bmj_2017",
+        "us_ind_ab_iraq_wave8_2024"
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "us_topic_afghanistan_after_2001",
+      "title": "Were Afghans better or worse off during 2001–2021 and since?",
+      "summary": "World Bank WDI data show Afghanistan's under-5 mortality falling from 131.7 per 1,000 (2000) to 60.7 (2020) and 53 (2024); GDP per capita was 510.79 US$ in 2020 and 357.26 in 2022. UNDP HDR 2025 gives HDI 0.351 (2000), 0.501 (2020), 0.486 (2021), 0.496 (2023).",
+      "question": "Did living conditions in Afghanistan improve during the 2001–2021 US presence, and what happened after 2021?",
+      "eventIds": [
+        "us_afghanistan_war_begins_2001"
+      ]
+    },
+    {
+      "id": "us_topic_syria_war",
+      "title": "How did Syrians' living conditions change before and during the war since 2011?",
+      "summary": "UNDP HDR 2025 gives Syria's HDI as 0.669 in 2010, 0.549 in 2015 and 0.564 in 2023. World Bank WDI gives GDP per capita of 2,730.61 US$ (2010) and 593.91 (2020), and under-5 mortality of 18.8 (2010), 37.1 (2015) and 18.4 (2024).",
+      "question": "How did Syrians' living conditions change from before the 2011 uprising through the war?",
+      "eventIds": [
+        "syria_protests_begin"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "us_claim_afg_mixed_record",
+      "topicId": "us_topic_afghanistan_after_2001",
+      "parentClaimId": null,
+      "stance": null,
+      "text": "Afghanistan's under-5 mortality fell from 131.7 per 1,000 in 2000 to 60.7 in 2020 and kept falling to 53 in 2024, while GDP per capita dropped from 510.79 US$ (2020) to 357.26 (2022).",
+      "claimant": {
+        "name": "World Bank",
+        "kind": "organization",
+        "wikidata": null,
+        "description": "World Development Indicators",
+        "source": "src_us_wb_u5mr_afg_syr"
+      },
+      "madeAt": 2026,
+      "steelman": "The same-source series show strong child-survival gains through 2001-2021 and a sharp income contraction after 2021, alongside a dip in HDI to 0.486 in 2021.",
+      "falsifiableBy": "Revised IGME/WDI estimates showing no child-mortality decline in 2001-2020, or a rise after 2021.",
+      "evidence": [
+        {
+          "sourceId": "src_us_wb_u5mr_afg_syr",
+          "direction": "for",
+          "relevance": 0.8,
+          "locator": "AFG 2000-2024",
+          "note": "2005=109.3, 2010=88, 2015=71.9, 2022=56.8."
+        },
+        {
+          "sourceId": "src_us_wb_gdppc_4c",
+          "direction": "for",
+          "relevance": 0.7,
+          "locator": "AFG 2000-2024",
+          "note": "2000=174.93, 2010=560.62, 2020=510.79, 2021=356.50, 2022=357.26, 2024=416.87."
+        },
+        {
+          "sourceId": "src_us_undp_hdr25_t2",
+          "direction": "for",
+          "relevance": 0.6,
+          "locator": "Table 2, row 181 Afghanistan",
+          "note": "2000=0.351, 2010=0.465, 2020=0.501, 2021=0.486, 2023=0.496."
+        }
+      ]
+    },
+    {
+      "id": "us_claim_undp_syr_hdi_drop",
+      "topicId": "us_topic_syria_war",
+      "parentClaimId": null,
+      "stance": null,
+      "text": "Syria's HDI fell from 0.669 in 2010 to 0.549 in 2015 and was 0.564 in 2023, giving 2010-2023 average annual growth of -1.30%.",
+      "claimant": {
+        "name": "United Nations Development Programme",
+        "kind": "organization",
+        "wikidata": null,
+        "description": "Human Development Report Office, HDR 2025 Table 2",
+        "source": "src_us_undp_hdr25_t2"
+      },
+      "madeAt": 2025,
+      "steelman": "World Bank data from a separate source move the same way: GDP per capita 2,730.61 US$ (2010) to 593.91 (2020), and under-5 mortality 18.8 (2010) to 37.1 (2015).",
+      "falsifiableBy": "Revised series showing Syria's 2015-2023 HDI at or above 2010 levels.",
+      "evidence": [
+        {
+          "sourceId": "src_us_undp_hdr25_t2",
+          "direction": "for",
+          "relevance": 0.85,
+          "locator": "Table 2, row 162 Syrian Arab Republic",
+          "note": "1990=0.572, 2000=0.594, 2010=0.669, 2015=0.549, 2020=0.570, 2023=0.564."
+        },
+        {
+          "sourceId": "src_us_wb_gdppc_4c",
+          "direction": "for",
+          "relevance": 0.6,
+          "locator": "SYR 2010-2022",
+          "note": "2010=2730.61, 2015=847.73, 2020=593.91, 2022=1056.78."
+        },
+        {
+          "sourceId": "src_us_wb_u5mr_afg_syr",
+          "direction": "for",
+          "relevance": 0.5,
+          "locator": "SYR 2010-2024",
+          "note": "U5MR 2010=18.8, 2015=37.1, 2020=21.9, 2024=18.4."
+        }
+      ]
+    }
+  ],
+  "openQuestions": []
+}

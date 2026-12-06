@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_me_beirut_bombing_1983",
+  "title": "Suicide bombing in Beirut kills 241 US service members",
+  "summary": "In 1983 a suicide bombing in Beirut killed 241 US military personnel; the 9/11 Commission calls them Marines, while a State Department statement by Secretary Blinken (23 Oct 2023) gives 220 Marines, 18 sailors and three soldiers. Bin Ladin's 1996 fatwa later praised the attack.",
+  "field": "politics",
+  "date": {
+    "earliest": 1983.808219,
+    "latest": 1983.810959,
+    "best": 1983.809589,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_911_ch2"
+    ]
+  },
+  "topicIds": [
+    "us_topic_why_mideast"
+  ],
+  "links": [
+    {
+      "to": "us_me_binladin_fatwa_1996",
+      "type": "led_to",
+      "note": "Weak link: the 1996 fatwa praised the 1983 Beirut bombing as a precedent; this does not show it caused the fatwa.",
+      "sources": [
+        "src_us_911_ch2"
+      ]
+    }
+  ],
+  "place": "Beirut, Lebanon",
+  "dateNote": "23 Oct 1983 (standard record, also in Blinken's 2023 statement); the opened 9/11 Commission chapter gives the year.",
+  "tags": [
+    "lebanon",
+    "terrorism"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

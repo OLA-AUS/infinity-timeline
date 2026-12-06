@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_me_eisenhower_doctrine_1957",
+  "title": "Eisenhower Doctrine announced",
+  "summary": "In January 1957 Eisenhower announced a doctrine offering US economic or military aid to states facing aggression from any nation 'controlled by international communism'; Congress approved it in March 1957.",
+  "field": "politics",
+  "date": {
+    "earliest": 1957.010959,
+    "latest": 1957.013699,
+    "best": 1957.012329,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_hso_eisenhower"
+    ]
+  },
+  "topicIds": [
+    "us_topic_why_mideast"
+  ],
+  "links": [
+    {
+      "to": "us_me_lebanon_1958",
+      "type": "led_to",
+      "note": "The State Department historian calls Lebanon 1958 the first real test of the doctrine, though Eisenhower never directly invoked it.",
+      "sources": [
+        "src_us_hso_eisenhower"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "Special Message to Congress, 5 Jan 1957 (Public Papers of the Presidents); the opened page gives January 1957.",
+  "tags": [
+    "cold_war",
+    "doctrine"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

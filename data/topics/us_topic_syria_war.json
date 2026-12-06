@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "us_topic_syria_war",
+  "title": "How did Syrians' living conditions change before and during the war since 2011?",
+  "question": "How did Syrians' living conditions change from before the 2011 uprising through the war?",
+  "summary": "UNDP HDR 2025 gives Syria's HDI as 0.669 in 2010, 0.549 in 2015 and 0.564 in 2023. World Bank WDI gives GDP per capita of 2,730.61 US$ (2010) and 593.91 (2020), and under-5 mortality of 18.8 (2010), 37.1 (2015) and 18.4 (2024).",
+  "eventIds": [
+    "syria_protests_begin"
+  ],
+  "claims": [
+    {
+      "id": "us_claim_undp_syr_hdi_drop",
+      "text": "Syria's HDI fell from 0.669 in 2010 to 0.549 in 2015 and was 0.564 in 2023, giving 2010-2023 average annual growth of -1.30%.",
+      "claimant": {
+        "id": "claimant_united_nations_development_programme",
+        "name": "United Nations Development Programme",
+        "kind": "institution",
+        "description": "Human Development Report Office, HDR 2025 Table 2",
+        "source": "src_us_undp_hdr25_t2"
+      },
+      "madeAt": 2025,
+      "steelman": "World Bank data from a separate source move the same way: GDP per capita 2,730.61 US$ (2010) to 593.91 (2020), and under-5 mortality 18.8 (2010) to 37.1 (2015).",
+      "falsifiableBy": "Revised series showing Syria's 2015-2023 HDI at or above 2010 levels.",
+      "evidence": [
+        {
+          "id": "us_claim_undp_syr_hdi_drop_ev1",
+          "sourceId": "src_us_undp_hdr25_t2",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "1990=0.572, 2000=0.594, 2010=0.669, 2015=0.549, 2020=0.570, 2023=0.564. (Table 2, row 162 Syrian Arab Republic)"
+        },
+        {
+          "id": "us_claim_undp_syr_hdi_drop_ev2",
+          "sourceId": "src_us_wb_gdppc_4c",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "2010=2730.61, 2015=847.73, 2020=593.91, 2022=1056.78. (SYR 2010-2022)"
+        },
+        {
+          "id": "us_claim_undp_syr_hdi_drop_ev3",
+          "sourceId": "src_us_wb_u5mr_afg_syr",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "U5MR 2010=18.8, 2015=37.1, 2020=21.9, 2024=18.4. (SYR 2010-2024)"
+        }
+      ]
+    }
+  ]
+}

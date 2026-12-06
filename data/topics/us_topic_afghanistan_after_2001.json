@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "us_topic_afghanistan_after_2001",
+  "title": "Were Afghans better or worse off during 2001–2021 and since?",
+  "question": "Did living conditions in Afghanistan improve during the 2001–2021 US presence, and what happened after 2021?",
+  "summary": "World Bank WDI data show Afghanistan's under-5 mortality falling from 131.7 per 1,000 (2000) to 60.7 (2020) and 53 (2024); GDP per capita was 510.79 US$ in 2020 and 357.26 in 2022. UNDP HDR 2025 gives HDI 0.351 (2000), 0.501 (2020), 0.486 (2021), 0.496 (2023).",
+  "eventIds": [
+    "us_afghanistan_war_begins_2001"
+  ],
+  "claims": [
+    {
+      "id": "us_claim_afg_mixed_record",
+      "text": "Afghanistan's under-5 mortality fell from 131.7 per 1,000 in 2000 to 60.7 in 2020 and kept falling to 53 in 2024, while GDP per capita dropped from 510.79 US$ (2020) to 357.26 (2022).",
+      "claimant": {
+        "id": "claimant_world_bank",
+        "name": "World Bank",
+        "kind": "institution",
+        "description": "World Development Indicators",
+        "source": "src_us_wb_u5mr_afg_syr"
+      },
+      "madeAt": 2026,
+      "steelman": "The same-source series show strong child-survival gains through 2001-2021 and a sharp income contraction after 2021, alongside a dip in HDI to 0.486 in 2021.",
+      "falsifiableBy": "Revised IGME/WDI estimates showing no child-mortality decline in 2001-2020, or a rise after 2021.",
+      "evidence": [
+        {
+          "id": "us_claim_afg_mixed_record_ev1",
+          "sourceId": "src_us_wb_u5mr_afg_syr",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "2005=109.3, 2010=88, 2015=71.9, 2022=56.8. (AFG 2000-2024)"
+        },
+        {
+          "id": "us_claim_afg_mixed_record_ev2",
+          "sourceId": "src_us_wb_gdppc_4c",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "2000=174.93, 2010=560.62, 2020=510.79, 2021=356.50, 2022=357.26, 2024=416.87. (AFG 2000-2024)"
+        },
+        {
+          "id": "us_claim_afg_mixed_record_ev3",
+          "sourceId": "src_us_undp_hdr25_t2",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "2000=0.351, 2010=0.465, 2020=0.501, 2021=0.486, 2023=0.496. (Table 2, row 181 Afghanistan)"
+        }
+      ]
+    }
+  ]
+}

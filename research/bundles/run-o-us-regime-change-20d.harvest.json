@@ -1,0 +1,903 @@
+{
+  "bundle": "us-regime-change",
+  "researchedAt": "2026-12-06",
+  "scope": "delta 20d: why the US is so involved in Middle East instability: explanations, turning points, costs",
+  "sources": [
+    {
+      "id": "src_us_sipri_fs_2026",
+      "title": "Trends in International Arms Transfers, 2025 (SIPRI Fact Sheet, March 2026)",
+      "type": "reference_work",
+      "authors": [
+        "Mathew George",
+        "Katarina Djokic",
+        "Zain Hussain",
+        "Pieter D. Wezeman",
+        "Siemon T. Wezeman"
+      ],
+      "publisher": "Stockholm International Peace Research Institute",
+      "publishedAt": 2026,
+      "url": "https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-international-arms-transfers-2025",
+      "isbn": null,
+      "doi": "10.55163/OSMS3959",
+      "funders": [],
+      "notes": "Opened; summary and key facts rendered. Data from SIPRI Arms Transfers Database as of 9 March 2026. SIPRI funding page not opened."
+    },
+    {
+      "id": "src_us_hso_eisenhower",
+      "title": "The Eisenhower Doctrine, 1957 (Milestones in the History of U.S. Foreign Relations)",
+      "type": "reference_work",
+      "authors": [],
+      "publisher": "Office of the Historian, U.S. Department of State",
+      "publishedAt": null,
+      "url": "https://history.state.gov/milestones/1953-1960/eisenhower-doctrine",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened. The page notes the Milestones series is retired and no longer maintained."
+    },
+    {
+      "id": "src_us_frus_quincy",
+      "title": "Memorandum of Conversation Between the King of Saudi Arabia (Abdul Aziz Al Saud) and President Roosevelt, February 14, 1945, Aboard the U.S.S. Quincy (FRUS 1945, vol. VIII, doc. 2)",
+      "type": "primary_document",
+      "authors": [
+        "U.S. Department of State"
+      ],
+      "publisher": "Office of the Historian, U.S. Department of State",
+      "publishedAt": 1945,
+      "url": "https://history.state.gov/historicaldocuments/frus1945v08/d2",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened. publishedAt is the document date; the FRUS volume was published later. Rendered text covers the Palestine and refugee discussion."
+    },
+    {
+      "id": "src_us_gao_1979",
+      "title": "The U.S.-Saudi Arabian Joint Commission on Economic Cooperation (ID-79-7)",
+      "type": "primary_document",
+      "authors": [
+        "Comptroller General of the United States"
+      ],
+      "publisher": "U.S. General Accounting Office",
+      "publishedAt": 1979,
+      "url": "https://www.gao.gov/assets/id-79-7.pdf",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; report dated 22 March 1979, addressed to Rep. Lee H. Hamilton."
+    },
+    {
+      "id": "src_us_eia_2021",
+      "title": "EIA forecasts the U.S. will import more petroleum than it exports in 2021 and 2022",
+      "type": "reference_work",
+      "authors": [
+        "U.S. Energy Information Administration"
+      ],
+      "publisher": "U.S. Energy Information Administration (Today in Energy)",
+      "publishedAt": 2021,
+      "url": "https://www.eia.gov/todayinEnergy/detail.php?id=46776",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; dated 17 February 2021; based on the February 2021 Short-Term Energy Outlook."
+    },
+    {
+      "id": "src_us_911_ch2",
+      "title": "The 9/11 Commission Report, Chapter 2: The Foundation of the New Terrorism",
+      "type": "primary_document",
+      "authors": [
+        "National Commission on Terrorist Attacks Upon the United States"
+      ],
+      "publisher": "National Commission on Terrorist Attacks Upon the United States",
+      "publishedAt": 2004,
+      "url": "https://www.9-11commission.gov/report/911Report_Ch2.htm",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; sections 2.1 and 2.2 rendered."
+    },
+    {
+      "id": "src_us_bush_ned_2003",
+      "title": "President Bush Discusses Freedom in Iraq and Middle East: Remarks at the 20th Anniversary of the National Endowment for Democracy",
+      "type": "primary_document",
+      "authors": [
+        "George W. Bush"
+      ],
+      "publisher": "The White House (George W. Bush archives)",
+      "publishedAt": 2003,
+      "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2003/11/text/20031106-2.html",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; dated 6 November 2003. The rendered text stops before the Middle East section; the page description quotes the Iraq line."
+    },
+    {
+      "id": "src_us_chomsky_stability",
+      "title": "Stability (excerpted from Fateful Triangle, updated edition)",
+      "type": "book",
+      "authors": [
+        "Noam Chomsky"
+      ],
+      "publisher": "chomsky.info (excerpt of Fateful Triangle)",
+      "publishedAt": 1999,
+      "url": "https://chomsky.info/fateful02/",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; the excerpt is dated 1999 on the page."
+    },
+    {
+      "id": "src_us_cow_overview",
+      "title": "OVERVIEW: The True Costs of the Post-9/11 Wars",
+      "type": "reference_work",
+      "authors": [
+        "Costs of War Project"
+      ],
+      "publisher": "Costs of War Project, Watson School of International and Public Affairs, Brown University",
+      "publishedAt": 2026,
+      "url": "https://costsofwar.watson.brown.edu/paper/overview",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; page dated 2 September 2026. The funders page did not render (see openQuestions)."
+    },
+    {
+      "id": "src_us_cow_findings",
+      "title": "Findings",
+      "type": "reference_work",
+      "authors": [
+        "Costs of War Project"
+      ],
+      "publisher": "Costs of War Project, Watson School of International and Public Affairs, Brown University",
+      "publishedAt": 2026,
+      "url": "https://costsofwar.watson.brown.edu/findings",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened; the Recent Findings list rendered and includes data as of 18 May 2026."
+    }
+  ],
+  "events": [
+    {
+      "id": "us_me_eisenhower_doctrine_1957",
+      "title": "Eisenhower Doctrine announced",
+      "summary": "In January 1957 Eisenhower announced a doctrine offering US economic or military aid to states facing aggression from any nation 'controlled by international communism'; Congress approved it in March 1957.",
+      "field": "politics",
+      "kind": "milestone",
+      "date": {
+        "earliest": "1957-01-05",
+        "latest": "1957-01-05",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "Special Message to Congress, 5 Jan 1957 (Public Papers of the Presidents); the opened page gives January 1957.",
+      "place": "Washington, D.C., United States",
+      "wikidata": null,
+      "sources": [
+        "src_us_hso_eisenhower"
+      ],
+      "tags": [
+        "cold_war",
+        "doctrine"
+      ]
+    },
+    {
+      "id": "us_me_lebanon_1958",
+      "title": "US troops sent to Lebanon",
+      "summary": "In 1958 Eisenhower sent US troops into Lebanon at President Camille Chamoun's request. The State Department historian calls it the first real test of the Eisenhower Doctrine.",
+      "field": "politics",
+      "kind": "conflict",
+      "date": {
+        "earliest": "1958-07-15",
+        "latest": "1958-07-15",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "US Marines landed on 15 Jul 1958 (standard record); the opened page gives the year.",
+      "place": "Lebanon",
+      "wikidata": null,
+      "sources": [
+        "src_us_hso_eisenhower"
+      ],
+      "tags": [
+        "cold_war",
+        "intervention"
+      ]
+    },
+    {
+      "id": "us_me_joint_commission_1974",
+      "title": "US-Saudi Joint Commission on Economic Cooperation established",
+      "summary": "In June 1974, after the Arab oil embargo and price increases, the United States and Saudi Arabia set up a Joint Commission on Economic Cooperation. GAO said it would foster political ties and recycle petrodollars.",
+      "field": "economics",
+      "kind": "founding",
+      "date": {
+        "earliest": "1974-06-01",
+        "latest": "1974-06-30",
+        "precision": "month"
+      },
+      "end": null,
+      "dateNote": "GAO gives June 1974; the 8 June Joint Statement date was seen only in unopened archive listings.",
+      "place": "Washington, D.C., United States",
+      "wikidata": null,
+      "sources": [
+        "src_us_gao_1979"
+      ],
+      "tags": [
+        "oil",
+        "petrodollar",
+        "saudi"
+      ]
+    },
+    {
+      "id": "us_me_beirut_bombing_1983",
+      "title": "Suicide bombing in Beirut kills 241 US service members",
+      "summary": "In 1983 a suicide bombing in Beirut killed 241 US military personnel; the 9/11 Commission calls them Marines, while a State Department statement by Secretary Blinken (23 Oct 2023) gives 220 Marines, 18 sailors and three soldiers. Bin Ladin's 1996 fatwa later praised the attack.",
+      "field": "politics",
+      "kind": "conflict",
+      "date": {
+        "earliest": "1983-10-23",
+        "latest": "1983-10-23",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "23 Oct 1983 (standard record, also in Blinken's 2023 statement); the opened 9/11 Commission chapter gives the year.",
+      "place": "Beirut, Lebanon",
+      "wikidata": null,
+      "sources": [
+        "src_us_911_ch2"
+      ],
+      "tags": [
+        "lebanon",
+        "terrorism"
+      ]
+    },
+    {
+      "id": "us_me_binladin_fatwa_1996",
+      "title": "Bin Ladin's 1996 fatwa against US troops in Saudi Arabia",
+      "summary": "In August 1996 Bin Ladin issued a self-styled fatwa calling on Muslims to drive American soldiers out of Saudi Arabia.",
+      "field": "politics",
+      "kind": "other",
+      "date": {
+        "earliest": "1996-08-01",
+        "latest": "1996-08-31",
+        "precision": "month"
+      },
+      "end": null,
+      "dateNote": null,
+      "place": "Afghanistan",
+      "wikidata": null,
+      "sources": [
+        "src_us_911_ch2"
+      ],
+      "tags": [
+        "al_qaeda",
+        "grievances"
+      ]
+    },
+    {
+      "id": "us_me_binladin_fatwa_1998",
+      "title": "World Islamic Front fatwa calling for the killing of Americans",
+      "summary": "In February 1998 Bin Ladin and Ayman al Zawahiri had a London Arabic newspaper publish a 'World Islamic Front' fatwa calling for the murder of Americans anywhere. The Commission notes that none of the signatories were scholars of Islamic law.",
+      "field": "politics",
+      "kind": "other",
+      "date": {
+        "earliest": "1998-02-01",
+        "latest": "1998-02-28",
+        "precision": "month"
+      },
+      "end": null,
+      "dateNote": null,
+      "place": "Afghanistan; published in London",
+      "wikidata": null,
+      "sources": [
+        "src_us_911_ch2"
+      ],
+      "tags": [
+        "al_qaeda",
+        "terrorism"
+      ]
+    },
+    {
+      "id": "us_me_bush_ned_2003",
+      "title": "Bush's National Endowment for Democracy speech on Middle East freedom",
+      "summary": "On 6 November 2003, at the National Endowment for Democracy's 20th anniversary, Bush said a free Iraq would be 'a watershed event in the global democratic revolution'.",
+      "field": "politics",
+      "kind": "milestone",
+      "date": {
+        "earliest": "2003-11-06",
+        "latest": "2003-11-06",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": null,
+      "place": "U.S. Chamber of Commerce, Washington, D.C., United States",
+      "wikidata": null,
+      "sources": [
+        "src_us_bush_ned_2003"
+      ],
+      "tags": [
+        "democracy_promotion",
+        "iraq"
+      ]
+    },
+    {
+      "id": "us_me_us_net_petroleum_exporter_2020",
+      "title": "US becomes an annual net petroleum exporter",
+      "summary": "EIA estimates that in 2020 the United States, for the first time on an annual basis, exported more petroleum than it imported. EIA forecast a return to net imports in 2021 and 2022.",
+      "field": "economics",
+      "kind": "first",
+      "date": {
+        "earliest": "2020-01-01",
+        "latest": "2020-12-31",
+        "precision": "year"
+      },
+      "end": null,
+      "dateNote": "Annual estimate from the February 2021 STEO.",
+      "place": "United States",
+      "wikidata": null,
+      "sources": [
+        "src_us_eia_2021"
+      ],
+      "tags": [
+        "oil",
+        "shale",
+        "energy_security"
+      ]
+    },
+    {
+      "id": "us_me_sipri_2026_us_arms_share",
+      "title": "SIPRI: US holds 42 per cent of global arms exports (2021-25)",
+      "summary": "SIPRI's March 2026 fact sheet found US arms exports rose 27 per cent between 2016-20 and 2021-25, giving the US a 42 per cent global share. The USA supplied 54 per cent of Middle Eastern states' arms imports in 2021-25.",
+      "field": "economics",
+      "kind": "release",
+      "date": {
+        "earliest": "2026-03-09",
+        "latest": "2026-03-09",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "Release date of the updated SIPRI database per the fact sheet page.",
+      "place": "Stockholm, Sweden",
+      "wikidata": null,
+      "sources": [
+        "src_us_sipri_fs_2026"
+      ],
+      "tags": [
+        "arms_trade",
+        "data"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "us_me_eisenhower_doctrine_1957",
+      "to": "us_me_lebanon_1958",
+      "type": "led_to",
+      "note": "The State Department historian calls Lebanon 1958 the first real test of the doctrine, though Eisenhower never directly invoked it.",
+      "sources": [
+        "src_us_hso_eisenhower"
+      ]
+    },
+    {
+      "from": "us_me_binladin_fatwa_1996",
+      "to": "us_me_binladin_fatwa_1998",
+      "type": "led_to",
+      "note": "The Commission calls the 1998 declaration the latest in a series of calls since 1992; the 1996 fatwa came before it.",
+      "sources": [
+        "src_us_911_ch2"
+      ]
+    },
+    {
+      "from": "us_me_beirut_bombing_1983",
+      "to": "us_me_binladin_fatwa_1996",
+      "type": "led_to",
+      "note": "Weak link: the 1996 fatwa praised the 1983 Beirut bombing as a precedent; this does not show it caused the fatwa.",
+      "sources": [
+        "src_us_911_ch2"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "us_middle_east_policy_turning_points",
+      "title": "Turning points in US Middle East policy",
+      "description": "New turning-point events from 20d; existing Bundle 20 and 17 ids are added via openQuestions.",
+      "eventIds": [
+        "aid_quincy",
+        "us_me_eisenhower_doctrine_1957",
+        "us_me_lebanon_1958",
+        "us_me_joint_commission_1974",
+        "us_me_beirut_bombing_1983",
+        "us_me_bush_ned_2003",
+        "us_me_us_net_petroleum_exporter_2020"
+      ]
+    },
+    {
+      "id": "us_regime_change_cases",
+      "title": "US regime-change cases (umbrella)",
+      "description": "Umbrella group for key regime-change case events from parts 20a-20c; members are added by openQuestions lines.",
+      "eventIds": []
+    }
+  ],
+  "topics": [
+    {
+      "id": "us_topic_why_mideast",
+      "title": "Why is the US so involved in Middle East instability?",
+      "question": "What best explains the depth of US involvement in the Middle East?",
+      "eventIds": [
+        "aid_quincy",
+        "us_me_eisenhower_doctrine_1957",
+        "us_me_lebanon_1958",
+        "us_me_joint_commission_1974",
+        "us_me_beirut_bombing_1983",
+        "us_me_binladin_fatwa_1996",
+        "us_me_binladin_fatwa_1998",
+        "us_me_bush_ned_2003",
+        "us_me_us_net_petroleum_exporter_2020",
+        "us_me_sipri_2026_us_arms_share"
+      ],
+      "summary": "Explanations on file: (1) oil and energy security, including petrodollar recycling via the 1974 Joint Commission; (2) Cold War containment of Soviet influence (Eisenhower Doctrine, Lebanon 1958); (3) the Israel relationship, read either as domestic lobbying (existing claims claim_lobby_dominant and claim_lobby_critique) or as a strategic asset (Chomsky); (4) counter-terrorism after 9/11, with al-Qaeda's stated grievances against US policy set against the 9/11 Commission's view that its hostility went deeper than policy; (5) arms sales and the defence industry (SIPRI: 42 per cent US global share in 2021-25); (6) democracy promotion as stated by Bush, and critics who call it inconsistent with support for repressive rulers; (7) regional causes such as political and social turmoil; (8) costs and outcomes (Costs of War: more than $8 trillion through 2021; 905,000-940,000 direct deaths as of 2023). Scholars and officials weight these differently, and the evidence here does not settle which dominates."
+    }
+  ],
+  "claims": [
+    {
+      "id": "us_claim_oil_primary",
+      "topicId": "us_topic_why_mideast",
+      "parentClaimId": null,
+      "stance": null,
+      "text": "US involvement in the Middle East is driven above all by the region's petroleum reserves and the power and profits that come from controlling them.",
+      "claimant": {
+        "name": "Noam Chomsky",
+        "kind": "person",
+        "wikidata": null,
+        "description": "Linguist and US foreign-policy critic, MIT",
+        "source": "src_us_chomsky_stability"
+      },
+      "madeAt": 1999,
+      "steelman": "The region's reserves give global leverage to whoever shapes their flow. Successive US commitments (Quincy 1945, the 1974 Joint Commission recycling petrodollars) track oil, not ideology.",
+      "falsifiableBy": "If US military and diplomatic commitment to the Gulf stayed flat or rose as US net petroleum imports fell to zero after 2019, while Gulf oil's share of world supply was unchanged, oil-import dependence could not be the main driver. (Global-market control versions would need other tests.)",
+      "evidence": [
+        {
+          "sourceId": "src_us_chomsky_stability",
+          "direction": "for",
+          "relevance": 0.8,
+          "locator": "paras. 3-4",
+          "note": "'The strategic importance of the region lies primarily in its immense petroleum reserves and the global power accorded by control over them'."
+        },
+        {
+          "sourceId": "src_us_gao_1979",
+          "direction": "for",
+          "relevance": 0.7,
+          "locator": "Digest",
+          "note": "Commission 'established on the heels of the Arab oil embargo and price increases'; it 'assists Saudi industrialization and development while recycling petrodollars'."
+        },
+        {
+          "sourceId": "src_us_frus_quincy",
+          "direction": "for",
+          "relevance": 0.3,
+          "locator": "doc. 2",
+          "note": "Documents the founding US-Saudi head-of-state meeting on 14 Feb 1945; the rendered text covers Palestine, not oil, so its relevance to oil is indirect."
+        },
+        {
+          "sourceId": "src_us_eia_2021",
+          "direction": "against",
+          "relevance": 0.6,
+          "locator": "para. 1",
+          "note": "'2020 marked the first year that the United States exported more petroleum than it imported on an annual basis', yet US involvement continued."
+        }
+      ]
+    },
+    {
+      "id": "us_claim_petrodollar_recycling",
+      "topicId": "us_topic_why_mideast",
+      "parentClaimId": "us_claim_oil_primary",
+      "stance": "refines",
+      "text": "The US-Saudi tie after the 1973-74 embargo was built partly on recycling Saudi oil revenue into US goods, services and technology, which gave Washington a financial as well as an energy stake.",
+      "claimant": {
+        "name": "U.S. General Accounting Office (Comptroller General)",
+        "kind": "organization",
+        "wikidata": null,
+        "description": "US congressional audit agency",
+        "source": "src_us_gao_1979"
+      },
+      "madeAt": 1979,
+      "steelman": "The Commission ran on Saudi money held in a Trust Account in the US Treasury and channelled contracts to US firms, binding the two states economically.",
+      "falsifiableBy": "Records showing the Commission's projects were small, did not use Saudi funds deposited in the US, or produced negligible US contracts would weaken this.",
+      "evidence": [
+        {
+          "sourceId": "src_us_gao_1979",
+          "direction": "for",
+          "relevance": 0.8,
+          "locator": "cover; Digest",
+          "note": "'As of September 1978, 16 major project agreements valued at about $800 million were being carried out'; US firms had 'about $140 million in contracts'; funded from 'the Saudi Arabian Trust Account in the U.S. Treasury'."
+        },
+        {
+          "sourceId": "src_us_gao_1979",
+          "direction": "against",
+          "relevance": 0.4,
+          "locator": "Digest",
+          "note": "Treasury 'does not see the Commission as a primary vehicle for directly promoting U.S. exports', which limits the commercial reading."
+        }
+      ]
+    },
+    {
+      "id": "us_claim_cold_war_containment",
+      "topicId": "us_topic_why_mideast",
+      "parentClaimId": null,
+      "stance": null,
+      "text": "US involvement deepened after 1956 mainly to keep Soviet influence out of a region Britain and France could no longer hold.",
+      "claimant": {
+        "name": "Dwight D. Eisenhower",
+        "kind": "person",
+        "wikidata": null,
+        "description": "34th US President; author of the 1957 Eisenhower Doctrine",
+        "source": "src_us_hso_eisenhower"
+      },
+      "madeAt": 1957,
+      "steelman": "After Suez a power vacuum opened. Soviet influence in Egypt and Syria was growing, and Washington committed aid and troops to fill the vacuum first.",
+      "falsifiableBy": "If US Middle East commitments had shrunk sharply after the Soviet collapse in 1991, the containment thesis would be supported; their growth after 1991 counts against it as the main driver.",
+      "evidence": [
+        {
+          "sourceId": "src_us_hso_eisenhower",
+          "direction": "for",
+          "relevance": 0.8,
+          "locator": "paras. 1-2",
+          "note": "'Eisenhower wanted this vacuum filled by the United States before the Soviets could step in to fill the void.'"
+        },
+        {
+          "sourceId": "src_us_hso_eisenhower",
+          "direction": "for",
+          "relevance": 0.6,
+          "locator": "para. 3",
+          "note": "Lebanon 1958 was meant 'to send a signal to the Soviet Union' as well as to help Chamoun."
+        },
+        {
+          "sourceId": "src_us_hso_eisenhower",
+          "direction": "against",
+          "relevance": 0.5,
+          "locator": "para. 3",
+          "note": "In Lebanon 'the threat was not armed aggression or a direct Soviet incursion' but domestic rivals of Chamoun."
+        },
+        {
+          "sourceId": "src_us_chomsky_stability",
+          "direction": "against",
+          "relevance": 0.6,
+          "locator": "para. 5",
+          "note": "Chomsky quotes the White House (March 1990) conceding past threats 'could not be laid at the Kremlin's door'."
+        }
+      ]
+    },
+    {
+      "id": "us_claim_indigenous_nationalism",
+      "topicId": "us_topic_why_mideast",
+      "parentClaimId": "us_claim_cold_war_containment",
+      "stance": "opposes",
+      "text": "The Soviet threat was a pretext; the real target of US policy was indigenous nationalism that might redirect the region's wealth.",
+      "claimant": {
+        "name": "Noam Chomsky",
+        "kind": "person",
+        "wikidata": null,
+        "description": "Linguist and US foreign-policy critic, MIT",
+        "source": "src_us_chomsky_stability"
+      },
+      "madeAt": 1999,
+      "steelman": "US interventions continued after 1991 and often targeted nationalist or popular movements with no Soviet link, which fits a resource-control motive better than containment.",
+      "falsifiableBy": "Internal US records showing Soviet-specific threats, not local nationalism, drove the key decisions (1957, 1958, 1980) would undercut this.",
+      "evidence": [
+        {
+          "sourceId": "src_us_chomsky_stability",
+          "direction": "for",
+          "relevance": 0.7,
+          "locator": "para. 5",
+          "note": "Soviet subversion was 'the reflexive justification for virtually all policies'; threats 'had always been indigenous nationalism'."
+        },
+        {
+          "sourceId": "src_us_hso_eisenhower",
+          "direction": "for",
+          "relevance": 0.4,
+          "locator": "para. 2",
+          "note": "Eisenhower 'feared that radical nationalism would combine with international communism'; nationalism was a named concern."
+        }
+      ]
+    },
+    {
+      "id": "us_claim_israel_strategic_asset",
+      "topicId": "us_topic_why_mideast",
+      "parentClaimId": null,
+      "stance": null,
+      "text": "US backing for Israel serves US strategic goals in the region; it is a cause of US policy rather than the product of domestic lobbying, the reverse causal direction from claim_lobby_dominant.",
+      "claimant": {
+        "name": "Noam Chomsky",
+        "kind": "person",
+        "wikidata": null,
+        "description": "Linguist and US foreign-policy critic, MIT",
+        "source": "src_us_chomsky_stability"
+      },
+      "madeAt": 1999,
+      "steelman": "If the relationship were mainly lobby-driven, it should weaken when lobby resources fall; Chomsky argues instead that it tracks US strategic aims of dominating regional resources.",
+      "falsifiableBy": "Evidence that US aid to Israel moved with lobbying spending or electoral cycles rather than with US strategic needs (e.g., unchanged during periods of strategic friction) would count against it.",
+      "evidence": [
+        {
+          "sourceId": "src_us_chomsky_stability",
+          "direction": "for",
+          "relevance": 0.6,
+          "locator": "para. 2",
+          "note": "The Israel-Arab conflict is 'closely related to the major U.S. strategic goal of dominating the region's resources and wealth'."
+        }
+      ]
+    },
+    {
+      "id": "us_claim_binladin_grievances",
+      "topicId": "us_topic_why_mideast",
+      "parentClaimId": null,
+      "stance": null,
+      "text": "Al-Qaeda's war on the United States, and so the post-9/11 US wars, began as a response to US Middle East policies: troops in Saudi Arabia, sanctions on Iraq and support for Israel.",
+      "claimant": {
+        "name": "Usama Bin Ladin",
+        "kind": "person",
+        "wikidata": null,
+        "description": "Founder of al-Qaeda; stated these grievances in 1996 and 1998 declarations as reported by the 9/11 Commission",
+        "source": "src_us_911_ch2"
+      },
+      "madeAt": 1998,
+      "steelman": "The 1996 fatwa targeted US troops in Saudi Arabia specifically, and the Commission says the grievances were 'widely shared in the Muslim world', which helps explain al-Qaeda's recruiting.",
+      "falsifiableBy": "If al-Qaeda attacks and recruitment did not fall after the main grievance ended (US forces largely leaving Saudi Arabia), policy grievances were not the main driver.",
+      "evidence": [
+        {
+          "sourceId": "src_us_911_ch2",
+          "direction": "for",
+          "relevance": 0.8,
+          "locator": "sec. 2.2",
+          "note": "He 'inveighed against the presence of U.S. troops in Saudi Arabia', spoke of Iraqi suffering under sanctions, and 'protested U.S. support of Israel'."
+        },
+        {
+          "sourceId": "src_us_911_ch2",
+          "direction": "for",
+          "relevance": 0.6,
+          "locator": "sec. 2.1",
+          "note": "The August 1996 fatwa called on Muslims 'to drive American soldiers out of Saudi Arabia'."
+        },
+        {
+          "sourceId": "src_us_911_ch2",
+          "direction": "against",
+          "relevance": 0.7,
+          "locator": "sec. 2.2",
+          "note": "'Bin Ladin's grievance with the United States may have started in reaction to specific U.S. policies but it quickly became far deeper.'"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_ideology_deeper",
+      "topicId": "us_topic_why_mideast",
+      "parentClaimId": "us_claim_binladin_grievances",
+      "stance": "opposes",
+      "text": "Al-Qaeda's hostility rested on an extreme ideology (Qutb's worldview) that demanded more than changes in US policy, so ending US involvement would not have ended the threat.",
+      "claimant": {
+        "name": "National Commission on Terrorist Attacks Upon the United States (9/11 Commission)",
+        "kind": "organization",
+        "wikidata": null,
+        "description": "Bipartisan US commission; final report July 2004",
+        "source": "src_us_911_ch2"
+      },
+      "madeAt": 2004,
+      "steelman": "Al-Qaeda's stated price included that America 'convert to Islam' and end its 'immorality', which no foreign-policy change could meet.",
+      "falsifiableBy": "Evidence that al-Qaeda's attack tempo and support fell sharply after specific US policy changes, with no ideological shift, would weaken this.",
+      "evidence": [
+        {
+          "sourceId": "src_us_911_ch2",
+          "direction": "for",
+          "relevance": 0.8,
+          "locator": "sec. 2.2, Bin Ladin's Worldview",
+          "note": "Al-Qaeda said America 'should abandon the Middle East, convert to Islam, and end the immorality and godlessness' of its society."
+        },
+        {
+          "sourceId": "src_us_911_ch2",
+          "direction": "against",
+          "relevance": 0.5,
+          "locator": "sec. 2.2",
+          "note": "The Commission itself says the charges 'found a ready audience among millions' angry over Iraq, Palestine and US support for repressive rulers."
+        }
+      ]
+    },
+    {
+      "id": "us_claim_democracy_promotion",
+      "topicId": "us_topic_why_mideast",
+      "parentClaimId": null,
+      "stance": null,
+      "text": "Post-2001 US involvement aims to spread democracy in the Middle East, because freedom there serves US security.",
+      "claimant": {
+        "name": "George W. Bush",
+        "kind": "person",
+        "wikidata": null,
+        "description": "43rd US President",
+        "source": "src_us_bush_ned_2003"
+      },
+      "madeAt": 2003,
+      "steelman": "Democracies spread under a democratic hegemon; a free Iraq would show the region that self-government is possible and reduce the conditions that breed violence.",
+      "falsifiableBy": "If US policy consistently kept backing authoritarian partners after elections produced unfriendly results, democracy promotion was not the operative goal.",
+      "evidence": [
+        {
+          "sourceId": "src_us_bush_ned_2003",
+          "direction": "for",
+          "relevance": 0.7,
+          "locator": "page description",
+          "note": "'The establishment of a free Iraq at the heart of the Middle East will be a watershed event in the global democratic revolution.'"
+        },
+        {
+          "sourceId": "src_us_bush_ned_2003",
+          "direction": "for",
+          "relevance": 0.4,
+          "locator": "paras. 7-8",
+          "note": "Bush links the rise of democracies to a time when 'the world's most influential nation was itself a democracy'."
+        },
+        {
+          "sourceId": "src_us_911_ch2",
+          "direction": "against",
+          "relevance": 0.6,
+          "locator": "sec. 2.2",
+          "note": "Regional anger cited 'America's support for their countries' repressive rulers'."
+        }
+      ]
+    },
+    {
+      "id": "us_claim_democracy_cover",
+      "topicId": "us_topic_why_mideast",
+      "parentClaimId": "us_claim_democracy_promotion",
+      "stance": "opposes",
+      "text": "In practice US policy has favoured 'stability' through allied dictatorships and opposed popular movements that might spread democratizing pressure.",
+      "claimant": {
+        "name": "Noam Chomsky",
+        "kind": "person",
+        "wikidata": null,
+        "description": "Linguist and US foreign-policy critic, MIT",
+        "source": "src_us_chomsky_stability"
+      },
+      "madeAt": 1999,
+      "steelman": "In March 1991 Washington stood aside while Saddam crushed the southern Shiite uprising, which Chomsky reads as fear that a popular revolt could unsettle allied autocracies.",
+      "falsifiableBy": "A consistent record of US support for elected governments in the region regardless of their alignment would refute this.",
+      "evidence": [
+        {
+          "sourceId": "src_us_chomsky_stability",
+          "direction": "for",
+          "relevance": 0.7,
+          "locator": "para. 8",
+          "note": "The fear was that a revolt 'might inspire democratizing tendencies that would undermine the array of dictatorships that the U.S. relies on'."
+        },
+        {
+          "sourceId": "src_us_911_ch2",
+          "direction": "for",
+          "relevance": 0.5,
+          "locator": "sec. 2.2",
+          "note": "The Commission records regional anger at US support for 'repressive rulers'."
+        }
+      ]
+    },
+    {
+      "id": "us_claim_arms_industry",
+      "topicId": "us_topic_why_mideast",
+      "parentClaimId": null,
+      "stance": null,
+      "text": "The arms industry's commercial interest and political influence help sustain US military involvement, with the Middle East as a major export market.",
+      "claimant": {
+        "name": "Costs of War Project (Brown University)",
+        "kind": "organization",
+        "wikidata": null,
+        "description": "Research project at Brown University's Watson School; funders listed in openQuestions (page did not render)",
+        "source": "src_us_cow_findings"
+      },
+      "madeAt": 2026,
+      "steelman": "The US dominates world arms exports and is the main supplier to the Middle East. Contractors take more than half of Pentagon discretionary spending and use lobbying, donations and the revolving door to protect it.",
+      "falsifiableBy": "If US arms deliveries to the region fell sharply without any change in US military involvement there, or rose without any lobbying effect, the commercial explanation would weaken.",
+      "evidence": [
+        {
+          "sourceId": "src_us_cow_findings",
+          "direction": "for",
+          "relevance": 0.7,
+          "locator": "Recent Findings",
+          "note": "2020-2024: 'private firms received $2.4 trillion in contracts' from the Pentagon, about 54% of $4.4 trillion discretionary spending."
+        },
+        {
+          "sourceId": "src_us_cow_findings",
+          "direction": "for",
+          "relevance": 0.6,
+          "locator": "Recent Findings",
+          "note": "Industry influence tools 'include extensive lobbying, millions in campaign donations, the revolving door, funding think tanks'."
+        },
+        {
+          "sourceId": "src_us_sipri_fs_2026",
+          "direction": "for",
+          "relevance": 0.7,
+          "locator": "Key facts",
+          "note": "US exports +27% (2016-20 to 2021-25), 'a 42 per cent share of total global arms exports'; USA supplied 54% of Middle Eastern arms imports in 2021-25."
+        },
+        {
+          "sourceId": "src_us_sipri_fs_2026",
+          "direction": "against",
+          "relevance": 0.5,
+          "locator": "Key facts",
+          "note": "'For the first time in two decades, the largest share of US arms exports went to Europe in 2021-25 (38 per cent)'; Middle East arms imports fell 13%."
+        }
+      ]
+    },
+    {
+      "id": "us_claim_regional_turmoil",
+      "topicId": "us_topic_why_mideast",
+      "parentClaimId": null,
+      "stance": null,
+      "text": "Much of the region's instability, including the rise of jihadist violence, grows from local political and social turmoil and governance failures, not from US action alone.",
+      "claimant": {
+        "name": "National Commission on Terrorist Attacks Upon the United States (9/11 Commission)",
+        "kind": "organization",
+        "wikidata": null,
+        "description": "Bipartisan US commission; final report July 2004",
+        "source": "src_us_911_ch2"
+      },
+      "madeAt": 2004,
+      "steelman": "Bin Ladin's message drew on 'the region's political and economic malaise' and nostalgia for lost greatness; these are local conditions that US withdrawal would not remove.",
+      "falsifiableBy": "If comparable instability appeared in regions with similar US involvement but without comparable local governance and social crises, local causes would explain less.",
+      "evidence": [
+        {
+          "sourceId": "src_us_911_ch2",
+          "direction": "for",
+          "relevance": 0.7,
+          "locator": "sec. 2.2, opening",
+          "note": "'eccentric and violent ideas sprouting in the fertile ground of political and social turmoil'."
+        },
+        {
+          "sourceId": "src_us_911_ch2",
+          "direction": "against",
+          "relevance": 0.4,
+          "locator": "sec. 2.2",
+          "note": "The same text ties grievances to US support for repressive rulers, mixing local and US causes."
+        }
+      ]
+    },
+    {
+      "id": "us_claim_costs_outweigh",
+      "topicId": "us_topic_why_mideast",
+      "parentClaimId": null,
+      "stance": null,
+      "text": "The post-9/11 wars have cost far more in lives and money than official accounts suggest, which should weigh against further involvement.",
+      "claimant": {
+        "name": "Costs of War Project (Brown University)",
+        "kind": "organization",
+        "wikidata": null,
+        "description": "Research project at Brown University's Watson School",
+        "source": "src_us_cow_overview"
+      },
+      "madeAt": 2026,
+      "steelman": "Counting veterans' care, borrowing and indirect deaths from disease and malnutrition shows a scale of cost that budget lines and battlefield counts miss.",
+      "falsifiableBy": "Independent mortality surveys finding indirect deaths far below 3.6-3.8 million, or audited spending well below $8 trillion, would weaken the headline.",
+      "evidence": [
+        {
+          "sourceId": "src_us_cow_overview",
+          "direction": "for",
+          "relevance": 0.8,
+          "locator": "The Budgetary Cost",
+          "note": "'Through 2021, the U.S. federal government spent or was obligated to spend more than $8 trillion on the post-9/11 wars.'"
+        },
+        {
+          "sourceId": "src_us_cow_overview",
+          "direction": "for",
+          "relevance": 0.8,
+          "locator": "The Human Cost",
+          "note": "As of 2023, 905,000-940,000 direct war deaths, at least 408,749-432,093 of them civilians; 3.6-3.8 million indirect deaths; total at least 4.5-4.7 million."
+        },
+        {
+          "sourceId": "src_us_cow_overview",
+          "direction": "against",
+          "relevance": 0.4,
+          "locator": "The Human Cost",
+          "note": "The project itself says 'the precise mortality figure remains unknown'; the indirect-death figure is an estimate."
+        },
+        {
+          "sourceId": "src_us_cow_findings",
+          "direction": "for",
+          "relevance": 0.5,
+          "locator": "Recent Findings",
+          "note": "Post-Oct 7, 2023: $21.7 billion US military aid to Israel in two years; total US spending on post-10/7 wars $31.35-33.77 billion."
+        }
+      ]
+    }
+  ],
+  "openQuestions": []
+}

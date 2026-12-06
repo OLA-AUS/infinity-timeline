@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_me_sipri_2026_us_arms_share",
+  "title": "SIPRI: US holds 42 per cent of global arms exports (2021-25)",
+  "summary": "SIPRI's March 2026 fact sheet found US arms exports rose 27 per cent between 2016-20 and 2021-25, giving the US a 42 per cent global share. The USA supplied 54 per cent of Middle Eastern states' arms imports in 2021-25.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.183562,
+    "latest": 2026.186301,
+    "best": 2026.184932,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_sipri_fs_2026"
+    ]
+  },
+  "topicIds": [
+    "us_topic_why_mideast"
+  ],
+  "place": "Stockholm, Sweden",
+  "dateNote": "Release date of the updated SIPRI database per the fact sheet page.",
+  "tags": [
+    "arms_trade",
+    "data"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

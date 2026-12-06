@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_me_binladin_fatwa_1996",
+  "title": "Bin Ladin's 1996 fatwa against US troops in Saudi Arabia",
+  "summary": "In August 1996 Bin Ladin issued a self-styled fatwa calling on Muslims to drive American soldiers out of Saudi Arabia.",
+  "field": "politics",
+  "date": {
+    "earliest": 1996.581967,
+    "latest": 1996.666667,
+    "best": 1996.624317,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_us_911_ch2"
+    ]
+  },
+  "topicIds": [
+    "us_topic_why_mideast"
+  ],
+  "links": [
+    {
+      "to": "us_me_binladin_fatwa_1998",
+      "type": "led_to",
+      "note": "The Commission calls the 1998 declaration the latest in a series of calls since 1992; the 1996 fatwa came before it.",
+      "sources": [
+        "src_us_911_ch2"
+      ]
+    }
+  ],
+  "place": "Afghanistan",
+  "tags": [
+    "al_qaeda",
+    "grievances"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}
