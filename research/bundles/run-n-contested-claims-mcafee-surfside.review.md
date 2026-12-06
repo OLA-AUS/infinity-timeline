@@ -18,4 +18,4 @@ Built by the coding chat at the owner's request on 6 Dec 2026. Every fact below 
 
 ## Left for later
 - Wikidata Q-ids for McAfee and the Surfside collapse were not added (the bulk import has no Surfside event).
-- Pages read as search renderings could be opened in full: PolitiFact x2, Check Your Fact, Misbar, Lead Stories, AP (PBS, WTOP, WJLA, ABC), CBS, Reuters (Inquirer), JPost.
+- Pages read as search renderings could be opened in full: PolitiFact x2, Check Your Fact, Misbar, Lead Stories, AP (PBS, KVIA, WJLA, WLRN), CBS, Reuters (Inquirer), JPost.

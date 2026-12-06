@@ -45,9 +45,9 @@ Hand-built by the coding chat on 6 Dec 2026 at the owner's request (not a pasted
    "authors": [
     "Associated Press"
    ],
-   "publisher": "WTOP (AP)",
+   "publisher": "KVIA (AP)",
    "publishedAt": 2023,
-   "url": "https://wtop.com/news/2023/09/a-spanish-court-rejects-appeal-to-reopen-the-investigation-into-tycoon-john-mcafees-jail-cell-death",
+   "url": "https://kvia.com/news/ap-national/2023/09/29/a-spanish-court-rejects-appeal-to-reopen-the-investigation-into-tycoon-john-mcafees-jail-cell-death/",
    "isbn": null,
    "doi": null,
    "funders": [],
@@ -201,9 +201,9 @@ Hand-built by the coding chat on 6 Dec 2026 at the owner's request (not a pasted
    "authors": [
     "Associated Press"
    ],
-   "publisher": "ABC News (AP)",
+   "publisher": "WLRN (AP)",
    "publishedAt": 2026,
-   "url": "https://abcnews.com/US/wireStory/deadly-collapse-florida-condo-happened-slowly-weeks-probe-134117887",
+   "url": "https://www.wlrn.org/florida-news/2026-06-23/a-deadly-collapse-at-a-florida-condo-happened-slowly-over-several-weeks-probe-finds",
    "isbn": null,
    "doi": null,
    "funders": [],
