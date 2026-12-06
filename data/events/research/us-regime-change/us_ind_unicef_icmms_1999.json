@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_ind_unicef_icmms_1999",
+  "title": "UNICEF releases preliminary Iraq Child and Maternal Mortality Survey (ICMMS) findings",
+  "summary": "UNICEF released preliminary ICMMS findings indicating children in centre/south Iraq were dying at over twice the rate of 10 years earlier. Its Executive Director said there would have been 500,000 fewer child deaths in 1991-1998 had 1980s declines continued.",
+  "field": "medicine",
+  "date": {
+    "earliest": 1999.580822,
+    "latest": 1999.665753,
+    "best": 1999.623288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_us_dyson_cetorelli_2017"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "us_ind_dyson_bmj_2017",
+      "type": "response_to",
+      "note": "Dyson and Cetorelli re-examine the ICMMS results against later surveys.",
+      "sources": [
+        "src_us_dyson_cetorelli_2017"
+      ]
+    }
+  ],
+  "tags": [
+    "indicators"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

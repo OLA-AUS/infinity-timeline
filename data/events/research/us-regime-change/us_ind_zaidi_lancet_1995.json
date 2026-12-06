@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_ind_zaidi_lancet_1995",
+  "title": "Lancet letter by Zaidi and Smith Fawzi estimates 567,000 Iraqi child deaths from sanctions",
+  "summary": "A 1995 letter reporting an FAO survey in Baghdad gave under-5 mortality rising from 33 to around 245 per 1,000 and estimated 567,000 child deaths from sanctions. A 1997 follow-up letter reported many deaths were not confirmed on reinterview.",
+  "field": "medicine",
+  "date": {
+    "earliest": 1995,
+    "latest": 1996,
+    "best": 1995.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_us_dyson_cetorelli_2017"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "us_ind_dyson_bmj_2017",
+      "type": "response_to",
+      "note": "Dyson and Cetorelli review the 1995 letter and its 1997 partial withdrawal.",
+      "sources": [
+        "src_us_dyson_cetorelli_2017"
+      ]
+    }
+  ],
+  "tags": [
+    "indicators"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

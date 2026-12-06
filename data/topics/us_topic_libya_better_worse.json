@@ -37,6 +37,20 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "2010 repression; 2014 oil slump. (paras 3, 10)"
+        },
+        {
+          "id": "us_claim_fac_collapse_ev3",
+          "sourceId": "src_us_wb_gni_atlas_lby_irq",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Current WDI Atlas GNI per capita confirms a fall (2010 = 11,550; 2014 = 9,130 US$), but neither matches the FAC's $12,250 and $7,820; WDI has likely been revised since 2016, or the FAC used another indicator."
+        },
+        {
+          "id": "us_claim_fac_collapse_ev4",
+          "sourceId": "src_us_undp_hdr25_t2",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "The consistent HDR 2025 series gives HDI 0.755 (2010) and 0.728 (2015). Ranks are edition-specific, so the FAC's 53rd and 94th can't be checked against today's rank (115th)."
         }
       ]
     },
@@ -67,6 +81,96 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "Official account: order restored. (government response)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_undp_libya_hdi_2010_peak",
+      "text": "On UNDP's consistent back-series, Libya's HDI peaked at 0.755 in 2010, fell to 0.728 (2015) and 0.688 (2020), and stood at 0.721 in 2023, below the 2000 value of 0.727.",
+      "claimant": {
+        "id": "claimant_united_nations_development_programme",
+        "name": "United Nations Development Programme",
+        "kind": "institution",
+        "description": "Human Development Report Office, HDR 2025 Table 2",
+        "source": "src_us_undp_hdr25_t2"
+      },
+      "madeAt": 2025,
+      "steelman": "Libya's HDI rank change 2015-2023 is -14 and its 2010-2023 average annual HDI growth is -0.35%, among the few negative values in the table.",
+      "falsifiableBy": "Revised HDR series showing 2023 Libya HDI at or above 0.755, or component data showing no fall in income and schooling.",
+      "evidence": [
+        {
+          "id": "us_claim_undp_libya_hdi_2010_peak_ev1",
+          "sourceId": "src_us_undp_hdr25_t2",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "1990=0.690, 2000=0.727, 2010=0.755, 2015=0.728, 2020=0.688, 2023=0.721. (Table 2, row 115 Libya)"
+        },
+        {
+          "id": "us_claim_undp_libya_hdi_2010_peak_ev2",
+          "sourceId": "src_us_wb_le_lby",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Life expectancy roughly flat: 72.196 (2010), 72.388 (2020), 71.121 (2024); the HDI fall is not driven by longevity. (LBY 2010-2024)"
+        },
+        {
+          "id": "us_claim_undp_libya_hdi_2010_peak_ev3",
+          "sourceId": "src_us_wb_u5mr_irq_lby",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Under-5 mortality 16.6 (2010), 11.2 (2020), 9.8 (2024), with spikes 2011=19.6 and 2023=31.7. (LBY 2010-2024)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_fh_libya_not_free",
+      "text": "Since the 2011 uprising deposed Qadhafi, Libya has been racked by divisions and intermittent civil conflict; it is Not Free at 10/100 and human rights conditions have generally deteriorated.",
+      "claimant": {
+        "id": "claimant_freedom_house",
+        "name": "Freedom House",
+        "kind": "institution",
+        "description": "US-based NGO publishing Freedom in the World",
+        "source": "src_us_fh_lby_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "FH attributes the insecurity to autonomous militias, foreign mercenaries, arms-embargo violations and regional interference, and notes enforced disappearances in the east.",
+      "falsifiableBy": "Independent indices showing Libyan civil liberties since 2011 at or above the pre-2011 level.",
+      "evidence": [
+        {
+          "id": "us_claim_fh_libya_not_free_ev1",
+          "sourceId": "src_us_fh_lby_2025",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'More than a decade of violence has displaced hundreds of thousands of people.' (Overview)"
+        },
+        {
+          "id": "us_claim_fh_libya_not_free_ev2",
+          "sourceId": "src_us_ab_lby_2023",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Only 15% of Libyans had a great deal or quite a lot of trust in the House of Representatives (2022). (body)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_ab_libya_trust_withered",
+      "text": "Libyans' trust in current political bodies has withered over the years, and Libyans are growing impatient with their leaders.",
+      "claimant": {
+        "id": "claimant_arab_barometer",
+        "name": "Arab Barometer",
+        "kind": "institution",
+        "description": "Princeton/Michigan-based survey research network",
+        "source": "src_us_ab_lby_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "Wave VII (Feb-Apr 2022) found 50% had no trust at all in the House of Representatives and 46% none in the High Council of State.",
+      "falsifiableBy": "Later Libya waves showing majority trust in the HoR or HCS.",
+      "evidence": [
+        {
+          "id": "us_claim_ab_libya_trust_withered_ev1",
+          "sourceId": "src_us_ab_lby_2023",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "HoR trust: 15% great deal/quite a lot, 33% little, 50% none; LPDF trusted by 29%. (body and charts Q201A)"
         }
       ]
     }

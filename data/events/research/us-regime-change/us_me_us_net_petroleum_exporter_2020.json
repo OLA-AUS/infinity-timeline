@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_me_us_net_petroleum_exporter_2020",
+  "title": "US becomes an annual net petroleum exporter",
+  "summary": "EIA estimates that in 2020 the United States, for the first time on an annual basis, exported more petroleum than it imported. EIA forecast a return to net imports in 2021 and 2022.",
+  "field": "economics",
+  "date": {
+    "earliest": 2020,
+    "latest": 2021,
+    "best": 2020.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_us_eia_2021"
+    ]
+  },
+  "topicIds": [
+    "us_topic_why_mideast"
+  ],
+  "place": "United States",
+  "dateNote": "Annual estimate from the February 2021 STEO.",
+  "tags": [
+    "oil",
+    "shale",
+    "energy_security"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

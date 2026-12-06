@@ -16,3 +16,14 @@ Number series that came with research bundles. The site doesn't show them yet: t
 - `bundle-12-crime-recording-comparison.csv`: one row per country on how crime and origin are recorded, with dated changes, a violent-crime indicator and the limits of each comparison.
   - The `source_ids` match `data/sources/`.
   - Some `opened_urls` still carry tracking parameters or point to copies, for example the German PKS 2024 PDF. The cleaned links are in the source files.
+
+## Bundle 20e (US regime-change outcomes)
+- `bundle-20e-before-after-indicators.csv`: 21 series for Iraq, Libya, Afghanistan and Syria, taken from the research reply's SERIES lines exactly as given (only the years it listed).
+  - Columns: `country_iso3, year, series, value, unit, source_id, source_url, definition`.
+  - Sources:
+    - UNDP HDR 2025 Table 2: HDI, consistent back-series to 2023.
+    - World Bank WDI API (data last updated 11 Nov 2026): life expectancy, under-5 mortality, GDP per capita (current US$) and GNI per capita (Atlas).
+    - Iraq Body Count: documented violent civilian deaths, a minimum count rather than a survey estimate.
+    - Freedom House scores (2024 and 2025 editions only).
+    - Arab Barometer: Iraq trust in government, and "democracy is best".
+  - Don't compare GDP in current US$ across years without noting oil prices and exchange rates. Don't compare IBC's counts with survey excess-death estimates. HDI ranks change from edition to edition; only the values in one edition are comparable.

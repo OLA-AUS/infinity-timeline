@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_afghanistan_war_begins_2001",
+  "title": "War in Afghanistan begins with a US-British air campaign",
+  "summary": "Triggered by the September 11 attacks, a US-British air campaign began on 7 October 2001 and toppled the Taliban within about two months. The US and NATO combat mission formally ended in December 2014; US forces left in August 2021 (not yet sourced here).",
+  "field": "politics",
+  "date": {
+    "earliest": 2001.764384,
+    "latest": 2001.767123,
+    "best": 2001.765753,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_britannica_afghan_war"
+    ]
+  },
+  "topicIds": [
+    "us_topic_afghanistan_after_2001"
+  ],
+  "place": "Afghanistan",
+  "tags": [
+    "afghanistan",
+    "us-direct-action"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06",
+    "qid": "Q182865"
+  }
+}

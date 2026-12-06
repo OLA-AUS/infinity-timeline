@@ -34,6 +34,13 @@
           "direction": "for",
           "relevance": 0.8,
           "note": "13.3 vs 5.5 deaths per 1,000 per year; funded by MIT and JHU CRDR. (key points)"
+        },
+        {
+          "id": "us_claim_lancet_654965_ev2",
+          "sourceId": "src_us_ibc_database",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "IBC recorded 12,153 + 11,737 + 16,583 + 29,526 violent civilian deaths in 2003–2006. IBC is a documented count, not a survey estimate of excess deaths, so the two are not directly comparable."
         }
       ]
     },
@@ -153,6 +160,232 @@
           "direction": "for",
           "relevance": 0.6,
           "note": "'cooperation among friendly forces and peoples has resulted in victory'. (para 3)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_dyson_icmms_manipulated",
+      "text": "Post-2003 surveys show no huge, sustained rise in Iraqi under-5 mortality after 1990; the 1999 UNICEF/Government of Iraq survey was manipulated by Saddam Hussein's government, and the U5MR in 1995-2000 was around 40 per 1,000.",
+      "claimant": {
+        "id": "claimant_tim_dyson_and_valeria_cetorelli",
+        "name": "Tim Dyson and Valeria Cetorelli",
+        "kind": "person",
+        "description": "Demographers, London School of Economics",
+        "source": "src_us_dyson_cetorelli_2017"
+      },
+      "madeAt": 2017,
+      "steelman": "Three large post-2003 surveys with full birth histories (ILCS 2004, 21,000 households; MICS 2006, 18,000; MICS 2011, which per Dyson and Cetorelli interviewed women in about 36,000 households) agree with each other and disagree only with the ICMMS, whose centre/south fieldwork staff were supplied by the Iraqi government; Dyson and Cetorelli note that 'the UN unobtrusively changed its own U5MR estimates in 2009'.",
+      "falsifiableBy": "Release and independent reanalysis of the ICMMS microdata, or a further full-birth-history survey, showing a sustained post-1990 rise to roughly 100+ per 1,000 in centre/south Iraq.",
+      "evidence": [
+        {
+          "id": "us_claim_dyson_icmms_manipulated_ev1",
+          "sourceId": "src_us_dyson_cetorelli_2017",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'The three surveys conducted since 2003 all put the U5MR in Iraq during 1995–2000 in the vicinity of 40 per 1000.' (section 'Uncovering the deception', figure 1)"
+        },
+        {
+          "id": "us_claim_dyson_icmms_manipulated_ev2",
+          "sourceId": "src_us_wb_u5mr_irq_lby",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Current WDI/IGME series: 1989=82.9, 1990=81.4, 1991=65.7, 1995=49.1, 1999=45.3, 2002=42.5; no post-1990 rise. (IRQ 1989-2003)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_unicef_icmms_500000",
+      "text": "Children in centre/south Iraq were dying at over twice the rate of ten years earlier, and there would have been 500,000 fewer child deaths in 1991-1998 had the 1980s decline continued.",
+      "claimant": {
+        "id": "claimant_unicef",
+        "name": "UNICEF",
+        "kind": "institution",
+        "description": "UN Children's Fund, releasing the 1999 ICMMS preliminary findings (as reported by Dyson and Cetorelli)",
+        "source": "src_us_dyson_cetorelli_2017"
+      },
+      "madeAt": 1999,
+      "steelman": "The ICMMS was large (about 14,000 households in the north and 24,000 in centre/south), used full birth histories and a pretested questionnaire, and an independent UNICEF expert panel identified no problems with procedures or data quality.",
+      "falsifiableBy": "Independent surveys covering the same period showing no doubling of under-5 mortality after 1990.",
+      "evidence": [
+        {
+          "id": "us_claim_unicef_icmms_500000_ev1",
+          "sourceId": "src_us_dyson_cetorelli_2017",
+          "direction": "against",
+          "relevance": 0.85,
+          "note": "ILCS 2004 and MICS 2006/2011 'reveal no sign of a huge rise in child mortality after 1990'. (section 'Uncovering the deception')"
+        },
+        {
+          "id": "us_claim_unicef_icmms_500000_ev2",
+          "sourceId": "src_us_wb_u5mr_irq_lby",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "WDI series falls from 81.4 (1990) to 46.3 (1998). (IRQ 1990-1998)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_zaidi_fawzi_567000",
+      "text": "Under-5 mortality in Baghdad rose from 33 per 1,000 before sanctions to around 245 afterwards, and 567,000 Iraqi children had died as a consequence of sanctions.",
+      "claimant": {
+        "id": "claimant_sarah_zaidi_and_mary_c_smith_fawzi",
+        "name": "Sarah Zaidi and Mary C. Smith Fawzi",
+        "kind": "person",
+        "description": "Authors of a 1995 Lancet letter on an FAO survey in Baghdad (as reported by Dyson and Cetorelli)",
+        "source": "src_us_dyson_cetorelli_2017"
+      },
+      "madeAt": 1995,
+      "steelman": "The survey reinterviewed households from the 1991 International Study Team sample, giving a before-and-after panel in the capital during severe sanctions.",
+      "falsifiableBy": "Reinterviews of the same households failing to confirm the reported deaths, or national surveys showing far lower rates.",
+      "evidence": [
+        {
+          "id": "us_claim_zaidi_fawzi_567000_ev1",
+          "sourceId": "src_us_dyson_cetorelli_2017",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "1997 letter: on reinterview 'many of the deaths were not confirmed'; some miscarriages and stillbirths had been counted as child deaths. (section 'Initial studies of child mortality')"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_blair_130_to_40",
+      "text": "Under Saddam Hussein in 2000-2002 Iraq had a child mortality rate of 130 per 1,000; today it is 40, which is the result of getting rid of Saddam.",
+      "claimant": {
+        "id": "claimant_tony_blair",
+        "name": "Tony Blair",
+        "kind": "person",
+        "description": "Former UK Prime Minister, evidence to the Iraq Inquiry (Chilcot), 2010, as quoted by Dyson and Cetorelli",
+        "source": "src_us_dyson_cetorelli_2017"
+      },
+      "madeAt": 2010,
+      "steelman": "The ICMMS, then widely accepted, did report very high centre/south child mortality in the late 1990s, so a large post-2003 fall followed from the best-cited data at the time.",
+      "falsifiableBy": "Consistent survey-based series showing pre-2003 U5MR already near 40-45 per 1,000.",
+      "evidence": [
+        {
+          "id": "us_claim_blair_130_to_40_ev1",
+          "sourceId": "src_us_dyson_cetorelli_2017",
+          "direction": "against",
+          "relevance": 0.85,
+          "note": "'There has been no substantial reduction in child mortality in the period since 2003.' (Key questions box)"
+        },
+        {
+          "id": "us_claim_blair_130_to_40_ev2",
+          "sourceId": "src_us_wb_u5mr_irq_lby",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "WDI: 2002=42.5, 2010=34.5, 2024=21.8; gradual decline, no 130-to-40 drop. (IRQ 2002, 2010)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_undp_irq_hdi_rise",
+      "text": "On UNDP's consistent back-series, Iraq's Human Development Index rose from 0.531 (1990) and 0.592 (2000) to 0.650 (2010) and 0.695 (2023).",
+      "claimant": {
+        "id": "claimant_united_nations_development_programme",
+        "name": "United Nations Development Programme",
+        "kind": "institution",
+        "description": "Human Development Report Office, HDR 2025 Table 2",
+        "source": "src_us_undp_hdr25_t2"
+      },
+      "madeAt": 2025,
+      "steelman": "The HDI combines longevity, schooling and income in a consistently recalculated series, so it captures broad welfare changes better than any single indicator.",
+      "falsifiableBy": "A later HDR revision showing 2010-2023 values at or below the 2000 level, or component data showing falling life expectancy and schooling.",
+      "evidence": [
+        {
+          "id": "us_claim_undp_irq_hdi_rise_ev1",
+          "sourceId": "src_us_undp_hdr25_t2",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Average annual HDI growth 1.09% (1990-2000), 0.94% (2000-2010), 0.52% (2010-2023). (Table 2, row 126 Iraq)"
+        },
+        {
+          "id": "us_claim_undp_irq_hdi_rise_ev2",
+          "sourceId": "src_us_wb_le_irq",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Life expectancy 57.587 (1990), 65.724 (2002), 68.092 (2010), 72.424 (2024). (IRQ 1990-2024)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_ab_iraq_democracy_doubts",
+      "text": "Iraqis remained very committed to democracy until the early 2010s, but doubts grew after 2013 as economic, security, corruption and service failures took their toll.",
+      "claimant": {
+        "id": "claimant_michael_robbins_arab_barometer",
+        "name": "Michael Robbins (Arab Barometer)",
+        "kind": "person",
+        "description": "Director, Arab Barometer",
+        "source": "src_us_ab_irq_pulse_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "Repeated nationally representative waves with the same items show support for democracy as best system falling from 83% (2011) to 68% (2022) while views that democracies are bad for the economy rose from 26% to 72%.",
+      "falsifiableBy": "Later waves showing renewed rises in support for democracy without improvement in economic or service ratings.",
+      "evidence": [
+        {
+          "id": "us_claim_ab_iraq_democracy_doubts_ev1",
+          "sourceId": "src_us_ab_irq_pulse_2023",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Confidence in government 47% (2013) vs 26% (2022). (sections 'Commitment to democracy', 'Failings of the political system')"
+        },
+        {
+          "id": "us_claim_ab_iraq_democracy_doubts_ev2",
+          "sourceId": "src_us_ab_irq_2024",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Wave VIII 2024: trust in government rose to 34%; economic optimism 38%, highest since 2013. (Trust in Public Institutions)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_ibc_documented_minimum",
+      "text": "Iraq Body Count has documented 200,065-226,628 civilian deaths from violence since 2003, and gaps in recording mean even its highest totals may miss many civilian deaths.",
+      "claimant": {
+        "id": "claimant_iraq_body_count",
+        "name": "Iraq Body Count",
+        "kind": "institution",
+        "description": "Database of media-reported and other recorded violent civilian deaths in Iraq",
+        "source": "src_us_ibc_database"
+      },
+      "madeAt": 2026,
+      "steelman": "Incident-level records with dates, places and weapons allow year-by-year trends (e.g. 29,526 in 2006, 20,218 in 2014, 537 in 2024) that sample surveys cannot give.",
+      "falsifiableBy": "Independent incident-level sources showing IBC systematically over-counts, or survey estimates of violent civilian deaths below IBC's documented range.",
+      "evidence": [
+        {
+          "id": "us_claim_ibc_documented_minimum_ev1",
+          "sourceId": "src_us_ibc_database",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'Gaps in recording and reporting suggest that even our highest totals to date may be missing many civilian deaths from violence.' (database page header and note under graph)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_fh_iraq_not_free",
+      "text": "Iraq holds regular, competitive elections, but corruption, militias outside the law and weak institutions impede democratic governance; Iraq is Not Free at 31/100.",
+      "claimant": {
+        "id": "claimant_freedom_house",
+        "name": "Freedom House",
+        "kind": "institution",
+        "description": "US-based NGO publishing Freedom in the World",
+        "source": "src_us_fh_irq_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Indicator-level scores (e.g. 0/4 on corruption safeguards; 3/4 on whether legislators were freely elected) separate electoral competition from rule-of-law failures.",
+      "falsifiableBy": "Independent expert-coded indices (e.g. V-Dem) or surveys showing broadly free elections and effective corruption safeguards.",
+      "evidence": [
+        {
+          "id": "us_claim_fh_iraq_not_free_ev1",
+          "sourceId": "src_us_fh_irq_2025",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "PR 16/40, CL 15/60; last year's score 30. (Overview; scores)"
+        },
+        {
+          "id": "us_claim_fh_iraq_not_free_ev2",
+          "sourceId": "src_us_ab_irq_2024",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Only 18% viewed the 2021 parliamentary elections as free and fair; 79% say voters are bribed frequently or sometimes. (Elections and Reform)"
         }
       ]
     }
