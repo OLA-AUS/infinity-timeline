@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cc_surfside_nist_findings_2026",
+  "title": "NIST: Surfside collapse began with pool-deck connection failures",
+  "summary": "NIST's National Construction Safety Team concluded that two connections between garage columns and the pool deck failed in early June 2021 (punching shear), leading to the collapse on 24 June.",
+  "field": "technology",
+  "date": {
+    "earliest": 2026.471233,
+    "latest": 2026.473973,
+    "best": 2026.472603,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cc_nist_cts_2026",
+      "src_cc_ap_surfside_findings_2026"
+    ]
+  },
+  "topicIds": [
+    "cc_topic_mcafee_surfside"
+  ],
+  "links": [
+    {
+      "to": "cc_surfside_collapse_2021",
+      "type": "response_to",
+      "note": "The federal investigation of the collapse.",
+      "sources": [
+        "src_cc_nist_cts_2026"
+      ]
+    }
+  ],
+  "place": "Gaithersburg, Maryland, USA",
+  "tags": [
+    "surfside",
+    "nist"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

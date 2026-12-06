@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cc_surfside_fake_tweet_2021",
+  "title": "Fabricated McAfee tweet ties his 'files' to the Surfside condo",
+  "summary": "An Instagram post on 25 June 2021 showed a tweet, supposedly McAfee's, saying his files were on a hard drive in his condo near Miami Beach. PolitiFact, Check Your Fact and Misbar found no record of the tweet and no McAfee property in the building.",
+  "field": "viral",
+  "date": {
+    "earliest": 2021.479452,
+    "latest": 2021.482192,
+    "best": 2021.480822,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cc_politifact_mcafee_files_2021",
+      "src_cc_checkyourfact_mcafee_2021",
+      "src_cc_misbar_mcafee_2021"
+    ]
+  },
+  "topicIds": [
+    "cc_topic_mcafee_surfside"
+  ],
+  "links": [
+    {
+      "to": "cc_surfside_collapse_2021",
+      "type": "response_to",
+      "note": "The fabricated tweet circulated the day after the collapse.",
+      "sources": [
+        "src_cc_politifact_mcafee_files_2021"
+      ]
+    }
+  ],
+  "place": "Online (Instagram, Facebook)",
+  "tags": [
+    "mcafee",
+    "surfside",
+    "fabricated"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

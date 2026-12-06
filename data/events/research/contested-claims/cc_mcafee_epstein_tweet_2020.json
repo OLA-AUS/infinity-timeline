@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cc_mcafee_epstein_tweet_2020",
+  "title": "McAfee tweets from prison: 'it will be no fault of mine'",
+  "summary": "Writing from prison, McAfee tweeted that he was content and that if he died 'a la Epstein, it will be no fault of mine'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.786885,
+    "latest": 2020.789617,
+    "best": 2020.788251,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cc_politifact_mcafee_qanon_2021"
+    ]
+  },
+  "topicIds": [
+    "cc_topic_mcafee_death"
+  ],
+  "place": "Online (Twitter)",
+  "tags": [
+    "mcafee",
+    "epstein"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  },
+  "links": [
+    {
+      "to": "ep_death",
+      "type": "response_to",
+      "note": "McAfee's tweet refers to Epstein's death.",
+      "sources": [
+        "src_cc_politifact_mcafee_qanon_2021"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cc_mcafee_whackd_tweet_2019",
+  "title": "McAfee tweets 'If I suicide myself, I didn't. I was whackd'",
+  "summary": "Three months after Jeffrey Epstein's death, McAfee tweeted that if he appeared to die by suicide, it would not be true, and showed a tattoo reading 'WHACKD'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019.912329,
+    "latest": 2019.915068,
+    "best": 2019.913699,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cc_politifact_mcafee_qanon_2021"
+    ]
+  },
+  "topicIds": [
+    "cc_topic_mcafee_death"
+  ],
+  "place": "Online (Twitter)",
+  "tags": [
+    "mcafee",
+    "epstein"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  },
+  "links": [
+    {
+      "to": "ep_death",
+      "type": "response_to",
+      "note": "Posted three months after Epstein's death, amid claims it was not suicide.",
+      "sources": [
+        "src_cc_politifact_mcafee_qanon_2021"
+      ]
+    }
+  ]
+}

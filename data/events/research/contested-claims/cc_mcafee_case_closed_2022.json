@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cc_mcafee_case_closed_2022",
+  "title": "Spanish court closes McAfee death case with a suicide verdict",
+  "summary": "The investigating court closed the case with a suicide verdict, after an autopsy had found suicide. McAfee's widow appealed, asking for an independent autopsy.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.084932,
+    "latest": 2022.161644,
+    "best": 2022.123288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cc_ap_mcafee_appeal_2023",
+      "src_cc_reuters_mcafee_2022"
+    ]
+  },
+  "topicIds": [
+    "cc_topic_mcafee_death"
+  ],
+  "links": [
+    {
+      "to": "cc_mcafee_death_2021",
+      "type": "response_to",
+      "note": "The court's investigation of the death.",
+      "sources": [
+        "src_cc_ap_mcafee_appeal_2023"
+      ]
+    }
+  ],
+  "place": "Martorell, Spain",
+  "dateNote": "Month per AP (Sep 2023); the autopsy was reported by El País on 28 Jun 2021 (not opened).",
+  "tags": [
+    "mcafee",
+    "court"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

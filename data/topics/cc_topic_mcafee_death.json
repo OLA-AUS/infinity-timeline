@@ -1,0 +1,117 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cc_topic_mcafee_death",
+  "title": "Did John McAfee kill himself?",
+  "question": "Was John McAfee's death in a Spanish prison on 23 June 2021 a suicide?",
+  "summary": "Spanish authorities, the autopsy and two court rulings found suicide, with no sign of anyone else's involvement; the last ruling is final. McAfee had said in advance that any apparent suicide would not be real, and his widow says he was not suicidal.",
+  "eventIds": [
+    "cc_mcafee_whackd_tweet_2019",
+    "cc_mcafee_epstein_tweet_2020",
+    "cc_mcafee_death_2021",
+    "cc_mcafee_case_closed_2022",
+    "cc_mcafee_appeal_rejected_2023"
+  ],
+  "claims": [
+    {
+      "id": "cc_claim_mcafee_suicide",
+      "text": "McAfee's death was a suicide; there is no sign of anyone else's involvement.",
+      "claimant": {
+        "id": "claimant_spanish_courts_martorell_investigating_court_barcelona_appea",
+        "name": "Spanish courts (Martorell investigating court; Barcelona appeal court)",
+        "kind": "institution",
+        "description": "Courts that investigated the death; the appeal ruling (24 Jul 2023) is final.",
+        "source": "src_cc_ap_mcafee_appeal_2023"
+      },
+      "madeAt": "2023-07-24",
+      "steelman": "An autopsy and two court reviews, one on the family's appeal, reached the same finding.",
+      "falsifiableBy": "An independent autopsy, prison video or witness evidence showing a third party's involvement.",
+      "evidence": [
+        {
+          "id": "cc_claim_mcafee_suicide_ev1",
+          "sourceId": "src_cc_ap_mcafee_appeal_2023",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Appeal ruling: 'There is not a single element of suspicion, of a charge against a third party, of criminal behaviour' (Reuters copy); the decision is final. (body)"
+        },
+        {
+          "id": "cc_claim_mcafee_suicide_ev2",
+          "sourceId": "src_cc_reuters_mcafee_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "The autopsy determined suicide; prison authorities said he had attempted suicide four months earlier. (body)"
+        },
+        {
+          "id": "cc_claim_mcafee_suicide_ev3",
+          "sourceId": "src_cc_ap_mcafee_death_2021",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Catalan justice department on the day: 'everything points to death by suicide'. (body)"
+        }
+      ]
+    },
+    {
+      "id": "cc_claim_mcafee_whackd",
+      "parentClaimId": "cc_claim_mcafee_suicide",
+      "stance": "opposes",
+      "text": "If I appear to die by suicide, I didn't: I was killed.",
+      "claimant": {
+        "id": "claimant_john_mcafee",
+        "name": "John McAfee",
+        "kind": "person",
+        "description": "Founder of McAfee Associates; tweets of 30 Nov 2019 and 15 Oct 2020.",
+        "source": "src_cc_politifact_mcafee_qanon_2021"
+      },
+      "madeAt": "2019-11-30",
+      "steelman": "He argued the US charges against him were politically motivated and that he would spend the rest of his life in prison if sent back.",
+      "falsifiableBy": "The official findings standing after independent review.",
+      "evidence": [
+        {
+          "id": "cc_claim_mcafee_whackd_ev1",
+          "sourceId": "src_cc_politifact_mcafee_qanon_2021",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Records the claim: 'If I suicide myself, I didn't. I was whackd' (30 Nov 2019); 'it will be no fault of mine' (15 Oct 2020). His own prediction, not evidence about the death. (tweets cited)"
+        },
+        {
+          "id": "cc_claim_mcafee_whackd_ev2",
+          "sourceId": "src_cc_ap_mcafee_appeal_2023",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "The courts found nothing to suggest anything other than suicide. (body)"
+        }
+      ]
+    },
+    {
+      "id": "cc_claim_mcafee_widow",
+      "parentClaimId": "cc_claim_mcafee_suicide",
+      "stance": "opposes",
+      "text": "McAfee was not suicidal; the autopsy was incomplete and his death needs further checks.",
+      "claimant": {
+        "id": "claimant_janice_mcafee",
+        "name": "Janice McAfee",
+        "kind": "person",
+        "description": "McAfee's widow; spoke publicly and petitioned Spanish authorities.",
+        "source": "src_cc_reuters_mcafee_2022"
+      },
+      "madeAt": "2022-06-24",
+      "steelman": "The family's lawyer said the original autopsy was incomplete and asked for more checks, which a local judge refused.",
+      "falsifiableBy": "An independent autopsy confirming the official cause.",
+      "evidence": [
+        {
+          "id": "cc_claim_mcafee_widow_ev1",
+          "sourceId": "src_cc_reuters_mcafee_2022",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Records her statement that he was not suicidal, her petition, and the lawyer's view that the autopsy was incomplete. (body)"
+        },
+        {
+          "id": "cc_claim_mcafee_widow_ev2",
+          "sourceId": "src_cc_ap_mcafee_appeal_2023",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Her appeal to reopen the case was rejected; no further appeal is allowed. (body)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cc_mcafee_31tb_claim_2019",
+  "title": "McAfee claims '31+ terabytes' of incriminating data",
+  "summary": "In a June 2019 tweet John McAfee claimed to hold more than 31 terabytes of 'incriminating data' about government corruption, to be released to the press if he was arrested or disappeared.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019.413699,
+    "latest": 2019.49589,
+    "best": 2019.454795,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cc_politifact_mcafee_files_2021"
+    ]
+  },
+  "topicIds": [
+    "cc_topic_mcafee_surfside"
+  ],
+  "place": "Online (Twitter)",
+  "dateNote": "Reported as 9 Jun 2019 (from Cuba); the opened fact check gives only June 2019.",
+  "tags": [
+    "mcafee",
+    "dead man's switch"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}
