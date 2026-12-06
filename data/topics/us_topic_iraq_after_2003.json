@@ -1,0 +1,160 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "us_topic_iraq_after_2003",
+  "title": "Were Iraqis better or worse off after 2003, and why?",
+  "question": "How many died, and how do Iraqis judge the US presence?",
+  "summary": "Separate estimates, not to be combined: Lancet 2006, 654,965 excess deaths (funded by MIT and JHU CRDR); IFHS 2008, 151,000 violent deaths; PLOS 2013, about 405,000 excess deaths. Iraq's parliament demanded foreign troop withdrawal in 2020, and in 2026 Iraq's PM credited coalition cooperation as the mission ended. Polls and IBC NOT OPENED; indicator tables deferred to 20e.",
+  "eventIds": [
+    "us_iraq_lancet_survey_2006",
+    "us_iraq_ifhs_2008",
+    "us_iraq_plos_survey_2013",
+    "us_iraq_isis_seizure_2014",
+    "us_iraq_parliament_troops_vote_2020",
+    "us_iraq_coalition_mission_end_2026",
+    "cg_iraq_invasion_2003"
+  ],
+  "claims": [
+    {
+      "id": "us_claim_lancet_654965",
+      "text": "654,965 excess Iraqi deaths occurred from March 2003 to July 2006.",
+      "claimant": {
+        "id": "claimant_gilbert_burnham_et_al",
+        "name": "Gilbert Burnham et al.",
+        "kind": "institution",
+        "description": "Johns Hopkins / Al Mustansiriya",
+        "source": "src_us_jhu_burnham2006"
+      },
+      "madeAt": 2006,
+      "steelman": "Active survey; death certificates were seen for 92% of reported deaths.",
+      "falsifiableBy": "Larger consistent surveys finding far lower mortality.",
+      "evidence": [
+        {
+          "id": "us_claim_lancet_654965_ev1",
+          "sourceId": "src_us_jhu_burnham2006",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "13.3 vs 5.5 deaths per 1,000 per year; funded by MIT and JHU CRDR. (key points)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_ifhs_151000",
+      "parentClaimId": "us_claim_lancet_654965",
+      "stance": "opposes",
+      "text": "An estimated 151,000 violent deaths from March 2003 to June 2006, far below the Lancet figure. The NEJM paper (NOT OPENED) gives a 95% uncertainty range of 104,000 to 223,000.",
+      "claimant": {
+        "id": "claimant_iraq_family_health_survey_study_group",
+        "name": "Iraq Family Health Survey Study Group",
+        "kind": "institution",
+        "description": "Iraqi ministries with WHO",
+        "source": "src_us_nature_ifhs2008"
+      },
+      "madeAt": 2008,
+      "steelman": "Much larger sample (9,345 households per NEJM, NOT OPENED), with WHO quality control.",
+      "falsifiableBy": "Evidence that households under-reported to government interviewers.",
+      "evidence": [
+        {
+          "id": "us_claim_ifhs_151000_ev1",
+          "sourceId": "src_us_nature_ifhs2008",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'Large home survey suggests 151,000 violent deaths.' (standfirst)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_hagopian_405000",
+      "text": "About 405,000 excess deaths from the 2003–2011 war and occupation.",
+      "claimant": {
+        "id": "claimant_amy_hagopian_et_al",
+        "name": "Amy Hagopian et al.",
+        "kind": "institution",
+        "description": "University Collaborative Iraq Mortality Study",
+        "source": "src_us_plos_hagopian2013"
+      },
+      "madeAt": 2013,
+      "steelman": "Methods revised in response to earlier critiques; 100 clusters.",
+      "falsifiableBy": "Civil-registration data showing far lower excess deaths.",
+      "evidence": [
+        {
+          "id": "us_claim_hagopian_405000_ev1",
+          "sourceId": "src_us_plos_hagopian2013",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'close to half a million'; household estimate 405,000 (95% UI 48,000–751,000). (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_iraq_parliament_sovereignty",
+      "text": "Foreign troops must leave Iraq.",
+      "claimant": {
+        "id": "claimant_council_of_representatives_of_iraq",
+        "name": "Council of Representatives of Iraq",
+        "kind": "institution",
+        "description": "Iraq's parliament",
+        "source": "src_us_aljazeera_iraqvote2020"
+      },
+      "madeAt": 2020,
+      "steelman": "A US strike killed an Iraqi commander on Iraqi soil.",
+      "falsifiableBy": "A later Iraqi request for the troops to stay.",
+      "evidence": [
+        {
+          "id": "us_claim_iraq_parliament_sovereignty_ev1",
+          "sourceId": "src_us_aljazeera_iraqvote2020",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'end the presence of any foreign troops on Iraqi soil'. (para 3)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_coalition_welcomed",
+      "parentClaimId": "us_claim_iraq_parliament_sovereignty",
+      "stance": "opposes",
+      "text": "Coalition forces are partners welcomed by Iraq.",
+      "claimant": {
+        "id": "claimant_global_coalition_to_defeat_isis",
+        "name": "Global Coalition to Defeat ISIS",
+        "kind": "institution",
+        "description": "Coalition statement",
+        "source": "src_us_slate_iraqvote2020"
+      },
+      "madeAt": 2020,
+      "steelman": "The vote was non-binding and backed mostly by Shiite MPs.",
+      "falsifiableBy": "An Iraqi executive order revoking consent.",
+      "evidence": [
+        {
+          "id": "us_claim_coalition_welcomed_ev1",
+          "sourceId": "src_us_slate_iraqvote2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'We remain resolute as partners of the government of Iraq'. (end)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_alzaidi_victory",
+      "text": "Coalition cooperation brought victory over IS; Iraq now takes full responsibility for its security.",
+      "claimant": {
+        "id": "claimant_ali_al_zaidi",
+        "name": "Ali al-Zaidi",
+        "kind": "person",
+        "description": "Prime Minister of Iraq",
+        "source": "src_us_xinhua_coalition2026"
+      },
+      "madeAt": 2026,
+      "steelman": "IS lost its territory in Iraq by 2017.",
+      "falsifiableBy": "IS regaining territory after the withdrawal.",
+      "evidence": [
+        {
+          "id": "us_claim_alzaidi_victory_ev1",
+          "sourceId": "src_us_xinhua_coalition2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'cooperation among friendly forces and peoples has resulted in victory'. (para 3)"
+        }
+      ]
+    }
+  ]
+}

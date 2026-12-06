@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iraq_baath_coup_1968",
+  "title": "Ba'ath returns to power, 17 July coup",
+  "summary": "Wolfe-Hunnicutt dates the Ba'ath seizure of power to 17 July 1968, followed by Tikriti consolidation. No US role is documented in the opened source.",
+  "field": "politics",
+  "date": {
+    "earliest": 1968.540984,
+    "latest": 1968.543716,
+    "best": 1968.54235,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_stanford_wolfehunnicutt2011"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "us_iraq_oil_nationalisation_1972",
+      "type": "led_to",
+      "note": "Ba'ath consolidation led to nationalisation.",
+      "sources": [
+        "src_us_stanford_wolfehunnicutt2011"
+      ]
+    }
+  ],
+  "place": "Baghdad, Iraq",
+  "tags": [
+    "iraq",
+    "coup",
+    "baath"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06",
+    "qid": "Q4120226"
+  }
+}

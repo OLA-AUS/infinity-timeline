@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iraq_chilcot_report_2016",
+  "title": "Chilcot Inquiry reports on the UK's role in Iraq",
+  "summary": "The UK Iraq Inquiry found the UK joined the invasion before peaceful options were exhausted, that intelligence judgements were presented with unjustified certainty, and that the way a legal basis was decided was 'far from satisfactory'. It did not rule on legality.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.510929,
+    "latest": 2016.513661,
+    "best": 2016.512295,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_chilcot_statement2016"
+    ]
+  },
+  "topicIds": [
+    "us_topic_iraq_legality"
+  ],
+  "place": "London, United Kingdom",
+  "tags": [
+    "iraq",
+    "legality",
+    "uk"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  },
+  "links": [
+    {
+      "to": "cg_iraq_invasion_2003",
+      "type": "response_to",
+      "note": "The UK inquiry into the decision to join the invasion.",
+      "sources": [
+        "src_us_chilcot_statement2016"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "us_topic_saddam_brutality",
+  "title": "Was Saddam Hussein as brutal as the US and its allies said?",
+  "question": "Which abuses are documented, which allied claims were false, and what do supporters credit?",
+  "summary": "Three separate groups. Documented: HRW records at least 50,000 Anfal dead, and the Iraqi High Tribunal convicted Saddam over 148 Dujail killings. Shown false: the Nayirah incubator testimony came from the Kuwaiti ambassador's daughter and Amnesty retracted its report, though Fitz-Pegado still defends it; WMD claims are in Bundle 17. Credited: the 1972 oil nationalisation. Literacy and health data NOT OPENED.",
+  "eventIds": [
+    "us_iraq_dujail_killings_1982",
+    "us_iraq_anfal_1988",
+    "us_iraq_dujail_verdict_2006",
+    "us_iraq_nayirah_testimony_1990",
+    "us_iraq_oil_nationalisation_1972",
+    "us_iraq_volcker_report_2005"
+  ],
+  "claims": [
+    {
+      "id": "us_claim_hrw_anfal",
+      "text": "Anfal killed at least 50,000 and possibly 100,000 Kurds, who were targeted by ethnicity; HRW calls it genocide.",
+      "claimant": {
+        "id": "claimant_human_rights_watch",
+        "name": "Human Rights Watch",
+        "kind": "institution",
+        "description": "Human rights NGO",
+        "source": "src_us_hrw_anfal_summary"
+      },
+      "madeAt": 1993,
+      "steelman": "Based on captured Iraqi documents and field interviews.",
+      "falsifiableBy": "Archives or exhumations showing far fewer than 50,000 deaths, or victims not selected by ethnicity.",
+      "evidence": [
+        {
+          "id": "us_claim_hrw_anfal_ev1",
+          "sourceId": "src_us_hrw_anfal_summary",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'systematic and deliberate murder of at least 50,000 and possibly as many as 100,000 Kurds'. (summary)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_iht_dujail",
+      "text": "Saddam is guilty of crimes against humanity for the killing of 148 Shi'ite men from Dujail.",
+      "claimant": {
+        "id": "claimant_iraqi_high_tribunal",
+        "name": "Iraqi High Tribunal",
+        "kind": "institution",
+        "description": "Iraqi court",
+        "source": "src_us_rferl_execution2006"
+      },
+      "madeAt": 2006,
+      "steelman": "An Iraqi judgment upheld on appeal.",
+      "falsifiableBy": "Records showing the orders did not come from Saddam.",
+      "evidence": [
+        {
+          "id": "us_claim_iht_dujail_ev1",
+          "sourceId": "src_us_rferl_execution2006",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'convicted of crimes against humanity over the killings of 148 Shi'ite men'. (para 9)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_hrw_dujail_unfair",
+      "parentClaimId": "us_claim_iht_dujail",
+      "stance": "refines",
+      "text": "The Dujail trial was fundamentally unfair and its verdict unsound.",
+      "claimant": {
+        "id": "claimant_human_rights_watch_nehal_bhuta",
+        "name": "Human Rights Watch (Nehal Bhuta)",
+        "kind": "institution",
+        "description": "Author of 'Judging Dujail', Nov 2006",
+        "source": "src_us_hrw_dujail2006"
+      },
+      "madeAt": 2006,
+      "steelman": "HRW observed the trial for 10 months and had long sought Saddam's prosecution.",
+      "falsifiableBy": "Trial records showing the defence had adequate access to the evidence.",
+      "evidence": [
+        {
+          "id": "us_claim_hrw_dujail_unfair_ev1",
+          "sourceId": "src_us_hrw_dujail2006",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'The proceedings in the Dujail trial were fundamentally unfair.' (press release)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_nayirah_incubators",
+      "text": "Iraqi soldiers removed babies from incubators and left them to die.",
+      "claimant": {
+        "id": "claimant_nayirah_al_sabah",
+        "name": "Nayirah al-Sabah",
+        "kind": "person",
+        "description": "Daughter of Kuwait's ambassador to the US",
+        "source": "src_us_democracynow_nayirah2003"
+      },
+      "madeAt": 1990,
+      "steelman": "Fitz-Pegado says a Kroll report placed her in Kuwait.",
+      "falsifiableBy": "Hospital records for Aug–Oct 1990.",
+      "evidence": [
+        {
+          "id": "us_claim_nayirah_incubators_ev1",
+          "sourceId": "src_us_democracynow_nayirah2003",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Cites the Kroll report; she is an interested party. (Fitz-Pegado)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_amnesty_retraction",
+      "parentClaimId": "us_claim_nayirah_incubators",
+      "stance": "opposes",
+      "text": "The incubator allegations were baseless; Amnesty retracted its report.",
+      "claimant": {
+        "id": "claimant_amnesty_international",
+        "name": "Amnesty International",
+        "kind": "institution",
+        "description": "NGO; funding page NOT OPENED",
+        "source": "src_us_democracynow_nayirah2003"
+      },
+      "madeAt": 1991,
+      "steelman": "The organisation that amplified the claim withdrew it after investigating.",
+      "falsifiableBy": "Contemporaneous hospital records confirming removals.",
+      "evidence": [
+        {
+          "id": "us_claim_amnesty_retraction_ev1",
+          "sourceId": "src_us_democracynow_nayirah2003",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'By March of 1991, Amnesty International took the unprecedented move of retracting its report'. (intro)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_fitzpegado_defends",
+      "parentClaimId": "us_claim_nayirah_incubators",
+      "stance": "supports",
+      "text": "Nayirah was not coached and her account was credible.",
+      "claimant": {
+        "id": "claimant_lauri_fitz_pegado",
+        "name": "Lauri Fitz-Pegado",
+        "kind": "person",
+        "description": "Ran Hill & Knowlton's Kuwait campaign",
+        "source": "src_us_democracynow_nayirah2003"
+      },
+      "madeAt": 2003,
+      "steelman": "She interviewed the witness alone for 2.5 hours.",
+      "falsifiableBy": "The Kroll report showing she was not at the hospital.",
+      "evidence": [
+        {
+          "id": "us_claim_fitzpegado_defends_ev1",
+          "sourceId": "src_us_democracynow_nayirah2003",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "'She was not coached by me or anyone else.' (transcript)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_oil_nationalisation",
+      "text": "The 1972 IPC nationalisation was an Iraqi achievement, driven by Iraqi technocrats.",
+      "claimant": {
+        "id": "claimant_brandon_wolfe_hunnicutt",
+        "name": "Brandon Wolfe-Hunnicutt",
+        "kind": "person",
+        "description": "Historian",
+        "source": "src_us_stanford_wolfehunnicutt2011"
+      },
+      "madeAt": 2011,
+      "steelman": "Iraq took full control of its oil industry early, against the major oil companies.",
+      "falsifiableBy": "Archives showing the outcome was imposed from outside.",
+      "evidence": [
+        {
+          "id": "us_claim_oil_nationalisation_ev1",
+          "sourceId": "src_us_stanford_wolfehunnicutt2011",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'the agency of a particular group of Western-trained Iraqi technical experts'. (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_volcker_kickbacks",
+      "text": "Saddam's government took $1.8 billion in Oil-for-Food kickbacks and surcharges.",
+      "claimant": {
+        "id": "claimant_independent_inquiry_committee_paul_volcker",
+        "name": "Independent Inquiry Committee (Paul Volcker)",
+        "kind": "institution",
+        "description": "UN-appointed inquiry",
+        "source": "src_us_aljazeera_volcker2005"
+      },
+      "madeAt": 2005,
+      "steelman": "Based on contracts covering 66 countries.",
+      "falsifiableBy": "Audited SOMO records showing far smaller receipts.",
+      "evidence": [
+        {
+          "id": "us_claim_volcker_kickbacks_ev1",
+          "sourceId": "src_us_aljazeera_volcker2005",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'paid a total of $1.8 billion in kickbacks and illicit surcharges'. (lede)"
+        }
+      ]
+    }
+  ]
+}

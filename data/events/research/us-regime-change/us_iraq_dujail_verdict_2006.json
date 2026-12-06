@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iraq_dujail_verdict_2006",
+  "title": "Iraqi High Tribunal Dujail verdict",
+  "summary": "On 5 November the tribunal convicted Saddam and co-defendants of crimes against humanity over 148 killings. An Iraqi appeals court upheld the death sentence on 26 December.",
+  "field": "politics",
+  "date": {
+    "earliest": 2006.843836,
+    "latest": 2006.846575,
+    "best": 2006.845205,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_rferl_execution2006"
+    ]
+  },
+  "topicIds": [
+    "us_topic_saddam_brutality"
+  ],
+  "links": [
+    {
+      "to": "us_iraq_saddam_execution_2006",
+      "type": "led_to",
+      "note": "Appeal upheld 26 Dec; execution 30 Dec.",
+      "sources": [
+        "src_us_rferl_execution2006"
+      ]
+    }
+  ],
+  "place": "Baghdad",
+  "tags": [
+    "saddam",
+    "iht"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

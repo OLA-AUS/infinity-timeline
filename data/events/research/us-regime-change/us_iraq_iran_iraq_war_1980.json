@@ -1,0 +1,53 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iraq_iran_iraq_war_1980",
+  "title": "Iran–Iraq war",
+  "summary": "Iraq attacked Iran in mid-September 1980 and was on the defensive by mid-1982. The US was officially neutral but secretly gave Iraq intelligence and military support.",
+  "field": "politics",
+  "date": {
+    "earliest": 1980.666667,
+    "latest": 1980.748634,
+    "best": 1980.70765,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_us_nsarchive_ebb82"
+    ]
+  },
+  "end": {
+    "earliest": 1988,
+    "latest": 1989,
+    "best": 1988.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_us_nsarchive_ebb82"
+    ]
+  },
+  "topicIds": [
+    "us_topic_iraq_us_support"
+  ],
+  "links": [
+    {
+      "to": "us_iraq_terror_list_removal_1982",
+      "type": "led_to",
+      "note": "With Iraq on the defensive, the US tilted toward it.",
+      "sources": [
+        "src_us_nsarchive_ebb82"
+      ]
+    }
+  ],
+  "place": "Iran–Iraq border",
+  "dateNote": "Exact dates 22 Sep 1980 to 20 Aug 1988 NOT OPENED.",
+  "tags": [
+    "iraq",
+    "iran",
+    "us-tilt"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06",
+    "qid": "Q82664"
+  }
+}

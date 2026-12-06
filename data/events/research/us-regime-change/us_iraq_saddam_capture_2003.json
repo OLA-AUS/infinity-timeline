@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iraq_saddam_capture_2003",
+  "title": "US forces capture Saddam Hussein",
+  "summary": "US troops captured Saddam hiding near Tikrit; this was direct US action. The trial and execution were Iraqi.",
+  "field": "politics",
+  "date": {
+    "earliest": 2003.947945,
+    "latest": 2003.950685,
+    "best": 2003.949315,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_rferl_execution2006"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "us_iraq_dujail_verdict_2006",
+      "type": "led_to",
+      "note": "Tried by the Iraqi High Tribunal.",
+      "sources": [
+        "src_us_rferl_execution2006"
+      ]
+    }
+  ],
+  "place": "Ad-Dawr, near Tikrit, Iraq",
+  "dateNote": "The opened source misstates the year as 2004. The enricher cites a US military account reproduced by GlobalSecurity.org (NOT OPENED): Operation Red Dawn, about 600 soldiers of the 4th Infantry Division's 1st Brigade with Task Force 121, around 8 p.m. on 13 Dec 2003 near Ad-Dawr.",
+  "tags": [
+    "saddam",
+    "us-direct-action"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

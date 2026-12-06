@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iraq_baath_coup_1963",
+  "title": "Ba'ath-led coup overthrows Qasim",
+  "summary": "Wolfe-Hunnicutt's study, based on declassified US records, covers the coup of 8 Feb 1963 in a chapter titled with a US verdict: 'A Net Gain for Our Side'. The US role is disputed; see the claims.",
+  "field": "politics",
+  "date": {
+    "earliest": 1963.10411,
+    "latest": 1963.106849,
+    "best": 1963.105479,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_stanford_wolfehunnicutt2011"
+    ]
+  },
+  "topicIds": [
+    "us_topic_iraq_us_support"
+  ],
+  "place": "Baghdad, Iraq",
+  "tags": [
+    "iraq",
+    "coup",
+    "cia-alleged"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

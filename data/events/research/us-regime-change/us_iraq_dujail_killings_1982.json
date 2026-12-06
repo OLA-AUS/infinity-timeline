@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iraq_dujail_killings_1982",
+  "title": "Dujail killings",
+  "summary": "The Iraqi High Tribunal later convicted Saddam of crimes against humanity over the killing of 148 Shi'ite men from Dujail.",
+  "field": "politics",
+  "date": {
+    "earliest": 1982,
+    "latest": 1983,
+    "best": 1982.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_us_rferl_execution2006"
+    ]
+  },
+  "topicIds": [
+    "us_topic_saddam_brutality"
+  ],
+  "links": [
+    {
+      "to": "us_iraq_dujail_verdict_2006",
+      "type": "led_to",
+      "note": "Basis of conviction.",
+      "sources": [
+        "src_us_rferl_execution2006"
+      ]
+    }
+  ],
+  "place": "Dujail, Iraq",
+  "dateNote": "The year comes from the brief; the opened source gives no year.",
+  "tags": [
+    "iraq",
+    "documented-abuse"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06",
+    "qid": "Q4810109"
+  }
+}

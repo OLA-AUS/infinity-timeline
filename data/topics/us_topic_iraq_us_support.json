@@ -1,0 +1,229 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "us_topic_iraq_us_support",
+  "title": "Did the US support Saddam before turning on him?",
+  "question": "Did the US fund, arm, trade with, or cooperate with Iraq, and when?",
+  "summary": "Cooperated: secret intelligence and military support despite official neutrality, and removal from the terrorism list. Credit and trade: USDA loan guarantees and Ex-Im pressure, which were credit rather than grants, plus licensed dual-use exports according to Gendzier. Iraq's arsenal was mainly Soviet. The CIA role in 1963 is contested (Aburish vs Wolfe-Hunnicutt). The US turned against Iraq after the 1990 invasion of Kuwait.",
+  "eventIds": [
+    "us_iraq_baath_coup_1963",
+    "us_iraq_iran_iraq_war_1980",
+    "us_iraq_terror_list_removal_1982",
+    "us_iraq_rumsfeld_visit_1983",
+    "us_iraq_senate_dualuse_inquiry_1992",
+    "us_iraq_glaspie_meeting_1990",
+    "us_iraq_kuwait_invasion_1990"
+  ],
+  "claims": [
+    {
+      "id": "us_claim_us_official_neutrality",
+      "text": "The US was neutral in the Iran–Iraq war and armed neither side.",
+      "claimant": {
+        "id": "claimant_us_government_reagan_administration",
+        "name": "US government (Reagan administration)",
+        "kind": "institution",
+        "description": "Official position",
+        "source": "src_us_nsarchive_ebb82"
+      },
+      "madeAt": 1984,
+      "steelman": "Policy barred US military exports to Iraq.",
+      "falsifiableBy": "Declassified transfers of military support.",
+      "evidence": [
+        {
+          "id": "us_claim_us_official_neutrality_ev1",
+          "sourceId": "src_us_nsarchive_ebb82",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "The US 'claimed that it armed neither side'. (intro)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_battle_secret_support",
+      "parentClaimId": "us_claim_us_official_neutrality",
+      "stance": "opposes",
+      "text": "Under Reagan directives the US secretly gave Iraq intelligence and military support.",
+      "claimant": {
+        "id": "claimant_joyce_battle",
+        "name": "Joyce Battle",
+        "kind": "person",
+        "description": "National Security Archive analyst",
+        "source": "src_us_nsarchive_ebb82"
+      },
+      "madeAt": 2003,
+      "steelman": "Based on FOIA-released cables and NSDDs.",
+      "falsifiableBy": "Unredacted NSDD annexes showing no assistance.",
+      "evidence": [
+        {
+          "id": "us_claim_battle_secret_support_ev1",
+          "sourceId": "src_us_nsarchive_ebb82",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'intelligence and military support (in secret and contrary to this country's official neutrality)'. (intro)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_battle_credits",
+      "text": "US help was credit, not grants: Ex-Im financing pressure and USDA loan guarantees.",
+      "claimant": {
+        "id": "claimant_joyce_battle",
+        "name": "Joyce Battle",
+        "kind": "person",
+        "description": "National Security Archive",
+        "source": "src_us_nsarchive_ebb82"
+      },
+      "madeAt": 2003,
+      "steelman": "The Gulf states, not the US, gave direct financial support.",
+      "falsifiableBy": "Records of direct US grants to Iraq.",
+      "evidence": [
+        {
+          "id": "us_claim_battle_credits_ev1",
+          "sourceId": "src_us_nsarchive_ebb82",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'taxpayer-guaranteed loans for purchases of American commodities'. (intro)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_rumsfeld_cw_silence",
+      "text": "Rumsfeld did not raise chemical weapons with Saddam despite US knowledge of 'almost daily' Iraqi use.",
+      "claimant": {
+        "id": "claimant_joyce_battle",
+        "name": "Joyce Battle",
+        "kind": "person",
+        "description": "National Security Archive",
+        "source": "src_us_nsarchive_ebb82"
+      },
+      "madeAt": 2003,
+      "steelman": "Based on detailed meeting notes; he did raise CW with Aziz.",
+      "falsifiableBy": "Unredacted notes showing he raised it with Saddam.",
+      "evidence": [
+        {
+          "id": "us_claim_rumsfeld_cw_silence_ev1",
+          "sourceId": "src_us_nsarchive_ebb82",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'Rumsfeld made no reference to chemical weapons, according to detailed notes'. (Docs 31-32)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_gendzier_dualuse",
+      "text": "The US licensed exports to Iraq that included biological materials, and sales continued until shortly before 1991.",
+      "claimant": {
+        "id": "claimant_irene_gendzier",
+        "name": "Irene Gendzier",
+        "kind": "person",
+        "description": "Political scientist",
+        "source": "src_us_merip_gendzier2005"
+      },
+      "madeAt": 2005,
+      "steelman": "Based on unclassified committee records.",
+      "falsifiableBy": "Commerce Department licence records showing no pathogen exports.",
+      "evidence": [
+        {
+          "id": "us_claim_gendzier_dualuse_ev1",
+          "sourceId": "src_us_merip_gendzier2005",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "'the US sale of weapons to Iraq continued until shortly before the 1991 Gulf war'. (paras 3-5)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_soviet_arsenal",
+      "text": "Iraq's arsenal was mainly Soviet-supplied; Moscow resumed deliveries in 1982.",
+      "claimant": {
+        "id": "claimant_joyce_battle",
+        "name": "Joyce Battle",
+        "kind": "person",
+        "description": "National Security Archive",
+        "source": "src_us_nsarchive_ebb82"
+      },
+      "madeAt": 2003,
+      "steelman": "Puts the US role in proportion.",
+      "falsifiableBy": "SIPRI data showing a large US share of Iraqi arms imports.",
+      "evidence": [
+        {
+          "id": "us_claim_soviet_arsenal_ev1",
+          "sourceId": "src_us_nsarchive_ebb82",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'Iraq started the war with a large Soviet-supplied arsenal'. (intro)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_aburish_1963",
+      "text": "The 1963 coup was 'one of the most elaborate CIA operations in the history of the Middle East'.",
+      "claimant": {
+        "id": "claimant_said_aburish",
+        "name": "Said Aburish",
+        "kind": "person",
+        "description": "Journalist, author of 'Saddam Hussein: The Politics of Revenge'",
+        "source": "src_us_stanford_wolfehunnicutt2011"
+      },
+      "madeAt": 2000,
+      "steelman": "Draws on interviews with Ba'athist participants.",
+      "falsifiableBy": "Declassified CIA files for Iraq, 1962–63.",
+      "evidence": [
+        {
+          "id": "us_claim_aburish_1963_ev1",
+          "sourceId": "src_us_stanford_wolfehunnicutt2011",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Quoted by Wolfe-Hunnicutt as the most sensational version. (ch.1 notes)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_wolfehunnicutt_1963",
+      "parentClaimId": "us_claim_aburish_1963",
+      "stance": "refines",
+      "text": "US officials knew of the plot and did not warn Qasim; evidence of covert CIA–Ba'th ties is limited.",
+      "claimant": {
+        "id": "claimant_brandon_wolfe_hunnicutt",
+        "name": "Brandon Wolfe-Hunnicutt",
+        "kind": "person",
+        "description": "Historian",
+        "source": "src_us_stanford_wolfehunnicutt2011"
+      },
+      "madeAt": 2011,
+      "steelman": "Based on declassified records; the key CIA files are still closed.",
+      "falsifiableBy": "Release of CIA station files.",
+      "evidence": [
+        {
+          "id": "us_claim_wolfehunnicutt_1963_ev1",
+          "sourceId": "src_us_stanford_wolfehunnicutt2011",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Officials 'were well aware that nationalist forces were planning an assassination attempt'. (ch.1)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_glaspie_cable",
+      "text": "Glaspie's cable shows Saddam asking for US friendship a week before invading Kuwait.",
+      "claimant": {
+        "id": "claimant_bill_van_auken",
+        "name": "Bill Van Auken",
+        "kind": "person",
+        "description": "WSWS writer",
+        "source": "src_us_wsws_glaspie2011"
+      },
+      "madeAt": 2011,
+      "steelman": "Quotes the US cable, not the disputed Iraqi transcript.",
+      "falsifiableBy": "The full Iraqi transcript and Glaspie's testimony.",
+      "evidence": [
+        {
+          "id": "us_claim_glaspie_cable_ev1",
+          "sourceId": "src_us_wsws_glaspie2011",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Cable: 'Iraq wants friendship, but does the USG?' (para 8)"
+        }
+      ]
+    }
+  ]
+}

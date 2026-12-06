@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iraq_volcker_report_2005",
+  "title": "Volcker final report on Oil-for-Food",
+  "summary": "Per the Volcker inquiry's final report (27 Oct 2005, as quoted by CNN; NOT OPENED), humanitarian kickbacks were paid on contracts of 2,253 companies and oil surcharges on those of 139, totalling $1.8 billion. Al Jazeera reports that kickbacks came from 66 countries and surcharges from 40.",
+  "field": "economics",
+  "date": {
+    "earliest": 2005.819178,
+    "latest": 2005.821918,
+    "best": 2005.820548,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_aljazeera_volcker2005"
+    ]
+  },
+  "topicIds": [
+    "us_topic_saddam_brutality"
+  ],
+  "place": "New York",
+  "dateNote": "Per CNN (NOT OPENED): more than $1.5 billion in kickbacks and $228.8 million in surcharges.",
+  "tags": [
+    "sanctions",
+    "corruption"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

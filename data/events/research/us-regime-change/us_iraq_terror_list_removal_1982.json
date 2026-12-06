@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iraq_terror_list_removal_1982",
+  "title": "US removes Iraq from terrorism list",
+  "summary": "In February 1982 the State Department removed Iraq from its list of state sponsors of terrorism, after deciding an Iranian victory would not serve US interests.",
+  "field": "politics",
+  "date": {
+    "earliest": 1982.084932,
+    "latest": 1982.161644,
+    "best": 1982.123288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_us_nsarchive_ebb82"
+    ]
+  },
+  "topicIds": [
+    "us_topic_iraq_us_support"
+  ],
+  "links": [
+    {
+      "to": "us_iraq_rumsfeld_visit_1983",
+      "type": "led_to",
+      "note": "Successive steps in upgrading relations.",
+      "sources": [
+        "src_us_nsarchive_ebb82"
+      ]
+    }
+  ],
+  "place": "Washington, DC",
+  "tags": [
+    "iraq",
+    "us-support"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}
