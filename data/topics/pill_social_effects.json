@@ -203,6 +203,13 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "Myers finds pill access did drive changes in young women's sexual behaviour. (abstract)"
+        },
+        {
+          "id": "claim_pill_other_causes_bailey_beth_ev3",
+          "sourceId": "src_b7c1_bailey_2006_qje",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Bailey lists contemporaneous confounders: the women's movement, labour-saving household technologies, antidiscrimination law and rising abortion availability."
         }
       ]
     },
@@ -252,6 +259,13 @@
           "direction": "for",
           "relevance": 0.8,
           "note": "Working-paper abstract; the published QJE 2006 version was not opened in this run. (abstract)"
+        },
+        {
+          "id": "claim_pill_bailey_2005_first_birth_labor_ev2",
+          "sourceId": "src_b7c1_bailey_2006_qje",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Published QJE version: early access cut first births before 22 by 14-18 percent, raised participation at ages 26-30 by about 8 percent and added at least 68 annual hours."
         }
       ]
     },
@@ -332,6 +346,56 @@
           "direction": "against",
           "relevance": 0.3,
           "note": "US-only evidence that legal pill access before 21 shifted first-birth timing. It shows measurable effects in one country, so it only partly bears on Marks's international claim. (pp. 900-902, Figures 1 and 3)"
+        }
+      ]
+    },
+    {
+      "id": "b7c1_claim_hock_college",
+      "parentClaimId": "claim_pill_drove_gains",
+      "stance": "refines",
+      "text": "Early legal access to the pill raised US women's college attainment: female enrollment rose by over 2 percentage points, dropout fell by over 5 points, and completion among women over 30 rose by about three quarters of a point.",
+      "claimant": {
+        "id": "claimant_heinrich_hock",
+        "name": "Heinrich Hock",
+        "kind": "person",
+        "description": "Economist; Florida State University working paper (2007) using state contraceptive-access laws of the 1960s-70s.",
+        "source": "src_b7c1_hock_2007"
+      },
+      "madeAt": 2007,
+      "steelman": "State laws changing minors' access to contraception varied in timing for reasons unrelated to women's schooling, so they isolate the pill's effect on education from the broader women's movement.",
+      "falsifiableBy": "Showing that the gains in enrollment and completion appear in states before the access laws changed, or vanish under the harmonized legal coding of Bailey, Guldi and Hershbein (2013).",
+      "evidence": [
+        {
+          "id": "b7c1_claim_hock_college_ev1",
+          "sourceId": "src_b7c1_hock_2007",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'unconstrained access to the pill increased female college enrollment rates by over 2 percentage points'; male educational outcomes also improved. (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "b7c1_claim_becker_pill_minor_fertility",
+      "parentClaimId": "claim_pill_reinforced_existing_trends",
+      "stance": "supports",
+      "text": "The 'contraceptive revolution' ushered in by the pill was probably not a major cause of the sharp drop in fertility in recent decades.",
+      "claimant": {
+        "id": "claimant_gary_s_becker",
+        "name": "Gary S. Becker",
+        "kind": "person",
+        "description": "Economist; view stated in A Treatise on the Family (1991), ch. 4, p. 143, as quoted by Bailey (2006).",
+        "source": "src_b7c1_bailey_2006_qje"
+      },
+      "madeAt": 1991,
+      "steelman": "Women's labor-force participation rose steadily and fertility swung sharply well before 1960, so the pill coincided with rather than drove these trends.",
+      "falsifiableBy": "Quasi-experimental estimates showing that cohorts with legal pill access before 21 delayed first births and worked more than otherwise similar cohorts without it.",
+      "evidence": [
+        {
+          "id": "b7c1_claim_becker_pill_minor_fertility_ev1",
+          "sourceId": "src_b7c1_bailey_2006_qje",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Bailey quotes Becker, then finds early access cut motherhood before 22 'by 14 to 18 percent' and raised participation at 26-30 by about 8 percent. (Section I (Introduction))"
         }
       ]
     }

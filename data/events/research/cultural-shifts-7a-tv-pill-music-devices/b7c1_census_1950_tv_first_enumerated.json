@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b7c1_census_1950_tv_first_enumerated",
+  "title": "1950 US Census of Housing first counts television sets",
+  "summary": "The 1950 Census of Housing, taken as of 1 April 1950, collected information on television for the first time; it had not been collected in 1940. The Census Bureau's history page reports 5,030,270 TV-owning households in 1950, and 60.6 million (95.5 percent) of the nation's 68.7 million housing units with at least one television in 1970.",
+  "field": "technology",
+  "date": {
+    "earliest": 1950.246575,
+    "latest": 1950.249315,
+    "best": 1950.247945,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_b7_census_housing_1950_v1p1",
+      "s_census_farnsworth_tv"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Census reference date April 1, 1950; housing equipment items (incl. television) were enumerated on a 20 percent sample of dwelling units.",
+  "tags": [
+    "television",
+    "census",
+    "adoption",
+    "united_states"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "cultural-shifts-7a-tv-pill-music-devices",
+    "researchedAt": "2026-12-06"
+  }
+}
