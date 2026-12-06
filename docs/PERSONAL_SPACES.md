@@ -66,12 +66,37 @@ All of these are defined in `src/lib/personal.ts`:
 - **Details:** each event keeps its place (also in `place`), age, cause of death, agency and the source pages cited (`PAGE`).
 - **Family events (`FAM`):** marriages, engagements, banns, licences, settlements, divorces and annulments become events for both partners. Undated ones go into both partners' profiles, naming the other.
 - **Stories:** a `NOTE` under an event becomes a story on that event; a person's own notes become stories on their birth (or first dated) event, and a family's notes on the marriage. Shared note records (`@N1@`) are resolved. A story is "told by" the author (`AUTH`) of the source it cites, else of the file's first source. This puts the notes in each event's mind map.
-- **Profile:** facts with no date (a job, a home, a burial place), other names and nicknames, sex, photos and documents named by `OBJE`, and person-level source pages go into the person's note, so nothing in the file is lost.
+- **Profile:** facts with no date (a job, a home, a burial place), other names and nicknames, photos and documents named by `OBJE`, and person-level source pages go into the person's note, so nothing in the file is lost.
 - **Sources:** `SOUR` records become sources (with author, publication and notes), and citations under an event back that event.
 - **Dates:** GEDCOM's date words (`ABT`, `BEF`, `AFT`, `BET … AND`, `EST`, `CAL`, `FROM … TO`) keep their fuzziness. Undated events stay off the river (they're kept in the profile).
 - **Skipped items:** anything unreadable is listed for the user, never guessed. Media files are not imported.
 - **Living people:** anyone with no death record, born within the last 100 years (or with no birth date), is marked `living`. Their birth dates are still imported; living only means private.
+- **Sex:** `SEX M/F` is kept as the person's `sex` (used by the tree checks).
 - **Family links:** `CHIL` gives each child their parents (`parentIds`), `DIV` becomes a `divorce` event, `IMMI` an `arrival` and `EMIG` an emigration.
+
+### Family tools
+
+A family river's page opens with a row of tool cards, each saying what it found ("4 possible", "3 to look at"). Tapping a person's name, anywhere (the people list, a check, a shared ship, or their ◆ on the river), opens **their page** (`PersonPanel.tsx`). Everything runs on the device from pure functions in `src/lib/family*.ts`; nothing is sent anywhere until the person taps a link or pastes text into a chat themselves.
+
+| Tool | What it does | Code |
+|---|---|---|
+| 📖 From a family book | Three steps: copy the instructions, open an AI chat with the PDF attached, import the `family-tree.ged` it writes. The book only goes to the chat the person chooses. | `bookPrompt.ts` (kept in step with the project doc `claude/family-history-extraction-prompt.md`) |
+| 🔗 Links to history | Suggests links from family events to public-river events: rare words shared in the same years ("Pozières" → Battle of Pozières), plus shared-experience rules (service 1914–18 → World War I; the 1918–20 flu; the Depression; the Irish famine; the First Fleet; Eureka; the bombing of Darwin). People's own names never count ("William James" ≠ the James Caird). **Link** adds a `part_of` link (votable like any other); **✕** hides it for good (`space.dismissed`). | `familyLinks.ts` |
+| ✅ Check the tree | Dates that can't all be right (died before born, a child born before a parent or after a mother died, a parent aged 8 or 70, events after death, marriage under 14), probable duplicates, anyone who may still be living. "It's right" dismisses a check. | `familyChecks.ts` |
+| ⚓ Shared lives | Ships, military units, schools, clubs, churches, jobs and places mentioned for more than one person, with any public organisation of the same name. | `familyInsights.ts` |
+| 📊 Insights | Counts, generations, average lifespan, surnames, places, **on this day**, and each person's **journey** (places in date order). A map of journeys needs place lookup and waits for the backend. | `familyInsights.ts` |
+| 🎙 Questions to ask | Interview questions for living relatives, gaps in the tree first. Answers are saved as stories told by that relative, on the person they're about (or in their notes if they have no events yet). | `familyInsights.ts` |
+
+A person's page has tabs:
+
+- **Life:** parents, partners, children, brothers and sisters (tap to move along the tree), notes, events (Show on the river · 🌍 suggest as a world event), shared ships/units/places, stories.
+- **In history:** possible links for their events, and **the world in their lifetime**: the big events with their age at the time, landmarks and curated events first, then wars, politics, crises and epidemics, plus events that name a place in their life (a state means the country too).
+- **To do:** that person's checks and what's still missing (birth, parents, sources…), with what kind of record would answer it.
+- **Find records:** Trove and FamilySearch searched by name (and birth years); NSW BDM, Ryerson, the AWM, the National Archives, the UNSW AIF Project, DVA rolls, CWGC and FreeBMD open their search page with the name copied. Only the places that fit their life and years show first.
+- **Research** (people who have died only): instructions for an AI chat with web search (what we know, what's missing, "only report what you opened, with its address"), then the reply is pasted back and each finding is **accepted or skipped one by one**. A matching date adds the record as a source; a different date becomes a dated proposal by "AI research" with its evidence, settled like any date dispute, never an overwrite; a new fact becomes an event with its sources; a link needs the public event's exact title. Nothing about living relatives is put in the instructions.
+- **Ask them** (living people instead of Research): the interview questions, answered by them.
+
+**Suggest as a world event** (🌍) pre-fills "Suggest a world event" from a family event with living people's names replaced by "a family member" and its first source, and says so at the top. It still only opens a GitHub issue the person reviews and posts.
 
 ### Photos and files
 

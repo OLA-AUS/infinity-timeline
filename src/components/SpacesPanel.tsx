@@ -13,6 +13,8 @@ import { FAMILY_KIND_COLOR } from '../lib/time';
 import { attachmentsOf, packSpace, unpackSpace, ZIP_SUFFIX } from '../lib/attachments';
 import { readSpaceFiles, restoreSpaceFiles, storeFile } from '../lib/attachmentFiles';
 import { PersonAvatar, ResourcesHub } from './ResourcesHub';
+import { FamilyTools } from './FamilyTools';
+import type { WorldIndex } from '../lib/familyLinks';
 import { dayText, entryTitle, isSealed, presetFor, RELEASE_CHOICES, releaseExample, releaseLabel, sealText, SPACE_PRESETS, TOP_PRESETS, type SpacePreset } from '../lib/spacePresets';
 import {
   FAMILY_EVENT_KINDS,
@@ -55,10 +57,17 @@ interface Props {
   onShowEvent: (eventId: string) => void;
   /** Slide the camera over to a space's lane. */
   onGoToLane: (spaceId: string) => void;
+  /** Family tools: the public-river index (null until loaded), asked for when a family river opens. */
+  world?: WorldIndex | null;
+  onNeedWorld?: () => void;
+  /** Open a person's page. */
+  onOpenPerson?: (spaceId: string, personId: string) => void;
+  /** Fly to a public-river event. */
+  onGoToWorld?: (worldId: string) => void;
   onClose: () => void;
 }
 
-export function SpacesPanel({ spaces, start, storageError, onAdd, onUpdate, onRemove, onShowEvent, onGoToLane, onClose }: Props) {
+export function SpacesPanel({ spaces, start, storageError, onAdd, onUpdate, onRemove, onShowEvent, onGoToLane, world = null, onNeedWorld, onOpenPerson, onGoToWorld, onClose }: Props) {
   const [openId, setOpenId] = useState<string | null>(start?.spaceId ?? null);
   useEffect(() => { if (start?.spaceId) setOpenId(start.spaceId); }, [start]);
   const open = spaces.find((s) => s.id === openId);
@@ -66,7 +75,7 @@ export function SpacesPanel({ spaces, start, storageError, onAdd, onUpdate, onRe
     <div className="panel spaces-panel" role="dialog" aria-label="My spaces">
       <button className="close" onClick={onClose} aria-label="Close">✕</button>
       {open ? (
-        <SpaceDetail space={open} start={start?.spaceId === open.id ? start.add : undefined} onBack={() => setOpenId(null)} onUpdate={(fn) => onUpdate(open.id, fn)} onRemove={() => { onRemove(open.id); setOpenId(null); }} onShowEvent={onShowEvent} onGoToLane={() => onGoToLane(open.id)} />
+        <SpaceDetail space={open} start={start?.spaceId === open.id ? start.add : undefined} onBack={() => setOpenId(null)} onUpdate={(fn) => onUpdate(open.id, fn)} onRemove={() => { onRemove(open.id); setOpenId(null); }} onShowEvent={onShowEvent} onGoToLane={() => onGoToLane(open.id)} family={{ world, onNeedWorld, onOpenPerson: onOpenPerson && ((pid) => onOpenPerson(open.id, pid)), onGoToWorld }} />
       ) : (
         <SpaceList spaces={spaces} onAdd={onAdd} onOpen={setOpenId} onUpdate={onUpdate} onGoToLane={onGoToLane} />
       )}
@@ -213,7 +222,14 @@ function Section({ title, children, open = false, refEl }: { title: string; chil
 
 type AddWhat = 'event' | 'person' | 'source' | 'resource';
 
-function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, onGoToLane }: {
+interface FamilyHooks {
+  world: WorldIndex | null;
+  onNeedWorld?: () => void;
+  onOpenPerson?: (personId: string) => void;
+  onGoToWorld?: (worldId: string) => void;
+}
+
+function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, onGoToLane, family }: {
   space: PersonalSpace;
   /** Open straight at one of the Add forms (e.g. from "＋ Add to Family"). */
   start?: AddWhat;
@@ -222,6 +238,7 @@ function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, on
   onRemove: () => void;
   onShowEvent: (eventId: string) => void;
   onGoToLane: () => void;
+  family: FamilyHooks;
 }) {
   const people = space.people.filter((p) => !p.archived);
   const events = useMemo(() => space.events.filter((e) => !e.archived).sort((a, b) => a.date.best - b.date.best), [space.events]);
@@ -229,6 +246,8 @@ function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, on
   const preset = presetFor(space.kind);
   const entryMode = preset.add === 'entry';
   const [message, setMessage] = useState<string | null>(null);
+  const [findPerson, setFindPerson] = useState('');
+  const shownPeople = findPerson.trim() ? people.filter((p) => p.name.toLowerCase().includes(findPerson.trim().toLowerCase())) : people;
   // The quick "＋ Event / ＋ Person / ＋ Source" buttons open that section and scroll to its form.
   const sections = useRef<Partial<Record<AddWhat, HTMLDetailsElement | null>>>({});
   const showAdd = (what: AddWhat) => {
@@ -239,6 +258,8 @@ function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, on
     setTimeout(() => el.querySelector<HTMLInputElement>('input, textarea')?.focus({ preventScroll: true }), 350);
   };
   useEffect(() => { if (start) showAdd(start); }, [start]); // eslint-disable-line react-hooks/exhaustive-deps
+  const familyTools = space.kind === 'family' && !!family.onOpenPerson;
+  useEffect(() => { if (familyTools) family.onNeedWorld?.(); }, [familyTools]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Back up: one .zip with the space and every photo and file (a complete offline copy), or the
   // plain .json file when there are no files.
@@ -315,6 +336,18 @@ function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, on
       </div>
       {message && <p className="form-note">{message}</p>}
 
+      {familyTools && (
+        <FamilyTools
+          space={space}
+          world={family.world}
+          onUpdate={onUpdate}
+          onOpenPerson={family.onOpenPerson!}
+          onShowEvent={onShowEvent}
+          onGoToWorld={(id) => family.onGoToWorld?.(id)}
+          onGedcom={(f) => void gedcom(f)}
+        />
+      )}
+
       {entryMode && (
         <Section title={`${preset.items} (${events.length})`} open refEl={(el) => { sections.current.event = el; }}>
           <AddEntry space={space} preset={preset} onUpdate={onUpdate} onMessage={setMessage} onAdded={(id) => !space.hidden && onShowEvent(pid(space.id, id))} />
@@ -356,11 +389,12 @@ function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, on
 
       {preset.people && <Section title={`${preset.people} (${people.length})`} open={space.kind === 'family' && people.length === 0} refEl={(el) => { sections.current.person = el; }}>
         <AddPerson people={space.people.filter((p) => !p.archived)} onAdd={(p, photo) => { onUpdate((s) => upsert(s, 'person', p, now())); if (photo) void setPhoto(p.id, photo); }} />
+        {people.length > 12 && <input type="search" className="find-person" value={findPerson} onChange={(e) => setFindPerson(e.target.value)} placeholder={`Find someone among ${people.length}…`} aria-label="Find a person" />}
         <ul className="item-list">
-          {people.map((p) => (
+          {shownPeople.map((p) => (
             <li key={p.id}>
               <PersonAvatar space={space} personId={p.id} />
-              <span>{p.name} {p.born && <small>b. {formatDate(p.born)}</small>} {p.died && <small>d. {formatDate(p.died)}</small>} {p.living && <small className="living">living · private</small>}</span>
+              <span>{family.onOpenPerson ? <button className="linkish person-link" onClick={() => family.onOpenPerson!(p.id)}>{p.name}</button> : p.name} {p.born && <small>b. {formatDate(p.born)}</small>} {p.died && <small>d. {formatDate(p.died)}</small>} {p.living && <small className="living">living · private</small>}</span>
               <label className="btn" title={`Choose ${p.name}’s photo`}>📷<input type="file" accept="image/*" hidden onChange={(e) => { void setPhoto(p.id, e.target.files?.[0]); e.target.value = ''; }} /></label>
               <button onClick={() => onUpdate((s) => archive(s, 'person', p.id, now()))} aria-label={`Remove ${p.name}`}>Remove</button>
             </li>

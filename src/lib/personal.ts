@@ -43,6 +43,8 @@ export interface PersonalPerson {
   died?: FuzzyDate;
   /** Living people are always private, and need their consent before anything goes public. */
   living?: boolean;
+  /** As recorded (GEDCOM SEX or typed): used only by the family checks (e.g. a mother's age at a birth). */
+  sex?: 'M' | 'F' | 'X';
   note?: string;
   gedcomId?: string; // the @I12@ it came from, so a re-import can find it
   /** Their mother and/or father in this space, so their lifeline branches off their parents' at birth. */
@@ -144,7 +146,9 @@ export interface PersonalLink {
 export interface DateProposal {
   id: string;
   eventId: string;
-  claimantId: string; // a person in this space
+  claimantId: string; // a person in this space ('' when the claimant isn't a person, e.g. AI research)
+  /** Who proposed it when that isn't a person in the space ("AI research"). */
+  claimantName?: string;
   date: FuzzyDate;
   note?: string;
   evidence: { id: string; sourceId: string; direction: 'for' | 'against'; note: string; wellSourced: Votes }[];
@@ -203,6 +207,11 @@ export interface PersonalSpace {
    * (see docs/PERSONAL_SPACES.md, "Diaries that open later").
    */
   release?: { years: number };
+  /**
+   * Family tools: suggestions and warnings the user has dismissed ("not this", "that's right"),
+   * as keys like "link:<event id>><world id>" or "check:<check id>", so they don't come back.
+   */
+  dismissed?: string[];
   log: SpaceLogEntry[];
 }
 
@@ -293,6 +302,12 @@ export function updateSpace(space: PersonalSpace, patch: Partial<Pick<PersonalSp
   return { ...space, ...patch, updatedAt: now, log: [...space.log, { at: now, kind: 'space', itemId: space.id, summary: what, before }] };
 }
 
+/** Dismiss a family-tool suggestion or warning (see `dismissed`), with a log entry. */
+export function dismiss(space: PersonalSpace, key: string, now: string, summary = 'Dismissed a suggestion'): PersonalSpace {
+  if (space.dismissed?.includes(key)) return space;
+  return { ...space, dismissed: [...(space.dismissed ?? []), key], updatedAt: now, log: [...space.log, { at: now, kind: 'space', itemId: space.id, summary }] };
+}
+
 const live = <T extends { archived?: boolean }>(xs: T[]) => xs.filter((x) => !x.archived);
 
 // ---- From a space to the river ------------------------------------------------------------
@@ -349,7 +364,7 @@ export function spaceToDataset(space: PersonalSpace, lane: number): Pick<Dataset
   const claims: Claim[] = proposals.map((pr) => ({
     id: P(pr.id),
     topicId: topicId(pr.eventId),
-    text: `${name(pr.claimantId)} says ${formatDate(pr.date)}${pr.note ? ` — ${pr.note}` : ''}`,
+    text: `${pr.claimantName ?? name(pr.claimantId)} says ${formatDate(pr.date)}${pr.note ? ` — ${pr.note}` : ''}`,
     claimantId: P(pr.claimantId),
     childClaimIds: [],
     evidenceIds: pr.evidence.filter((e) => sourceIds.has(e.sourceId)).map((e) => P(e.id)),
@@ -484,7 +499,7 @@ const isObj = (x: unknown): x is Record<string, unknown> => typeof x === 'object
 const isStr = (x: unknown): x is string => typeof x === 'string';
 const isNum = (x: unknown): x is number => typeof x === 'number' && Number.isFinite(x);
 const PRECISIONS = ['day', 'month', 'year', 'decade', 'century', 'millennium'];
-const SOURCE_TYPES: SourceType[] = ['meta_analysis', 'rct', 'peer_reviewed', 'book', 'preprint', 'journalism', 'op_ed', 'social_post', 'primary_document', 'reference_work'];
+export const SOURCE_TYPES: SourceType[] = ['meta_analysis', 'rct', 'peer_reviewed', 'book', 'preprint', 'journalism', 'op_ed', 'social_post', 'primary_document', 'reference_work'];
 
 function dateErrors(d: unknown, where: string): string[] {
   if (!isObj(d)) return [`${where}: missing date`];

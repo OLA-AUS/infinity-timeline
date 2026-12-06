@@ -249,8 +249,9 @@ export function importGedcom(text: string, thisYear: number, now = `${thisYear}-
       ...children(r, 'ALIA').map((x) => realValue(x.value)),
     ].filter((x) => x && x !== name);
     if (others.length) addProfile(person.id, `Also known as: ${[...new Set(others)].join(', ')}`);
-    const sex = SEX[child(r, 'SEX')?.value?.toUpperCase() ?? ''];
-    if (sex) addProfile(person.id, `Sex: ${sex}`);
+    const sexCode = child(r, 'SEX')?.value?.toUpperCase() ?? '';
+    const sex = SEX[sexCode];
+    if (sex) person.sex = sexCode as 'M' | 'F'; // a field now, so not repeated in the notes
 
     for (const l of r.children) {
       const vital = INDI_EVENTS[l.tag];

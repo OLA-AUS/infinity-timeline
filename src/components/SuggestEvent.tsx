@@ -4,20 +4,21 @@
 // page, and posting happens on GitHub, not here. See src/lib/suggest.ts.
 import { useMemo, useState } from 'react';
 import { FIELDS, type Field } from '../types';
-import { buildSuggestion, SOURCE_TYPES, type SuggestSourceType } from '../lib/suggest';
+import { buildSuggestion, SOURCE_TYPES, type SuggestInput, type SuggestSourceType } from '../lib/suggest';
 import { DateField } from './SpacesPanel';
 
-export function SuggestEvent({ onClose, onOpenSpaces }: { onClose: () => void; onOpenSpaces: () => void }) {
-  const [title, setTitle] = useState('');
-  const [when, setWhen] = useState('');
-  const [summary, setSummary] = useState('');
-  const [field, setField] = useState<Field>('politics');
-  const [sourceTitle, setSourceTitle] = useState('');
-  const [sourceType, setSourceType] = useState<SuggestSourceType>('book');
-  const [sourceUrl, setSourceUrl] = useState('');
-  const [sourceYear, setSourceYear] = useState('');
-  const [sourceAuthor, setSourceAuthor] = useState('');
-  const [why, setWhy] = useState('');
+/** `initial` pre-fills the form, e.g. from an event in a family river (see suggestionFromFamily). */
+export function SuggestEvent({ onClose, onOpenSpaces, initial }: { onClose: () => void; onOpenSpaces: () => void; initial?: Partial<SuggestInput> }) {
+  const [title, setTitle] = useState(initial?.title ?? '');
+  const [when, setWhen] = useState(initial?.when ?? '');
+  const [summary, setSummary] = useState(initial?.summary ?? '');
+  const [field, setField] = useState<Field>(initial?.field ?? 'politics');
+  const [sourceTitle, setSourceTitle] = useState(initial?.sourceTitle ?? '');
+  const [sourceType, setSourceType] = useState<SuggestSourceType>(initial?.sourceType ?? 'book');
+  const [sourceUrl, setSourceUrl] = useState(initial?.sourceUrl ?? '');
+  const [sourceYear, setSourceYear] = useState(initial?.sourceYear ?? '');
+  const [sourceAuthor, setSourceAuthor] = useState(initial?.sourceAuthor ?? '');
+  const [why, setWhy] = useState(initial?.why ?? '');
   const [tried, setTried] = useState(false);
   const s = useMemo(
     () => buildSuggestion({ title, when, summary, field, sourceTitle, sourceType, sourceUrl, sourceYear, sourceAuthor, why }),
@@ -34,6 +35,7 @@ export function SuggestEvent({ onClose, onOpenSpaces }: { onClose: () => void; o
         opens a GitHub issue with everything ready. You'll need a free GitHub account to post it. A maintainer checks
         the source and adds it.
       </p>
+      {initial && <p className="form-note small">Filled in from your family river. Names of living people have been taken out. Check it reads as a public event, and that the source is one others can find.</p>}
       <p className="muted small">
         Something just for you or your family? <button className="linkish" onClick={onOpenSpaces}>Add it to your own river instead</button>. That stays on this device.
       </p>
