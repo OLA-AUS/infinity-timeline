@@ -1,0 +1,154 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cc_topic_mcafee_surfside",
+  "title": "Was the Surfside collapse linked to McAfee's death or data?",
+  "question": "Did McAfee keep data at Champlain Towers South, and was the building brought down, or the rubble controlled, to destroy it?",
+  "summary": "McAfee did claim in 2019 to hold 31+ TB of data. The tweet placing it in a Surfside condo was not found in his account, property records show no McAfee unit, and NIST traced the collapse to structural failures that began weeks earlier. Miami-Dade's task force led the search with more than 400 rescuers, joined by teams from Mexico and Israel.",
+  "eventIds": [
+    "cc_mcafee_31tb_claim_2019",
+    "cc_mcafee_death_2021",
+    "cc_surfside_collapse_2021",
+    "cc_surfside_fake_tweet_2021",
+    "cc_surfside_idf_team_2021",
+    "cc_surfside_demolition_2021",
+    "cc_surfside_nist_findings_2026"
+  ],
+  "claims": [
+    {
+      "id": "cc_claim_surfside_mcafee",
+      "text": "McAfee kept his 31 TB of files in a condo at Champlain Towers South, and the building was brought down to destroy them.",
+      "claimant": {
+        "id": "claimant_social_media_posts_instagram_facebook_videos_as_documented_b",
+        "name": "Social media posts (Instagram, Facebook videos), as documented by PolitiFact and Lead Stories",
+        "kind": "publication",
+        "description": "Viral posts from 25 Jun 2021 on.",
+        "source": "src_cc_politifact_mcafee_files_2021"
+      },
+      "madeAt": "2021-06-25",
+      "steelman": "McAfee really did claim to hold incriminating data, he died the day before the collapse, and the timing looked too close for coincidence.",
+      "falsifiableBy": "A genuine McAfee tweet or property record placing data in the building, or physical evidence of explosives in the initial collapse.",
+      "evidence": [
+        {
+          "id": "cc_claim_surfside_mcafee_ev1",
+          "sourceId": "src_cc_politifact_mcafee_files_2021",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "The image of the tweet is fake: no evidence it is legitimate. (verdict)"
+        },
+        {
+          "id": "cc_claim_surfside_mcafee_ev2",
+          "sourceId": "src_cc_checkyourfact_mcafee_2021",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "No record of the tweet; Miami-Dade property tax records show no McAfee property in or near the building. (body)"
+        },
+        {
+          "id": "cc_claim_surfside_mcafee_ev3",
+          "sourceId": "src_cc_misbar_mcafee_2021",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Property search of 8777 Collins Avenue lists no McAfee unit; he tweeted only twice on the image's date, about neither. (body)"
+        },
+        {
+          "id": "cc_claim_surfside_mcafee_ev4",
+          "sourceId": "src_cc_leadstories_explosives_2021",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "No evidence of explosives in the initial collapse; explosives were used later, in the controlled demolition of the remaining section. (body)"
+        },
+        {
+          "id": "cc_claim_surfside_mcafee_ev5",
+          "sourceId": "src_cc_nist_cts_2026",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The collapse began in early June 2021 with punching-shear failures at two garage-column connections under the pool deck, weeks before McAfee's death. (findings)"
+        }
+      ]
+    },
+    {
+      "id": "cc_claim_mcafee_31tb",
+      "parentClaimId": "cc_claim_surfside_mcafee",
+      "stance": "refines",
+      "text": "If I'm arrested or disappear, 31+ terabytes of incriminating data on government corruption will be released to the press.",
+      "claimant": {
+        "id": "claimant_john_mcafee",
+        "name": "John McAfee",
+        "kind": "person",
+        "description": "Tweet of June 2019.",
+        "source": "src_cc_politifact_mcafee_files_2021"
+      },
+      "madeAt": "2019-06",
+      "steelman": "A 'dead man's switch' would protect him; he named a CIA agent and Bahamian officials as first targets.",
+      "falsifiableBy": "Release of the data after his arrest (Oct 2020) or death (Jun 2021); no opened source reports a release.",
+      "evidence": [
+        {
+          "id": "cc_claim_mcafee_31tb_ev1",
+          "sourceId": "src_cc_politifact_mcafee_files_2021",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Records his June 2019 claim. This shows he made the claim, not that the data existed or where it was. (body)"
+        }
+      ]
+    },
+    {
+      "id": "cc_claim_idf_controlled_search",
+      "parentClaimId": "cc_claim_surfside_mcafee",
+      "stance": "supports",
+      "text": "The Israeli military (IDF) were the only ones who investigated the collapse and searched the rubble.",
+      "claimant": {
+        "id": "claimant_social_media_posts_accusing_the_idf_team_claim_as_put_to_eve",
+        "name": "Social media posts accusing the IDF team (claim as put to EverRiver; accusations reported by The Jerusalem Post)",
+        "kind": "publication",
+        "description": "Conspiracy accusations against the IDF delegation, June-July 2021. The exact 'only ones' wording is as submitted to the site; no opened source quotes it.",
+        "source": "src_cc_jpost_idf_backlash_2021"
+      },
+      "madeAt": "2021-07",
+      "steelman": "A foreign military unit working in the rubble of a building said to hold sensitive data invites questions about who had access.",
+      "falsifiableBy": "Records showing US teams led the search and a US agency investigated the cause.",
+      "evidence": [
+        {
+          "id": "cc_claim_idf_controlled_search_ev1",
+          "sourceId": "src_cc_jpost_idf_backlash_2021",
+          "direction": "for",
+          "relevance": 0.2,
+          "note": "Records that conspiracy accusations against the IDF team circulated; not evidence for them. (body)"
+        },
+        {
+          "id": "cc_claim_idf_controlled_search_ev2",
+          "sourceId": "src_cc_ap_rescuers_2021",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "More than 400 rescue workers, led by Miami-Dade's task force, with crews from across Florida and from Mexico and Israel. (body)"
+        },
+        {
+          "id": "cc_claim_idf_controlled_search_ev3",
+          "sourceId": "src_cc_reuters_rescuers_2021",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Teams from Mexico and Israel joined local firefighters and specialists; the governor called the Israeli team 'a small team'. (body)"
+        },
+        {
+          "id": "cc_claim_idf_controlled_search_ev4",
+          "sourceId": "src_cc_toi_idf_surfside_2021",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "The Israeli delegation was 10 reserve officers who joined American workers at the site. (body)"
+        },
+        {
+          "id": "cc_claim_idf_controlled_search_ev5",
+          "sourceId": "src_cc_npr_idf_surfside_2021",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "International teams 'joined the effort' already under way. (intro)"
+        },
+        {
+          "id": "cc_claim_idf_controlled_search_ev6",
+          "sourceId": "src_cc_nist_cts_2026",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "The cause was investigated by NIST's National Construction Safety Team, a US federal body; its findings were released 22 Jun 2026. (findings)"
+        }
+      ]
+    }
+  ]
+}

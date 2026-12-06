@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cc_surfside_demolition_2021",
+  "title": "Remaining part of Champlain Towers South demolished",
+  "summary": "The still-standing part of the building was brought down in a controlled demolition eleven days after the collapse. Fact-checkers noted these were the only explosives involved.",
+  "field": "technology",
+  "date": {
+    "earliest": 2021.50411,
+    "latest": 2021.509589,
+    "best": 2021.506849,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cc_cbs_surfside_2024",
+      "src_cc_leadstories_explosives_2021"
+    ]
+  },
+  "topicIds": [
+    "cc_topic_mcafee_surfside"
+  ],
+  "links": [
+    {
+      "to": "cc_surfside_collapse_2021",
+      "type": "response_to",
+      "note": "The damaged remainder was demolished for safety.",
+      "sources": [
+        "src_cc_cbs_surfside_2024"
+      ]
+    }
+  ],
+  "place": "Surfside, Florida, USA",
+  "dateNote": "CBS: eleven days after the collapse (the night of 4-5 Jul 2021).",
+  "tags": [
+    "surfside",
+    "demolition"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cc_surfside_idf_team_2021",
+  "title": "Israeli Home Front Command team joins the Surfside search",
+  "summary": "A 10-member IDF Home Front Command delegation of reserve officers, led by Col. (res.) Golan Vach, joined the search. Florida's governor said families of the missing had wanted it. It worked alongside more than 400 rescuers, led by Miami-Dade's task force, with crews from across Florida and a team from Mexico.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.479452,
+    "latest": 2021.487671,
+    "best": 2021.483562,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cc_toi_idf_surfside_2021",
+      "src_cc_reuters_rescuers_2021",
+      "src_cc_ap_rescuers_2021"
+    ]
+  },
+  "topicIds": [
+    "cc_topic_mcafee_surfside"
+  ],
+  "links": [
+    {
+      "to": "cc_surfside_collapse_2021",
+      "type": "response_to",
+      "note": "Sent to help with search and rescue.",
+      "sources": [
+        "src_cc_toi_idf_surfside_2021"
+      ]
+    }
+  ],
+  "place": "Surfside, Florida, USA",
+  "dateNote": "Miami-Dade officials told Reuters the team was on the ground on Friday 25 Jun; The Times of Israel reports it joined the work on Sunday 27 Jun.",
+  "tags": [
+    "surfside",
+    "idf",
+    "search and rescue"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

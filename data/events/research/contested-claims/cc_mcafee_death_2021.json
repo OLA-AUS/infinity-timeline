@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cc_mcafee_death_2021",
+  "title": "John McAfee found dead in Brians 2 prison",
+  "summary": "McAfee, 75, was found dead in his cell at Brians 2 near Barcelona, hours after Spain's National Court approved his extradition to the US. The Catalan justice department said everything pointed to suicide.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.473973,
+    "latest": 2021.476712,
+    "best": 2021.475342,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cc_ap_mcafee_death_2021"
+    ]
+  },
+  "topicIds": [
+    "cc_topic_mcafee_death",
+    "cc_topic_mcafee_surfside"
+  ],
+  "place": "Sant Esteve Sesrovires, near Barcelona, Spain",
+  "tags": [
+    "mcafee"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

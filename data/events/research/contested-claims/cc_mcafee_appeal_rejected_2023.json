@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cc_mcafee_appeal_rejected_2023",
+  "title": "Barcelona court rejects the family's appeal; ruling is final",
+  "summary": "A court in Barcelona rejected the family's appeal to reopen the investigation, finding nothing to suggest anything other than suicide. No further appeal is allowed.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.558904,
+    "latest": 2023.561644,
+    "best": 2023.560274,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cc_ap_mcafee_appeal_2023"
+    ]
+  },
+  "topicIds": [
+    "cc_topic_mcafee_death"
+  ],
+  "links": [
+    {
+      "to": "cc_mcafee_case_closed_2022",
+      "type": "response_to",
+      "note": "The family's appeal against the closure.",
+      "sources": [
+        "src_cc_ap_mcafee_appeal_2023"
+      ]
+    }
+  ],
+  "place": "Barcelona, Spain",
+  "dateNote": "Ruling dated 24 Jul 2023, made public on 29 Sep 2023.",
+  "tags": [
+    "mcafee",
+    "court"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

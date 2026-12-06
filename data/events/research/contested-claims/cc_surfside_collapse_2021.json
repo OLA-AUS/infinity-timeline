@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cc_surfside_collapse_2021",
+  "title": "Champlain Towers South collapses in Surfside, Florida",
+  "summary": "Most of the 12-story Champlain Towers South condominium collapsed at 1:22 a.m. on 24 June 2021, the day after McAfee's death, killing 98 people.",
+  "field": "technology",
+  "date": {
+    "earliest": 2021.476712,
+    "latest": 2021.479452,
+    "best": 2021.478082,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cc_ap_surfside_findings_2026",
+      "src_cc_cbs_surfside_2024"
+    ]
+  },
+  "topicIds": [
+    "cc_topic_mcafee_surfside"
+  ],
+  "place": "8777 Collins Avenue, Surfside, Florida, USA",
+  "tags": [
+    "surfside",
+    "building collapse"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}
