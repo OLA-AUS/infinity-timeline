@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_laptop_house_report_2023",
+  "title": "House interim report on the 51-officials statement",
+  "summary": "Majority staff called the statement 'a political operation to help elect Vice President Biden.' They said Antony Blinken's 17 Oct 2020 outreach to Michael Morell was its impetus.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.353425,
+    "latest": 2023.356164,
+    "best": 2023.354795,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_house_51_report_2023"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_laptop"
+  ],
+  "place": "Washington, D.C., United States",
+  "tags": [
+    "laptop",
+    "congress"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

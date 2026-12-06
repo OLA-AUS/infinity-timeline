@@ -1,0 +1,223 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cg_topic_trump_ban",
+  "title": "Were the 2021 Trump bans justified?",
+  "question": "Were platforms right to suspend Donald Trump in January 2021, and to reinstate him in 2022–23?",
+  "summary": "Facebook and Twitter suspended Trump after 6 Jan, citing risk of further violence. The Oversight Board upheld Facebook's restriction; it is funded through an irrevocable trust that Meta set up with $130 million in 2019 and topped up with $150 million in July 2022, per the Board's FAQ (not opened here). Facebook then set a suspension until at least January 2023. A court dismissed Trump's First Amendment suit against Twitter in May 2022. Musk reinstated him in November 2022, and Meta announced reinstatement with guardrails in January 2023.",
+  "eventIds": [
+    "cg_trumpban_facebook_2021",
+    "cg_trumpban_twitter_2021",
+    "cg_trumpban_ob_decision_2021",
+    "cg_trumpban_fb_twoyear_2021",
+    "cg_trumpban_truth_social_2022",
+    "cg_trumpban_v_twitter_dismissed_2022",
+    "cg_trumpban_musk_reinstate_2022",
+    "cg_trumpban_meta_reinstate_2023",
+    "ocm_study_mccabe_nature_2024"
+  ],
+  "claims": [
+    {
+      "id": "cg_claim_trumpban_twitter_incitement",
+      "text": "Trump was suspended 'due to the risk of further incitement of violence'; his last tweets were likely to inspire replication of 6 Jan.",
+      "claimant": {
+        "id": "claimant_twitter_inc",
+        "name": "Twitter Inc.",
+        "kind": "institution",
+        "description": "Social network (now X).",
+        "source": "src_cg_nbc_twitter_trump_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "Twitter had warned on 6 Jan that further violations would bring this result.",
+      "falsifiableBy": "Evidence the tweets were not received as encouragement to violence.",
+      "evidence": [
+        {
+          "id": "cg_claim_trumpban_twitter_incitement_ev1",
+          "sourceId": "src_cg_nbc_twitter_trump_2021",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Blog quoted. (paras. 1-10)"
+        },
+        {
+          "id": "cg_claim_trumpban_twitter_incitement_ev2",
+          "sourceId": "src_cg_justia_trump_v_twitter_2022",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Court records stated reason. (p. 2)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_trumpban_haley",
+      "parentClaimId": "cg_claim_trumpban_twitter_incitement",
+      "stance": "opposes",
+      "text": "'Silencing people, not to mention the President of the US, is what happens in China not our country.'",
+      "claimant": {
+        "id": "claimant_nikki_haley",
+        "name": "Nikki Haley",
+        "kind": "person",
+        "description": "Former U.S. ambassador to the UN (Republican).",
+        "source": "src_cg_nbc_twitter_trump_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "A private firm cutting off a head of state concentrates unaccountable power over political speech.",
+      "falsifiableBy": "Showing the ban followed a published, consistently applied rule with appeal.",
+      "evidence": [
+        {
+          "id": "cg_claim_trumpban_haley_ev1",
+          "sourceId": "src_cg_nbc_twitter_trump_2021",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Haley tweet; Jason Miller also tweeted 'Big Tech wants to cancel all 75M' supporters. (reactions)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_trumpban_warner",
+      "parentClaimId": "cg_claim_trumpban_twitter_incitement",
+      "stance": "supports",
+      "text": "The ban was 'an overdue step,' though the wider ecosystem lets misinformation and hate spread unchecked.",
+      "claimant": {
+        "id": "claimant_mark_warner",
+        "name": "Mark Warner",
+        "kind": "person",
+        "description": "U.S. Senator (D-VA).",
+        "source": "src_cg_nbc_twitter_trump_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "Acting after a deadly attack was late, not excessive.",
+      "falsifiableBy": "Evidence the suspension did not reduce incitement risk around the inauguration.",
+      "evidence": [
+        {
+          "id": "cg_claim_trumpban_warner_ev1",
+          "sourceId": "src_cg_nbc_twitter_trump_2021",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Warner and Manchin. (reactions)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_trumpban_plaintiffs_coercion",
+      "parentClaimId": "cg_claim_trumpban_twitter_incitement",
+      "stance": "opposes",
+      "text": "Twitter's actions resulted from 'coercion by members of Congress affiliated with the Democratic Party.'",
+      "claimant": {
+        "id": "claimant_donald_j_trump",
+        "name": "Donald J. Trump",
+        "kind": "person",
+        "description": "Lead plaintiff in Trump v. Twitter with the American Conservative Union and others.",
+        "source": "src_cg_justia_trump_v_twitter_2022"
+      },
+      "madeAt": 2021,
+      "steelman": "Lawmakers' Section 230 threats alongside moderation demands could make a platform a state actor.",
+      "falsifiableBy": "A court finding no government actor directed or coerced the suspension.",
+      "evidence": [
+        {
+          "id": "cg_claim_trumpban_plaintiffs_coercion_ev1",
+          "sourceId": "src_cg_justia_trump_v_twitter_2022",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Allegations summarized and dismissed. (pp. 1-3)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_trumpban_donato",
+      "parentClaimId": "cg_claim_trumpban_plaintiffs_coercion",
+      "stance": "opposes",
+      "text": "The complaint does not plausibly allege Twitter acted as a state actor, so the First Amendment claim fails.",
+      "claimant": {
+        "id": "claimant_james_donato",
+        "name": "James Donato",
+        "kind": "person",
+        "description": "U.S. District Judge, N.D. Cal.",
+        "source": "src_cg_justia_trump_v_twitter_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "The First Amendment restrains government, and vague legislative threats are not state action.",
+      "falsifiableBy": "An appellate reversal on state-action grounds.",
+      "evidence": [
+        {
+          "id": "cg_claim_trumpban_donato_ev1",
+          "sourceId": "src_cg_justia_trump_v_twitter_2022",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'The amended complaint is dismissed.' (p. 1)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_trumpban_fb_violence_risk",
+      "text": "Keeping Trump on Facebook and Instagram risked ongoing violence after he praised the rioters.",
+      "claimant": {
+        "id": "claimant_mark_zuckerberg",
+        "name": "Mark Zuckerberg",
+        "kind": "person",
+        "description": "Facebook CEO.",
+        "source": "src_cg_variety_meta_reinstate_2023"
+      },
+      "madeAt": 2021,
+      "steelman": "His 6 Jan video told rioters 'I know your pain' while violence was under way.",
+      "falsifiableBy": "Evidence his posts did not raise violence risk during the transition.",
+      "evidence": [
+        {
+          "id": "cg_claim_trumpban_fb_violence_risk_ev1",
+          "sourceId": "src_cg_variety_meta_reinstate_2023",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Variety paraphrase. (para. 3)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_trumpban_oversight_board",
+      "parentClaimId": "cg_claim_trumpban_fb_violence_risk",
+      "stance": "refines",
+      "text": "The restriction was justified, but penalties must follow clear, necessary and proportionate rules.",
+      "claimant": {
+        "id": "claimant_oversight_board",
+        "name": "Oversight Board",
+        "kind": "institution",
+        "description": "Meta-created review body funded by an independent trust.",
+        "source": "src_cg_columbia_ob_trump"
+      },
+      "madeAt": 2021,
+      "steelman": "A three-part human-rights test found the violation severe while demanding rule-bound penalties.",
+      "falsifiableBy": "Showing the ruling departed from the human-rights standards it invoked.",
+      "evidence": [
+        {
+          "id": "cg_claim_trumpban_oversight_board_ev1",
+          "sourceId": "src_cg_columbia_ob_trump",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Search excerpt: 'not appropriate for Facebook to impose an indefinite suspension'. (Case Summary)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_trumpban_clegg_reinstate",
+      "parentClaimId": "cg_claim_trumpban_fb_violence_risk",
+      "stance": "refines",
+      "text": "The public should hear politicians 'the good, the bad and the ugly,' with heightened penalties for repeat offenses.",
+      "claimant": {
+        "id": "claimant_nick_clegg",
+        "name": "Nick Clegg",
+        "kind": "person",
+        "description": "Meta president of global affairs.",
+        "source": "src_cg_variety_meta_reinstate_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "Once the risk receded, excluding a declared candidate would distort an election.",
+      "falsifiableBy": "Violating posts that did not trigger the promised suspensions.",
+      "evidence": [
+        {
+          "id": "cg_claim_trumpban_clegg_reinstate_ev1",
+          "sourceId": "src_cg_variety_meta_reinstate_2023",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Clegg quotes. (paras. 1-4)"
+        }
+      ]
+    }
+  ]
+}

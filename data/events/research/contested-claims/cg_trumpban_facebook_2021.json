@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_trumpban_facebook_2021",
+  "title": "Facebook indefinitely suspends Trump",
+  "summary": "Facebook indefinitely froze Trump's Facebook and Instagram accounts, with Zuckerberg citing risk of ongoing violence. Trump had praised the 6 Jan rioters in a video claiming 'an election that was stolen from us.'",
+  "field": "technology",
+  "date": {
+    "earliest": 2021.016438,
+    "latest": 2021.019178,
+    "best": 2021.017808,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_variety_meta_reinstate_2023",
+      "src_cg_columbia_ob_trump"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_trump_ban"
+  ],
+  "links": [
+    {
+      "to": "cg_trumpban_ob_decision_2021",
+      "type": "response_to",
+      "note": "Board review.",
+      "sources": [
+        "src_cg_columbia_ob_trump"
+      ]
+    }
+  ],
+  "place": "Menlo Park, California, United States",
+  "tags": [
+    "trump",
+    "facebook"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

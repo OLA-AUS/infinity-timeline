@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_laptop_facebook_reduce_2020",
+  "title": "Facebook reduces distribution pending fact-check",
+  "summary": "Spokesman Andy Stone tweeted that the story was eligible for fact-checking and 'in the meantime, we are reducing its distribution on our platform.'",
+  "field": "technology",
+  "date": {
+    "earliest": 2020.784153,
+    "latest": 2020.786885,
+    "best": 2020.785519,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_cnbc_fb_reduce_2020"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_laptop"
+  ],
+  "links": [
+    {
+      "to": "cg_laptop_rogan_2022",
+      "type": "response_to",
+      "note": "Zuckerberg explained the decision.",
+      "sources": [
+        "src_cg_nr_zuckerberg_rogan_2022"
+      ]
+    }
+  ],
+  "place": "Menlo Park, California, United States",
+  "tags": [
+    "laptop",
+    "facebook"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

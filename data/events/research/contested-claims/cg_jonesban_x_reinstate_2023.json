@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_jonesban_x_reinstate_2023",
+  "title": "Musk restores Jones's X account after poll",
+  "summary": "After a poll with 70% in favor, Musk posted 'The people have spoken and so it shall be'; Jones's posts reappeared within hours.",
+  "field": "technology",
+  "date": {
+    "earliest": 2023.936986,
+    "latest": 2023.942466,
+    "best": 2023.939726,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_npr_musk_jones_2023"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_jones_ban"
+  ],
+  "place": "United States",
+  "dateNote": "Poll 9 Dec; restoration 10 Dec.",
+  "tags": [
+    "jones",
+    "x"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

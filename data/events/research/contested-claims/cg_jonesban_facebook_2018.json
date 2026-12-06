@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_jonesban_facebook_2018",
+  "title": "Facebook removes four Jones pages; YouTube and Spotify act",
+  "summary": "Facebook removed four pages controlled by Jones on 6 Aug 2018. CNBC also noted bans by YouTube and Spotify; Spotify had pulled several podcasts the previous week (episode-level removal under its hate content policy; see dateNote).",
+  "field": "technology",
+  "date": {
+    "earliest": 2018.594521,
+    "latest": 2018.59726,
+    "best": 2018.59589,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_cnbc_apple_jones_2018"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_jones_ban"
+  ],
+  "place": "United States",
+  "dateNote": "NOT OPENED: Spotify told Variety on 1 Aug 2018 it 'has removed specific episodes' for violating its 'hate content policy'. On 6 Aug it said the show 'has lost access to the Spotify platform' (Reuters via CBC). YouTube channel termination in search excerpts only.",
+  "tags": [
+    "jones",
+    "facebook",
+    "youtube",
+    "spotify"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

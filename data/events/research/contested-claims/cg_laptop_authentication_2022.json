@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_laptop_authentication_2022",
+  "title": "NYT and Washington Post verify laptop material",
+  "summary": "The House report cites a 16 Mar 2022 NYT story and a 30 Mar 2022 WaPo analysis as verifying laptop material.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.161644,
+    "latest": 2022.246575,
+    "best": 2022.20411,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cg_house_51_report_2023"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_laptop"
+  ],
+  "place": "United States",
+  "dateNote": "Secondhand; NYT/WaPo articles NOT OPENED, so scope (some emails vs whole drive) unverified.",
+  "tags": [
+    "laptop",
+    "verification"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}
