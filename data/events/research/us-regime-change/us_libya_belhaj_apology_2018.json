@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_belhaj_apology_2018",
+  "title": "UK apologises to Belhaj and Boudchar",
+  "summary": "Theresa May's letter said UK actions 'contributed to your detention, rendition and suffering', and Boudchar received GBP 500,000, per Al Jazeera.",
+  "field": "politics",
+  "date": {
+    "earliest": 2018.353425,
+    "latest": 2018.356164,
+    "best": 2018.354795,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_aj_belhaj_2018"
+    ]
+  },
+  "topicIds": [
+    "us_topic_libya_cooperation"
+  ],
+  "place": "London, United Kingdom",
+  "tags": [
+    "rendition"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_putin_crusade_2011",
+  "title": "Putin likens 1973 to a crusade call",
+  "summary": "Putin said Resolution 1973 'resembles medieval calls for crusades', and Medvedev called the term unacceptable, per The Moscow Times.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.216438,
+    "latest": 2011.219178,
+    "best": 2011.217808,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_moscowtimes_putin_2011"
+    ]
+  },
+  "topicIds": [
+    "us_topic_libya_regime_change_aim"
+  ],
+  "place": "Votkinsk, Russia",
+  "tags": [
+    "russia"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

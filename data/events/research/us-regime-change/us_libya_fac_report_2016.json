@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_fac_report_2016",
+  "title": "Commons FAC publishes HC 119",
+  "summary": "The Committee found the threat to civilians was overstated, that policy 'drifted into an opportunist policy of regime change', and that Cameron was 'ultimately responsible'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.702186,
+    "latest": 2016.704918,
+    "best": 2016.703552,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_fac_hc119_2016",
+      "src_us_fac_press_2016"
+    ]
+  },
+  "topicIds": [
+    "us_topic_libya_massacre",
+    "us_topic_libya_regime_change_aim"
+  ],
+  "place": "London, United Kingdom",
+  "tags": [
+    "uk"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

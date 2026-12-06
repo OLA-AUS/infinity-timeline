@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_intervention_begins_2011",
+  "title": "Coalition strikes begin",
+  "summary": "Per HC 119, coalition aircraft and missiles from 11 states, including the USA, struck Libyan air defences, and Gaddafi's forces pulled back some 40 miles from Benghazi on 20 March after French attacks.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.210959,
+    "latest": 2011.213699,
+    "best": 2011.212329,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_fac_hc119_2016"
+    ]
+  },
+  "topicIds": [
+    "us_topic_libya_massacre"
+  ],
+  "links": [
+    {
+      "to": "us_libya_nato_command_2011",
+      "type": "led_to",
+      "note": "Command to NATO.",
+      "sources": [
+        "src_us_fac_hc119_2016"
+      ]
+    }
+  ],
+  "place": "Libya",
+  "dateNote": "NOT OPENED: Odyssey Dawn; 'leading from behind'.",
+  "tags": [
+    "us",
+    "nato"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

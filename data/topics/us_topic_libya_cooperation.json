@@ -1,0 +1,159 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "us_topic_libya_cooperation",
+  "title": "Did Western cooperation with Gaddafi before 2011 matter?",
+  "question": "How did 1999-2010 engagement (sanctions relief, oil, renditions, Lockerbie) shape outcomes?",
+  "summary": "The UK apologised for its role in a rendition, and the FAC credited engagement with gains. The Lockerbie conviction stands despite the SCCRC's doubts. The Megrahi release and arms sales were not opened.",
+  "eventIds": [
+    "us_libya_letter_2003",
+    "us_libya_unscr1506_2003",
+    "us_libya_blair_visit_2004",
+    "us_libya_belhaj_rendition_2004",
+    "us_libya_tripoli_documents_2011",
+    "us_libya_belhaj_apology_2018",
+    "us_libya_megrahi_appeal_dismissed_2021",
+    "libya_abandons"
+  ],
+  "claims": [
+    {
+      "id": "us_claim_uk_rendition_apology",
+      "text": "The UK government's actions contributed to the detention, rendition and suffering of Abdel Hakim Belhaj and Fatima Boudchar.",
+      "claimant": {
+        "id": "claimant_theresa_may",
+        "name": "Theresa May",
+        "kind": "person",
+        "description": "UK Prime Minister",
+        "source": "src_us_aj_belhaj_2018"
+      },
+      "madeAt": 2018,
+      "steelman": "A formal apology plus a settlement is an official admission of UK involvement.",
+      "falsifiableBy": "Records showing no UK role in the transfer.",
+      "evidence": [
+        {
+          "id": "us_claim_uk_rendition_apology_ev1",
+          "sourceId": "src_us_aj_belhaj_2018",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Apology text. (paras 3-4)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_belhaj_blair_deal",
+      "parentClaimId": "us_claim_uk_rendition_apology",
+      "stance": "refines",
+      "text": "Belhaj's rendition was part of a covert deal between Tony Blair and Gaddafi (alleged).",
+      "claimant": {
+        "id": "claimant_abdel_hakim_belhaj",
+        "name": "Abdel Hakim Belhaj",
+        "kind": "person",
+        "description": "Rendition victim who went public",
+        "source": "src_us_aj_belhaj_2018"
+      },
+      "madeAt": 2018,
+      "steelman": "MI6 faxes were found in Koussa's office, and the rendition took place in the year of Blair's 2004 talks.",
+      "falsifiableBy": "Records showing no link between the rendition and the 2004 talks.",
+      "evidence": [
+        {
+          "id": "us_claim_belhaj_blair_deal_ev1",
+          "sourceId": "src_us_aj_belhaj_2018",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Belhaj's belief. (final paras)"
+        },
+        {
+          "id": "us_claim_belhaj_blair_deal_ev2",
+          "sourceId": "src_us_fac_hc119_2016",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "2004 visit. (para 2)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_fac_engagement_successes",
+      "text": "A decade of engagement delivered cooperation against Islamist extremism, decommissioned WMD, migration collaboration and commercial opportunities.",
+      "claimant": {
+        "id": "claimant_house_of_commons_foreign_affairs_committee",
+        "name": "House of Commons Foreign Affairs Committee",
+        "kind": "institution",
+        "description": "UK Commons select committee",
+        "source": "src_us_fac_hc119_2016"
+      },
+      "madeAt": 2016,
+      "steelman": "Engagement achieved security goals that regime change then abandoned.",
+      "falsifiableBy": "Evidence that disarmament or counter-terror cooperation was illusory before 2011.",
+      "evidence": [
+        {
+          "id": "us_claim_fac_engagement_successes_ev1",
+          "sourceId": "src_us_fac_hc119_2016",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "List of successes. (para 51)"
+        },
+        {
+          "id": "us_claim_fac_engagement_successes_ev2",
+          "sourceId": "src_us_un_sc7868_2003",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "US in 2003: Libya 'actively pursuing' WMD, not rehabilitated. (US explanation of vote)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_sccrc_miscarriage",
+      "text": "A miscarriage of justice may have occurred: the identification verdict may have been unreasonable, and documents were not disclosed to the defence.",
+      "claimant": {
+        "id": "claimant_scottish_criminal_cases_review_commission",
+        "name": "Scottish Criminal Cases Review Commission",
+        "kind": "institution",
+        "description": "Statutory review body",
+        "source": "src_us_judiciary_megrahi_2021"
+      },
+      "madeAt": 2020,
+      "steelman": "Gauci contradicted his police statements on age and height, and he saw Megrahi's photo before the parade.",
+      "falsifiableBy": "An appeal ruling that the verdict was reasonable and that non-disclosure made no difference.",
+      "evidence": [
+        {
+          "id": "us_claim_sccrc_miscarriage_ev1",
+          "sourceId": "src_us_judiciary_megrahi_2021",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "As summarised. (grounds)"
+        },
+        {
+          "id": "us_claim_sccrc_miscarriage_ev2",
+          "sourceId": "src_us_judiciary_megrahi_2021",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "Refused 2021. (decision)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_court_conviction_stands",
+      "parentClaimId": "us_claim_sccrc_miscarriage",
+      "stance": "opposes",
+      "text": "The trial verdict was reasonable, the undisclosed documents would have made no difference, and the conviction stands.",
+      "claimant": {
+        "id": "claimant_high_court_of_justiciary_lord_carloway",
+        "name": "High Court of Justiciary (Lord Carloway)",
+        "kind": "institution",
+        "description": "Scottish criminal appeal court",
+        "source": "src_us_judiciary_megrahi_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "Timers bought by the Libyan security organisation link Megrahi's employer to the bomb, and he was at Malta airport on a false passport.",
+      "falsifiableBy": "New evidence that Megrahi was not in Malta, or that the timer evidence is unreliable.",
+      "evidence": [
+        {
+          "id": "us_claim_court_conviction_stands_ev1",
+          "sourceId": "src_us_judiciary_megrahi_2021",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Court's reasoning. (summary)"
+        }
+      ]
+    }
+  ]
+}

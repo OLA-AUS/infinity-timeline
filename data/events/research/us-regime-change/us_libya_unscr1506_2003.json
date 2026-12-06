@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_unscr1506_2003",
+  "title": "Resolution 1506 lifts sanctions",
+  "summary": "UN sanctions were lifted by 13-0-2, with France and the US abstaining; the US said Libya had not 'rehabilitated itself' and kept its bilateral sanctions, per SC/7868.",
+  "field": "politics",
+  "date": {
+    "earliest": 2003.69589,
+    "latest": 2003.69863,
+    "best": 2003.69726,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_un_sc7868_2003"
+    ]
+  },
+  "topicIds": [
+    "us_topic_libya_cooperation"
+  ],
+  "place": "New York, United States",
+  "tags": [
+    "un"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

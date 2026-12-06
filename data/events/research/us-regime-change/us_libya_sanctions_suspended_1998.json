@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_sanctions_suspended_1998",
+  "title": "Resolution 1192 suspends sanctions",
+  "summary": "Per SC/7868, sanctions were suspended after Libya agreed to hand over two suspects for a Scottish trial in the Netherlands.",
+  "field": "politics",
+  "date": {
+    "earliest": 1998.652055,
+    "latest": 1998.654795,
+    "best": 1998.653425,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_un_sc7868_2003"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "us_libya_megrahi_handover_1999",
+      "type": "led_to",
+      "note": "Suspension tied to handover.",
+      "sources": [
+        "src_us_un_sc7868_2003"
+      ]
+    }
+  ],
+  "place": "New York, United States",
+  "tags": [
+    "un"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

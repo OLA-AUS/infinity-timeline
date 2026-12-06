@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_blair_visit_2004",
+  "title": "Blair meets Gaddafi ('deal in the desert')",
+  "summary": "Per HC 119, Blair visited Libya in 2004 to negotiate trade and oil agreements, including a $900 million BP exploration and production agreement.",
+  "field": "economics",
+  "date": {
+    "earliest": 2004.229508,
+    "latest": 2004.23224,
+    "best": 2004.230874,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_fac_hc119_2016"
+    ]
+  },
+  "topicIds": [
+    "us_topic_libya_cooperation"
+  ],
+  "place": "Libya",
+  "dateNote": "Day from the standard record; HC 119 gives only the year.",
+  "tags": [
+    "oil"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

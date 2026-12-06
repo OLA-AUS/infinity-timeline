@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_lockerbie_1988",
+  "title": "Pan Am 103 destroyed over Lockerbie",
+  "summary": "Pan Am 103 was destroyed over Lockerbie, killing 270, per SC/7868.",
+  "field": "politics",
+  "date": {
+    "earliest": 1988.969945,
+    "latest": 1988.972678,
+    "best": 1988.971311,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_un_sc7868_2003",
+      "src_us_judiciary_megrahi_2021"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "us_libya_unscr748_1992",
+      "type": "led_to",
+      "note": "Sanctions over Lockerbie demands.",
+      "sources": [
+        "src_us_un_sc7868_2003"
+      ]
+    }
+  ],
+  "place": "Lockerbie, Scotland",
+  "dateNote": "Conflict: the Judiciary of Scotland summary says 22 Dec.",
+  "tags": [
+    "lockerbie"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06",
+    "qid": "Q211087",
+    "manualEdits": true
+  }
+}

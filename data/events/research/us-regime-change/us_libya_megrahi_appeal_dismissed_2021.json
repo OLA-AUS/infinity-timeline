@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_megrahi_appeal_dismissed_2021",
+  "title": "Posthumous appeal refused",
+  "summary": "Five judges led by Lord Carloway refused the posthumous appeal, finding that the undisclosed documents would have made no difference, per the Judiciary of Scotland.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.038356,
+    "latest": 2021.041096,
+    "best": 2021.039726,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_judiciary_megrahi_2021"
+    ]
+  },
+  "topicIds": [
+    "us_topic_libya_cooperation"
+  ],
+  "place": "Edinburgh, Scotland",
+  "tags": [
+    "lockerbie"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}
