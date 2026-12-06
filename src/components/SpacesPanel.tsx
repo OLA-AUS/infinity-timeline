@@ -281,11 +281,11 @@ function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, on
   const gedcom = async (file: File | undefined) => {
     if (!file) return;
     try {
-      const r = importGedcom(await file.text(), new Date().getFullYear());
-      onUpdate((s) => addMany(s, { person: r.people, event: r.events, source: r.sources }, now(), `Imported ${file.name}: ${r.people.length} people, ${r.events.length} events, ${r.sources.length} source(s)`));
+      const r = importGedcom(await file.text(), new Date().getFullYear(), now());
+      onUpdate((s) => addMany(s, { person: r.people, event: r.events, source: r.sources, story: r.stories }, now(), `Imported ${file.name}: ${r.people.length} people, ${r.events.length} events, ${r.stories.length} stories, ${r.sources.length} source(s)`));
       const living = r.people.filter((p) => p.living).length;
       const n = (k: number, one: string, many: string) => `${k} ${k === 1 ? one : many}`;
-      setMessage(`Imported ${n(r.people.length, 'person', 'people')}, ${n(r.events.length, 'event', 'events')} and ${n(r.sources.length, 'source', 'sources')}.${living ? ` ${living} may be living — they stay private.` : ''}${r.skipped.length ? ` Skipped ${r.skipped.length}: ${r.skipped.slice(0, 3).join(' ')}${r.skipped.length > 3 ? ' …' : ''}` : ''}`);
+      setMessage(`Imported ${n(r.people.length, 'person', 'people')}, ${n(r.events.length, 'event', 'events')}, ${n(r.stories.length, 'story', 'stories')} and ${n(r.sources.length, 'source', 'sources')}.${living ? ` ${living} may be living — they stay private.` : ''}${r.skipped.length ? ` Skipped ${r.skipped.length}: ${r.skipped.slice(0, 3).join(' ')}${r.skipped.length > 3 ? ' …' : ''}` : ''}`);
     } catch (e) {
       setMessage((e as Error).message);
     }
