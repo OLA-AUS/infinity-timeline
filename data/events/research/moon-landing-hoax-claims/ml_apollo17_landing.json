@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ml_apollo17_landing",
+  "title": "Apollo 17 lands at Taurus-Littrow",
+  "summary": "Per NASA NSSDCA, Apollo 17 launched 7 Dec 1972 and landed at Taurus-Littrow on 11 Dec 1972, the last crewed landing.",
+  "field": "science",
+  "date": {
+    "earliest": 1972.942623,
+    "latest": 1972.945355,
+    "best": 1972.943989,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ml_nssdc_apollo"
+    ]
+  },
+  "topicIds": [
+    "ml_topic_happened"
+  ],
+  "links": [
+    {
+      "to": "ml_apollo_samples_complete_1973",
+      "type": "led_to",
+      "note": "The last sample container was logged on 30 Jan 1973.",
+      "sources": [
+        "src_ml_psrd_samples2009"
+      ]
+    }
+  ],
+  "place": "Taurus-Littrow valley, Moon",
+  "tags": [
+    "apollo",
+    "moon"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "moon-landing-hoax-claims",
+    "researchedAt": "2026-12-05"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ml_apollo12_landing",
+  "title": "Apollo 12 lands in the Ocean of Storms",
+  "summary": "Per NASA NSSDCA, Apollo 12 launched 14 Nov 1969 and landed in the Ocean of Storms on 19 Nov 1969.",
+  "field": "science",
+  "date": {
+    "earliest": 1969.882192,
+    "latest": 1969.884932,
+    "best": 1969.883562,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ml_nssdc_apollo"
+    ]
+  },
+  "topicIds": [
+    "ml_topic_happened"
+  ],
+  "place": "Ocean of Storms, Moon",
+  "tags": [
+    "apollo",
+    "moon"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "moon-landing-hoax-claims",
+    "researchedAt": "2026-12-05"
+  }
+}

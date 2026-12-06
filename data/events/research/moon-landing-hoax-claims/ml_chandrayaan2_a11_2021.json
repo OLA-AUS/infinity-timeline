@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ml_chandrayaan2_a11_2021",
+  "title": "Chandrayaan-2 images Apollo 11 descent stage",
+  "summary": "Per Wikipedia, ISRO's Chandrayaan-2 orbiter imaged Eagle's descent stage in April 2021, with public release on 3 Sep 2021.",
+  "field": "science",
+  "date": {
+    "earliest": 2021.246575,
+    "latest": 2021.328767,
+    "best": 2021.287671,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_ml_wiki_thirdparty"
+    ]
+  },
+  "topicIds": [
+    "ml_topic_happened"
+  ],
+  "place": "Tranquility Base (from orbit)",
+  "tags": [
+    "india",
+    "independent evidence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "moon-landing-hoax-claims",
+    "researchedAt": "2026-12-05"
+  }
+}

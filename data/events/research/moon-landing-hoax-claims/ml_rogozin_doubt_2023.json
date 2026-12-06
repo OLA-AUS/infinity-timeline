@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ml_rogozin_doubt_2023",
+  "title": "Ex-Roscosmos head Rogozin voices doubt",
+  "summary": "Former Roscosmos head Dmitry Rogozin questioned the US Moon landings in a Telegram post on 7 May 2023, saying it was not clear to him how the United States achieved them with 1960s technology. VOA's fact check rated his claim False.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.345205,
+    "latest": 2023.347945,
+    "best": 2023.346575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ml_voa_rogozin2023",
+      "src_ml_wiki_hoax"
+    ]
+  },
+  "topicIds": [
+    "ml_topic_happened",
+    "ml_topic_belief"
+  ],
+  "place": "Russia",
+  "dateNote": "His 24 Nov 2018 'fly and verify' remark (AP, while Roscosmos head) is NOT OPENED.",
+  "tags": [
+    "russia",
+    "official"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "moon-landing-hoax-claims",
+    "researchedAt": "2026-12-05"
+  }
+}

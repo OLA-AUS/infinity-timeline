@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ml_australia_tv_1969",
+  "title": "Parkes and Honeysuckle Creek receive Apollo 11 TV",
+  "summary": "NASA's 2009 report says Goldstone, Honeysuckle Creek and Parkes saw the raw feed directly from the Moon. Wikipedia says the ABC took the transmission direct from Parkes and Honeysuckle Creek.",
+  "field": "technology",
+  "date": {
+    "earliest": 1969.547945,
+    "latest": 1969.553425,
+    "best": 1969.550685,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ml_tapes_report2009",
+      "src_ml_wiki_hoax"
+    ]
+  },
+  "topicIds": [
+    "ml_topic_happened"
+  ],
+  "links": [
+    {
+      "to": "ml_tapes_report_2009",
+      "type": "led_to",
+      "note": "The station backup tapes were the object of the search.",
+      "sources": [
+        "src_ml_tapes_report2009"
+      ]
+    },
+    {
+      "to": "b7_apollo11_broadcast_1969",
+      "type": "part_of",
+      "note": "The Australian stations received and converted the moonwalk TV.",
+      "sources": [
+        "src_ml_tapes_report2009"
+      ]
+    }
+  ],
+  "place": "Parkes and Honeysuckle Creek, Australia",
+  "dateNote": "20 Jul US time; 21 Jul UTC and Australian time.",
+  "tags": [
+    "tracking",
+    "australia"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "moon-landing-hoax-claims",
+    "researchedAt": "2026-12-05"
+  }
+}

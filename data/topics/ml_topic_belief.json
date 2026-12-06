@@ -1,0 +1,128 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "ml_topic_belief",
+  "title": "Why do some people believe the landings were faked?",
+  "question": "What explains persistent belief that the Apollo landings were staged?",
+  "summary": "Belief is small but persistent (6% in 1999). Proposed drivers are post-Watergate distrust, media amplification such as the Fox special, and a general conspiracist disposition linked to rejecting science.",
+  "eventIds": [
+    "ml_kaysing_book_1976",
+    "ml_capricorn_one_1978",
+    "ml_fox_special_2001",
+    "ml_rogozin_doubt_2023"
+  ],
+  "claims": [
+    {
+      "id": "ml_claim_belief_conspiracist_ideation",
+      "text": "Endorsing conspiracies predicts rejecting science; Moon-hoax belief is one marker.",
+      "claimant": {
+        "id": "claimant_stephan_lewandowsky",
+        "name": "Stephan Lewandowsky",
+        "kind": "person",
+        "description": "Lead author, Psychological Science 2013.",
+        "source": "src_ml_aps_lewandowsky2013"
+      },
+      "madeAt": "2013",
+      "steelman": "Distrust generalises across domains, so belief reflects a worldview rather than the evidence.",
+      "falsifiableBy": "Representative samples showing no association.",
+      "evidence": [
+        {
+          "id": "ml_claim_belief_conspiracist_ideation_ev1",
+          "sourceId": "src_ml_aps_lewandowsky2013",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Conspiracy endorsement 'predicted rejection of climate science as well as other scientific findings'. (abstract)"
+        },
+        {
+          "id": "ml_claim_belief_conspiracist_ideation_ev2",
+          "sourceId": "src_ml_aps_lewandowsky2013",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "'We report a survey of climate-blog visitors', a non-representative sample. Related retraction NOT OPENED. (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "ml_claim_belief_watergate",
+      "text": "Post-Watergate distrust made a NASA-hoax story believable.",
+      "claimant": {
+        "id": "claimant_peter_hyams",
+        "name": "Peter Hyams",
+        "kind": "person",
+        "description": "Capricorn One writer-director (per AFI).",
+        "source": "src_ml_afi_capricorn"
+      },
+      "madeAt": "1978",
+      "steelman": "A real cover-up made others seem plausible.",
+      "falsifiableBy": "No rise in hoax belief after the mid-1970s.",
+      "evidence": [
+        {
+          "id": "ml_claim_belief_watergate_ev1",
+          "sourceId": "src_ml_afi_capricorn",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Studios were uninterested 'until the White House's Watergate cover-up was exposed'. (para. 1)"
+        }
+      ]
+    },
+    {
+      "id": "ml_claim_belief_fox_media",
+      "text": "One-sided network TV, notably Fox in 2001, amplified hoax claims.",
+      "claimant": {
+        "id": "claimant_phil_plait",
+        "name": "Phil Plait",
+        "kind": "person",
+        "description": "Astronomer, Bad Astronomy.",
+        "source": "src_ml_plait_fox2001"
+      },
+      "madeAt": "2001",
+      "steelman": "Prime-time airing gives fringe claims reach and legitimacy.",
+      "falsifiableBy": "No change in belief after 2001.",
+      "evidence": [
+        {
+          "id": "ml_claim_belief_fox_media_ev1",
+          "sourceId": "src_ml_plait_fox2001",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'the vast majority of the time is given to the HBs'. (Disclaimer)"
+        },
+        {
+          "id": "ml_claim_belief_fox_media_ev2",
+          "sourceId": "src_ml_gallup_2001",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Gallup: 'it's unlikely that the public will buy in to such a theory'. (para. 1)"
+        }
+      ]
+    },
+    {
+      "id": "ml_claim_belief_poll_noise",
+      "text": "US hoax belief has held at about 6%, near noise for fringe poll items.",
+      "claimant": {
+        "id": "claimant_gallup",
+        "name": "Gallup",
+        "kind": "institution",
+        "description": "Pollster, as quoted by Plait.",
+        "source": "src_ml_plait_fox2001"
+      },
+      "madeAt": "1999",
+      "steelman": "Roughly 6% agree with almost any odd proposition.",
+      "falsifiableBy": "Later same-wording polls much higher.",
+      "evidence": [
+        {
+          "id": "ml_claim_belief_poll_noise_ev1",
+          "sourceId": "src_ml_gallup_2001",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "6% in 1999 (n=1,061) and in 1995. (table)"
+        },
+        {
+          "id": "ml_claim_belief_poll_noise_ev2",
+          "sourceId": "src_ml_wiki_hoax",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "'between 6% and 20% of Americans, 25% of Britons, and 28% of Russians surveyed'. (lead)"
+        }
+      ]
+    }
+  ]
+}

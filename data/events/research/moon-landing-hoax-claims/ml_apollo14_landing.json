@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ml_apollo14_landing",
+  "title": "Apollo 14 lands at Fra Mauro",
+  "summary": "Per NASA NSSDCA, Apollo 14 landed at Fra Mauro on 5 Feb 1971.",
+  "field": "science",
+  "date": {
+    "earliest": 1971.09589,
+    "latest": 1971.09863,
+    "best": 1971.09726,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ml_nssdc_apollo"
+    ]
+  },
+  "topicIds": [
+    "ml_topic_happened"
+  ],
+  "place": "Fra Mauro, Moon",
+  "tags": [
+    "apollo",
+    "moon"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "moon-landing-hoax-claims",
+    "researchedAt": "2026-12-05"
+  }
+}

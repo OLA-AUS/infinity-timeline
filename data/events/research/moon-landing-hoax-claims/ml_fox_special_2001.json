@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ml_fox_special_2001",
+  "title": "Fox airs Conspiracy Theory: Did We Land on the Moon?",
+  "summary": "Fox aired the hour-long special, hosted by Mitch Pileggi, on 15 Feb 2001. Per Plait, it concluded the landings were faked in the Nevada desert.",
+  "field": "culture",
+  "date": {
+    "earliest": 2001.123288,
+    "latest": 2001.126027,
+    "best": 2001.124658,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ml_plait_fox2001",
+      "src_ml_gallup_2001"
+    ]
+  },
+  "topicIds": [
+    "ml_topic_happened",
+    "ml_topic_belief"
+  ],
+  "place": "United States",
+  "dateNote": "Replayed 19 Mar 2001.",
+  "tags": [
+    "television",
+    "hoax claim"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "moon-landing-hoax-claims",
+    "researchedAt": "2026-12-05"
+  }
+}

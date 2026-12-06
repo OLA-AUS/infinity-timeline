@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ml_kaysing_book_1976",
+  "title": "Kaysing self-publishes We Never Went to the Moon",
+  "summary": "Bill Kaysing, formerly of Rocketdyne, self-published We Never Went to the Moon: America's Thirty Billion Dollar Swindle in 1976, which Wikipedia credits with starting hoax discussion.",
+  "field": "culture",
+  "date": {
+    "earliest": 1976,
+    "latest": 1977,
+    "best": 1976.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_ml_wiki_hoax"
+    ]
+  },
+  "topicIds": [
+    "ml_topic_happened",
+    "ml_topic_belief"
+  ],
+  "links": [
+    {
+      "to": "ml_fox_special_2001",
+      "type": "led_to",
+      "note": "Plait calls Kaysing the biggest voice in the program.",
+      "sources": [
+        "src_ml_plait_fox2001"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "No publisher or library record opened.",
+  "tags": [
+    "hoax claim",
+    "book"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "moon-landing-hoax-claims",
+    "researchedAt": "2026-12-05"
+  }
+}

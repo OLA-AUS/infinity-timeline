@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ml_lro_lowpass_2011",
+  "title": "LRO lowered to about 22 km over Apollo sites",
+  "summary": "NASA maneuvered LRO on 10 Aug 2011, and again on 31 Oct, for low passes of about 22 km. Its images of about 25 cm per pixel show the modules, tracks and equipment.",
+  "field": "science",
+  "date": {
+    "earliest": 2011.605479,
+    "latest": 2011.608219,
+    "best": 2011.606849,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ml_svs_lro2011"
+    ]
+  },
+  "topicIds": [
+    "ml_topic_happened"
+  ],
+  "place": "Lunar orbit",
+  "dateNote": "Sep 2011 image release NOT OPENED.",
+  "tags": [
+    "lro",
+    "independent evidence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "moon-landing-hoax-claims",
+    "researchedAt": "2026-12-05"
+  }
+}
