@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_laptop_debate_2020",
+  "title": "Biden cites the statement in the final debate",
+  "summary": "Per the House report, Joe Biden said '50 former national intelligence folks' called Trump's accusation 'a Russian plan.'",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.806011,
+    "latest": 2020.808743,
+    "best": 2020.807377,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_house_51_report_2023"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_laptop"
+  ],
+  "place": "Nashville, Tennessee, United States",
+  "tags": [
+    "laptop",
+    "election"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

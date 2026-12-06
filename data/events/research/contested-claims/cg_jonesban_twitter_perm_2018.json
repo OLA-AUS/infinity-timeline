@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_jonesban_twitter_perm_2018",
+  "title": "Twitter permanently suspends @realalexjones and @infowars",
+  "summary": "Twitter cited 'new reports of Tweets and videos' violating its abusive behavior policy plus past violations; the ban covered Periscope.",
+  "field": "technology",
+  "date": {
+    "earliest": 2018.679452,
+    "latest": 2018.682192,
+    "best": 2018.680822,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_cnbc_twitter_jones_2018"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_jones_ban"
+  ],
+  "links": [
+    {
+      "to": "cg_jonesban_x_reinstate_2023",
+      "type": "response_to",
+      "note": "Ban reversed.",
+      "sources": [
+        "src_cg_npr_musk_jones_2023"
+      ]
+    }
+  ],
+  "place": "San Francisco, California, United States",
+  "tags": [
+    "jones",
+    "twitter"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

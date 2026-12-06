@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_trumpban_fb_twoyear_2021",
+  "title": "Facebook sets suspension until at least January 2023",
+  "summary": "Responding to the Board, Facebook said it would suspend Trump until at least January 2023 and reinstate him 'if conditions permit.'",
+  "field": "technology",
+  "date": {
+    "earliest": 2021.413699,
+    "latest": 2021.49589,
+    "best": 2021.454795,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cg_variety_meta_reinstate_2023"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_trump_ban"
+  ],
+  "links": [
+    {
+      "to": "cg_trumpban_meta_reinstate_2023",
+      "type": "led_to",
+      "note": "Period elapsed.",
+      "sources": [
+        "src_cg_variety_meta_reinstate_2023"
+      ]
+    }
+  ],
+  "place": "Menlo Park, California, United States",
+  "dateNote": "4 Jun 2021 per search excerpts.",
+  "tags": [
+    "trump",
+    "facebook"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

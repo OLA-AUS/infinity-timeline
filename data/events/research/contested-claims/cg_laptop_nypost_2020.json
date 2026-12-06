@@ -1,0 +1,57 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_laptop_nypost_2020",
+  "title": "New York Post 'Smoking-gun email' story",
+  "summary": "Per the House report, the Post reported emails from a laptop Hunter Biden abandoned at a Delaware repair shop, including a Burisma adviser thanking him for a meeting with his father. Politico reported the Post got the drive copy from Rudy Giuliani.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.784153,
+    "latest": 2020.786885,
+    "best": 2020.785519,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_house_51_report_2023",
+      "src_cg_politico_51_letter_2020"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_laptop"
+  ],
+  "links": [
+    {
+      "to": "cg_laptop_platform_restrict_2020",
+      "type": "response_to",
+      "note": "Same-day restriction.",
+      "sources": [
+        "src_cg_cnbc_fb_reduce_2020"
+      ]
+    },
+    {
+      "to": "cg_laptop_facebook_reduce_2020",
+      "type": "response_to",
+      "note": "Stone's tweet.",
+      "sources": [
+        "src_cg_cnbc_fb_reduce_2020"
+      ]
+    },
+    {
+      "to": "cg_laptop_51_letter_2020",
+      "type": "response_to",
+      "note": "Letter doubted provenance.",
+      "sources": [
+        "src_cg_politico_51_letter_2020"
+      ]
+    }
+  ],
+  "place": "New York, New York, United States",
+  "tags": [
+    "laptop",
+    "media"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

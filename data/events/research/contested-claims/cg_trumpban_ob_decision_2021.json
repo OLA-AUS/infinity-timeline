@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_trumpban_ob_decision_2021",
+  "title": "Oversight Board upholds Trump suspension (2021-001-FB-FBR)",
+  "summary": "The Board upheld Facebook's restriction of Trump's posting on Facebook and Instagram and issued policy recommendations.",
+  "field": "technology",
+  "date": {
+    "earliest": 2021.339726,
+    "latest": 2021.342466,
+    "best": 2021.341096,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_columbia_ob_trump"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_trump_ban"
+  ],
+  "links": [
+    {
+      "to": "cg_trumpban_fb_twoyear_2021",
+      "type": "led_to",
+      "note": "Time-limited penalty set.",
+      "sources": [
+        "src_cg_variety_meta_reinstate_2023"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "'Indefinite' critique in search excerpt; Board decision page NOT OPENED.",
+  "tags": [
+    "trump",
+    "oversight-board"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_trumpban_v_twitter_dismissed_2022",
+  "title": "Trump v. Twitter amended complaint dismissed",
+  "summary": "Judge James Donato dismissed the suit by Trump, the American Conservative Union and five individuals. They had alleged Twitter acted under coercion from Democratic members of Congress.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.342466,
+    "latest": 2022.345205,
+    "best": 2022.343836,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_justia_trump_v_twitter_2022"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_trump_ban"
+  ],
+  "place": "San Francisco, California, United States",
+  "dateNote": "Ninth Circuit outcome NOT OPENED.",
+  "tags": [
+    "trump",
+    "court"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  },
+  "links": [
+    {
+      "to": "cov_twitter_filing_trump_2023",
+      "type": "led_to",
+      "note": "Trump appealed and sought to reopen the case after the Twitter Files; Twitter (then owned by Musk) opposed.",
+      "sources": [
+        "src_cg_justia_trump_v_twitter_2022"
+      ]
+    }
+  ]
+}

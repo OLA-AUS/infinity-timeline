@@ -1,0 +1,49 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_trumpban_twitter_2021",
+  "title": "Twitter permanently suspends @realDonaldTrump",
+  "summary": "Twitter cited 'the risk of further incitement of violence' and two final tweets it judged likely to inspire replication of 6 Jan.",
+  "field": "technology",
+  "date": {
+    "earliest": 2021.019178,
+    "latest": 2021.021918,
+    "best": 2021.020548,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_nbc_twitter_trump_2021",
+      "src_cg_justia_trump_v_twitter_2022"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_trump_ban"
+  ],
+  "links": [
+    {
+      "to": "cg_trumpban_v_twitter_dismissed_2022",
+      "type": "response_to",
+      "note": "Suit challenged the ban.",
+      "sources": [
+        "src_cg_justia_trump_v_twitter_2022"
+      ]
+    },
+    {
+      "to": "cg_trumpban_musk_reinstate_2022",
+      "type": "response_to",
+      "note": "Ban reversed.",
+      "sources": [
+        "src_cg_variety_meta_reinstate_2023"
+      ]
+    }
+  ],
+  "place": "San Francisco, California, United States",
+  "tags": [
+    "trump",
+    "twitter"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

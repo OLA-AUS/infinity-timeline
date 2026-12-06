@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_laptop_platform_restrict_2020",
+  "title": "Twitter and Facebook restrict the Post story",
+  "summary": "CNBC reported that Facebook and Twitter limited the story's distribution on 14 Oct 2020. The House report says platforms acted on the basis that it was 'hacked' materials.",
+  "field": "technology",
+  "date": {
+    "earliest": 2020.784153,
+    "latest": 2020.786885,
+    "best": 2020.785519,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_cnbc_fb_reduce_2020",
+      "src_cg_house_51_report_2023"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_laptop"
+  ],
+  "place": "San Francisco, California, United States",
+  "dateNote": "Twitter link-blocking, account lock and 15–16 Oct policy change NOT OPENED in primary form.",
+  "tags": [
+    "laptop",
+    "moderation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

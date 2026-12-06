@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_jonesban_apple_2018",
+  "title": "Apple removes Infowars podcasts",
+  "summary": "Apple confirmed it had removed five of six Infowars podcasts, including 'The Alex Jones Show', after BuzzFeed News reported it.",
+  "field": "technology",
+  "date": {
+    "earliest": 2018.591781,
+    "latest": 2018.59726,
+    "best": 2018.594521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_cnbc_apple_jones_2018"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_jones_ban"
+  ],
+  "place": "Cupertino, California, United States",
+  "dateNote": "Reported Sun 5 Aug; confirmed Mon 6 Aug.",
+  "tags": [
+    "jones",
+    "apple"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_jonesban_twitter_week_2018",
+  "title": "Twitter's seven-day restriction on Jones",
+  "summary": "Twitter first declined to act, saying Jones had not violated its rules, then suspended his posting for seven days.",
+  "field": "technology",
+  "date": {
+    "earliest": 2018.580822,
+    "latest": 2018.665753,
+    "best": 2018.623288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cg_cnbc_twitter_jones_2018"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_jones_ban"
+  ],
+  "links": [
+    {
+      "to": "cg_jonesban_twitter_perm_2018",
+      "type": "led_to",
+      "note": "Past violations cited.",
+      "sources": [
+        "src_cg_cnbc_twitter_jones_2018"
+      ]
+    }
+  ],
+  "place": "San Francisco, California, United States",
+  "dateNote": "Exact day not in opened source.",
+  "tags": [
+    "jones",
+    "twitter"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

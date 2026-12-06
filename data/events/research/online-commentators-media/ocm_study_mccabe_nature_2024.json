@@ -15,7 +15,8 @@
     ]
   },
   "topicIds": [
-    "ocm_topic_deplatforming"
+    "ocm_topic_deplatforming",
+    "cg_topic_trump_ban"
   ],
   "place": "United States",
   "dateNote": "Nature publication date per the UCR release.",
@@ -28,5 +29,15 @@
     "importedFrom": "research",
     "bundle": "online-commentators-media",
     "researchedAt": "2026-12-05"
-  }
+  },
+  "links": [
+    {
+      "to": "cg_trumpban_twitter_2021",
+      "type": "response_to",
+      "note": "Studied Twitter's post-6 January deplatforming, which followed the Trump suspension.",
+      "sources": [
+        "src_cg_nbc_twitter_trump_2021"
+      ]
+    }
+  ]
 }

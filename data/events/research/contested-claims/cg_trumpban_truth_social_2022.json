@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_trumpban_truth_social_2022",
+  "title": "Truth Social launches (context)",
+  "summary": "Trump's media company launched Truth Social in early 2022; Trump had about 4.8 million followers there by January 2023.",
+  "field": "technology",
+  "date": {
+    "earliest": 2022,
+    "latest": 2023,
+    "best": 2022.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cg_variety_meta_reinstate_2023"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_trump_ban"
+  ],
+  "place": "United States",
+  "dateNote": "Feb 2022 launch NOT OPENED.",
+  "tags": [
+    "trump",
+    "truth-social"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

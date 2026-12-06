@@ -1,0 +1,119 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cg_topic_jones_ban",
+  "title": "The 2018 Alex Jones deplatforming",
+  "question": "Were platforms right to remove Alex Jones and Infowars in 2018, and did it work?",
+  "summary": "In August 2018 Apple cited hate speech and Facebook removed four pages, while YouTube and Spotify also acted. Twitter first declined, then imposed a seven-day restriction, then permanently suspended Jones for abusive behavior. Musk restored the account in 2023 after a poll. A 2024 study found deplatforming cut online attention to banned influencers.",
+  "eventIds": [
+    "cg_jonesban_apple_2018",
+    "cg_jonesban_facebook_2018",
+    "cg_jonesban_twitter_week_2018",
+    "cg_jonesban_twitter_perm_2018",
+    "cg_jonesban_x_reinstate_2023",
+    "ocm_study_horta_ribeiro_2024",
+    "ocm_study_jhaver_deplatforming_2021"
+  ],
+  "claims": [
+    {
+      "id": "cg_claim_jonesban_apple_hate_speech",
+      "text": "'Apple does not tolerate hate speech'; violating podcasts are removed from the directory.",
+      "claimant": {
+        "id": "claimant_apple_inc",
+        "name": "Apple Inc.",
+        "kind": "institution",
+        "description": "Operator of Apple Podcasts.",
+        "source": "src_cg_cnbc_apple_jones_2018"
+      },
+      "madeAt": 2018,
+      "steelman": "Published guidelines apply to all creators; Apple welcomes views 'so long as people are respectful'.",
+      "falsifiableBy": "Comparable hate-speech podcasts left untouched under the same guidelines.",
+      "evidence": [
+        {
+          "id": "cg_claim_jonesban_apple_hate_speech_ev1",
+          "sourceId": "src_cg_cnbc_apple_jones_2018",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Apple statement. (paras. 5-6)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_jonesban_twitter_abusive",
+      "text": "Tweets and videos 'violate our abusive behavior policy, in addition to the accounts' past violations.'",
+      "claimant": {
+        "id": "claimant_twitter_inc",
+        "name": "Twitter Inc.",
+        "kind": "institution",
+        "description": "Social network (now X).",
+        "source": "src_cg_cnbc_twitter_jones_2018"
+      },
+      "madeAt": 2018,
+      "steelman": "Twitter resisted pressure in August and acted only on new reported violations after a prior suspension.",
+      "falsifiableBy": "Records showing the decision preceded the cited reports.",
+      "evidence": [
+        {
+          "id": "cg_claim_jonesban_twitter_abusive_ev1",
+          "sourceId": "src_cg_cnbc_twitter_jones_2018",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Twitter statement. (paras. 1-4)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_jonesban_musk_free_speech",
+      "parentClaimId": "cg_claim_jonesban_twitter_abusive",
+      "stance": "opposes",
+      "text": "On permanent bans being antithetical to free speech: 'I find it hard to disagree with this point.'",
+      "claimant": {
+        "id": "claimant_elon_musk",
+        "name": "Elon Musk",
+        "kind": "person",
+        "description": "Owner of X.",
+        "source": "src_cg_npr_musk_jones_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "Community Notes can correct false posts without permanent silencing.",
+      "falsifiableBy": "Harms from reinstated posts that Community Notes failed to counter.",
+      "evidence": [
+        {
+          "id": "cg_claim_jonesban_musk_free_speech_ev1",
+          "sourceId": "src_cg_npr_musk_jones_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Musk quotes. (paras. 3-5)"
+        },
+        {
+          "id": "cg_claim_jonesban_musk_free_speech_ev2",
+          "sourceId": "src_cg_npr_musk_jones_2023",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "NPR: Sandy Hook families won judgments after harassment by Jones's believers. NOT OPENED detail: the Connecticut judgment totalled $1.44 billion ($965M jury award plus $473M added by a judge, AP via CBS Texas), plus a $49.3M Texas verdict of Aug 2022 (Axios). (paras. 7-8)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_jonesban_attention_reduced",
+      "text": "Deplatforming reduces online attention to influencers: by 63% on Google and 43% on Wikipedia after 12 months.",
+      "claimant": {
+        "id": "claimant_manoel_horta_ribeiro",
+        "name": "Manoel Horta Ribeiro",
+        "kind": "person",
+        "description": "EPFL researcher; lead author with Shagun Jhaver and Robert West.",
+        "source": "src_ocm_horta_ribeiro_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Difference-in-differences over 165 events with platform-agnostic measures avoids migration blind spots.",
+      "falsifiableBy": "Replication finding no decline after controlling for concurrent scandals or lawsuits.",
+      "evidence": [
+        {
+          "id": "cg_claim_jonesban_attention_reduced_ev1",
+          "sourceId": "src_ocm_horta_ribeiro_2024",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "95% CIs: Google [-75%,-46%], Wikipedia [-57%,-24%]. (abstract)"
+        }
+      ]
+    }
+  ]
+}

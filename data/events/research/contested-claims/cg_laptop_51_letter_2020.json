@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_laptop_51_letter_2020",
+  "title": "51 former intelligence officials' public statement",
+  "summary": "Politico published a letter from more than 50 former officials, including Brennan, Panetta, Hayden, McLaughlin and Morell, saying the emails had 'all the classic earmarks of a Russian information operation.' Nick Shapiro supplied it.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.797814,
+    "latest": 2020.800546,
+    "best": 2020.79918,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_politico_51_letter_2020",
+      "src_cg_house_51_report_2023"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_laptop"
+  ],
+  "links": [
+    {
+      "to": "cg_laptop_debate_2020",
+      "type": "led_to",
+      "note": "Biden used it three days later.",
+      "sources": [
+        "src_cg_house_51_report_2023"
+      ]
+    },
+    {
+      "to": "cg_laptop_house_report_2023",
+      "type": "response_to",
+      "note": "Oversight of origins.",
+      "sources": [
+        "src_cg_house_51_report_2023"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "House report: published 10:30 p.m.",
+  "tags": [
+    "laptop",
+    "intelligence"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

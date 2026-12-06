@@ -1,0 +1,225 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cg_topic_laptop",
+  "title": "The Hunter Biden laptop story",
+  "question": "Was restricting the October 2020 Post story, and framing it as a likely Russian operation, justified by what was known then?",
+  "summary": "Facebook reduced distribution of the Post story pending fact-checking, and platforms cited hacked-materials concerns. Five days later 51 former officials wrote of 'classic earmarks' of a Russian operation, though Politico's headline went further. In 2022 the NYT and WaPo, as cited by the House report, verified some material. House Republicans in 2023 called the letter a political operation. The opened record shows a general FBI warning to Facebook, not a request to suppress the story.",
+  "eventIds": [
+    "cg_laptop_nypost_2020",
+    "cg_laptop_platform_restrict_2020",
+    "cg_laptop_facebook_reduce_2020",
+    "cg_laptop_51_letter_2020",
+    "cg_laptop_debate_2020",
+    "cg_laptop_authentication_2022",
+    "cg_laptop_rogan_2022",
+    "cg_laptop_house_report_2023"
+  ],
+  "claims": [
+    {
+      "id": "cg_claim_laptop_post_emails",
+      "text": "Laptop emails show Hunter Biden traded on his father's position, contradicting Joe Biden's denials.",
+      "claimant": {
+        "id": "claimant_new_york_post",
+        "name": "New York Post",
+        "kind": "publication",
+        "description": "Tabloid that published the 14 Oct 2020 story using a drive copy from Rudy Giuliani.",
+        "source": "src_cg_house_51_report_2023"
+      },
+      "madeAt": 2020,
+      "steelman": "Other outlets later verified laptop material, and the emails bore on a candidate's candour about family business.",
+      "falsifiableBy": "Forensic proof that the cited Burisma emails were fabricated or altered.",
+      "evidence": [
+        {
+          "id": "cg_claim_laptop_post_emails_ev1",
+          "sourceId": "src_cg_house_51_report_2023",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Partisan source. (pp. 1-2, 6)"
+        },
+        {
+          "id": "cg_claim_laptop_post_emails_ev2",
+          "sourceId": "src_cg_politico_51_letter_2020",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Provenance doubts via Giuliani. (paras. 1-3)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_laptop_51_earmarks",
+      "parentClaimId": "cg_claim_laptop_post_emails",
+      "stance": "opposes",
+      "text": "The story 'has all the classic earmarks of a Russian information operation'; signers said they did not know if the emails were genuine.",
+      "claimant": {
+        "id": "claimant_signatories_of_the_public_statement_on_the_hunter_biden_emai",
+        "name": "Signatories of the Public Statement on the Hunter Biden Emails",
+        "kind": "institution",
+        "description": "51 former officials including Brennan, Panetta, Hayden, McLaughlin, Morell.",
+        "source": "src_cg_politico_51_letter_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Russia's reported hack of Burisma and Andriy Derkach's ties to Giuliani fit a known pattern, and the signers explicitly hedged.",
+      "falsifiableBy": "Evidence that the emails came unaltered from Hunter Biden's device with no foreign-intelligence role.",
+      "evidence": [
+        {
+          "id": "cg_claim_laptop_51_earmarks_ev1",
+          "sourceId": "src_cg_politico_51_letter_2020",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'deeply suspicious'. Search excerpt: 'we do not know if the emails ... are genuine or not'. (paras. 1-3)"
+        },
+        {
+          "id": "cg_claim_laptop_51_earmarks_ev2",
+          "sourceId": "src_cg_house_51_report_2023",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Intelligence community said laptop not Russian disinformation. (TOC section I.F)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_laptop_shapiro_defence",
+      "parentClaimId": "cg_claim_laptop_51_earmarks",
+      "stance": "supports",
+      "text": "The letter's force was the number of working-level officers warning 'once again the Russians are interfering.'",
+      "claimant": {
+        "id": "claimant_nick_shapiro",
+        "name": "Nick Shapiro",
+        "kind": "person",
+        "description": "Former top aide to CIA director John Brennan.",
+        "source": "src_cg_politico_51_letter_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Russia analysts across four administrations judged the pattern familiar and voters deserved warning.",
+      "falsifiableBy": "Declassified findings of no Russian role in provenance or dissemination.",
+      "evidence": [
+        {
+          "id": "cg_claim_laptop_shapiro_defence_ev1",
+          "sourceId": "src_cg_politico_51_letter_2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Shapiro quote. (para. 5)"
+        },
+        {
+          "id": "cg_claim_laptop_shapiro_defence_ev2",
+          "sourceId": "src_cg_house_51_report_2023",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Shapiro sent his pitch to Biden campaign aide Andrew Bates. (p. 3)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_laptop_house_political_op",
+      "parentClaimId": "cg_claim_laptop_51_earmarks",
+      "stance": "opposes",
+      "text": "The statement 'was a political operation to help elect Vice President Biden.'",
+      "claimant": {
+        "id": "claimant_house_judiciary_committee_and_hpsci_majority_staff",
+        "name": "House Judiciary Committee and HPSCI majority staff",
+        "kind": "institution",
+        "description": "Republican-led committees chaired by Jim Jordan and Michael Turner.",
+        "source": "src_cg_house_51_report_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "Emails show organizers wanted to 'give the [Vice President] a talking point'; Morell testified Blinken's call prompted it.",
+      "falsifiableBy": "Records showing the statement was conceived independently of the campaign.",
+      "evidence": [
+        {
+          "id": "cg_claim_laptop_house_political_op_ev1",
+          "sourceId": "src_cg_house_51_report_2023",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Wood and Morell emails. (pp. 2-3)"
+        },
+        {
+          "id": "cg_claim_laptop_house_political_op_ev2",
+          "sourceId": "src_cg_house_51_report_2023",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Blinken denied asking Morell to write it. (p. 4)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_laptop_authenticated",
+      "parentClaimId": "cg_claim_laptop_51_earmarks",
+      "stance": "opposes",
+      "text": "The contents 'have since been authenticated and the Post's reporting has been verified by several other news outlets.'",
+      "claimant": {
+        "id": "claimant_house_judiciary_committee_and_hpsci_majority_staff",
+        "name": "House Judiciary Committee and HPSCI majority staff",
+        "kind": "institution",
+        "description": "Republican-led committees.",
+        "source": "src_cg_house_51_report_2023"
+      },
+      "madeAt": 2023,
+      "steelman": "NYT and WaPo verified laptop material in 2022, removing the basis for a fabrication theory.",
+      "falsifiableBy": "The NYT/WaPo analyses showing key Post emails could not be authenticated.",
+      "evidence": [
+        {
+          "id": "cg_claim_laptop_authenticated_ev1",
+          "sourceId": "src_cg_house_51_report_2023",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Underlying articles not opened. (p. 2, n. 9)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_laptop_fb_standard_process",
+      "text": "The story 'is eligible to be fact checked'; meanwhile 'we are reducing its distribution on our platform.'",
+      "claimant": {
+        "id": "claimant_andy_stone",
+        "name": "Andy Stone",
+        "kind": "person",
+        "description": "Facebook policy communications spokesman.",
+        "source": "src_cg_cnbc_fb_reduce_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Temporary demotion pending review limits spread of a pre-election leak of unclear provenance.",
+      "falsifiableBy": "Records showing pre-review demotion was applied only to this story.",
+      "evidence": [
+        {
+          "id": "cg_claim_laptop_fb_standard_process_ev1",
+          "sourceId": "src_cg_cnbc_fb_reduce_2020",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Tweet quoted. (paras. 1-2)"
+        },
+        {
+          "id": "cg_claim_laptop_fb_standard_process_ev2",
+          "sourceId": "src_cg_nr_zuckerberg_rogan_2022",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Outlet calls it suppression. (lede)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_laptop_fbi_general_warning",
+      "parentClaimId": "cg_claim_laptop_fb_standard_process",
+      "stance": "refines",
+      "text": "Facebook limited the story after the FBI told it to look out for Russian 'misinformation.'",
+      "claimant": {
+        "id": "claimant_mark_zuckerberg",
+        "name": "Mark Zuckerberg",
+        "kind": "person",
+        "description": "Meta CEO, on The Joe Rogan Experience.",
+        "source": "src_cg_nr_zuckerberg_rogan_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "A general FBI warning made caution about an unverified leak reasonable.",
+      "falsifiableBy": "FBI records showing the Bureau named the Post story, or gave no warning.",
+      "evidence": [
+        {
+          "id": "cg_claim_laptop_fbi_general_warning_ev1",
+          "sourceId": "src_cg_nr_zuckerberg_rogan_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Does not say the FBI named the story. (lede)"
+        }
+      ]
+    }
+  ]
+}
