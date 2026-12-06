@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_chile_track_ii",
+  "title": "Nixon orders CIA to block Allende (Track II)",
+  "summary": "On 15 September 1970 Nixon authorised $10 million, and the CIA was directed to seek to instigate a coup; a group it had encouraged later mortally wounded General Schneider.",
+  "field": "politics",
+  "date": {
+    "earliest": 1970.70411,
+    "latest": 1970.706849,
+    "best": 1970.705479,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_hinchey_2000"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "us_chile_coup",
+      "type": "led_to",
+      "note": "Hinchey: past US encouragement was known to the 1973 plotters.",
+      "sources": [
+        "src_us_hinchey_2000"
+      ]
+    }
+  ],
+  "place": "Washington, DC, USA",
+  "tags": [
+    "chile"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

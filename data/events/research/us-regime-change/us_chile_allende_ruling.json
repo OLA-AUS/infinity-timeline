@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_chile_allende_ruling",
+  "title": "Chile's Supreme Court confirms Allende's suicide",
+  "summary": "The court upheld the dismissal of Judge Carroza's investigation, finding no third-party intervention; Justice Dolmestch dissented.",
+  "field": "politics",
+  "date": {
+    "earliest": 2014.016438,
+    "latest": 2014.019178,
+    "best": 2014.017808,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_uchile_allende_2014"
+    ]
+  },
+  "topicIds": [],
+  "place": "Santiago, Chile",
+  "dateNote": "2011 exhumation per snippets (NOT OPENED).",
+  "tags": [
+    "chile"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

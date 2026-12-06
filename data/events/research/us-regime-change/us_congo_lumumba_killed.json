@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_congo_lumumba_killed",
+  "title": "Lumumba killed in Katanga",
+  "summary": "Lumumba was killed on 17 January 1961 after his transfer to Katanga; De Witte reports a firing squad commanded by a Belgian officer.",
+  "field": "politics",
+  "date": {
+    "earliest": 1961.043836,
+    "latest": 1961.046575,
+    "best": 1961.045205,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_afrol_lumumba_2002"
+    ]
+  },
+  "topicIds": [
+    "us_topic_cold_war_coups"
+  ],
+  "links": [
+    {
+      "to": "us_congo_belgian_apology",
+      "type": "led_to",
+      "note": "Inquiry then apology.",
+      "sources": [
+        "src_us_afrol_lumumba_2002"
+      ]
+    }
+  ],
+  "place": "Katanga, Congo",
+  "tags": [
+    "congo"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06",
+    "qid": "Q2529018"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_guatemala_arbenz_resigns",
+  "title": "Árbenz resigns as the 1954 Guatemalan coup succeeds",
+  "summary": "Árbenz resigned on 27 June 1954 after PBSUCCESS (authorised August 1953 with a $2.7 million budget), and the CIA installed Castillo Armas.",
+  "field": "politics",
+  "date": {
+    "earliest": 1954.484932,
+    "latest": 1954.487671,
+    "best": 1954.486301,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_nsarchive_guatemala_1997",
+      "src_us_aljazeera_guatemala_2011"
+    ]
+  },
+  "topicIds": [
+    "us_topic_cold_war_coups"
+  ],
+  "place": "Guatemala City, Guatemala",
+  "tags": [
+    "guatemala"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06",
+    "qid": "Q976887"
+  }
+}

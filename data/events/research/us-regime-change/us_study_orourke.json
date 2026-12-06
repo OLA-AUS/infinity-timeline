@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_study_orourke",
+  "title": "O'Rourke publishes 'Covert Regime Change'",
+  "summary": "The book counts sixty-four covert and six overt US regime-change operations in 1947-1989.",
+  "field": "politics",
+  "date": {
+    "earliest": 2018,
+    "latest": 2019,
+    "best": 2018.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_us_issf_orourke_2021"
+    ]
+  },
+  "topicIds": [
+    "us_topic_how_often"
+  ],
+  "place": "Ithaca, NY, USA",
+  "tags": [
+    "scholarship"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_congo_poison_delivered",
+  "title": "Lethal substances delivered to CIA Congo station",
+  "summary": "The Church Committee records that assassination instructions were issued and lethal substances delivered on 26 September 1960.",
+  "field": "politics",
+  "date": {
+    "earliest": 1960.734973,
+    "latest": 1960.737705,
+    "best": 1960.736339,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_church_interim_1975"
+    ]
+  },
+  "topicIds": [
+    "us_topic_assassination_plots"
+  ],
+  "place": "Leopoldville, Congo",
+  "dateNote": "From the contents page; Gottlieb/Devlin details NOT OPENED.",
+  "tags": [
+    "congo"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

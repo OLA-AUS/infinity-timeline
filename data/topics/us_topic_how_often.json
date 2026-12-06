@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "us_topic_how_often",
+  "title": "How often has the US removed foreign leaders, and with what results?",
+  "question": "How many regime-change attempts has the US made, and what followed?",
+  "summary": "O'Rourke counts 64 covert and 6 overt attempts in 1947-1989. Per reviewer Grauer, 39% of covert attempts replaced the target in the short term. Reviewers contest the theory rather than the count. Downes was not opened.",
+  "eventIds": [
+    "us_study_orourke"
+  ],
+  "claims": [
+    {
+      "id": "us_claim_orourke_count",
+      "text": "The US initiated 64 covert and 6 overt regime-change operations in 1947-1989, and covert ones usually failed.",
+      "claimant": {
+        "id": "claimant_lindsey_o_rourke",
+        "name": "Lindsey O'Rourke",
+        "kind": "person",
+        "description": "Associate Professor, Boston College",
+        "source": "src_us_issf_orourke_2021"
+      },
+      "madeAt": 2018,
+      "steelman": "An original archival and FOIA dataset.",
+      "falsifiableBy": "Records showing a materially different count or success rate.",
+      "evidence": [
+        {
+          "id": "us_claim_orourke_count_ev1",
+          "sourceId": "src_us_issf_orourke_2021",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'only 39% of covert actions succeeded'. (Grauer review)"
+        }
+      ]
+    }
+  ]
+}

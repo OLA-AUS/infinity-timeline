@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "us_topic_targeted_killings",
+  "title": "Were the US killings of bin Laden, al-Baghdadi and Soleimani lawful?",
+  "question": "Did these direct US killings comply with international law?",
+  "summary": "The US invoked Article 51 for the Soleimani strike, which Callamard called an arbitrary killing; Pakistan's commission called the bin Laden raid an act of war. No opened source covers the legality of the al-Baghdadi raid or Iraq's position.",
+  "eventIds": [
+    "us_binladen_raid",
+    "us_baghdadi_raid",
+    "us_soleimani_strike",
+    "us_soleimani_callamard_report"
+  ],
+  "claims": [
+    {
+      "id": "us_claim_us_selfdefence_soleimani",
+      "text": "The strike was lawful self-defence under Article 51.",
+      "claimant": {
+        "id": "claimant_united_states_government_kelly_craft",
+        "name": "United States government (Kelly Craft)",
+        "kind": "institution",
+        "description": "US Permanent Representative to the UN",
+        "source": "src_us_article51_letter_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Escalating attacks, including a 27 Dec 2019 attack that killed a US contractor.",
+      "falsifiableBy": "Evidence that no attack was ongoing or imminent.",
+      "evidence": [
+        {
+          "id": "us_claim_us_selfdefence_soleimani_ev1",
+          "sourceId": "src_us_article51_letter_2020",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Letter. (paras 1-3)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_callamard_soleimani",
+      "parentClaimId": "us_claim_us_selfdefence_soleimani",
+      "stance": "opposes",
+      "text": "The killing was arbitrary, the US is responsible, and it violated the UN Charter.",
+      "claimant": {
+        "id": "claimant_agnes_callamard",
+        "name": "Agnès Callamard",
+        "kind": "person",
+        "description": "UN Special Rapporteur",
+        "source": "src_us_aljazeera_callamard_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "No evidence of an imminent attack was provided.",
+      "falsifiableBy": "Intelligence showing a specific imminent attack.",
+      "evidence": [
+        {
+          "id": "us_claim_callamard_soleimani_ev1",
+          "sourceId": "src_us_aljazeera_callamard_2020",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "Report quotes; Iran also issued a warrant for Trump. (paras 5-9)"
+        }
+      ]
+    }
+  ]
+}

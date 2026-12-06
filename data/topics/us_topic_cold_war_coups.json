@@ -1,0 +1,168 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "us_topic_cold_war_coups",
+  "title": "What was the documented US role in the Cold War coups and killings?",
+  "question": "In each case, who removed the leader and what did the US do?",
+  "summary": "Iranian forces ousted Mosaddegh under CIA direction per a CIA history (Takeyh dissents). The CIA engineered Castillo Armas's coup in Guatemala. Katangan forces killed Lumumba with Belgian officers present. Dominican conspirators killed Trujillo and South Vietnamese generals killed Diem, with US officials encouraging or privy. Per the CIA, Chile's military acted on its own in 1973 (Harmer disputes this). Panama was a direct US invasion.",
+  "eventIds": [
+    "us_iran1953_coup",
+    "us_guatemala_arbenz_resigns",
+    "us_congo_lumumba_killed",
+    "us_dr_trujillo_killed",
+    "us_vietnam_diem_coup",
+    "us_chile_coup",
+    "us_panama_unga_44_240",
+    "us_panama_invasion_1989"
+  ],
+  "claims": [
+    {
+      "id": "us_claim_cia_direction_1953",
+      "text": "The 1953 coup was carried out under CIA direction as an act of US foreign policy.",
+      "claimant": {
+        "id": "claimant_cia_history_staff_the_battle_for_iran",
+        "name": "CIA History Staff ('The Battle for Iran')",
+        "kind": "institution",
+        "description": "Internal CIA history",
+        "source": "src_us_presstv_2013"
+      },
+      "madeAt": 2013,
+      "steelman": "Written with access to the operational files.",
+      "falsifiableBy": "Records showing the 19 August actors were not CIA-organised.",
+      "evidence": [
+        {
+          "id": "us_claim_cia_direction_1953_ev1",
+          "sourceId": "src_us_presstv_2013",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Declassified passage. (para 3)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_takeyh_1953",
+      "parentClaimId": "us_claim_cia_direction_1953",
+      "stance": "opposes",
+      "text": "The CIA's decisive role is a myth; Mosaddegh's fall was mainly an Iranian initiative.",
+      "claimant": {
+        "id": "claimant_ray_takeyh",
+        "name": "Ray Takeyh",
+        "kind": "person",
+        "description": "Senior Fellow, Council on Foreign Relations",
+        "source": "src_us_issf_forum7_2015"
+      },
+      "madeAt": 2014,
+      "steelman": "Washington was 'hardly in control' after the first attempt failed.",
+      "falsifiableBy": "CIA cables showing its network organised the 19 August crowds.",
+      "evidence": [
+        {
+          "id": "us_claim_takeyh_1953_ev1",
+          "sourceId": "src_us_issf_forum7_2015",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Summary of Takeyh. (Mitrovich intro)"
+        },
+        {
+          "id": "us_claim_takeyh_1953_ev2",
+          "sourceId": "src_us_issf_forum7_2015",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Calls Takeyh 'one-sided and misleading'; $135,000 to Zahedi. (Gasiorowski review)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_colom_guatemala",
+      "text": "Árbenz's overthrow was a crime committed by the CIA and Guatemalans with bad intentions.",
+      "claimant": {
+        "id": "claimant_alvaro_colom",
+        "name": "Álvaro Colom",
+        "kind": "person",
+        "description": "President of Guatemala 2008-2012",
+        "source": "src_us_aljazeera_guatemala_2011"
+      },
+      "madeAt": 2011,
+      "steelman": "The CIA's Cullather history describes planning and executing the coup.",
+      "falsifiableBy": "Evidence that Castillo Armas acted without CIA support.",
+      "evidence": [
+        {
+          "id": "us_claim_colom_guatemala_ev1",
+          "sourceId": "src_us_nsarchive_guatemala_1997",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Cullather. (Document 5)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_belgium_moral",
+      "text": "The 1961 Belgian government did not order Lumumba's elimination but bears an irrefutable share of responsibility.",
+      "claimant": {
+        "id": "claimant_louis_michel",
+        "name": "Louis Michel",
+        "kind": "person",
+        "description": "Belgian Foreign Minister",
+        "source": "src_us_afrol_lumumba_2002"
+      },
+      "madeAt": 2002,
+      "steelman": "Belgium pushed his transfer to Katanga.",
+      "falsifiableBy": "Archives showing ministers protected him.",
+      "evidence": [
+        {
+          "id": "us_claim_belgium_moral_ev1",
+          "sourceId": "src_us_afrol_lumumba_2002",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "Statement to parliament. (Official investigations)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_hinchey_1973",
+      "text": "The CIA did not instigate the 1973 coup but knew of the plotting and probably appeared to condone it.",
+      "claimant": {
+        "id": "claimant_central_intelligence_agency",
+        "name": "Central Intelligence Agency",
+        "kind": "institution",
+        "description": "Hinchey Amendment response",
+        "source": "src_us_hinchey_2000"
+      },
+      "madeAt": 2000,
+      "steelman": "The plotters 'took action on their own'.",
+      "falsifiableBy": "Records of CIA direction of the 1973 plotters.",
+      "evidence": [
+        {
+          "id": "us_claim_hinchey_1973_ev1",
+          "sourceId": "src_us_hinchey_2000",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "Direct wording. (Awareness of Coup Plotting)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_harmer_1973",
+      "parentClaimId": "us_claim_hinchey_1973",
+      "stance": "opposes",
+      "text": "Accounts denying a significant CIA role in the 1973 coup (e.g. Devine) understate it.",
+      "claimant": {
+        "id": "claimant_tanya_harmer",
+        "name": "Tanya Harmer",
+        "kind": "person",
+        "description": "Associate Professor, LSE",
+        "source": "src_us_issf_forum7_2015"
+      },
+      "madeAt": 2015,
+      "steelman": "The CIA funded the opposition and aided right-wing groups to 'create a tense environment'.",
+      "falsifiableBy": "Evidence that the plotting was unaffected by US pressure.",
+      "evidence": [
+        {
+          "id": "us_claim_harmer_1973_ev1",
+          "sourceId": "src_us_hinchey_2000",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Aid to militant groups. (Overview of Covert Actions)"
+        }
+      ]
+    }
+  ]
+}

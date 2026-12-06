@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_baghdadi_raid",
+  "title": "Al-Baghdadi dies in US special forces raid",
+  "summary": "Per Trump's statement, US Special Operations forces raided a compound in northwestern Syria, and al-Baghdadi died there along with three children.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019.816438,
+    "latest": 2019.821918,
+    "best": 2019.819178,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_voa_baghdadi_2019"
+    ]
+  },
+  "topicIds": [
+    "us_topic_targeted_killings"
+  ],
+  "place": "Northwestern Syria",
+  "dateNote": "Barisha location NOT OPENED.",
+  "tags": [
+    "baghdadi"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

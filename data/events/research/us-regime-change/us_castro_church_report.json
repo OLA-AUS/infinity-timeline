@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_castro_church_report",
+  "title": "Church Committee publishes 'Alleged Assassination Plots'",
+  "summary": "The report found US officials initiated plots against Castro and Lumumba that killed no leader, and that officials encouraged or were privy to the plots that killed Trujillo, Diem and Schneider. It records the AM/LASH poison pen delivered on 22 Nov 1963.",
+  "field": "politics",
+  "date": {
+    "earliest": 1975.884932,
+    "latest": 1975.887671,
+    "best": 1975.886301,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_church_interim_1975",
+      "src_us_nsarchive_church50_2025"
+    ]
+  },
+  "topicIds": [
+    "us_topic_assassination_plots"
+  ],
+  "links": [
+    {
+      "to": "us_castro_eo_11905",
+      "type": "led_to",
+      "note": "Ford acted in response.",
+      "sources": [
+        "src_us_nsarchive_church50_2025"
+      ]
+    },
+    {
+      "to": "cg_church_final_report_1976",
+      "type": "led_to",
+      "note": "The interim report on assassination plots came before the committee's final report.",
+      "sources": [
+        "src_us_church_interim_1975"
+      ]
+    }
+  ],
+  "place": "Washington, DC, USA",
+  "tags": [
+    "church-committee"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

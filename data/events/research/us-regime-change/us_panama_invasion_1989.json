@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_panama_invasion_1989",
+  "title": "United States invasion of Panama",
+  "summary": "US forces invaded Panama to remove Manuel Noriega; the UN General Assembly deplored the intervention nine days later. Noriega's surrender and the casualty counts are not yet sourced.",
+  "field": "politics",
+  "date": {
+    "earliest": 1989.967123,
+    "latest": 1989.969863,
+    "best": 1989.968493,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_unga_44_240"
+    ]
+  },
+  "topicIds": [
+    "us_topic_cold_war_coups"
+  ],
+  "links": [
+    {
+      "to": "us_panama_unga_44_240",
+      "type": "led_to",
+      "note": "The General Assembly's response.",
+      "sources": [
+        "src_us_unga_44_240"
+      ]
+    }
+  ],
+  "place": "Panama",
+  "dateNote": "Day from the standard record; the opened UN resolution does not give it.",
+  "tags": [
+    "panama",
+    "us-direct-action"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06",
+    "qid": "Q459282"
+  }
+}

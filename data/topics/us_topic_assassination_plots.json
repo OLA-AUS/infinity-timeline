@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "us_topic_assassination_plots",
+  "title": "What did the Church Committee find about US assassination plots?",
+  "question": "What did the 1975 report establish?",
+  "summary": "US officials initiated plots against Castro and Lumumba, and none killed a leader. Officials were privy to the coup plots that killed Trujillo, Diem and Schneider. EO 11905 followed.",
+  "eventIds": [
+    "us_congo_poison_delivered",
+    "us_castro_church_report",
+    "us_castro_eo_11905"
+  ],
+  "claims": [
+    {
+      "id": "us_claim_church_plots",
+      "text": "US officials initiated plots to kill Castro and Lumumba; none killed a foreign leader; assassination should be rejected.",
+      "claimant": {
+        "id": "claimant_church_committee",
+        "name": "Church Committee",
+        "kind": "institution",
+        "description": "US Senate Select Committee",
+        "source": "src_us_church_interim_1975"
+      },
+      "madeAt": 1975,
+      "steelman": "Based on over 8,000 pages of sworn testimony.",
+      "falsifiableBy": "Documents showing a US-initiated plot killed a leader.",
+      "evidence": [
+        {
+          "id": "us_claim_church_plots_ev1",
+          "sourceId": "src_us_church_interim_1975",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Finding headings. (Findings IV.A)"
+        }
+      ]
+    }
+  ]
+}
