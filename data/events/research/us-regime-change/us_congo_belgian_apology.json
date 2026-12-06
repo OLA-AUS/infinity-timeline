@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_congo_belgian_apology",
+  "title": "Belgium apologises for Lumumba's death",
+  "summary": "After a parliamentary commission (Nov 2001) found 'a moral responsibility', Foreign Minister Louis Michel apologised on 5 February 2002.",
+  "field": "politics",
+  "date": {
+    "earliest": 2002.09589,
+    "latest": 2002.09863,
+    "best": 2002.09726,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_afrol_lumumba_2002"
+    ]
+  },
+  "topicIds": [],
+  "place": "Brussels, Belgium",
+  "tags": [
+    "congo"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

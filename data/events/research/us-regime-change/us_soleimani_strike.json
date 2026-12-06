@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_soleimani_strike",
+  "title": "US drone strike kills Soleimani",
+  "summary": "A US drone strike near Baghdad airport killed Soleimani and Abu Mahdi al-Muhandis; Iran fired more than a dozen ballistic missiles at Al-Asad and Irbil in response.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.002732,
+    "latest": 2020.008197,
+    "best": 2020.005464,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_aljazeera_callamard_2020",
+      "src_us_article51_letter_2020"
+    ]
+  },
+  "topicIds": [
+    "us_topic_targeted_killings"
+  ],
+  "links": [
+    {
+      "to": "us_soleimani_callamard_report",
+      "type": "led_to",
+      "note": "Case study in the report.",
+      "sources": [
+        "src_us_aljazeera_callamard_2020"
+      ]
+    },
+    {
+      "to": "us_iraq_parliament_troops_vote_2020",
+      "type": "led_to",
+      "note": "Iraq's parliament voted two days later, after the strike on Iraqi soil.",
+      "sources": [
+        "src_us_aljazeera_callamard_2020"
+      ]
+    }
+  ],
+  "place": "Baghdad, Iraq",
+  "dateNote": "2 Jan US time, 3 Jan local.",
+  "tags": [
+    "soleimani"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06",
+    "qid": "Q80754846"
+  }
+}

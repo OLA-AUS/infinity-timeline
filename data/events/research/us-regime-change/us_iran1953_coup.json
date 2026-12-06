@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iran1953_coup",
+  "title": "1953 Iranian coup overthrows Mosaddegh (28 Mordad)",
+  "summary": "After a failed first attempt on 15-16 August, Iranian army units and crowds ousted Mosaddegh on 19 August 1953. A CIA history says the coup was carried out 'under CIA direction' (TPAJAX, with MI6).",
+  "field": "politics",
+  "date": {
+    "earliest": 1953.630137,
+    "latest": 1953.632877,
+    "best": 1953.631507,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_issf_forum7_2015",
+      "src_us_presstv_2013"
+    ]
+  },
+  "topicIds": [
+    "us_topic_cold_war_coups"
+  ],
+  "place": "Tehran, Iran",
+  "dateNote": "Oil nationalised April 1951 (Gasiorowski).",
+  "tags": [
+    "iran",
+    "coup"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06",
+    "qid": "Q593774"
+  }
+}

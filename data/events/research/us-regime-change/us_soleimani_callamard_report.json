@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_soleimani_callamard_report",
+  "title": "Callamard finds the Soleimani killing unlawful",
+  "summary": "UN Special Rapporteur Callamard (A/HRC/44/38) found it an arbitrary killing for which the US is responsible.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.513661,
+    "latest": 2020.516393,
+    "best": 2020.515027,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_aljazeera_callamard_2020",
+      "src_us_article51_letter_2020"
+    ]
+  },
+  "topicIds": [
+    "us_topic_targeted_killings"
+  ],
+  "place": "Geneva",
+  "dateNote": "US Article 51 letter dated 8 Jan 2020.",
+  "tags": [
+    "soleimani"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

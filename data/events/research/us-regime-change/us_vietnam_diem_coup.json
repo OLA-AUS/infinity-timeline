@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_vietnam_diem_coup",
+  "title": "Diem overthrown and killed by South Vietnamese generals",
+  "summary": "The Church Committee lists the November 1963 coup as one where US officials encouraged or were privy to the plotting.",
+  "field": "politics",
+  "date": {
+    "earliest": 1963.832877,
+    "latest": 1963.915068,
+    "best": 1963.873973,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_us_church_interim_1975"
+    ]
+  },
+  "topicIds": [
+    "us_topic_cold_war_coups"
+  ],
+  "place": "Saigon",
+  "dateNote": "1-2 Nov per FRUS (NOT OPENED; sub-agent).",
+  "tags": [
+    "vietnam"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06",
+    "qid": "Q1078181"
+  }
+}

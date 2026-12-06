@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_dr_trujillo_killed",
+  "title": "Trujillo killed by Dominican conspirators",
+  "summary": "Trujillo was killed on 30 May 1961. The Church Committee records approval of 'limited supplies of small arms' (12 Jan 1961) and the passing of pistols and carbines; machine guns were withheld.",
+  "field": "politics",
+  "date": {
+    "earliest": 1961.408219,
+    "latest": 1961.410959,
+    "best": 1961.409589,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_church_interim_1975",
+      "src_us_nsarchive_church50_2025"
+    ]
+  },
+  "topicIds": [
+    "us_topic_cold_war_coups"
+  ],
+  "place": "Dominican Republic",
+  "dateNote": "Exact weapon counts NOT OPENED.",
+  "tags": [
+    "dominican-republic"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

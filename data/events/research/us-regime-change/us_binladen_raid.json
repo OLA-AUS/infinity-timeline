@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_binladen_raid",
+  "title": "US forces kill bin Laden in Abbottabad",
+  "summary": "US forces killed bin Laden in a unilateral raid. Pakistan's Abbottabad Commission report, leaked on 8 July 2013, called it 'an act of war'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.331507,
+    "latest": 2011.334247,
+    "best": 2011.332877,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_aljazeera_abbottabad_2013"
+    ]
+  },
+  "topicIds": [
+    "us_topic_targeted_killings"
+  ],
+  "place": "Abbottabad, Pakistan",
+  "dateNote": "Date NOT OPENED (Obama page body not rendered).",
+  "tags": [
+    "bin-laden"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06",
+    "qid": "Q19085"
+  }
+}

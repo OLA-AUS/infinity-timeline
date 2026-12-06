@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_chile_coup",
+  "title": "Chilean military overthrows Allende",
+  "summary": "The armed forces ended Allende's government on 11 September 1973. The CIA says it did not instigate the coup but 'probably appeared to condone it'.",
+  "field": "politics",
+  "date": {
+    "earliest": 1973.693151,
+    "latest": 1973.69589,
+    "best": 1973.694521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_hinchey_2000"
+    ]
+  },
+  "topicIds": [
+    "us_topic_cold_war_coups"
+  ],
+  "links": [
+    {
+      "to": "us_chile_allende_ruling",
+      "type": "led_to",
+      "note": "Ruling on his death in the coup.",
+      "sources": [
+        "src_us_uchile_allende_2014"
+      ]
+    }
+  ],
+  "place": "Santiago, Chile",
+  "dateNote": "Hinchey report released 18 Sep 2000.",
+  "tags": [
+    "chile"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06",
+    "qid": "Q856670"
+  }
+}

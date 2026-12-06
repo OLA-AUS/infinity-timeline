@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_guatemala_apology",
+  "title": "Guatemala apologises to the Árbenz family",
+  "summary": "Under an IACHR settlement, Colom called the coup a crime 'committed by the CIA and Guatemalans with bad intentions'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.8,
+    "latest": 2011.80274,
+    "best": 2011.80137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_aljazeera_guatemala_2011"
+    ]
+  },
+  "topicIds": [],
+  "place": "Guatemala City",
+  "tags": [
+    "guatemala"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}
