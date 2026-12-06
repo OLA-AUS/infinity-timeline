@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_sh_ct_verdict_2022",
+  "title": "Connecticut damages against Jones",
+  "summary": "On 12 October 2022 a six-person Waterbury jury awarded $965 million to 15 plaintiffs (AP via Court TV and CBS, NOT OPENED; the opened NPR text says $964 million). Per AP/NPR, the judge later added $473 million in punitive damages against Jones and Free Speech Systems.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.778082,
+    "latest": 2022.780822,
+    "best": 2022.779452,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_npr_scotus_jones_2025"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_sandy_hook"
+  ],
+  "links": [
+    {
+      "to": "cg_sh_scotus_denial_2025",
+      "type": "led_to",
+      "note": "Jones appealed to the US Supreme Court.",
+      "sources": [
+        "src_cg_npr_scotus_jones_2025"
+      ]
+    }
+  ],
+  "place": "Waterbury, Connecticut, United States",
+  "dateNote": "The 12 Oct 2022 verdict date and $965M figure are from AP (NOT OPENED); the CT Appellate Court later 'affirmed a $965 million verdict' (AP). The additional award came on 10 Nov 2022 (subagent).",
+  "tags": [
+    "sandy-hook",
+    "alex-jones"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

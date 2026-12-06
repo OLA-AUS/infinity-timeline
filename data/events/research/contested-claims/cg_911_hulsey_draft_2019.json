@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_911_hulsey_draft_2019",
+  "title": "UAF/AE911Truth draft WTC 7 reevaluation",
+  "summary": "Per AE911Truth, UAF and AE911Truth released a draft WTC 7 report on 3 September 2019.",
+  "field": "science",
+  "date": {
+    "earliest": 2019.671233,
+    "latest": 2019.673973,
+    "best": 2019.672603,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_ae911_hulsey_2020"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_911_demolition"
+  ],
+  "links": [
+    {
+      "to": "cg_911_hulsey_final_2020",
+      "type": "led_to",
+      "note": "The final report followed public comment.",
+      "sources": [
+        "src_cg_ae911_hulsey_2020"
+      ]
+    }
+  ],
+  "place": "Fairbanks, Alaska, United States",
+  "tags": [
+    "9-11",
+    "hulsey"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

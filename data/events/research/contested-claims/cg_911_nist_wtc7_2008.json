@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_911_nist_wtc7_2008",
+  "title": "NIST WTC 7 findings: fire-induced collapse, no explosives",
+  "summary": "NIST's lead investigator said fire-induced thermal expansion led column 79 to buckle and the building to collapse. He also said NIST found no evidence that explosives were used.",
+  "field": "science",
+  "date": {
+    "earliest": 2008.636612,
+    "latest": 2008.639344,
+    "best": 2008.637978,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_nist_sunder_2008"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_911_demolition"
+  ],
+  "links": [
+    {
+      "to": "cg_911_hulsey_draft_2019",
+      "type": "response_to",
+      "note": "The UAF study set out to contradict NIST.",
+      "sources": [
+        "src_cg_ae911_hulsey_2020"
+      ]
+    }
+  ],
+  "place": "Gaithersburg, Maryland, United States",
+  "dateNote": "This is the draft-report briefing; the final NCSTAR 1A (Nov 2008) was not opened.",
+  "tags": [
+    "9-11",
+    "nist"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cg_topic_911_demolition",
+  "title": "Was WTC 7 brought down by controlled demolition?",
+  "question": "Did explosives, rather than fire, cause the WTC collapses?",
+  "summary": "NIST, funded by Congress, found a fire-induced collapse and no evidence of explosives. The contrary study was funded by the advocacy group AE911Truth.",
+  "eventIds": [
+    "cg_911_attacks_2001",
+    "cg_911_nist_wtc7_2008",
+    "cg_911_hulsey_draft_2019",
+    "cg_911_hulsey_final_2020"
+  ],
+  "claims": [
+    {
+      "id": "cg_claim_911_hulsey_not_fire",
+      "text": "Fires could not have caused WTC 7's collapse; only a near-simultaneous failure of every column fits.",
+      "claimant": {
+        "id": "claimant_leroy_hulsey",
+        "name": "Leroy Hulsey",
+        "kind": "person",
+        "description": "UAF engineering professor; his study was funded by AE911Truth.",
+        "source": "src_cg_ae911_hulsey_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "A four-year model reviewed by two outside experts could not reproduce NIST's sequence. Richard Gage (AE911Truth) calls for 'a new full-scale investigation'.",
+      "falsifiableBy": "Peer-reviewed analyses reproducing the collapse from fire, or showing errors in the UAF model.",
+      "evidence": [
+        {
+          "id": "cg_claim_911_hulsey_not_fire_ev1",
+          "sourceId": "src_cg_ae911_hulsey_2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "An advocacy-funded press release, not a journal paper. (Paras. 3-5)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_911_nist_fire",
+      "parentClaimId": "cg_claim_911_hulsey_not_fire",
+      "stance": "opposes",
+      "text": "Fire-induced thermal expansion caused column 79 to buckle and WTC 7 to collapse; no evidence of explosives was found.",
+      "claimant": {
+        "id": "claimant_national_institute_of_standards_and_technology",
+        "name": "National Institute of Standards and Technology",
+        "kind": "institution",
+        "description": "Federal agency; investigation under the NCST Act with congressional funding.",
+        "source": "src_cg_nist_sunder_2008"
+      },
+      "madeAt": 2008,
+      "steelman": "About 50 experts and a model with more than 3 million elements matched the video; a column-cutting blast would have been loud and was not recorded.",
+      "falsifiableBy": "Explosive residue with a verified chain of custody, or blast-level audio.",
+      "evidence": [
+        {
+          "id": "cg_claim_911_nist_fire_ev1",
+          "sourceId": "src_cg_nist_sunder_2008",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "'We did not find any evidence that explosives were used'. (pp. 2-3)"
+        }
+      ]
+    }
+  ]
+}

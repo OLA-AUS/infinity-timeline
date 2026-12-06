@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_northwoods_arrb_release_1990s",
+  "title": "ARRB releases the Northwoods memo",
+  "summary": "Per the Archive, the memo reached the public through the Assassination Records Review Board in the 1990s and was posted online in 2001.",
+  "field": "politics",
+  "date": {
+    "earliest": 1990,
+    "latest": 2000,
+    "best": 1995,
+    "precision": "decade",
+    "method": "documented",
+    "sources": [
+      "src_cg_nsarchive_northwoods"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_northwoods"
+  ],
+  "place": "Washington, D.C.",
+  "dateNote": "Nov 1997 (brief) not in opened source.",
+  "tags": [
+    "northwoods"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cg_topic_chemtrails",
+  "title": "Are aircraft trails secret chemical spraying?",
+  "question": "Are persistent trails evidence of a secret spraying program?",
+  "summary": "76 of 77 experts found no evidence of such a program. Cloud seeding and SRM research are real but are not the covert spraying the claim alleges.",
+  "eventIds": [
+    "cg_chem_origin_1990s",
+    "cg_chem_shearer_survey_2016",
+    "cg_chem_scopex_cancel_2024",
+    "cg_chem_tennessee_2024",
+    "cg_chem_florida_sb56_2025"
+  ],
+  "claims": [
+    {
+      "id": "cg_claim_chem_niceley",
+      "text": "Aircraft trails show spraying that has 'been going on a long, long time'.",
+      "claimant": {
+        "id": "claimant_frank_niceley",
+        "name": "Frank Niceley",
+        "kind": "person",
+        "description": "Republican Tennessee state senator.",
+        "source": "src_cg_nbc_tennessee_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Trails vary from day to day, and governments have run real weather-modification programs.",
+      "falsifiableBy": "Sampling under trails showing only contrail-consistent composition.",
+      "evidence": [
+        {
+          "id": "cg_claim_chem_niceley_ev1",
+          "sourceId": "src_cg_nbc_tennessee_2024",
+          "direction": "for",
+          "relevance": 0.2,
+          "note": "Personal observation. (Para. 6)"
+        },
+        {
+          "id": "cg_claim_chem_niceley_ev2",
+          "sourceId": "src_cg_sciencedaily_chemtrails_2016",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Experts rejected photographs and test results as evidence. (Para. 4)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_chem_fritts",
+      "text": "Federal aerosol research shows 'an intent and a plan' to inject chemicals into the upper atmosphere.",
+      "claimant": {
+        "id": "claimant_monty_fritts",
+        "name": "Monty Fritts",
+        "kind": "person",
+        "description": "Republican Tennessee state representative; House sponsor of the bill.",
+        "source": "src_cg_nbc_tennessee_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "SRM research is real and federally funded.",
+      "falsifiableBy": "Evidence of any outdoor federal SRM deployment.",
+      "evidence": [
+        {
+          "id": "cg_claim_chem_fritts_ev1",
+          "sourceId": "src_cg_nbc_tennessee_2024",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Federal work is limited to modeling and lab research. (White House statement)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_chem_garcia",
+      "text": "SB 56 is meant 'to separate fact from fiction' because weather modification is ongoing.",
+      "claimant": {
+        "id": "claimant_ileana_garcia",
+        "name": "Ileana Garcia",
+        "kind": "person",
+        "description": "Republican Florida state senator; SB 56 sponsor.",
+        "source": "src_cg_floridapolitics_sb56_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Cloud seeding is real, and investigating complaints could settle residents' fears.",
+      "falsifiableBy": "DEP investigations finding no geoengineering in Florida.",
+      "evidence": [
+        {
+          "id": "cg_claim_chem_garcia_ev1",
+          "sourceId": "src_cg_floridapolitics_sb56_2025",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "The covert-spraying inference is not shown. (Paras. 4, 9-10)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_chem_expert_survey",
+      "parentClaimId": "cg_claim_chem_niceley",
+      "stance": "opposes",
+      "text": "76 of 77 experts had not encountered evidence of a secret spraying program.",
+      "claimant": {
+        "id": "claimant_shearer_west_caldeira_and_davis",
+        "name": "Shearer, West, Caldeira and Davis",
+        "kind": "institution",
+        "description": "Authors of the 2016 Environmental Research Letters study.",
+        "source": "src_cg_sciencedaily_chemtrails_2016"
+      },
+      "madeAt": 2016,
+      "steelman": "The respondents were specialists most able to detect a real program.",
+      "falsifiableBy": "Reproducible anomalous deposits traceable to aircraft.",
+      "evidence": [
+        {
+          "id": "cg_claim_chem_expert_survey_ev1",
+          "sourceId": "src_cg_sciencedaily_chemtrails_2016",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Funding was not stated. (Para. 4)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_chem_white_house",
+      "parentClaimId": "cg_claim_chem_fritts",
+      "stance": "opposes",
+      "text": "The federal government is not involved in any outdoor testing or deployment of SRM.",
+      "claimant": {
+        "id": "claimant_white_house",
+        "name": "White House",
+        "kind": "institution",
+        "description": "Official statement to NBC News, 2024.",
+        "source": "src_cg_nbc_tennessee_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Research is limited to modeling, measurement and laboratory work.",
+      "falsifiableBy": "Documentation of a federal outdoor SRM release.",
+      "evidence": [
+        {
+          "id": "cg_claim_chem_white_house_ev1",
+          "sourceId": "src_cg_nbc_tennessee_2024",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Official denial. (White House statement)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_chem_eskamani",
+      "parentClaimId": "cg_claim_chem_garcia",
+      "stance": "opposes",
+      "text": "SB 56 is 'feeding into conspiracy theories'; legislate on science, not fear.",
+      "claimant": {
+        "id": "claimant_anna_eskamani",
+        "name": "Anna Eskamani",
+        "kind": "person",
+        "description": "Democratic Florida state representative.",
+        "source": "src_cg_floridapolitics_sb56_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "The bill may legitimize a myth.",
+      "falsifiableBy": "Evidence of actual unpermitted geoengineering in Florida.",
+      "evidence": [
+        {
+          "id": "cg_claim_chem_eskamani_ev1",
+          "sourceId": "src_cg_floridapolitics_sb56_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Floor debate. (Para. 7)"
+        }
+      ]
+    }
+  ]
+}

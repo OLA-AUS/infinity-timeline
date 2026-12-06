@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_chem_origin_1990s",
+  "title": "Chemtrail theory begins circulating",
+  "summary": "Per Florida Politics, chemtrail theories began circulating in the late 1990s after a U.S. Air Force report on weather modification. The report is the 1996 Air University paper 'Weather as a Force Multiplier: Owning the Weather in 2025', which the EPA, as quoted by CNN, says 'does not reflect current military policy, practice, or capability' (NOT OPENED).",
+  "field": "culture",
+  "date": {
+    "earliest": 1990,
+    "latest": 2000,
+    "best": 1995,
+    "precision": "decade",
+    "method": "documented",
+    "sources": [
+      "src_cg_floridapolitics_sb56_2025"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_chemtrails"
+  ],
+  "links": [
+    {
+      "to": "cg_chem_tennessee_2024",
+      "type": "led_to",
+      "note": "Lawmakers' remarks appeared to stem from the chemtrails theory.",
+      "sources": [
+        "src_cg_nbc_tennessee_2024"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "The source says 'late '90s'. The paper's identification and the EPA quote come from a CNN explainer (enricher; NOT OPENED).",
+  "tags": [
+    "chemtrails"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

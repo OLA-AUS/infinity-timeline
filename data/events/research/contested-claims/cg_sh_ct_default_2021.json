@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_sh_ct_default_2021",
+  "title": "Connecticut default ruling against Jones and Free Speech Systems",
+  "summary": "Per AP/NPR, the judge issued a rare default ruling, citing Jones's repeated failure to abide by court rulings and to turn over evidence. Reports from ABC News, CBS/AP and NPR dated 15 Nov 2021 (NOT OPENED) say Superior Court Judge Barbara Bellis found Jones liable that day, citing his 'callous disregard' of discovery obligations.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.871233,
+    "latest": 2021.873973,
+    "best": 2021.872603,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_npr_scotus_jones_2025"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_sandy_hook"
+  ],
+  "links": [
+    {
+      "to": "cg_sh_ct_verdict_2022",
+      "type": "caused",
+      "note": "After the default, a jury set damages only.",
+      "sources": [
+        "src_cg_npr_scotus_jones_2025"
+      ]
+    }
+  ],
+  "place": "Connecticut, United States",
+  "dateNote": "The opened source says only 'late 2021'. The 15 Nov 2021 date comes from the ABC/CBS-AP/NPR reports (NOT OPENED; enricher and subagent).",
+  "tags": [
+    "sandy-hook",
+    "alex-jones"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

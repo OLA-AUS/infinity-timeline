@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_hersh_nyt_1974",
+  "title": "Hersh reports CIA domestic spying",
+  "summary": "Per the Senate Historical Office, Hersh's NYT front-page story reported CIA spying on anti-war activists.",
+  "field": "politics",
+  "date": {
+    "earliest": 1974.972603,
+    "latest": 1974.975342,
+    "best": 1974.973973,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_senate_church_history"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_mkultra"
+  ],
+  "links": [
+    {
+      "to": "cg_church_resolution_1975",
+      "type": "led_to",
+      "note": "Prompted calls for an inquiry.",
+      "sources": [
+        "src_cg_senate_church_history"
+      ]
+    }
+  ],
+  "place": "New York",
+  "tags": [
+    "cia"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

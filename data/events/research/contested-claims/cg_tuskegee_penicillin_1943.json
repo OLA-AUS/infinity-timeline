@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_tuskegee_penicillin_1943",
+  "title": "Penicillin becomes treatment of choice",
+  "summary": "Per CDC, by 1943 penicillin was the treatment of choice, but participants were not offered it.",
+  "field": "medicine",
+  "date": {
+    "earliest": 1943,
+    "latest": 1944,
+    "best": 1943.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cg_cdc_tuskegee_timeline"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_tuskegee"
+  ],
+  "place": "United States",
+  "dateNote": "Alsan-Wanamaker: mid-1940s; brief: late 1940s.",
+  "tags": [
+    "tuskegee"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

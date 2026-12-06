@@ -1,0 +1,84 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cg_topic_northwoods",
+  "title": "Did the Joint Chiefs propose staged attacks on Cuba?",
+  "question": "What did the 1962 Northwoods memo propose, and what happened to it?",
+  "summary": "The declassified memo proposed manufactured pretexts. None were carried out. The opened source does not document the rejection; the memo shows a proposal, not an executed operation.",
+  "eventIds": [
+    "cg_northwoods_memo_1962",
+    "cg_northwoods_arrb_release_1990s"
+  ],
+  "claims": [
+    {
+      "id": "cg_claim_northwoods_bamford",
+      "text": "The Joint Chiefs proposed staged attacks as a pretext to invade Cuba.",
+      "claimant": {
+        "id": "claimant_james_bamford",
+        "name": "James Bamford",
+        "kind": "person",
+        "description": "Author who publicised the memo",
+        "source": "src_cg_nsarchive_northwoods"
+      },
+      "madeAt": 2001,
+      "steelman": "Rests on the declassified memo.",
+      "falsifiableBy": "Proof that the memo is inauthentic.",
+      "evidence": [
+        {
+          "id": "cg_claim_northwoods_bamford_ev1",
+          "sourceId": "src_cg_nsarchive_northwoods",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "\"a fake shoot down of a civilian airliner\". (description)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_northwoods_mcnamara",
+      "text": "US leaders had no intention of invading Cuba in 1962.",
+      "claimant": {
+        "id": "claimant_robert_mcnamara",
+        "name": "Robert McNamara",
+        "kind": "person",
+        "description": "Secretary of Defense",
+        "source": "src_cg_nsarchive_northwoods"
+      },
+      "madeAt": 1989,
+      "steelman": "No pretext was adopted.",
+      "falsifiableBy": "Approved invasion plans tied to the pretexts.",
+      "evidence": [
+        {
+          "id": "cg_claim_northwoods_mcnamara_ev1",
+          "sourceId": "src_cg_nsarchive_northwoods",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "\"absolutely no intention of invading Cuba\". (description)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_northwoods_jcs",
+      "parentClaimId": "cg_claim_northwoods_bamford",
+      "stance": "supports",
+      "text": "The JCS under Lemnitzer sought charge of overt and covert operations and listed pretexts, including a real or simulated refugee-boat sinking.",
+      "claimant": {
+        "id": "claimant_joint_chiefs_of_staff",
+        "name": "Joint Chiefs of Staff",
+        "kind": "institution",
+        "description": "Chairman Lyman Lemnitzer",
+        "source": "src_cg_nsarchive_northwoods"
+      },
+      "madeAt": 1962,
+      "steelman": "A preliminary submission requested by the Cuba Project.",
+      "falsifiableBy": "Records of an executed pretext; none shown.",
+      "evidence": [
+        {
+          "id": "cg_claim_northwoods_jcs_ev1",
+          "sourceId": "src_cg_nsarchive_northwoods",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Conditional on \"reasonable certainty\" of no Soviet involvement. (p. 12)"
+        }
+      ]
+    }
+  ]
+}

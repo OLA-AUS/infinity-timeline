@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_iraq_isg_duelfer_2004",
+  "title": "Iraq Survey Group (Duelfer) report released",
+  "summary": "Per CNN, the ISG found no stockpiles or production, with programs essentially destroyed in 1991, but intent to preserve capability.",
+  "field": "politics",
+  "date": {
+    "earliest": 2004.762295,
+    "latest": 2004.765027,
+    "best": 2004.763661,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_cnn_duelfer2004"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_iraq_wmd"
+  ],
+  "place": "Washington, D.C.",
+  "dateNote": "GPO (govinfo) calls it the September 2004 Comprehensive Report. UNMOVIC (UN doc S/2004/924) says it was released to the public on 6 October. Neither was opened.",
+  "tags": [
+    "iraq"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

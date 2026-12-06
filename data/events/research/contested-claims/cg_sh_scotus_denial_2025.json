@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_sh_scotus_denial_2025",
+  "title": "US Supreme Court declines Jones's appeal",
+  "summary": "Per AP/NPR, the Supreme Court rejected Jones's appeal without comment and left the $1.4 billion judgment in place. It did not ask the families to respond.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.783562,
+    "latest": 2025.786301,
+    "best": 2025.784932,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_npr_scotus_jones_2025"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_sandy_hook"
+  ],
+  "place": "Washington, D.C., United States",
+  "tags": [
+    "sandy-hook",
+    "alex-jones"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

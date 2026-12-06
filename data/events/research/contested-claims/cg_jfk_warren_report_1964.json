@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_jfk_warren_report_1964",
+  "title": "Warren Commission report delivered",
+  "summary": "The HSCA later judged that the Warren Commission investigated Oswald's responsibility thoroughly but failed to investigate conspiracy adequately and presented its conclusions too definitively.",
+  "field": "politics",
+  "date": {
+    "earliest": 1964.729508,
+    "latest": 1964.73224,
+    "best": 1964.730874,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_hsca_summary_1979"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_jfk"
+  ],
+  "links": [
+    {
+      "to": "cg_jfk_hsca_report_1979",
+      "type": "led_to",
+      "note": "The HSCA reassessed the Warren Commission's work.",
+      "sources": [
+        "src_cg_hsca_summary_1979"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "The date comes from the brief; the opened source does not give it.",
+  "tags": [
+    "jfk"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

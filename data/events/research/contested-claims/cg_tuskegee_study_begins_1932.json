@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_tuskegee_study_begins_1932",
+  "title": "USPHS begins Tuskegee study",
+  "summary": "Per CDC, the study enrolled 600 Black men, 399 with syphilis, and collected no informed consent.",
+  "field": "medicine",
+  "date": {
+    "earliest": 1932,
+    "latest": 1933,
+    "best": 1932.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cg_cdc_tuskegee_timeline"
+    ]
+  },
+  "end": {
+    "earliest": 1972.833333,
+    "latest": 1972.915301,
+    "best": 1972.874317,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cg_cdc_tuskegee_timeline"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_tuskegee"
+  ],
+  "place": "Macon County, Alabama",
+  "tags": [
+    "tuskegee"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

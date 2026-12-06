@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_uap_aaro_historical_2024",
+  "title": "AARO Historical Record Report: no evidence of alien technology",
+  "summary": "The Pentagon's AARO reviewed UAP claims from 1945 to October 2023 and found no verifiable evidence that the US government or companies have, or are reverse-engineering, extraterrestrial technology.",
+  "field": "science",
+  "date": {
+    "earliest": 2024.18306,
+    "latest": 2024.185792,
+    "best": 2024.184426,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_npr_aaro_2024"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_uap"
+  ],
+  "links": [
+    {
+      "to": "cg_uap_house_hearing_2023",
+      "type": "response_to",
+      "note": "Addressed the crash-retrieval and reverse-engineering claims made at the hearing.",
+      "sources": [
+        "src_cg_npr_aaro_2024"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., United States",
+  "dateNote": "Delivered to Congress the week before; released 8 Mar 2024.",
+  "tags": [
+    "uap",
+    "aaro"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

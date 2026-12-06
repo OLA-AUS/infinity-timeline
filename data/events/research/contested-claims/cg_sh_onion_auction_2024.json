@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_sh_onion_auction_2024",
+  "title": "The Onion wins Infowars auction; result thrown out",
+  "summary": "Per AP/NPR, The Onion was named the winning bidder for Infowars' assets in November 2024. The bankruptcy judge then threw out the result, citing problems with the process and the bid.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.833333,
+    "latest": 2024.915301,
+    "best": 2024.874317,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cg_npr_scotus_jones_2025"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_sandy_hook"
+  ],
+  "links": [
+    {
+      "to": "cg_sh_onion_license_2026",
+      "type": "led_to",
+      "note": "The sale moved to a Texas state receiver.",
+      "sources": [
+        "src_cg_npr_onion_2026"
+      ]
+    }
+  ],
+  "place": "Houston, Texas, United States",
+  "tags": [
+    "sandy-hook",
+    "infowars"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

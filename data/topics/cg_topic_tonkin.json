@@ -1,0 +1,88 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cg_topic_tonkin",
+  "title": "Did the second Gulf of Tonkin attack happen?",
+  "question": "Did North Vietnamese boats attack US destroyers on 4 August 1964?",
+  "summary": "The 2 Aug attack happened. The reported 4 Aug attack was doubted on scene, and NSA's historian found the full SIGINT contradicted it. How deliberately the evidence was skewed is disputed.",
+  "eventIds": [
+    "cg_tonkin_maddox_1964",
+    "cg_tonkin_reported_attack_1964",
+    "cg_tonkin_johnson_address_1964",
+    "cg_tonkin_resolution_1964",
+    "cg_tonkin_repeal_1971",
+    "cg_tonkin_hanyok_2001"
+  ],
+  "claims": [
+    {
+      "id": "cg_claim_tonkin_herrick",
+      "text": "It was doubtful that a second attack occurred on 4 August.",
+      "claimant": {
+        "id": "claimant_john_j_herrick",
+        "name": "John J. Herrick",
+        "kind": "person",
+        "description": "On-scene commander",
+        "source": "src_cg_nsa_hanyok2001"
+      },
+      "madeAt": 1964,
+      "steelman": "Pilot James Stockdale also saw \"No boats.\"",
+      "falsifiableBy": "Records showing boats engaged.",
+      "evidence": [
+        {
+          "id": "cg_claim_tonkin_herrick_ev1",
+          "sourceId": "src_cg_nsa_hanyok2001",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "Radioed doubts to CINCPAC. (p. 1)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_tonkin_mcnamara",
+      "text": "Administration account: ships on routine patrol were attacked twice, unprovoked. McNamara later called the SIGINT \"unimpeachable.\"",
+      "claimant": {
+        "id": "claimant_robert_mcnamara",
+        "name": "Robert McNamara",
+        "kind": "person",
+        "description": "Secretary of Defense",
+        "source": "src_cg_cfr_tonkin"
+      },
+      "madeAt": 1964,
+      "steelman": "Initial SIGINT seemed to confirm an attack; In Retrospect still found the evidence convincing.",
+      "falsifiableBy": "Full SIGINT showing no 4 Aug attack.",
+      "evidence": [
+        {
+          "id": "cg_claim_tonkin_mcnamara_ev1",
+          "sourceId": "src_cg_nsa_hanyok2001",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The official version rested on 15 reports. (p. 2)"
+        }
+      ]
+    },
+    {
+      "id": "cg_claim_tonkin_hanyok",
+      "parentClaimId": "cg_claim_tonkin_mcnamara",
+      "stance": "opposes",
+      "text": "The full SIGINT record contradicts the official account of a 4 August attack.",
+      "claimant": {
+        "id": "claimant_robert_j_hanyok",
+        "name": "Robert J. Hanyok",
+        "kind": "person",
+        "description": "NSA historian",
+        "source": "src_cg_nsa_hanyok2001"
+      },
+      "madeAt": 2001,
+      "steelman": "An insider with full archive access.",
+      "falsifiableBy": "New intercepts showing an attack.",
+      "evidence": [
+        {
+          "id": "cg_claim_tonkin_hanyok_ev1",
+          "sourceId": "src_cg_cfr_tonkin",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "\"it is clear now that it didn't\". (Buyers' Remorse)"
+        }
+      ]
+    }
+  ]
+}

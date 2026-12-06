@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_tonkin_johnson_address_1964",
+  "title": "Johnson announces attacks and retaliation",
+  "summary": "Per CFR, Johnson announced retaliatory airstrikes and asked Congress for a resolution.",
+  "field": "politics",
+  "date": {
+    "earliest": 1964.590164,
+    "latest": 1964.592896,
+    "best": 1964.59153,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_cfr_tonkin"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_tonkin"
+  ],
+  "links": [
+    {
+      "to": "cg_tonkin_resolution_1964",
+      "type": "led_to",
+      "note": "Resolution requested.",
+      "sources": [
+        "src_cg_cfr_tonkin"
+      ]
+    }
+  ],
+  "place": "Washington, D.C.",
+  "tags": [
+    "tonkin"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

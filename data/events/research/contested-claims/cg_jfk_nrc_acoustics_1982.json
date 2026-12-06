@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_jfk_nrc_acoustics_1982",
+  "title": "National Research Council panel rejects the HSCA's acoustic evidence",
+  "summary": "The Committee on Ballistic Acoustics found the sounds the HSCA took for gunshots were recorded about a minute after the President was shot, and concluded that reliable acoustic data do not support a second gunman.",
+  "field": "science",
+  "date": {
+    "earliest": 1982,
+    "latest": 1983,
+    "best": 1982.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_cg_nrc_ballistic_acoustics_1982"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_jfk"
+  ],
+  "links": [
+    {
+      "to": "cg_jfk_hsca_report_1979",
+      "type": "response_to",
+      "note": "Reviewed the HSCA's acoustic evidence.",
+      "sources": [
+        "src_cg_nrc_ballistic_acoustics_1982"
+      ]
+    }
+  ],
+  "place": "Washington, D.C., United States",
+  "tags": [
+    "jfk",
+    "acoustics"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

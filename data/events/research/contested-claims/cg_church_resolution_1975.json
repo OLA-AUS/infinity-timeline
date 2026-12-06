@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_church_resolution_1975",
+  "title": "Senate creates the Church Committee",
+  "summary": "Per the Senate Historical Office, the Senate approved the resolution by 82-4.",
+  "field": "politics",
+  "date": {
+    "earliest": 1975.071233,
+    "latest": 1975.073973,
+    "best": 1975.072603,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cg_senate_church_history"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "cg_church_final_report_1976",
+      "type": "led_to",
+      "note": "Investigation produced the report.",
+      "sources": [
+        "src_cg_senate_church_history"
+      ]
+    }
+  ],
+  "place": "Washington, D.C.",
+  "tags": [
+    "church-committee"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

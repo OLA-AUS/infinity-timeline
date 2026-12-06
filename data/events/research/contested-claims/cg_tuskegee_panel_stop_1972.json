@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_tuskegee_panel_stop_1972",
+  "title": "Advisory panel advises stopping the study",
+  "summary": "Per CDC, the Ad Hoc Advisory Panel found the study \"ethically unjustified\" and advised stopping it.",
+  "field": "medicine",
+  "date": {
+    "earliest": 1972.748634,
+    "latest": 1972.833333,
+    "best": 1972.790984,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cg_cdc_tuskegee_timeline"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_tuskegee"
+  ],
+  "links": [
+    {
+      "to": "cg_tuskegee_study_ends_1972",
+      "type": "led_to",
+      "note": "End announced a month later.",
+      "sources": [
+        "src_cg_cdc_tuskegee_timeline"
+      ]
+    }
+  ],
+  "place": "Washington, D.C.",
+  "tags": [
+    "tuskegee"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}

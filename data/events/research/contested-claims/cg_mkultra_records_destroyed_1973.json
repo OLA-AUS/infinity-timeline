@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cg_mkultra_records_destroyed_1973",
+  "title": "MKULTRA records destroyed",
+  "summary": "Per Senator Kennedy at the 1977 hearing, the records were destroyed in January 1973 on Richard Helms's instruction.",
+  "field": "politics",
+  "date": {
+    "earliest": 1973,
+    "latest": 1973.084932,
+    "best": 1973.042466,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cg_ssci_mkultra1977"
+    ]
+  },
+  "topicIds": [
+    "cg_topic_mkultra"
+  ],
+  "place": "Langley, Virginia",
+  "tags": [
+    "mkultra"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "contested-claims",
+    "researchedAt": "2026-12-06"
+  }
+}
