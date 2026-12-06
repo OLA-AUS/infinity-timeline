@@ -121,3 +121,64 @@ describe('family links for lifelines', () => {
     expect(arrival?.summary).toContain('Sydney');
   });
 });
+
+describe('rich import for the mind map', () => {
+  // A made-up convict family, not real people.
+  const ged = [
+    '0 HEAD',
+    '0 @S0@ SOUR', '1 TITL Our Family History', '1 AUTH A. Grandad', '1 PUBL 1998',
+    '0 @N1@ NOTE Told around the fire every Christmas.',
+    '0 @I1@ INDI',
+    '1 NAME William /Example/', '2 NICK Bill', '1 NAME William /Exampel/', '1 SEX M',
+    '1 BIRT', '2 DATE ABT 1800', '2 PLAC Kent, England', '2 SOUR @S0@', '3 PAGE p. 3',
+    '1 EVEN Stole a sheep', '2 TYPE Convicted', '2 DATE 12 MAR 1820', '2 PLAC Maidstone Assizes', '2 NOTE Sentenced to 7 years.', '2 SOUR @S0@', '3 PAGE p. 5',
+    '1 IMMI', '2 DATE 1821', '2 PLAC Sydney', '2 NOTE Ship: the Example.',
+    '1 OCCU Shepherd', '2 DATE 1830',
+    '1 OCCU Publican',
+    '1 RESI', '2 PLAC Goulburn',
+    '1 DEAT', '2 DATE 1870', '2 AGE 70', '2 CAUS old age',
+    '1 OBJE', '2 TITL Portrait, about 1860',
+    '1 NOTE @N1@',
+    '1 NOTE Known for his singing.',
+    '0 @I2@ INDI', '1 NAME Mary /Sample/', '1 SEX F',
+    '0 @F1@ FAM', '1 HUSB @I1@', '1 WIFE @I2@', '1 MARR', '2 PLAC Parramatta', '1 NOTE They met on the ship.',
+    '0 TRLR',
+  ].join('\n');
+  const r = importGedcom(ged, 2026, '2026-12-06T00:00:00.000Z');
+  const bill = r.people.find((p) => p.name === 'William Example')!;
+  const mary = r.people.find((p) => p.name === 'Mary Sample')!;
+
+  it('turns custom events, jobs and arrivals into events with their details', () => {
+    const conv = r.events.find((e) => e.title === 'Convicted: William Example')!;
+    expect(conv.place).toBe('Maidstone Assizes');
+    expect(conv.summary).toBe('Stole a sheep. At Maidstone Assizes. Source: Our Family History, p. 5.');
+    expect(conv.sourceIds).toEqual([r.sources[0].id]);
+    expect(r.events.some((e) => e.title === 'William Example works as Shepherd')).toBe(true);
+    expect(r.events.find((e) => e.title === 'Death of William Example')!.summary).toBe('Aged 70. Cause: old age.');
+  });
+
+  it('turns notes into stories on the right events, told by the source author', () => {
+    const texts = r.stories.map((s) => s.text);
+    expect(texts).toContain('Sentenced to 7 years.');
+    expect(texts).toContain('Ship: the Example.');
+    const birth = r.events.find((e) => e.title === 'Birth of William Example')!;
+    expect(r.stories.filter((s) => s.eventId === birth.id).map((s) => s.text)).toEqual(['Told around the fire every Christmas.', 'Known for his singing.']);
+    expect(r.stories.every((s) => s.toldBy === 'A. Grandad' && s.recordedAt === '2026-12-06T00:00:00.000Z')).toBe(true);
+  });
+
+  it('keeps undated facts, other names, photos and pages in the profile', () => {
+    expect(bill.note).toContain('Also known as: William Exampel, Bill');
+    expect(bill.note).toContain('Sex: Male');
+    expect(bill.note).toContain('Occupation: Publican');
+    expect(bill.note).toContain('Lived at Goulburn');
+    expect(bill.note).toContain('Photos and documents mentioned: Portrait, about 1860');
+    expect(bill.note).toContain('Married (with Mary Sample) at Parramatta');
+    expect(mary.note).toContain('Married (with William Example) at Parramatta');
+    expect(mary.note).toContain('They met on the ship.');
+  });
+
+  it('still imports birth dates for everyone, living or not', () => {
+    expect(bill.born).toMatchObject({ earliest: 1798 });
+    expect(bill.living).toBe(false);
+  });
+});

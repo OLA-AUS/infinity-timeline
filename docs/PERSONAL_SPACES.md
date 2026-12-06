@@ -62,11 +62,15 @@ All of these are defined in `src/lib/personal.ts`:
 
 `src/lib/gedcom.ts` reads `.ged` files from Ancestry, FamilySearch, MyHeritage, Gramps and others:
 
-- **People and events:** each person (`INDI`) becomes a person. Births, christenings, baptisms, deaths and burials become events. Marriages and divorces (`FAM`) become events for both partners.
-- **Sources:** `SOUR` records become sources, and citations under an event back that event.
-- **Dates:** GEDCOM's date words (`ABT`, `BEF`, `AFT`, `BET … AND`, `EST`, `CAL`, `FROM … TO`) keep their fuzziness.
+- **People and events:** each person (`INDI`) becomes a person. Every dated life event becomes an event: births, baptisms, christenings, confirmations, adoptions, graduations, census, arrivals (`IMMI`) and emigrations, naturalisation, retirement, wills, deaths, burials, cremations and probate. Dated jobs (`OCCU`), homes (`RESI`), education, religion, titles and custom `EVEN` / `FACT` lines (titled by their `TYPE`, e.g. "Convicted", "Ticket of leave") become events too. Every occurrence counts, not just the first.
+- **Details:** each event keeps its place (also in `place`), age, cause of death, agency and the source pages cited (`PAGE`).
+- **Family events (`FAM`):** marriages, engagements, banns, licences, settlements, divorces and annulments become events for both partners. Undated ones go into both partners' profiles, naming the other.
+- **Stories:** a `NOTE` under an event becomes a story on that event; a person's own notes become stories on their birth (or first dated) event, and a family's notes on the marriage. Shared note records (`@N1@`) are resolved. A story is "told by" the author (`AUTH`) of the source it cites, else of the file's first source. This puts the notes in each event's mind map.
+- **Profile:** facts with no date (a job, a home, a burial place), other names and nicknames, sex, photos and documents named by `OBJE`, and person-level source pages go into the person's note, so nothing in the file is lost.
+- **Sources:** `SOUR` records become sources (with author, publication and notes), and citations under an event back that event.
+- **Dates:** GEDCOM's date words (`ABT`, `BEF`, `AFT`, `BET … AND`, `EST`, `CAL`, `FROM … TO`) keep their fuzziness. Undated events stay off the river (they're kept in the profile).
 - **Skipped items:** anything unreadable is listed for the user, never guessed. Media files are not imported.
-- **Living people:** anyone with no death record, born within the last 100 years (or with no birth date), is marked `living`.
+- **Living people:** anyone with no death record, born within the last 100 years (or with no birth date), is marked `living`. Their birth dates are still imported; living only means private.
 - **Family links:** `CHIL` gives each child their parents (`parentIds`), `DIV` becomes a `divorce` event, `IMMI` an `arrival` and `EMIG` an emigration.
 
 ### Photos and files

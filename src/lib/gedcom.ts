@@ -1,10 +1,17 @@
 // Import a family tree from a GEDCOM file (.ged — what Ancestry, FamilySearch, MyHeritage,
 // Gramps and most family-tree programs export) into a personal space.
 //
-// What comes across:
+// What comes across (as much as the file holds, so each person's mind map is full):
 //   • every person (INDI) → a person, with birth and death dates
-//   • births, christenings/baptisms, deaths and burials → events for that person
-//   • marriages and divorces (FAM) → events for both partners
+//   • every dated life event → an event for that person: births, baptisms, deaths, burials,
+//     arrivals and emigrations, and also census, probate, wills, naturalisation, education,
+//     jobs (OCCU), homes (RESI), religion, titles and any custom EVEN / FACT with a TYPE
+//     (e.g. "Convicted", "Ticket of leave"). Each keeps its place, age, cause and source pages.
+//   • marriages, engagements and divorces (FAM) → events for both partners
+//   • notes → stories: a note under an event becomes a story on that event, and a person's own
+//     note becomes a story on their birth (or first dated) event, so it shows in the mind map
+//   • facts with no date (a job, a place, other names, sex, photos mentioned, source pages)
+//     → the person's profile note, so nothing in the file is dropped
 //   • source records (SOUR) → sources; a citation under an event backs that event
 // Dates use GEDCOM's own words (ABT, BEF, AFT, BET … AND, EST, CAL), which src/lib/dateInput.ts
 // already understands, so "ABT 1920" glows as a span like any uncertain date.
@@ -17,7 +24,7 @@
 // deeper levels belong to the line above them.
 import type { FuzzyDate } from '../types';
 import { parseDateText } from './dateInput';
-import { newId, type PersonalEvent, type PersonalPerson, type PersonalSource } from './personal';
+import { newId, type PersonalEvent, type PersonalPerson, type PersonalSource, type PersonalStory } from './personal';
 
 /** No death record and born within this many years → treated as living. */
 export const LIVING_YEARS = 100;
@@ -59,50 +66,116 @@ export interface GedcomResult {
   people: PersonalPerson[];
   events: PersonalEvent[];
   sources: PersonalSource[];
+  /** Notes from the file, as stories on the events they belong to. */
+  stories: PersonalStory[];
   /** Plain-English notes about anything skipped (e.g. an unreadable date). */
   skipped: string[];
 }
 
-const INDI_EVENTS: Record<string, { kind: PersonalEvent['kind']; verb: string }> = {
-  BIRT: { kind: 'birth', verb: 'Birth of' },
-  CHR: { kind: 'other', verb: 'Christening of' },
-  BAPM: { kind: 'other', verb: 'Baptism of' },
-  DEAT: { kind: 'death', verb: 'Death of' },
-  BURI: { kind: 'other', verb: 'Burial of' },
-  IMMI: { kind: 'arrival', verb: 'Arrival of' },
-  EMIG: { kind: 'other', verb: 'Emigration of' },
+type Kind = PersonalEvent['kind'];
+
+/** Life events that happen to one person: the river title is "<verb> <name>". */
+const INDI_EVENTS: Record<string, { kind: Kind; verb: string; label: string }> = {
+  BIRT: { kind: 'birth', verb: 'Birth of', label: 'Born' },
+  CHR: { kind: 'other', verb: 'Christening of', label: 'Christened' },
+  BAPM: { kind: 'other', verb: 'Baptism of', label: 'Baptised' },
+  BLES: { kind: 'other', verb: 'Blessing of', label: 'Blessed' },
+  CONF: { kind: 'other', verb: 'Confirmation of', label: 'Confirmed' },
+  BARM: { kind: 'other', verb: 'Bar mitzvah of', label: 'Bar mitzvah' },
+  BASM: { kind: 'other', verb: 'Bat mitzvah of', label: 'Bat mitzvah' },
+  ADOP: { kind: 'other', verb: 'Adoption of', label: 'Adopted' },
+  GRAD: { kind: 'other', verb: 'Graduation of', label: 'Graduated' },
+  ORDN: { kind: 'other', verb: 'Ordination of', label: 'Ordained' },
+  CENS: { kind: 'other', verb: 'Census record of', label: 'Census' },
+  IMMI: { kind: 'arrival', verb: 'Arrival of', label: 'Arrived' },
+  EMIG: { kind: 'other', verb: 'Emigration of', label: 'Emigrated' },
+  NATU: { kind: 'other', verb: 'Naturalisation of', label: 'Naturalised' },
+  RETI: { kind: 'other', verb: 'Retirement of', label: 'Retired' },
+  WILL: { kind: 'other', verb: 'Will of', label: 'Will' },
+  DEAT: { kind: 'death', verb: 'Death of', label: 'Died' },
+  BURI: { kind: 'other', verb: 'Burial of', label: 'Buried' },
+  CREM: { kind: 'other', verb: 'Cremation of', label: 'Cremated' },
+  PROB: { kind: 'other', verb: 'Probate of', label: 'Probate' },
 };
-const FAM_EVENTS: Record<string, { kind: PersonalEvent['kind']; verb: string }> = {
-  MARR: { kind: 'marriage', verb: 'Marriage of' },
-  DIV: { kind: 'divorce', verb: 'Divorce of' },
+/** Facts with a value (a job, a home…). Dated ones go on the river; the rest go in the profile. */
+const INDI_FACTS: Record<string, string> = {
+  OCCU: 'Occupation',
+  RESI: 'Lived',
+  EDUC: 'Education',
+  RELI: 'Religion',
+  TITL: 'Title',
+  NATI: 'Nationality',
+  DSCR: 'Description',
+  PROP: 'Property',
+  EVEN: 'Event',
+  FACT: 'Fact',
 };
+const FAM_EVENTS: Record<string, { kind: Kind; verb: string; label: string }> = {
+  ENGA: { kind: 'other', verb: 'Engagement of', label: 'Engaged' },
+  MARB: { kind: 'other', verb: 'Marriage banns of', label: 'Banns' },
+  MARL: { kind: 'other', verb: 'Marriage licence of', label: 'Marriage licence' },
+  MARC: { kind: 'other', verb: 'Marriage contract of', label: 'Marriage contract' },
+  MARR: { kind: 'marriage', verb: 'Marriage of', label: 'Married' },
+  MARS: { kind: 'other', verb: 'Marriage settlement of', label: 'Marriage settlement' },
+  DIVF: { kind: 'other', verb: 'Divorce filed by', label: 'Divorce filed' },
+  DIV: { kind: 'divorce', verb: 'Divorce of', label: 'Divorced' },
+  ANUL: { kind: 'divorce', verb: 'Annulment of', label: 'Annulled' },
+  EVEN: { kind: 'other', verb: 'Event:', label: 'Event' },
+};
+const SEX: Record<string, string> = { M: 'Male', F: 'Female' };
+
+/** A value that is only GEDCOM's "yes, this happened" marker, not real text. */
+const realValue = (v: string | undefined) => (v && v.toUpperCase() !== 'Y' && !v.startsWith('@') ? v : '');
 
 /**
- * Turn GEDCOM text into people, events and sources for a space (with fresh local ids).
- * `thisYear` decides who counts as living. Nothing is fetched — media files are not imported.
+ * Turn GEDCOM text into people, events, stories and sources for a space (with fresh local ids).
+ * `thisYear` decides who counts as living. Nothing is fetched — media files are not imported,
+ * but their titles are listed in the person's profile so they can be added later.
  */
-export function importGedcom(text: string, thisYear: number): GedcomResult {
+export function importGedcom(text: string, thisYear: number, now = `${thisYear}-01-01T00:00:00.000Z`): GedcomResult {
   const roots = parseGedcomTree(text);
   if (!roots.some((r) => r.tag === 'HEAD') && !roots.some((r) => r.tag === 'INDI')) throw new Error('That doesn’t look like a GEDCOM file (no HEAD or INDI records).');
   const skipped: string[] = [];
 
+  // Shared note records (0 @N1@ NOTE …), which people and events can point at.
+  const noteByXref = new Map(roots.filter((r) => r.tag === 'NOTE' && r.xref).map((r) => [r.xref!, r.value]));
+  const notesOf = (l: Line) =>
+    children(l, 'NOTE')
+      .map((n) => (n.value.startsWith('@') ? noteByXref.get(n.value) ?? '' : n.value).trim())
+      .filter(Boolean);
+
   // Sources first, so events can point at them.
   const sources: PersonalSource[] = [];
-  const sourceByXref = new Map<string, string>();
+  const sourceByXref = new Map<string, PersonalSource>();
   for (const r of roots.filter((x) => x.tag === 'SOUR' && x.xref)) {
-    const id = newId('src');
-    sourceByXref.set(r.xref!, id);
     const year = Number(/\b(\d{4})\b/.exec(child(r, 'PUBL')?.value ?? child(r, 'DATA')?.value ?? '')?.[1]);
-    sources.push({
-      id,
+    const auth = child(r, 'AUTH')?.value;
+    const source: PersonalSource = {
+      id: newId('src'),
       title: child(r, 'TITL')?.value || child(r, 'ABBR')?.value || r.value || 'Untitled source',
       type: 'primary_document',
       ...(Number.isFinite(year) && year > 0 ? { year } : {}),
-      note: [child(r, 'AUTH')?.value && `Author: ${child(r, 'AUTH')!.value}`, child(r, 'PUBL')?.value].filter(Boolean).join(' · ') || undefined,
+      note: [auth && `Author: ${auth}`, child(r, 'PUBL')?.value, ...notesOf(r), child(r, 'TEXT')?.value].filter(Boolean).join(' · ') || undefined,
       gedcomId: r.xref,
-    });
+    };
+    sources.push(source);
+    sourceByXref.set(r.xref!, source);
   }
-  const citations = (l: Line) => children(l, 'SOUR').map((s) => sourceByXref.get(s.value)).filter((x): x is string => !!x);
+  const authorByXref = new Map(roots.filter((r) => r.tag === 'SOUR' && r.xref).map((r) => [r.xref!, child(r, 'AUTH')?.value ?? '']));
+  /** Who a story is "told by": the author of the first cited source, else of the file's first source. */
+  const defaultTeller = [...authorByXref.values()].find(Boolean) || 'Family tree file';
+  const tellerOf = (l: Line) => children(l, 'SOUR').map((s) => authorByXref.get(s.value)).find(Boolean) || defaultTeller;
+
+  const citations = (l: Line) => children(l, 'SOUR').map((s) => sourceByXref.get(s.value)?.id).filter((x): x is string => !!x);
+  /** "Source: Family history, p. 14." for each citation that gives a page. */
+  const pagesOf = (l: Line) =>
+    children(l, 'SOUR')
+      .map((s) => {
+        const page = child(s, 'PAGE')?.value;
+        const title = sourceByXref.get(s.value)?.title;
+        return page ? `${title ? `${title}, ` : ''}${page}` : '';
+      })
+      .filter(Boolean);
 
   /** The date under an event line, or null (with a note) if it can't be read. */
   const dateOf = (l: Line, what: string): FuzzyDate | null => {
@@ -112,46 +185,123 @@ export function importGedcom(text: string, thisYear: number): GedcomResult {
     if (!d) skipped.push(`${what}: couldn’t read the date “${raw}”.`);
     return d;
   };
-  const place = (l: Line) => child(l, 'PLAC')?.value;
+  const place = (l: Line) => child(l, 'PLAC')?.value || child(l, 'ADDR')?.value || undefined;
+  /** Place, age, cause, agency and source pages, as one short line. */
+  const detailsOf = (l: Line, extra: string[] = []) =>
+    [
+      ...extra.map((x) => (/[.!?]$/.test(x) ? x : `${x}.`)),
+      place(l) && `At ${place(l)}.`,
+      child(l, 'AGE')?.value && `Aged ${child(l, 'AGE')!.value}.`,
+      child(l, 'CAUS')?.value && `Cause: ${child(l, 'CAUS')!.value}.`,
+      child(l, 'AGNC')?.value && `By: ${child(l, 'AGNC')!.value}.`,
+      ...pagesOf(l).map((p) => `Source: ${p}.`),
+    ]
+      .filter(Boolean)
+      .join(' ');
 
   const people: PersonalPerson[] = [];
-  const personByXref = new Map<string, PersonalPerson>();
   const events: PersonalEvent[] = [];
+  const stories: PersonalStory[] = [];
+  const personByXref = new Map<string, PersonalPerson>();
+  const profileOf = new Map<string, string[]>(); // person id → profile lines
+  const addProfile = (id: string, line: string) => profileOf.set(id, [...(profileOf.get(id) ?? []), line]);
+  const story = (eventId: string, text: string, l: Line) =>
+    stories.push({ id: newId('story'), eventId, text, toldBy: tellerOf(l), recordedAt: now });
+
+  /** One event line → an event (if dated) plus stories from its notes; otherwise a profile line. */
+  const addEvent = (l: Line, title: string, kind: Kind, peopleIds: string[], profileLine: string, gedcomId?: string, extra: string[] = []) => {
+    const date = dateOf(l, title);
+    const notes = notesOf(l);
+    if (!date) {
+      const bits = [profileLine, place(l) && `at ${place(l)}`, child(l, 'DATE')?.value && `(${child(l, 'DATE')!.value})`, ...pagesOf(l).map((p) => `[${p}]`)].filter(Boolean).join(' ');
+      for (const id of peopleIds) {
+        addProfile(id, bits);
+        for (const n of notes) addProfile(id, n);
+      }
+      return null;
+    }
+    const ev: PersonalEvent = {
+      id: newId('event'),
+      title,
+      date,
+      summary: detailsOf(l, extra),
+      ...(place(l) ? { place: place(l) } : {}),
+      peopleIds,
+      sourceIds: date.sources,
+      kind,
+      ...(gedcomId ? { gedcomId } : {}),
+    };
+    events.push(ev);
+    for (const n of notes) story(ev.id, n, l);
+    return ev;
+  };
 
   for (const r of roots.filter((x) => x.tag === 'INDI' && x.xref)) {
-    const name = cleanName(child(r, 'NAME')?.value ?? '');
+    const names = children(r, 'NAME');
+    const name = cleanName(names[0]?.value ?? '');
     const person: PersonalPerson = { id: newId('person'), name, gedcomId: r.xref };
-    for (const [tag, info] of Object.entries(INDI_EVENTS)) {
-      const ev = child(r, tag);
-      if (!ev) continue;
-      const date = dateOf(ev, `${info.verb} ${name}`);
-      if (tag === 'BIRT' && date) person.born = date;
-      if (tag === 'DEAT' && date) person.died = date;
-      if (!date) {
-        if (!child(ev, 'DATE')) skipped.push(`${info.verb} ${name}: no date, so it isn’t on the river.`);
-        continue;
+    const first: PersonalEvent[] = [];
+
+    // Other names, nicknames and sex go to the profile.
+    const others = [
+      ...names.slice(1).map((n) => cleanName(n.value)),
+      ...names.flatMap((n) => [...children(n, 'NICK'), ...children(n, 'ALIA')].map((x) => x.value)),
+      ...children(r, 'ALIA').map((x) => realValue(x.value)),
+    ].filter((x) => x && x !== name);
+    if (others.length) addProfile(person.id, `Also known as: ${[...new Set(others)].join(', ')}`);
+    const sex = SEX[child(r, 'SEX')?.value?.toUpperCase() ?? ''];
+    if (sex) addProfile(person.id, `Sex: ${sex}`);
+
+    for (const l of r.children) {
+      const vital = INDI_EVENTS[l.tag];
+      const fact = INDI_FACTS[l.tag];
+      if (vital) {
+        const ev = addEvent(l, `${vital.verb} ${name}`, vital.kind, [person.id], vital.label, r.xref, [realValue(l.value)].filter(Boolean));
+        if (ev) {
+          if (l.tag === 'BIRT' && !person.born) person.born = ev.date;
+          if (l.tag === 'DEAT' && !person.died) person.died = ev.date;
+          first.push(ev);
+        } else if (!child(l, 'DATE')) {
+          skipped.push(`${vital.verb} ${name}: no date, so it isn’t on the river (kept in their profile).`);
+        }
+      } else if (fact) {
+        const type = child(l, 'TYPE')?.value;
+        const value = realValue(l.value);
+        const label = type || fact;
+        const title =
+          l.tag === 'OCCU' && value ? `${name} works as ${value}`
+          : l.tag === 'RESI' ? `${name} lives at ${value || place(l) || 'a new home'}`
+          : l.tag === 'EVEN' || l.tag === 'FACT' ? `${label}: ${name}`
+          : `${label} of ${name}${value ? `: ${value}` : ''}`;
+        const extra = (l.tag === 'EVEN' || l.tag === 'FACT') && value ? [value] : [];
+        const ev = addEvent(l, title, 'other', [person.id], `${label}${value ? `: ${value}` : ''}`, r.xref, extra);
+        if (ev) first.push(ev);
       }
-      events.push({
-        id: newId('event'),
-        title: `${info.verb} ${name}`,
-        date,
-        summary: [place(ev) && `At ${place(ev)}.`, child(ev, 'NOTE')?.value].filter(Boolean).join(' '),
-        peopleIds: [person.id],
-        sourceIds: date.sources,
-        kind: info.kind,
-        gedcomId: r.xref,
-      });
     }
+
+    // Source pages cited on the person, and photos or documents the file mentions.
+    const pages = pagesOf(r);
+    if (pages.length) addProfile(person.id, `Sources: ${pages.join('; ')}`);
+    const media = children(r, 'OBJE')
+      .map((o) => child(o, 'TITL')?.value || child(child(o, 'FILE') ?? o, 'TITL')?.value || child(o, 'FILE')?.value || '')
+      .filter(Boolean);
+    if (media.length) addProfile(person.id, `Photos and documents mentioned: ${media.join('; ')}`);
+
+    // The person's own notes: in their profile, and as stories on their birth (or first) event.
+    const notes = notesOf(r);
+    const anchor = first.find((e) => e.kind === 'birth') ?? [...first].sort((a, b) => a.date.best - b.date.best)[0];
+    if (anchor) for (const n of notes) story(anchor.id, n, r);
+    person.note = [...(profileOf.get(person.id) ?? []), ...notes].join('\n') || undefined;
+    profileOf.delete(person.id);
+
     const died = !!child(r, 'DEAT');
     person.living = !died && (!person.born || person.born.latest > thisYear - LIVING_YEARS);
-    const note = child(r, 'NOTE')?.value;
-    if (note && !note.startsWith('@')) person.note = note;
     people.push(person);
     personByXref.set(r.xref!, person);
   }
 
   for (const r of roots.filter((x) => x.tag === 'FAM')) {
-    const partners = ['HUSB', 'WIFE'].map((t) => personByXref.get(child(r, t)?.value ?? '')).filter((p): p is PersonalPerson => !!p);
+    const partners = ['HUSB', 'WIFE'].flatMap((t) => children(r, t)).map((c) => personByXref.get(c.value ?? '')).filter((p): p is PersonalPerson => !!p);
     // Children of this family get its partners as their parents, so their lifelines branch off.
     for (const c of children(r, 'CHIL')) {
       const kid = personByXref.get(c.value ?? '');
@@ -159,25 +309,34 @@ export function importGedcom(text: string, thisYear: number): GedcomResult {
     }
     if (!partners.length) continue;
     const names = partners.map((p) => p.name).join(' and ');
-    for (const [tag, info] of Object.entries(FAM_EVENTS)) {
-      const ev = child(r, tag);
-      if (!ev) continue;
-      const date = dateOf(ev, `${info.verb} ${names}`);
+    const ids = partners.map((p) => p.id);
+    const famEvents: PersonalEvent[] = [];
+    for (const l of r.children) {
+      const info = FAM_EVENTS[l.tag];
+      if (!info) continue;
+      const type = child(l, 'TYPE')?.value;
+      const title = l.tag === 'EVEN' ? `${type || realValue(l.value) || 'Event'}: ${names}` : `${info.verb} ${names}`;
+      const partnerLine = (p: PersonalPerson) => `${info.label}${partners.length > 1 ? ` (with ${partners.filter((x) => x !== p).map((x) => x.name).join(', ')})` : ''}`;
+      const date = child(l, 'DATE');
       if (!date) {
-        if (!child(ev, 'DATE')) skipped.push(`${info.verb} ${names}: no date, so it isn’t on the river.`);
+        // Undated: one profile line per partner, naming the other.
+        for (const p of partners) {
+          const bits = [partnerLine(p), place(l) && `at ${place(l)}`, ...pagesOf(l).map((x) => `[${x}]`)].filter(Boolean).join(' ');
+          p.note = [p.note, bits, ...notesOf(l)].filter(Boolean).join('\n');
+        }
+        skipped.push(`${info.verb} ${names}: no date, so it isn’t on the river (kept in their profiles).`);
         continue;
       }
-      events.push({
-        id: newId('event'),
-        title: `${info.verb} ${names}`,
-        date,
-        summary: place(ev) ? `At ${place(ev)}.` : '',
-        peopleIds: partners.map((p) => p.id),
-        sourceIds: date.sources,
-        kind: info.kind,
-        gedcomId: r.xref,
-      });
+      const ev = addEvent(l, title, info.kind, ids, info.label, r.xref);
+      if (ev) famEvents.push(ev);
+    }
+    // Notes on the family itself: stories on the marriage (or first family event), else in profiles.
+    const famNotes = notesOf(r);
+    const anchor = famEvents.find((e) => e.kind === 'marriage') ?? famEvents[0];
+    for (const n of famNotes) {
+      if (anchor) story(anchor.id, n, r);
+      else for (const p of partners) p.note = [p.note, n].filter(Boolean).join('\n');
     }
   }
-  return { people, events, sources, skipped };
+  return { people, events, sources, stories, skipped };
 }
