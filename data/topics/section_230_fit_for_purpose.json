@@ -74,7 +74,7 @@
         "id": "claimant_mary_anne_franks",
         "name": "Mary Anne Franks",
         "kind": "person",
-        "description": "Law professor (University of Miami at publication) and President of the Cyber Civil Rights Initiative, per the article's author note. CCRI (EIN 46-3513193) 2025 figures per ProPublica: revenue $568k, expenses $612k (propublica_ccri)",
+        "description": "Law professor (University of Miami at publication) and President of the Cyber Civil Rights Initiative, per the article's author note. CCRI (EIN 46-3513193) 2025 figures per ProPublica: revenue $568k, expenses $612k (propublica_ccri). CCRI is a Pershing Square Philanthropies grantee since 2022, amount not shown (src_s230d2_pershing_ccri)",
         "source": "src_citron_franks_speech_machine"
       },
       "steelman": "Online platforms host conduct as well as speech, so blanket immunity treats harassment and other unlawful activity as protected expression without examining it.",
@@ -197,6 +197,13 @@
           "direction": "for",
           "relevance": 0.7,
           "note": "Graham: 'It is past time to allow those who have been harmed' to sue. (release of 18 Dec 2025)"
+        },
+        {
+          "id": "claim_230_repeal_ev8",
+          "sourceId": "src_s230d2_hr7045_text",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "H.R. 7045 (13 Jan 2026) would repeal Section 230 outright, effective on enactment: the repeal position has legislative backing in 2026. (Sec. 2)"
         }
       ]
     },
@@ -207,7 +214,7 @@
         "id": "claimant_eric_goldman",
         "name": "Eric Goldman",
         "kind": "person",
-        "description": "Law professor, Santa Clara University School of Law",
+        "description": "Law professor, Santa Clara University School of Law; Director/Co-Director since 2006 of its High Tech Law Institute, renamed the Datta Center for High Tech Law. Funding context: his CV (src_s230d2_goldman_cv_2026, self-reported) lists $150,000 grants from the John S. and James L. Knight Foundation in 2019 and 2022 (purposes not stated).",
         "source": "src_goldman_2019"
       },
       "madeAt": "2019",
@@ -241,6 +248,20 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "DOJ proposed a 'legislative package to reform Section 230'. (page introduction)"
+        },
+        {
+          "id": "claim_230_keep_ev5",
+          "sourceId": "src_s230d2_goldman_ardia_blog_2010",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Goldman's own blog quotes Ardia (p. 108): many intermediaries likely would not have faced common-law liability anyway, so 'one might question whether section 230 is necessary.' (para. 6)"
+        },
+        {
+          "id": "claim_230_keep_ev6",
+          "sourceId": "src_s230d2_ia_review_2020",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Industry-funded review of 516 decisions: Section 230 the primary basis in only 42 percent; relied on by users, newspapers, libraries and small forums. (Executive Summary)"
         }
       ]
     },
@@ -251,7 +272,7 @@
         "id": "claimant_electronic_frontier_foundation",
         "name": "Electronic Frontier Foundation",
         "kind": "institution",
-        "description": "US digital-rights nonprofit that litigates and lobbies to keep Section 230. Donor-funded; its funding was not checked on an opened page.",
+        "description": "US digital-rights nonprofit that litigates and lobbies to keep Section 230. Donor-funded; its 2025 annual report (src_s230d2_eff_ar_2025) thanks the Ford Foundation, Filecoin Foundation for the Decentralized Web, Kaphan Foundation and Alfred P. Sloan Foundation (dollar figures not checked on a rendered page).",
         "source": "eff_sunset_2024"
       },
       "madeAt": "2024-05-20",
@@ -431,6 +452,20 @@
           "direction": "for",
           "relevance": 0.5,
           "note": "Advocacy source with an industry stake. Its factual premises need independent scholarly support before they are relied on. (Opening paragraphs on 'weaponized liability')"
+        },
+        {
+          "id": "claim_netchoice_230_firewall_ev2",
+          "sourceId": "src_s230d2_ia_review_2020",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Moderation is mostly protected through 230(c)(1); only 19 opinions focused on 230(c)(2). (finding 6; industry-funded)"
+        },
+        {
+          "id": "claim_netchoice_230_firewall_ev3",
+          "sourceId": "src_s230d2_ccia_2024_statement",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "CCIA (21 May 2024): content moderation decisions 'would be devastated by a total repeal of the law' (industry trade association; advocacy statement). (paras 2-4)"
         }
       ]
     },
@@ -456,6 +491,95 @@
           "direction": "for",
           "relevance": 0.6,
           "note": "Primary statement of the sponsor's rationale; not evidence that the mechanism works. (Blumenthal quote; background section ('two years after the date of enactment'))"
+        }
+      ]
+    },
+    {
+      "id": "s230d2_claim_ardia_not_free_pass",
+      "parentClaimId": "claim_230_keep",
+      "stance": "refines",
+      "text": "Section 230 has largely protected intermediaries from liability for third-party speech but has not been the free pass proponents claim and critics lament: across 184 decisions (1996-2009), more than a third of claims survived a section 230 defense.",
+      "claimant": {
+        "id": "claimant_david_s_ardia",
+        "name": "David S. Ardia",
+        "kind": "person",
+        "description": "Media law scholar; directed the Citizen Media Law Project (later Digital Media Law Project) at Harvard's Berkman Center.",
+        "source": "src_s230d2_dmlp_ardia"
+      },
+      "madeAt": 2010,
+      "steelman": "A full count of decisions shows intermediaries still lose some claims and pay litigation costs; per the opened abstract, it took courts 'on average, nearly a year' to rule on 230 defenses. So the immunity is strong but not absolute, and reform debates overstate its breadth.",
+      "falsifiableBy": "A replication coding all section 230 decisions over the same period that finds claims survived in far fewer than a third of cases, or a later dataset showing near-total defendant success.",
+      "evidence": [
+        {
+          "id": "s230d2_claim_ardia_not_free_pass_ev1",
+          "sourceId": "src_s230d2_dmlp_ardia",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'More than a third of the claims at issue in the cases survived a section 230 defense.' 184 decisions, Feb 8 1996 to Sep 30 2009. (abstract quoted on page)"
+        },
+        {
+          "id": "s230d2_claim_ardia_not_free_pass_ev2",
+          "sourceId": "src_s230d2_goldman_ardia_blog_2010",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Goldman, who otherwise defends 230, reports defendants win 'only about 2/3 of the time' and calls the article a must-read, though he is 'not completely sold on its conclusions'. (paras 3-6)"
+        }
+      ]
+    },
+    {
+      "id": "s230d2_claim_ia_230_measured",
+      "parentClaimId": "claim_230_keep",
+      "stance": "supports",
+      "text": "Section 230 is applied carefully rather than as blanket immunity: in an industry review of 516 decisions it was the primary basis for decision in only 42 percent, and courts dismissed claims on other grounds in 28 percent.",
+      "claimant": {
+        "id": "claimant_internet_association_elizabeth_banker",
+        "name": "Internet Association (Elizabeth Banker)",
+        "kind": "institution",
+        "description": "Internet-industry trade association funded by member companies; the white paper was authored by Elizabeth Banker. Industry-funded.",
+        "source": "src_s230d2_ia_review_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Headline cases distort the picture: a broad sample shows users, newspapers, libraries and small forums rely on 230, courts require discovery when platform involvement in the content is disputed, and many claims fail on the merits anyway.",
+      "falsifiableBy": "An independent, complete coding of the same decisions showing 230 was dispositive in a substantially higher share, or that the 516-decision sample was unrepresentative.",
+      "evidence": [
+        {
+          "id": "s230d2_claim_ia_230_measured_ev1",
+          "sourceId": "src_s230d2_ia_review_2020",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "516 decisions; 42 percent primary basis; 28 percent dismissed without 230; 43 percent defamation; only 19 opinions on 230(c)(2). Industry-funded internal review the paper calls 'far from perfect'. (Executive Summary, findings 2-4 and 6)"
+        },
+        {
+          "id": "s230d2_claim_ia_230_measured_ev2",
+          "sourceId": "src_s230d2_dmlp_ardia",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Independent 2010 academic study likewise found more than a third of claims survived a 230 defense, consistent with non-blanket application. (abstract)"
+        }
+      ]
+    },
+    {
+      "id": "s230d2_claim_ccia_repeal_devastates",
+      "parentClaimId": "claim_netchoice_230_firewall",
+      "stance": "supports",
+      "text": "A total repeal or sunset of Section 230 would devastate content moderation and make online communities more dangerous and less trustworthy.",
+      "claimant": {
+        "id": "claimant_computer_communications_industry_association_matt_schruers_p",
+        "name": "Computer & Communications Industry Association (Matt Schruers, President and CEO)",
+        "kind": "institution",
+        "description": "Technology-industry trade association funded by member companies. Industry-funded.",
+        "source": "src_s230d2_ccia_2024_statement"
+      },
+      "madeAt": 2024,
+      "steelman": "Section 230 lets services both host and remove user content without publisher liability; without it, trust and safety teams lose the legal certainty that lets them moderate, whatever policymakers think of current moderation.",
+      "falsifiableBy": "Evidence after a repeal or a sector-specific carve-out (e.g., FOSTA) that moderation effort and user safety held steady or improved.",
+      "evidence": [
+        {
+          "id": "s230d2_claim_ccia_repeal_devastates_ev1",
+          "sourceId": "src_s230d2_ccia_2024_statement",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Content moderation decisions 'would be devastated by a total repeal of the law'; Schruers quote. Advocacy statement, not evidence of effects. (paras 2-4)"
         }
       ]
     }
