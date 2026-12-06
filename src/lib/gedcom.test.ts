@@ -168,7 +168,8 @@ describe('rich import for the mind map', () => {
 
   it('keeps undated facts, other names, photos and pages in the profile', () => {
     expect(bill.note).toContain('Also known as: William Exampel, Bill');
-    expect(bill.note).toContain('Sex: Male');
+    expect(bill.sex).toBe('M');
+    expect(bill.note ?? '').not.toContain('Sex:');
     expect(bill.note).toContain('Occupation: Publican');
     expect(bill.note).toContain('Lived at Goulburn');
     expect(bill.note).toContain('Photos and documents mentioned: Portrait, about 1860');

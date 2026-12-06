@@ -31,6 +31,10 @@ import { Breadcrumb, OverviewBar, ScaleBar } from './components/TimeNav';
 import { SearchBar } from './components/SearchBar';
 import { SpacesPanel } from './components/SpacesPanel';
 import { SuggestEvent } from './components/SuggestEvent';
+import { PersonPanel } from './components/PersonPanel';
+import { buildWorldIndex } from './lib/familyLinks';
+import { dateWords } from './lib/familyResearch';
+import { suggestionFromFamily, type SuggestInput } from './lib/suggest';
 import { BusinessForm } from './components/BusinessForm';
 import { BusinessPanel } from './components/BusinessPanel';
 import { ownRiver } from './lib/business';
@@ -99,6 +103,7 @@ export default function App() {
   const linesOn = lines.prefs.order.filter((f) => !lines.prefs.hidden.includes(f)).length;
   const [linesOpen, setLinesOpen] = useState(false);
   const [spacesOpen, setSpacesOpen] = useState(false);
+  const [suggestInitial, setSuggestInitial] = useState<Partial<SuggestInput> | undefined>(undefined);
   // Where the My rivers drawer opens: a space and one of its Add forms (null = the list).
   const [spacesStart, setSpacesStart] = useState<{ spaceId: string; add?: 'event' | 'person' | 'source' | 'resource' } | null>(null);
   const [suggestOpen, setSuggestOpen] = useState(false);
@@ -157,6 +162,15 @@ export default function App() {
   const bulk = useBulkData(onScreen, worldIds);
   const withBulk = useMemo(() => mergeDatasets(world, bulk.data), [world, bulk.data]);
   const data = useMemo(() => withSpaces(withBulk, personal.spaces), [withBulk, personal.spaces]);
+  // The family tools' index of public-river events: built only once a family river or a person's
+  // page asks for it, from the curated events plus the search list of every imported one.
+  const [worldWanted, setWorldWanted] = useState(false);
+  const familyWorld = useMemo(
+    () => (worldWanted ? buildWorldIndex(world.events, bulk.searchRows ?? []) : null),
+    [worldWanted, world.events, bulk.searchRows],
+  );
+  const loadSearch = bulk.loadSearch;
+  const needWorld = useCallback(() => { setWorldWanted(true); loadSearch(); }, [loadSearch]);
   // What the river draws: only a search's results (on every line), or everything on the lines
   // that are showing. Hidden lines are still searched and still open in claim maps.
   const offRiver = useMemo(() => new Set<Field>(lines.prefs.order.filter((f) => !shownFields.includes(f))), [lines.prefs, shownFields]);
@@ -176,6 +190,14 @@ export default function App() {
   const [selected, setSelected] = useState<string | null>(null); // the selected bubble on the main river
   const [path, setPath] = useState<Focus[] | null>(null); // open claim map breadcrumb, or null = river
   const [panel, setPanel] = useState<PanelTarget | null>(null); // open source/entity panel
+  /** A panel target that is a person in one of your family rivers opens their page instead. */
+  const personOf = (t: PanelTarget) => {
+    if (t.kind !== 'entity') return null;
+    const p = parsePid(t.id);
+    const space = p && personal.spaces.find((s) => s.id === p.spaceId);
+    return space && space.people.some((x) => x.id === p!.localId && !x.archived) ? { space, personId: p!.localId } : null;
+  };
+  useEffect(() => { if (panel && parsePid(panel.id)) needWorld(); }, [panel]); // eslint-disable-line react-hooks/exhaustive-deps
   const [highlight, setHighlight] = useState<string>(); // event/entity to make glow after a jump
   const [showImported, setShowImported] = useState(true);
   const importedCount = useMemo(() => data.events.filter((e) => e.provenance?.importedFrom === 'wikidata').length, [data.events]);
@@ -446,6 +468,17 @@ export default function App() {
       onPick(pendingPick);
     }
   }, [pendingPick, data, onPick]);
+
+  /** Fly to a public-river event picked in the family tools (loading its tile first if needed). */
+  const goToWorld = useCallback((id: string) => {
+    setSpacesOpen(false);
+    const ev = data.events.find((e) => e.id === id);
+    if (ev) { setPanel(null); revealLine(ev.field, id); flyToEvent(id); return; }
+    const row = bulk.searchRows?.find((r) => r[0] === id);
+    if (!row) return;
+    const [, title, kind, field, y, tile] = row;
+    onPick({ kind: kind === 'event' ? 'event' : 'entity', id, title, detail: '', field, date: { earliest: y, latest: y + 1, best: y + 0.5, precision: 'year', method: 'documented', sources: [] }, score: 0, tile });
+  }, [data, bulk.searchRows, onPick, flyToEvent, revealLine]);
 
   /** Open a search's results as their own river, spread over their span, starting at the oldest.
    *  `back` is where ✕ Close returns to (the full river at the current year if not given). */
@@ -762,6 +795,10 @@ export default function App() {
           onRemove={personal.remove}
           onShowEvent={setShowPending}
           onGoToLane={(id) => { setLaneFocus(id); if (mobile) setSpacesOpen(false); }}
+          world={familyWorld}
+          onNeedWorld={needWorld}
+          onOpenPerson={(spaceId, personId) => { setSpacesOpen(false); setPanel({ kind: 'entity', id: pid(spaceId, personId) }); }}
+          onGoToWorld={goToWorld}
           onClose={() => setSpacesOpen(false)}
         />
       )}
@@ -781,7 +818,7 @@ export default function App() {
         />
       )}
 
-      {suggestOpen && !path && <SuggestEvent onClose={() => setSuggestOpen(false)} onOpenSpaces={() => openSpaces()} />}
+      {suggestOpen && !path && <SuggestEvent key={suggestInitial?.title ?? ''} initial={suggestInitial} onClose={() => { setSuggestOpen(false); setSuggestInitial(undefined); }} onOpenSpaces={() => openSpaces()} />}
       {businessFormOpen && !path && <BusinessForm onClose={() => setBusinessFormOpen(false)} />}
       {leaving !== null && resultsRiver && !path && (
         <div className="leave-dim" role="presentation">
@@ -810,7 +847,30 @@ export default function App() {
         );
       })()}
 
-      {panel && (
+      {panel && personOf(panel) && (() => {
+        const { space, personId } = personOf(panel)!;
+        return (
+          <PersonPanel
+            key={panel.id}
+            space={space}
+            personId={personId}
+            world={familyWorld}
+            onUpdate={(fn) => personal.update(space.id, fn)}
+            onOpenPerson={(id) => setPanel({ kind: 'entity', id: pid(space.id, id) })}
+            onShowEvent={(id) => { setPanel(null); setShowPending(id); }}
+            onGoToWorld={(id) => { setPanel(null); goToWorld(id); }}
+            onSuggestWorld={(ev) => {
+              setPanel(null);
+              setSuggestInitial(suggestionFromFamily(ev, space.people, space.sources, dateWords(ev.date)));
+              setSpacesOpen(false); setBusinessFormOpen(false); setLinesOpen(false);
+              setSuggestOpen(true);
+            }}
+            onBack={() => { setPanel(null); openSpaces({ spaceId: space.id }); }}
+            onClose={() => setPanel(null)}
+          />
+        );
+      })()}
+      {panel && !personOf(panel) && (
         <SourcePanel data={data} target={panel} onOpen={setPanel} onJump={(id) => { setPanel(null); jumpToEntity(id); }} onClose={() => setPanel(null)} />
       )}
     </div>

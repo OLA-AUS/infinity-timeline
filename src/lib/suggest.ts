@@ -126,3 +126,35 @@ export function buildSuggestion(input: SuggestInput): Suggestion {
   const q = new URLSearchParams({ title: `Event suggestion: ${title || '(untitled)'}`, body, labels: 'event-suggestion' });
   return { errors, eventId, sourceId, eventFile, sourceFile, event, source, issueUrl: `https://github.com/${REPO}/issues/new?${q.toString()}` };
 }
+
+/**
+ * Pre-fill "Suggest a world event" from an event in a family space (a shipwreck, a school
+ * opening, a flood that the family records): its words, date and first source. Living people's
+ * names are replaced with "a family member", and nothing is sent: the person still sees and
+ * edits everything before choosing to post it.
+ */
+export function suggestionFromFamily(
+  ev: { title: string; summary: string; place?: string; date: import('../types').FuzzyDate; sourceIds: string[]; peopleIds: string[] },
+  people: { id: string; name: string; living?: boolean }[],
+  sources: { id: string; title: string; type: string; year?: number; url?: string }[],
+  dateText: string,
+): Partial<SuggestInput> {
+  let title = ev.title;
+  let summary = [ev.summary, ev.place && `Place: ${ev.place}.`].filter(Boolean).join(' ');
+  for (const p of people) {
+    if (!p.living || !p.name.trim()) continue;
+    const re = new RegExp(p.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi');
+    title = title.replace(re, 'a family member');
+    summary = summary.replace(re, 'a family member');
+  }
+  const src = sources.find((s) => ev.sourceIds.includes(s.id));
+  const type = SOURCE_TYPES.some((t) => t.type === src?.type) ? (src!.type as SuggestSourceType) : 'book';
+  return {
+    title,
+    when: dateText,
+    summary,
+    field: 'culture',
+    ...(src ? { sourceTitle: src.title, sourceType: type, ...(src.year ? { sourceYear: String(src.year) } : {}), ...(src.url ? { sourceUrl: src.url } : {}) } : {}),
+    why: 'From a family history. Please check the source; it may be a family record rather than a published one.',
+  };
+}
