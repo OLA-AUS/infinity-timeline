@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iraq_coalition_timeline_statement_2024",
+  "title": "US–Iraq joint statement on ending coalition mission",
+  "summary": "Xinhua reports that a September 2024 Iraq–US joint statement set a timetable to end the coalition's mission in Iraq.",
+  "field": "politics",
+  "date": {
+    "earliest": 2024.666667,
+    "latest": 2024.748634,
+    "best": 2024.70765,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_us_xinhua_coalition2026"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "us_iraq_coalition_mission_end_2026",
+      "type": "led_to",
+      "note": "The mission ended under the 2024 timetable.",
+      "sources": [
+        "src_us_xinhua_coalition2026"
+      ]
+    }
+  ],
+  "place": "Washington / Baghdad",
+  "dateNote": "Per the enricher (State Dept media note, NOT OPENED), the statement was dated 27 Sep 2024. It concludes the coalition's mission in Iraq 'no later than the end of September 2025'; the Syria mission run from Iraq continues 'until September 2026'.",
+  "tags": [
+    "coalition",
+    "withdrawal"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

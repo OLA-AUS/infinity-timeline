@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iraq_kuwait_invasion_1990",
+  "title": "Iraq invades Kuwait",
+  "summary": "Iraq invaded Kuwait about a week after the Glaspie meeting, citing Kuwaiti over-production and slant drilling into Rumaila.",
+  "field": "politics",
+  "date": {
+    "earliest": 1990.580822,
+    "latest": 1990.665753,
+    "best": 1990.623288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_us_wsws_glaspie2011"
+    ]
+  },
+  "topicIds": [
+    "us_topic_iraq_us_support"
+  ],
+  "links": [
+    {
+      "to": "us_iraq_nayirah_testimony_1990",
+      "type": "led_to",
+      "note": "The testimony concerned the occupation.",
+      "sources": [
+        "src_us_democracynow_nayirah2003"
+      ]
+    },
+    {
+      "to": "us_iraq_gulf_war_1991",
+      "type": "led_to",
+      "note": "US-led intervention.",
+      "sources": [
+        "src_us_wsws_glaspie2011"
+      ]
+    }
+  ],
+  "place": "Kuwait",
+  "dateNote": "2 Aug and UNSCR 660/661 NOT OPENED.",
+  "tags": [
+    "iraq",
+    "kuwait"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06",
+    "qid": "Q856650"
+  }
+}

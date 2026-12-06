@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iraq_isis_seizure_2014",
+  "title": "IS seizes large parts of Iraq; coalition formed",
+  "summary": "Xinhua: the US-led coalition formed in 2014 after IS seized large swathes of Iraq and Syria.",
+  "field": "politics",
+  "date": {
+    "earliest": 2014,
+    "latest": 2015,
+    "best": 2014.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_us_xinhua_coalition2026"
+    ]
+  },
+  "topicIds": [
+    "us_topic_iraq_after_2003"
+  ],
+  "links": [
+    {
+      "to": "us_iraq_isis_territorial_defeat_2017",
+      "type": "led_to",
+      "note": "Coalition-backed campaign.",
+      "sources": [
+        "src_us_xinhua_coalition2026"
+      ]
+    }
+  ],
+  "place": "Iraq",
+  "dateNote": "Mosul, 10 Jun 2014 NOT OPENED.",
+  "tags": [
+    "isis"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iraq_annan_illegal_2004",
+  "title": "Annan calls the Iraq invasion illegal under the UN Charter",
+  "summary": "In a BBC World Service interview, UN Secretary-General Kofi Annan said the invasion was not in conformity with the UN Charter and, from the Charter's point of view, illegal. The UK and Australian governments rejected his view.",
+  "field": "politics",
+  "date": {
+    "earliest": 2004.704918,
+    "latest": 2004.710383,
+    "best": 2004.70765,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_rferl_annan2004"
+    ]
+  },
+  "topicIds": [
+    "us_topic_iraq_legality"
+  ],
+  "place": "New York / London",
+  "dateNote": "Broadcast on the night of Wed 15 Sep 2004; reported 16 Sep.",
+  "tags": [
+    "iraq",
+    "legality",
+    "un"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  },
+  "links": [
+    {
+      "to": "cg_iraq_invasion_2003",
+      "type": "response_to",
+      "note": "Annan's view on the invasion's legality.",
+      "sources": [
+        "src_us_rferl_annan2004"
+      ]
+    }
+  ]
+}

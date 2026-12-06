@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iraq_isis_territorial_defeat_2017",
+  "title": "IS territorial control in Iraq ends",
+  "summary": "Xinhua: coalition-backed Iraqi forces ended IS's territorial presence in Iraq in 2017.",
+  "field": "politics",
+  "date": {
+    "earliest": 2017,
+    "latest": 2018,
+    "best": 2017.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_us_xinhua_coalition2026"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "us_iraq_parliament_troops_vote_2020",
+      "type": "led_to",
+      "note": "The resolution cites 'the achievement of victory'; the trigger was the Soleimani strike.",
+      "sources": [
+        "src_us_aljazeera_iraqvote2020"
+      ]
+    }
+  ],
+  "place": "Iraq",
+  "dateNote": "9 Dec 2017 declaration NOT OPENED.",
+  "tags": [
+    "isis"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

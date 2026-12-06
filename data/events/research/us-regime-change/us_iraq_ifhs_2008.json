@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iraq_ifhs_2008",
+  "title": "IFHS (WHO and Iraqi ministries) estimate",
+  "summary": "Nature reported the IFHS estimate of 151,000 violent deaths. According to the NEJM paper (NOT OPENED), the 95% uncertainty range is 104,000 to 223,000 for March 2003 to June 2006, from 9,345 households.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2008.021858,
+    "latest": 2008.02459,
+    "best": 2008.023224,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_nature_ifhs2008"
+    ]
+  },
+  "topicIds": [
+    "us_topic_iraq_after_2003"
+  ],
+  "place": "Geneva / Baghdad",
+  "dateNote": "NEJM doi 10.1056/NEJMsa0707782 NOT OPENED.",
+  "tags": [
+    "mortality",
+    "who"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

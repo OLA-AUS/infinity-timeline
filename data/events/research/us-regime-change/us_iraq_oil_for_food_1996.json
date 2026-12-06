@@ -1,0 +1,49 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iraq_oil_for_food_1996",
+  "title": "UN Oil-for-Food Programme",
+  "summary": "The $64 billion programme ran from 1996 to 2003. Russian companies accounted for about 30 percent of oil sales (about $19.3 billion) per the Al Jazeera report; CNN, citing the Volcker inquiry, gives the same share.",
+  "field": "economics",
+  "date": {
+    "earliest": 1996,
+    "latest": 1997,
+    "best": 1996.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_us_aljazeera_volcker2005"
+    ]
+  },
+  "end": {
+    "earliest": 2003,
+    "latest": 2004,
+    "best": 2003.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_us_aljazeera_volcker2005"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "us_iraq_volcker_report_2005",
+      "type": "led_to",
+      "note": "Manipulation investigated.",
+      "sources": [
+        "src_us_aljazeera_volcker2005"
+      ]
+    }
+  ],
+  "place": "Iraq / UN",
+  "dateNote": "UNSCR 986 (14 Apr 1995) NOT OPENED.",
+  "tags": [
+    "sanctions",
+    "un"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

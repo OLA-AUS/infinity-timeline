@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iraq_coalition_mission_end_2026",
+  "title": "Iraq announces end of coalition mission",
+  "summary": "PM Ali al-Zaidi announced the end of the anti-IS coalition mission on 'Sovereignty Day'. Adviser Qasim al-Araji described a transition to bilateral ties.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.745205,
+    "latest": 2026.747945,
+    "best": 2026.746575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_xinhua_coalition2026"
+    ]
+  },
+  "topicIds": [
+    "us_topic_iraq_after_2003"
+  ],
+  "place": "Baghdad",
+  "tags": [
+    "coalition",
+    "sovereignty"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

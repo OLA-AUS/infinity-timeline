@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iraq_parliament_troops_vote_2020",
+  "title": "Iraqi parliament votes to end foreign troop presence",
+  "summary": "After the US strike that killed Soleimani and al-Muhandis, parliament passed a non-binding resolution drafted by PM Abdul Mahdi. It calls for an end to foreign troop presence and withdrawal of the request for coalition help.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.010929,
+    "latest": 2020.013661,
+    "best": 2020.012295,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_aljazeera_iraqvote2020",
+      "src_us_slate_iraqvote2020"
+    ]
+  },
+  "topicIds": [
+    "us_topic_iraq_after_2003"
+  ],
+  "place": "Baghdad",
+  "tags": [
+    "us-troops",
+    "sovereignty"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "us_topic_iraq_legality",
+  "title": "Was the 2003 invasion of Iraq lawful?",
+  "question": "Did the 2003 invasion have a lawful basis under the UN Charter?",
+  "summary": "Annan (2004) called the invasion illegal under the UN Charter because there was no second resolution. The US and UK argued that Iraq's material breach revived the authorisation in Resolution 678; Lord Goldsmith first said a further resolution was needed, then advised that the 'better view' was that it was not. Chilcot (2016) found the UK process 'far from satisfactory' but did not rule on legality.",
+  "eventIds": [
+    "us_iraq_annan_illegal_2004",
+    "us_iraq_chilcot_report_2016",
+    "cg_iraq_invasion_2003"
+  ],
+  "claims": [
+    {
+      "id": "us_claim_annan_illegal",
+      "text": "The invasion was not in conformity with the UN Charter, and was illegal; a second resolution was needed.",
+      "claimant": {
+        "id": "claimant_kofi_annan",
+        "name": "Kofi Annan",
+        "kind": "person",
+        "description": "UN Secretary-General; BBC World Service interview, 15–16 Sep 2004",
+        "source": "src_us_rferl_annan2004"
+      },
+      "madeAt": 2004,
+      "steelman": "Resolution 1441 threatened 'consequences' but did not authorise force.",
+      "falsifiableBy": "A court ruling that 678/687/1441 authorised force.",
+      "evidence": [
+        {
+          "id": "us_claim_annan_illegal_ev1",
+          "sourceId": "src_us_rferl_annan2004",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'From our point of view, from the charter point of view, it was illegal.' Records his view; the UK rejected it. (body)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_us_uk_revival",
+      "parentClaimId": "us_claim_annan_illegal",
+      "stance": "opposes",
+      "text": "Iraq's material breach, confirmed by 1441, revived the authorisation in 678.",
+      "claimant": {
+        "id": "claimant_us_and_uk_governments_incl_lord_goldsmith_7_mar_2003",
+        "name": "US and UK governments (incl. Lord Goldsmith, 7 Mar 2003)",
+        "kind": "institution",
+        "description": "Coalition legal rationale",
+        "source": "src_us_chilcot_statement2016"
+      },
+      "madeAt": 2003,
+      "steelman": "The revival argument was used for earlier enforcement actions.",
+      "falsifiableBy": "The 1441 negotiating record showing a second decision was required.",
+      "evidence": [
+        {
+          "id": "us_claim_us_uk_revival_ev1",
+          "sourceId": "src_us_chilcot_statement2016",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Goldsmith advised that the 'better view' was that there was, on balance, a secure legal basis without a further resolution. (statement)"
+        },
+        {
+          "id": "us_claim_us_uk_revival_ev2",
+          "sourceId": "src_us_chilcot_statement2016",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "In mid-January 2003 Goldsmith had told Blair a further resolution would be necessary. (statement)"
+        },
+        {
+          "id": "us_claim_us_uk_revival_ev3",
+          "sourceId": "src_us_rferl_annan2004",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Annan: a second resolution specifically authorising force was needed. (body)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_chilcot_process",
+      "parentClaimId": "us_claim_us_uk_revival",
+      "stance": "refines",
+      "text": "The process of deciding there was a legal basis was 'far from satisfactory'; the Inquiry did not rule on legality.",
+      "claimant": {
+        "id": "claimant_sir_john_chilcot",
+        "name": "Sir John Chilcot",
+        "kind": "person",
+        "description": "Chair, UK Iraq Inquiry, 2016",
+        "source": "src_us_chilcot_statement2016"
+      },
+      "madeAt": 2016,
+      "steelman": "An official inquiry with access to classified papers.",
+      "falsifiableBy": "Records showing written advice was circulated to Cabinet.",
+      "evidence": [
+        {
+          "id": "us_claim_chilcot_process_ev1",
+          "sourceId": "src_us_chilcot_statement2016",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "'far from satisfactory'. (statement)"
+        }
+      ]
+    }
+  ]
+}

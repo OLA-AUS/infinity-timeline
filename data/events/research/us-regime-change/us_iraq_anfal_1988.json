@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_iraq_anfal_1988",
+  "title": "Anfal campaign against Kurds",
+  "summary": "HRW documents the deliberate killing of at least 50,000 and possibly 100,000 Kurds from February to September 1988. It concludes the victims were targeted because of their ethnicity.",
+  "field": "politics",
+  "date": {
+    "earliest": 1988.084699,
+    "latest": 1988.163934,
+    "best": 1988.124317,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_us_hrw_anfal_summary"
+    ]
+  },
+  "end": {
+    "earliest": 1988.666667,
+    "latest": 1988.748634,
+    "best": 1988.70765,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_us_hrw_anfal_summary"
+    ]
+  },
+  "topicIds": [
+    "us_topic_saddam_brutality"
+  ],
+  "place": "Iraqi Kurdistan",
+  "dateNote": "Halabja (16 Mar 1988) source NOT OPENED.",
+  "tags": [
+    "iraq",
+    "kurds",
+    "documented-abuse"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}
