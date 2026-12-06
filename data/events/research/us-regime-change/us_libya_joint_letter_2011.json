@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_joint_letter_2011",
+  "title": "Obama-Cameron-Sarkozy joint article",
+  "summary": "The three leaders wrote that their mandate 'is not to remove Gaddafi by force', but that Libya's future could not include him in power.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.284932,
+    "latest": 2011.287671,
+    "best": 2011.286301,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_joint_article_2011"
+    ]
+  },
+  "topicIds": [
+    "us_topic_libya_massacre",
+    "us_topic_libya_regime_change_aim"
+  ],
+  "tags": [
+    "us"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

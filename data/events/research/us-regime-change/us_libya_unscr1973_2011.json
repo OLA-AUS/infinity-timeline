@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_unscr1973_2011",
+  "title": "UNSC adopts Resolution 1973",
+  "summary": "Per HC 119, the resolution was proposed by France, Lebanon and the UK with US support and passed 10-0-5 (Brazil, China, Germany, India, Russia abstaining). It authorised a no-fly zone and 'all necessary measures' but did not address regime change.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.205479,
+    "latest": 2011.208219,
+    "best": 2011.206849,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_fac_hc119_2016"
+    ]
+  },
+  "topicIds": [
+    "us_topic_libya_massacre",
+    "us_topic_libya_regime_change_aim"
+  ],
+  "links": [
+    {
+      "to": "us_libya_intervention_begins_2011",
+      "type": "led_to",
+      "note": "Enforcement.",
+      "sources": [
+        "src_us_fac_hc119_2016"
+      ]
+    },
+    {
+      "to": "us_libya_putin_crusade_2011",
+      "type": "led_to",
+      "note": "Russian criticism.",
+      "sources": [
+        "src_us_moscowtimes_putin_2011"
+      ]
+    }
+  ],
+  "place": "New York, United States",
+  "tags": [
+    "un"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

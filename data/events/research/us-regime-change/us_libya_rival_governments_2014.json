@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_rival_governments_2014",
+  "title": "HoR elections and rival governments",
+  "summary": "Per HC 119, HoR elections drew an estimated 18% turnout, and fighting then left rival governments in Tobruk and Tripoli in 2014.",
+  "field": "politics",
+  "date": {
+    "earliest": 2014.479452,
+    "latest": 2014.482192,
+    "best": 2014.480822,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_fac_hc119_2016"
+    ]
+  },
+  "topicIds": [
+    "us_topic_libya_better_worse"
+  ],
+  "links": [
+    {
+      "to": "us_libya_lpa_2015",
+      "type": "led_to",
+      "note": "UN talks to unify.",
+      "sources": [
+        "src_us_fac_hc119_2016"
+      ]
+    }
+  ],
+  "place": "Libya",
+  "dateNote": "NOT OPENED: 2019 offensive; 2020 ceasefire; 2021 GNU and elections.",
+  "tags": [
+    "civil_war"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

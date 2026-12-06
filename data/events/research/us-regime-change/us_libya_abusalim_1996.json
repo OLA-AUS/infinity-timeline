@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_abusalim_1996",
+  "title": "Abu Salim prison killings",
+  "summary": "HRW reports that witness Hussein al-Shafa'i said security forces killed 'around 1,200 people' at Abu Salim on 29 June 1996; HRW could not verify this. Gaddafi acknowledged killings there in April 2004.",
+  "field": "politics",
+  "date": {
+    "earliest": 1996.489071,
+    "latest": 1996.494536,
+    "best": 1996.491803,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_hrw_abusalim_2006"
+    ]
+  },
+  "topicIds": [
+    "us_topic_libya_better_worse"
+  ],
+  "place": "Tripoli, Libya",
+  "tags": [
+    "abuses"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06",
+    "qid": "Q9291337",
+    "manualEdits": true
+  }
+}

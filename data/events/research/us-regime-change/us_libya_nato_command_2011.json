@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_nato_command_2011",
+  "title": "NATO takes command (Unified Protector)",
+  "summary": "Per HC 119, NATO took command of all coalition operations as Operation Unified Protector.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.243836,
+    "latest": 2011.246575,
+    "best": 2011.245205,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_fac_hc119_2016"
+    ]
+  },
+  "topicIds": [],
+  "place": "Libya",
+  "tags": [
+    "nato"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06",
+    "qid": "Q3269455",
+    "manualEdits": true
+  }
+}

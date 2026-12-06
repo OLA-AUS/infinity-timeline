@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_lpa_2015",
+  "title": "Libyan Political Agreement (GNA)",
+  "summary": "Per HC 119, the UN-brokered agreement on a Government of National Accord was signed at Skhirat; the GNA moved to Tripoli on 30 March 2016.",
+  "field": "politics",
+  "date": {
+    "earliest": 2015.958904,
+    "latest": 2015.961644,
+    "best": 2015.960274,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_fac_hc119_2016"
+    ]
+  },
+  "topicIds": [],
+  "place": "Skhirat, Morocco",
+  "tags": [
+    "gna"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06",
+    "qid": "Q23309038",
+    "manualEdits": true
+  }
+}

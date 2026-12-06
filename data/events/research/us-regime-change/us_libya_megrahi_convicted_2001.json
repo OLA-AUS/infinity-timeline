@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_megrahi_convicted_2001",
+  "title": "Megrahi convicted",
+  "summary": "Abdelbaset al-Megrahi was convicted of 270 murders in January 2001 by three Scottish judges sitting in the Netherlands, per the Judiciary of Scotland.",
+  "field": "politics",
+  "date": {
+    "earliest": 2001.082192,
+    "latest": 2001.084932,
+    "best": 2001.083562,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_judiciary_megrahi_2021"
+    ]
+  },
+  "topicIds": [],
+  "place": "Netherlands",
+  "dateNote": "Verdict of 31 Jan 2001 (also in the opened summary's snippet).",
+  "tags": [
+    "lockerbie"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

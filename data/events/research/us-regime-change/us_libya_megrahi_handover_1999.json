@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_megrahi_handover_1999",
+  "title": "Lockerbie suspects handed over",
+  "summary": "Per HC 119, Libya handed over the Lockerbie suspects in 1999, and UK-Libya relations were restored.",
+  "field": "politics",
+  "date": {
+    "earliest": 1999.257534,
+    "latest": 1999.260274,
+    "best": 1999.258904,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_fac_hc119_2016"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "us_libya_megrahi_convicted_2001",
+      "type": "led_to",
+      "note": "Trial followed.",
+      "sources": [
+        "src_us_judiciary_megrahi_2021"
+      ]
+    }
+  ],
+  "place": "Netherlands",
+  "dateNote": "Day from the standard record; HC 119 gives only the year.",
+  "tags": [
+    "lockerbie"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

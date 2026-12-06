@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_letter_2003",
+  "title": "Libya's letter to the Security Council",
+  "summary": "In letter S/2003/818, Libya accepted 'responsibility for the actions of its officials', arranged compensation and renounced terrorism, per SC/7868.",
+  "field": "politics",
+  "date": {
+    "earliest": 2003.619178,
+    "latest": 2003.621918,
+    "best": 2003.620548,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_un_sc7868_2003"
+    ]
+  },
+  "topicIds": [
+    "us_topic_libya_cooperation"
+  ],
+  "links": [
+    {
+      "to": "us_libya_unscr1506_2003",
+      "type": "caused",
+      "note": "Lifting 'became possible after' Libya's steps.",
+      "sources": [
+        "src_us_un_sc7868_2003"
+      ]
+    }
+  ],
+  "place": "New York, United States",
+  "dateNote": "NOT OPENED: Al Jazeera (16 Aug 2003) reports Libya's intention 'to pay $2.7 billion, or $10 million' per victim's family. CNN (14 Aug 2003) reports $4m, $4m and $2m tranches tied to UN sanctions lifting, US sanctions lifting and terrorism-list removal.",
+  "tags": [
+    "lockerbie"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

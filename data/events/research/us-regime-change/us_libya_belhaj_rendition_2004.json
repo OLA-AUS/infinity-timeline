@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_belhaj_rendition_2004",
+  "title": "Belhaj and Boudchar rendered to Libya",
+  "summary": "Al Jazeera reports Abdel Hakim Belhaj and his pregnant wife Fatima Boudchar were seized in Thailand in 2004 and sent to Libya, where Belhaj was tortured; he cites an MI6 tip-off.",
+  "field": "politics",
+  "date": {
+    "earliest": 2004,
+    "latest": 2005,
+    "best": 2004.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_us_aj_belhaj_2018"
+    ]
+  },
+  "topicIds": [
+    "us_topic_libya_cooperation"
+  ],
+  "links": [
+    {
+      "to": "us_libya_belhaj_apology_2018",
+      "type": "led_to",
+      "note": "Litigation ended in apology.",
+      "sources": [
+        "src_us_aj_belhaj_2018"
+      ]
+    }
+  ],
+  "place": "Bangkok, Thailand",
+  "dateNote": "NOT OPENED: CIA role.",
+  "tags": [
+    "rendition"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_arab_league_2011",
+  "title": "Arab League requests a no-fly zone",
+  "summary": "Per HC 119, the Arab League asked the UNSC to 'impose immediately a no-fly zone' over Libya.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.191781,
+    "latest": 2011.194521,
+    "best": 2011.193151,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_fac_hc119_2016"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "us_libya_unscr1973_2011",
+      "type": "led_to",
+      "note": "HC 119: 1973 'in response'.",
+      "sources": [
+        "src_us_fac_hc119_2016"
+      ]
+    }
+  ],
+  "tags": [
+    "arab_league"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_sccrc_referral_2020",
+  "title": "Second SCCRC referral",
+  "summary": "The SCCRC referred the case again on two grounds, Toni Gauci's identification and non-disclosure of documents, per the Judiciary of Scotland.",
+  "field": "politics",
+  "date": {
+    "earliest": 2020.163934,
+    "latest": 2020.248634,
+    "best": 2020.206284,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_us_judiciary_megrahi_2021"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "us_libya_megrahi_appeal_dismissed_2021",
+      "type": "led_to",
+      "note": "Referral produced appeal.",
+      "sources": [
+        "src_us_judiciary_megrahi_2021"
+      ]
+    }
+  ],
+  "place": "Scotland",
+  "tags": [
+    "lockerbie"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "us_topic_libya_regime_change_aim",
+  "title": "Was regime change the real aim of Resolution 1973?",
+  "question": "Did intervening states use Resolution 1973 to pursue Gaddafi's overthrow?",
+  "summary": "The leaders denied seeking forcible removal while saying Gaddafi must go. The FAC found policy 'drifted', Putin called 1973 a crusade call, and the AU says its mediation was sidelined.",
+  "eventIds": [
+    "us_libya_unscr1973_2011",
+    "us_libya_au_roadmap_2011",
+    "us_libya_putin_crusade_2011",
+    "us_libya_joint_letter_2011",
+    "us_libya_fac_report_2016",
+    "gaddafi_killed"
+  ],
+  "claims": [
+    {
+      "id": "us_claim_jl_not_force",
+      "text": "Our mandate under Resolution 1973 is to protect civilians, not to remove Gaddafi by force; but a future with Gaddafi in power is impossible to imagine.",
+      "claimant": {
+        "id": "claimant_barack_obama",
+        "name": "Barack Obama",
+        "kind": "person",
+        "description": "US President; co-signed with Cameron and Sarkozy",
+        "source": "src_us_joint_article_2011"
+      },
+      "madeAt": 2011,
+      "steelman": "Any deal leaving Gaddafi in power would expose besieged towns to 'fearful vengeance'.",
+      "falsifiableBy": "Records showing strikes were chosen to topple the regime rather than to counter threats to civilians.",
+      "evidence": [
+        {
+          "id": "us_claim_jl_not_force_ev1",
+          "sourceId": "src_us_joint_article_2011",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Stated mandate. (para 6)"
+        },
+        {
+          "id": "us_claim_jl_not_force_ev2",
+          "sourceId": "src_us_fac_hc119_2016",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Richards: aims 'morphed'. (paras 46-49)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_fac_drifted",
+      "parentClaimId": "us_claim_jl_not_force",
+      "stance": "opposes",
+      "text": "A limited intervention to protect civilians drifted into a policy of regime change by military means.",
+      "claimant": {
+        "id": "claimant_house_of_commons_foreign_affairs_committee",
+        "name": "House of Commons Foreign Affairs Committee",
+        "kind": "institution",
+        "description": "UK Commons select committee",
+        "source": "src_us_fac_hc119_2016"
+      },
+      "madeAt": 2016,
+      "steelman": "Benghazi was secured within 24 hours, yet strikes continued; Cameron denied regime change on 21 March, then signed the April letter.",
+      "falsifiableBy": "NSC minutes tying each post-March strike to a specific civilian threat.",
+      "evidence": [
+        {
+          "id": "us_claim_fac_drifted_ev1",
+          "sourceId": "src_us_fac_hc119_2016",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Core finding. (Summary; paras 44-49)"
+        },
+        {
+          "id": "us_claim_fac_drifted_ev2",
+          "sourceId": "src_us_fac_press_2016",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'drifted towards regime change'. (press release)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_putin_crusade",
+      "parentClaimId": "us_claim_jl_not_force",
+      "stance": "opposes",
+      "text": "Resolution 1973 'allows everything' and resembles medieval calls for crusades; Libya was attacked 'under the pretext of protecting the peaceful population'.",
+      "claimant": {
+        "id": "claimant_vladimir_putin",
+        "name": "Vladimir Putin",
+        "kind": "person",
+        "description": "Russian Prime Minister; Russia abstained",
+        "source": "src_us_moscowtimes_putin_2011"
+      },
+      "madeAt": 2011,
+      "steelman": "'All necessary measures' put no practical limit on force.",
+      "falsifiableBy": "Evidence that operations stayed within limits the abstaining states understood.",
+      "evidence": [
+        {
+          "id": "us_claim_putin_crusade_ev1",
+          "sourceId": "src_us_moscowtimes_putin_2011",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Quotes; Medvedev dissented. (paras 4, 11-12)"
+        },
+        {
+          "id": "us_claim_putin_crusade_ev2",
+          "sourceId": "src_us_fac_hc119_2016",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "US widening hit whole command network. (para 24)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_au_bypassed",
+      "parentClaimId": "us_claim_jl_not_force",
+      "stance": "refines",
+      "text": "The AU sought an inclusive transition in which Qaddafi would relinquish power, but its committee was denied flights to Libya and the military campaign began the day it met.",
+      "claimant": {
+        "id": "claimant_african_union_commission_jean_ping",
+        "name": "African Union Commission (Jean Ping)",
+        "kind": "institution",
+        "description": "AU executive body",
+        "source": "src_us_au_ping_2011"
+      },
+      "madeAt": 2011,
+      "steelman": "Tripoli accepted the roadmap on 10 April, but the AU lacked 'support from important members of the international community'.",
+      "falsifiableBy": "Records showing the flights were authorised.",
+      "evidence": [
+        {
+          "id": "us_claim_au_bypassed_ev1",
+          "sourceId": "src_us_au_ping_2011",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Roadmap; denied flights. (pp.2-3)"
+        }
+      ]
+    }
+  ]
+}

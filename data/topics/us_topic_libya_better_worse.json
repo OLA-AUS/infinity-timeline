@@ -1,0 +1,74 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "us_topic_libya_better_worse",
+  "title": "Were Libyans better or worse off under Gaddafi than since?",
+  "question": "Did conditions and rights in Libya improve or deteriorate after 2011?",
+  "summary": "The FAC cites falling income and HDI rank, and HRW documents abuses under Gaddafi. Indicator tables go to 20e; no Libyan poll was opened.",
+  "eventIds": [
+    "us_libya_abusalim_1996",
+    "us_libya_rival_governments_2014",
+    "us_libya_derna_flood_2023"
+  ],
+  "claims": [
+    {
+      "id": "us_claim_fac_collapse",
+      "text": "The result was political and economic collapse, inter-militia warfare, humanitarian and migrant crises, and the growth of ISIL in North Africa.",
+      "claimant": {
+        "id": "claimant_house_of_commons_foreign_affairs_committee",
+        "name": "House of Commons Foreign Affairs Committee",
+        "kind": "institution",
+        "description": "UK Commons select committee",
+        "source": "src_us_fac_hc119_2016"
+      },
+      "madeAt": 2016,
+      "steelman": "Income fell from $12,250 (2010) to $7,820 (2014), and the HDI rank fell from 53rd (top in Africa) to 94th.",
+      "falsifiableBy": "Data showing indicators back at 2010 levels, or a decline driven mainly by oil prices.",
+      "evidence": [
+        {
+          "id": "us_claim_fac_collapse_ev1",
+          "sourceId": "src_us_fac_hc119_2016",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "World Bank/UNDP as cited. (paras 3, 10-11)"
+        },
+        {
+          "id": "us_claim_fac_collapse_ev2",
+          "sourceId": "src_us_fac_hc119_2016",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "2010 repression; 2014 oil slump. (paras 3, 10)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_hrw_abusalim",
+      "text": "Large-scale killings took place at Abu Salim in 1996, with a witness estimating around 1,200 dead; Libya should allow an independent inquiry.",
+      "claimant": {
+        "id": "claimant_human_rights_watch",
+        "name": "Human Rights Watch",
+        "kind": "institution",
+        "description": "US-based NGO (funding not opened)",
+        "source": "src_us_hrw_abusalim_2006"
+      },
+      "madeAt": 2006,
+      "steelman": "A second witness report from an opposition group gave 1,170 dead, and the government acknowledged killings.",
+      "falsifiableBy": "Forensic identification yielding a materially different toll.",
+      "evidence": [
+        {
+          "id": "us_claim_hrw_abusalim_ev1",
+          "sourceId": "src_us_hrw_abusalim_2006",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Witness accounts. (full release)"
+        },
+        {
+          "id": "us_claim_hrw_abusalim_ev2",
+          "sourceId": "src_us_hrw_abusalim_2006",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Official account: order restored. (government response)"
+        }
+      ]
+    }
+  ]
+}

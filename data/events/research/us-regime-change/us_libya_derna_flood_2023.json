@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_derna_flood_2023",
+  "title": "Derna flood",
+  "summary": "OCHA revised the Libya flood toll to at least 3,958 deaths (citing WHO), with over 9,000 missing, replacing an 11,300 figure that the Libyan Red Crescent denied issuing, per CNN.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.665753,
+    "latest": 2023.747945,
+    "best": 2023.706849,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_us_cnn_derna_2023"
+    ]
+  },
+  "topicIds": [
+    "us_topic_libya_better_worse"
+  ],
+  "place": "Derna, Libya",
+  "dateNote": "NOT OPENED: dam failures of 10-11 Sep.",
+  "tags": [
+    "disaster"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

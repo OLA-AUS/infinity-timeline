@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_tripoli_falls_2011",
+  "title": "NTC forces enter Tripoli",
+  "summary": "NTC fighters entered Tripoli on 21 August 2011 while AU efforts were under way, per Jean Ping.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.635616,
+    "latest": 2011.638356,
+    "best": 2011.636986,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_au_ping_2011",
+      "src_us_fac_hc119_2016"
+    ]
+  },
+  "topicIds": [],
+  "place": "Tripoli, Libya",
+  "tags": [
+    "2011"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06",
+    "qid": "Q609013",
+    "manualEdits": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "us_libya_nato_ends_2011",
+  "title": "NATO ends Unified Protector",
+  "summary": "Per HC 119, Gaddafi was killed after capture on 20 October, the NTC declared liberation on 23 October, and the NATO operation ended on 31 October 2011.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.830137,
+    "latest": 2011.832877,
+    "best": 2011.831507,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_us_fac_hc119_2016"
+    ]
+  },
+  "topicIds": [],
+  "place": "Libya",
+  "tags": [
+    "nato"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "us-regime-change",
+    "researchedAt": "2026-12-06"
+  }
+}

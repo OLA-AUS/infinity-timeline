@@ -1,0 +1,135 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "us_topic_libya_massacre",
+  "title": "Was the 2011 intervention needed to prevent a massacre in Benghazi?",
+  "question": "Did Gaddafi's forces threaten a mass killing of civilians in Benghazi in March 2011?",
+  "summary": "The leaders said a promised bloodbath was prevented, while the FAC (2016) and Kuperman (2013) say the threat was overstated. HC 119 reports that Amnesty could not corroborate the abuse claims.",
+  "eventIds": [
+    "us_libya_unscr1973_2011",
+    "us_libya_intervention_begins_2011",
+    "us_libya_joint_letter_2011",
+    "us_libya_fac_report_2016",
+    "libya_uprising_feb_2011"
+  ],
+  "claims": [
+    {
+      "id": "us_claim_jl_bloodbath_prevented",
+      "text": "Coalition action halted Gaddafi's advance and prevented the bloodbath he had promised Benghazi, protecting tens of thousands of lives.",
+      "claimant": {
+        "id": "claimant_barack_obama",
+        "name": "Barack Obama",
+        "kind": "person",
+        "description": "US President; co-signed with Cameron and Sarkozy",
+        "source": "src_us_joint_article_2011"
+      },
+      "madeAt": 2011,
+      "steelman": "With regime forces at Benghazi's edge, waiting for proof of a massacre would have meant acting too late.",
+      "falsifiableBy": "Regime orders or unit records showing no plan for reprisals against Benghazi non-combatants.",
+      "evidence": [
+        {
+          "id": "us_claim_jl_bloodbath_prevented_ev1",
+          "sourceId": "src_us_joint_article_2011",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Bloodbath 'has been prevented'. (para 4)"
+        },
+        {
+          "id": "us_claim_jl_bloodbath_prevented_ev2",
+          "sourceId": "src_us_fac_hc119_2016",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "'unjustified certainty'. (paras 32-37)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_fac_threat_overstated",
+      "parentClaimId": "us_claim_jl_bloodbath_prevented",
+      "stance": "opposes",
+      "text": "The proposition that Gaddafi would have ordered the massacre of civilians in Benghazi was not supported by the available evidence.",
+      "claimant": {
+        "id": "claimant_house_of_commons_foreign_affairs_committee",
+        "name": "House of Commons Foreign Affairs Committee",
+        "kind": "institution",
+        "description": "UK Commons select committee",
+        "source": "src_us_fac_hc119_2016"
+      },
+      "madeAt": 2016,
+      "steelman": "Ajdabiya was retaken without attacks on civilians, and Misrata's 257 dead included 22 women and 8 children, which suggests combatants were targeted.",
+      "falsifiableBy": "Archival orders for mass killing in Benghazi, or verified reprisals in retaken towns.",
+      "evidence": [
+        {
+          "id": "us_claim_fac_threat_overstated_ev1",
+          "sourceId": "src_us_fac_hc119_2016",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Casualty data. (paras 32-34)"
+        },
+        {
+          "id": "us_claim_fac_threat_overstated_ev2",
+          "sourceId": "src_us_fac_hc119_2016",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Hague: 'house to house'. (para 31)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_kuperman_backfired",
+      "parentClaimId": "us_claim_jl_bloodbath_prevented",
+      "stance": "opposes",
+      "text": "Qaddafi did not target civilians, and NATO's action magnified the war's duration about sixfold and its death toll at least sevenfold.",
+      "claimant": {
+        "id": "claimant_alan_j_kuperman",
+        "name": "Alan J. Kuperman",
+        "kind": "person",
+        "description": "Author, Belfer Center brief (2013)",
+        "source": "src_us_belfer_kuperman_2013"
+      },
+      "madeAt": 2013,
+      "steelman": "Per the brief, 'the conflict was about to end, barely six weeks after it started, at a toll of about 1,000 dead'; intervention added seven months and at least 7,000 deaths.",
+      "falsifiableBy": "Reliable counts showing a pre-intervention toll far above 1,000.",
+      "evidence": [
+        {
+          "id": "us_claim_kuperman_backfired_ev1",
+          "sourceId": "src_us_belfer_kuperman_2013",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Core argument. (Bottom Lines)"
+        },
+        {
+          "id": "us_claim_kuperman_backfired_ev2",
+          "sourceId": "src_us_joint_article_2011",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Attacks on Ajdabiya, Misurata. (para 4)"
+        }
+      ]
+    },
+    {
+      "id": "us_claim_amnesty_uncorroborated",
+      "parentClaimId": "us_claim_jl_bloodbath_prevented",
+      "stance": "opposes",
+      "text": "An Amnesty International investigation in June 2011 could not corroborate allegations of mass violations by Gaddafi troops and found rebels made false claims and manufactured evidence.",
+      "claimant": {
+        "id": "claimant_amnesty_international",
+        "name": "Amnesty International",
+        "kind": "institution",
+        "description": "Human rights NGO; as reported in HC 119 (funding not opened)",
+        "source": "src_us_fac_hc119_2016"
+      },
+      "madeAt": 2011,
+      "steelman": "Pargeter told the FAC that the mercenaries issue was 'amplified'.",
+      "falsifiableBy": "Verified evidence of systematic rape or mercenary deployment in Feb-Jun 2011.",
+      "evidence": [
+        {
+          "id": "us_claim_amnesty_uncorroborated_ev1",
+          "sourceId": "src_us_fac_hc119_2016",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Via The Independent, 23 Jun 2011. (paras 35-36)"
+        }
+      ]
+    }
+  ]
+}
