@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "g3b_e3_gtavi_sensortower_estimate",
+  "title": "Sensor Tower estimates GTA VI at 19.1M copies and $1.84bn by release morning",
+  "summary": "Market-data firm Sensor Tower estimated that Grand Theft Auto VI had sold 19.1 million copies for about $1.84 billion by the morning of its 19 November 2026 release. Take-Two had not confirmed any figures at that point.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.882192,
+    "latest": 2026.884932,
+    "best": 2026.883562,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_g3b_e3_mensjournal_sensortower",
+      "src_g3b_e3_fox5dc_sensortower"
+    ]
+  },
+  "topicIds": [
+    "g3b_e3_sales_metrics"
+  ],
+  "place": "Worldwide",
+  "dateNote": "Estimate as of the morning of 19 Nov 2026 per Men's Journal (citing Reuters); third-party estimate, not company data.",
+  "tags": [
+    "gta-vi",
+    "sensor-tower",
+    "sales-estimate",
+    "third-party"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-12-07"
+  },
+  "links": [
+    {
+      "to": "gta_vi_release",
+      "type": "part_of",
+      "note": "Third-party sales estimate published on GTA VI's launch day.",
+      "sources": [
+        "src_g3b_e3_mensjournal_sensortower"
+      ]
+    }
+  ]
+}

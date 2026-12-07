@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "g3b_e3_t2_fy2026_unit_totals",
+  "title": "Take-Two FY2026 10-K: RDR2 sold-in over 80M, GTA V over 225M",
+  "summary": "Take-Two's annual report for the fiscal year ended 31 March 2026 stated that Red Dead Redemption 2 had sold-in more than 80 million units and Grand Theft Auto V over 225 million units worldwide. Both are company-reported sell-in totals.",
+  "field": "economics",
+  "date": {
+    "earliest": 2026.328767,
+    "latest": 2026.413699,
+    "best": 2026.371233,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_g3b_e3_t2_10k_fy2026"
+    ]
+  },
+  "topicIds": [
+    "g3b_e3_sales_metrics"
+  ],
+  "place": "New York, United States",
+  "dateNote": "Filing date not shown in the opened text; the share count is dated 11 May 2026, so the filing falls in May 2026. By 20 Nov 2026 Take-Two put GTA V at nearly 235M sold-in.",
+  "tags": [
+    "take-two",
+    "rdr2",
+    "gta-v",
+    "sell-in",
+    "10-k"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-12-07"
+  }
+}

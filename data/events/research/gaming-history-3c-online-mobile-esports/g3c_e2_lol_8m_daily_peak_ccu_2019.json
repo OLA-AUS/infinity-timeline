@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "g3c_e2_lol_8m_daily_peak_ccu_2019",
+  "title": "Riot reports about 8 million daily peak concurrent League of Legends players (company-reported)",
+  "summary": "Ahead of the game's 10th anniversary, Riot Games said: 'Every day we see about 8 million peak concurrent players in League', calculated as the average daily peak across all Riot, Tencent and Garena regions in August 2019. The figure is company-reported.",
+  "field": "technology",
+  "date": {
+    "earliest": 2019.709589,
+    "latest": 2019.712329,
+    "best": 2019.710959,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_g3c_e2_riot_10yrs_2019",
+      "src_g3c_e2_gamedev_8m_2019",
+      "src_g3c_e2_gamesbeat_8m_2019",
+      "src_g3c_e2_wapo_lol_ten_years_2019"
+    ]
+  },
+  "topicIds": [
+    "g3c_e2_topic_lol_player_growth"
+  ],
+  "place": "Global",
+  "dateNote": "Announced 17 Sep 2019 with Riot's 10th-anniversary plans (Game Developer, 17 Sep 2019). Riot's own post (en-gb copy dated 10 Oct 2019) footnotes the figure as League's average daily peak concurrent users across all Riot, Tencent and Garena regions in August 2019. GamesBeat's page shows no byline or date. The Washington Post (Oct 2019) gives 8 million 'playing on any given day', a looser wording.",
+  "tags": [
+    "league_of_legends",
+    "riot_games",
+    "player_figures",
+    "company_reported",
+    "concurrency"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3c-online-mobile-esports",
+    "researchedAt": "2026-12-06"
+  }
+}

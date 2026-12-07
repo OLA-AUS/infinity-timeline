@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "g3b_e4_final_fantasy_vii_release",
+  "title": "Final Fantasy VII released in Japan",
+  "summary": "Square's Final Fantasy VII first launched for the original PlayStation in Japan on 31 January 1997. In 2023 Square Enix registered the date as Final Fantasy VII Day with the Japan Anniversary Association.",
+  "field": "culture",
+  "date": {
+    "earliest": 1997.082192,
+    "latest": 1997.084932,
+    "best": 1997.083562,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_g3b_e4_gematsu_ff7day"
+    ]
+  },
+  "topicIds": [],
+  "place": "Japan",
+  "dateNote": "Japanese PlayStation release. The North American and European dates come later in 1997 but were not confirmed in an opened source.",
+  "tags": [
+    "square",
+    "playstation",
+    "jrpg",
+    "final-fantasy"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-12-07"
+  }
+}

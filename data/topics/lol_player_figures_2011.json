@@ -62,6 +62,38 @@
           "note": "Lead: 'with 3.6 million monthly active users'; the embedded release says over four million (article lead paragraph)"
         }
       ]
+    },
+    {
+      "id": "g3c_e2_claim_lol_3_6m_is_joystiq_figure",
+      "parentClaimId": "c_lol_2011_monthly_3_6m",
+      "stance": "refines",
+      "text": "The 3.6 million monthly active users figure for July 2011 appears only in Joystiq's own summary; the Riot release text Joystiq reproduced says over four million monthly, and Brandon Beck's quoted interview remarks give no monthly figure.",
+      "claimant": {
+        "id": "claimant_joystiq_alexander_sliwinski",
+        "name": "Joystiq (Alexander Sliwinski)",
+        "kind": "publication",
+        "description": "Joystiq games news site, now archived on Engadget",
+        "source": "src_engadget_lol_2011"
+      },
+      "madeAt": 2011,
+      "steelman": "Joystiq may have received a briefing figure from Riot that differs from the press-release wording, for example a different counting window or region scope.",
+      "falsifiableBy": "A Riot document or recorded Riot statement from July 2011 giving 3.6 million monthly active users.",
+      "evidence": [
+        {
+          "id": "g3c_e2_claim_lol_3_6m_is_joystiq_figure_ev1",
+          "sourceId": "src_engadget_lol_2011",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Lead says 3.6 million monthly active users; release says the number of active players each month has grown to over four million. (lead para. vs Show full PR text, para. 1)"
+        },
+        {
+          "id": "g3c_e2_claim_lol_3_6m_is_joystiq_figure_ev2",
+          "sourceId": "src_g3c_e2_joystiq_beck_interview_2011",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Beck quoted on growth exceeding our expectations and free-to-play; no monthly-player number appears in the interview. (paras. 2-8)"
+        }
+      ]
     }
   ]
 }
