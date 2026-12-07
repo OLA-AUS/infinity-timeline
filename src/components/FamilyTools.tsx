@@ -6,6 +6,8 @@
 //   ✅ Check the tree       things to check: the app's checks plus what imports flagged, with
 //                           one-tap fixes and undo (the "Needs checking" list)
 //   ⚓ Shared lives         ships, units, schools, jobs and places several people share
+//   🗂 Family records       everything brought in (imported files, research, stories, sources,
+//                           photos and files) with who it's about (FamilyRecords.tsx)
 //   📊 Insights             numbers, on this day, journeys
 //   🎙 Questions to ask     interview prompts for living relatives, answers kept as stories
 // All of it works on this device from the pure functions in src/lib/family*.ts.
@@ -16,11 +18,13 @@ import { interviewQuestions, journeys, onThisDay, sharedThings, THING_LABEL, tre
 import { reviewIssues } from '../lib/importStage';
 import { dismiss, newId, pid, upsert, type PersonalSpace } from '../lib/personal';
 import { FamilyImport, ReviewList, useUndoable } from './FamilyImport';
+import { FamilyRecords } from './FamilyRecords';
+import { familyRecords } from '../lib/familyRecords';
 import { Question } from './PersonPanel';
 
 const now = () => new Date().toISOString();
 const live = <T extends { archived?: boolean }>(xs: T[]) => xs.filter((x) => !x.archived);
-type Tool = 'import' | 'links' | 'check' | 'shared' | 'insights' | 'ask';
+type Tool = 'import' | 'records' | 'links' | 'check' | 'shared' | 'insights' | 'ask';
 
 interface Props {
   space: PersonalSpace;
@@ -49,6 +53,7 @@ export function FamilyTools({ space, world, onUpdate, onOpenPerson, onShowEvent,
   // Things to check (badges and the card leave out notes: info-level items and group notices).
   const checks = useMemo(() => reviewIssues(space, thisYear).filter((q) => q.severity !== 'info' && q.status === 'open'), [space, thisYear]);
   const undoable = useUndoable(space, onUpdate);
+  const recordCount = useMemo(() => familyRecords(space).length, [space]);
   const shared = useMemo(() => sharedThings(space).filter((t) => t.personIds.length > 1), [space]);
   const suggestions = useMemo(() => (world ? allSuggestions(space, world) : null), [space, world]);
   const today = useMemo(() => onThisDay(space, new Date()), [space]);
@@ -59,6 +64,7 @@ export function FamilyTools({ space, world, onUpdate, onOpenPerson, onShowEvent,
     { id: 'import', icon: '📖', title: 'Import a document', note: space.imports?.length ? `${space.imports.length} imported` : 'A book, record or tree file' },
     { id: 'links', icon: '🔗', title: 'Links to history', note: suggestions === null ? 'Finding…' : suggestions.length ? `${suggestions.length} possible` : 'None new' },
     { id: 'check', icon: '✅', title: 'Check the tree', note: checks.length ? `${checks.length} to look at` : 'All good' },
+    { id: 'records', icon: '🗂', title: 'Family records', note: recordCount ? `${recordCount} records` : 'Files, research, stories' },
     { id: 'shared', icon: '⚓', title: 'Shared lives', note: shared.length ? `${shared.length} found` : 'None yet' },
     { id: 'insights', icon: '📊', title: 'Insights', note: today.length ? `${today.length} on this day` : `${people.length} people` },
     { id: 'ask', icon: '🎙', title: 'Questions to ask', note: 'For living relatives' },
@@ -139,6 +145,8 @@ export function FamilyTools({ space, world, onUpdate, onOpenPerson, onShowEvent,
           </ul>
         </>
       )}
+
+      {tool === 'records' && <FamilyRecords space={space} onOpenPerson={onOpenPerson} />}
 
       {tool === 'insights' && <Insights space={space} today={today} onOpenPerson={onOpenPerson} onShowEvent={onShowEvent} />}
 

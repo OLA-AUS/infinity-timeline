@@ -15,7 +15,7 @@ import { checkTree, type TreeCheck } from './familyChecks';
 import { livingStatus } from './familyLiving';
 import { importGedcom } from './gedcom';
 import { countFamilies, type StagedItems } from './importBundle';
-import { addMany, archive, dismiss, upsert, type ImportIssue, type ImportRecord, type IssueSeverity, type PersonalSpace } from './personal';
+import { addMany, archive, dismiss, newId, upsert, type ImportIssue, type ImportRecord, type IssueSeverity, type PersonalAttachment, type PersonalSource, type PersonalSpace } from './personal';
 
 export interface StageInput {
   kind: 'bundle' | 'gedcom';
@@ -23,6 +23,31 @@ export interface StageInput {
   fileHash?: string;
   title?: string;
   items: StagedItems;
+  /** The file as a family record: a source every imported fact cites (see recordSource). */
+  record?: PersonalSource;
+}
+
+/**
+ * The uploaded file as a family record: one source ("Family record: The Hartwell Family Story")
+ * that every event from the import cites, so each fact can be traced back to the document it
+ * came from. The file itself is kept in Photos & files once it's committed (attachRecordFile).
+ */
+export function recordSource(input: { kind: StageInput['kind']; fileName: string; title?: string; documentKind?: string; year?: string | number; author?: string }, at: string, id = newId('src')): PersonalSource {
+  const year = Number(String(input.year ?? '').match(/\d{4}/)?.[0]);
+  const what = input.kind === 'gedcom' ? 'family-tree file (GEDCOM)' : input.documentKind ? `${input.documentKind}, read by an AI chat` : 'document, read by an AI chat';
+  return {
+    id,
+    title: `Family record: ${input.title || input.fileName}`,
+    type: input.documentKind === 'book' ? 'book' : 'primary_document',
+    ...(year ? { year } : {}),
+    note: [`Imported ${at.slice(0, 10)} from ${input.fileName} (${what}).`, input.author && `By ${input.author}.`, 'The file is kept in Photos & files.'].filter(Boolean).join(' '),
+  };
+}
+
+/** Keep a stored copy of the uploaded file with its import record (shows in Family records). */
+export function attachRecordFile(space: PersonalSpace, importId: string, file: PersonalAttachment, now: string): PersonalSpace {
+  const next = upsert(space, 'attachment', file, now, `Kept “${file.fileName}” as a family record`);
+  return { ...next, imports: (next.imports ?? []).map((r) => (r.id === importId ? { ...r, attachmentIds: [...(r.attachmentIds ?? []), file.id] } : r)) };
 }
 
 /** A GEDCOM file as staged items (the existing parser; no second one). */
@@ -42,11 +67,13 @@ export async function fileHash(bytes: ArrayBuffer): Promise<string> {
 export const sameFileImported = (space: PersonalSpace, hash?: string) => (hash ? (space.imports ?? []).find((i) => i.fileHash === hash) : undefined);
 
 export function stageImport(space: PersonalSpace, input: StageInput, importId: string, now: string, thisYear: number): PersonalSpace {
-  const { items } = input;
+  const { items, record: recordSrc } = input;
   const people = items.people.map((p) => ({ ...p, importId, checked: false }));
+  const events = recordSrc ? items.events.map((e) => ({ ...e, sourceIds: [...e.sourceIds, recordSrc.id] })) : items.events;
+  const sources = recordSrc ? [recordSrc, ...items.sources] : items.sources;
   // Living: the family rule over the whole tree, applied to the newcomers only (existing people
   // may have been set by hand).
-  const verdicts = livingStatus([...space.people, ...people], [...space.events, ...items.events], thisYear);
+  const verdicts = livingStatus([...space.people, ...people], [...space.events, ...events], thisYear);
   for (const p of people) if (!p.living) p.living = verdicts.get(p.id)?.living ?? false;
   const issues = items.issues.map((q) => ({ ...q, importId }));
   const record: ImportRecord = {
@@ -56,9 +83,10 @@ export function stageImport(space: PersonalSpace, input: StageInput, importId: s
     ...(input.fileHash ? { fileHash: input.fileHash } : {}),
     ...(input.title ? { title: input.title } : {}),
     kind: input.kind,
-    counts: { people: people.length, events: items.events.length, sources: items.sources.length, stories: items.stories.length, families: items.families, issues: issues.length },
+    counts: { people: people.length, events: events.length, sources: items.sources.length, stories: items.stories.length, families: items.families, issues: issues.length },
+    ...(recordSrc ? { sourceId: recordSrc.id } : {}),
   };
-  const next = addMany(space, { person: people, event: items.events, source: items.sources, story: items.stories }, now, `Imported ${input.fileName}: ${people.length} people, ${items.events.length} events, ${items.stories.length} stories, ${items.sources.length} source(s)`);
+  const next = addMany(space, { person: people, event: events, source: sources, story: items.stories }, now, `Imported ${input.fileName}: ${people.length} people, ${events.length} events, ${items.stories.length} stories, ${items.sources.length} source(s)`);
   return { ...next, imports: [...(next.imports ?? []), record], importIssues: [...(next.importIssues ?? []), ...issues] };
 }
 

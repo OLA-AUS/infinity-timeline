@@ -18,8 +18,9 @@
 | §5 checks | ✅ all listed, with plain wording; "event after death" excludes burial and probate. | `src/lib/familyChecks.ts` |
 | §6 living rule | ✅ incl. the 1912 parent rule (estimates pass down generations), partners, and a by-hand override on each person. ⬜ warning before public/marketing use (nothing is shared yet). | `src/lib/familyLiving.ts` |
 | §7 review screen | 🟡 summary, filters (type, name, page), progress, one-tap actions (Use this one · Edit · Keep both · Not a problem · Later), bulk ("mark all notes as seen", "accept these worked-out links"), Undo, import log, works on a phone ✅. Page snippets with highlighted words ⬜ (needs page images: Phase 2); branch filter ⬜; dashed outline on the river itself ⬜ (the people list has it). | `FamilyImport.tsx` |
+| The uploaded file as a family record | ✅ kept in Photos & files on commit, cited by every imported fact, listed in 🗂 Family records. Read-only sharing with family members ⬜ (backend: [PERSONAL_SPACES.md](../PERSONAL_SPACES.md#sharing-family-records-read-only)). | `familyRecords.ts`, `FamilyRecords.tsx` |
 | §3 media → Photos & files | 🟡 listed on the person's profile with their page; cropping into Photos & files ⬜ (Phase 3). | |
-| Phase 2 built-in reading | ⬜ needs an API key or hosting: **ask the owner first**. | |
+| Phase 2 built-in reading | ⬜ The owner decided on 7 Dec 2026 to stay with bring-your-own-AI (the user's own chat writes a file they upload). Revisit only if the owner asks; it needs an API key or hosting. | |
 | Phase 3 extras | ⬜ (links to public events and record searches already exist in the family tools) | |
 
 ---
