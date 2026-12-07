@@ -9,6 +9,7 @@
 // The app never sends the document anywhere itself.
 import promptV1 from '../../prompts/family-document/v1.md?raw';
 import schemaV1 from '../../prompts/family-document/schema.v1.json?raw';
+import photosV1 from '../../prompts/family-document/photos.v1.md?raw';
 
 /** The prompt file without its maintainers' header (everything up to the first line "---"). */
 export function promptBody(file: string): string {
@@ -18,6 +19,15 @@ export function promptBody(file: string): string {
 
 export const FAMILY_DOC_PROMPT_VERSION = 1;
 export const FAMILY_DOC_PROMPT = `${promptBody(promptV1)}\n\n\`\`\`json\n${schemaV1.trim()}\n\`\`\`\n`;
+
+/** The add-on for "With photos": crop every picture, name it after the people, send one zip. */
+export const PHOTOS_ADDON = promptBody(photosV1);
+
+/** The prompt to copy: JSON (preferred) or GEDCOM, with or without the photo add-on. */
+export function familyPrompt(format: 'json' | 'ged', withPhotos: boolean): string {
+  const base = format === 'json' ? FAMILY_DOC_PROMPT : BOOK_PROMPT;
+  return withPhotos ? `${base.trimEnd()}\n\n${PHOTOS_ADDON}\n` : base;
+}
 
 export const BOOK_PROMPT = `I've attached my grandad's family history, a PDF with narrative chapters and many family trees. Please extract **everything** in it into organised, sourced records, and build a family-tree file I can import into my EverRiver "My rivers" family tree. Treat this as careful archival work: accuracy matters more than speed.
 

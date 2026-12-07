@@ -35,6 +35,14 @@ export async function storeFile(spaceId: string, file: File, about: { personIds?
   };
 }
 
+/** Keep an image under an attachment id chosen by an import (with its thumbnail). */
+export async function storeImageAs(spaceId: string, attachmentId: string, blob: Blob): Promise<void> {
+  if (blob.size > MAX_FILE_BYTES) throw new Error('A photo is too big to keep here.');
+  const thumb = await makeThumbnail(blob); // null if this browser can't read it (e.g. HEIC): the original is still kept
+  void askToKeepStorage();
+  await putFile({ key: fileKey(spaceId, attachmentId), spaceId, blob, ...(thumb ? { thumb } : {}) });
+}
+
 /** Every file of a space that's on this device, as bytes, for a .zip backup. */
 export async function readSpaceFiles(space: PersonalSpace): Promise<Map<string, Uint8Array>> {
   const out = new Map<string, Uint8Array>();

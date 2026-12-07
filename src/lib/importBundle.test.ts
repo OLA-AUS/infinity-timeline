@@ -60,7 +60,7 @@ describe('bundleToItems', () => {
   it('turns notes into stories, photos into profile lines, and inferred links and conflicts into issues', () => {
     expect(items.stories[0].text).toContain('stealing a sheep');
     expect(items.stories[0].toldBy).toBe('Test Author');
-    expect(by['Thomas Hartwell'].note).toContain('Photo: Thomas and Margaret, about 1860 (p. 6)');
+    expect(items.media).toEqual([{ title: 'Thomas and Margaret, about 1860', page: 'p. 6', personIds: [by['Thomas Hartwell'].id, by['Margaret Doyle'].id] }]);
     const types = items.issues.map((q) => q.type);
     expect(types.filter((t) => t === 'inferred')).toHaveLength(2);
     const conflict = items.issues.find((q) => q.type === 'conflict')!;

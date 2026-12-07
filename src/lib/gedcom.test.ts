@@ -172,7 +172,7 @@ describe('rich import for the mind map', () => {
     expect(bill.note ?? '').not.toContain('Sex:');
     expect(bill.note).toContain('Occupation: Publican');
     expect(bill.note).toContain('Lived at Goulburn');
-    expect(bill.note).toContain('Photos and documents mentioned: Portrait, about 1860');
+    expect(r.media).toEqual([expect.objectContaining({ title: 'Portrait, about 1860', personIds: [bill.id] })]);
     expect(bill.note).toContain('Married (with Mary Sample) at Parramatta');
     expect(mary.note).toContain('Married (with William Example) at Parramatta');
     expect(mary.note).toContain('They met on the ship.');
@@ -199,5 +199,30 @@ describe('partners and brothers and sisters', () => {
   it('treats "1 DEAT Y" as a recorded death', () => {
     const r = importGedcom(['0 HEAD', '0 @I1@ INDI', '1 NAME Ann /Doe/', '1 BIRT', '2 DATE 1950', '1 DEAT Y', '0 TRLR'].join('\n'), 2026);
     expect(r.people[0].living).toBe(false);
+  });
+});
+
+describe('photos the file links (GEDCOM 5.5.1 and 7.0)', () => {
+  const ged = [
+    '0 HEAD', '1 GEDC', '2 VERS 7.0',
+    '0 @I1@ INDI', '1 NAME Margaret /Hartwell/', '1 OBJE', '2 FILE photos/p017_1.jpg', '3 FORM jpg', '3 TITL Margaret Hartwell m James Corey', '2 _PAGE p. 17',
+    '1 OBJE @M2@', '1 OBJE', '2 TITL Listed only, no file (PDF p. 3)', '1 FAMS @F1@',
+    '0 @I2@ INDI', '1 NAME James /Corey/', '1 OBJE', '2 FILE C:\\Scans\\P017_1.JPG', '2 TITL Same picture, other caption', '1 FAMS @F1@',
+    '0 @I3@ INDI', '1 NAME Rose /Corey/', '1 OBJE @M2@', '1 OBJE', '2 TITL Listed only, no file (PDF p. 3)',
+    '0 @F1@ FAM', '1 HUSB @I2@', '1 WIFE @I1@', '1 OBJE', '2 FILE photos/wedding.png', '2 TITL The wedding',
+    '0 @M2@ OBJE', '1 FILE photos/group.jpg', '2 FORM jpg', '1 TITL Family group, 1890', '1 NOTE From the album.',
+    '0 TRLR'].join('\n');
+  const r = importGedcom(ged, 2026);
+  const id = (n: string) => r.people.find((p) => p.name === n)!.id;
+  const byTitle = (t: string) => r.media.find((m) => m.title === t)!;
+
+  it('keeps one entry per image, naming everyone linked to it', () => {
+    expect(r.media).toHaveLength(4);
+    expect(byTitle('Margaret Hartwell m James Corey')).toMatchObject({ file: 'photos/p017_1.jpg', page: 'p. 17', personIds: [id('Margaret Hartwell'), id('James Corey')] });
+    expect(byTitle('Family group, 1890')).toMatchObject({ file: 'photos/group.jpg', note: 'From the album.', personIds: [id('Margaret Hartwell'), id('Rose Corey')] });
+    expect(byTitle('The wedding').personIds).toEqual([id('James Corey'), id('Margaret Hartwell')]);
+  });
+  it('keeps a photo listed with no file, once, on everyone it names', () => {
+    expect(byTitle('Listed only, no file (PDF p. 3)')).toEqual({ title: 'Listed only, no file (PDF p. 3)', personIds: [id('Margaret Hartwell'), id('Rose Corey')] });
   });
 });

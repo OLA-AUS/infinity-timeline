@@ -15,6 +15,7 @@
 // Pure; tested in importBundle.test.ts.
 import type { FuzzyDate, SourceType } from '../types';
 import { parseDateText } from './dateInput';
+import type { MediaRef } from './photoImport';
 import { newId, type FamilyEventKind, type ImportIssue, type IssueRef, type IssueSeverity, type IssueType, type PersonalEvent, type PersonalPerson, type PersonalSource, type PersonalStory } from './personal';
 
 export const BUNDLE_VERSION = '1.0';
@@ -57,7 +58,7 @@ export interface BundleEvent {
 }
 export interface BundleSource { id: string; title: string; kind?: string; citation?: string; url?: string; author?: string; year?: string | number }
 export interface BundleSourceRef { id: string; source?: string; page?: number | string; region?: [number, number, number, number]; quote?: string }
-export interface BundleMedia { id: string; page?: number | string; region?: [number, number, number, number]; caption?: string; people?: string[]; kind?: string }
+export interface BundleMedia { id: string; page?: number | string; region?: [number, number, number, number]; caption?: string; people?: string[]; kind?: string; /** The cropped image's path in the zip ("photos/john_smith_p017_1.jpg"), when the chat made one. */ file?: string }
 export interface BundleIssue {
   id: string;
   type: IssueType;
@@ -192,6 +193,8 @@ export interface StagedItems {
   skipped: string[];
   /** Families (partner pairs, parent sets, sibling groups), for the summary. */
   families: number;
+  /** Photos the document names (with the image file, if it came with one): see photoImport.ts. */
+  media: MediaRef[];
 }
 
 const SOURCE_TYPE: Record<string, SourceType> = { certificate: 'primary_document', register: 'primary_document', newspaper: 'journalism', book: 'book', oral: 'primary_document', photo: 'primary_document', other: 'reference_work' };
@@ -363,13 +366,13 @@ export function bundleToItems(b: ImportBundle, now: string, importId?: string): 
       else addProfile(id, text);
     }
   }
-  // Photos named on pages: listed in the profile until Phase 3 crops them into Photos & files.
-  for (const m of b.media ?? []) {
-    for (const who of m.people ?? []) {
-      const id = pid(who);
-      if (id) addProfile(id, `Photo: ${m.caption ?? 'untitled'}${m.page !== undefined ? ` (p. ${m.page})` : ''}`);
-    }
-  }
+  // Photos named on pages: photos (if the chat cropped them into the zip) or placeholders.
+  const media: MediaRef[] = (b.media ?? []).map((m) => ({
+    ...(m.file ? { file: m.file } : {}),
+    title: m.caption ?? `Photo${m.page !== undefined ? ` on p. ${m.page}` : ''}`,
+    ...(m.page !== undefined ? { page: `p. ${m.page}` } : {}),
+    personIds: (m.people ?? []).map(pid).filter((x): x is string => !!x),
+  }));
   for (const p of people) {
     const lines = profile.get(p.id);
     if (lines?.length) p.note = lines.join('\n');
@@ -396,5 +399,5 @@ export function bundleToItems(b: ImportBundle, now: string, importId?: string): 
     });
   }
 
-  return { people, events, sources, stories, issues, skipped, families: countFamilies(people) };
+  return { people, events, sources, stories, issues, skipped, families: countFamilies(people), media };
 }

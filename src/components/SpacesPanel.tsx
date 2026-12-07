@@ -10,6 +10,7 @@ import { formatDate } from '../lib/dates';
 import { parseDateText } from '../lib/dateInput';
 import { importGedcom } from '../lib/gedcom';
 import { issueCounts, reviewIssues } from '../lib/importStage';
+import { planPhotos } from '../lib/photoImport';
 import { FAMILY_KIND_COLOR } from '../lib/time';
 import { attachmentsOf, packSpace, unpackSpace, ZIP_SUFFIX } from '../lib/attachments';
 import { readSpaceFiles, restoreSpaceFiles, storeFile } from '../lib/attachmentFiles';
@@ -306,7 +307,9 @@ function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, on
     if (!file) return;
     try {
       const r = importGedcom(await file.text(), new Date().getFullYear(), now());
-      onUpdate((s) => addMany(s, { person: r.people, event: r.events, source: r.sources, story: r.stories }, now(), `Imported ${file.name}: ${r.people.length} people, ${r.events.length} events, ${r.stories.length} stories, ${r.sources.length} source(s)`));
+      // Photos the file lists, kept as "no image yet" (add the images in Photos & files).
+      const listed = planPhotos({ media: r.media, images: [], people: r.people, now: now(), newId }).attachments;
+      onUpdate((s) => addMany(s, { person: r.people, event: r.events, source: r.sources, story: r.stories, attachment: listed }, now(), `Imported ${file.name}: ${r.people.length} people, ${r.events.length} events, ${r.stories.length} stories, ${r.sources.length} source(s)`));
       const living = r.people.filter((p) => p.living).length;
       const n = (k: number, one: string, many: string) => `${k} ${k === 1 ? one : many}`;
       setMessage(`Imported ${n(r.people.length, 'person', 'people')}, ${n(r.events.length, 'event', 'events')}, ${n(r.stories.length, 'story', 'stories')} and ${n(r.sources.length, 'source', 'sources')}.${living ? ` ${living} may be living — they stay private.` : ''}${r.skipped.length ? ` Skipped ${r.skipped.length}: ${r.skipped.slice(0, 3).join(' ')}${r.skipped.length > 3 ? ' …' : ''}` : ''}`);

@@ -154,7 +154,8 @@
           "region": { "$ref": "#/$defs/region" },
           "caption": { "type": "string" },
           "people": { "type": "array", "items": { "$ref": "#/$defs/id" } },
-          "kind": { "enum": ["photo", "document", "map", "tree"] }
+          "kind": { "enum": ["photo", "document", "map", "tree"] },
+          "file": { "type": "string", "description": "Only when you crop the image into the zip: its path, e.g. photos/john_smith_p017_1.jpg." }
         }
       }
     },

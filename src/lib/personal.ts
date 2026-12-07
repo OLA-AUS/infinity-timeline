@@ -84,6 +84,18 @@ export interface PersonalAttachment {
   personIds: string[];
   eventIds: string[];
   addedAt: string;
+  /**
+   * A photo the family tree lists but whose image isn't here yet (a GEDCOM OBJE with only a
+   * title, or a FILE that wasn't uploaded). No file is stored; it fills in when a matching image
+   * arrives (photoImport.ts).
+   */
+  placeholder?: boolean;
+  /** The path the tree gave for it (GEDCOM FILE), to match an image uploaded later. */
+  filePath?: string;
+  /** Where the caption came from, e.g. "p. 17" in the source book. */
+  source?: string;
+  /** Which import brought it (see `imports`). */
+  importId?: string;
   archived?: boolean;
 }
 
@@ -242,13 +254,15 @@ export interface ImportRecord {
   title?: string;
   kind: string;
   counts: { people: number; events: number; sources: number; stories: number; families: number; issues: number };
+  /** Photos: linked by the tree, matched by file name, still to place, listed with no image. */
+  photos?: { linked: number; matched: number; unmatched: number; listed: number };
   /** The source every fact from this file cites ("Family record: …"). */
   sourceId?: string;
   /** Copies of the uploaded file(s), kept in Photos & files. */
   attachmentIds?: string[];
 }
 
-export type IssueType = 'conflict' | 'unreadable' | 'inferred' | 'missing' | 'possible-duplicate' | 'privacy' | 'out-of-range';
+export type IssueType = 'conflict' | 'unreadable' | 'inferred' | 'missing' | 'possible-duplicate' | 'privacy' | 'out-of-range' | 'photo';
 export type IssueSeverity = 'warning' | 'check' | 'info';
 /** Where a fact came from: a page of the document, a short quote, and (later) a region of the page image. */
 export interface IssueRef { page?: number | string; quote?: string; source?: string; region?: [number, number, number, number] }
@@ -260,7 +274,9 @@ export interface ImportIssue {
   personIds: string[];
   eventIds: string[];
   /** Two versions that disagree, each with where it came from. */
-  options?: { label: string; date?: FuzzyDate; refs?: IssueRef[] }[];
+  options?: { label: string; date?: FuzzyDate; refs?: IssueRef[]; personIds?: string[] }[];
+  /** For a photo issue: the photo (in `attachments`) it's about. */
+  attachmentId?: string;
   suggested?: number;
   refs?: IssueRef[];
   status: 'open' | 'resolved' | 'dismissed' | 'later';
