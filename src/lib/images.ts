@@ -3,8 +3,16 @@
 // just to draw a 40-pixel circle.
 const THUMB_PX = 320;
 
-/** A thumbnail for an image file, or null if this browser can't read it (e.g. HEIC on some phones). */
+/** A thumbnail for an image file, or null if this browser can't read it (e.g. HEIC on some phones).
+ *  Made in a background worker where the browser can (so a big import doesn't freeze the page),
+ *  otherwise on the page itself. */
 export async function makeThumbnail(file: Blob, size = THUMB_PX): Promise<Blob | null> {
+  const fromWorker = await thumbInWorker(file, size);
+  if (fromWorker) return fromWorker;
+  return thumbOnPage(file, size);
+}
+
+async function thumbOnPage(file: Blob, size: number): Promise<Blob | null> {
   try {
     const bmp = await createImageBitmap(file);
     const scale = Math.min(1, size / Math.max(bmp.width, bmp.height));
@@ -19,4 +27,42 @@ export async function makeThumbnail(file: Blob, size = THUMB_PX): Promise<Blob |
   } catch {
     return null;
   }
+}
+
+// One shared worker, started the first time it's needed. If it can't start (an old browser), every
+// thumbnail is made on the page instead.
+let worker: Worker | null | undefined;
+let nextId = 1;
+const waiting = new Map<number, (b: Blob | null) => void>();
+
+function getWorker(): Worker | null {
+  if (worker !== undefined) return worker;
+  try {
+    if (typeof Worker === 'undefined' || typeof OffscreenCanvas === 'undefined') return (worker = null);
+    worker = new Worker(new URL('./thumbWorker.ts', import.meta.url), { type: 'module' });
+    worker.onmessage = (e: MessageEvent<{ id: number; blob: Blob | null }>) => {
+      waiting.get(e.data.id)?.(e.data.blob);
+      waiting.delete(e.data.id);
+    };
+    worker.onerror = () => {
+      // The worker broke: answer everything still waiting with null (they're redone on the page).
+      for (const done of waiting.values()) done(null);
+      waiting.clear();
+      worker?.terminate();
+      worker = null;
+    };
+  } catch {
+    worker = null;
+  }
+  return worker;
+}
+
+function thumbInWorker(file: Blob, size: number): Promise<Blob | null> {
+  const w = getWorker();
+  if (!w) return Promise.resolve(null);
+  const id = nextId++;
+  return new Promise((resolve) => {
+    waiting.set(id, resolve);
+    w.postMessage({ id, blob: file, size });
+  });
 }

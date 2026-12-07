@@ -15,16 +15,20 @@ import { checkTree, type TreeCheck } from './familyChecks';
 import { livingStatus } from './familyLiving';
 import { importGedcom } from './gedcom';
 import { countFamilies, type StagedItems } from './importBundle';
+import type { PhotoPlan } from './photoImport';
 import { addMany, archive, dismiss, newId, upsert, type ImportIssue, type ImportRecord, type IssueSeverity, type PersonalAttachment, type PersonalSource, type PersonalSpace } from './personal';
 
 export interface StageInput {
-  kind: 'bundle' | 'gedcom';
+  /** photos: an upload of images only, added to the tree that's there. */
+  kind: 'bundle' | 'gedcom' | 'photos';
   fileName: string;
   fileHash?: string;
   title?: string;
   items: StagedItems;
   /** The file as a family record: a source every imported fact cites (see recordSource). */
   record?: PersonalSource;
+  /** Photos: new ones, placeholders, placeholders filled, and photo issues (photoImport.ts). */
+  photos?: Pick<PhotoPlan, 'attachments' | 'fills' | 'issues' | 'counts'>;
 }
 
 /**
@@ -54,7 +58,7 @@ export function attachRecordFile(space: PersonalSpace, importId: string, file: P
 export function gedcomItems(text: string, thisYear: number, now: string, importId?: string): StagedItems {
   const r = importGedcom(text, thisYear, now);
   const people = importId ? r.people.map((p) => ({ ...p, importId, checked: false })) : r.people;
-  return { people, events: r.events, sources: r.sources, stories: r.stories, issues: [], skipped: r.skipped, families: countFamilies(people) };
+  return { people, events: r.events, sources: r.sources, stories: r.stories, issues: [], skipped: r.skipped, families: countFamilies(people), media: r.media };
 }
 
 /** SHA-256 of a file's bytes as hex (browser and Node both have crypto.subtle). */
@@ -75,7 +79,7 @@ export function stageImport(space: PersonalSpace, input: StageInput, importId: s
   // may have been set by hand).
   const verdicts = livingStatus([...space.people, ...people], [...space.events, ...events], thisYear);
   for (const p of people) if (!p.living) p.living = verdicts.get(p.id)?.living ?? false;
-  const issues = items.issues.map((q) => ({ ...q, importId }));
+  const issues = [...items.issues, ...(input.photos?.issues ?? [])].map((q) => ({ ...q, importId }));
   const record: ImportRecord = {
     id: importId,
     at: now,
@@ -85,8 +89,13 @@ export function stageImport(space: PersonalSpace, input: StageInput, importId: s
     kind: input.kind,
     counts: { people: people.length, events: events.length, sources: items.sources.length, stories: items.stories.length, families: items.families, issues: issues.length },
     ...(recordSrc ? { sourceId: recordSrc.id } : {}),
+    ...(input.photos ? { photos: input.photos.counts } : {}),
   };
-  const next = addMany(space, { person: people, event: events, source: sources, story: items.stories }, now, `Imported ${input.fileName}: ${people.length} people, ${events.length} events, ${items.stories.length} stories, ${items.sources.length} source(s)`);
+  const photos = input.photos?.attachments ?? [];
+  const what = people.length ? `${people.length} people, ${events.length} events, ${items.stories.length} stories, ${items.sources.length} source(s)` : '';
+  const pics = photos.length + (input.photos?.fills.length ?? 0);
+  let next = addMany(space, { person: people, event: events, source: sources, story: items.stories, attachment: photos }, now, `Imported ${input.fileName}: ${[what, pics ? `${pics} photo(s)` : ''].filter(Boolean).join(', ')}`);
+  for (const f of input.photos?.fills ?? []) next = upsert(next, 'attachment', f, now, `Added the image for “${f.title}”`);
   return { ...next, imports: [...(next.imports ?? []), record], importIssues: [...(next.importIssues ?? []), ...issues] };
 }
 
@@ -143,6 +152,7 @@ export function issueSummary(issues: ReviewIssue[]): { type: ImportIssue['type']
     'possible-duplicate': ['possible duplicate', 'possible duplicates'],
     privacy: ['privacy note', 'privacy notes'],
     'out-of-range': ['date to check', 'dates to check'],
+    photo: ['photo to place', 'photos to place'],
   };
   const counts = new Map<ImportIssue['type'], number>();
   for (const q of issues) counts.set(q.type, (counts.get(q.type) ?? 0) + (q.id === 'check:living' || q.id === 'check:unsourced' ? 0 : 1));
@@ -153,6 +163,8 @@ export function issueSummary(issues: ReviewIssue[]): { type: ImportIssue['type']
 
 export type IssueAction =
   | { kind: 'use'; option: number }
+  /** A photo: these are the people in it (chosen from the whole tree). */
+  | { kind: 'people'; personIds: string[] }
   | { kind: 'edit'; eventId: string; date: FuzzyDate }
   | { kind: 'keep-both' }
   | { kind: 'not-a-problem' }
@@ -185,8 +197,26 @@ function setEventDate(space: PersonalSpace, eventId: string, date: FuzzyDate, no
   return next;
 }
 
+/** Tag a photo with the people in it (an earlier tag is replaced). */
+function setPhotoPeople(space: PersonalSpace, attachmentId: string, personIds: string[], now: string): PersonalSpace {
+  const a = (space.attachments ?? []).find((x) => x.id === attachmentId);
+  if (!a) return space;
+  const names = personIds.map((id) => space.people.find((p) => p.id === id)?.name).filter(Boolean).join(', ');
+  return upsert(space, 'attachment', { ...a, personIds: [...new Set(personIds)] }, now, `Tagged “${a.title}”: ${names || 'nobody'}`);
+}
+
 export function applyAction(space: PersonalSpace, issue: ReviewIssue, action: IssueAction, now: string): PersonalSpace {
   const opts = issue.options ?? [];
+  // Photo cards: choose who is in it, or skip (the photo stays in Photos & files, untagged).
+  if (issue.type === 'photo' && issue.attachmentId) {
+    const ids = action.kind === 'people' ? action.personIds : action.kind === 'use' ? opts[action.option]?.personIds : undefined;
+    if (ids?.length) {
+      const next = setPhotoPeople(space, issue.attachmentId, ids, now);
+      return setStored(next, issue.id, { status: 'resolved', resolution: `Tagged ${ids.length} ${ids.length === 1 ? 'person' : 'people'}` }, now, `Placed a photo: ${issue.message}`);
+    }
+    if (action.kind === 'not-a-problem') return setStored(space, issue.id, { status: 'dismissed', resolution: 'Skipped' }, now, `Skipped a photo: ${issue.message}`);
+  }
+  if (action.kind === 'people') return space;
   if (action.kind === 'later') return issue.live ? space : setStored(space, issue.id, { status: 'later' }, now, `Left for later: ${issue.message}`);
   if (action.kind === 'not-a-problem') return issue.live ? dismiss(space, issue.id, now, `Checked: ${issue.message}`) : setStored(space, issue.id, { status: 'dismissed', resolution: 'Not a problem' }, now, `Not a problem: ${issue.message}`);
 

@@ -75,6 +75,15 @@ export async function deleteSpace(id: string): Promise<void> {
 
 export async function putFile(file: StoredFile): Promise<void> {
   await run('readwrite', (s) => s.put(file), FILES);
+  for (const fn of storedListeners) fn(file.key);
+}
+
+// Pictures already on screen that were waiting for their file (an import adds the photos to the
+// tree first and saves the images just after) hear when it arrives.
+const storedListeners = new Set<(key: string) => void>();
+export function onFileStored(fn: (key: string) => void): () => void {
+  storedListeners.add(fn);
+  return () => storedListeners.delete(fn);
 }
 
 export async function getFile(key: string): Promise<StoredFile | undefined> {

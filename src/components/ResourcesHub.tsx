@@ -4,7 +4,7 @@
 // "Back up" in the space packs it all into one .zip.
 import { useMemo, useState } from 'react';
 import { attachmentsOf, fileKey, formatSize, KIND_ICON, totalSize } from '../lib/attachments';
-import { storeFile } from '../lib/attachmentFiles';
+import { storeFile, storeImageAs } from '../lib/attachmentFiles';
 import { formatDate } from '../lib/dates';
 import { parseDateText } from '../lib/dateInput';
 import { archive, upsert, type PersonalAttachment, type PersonalSpace } from '../lib/personal';
@@ -72,7 +72,7 @@ export function ResourcesHub({ space, onUpdate, about }: {
             {editing === a.id ? (
               <AttachmentEdit space={space} a={a} onUpdate={onUpdate} onDone={() => setEditing(null)} />
             ) : (
-              <AttachmentCard space={space} a={a} onEdit={() => setEditing(a.id)} onRemove={() => {
+              <AttachmentCard space={space} a={a} onUpdate={onUpdate} onEdit={() => setEditing(a.id)} onRemove={() => {
                 if (confirm(`Remove “${a.title}”? It's kept in the space's history, and its file stays in your backups.`)) onUpdate((s) => archive(s, 'attachment', a.id, now()));
               }} />
             )}
@@ -83,8 +83,44 @@ export function ResourcesHub({ space, onUpdate, about }: {
   );
 }
 
-function AttachmentCard({ space, a, onEdit, onRemove }: { space: PersonalSpace; a: PersonalAttachment; onEdit: () => void; onRemove: () => void }) {
-  const thumb = useFileUrl(a.kind === 'photo' ? fileKey(space.id, a.id) : undefined);
+function AttachmentCard({ space, a, onEdit, onRemove, onUpdate }: { space: PersonalSpace; a: PersonalAttachment; onEdit: () => void; onRemove: () => void; onUpdate?: (fn: (s: PersonalSpace) => PersonalSpace) => void }) {
+  const thumb = useFileUrl(a.kind === 'photo' && !a.placeholder ? fileKey(space.id, a.id) : undefined);
+  const [err, setErr] = useState('');
+  // A photo the tree lists with no image yet: add the image here (it keeps its caption and people).
+  const addImage = async (file: File | undefined) => {
+    if (!file || !onUpdate) return;
+    try {
+      await storeImageAs(space.id, a.id, file);
+      onUpdate((s) => {
+        const cur = (s.attachments ?? []).find((x) => x.id === a.id);
+        if (!cur) return s;
+        const filled = { ...cur, fileName: file.name, mime: file.type || 'image/jpeg', size: file.size };
+        delete filled.placeholder;
+        return upsert(s, 'attachment', filled, now(), `Added the image for “${cur.title}”`);
+      });
+    } catch (e) {
+      setErr((e as Error).message);
+    }
+  };
+  if (a.placeholder) {
+    const names = a.personIds.map((id) => space.people.find((p) => p.id === id)?.name).filter(Boolean);
+    return (
+      <div className="hub-card placeholder">
+        <span className="hub-thumb" aria-hidden><span>🖼</span></span>
+        <div className="hub-body">
+          <b>{a.title}</b>
+          <small className="muted">Listed in the tree, no image yet{a.source ? ` · ${a.source}` : ''}</small>
+          {names.length > 0 && <small className="hub-tags">{names.join(' · ')}</small>}
+          <div className="row wrap">
+            {onUpdate && <label className="btn">Add the image<input type="file" accept="image/*,.heic" hidden onChange={(e) => { void addImage(e.target.files?.[0]); e.target.value = ''; }} /></label>}
+            <button onClick={onEdit}>Edit</button>
+            <button onClick={onRemove}>Remove</button>
+          </div>
+          {err && <small className="form-error">{err}</small>}
+        </div>
+      </div>
+    );
+  }
   const [open, setOpen] = useState(false);
   const names = a.personIds.map((id) => space.people.find((p) => p.id === id)?.name).filter(Boolean);
   const events = a.eventIds.map((id) => space.events.find((e) => e.id === id)?.title).filter(Boolean);

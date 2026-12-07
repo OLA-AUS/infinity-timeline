@@ -10,3 +10,14 @@ describe('family document prompt', () => {
     expect(schema.properties.bundle_version.const).toBe('1.0');
   });
 });
+
+describe('the photo option', () => {
+  it('adds the crop-and-zip instructions to either prompt, and nothing without photos', async () => {
+    const { familyPrompt, BOOK_PROMPT } = await import('./bookPrompt');
+    expect(familyPrompt('json', false)).toBe(FAMILY_DOC_PROMPT);
+    expect(familyPrompt('json', true)).toContain('photos/photo-list.csv');
+    expect(familyPrompt('json', true)).toContain('firstname_lastname_pNNN_n.jpg');
+    expect(familyPrompt('ged', true).startsWith(BOOK_PROMPT.trimEnd())).toBe(true);
+    expect(familyPrompt('ged', true)).toContain('2 FILE photos/<name>');
+  });
+});

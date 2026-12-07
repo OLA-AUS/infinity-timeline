@@ -74,6 +74,23 @@ export interface GedcomResult {
   stories: PersonalStory[];
   /** Plain-English notes about anything skipped (e.g. an unreadable date). */
   skipped: string[];
+  /**
+   * Photos and documents the file links (OBJE, inline or as records, under people and families),
+   * one per image: an image linked from several people is one entry naming them all. Turned into
+   * photos (or "listed, no image yet" placeholders) by photoImport.ts.
+   */
+  media: GedcomMedia[];
+}
+
+export interface GedcomMedia {
+  /** The FILE path as written (may be missing: a photo listed by title only). */
+  file?: string;
+  title?: string;
+  /** Where it came from in a source book (_PAGE), if given. */
+  page?: string;
+  note?: string;
+  /** Local ids of everyone it's linked from (both partners for a family's OBJE). */
+  personIds: string[];
 }
 
 type Kind = PersonalEvent['kind'];
@@ -133,8 +150,8 @@ const realValue = (v: string | undefined) => (v && v.toUpperCase() !== 'Y' && !v
 
 /**
  * Turn GEDCOM text into people, events, stories and sources for a space (with fresh local ids).
- * `thisYear` decides who counts as living. Nothing is fetched — media files are not imported,
- * but their titles are listed in the person's profile so they can be added later.
+ * `thisYear` decides who counts as living. Nothing is fetched: photos the file links come back
+ * in `media` (paths and captions), and the images themselves are matched by photoImport.ts.
  */
 export function importGedcom(text: string, thisYear: number, now = `${thisYear}-01-01T00:00:00.000Z`): GedcomResult {
   const roots = parseGedcomTree(text);
@@ -169,6 +186,28 @@ export function importGedcom(text: string, thisYear: number, now = `${thisYear}-
   /** Who a story is "told by": the author of the first cited source, else of the file's first source. */
   const defaultTeller = [...authorByXref.values()].find(Boolean) || 'Family tree file';
   const tellerOf = (l: Line) => children(l, 'SOUR').map((s) => authorByXref.get(s.value)).find(Boolean) || defaultTeller;
+
+  // Photos and documents: OBJE lines under people and families, inline or pointing at records.
+  const objeRecords = new Map(roots.filter((r) => r.tag === 'OBJE' && r.xref).map((r) => [r.xref!, r]));
+  const mediaByKey = new Map<string, GedcomMedia>();
+  const addMedia = (o: Line, personIds: string[]) => {
+    const rec = o.value?.startsWith('@') ? objeRecords.get(o.value) : undefined;
+    const src = rec ?? o;
+    const fileLine = child(src, 'FILE');
+    const file = fileLine?.value?.trim() || undefined;
+    const title = child(src, 'TITL')?.value || (fileLine ? child(fileLine, 'TITL')?.value : undefined) || undefined;
+    if (!file && !title) return;
+    const page = child(o, '_PAGE')?.value || child(src, '_PAGE')?.value || undefined;
+    const note = notesOf(src).join(' ') || undefined;
+    // One image, one entry: by file name, else by record, else by the caption itself.
+    const key = file ? `f:${file.replace(/\\/g, '/').split('/').pop()!.toLowerCase()}` : rec?.xref ? `x:${rec.xref}` : `t:${title!.toLowerCase().replace(/\s+/g, ' ').trim()}`;
+    const have = mediaByKey.get(key);
+    if (have) {
+      have.personIds = [...new Set([...have.personIds, ...personIds])];
+      have.title ??= title;
+      have.page ??= page;
+    } else mediaByKey.set(key, { ...(file ? { file } : {}), ...(title ? { title } : {}), ...(page ? { page } : {}), ...(note ? { note } : {}), personIds: [...personIds] });
+  };
 
   const citations = (l: Line) => children(l, 'SOUR').map((s) => sourceByXref.get(s.value)?.id).filter((x): x is string => !!x);
   /** "Source: Family history, p. 14." for each citation that gives a page. */
@@ -288,10 +327,7 @@ export function importGedcom(text: string, thisYear: number, now = `${thisYear}-
     // Source pages cited on the person, and photos or documents the file mentions.
     const pages = pagesOf(r);
     if (pages.length) addProfile(person.id, `Sources: ${pages.join('; ')}`);
-    const media = children(r, 'OBJE')
-      .map((o) => child(o, 'TITL')?.value || child(child(o, 'FILE') ?? o, 'TITL')?.value || child(o, 'FILE')?.value || '')
-      .filter(Boolean);
-    if (media.length) addProfile(person.id, `Photos and documents mentioned: ${media.join('; ')}`);
+    for (const o of children(r, 'OBJE')) addMedia(o, [person.id]);
 
     // The person's own notes: in their profile, and as stories on their birth (or first) event.
     const notes = notesOf(r);
@@ -326,6 +362,7 @@ export function importGedcom(text: string, thisYear: number, now = `${thisYear}-
     }
     const names = partners.map((p) => p.name).join(' and ');
     const ids = partners.map((p) => p.id);
+    for (const o of children(r, 'OBJE')) addMedia(o, ids);
     const famEvents: PersonalEvent[] = [];
     for (const l of r.children) {
       const info = FAM_EVENTS[l.tag];
@@ -356,5 +393,5 @@ export function importGedcom(text: string, thisYear: number, now = `${thisYear}-
   }
   const verdicts = livingStatus(people, events, thisYear);
   for (const p of people) p.living = !recordedDeath.has(p.id) && (verdicts.get(p.id)?.living ?? false);
-  return { people, events, sources, stories, skipped };
+  return { people, events, sources, stories, skipped, media: [...mediaByKey.values()] };
 }

@@ -65,7 +65,12 @@ export function familyRecords(space: PersonalSpace): FamilyRecord[] {
       id: `import:${r.id}`,
       kind: 'import',
       title: r.title || r.fileName,
-      detail: `${r.kind === 'gedcom' ? 'Family-tree file' : 'Read by an AI chat'} · ${r.counts.people} people, ${r.counts.families} families, ${r.counts.events} events${r.title && r.title !== r.fileName ? ` · ${r.fileName}` : ''}`,
+      detail: [
+        r.kind === 'gedcom' ? 'Family-tree file' : r.kind === 'photos' ? 'Photos' : 'Read by an AI chat',
+        r.counts.people ? `${r.counts.people} people, ${r.counts.families} families, ${r.counts.events} events` : '',
+        r.photos && r.photos.linked + r.photos.matched ? `${r.photos.linked + r.photos.matched} photos` : '',
+        r.title && r.title !== r.fileName ? r.fileName : '',
+      ].filter(Boolean).join(' · '),
       at: r.at,
       personIds: whoOf(live(space.people).filter((p) => p.importId === r.id).map((p) => p.id)),
       ...(r.attachmentIds?.[0] ? { attachmentId: r.attachmentIds[0] } : {}),
@@ -109,10 +114,10 @@ export function familyRecords(space: PersonalSpace): FamilyRecord[] {
       id: `file:${a.id}`,
       kind: 'file',
       title: a.title,
-      detail: [a.description && clip(a.description, 100), `${a.fileName} · ${kb(a.size)}`].filter(Boolean).join(' · '),
+      detail: [a.description && clip(a.description, 100), a.placeholder ? 'listed in the tree, no image yet' : `${a.fileName} · ${kb(a.size)}`].filter(Boolean).join(' · '),
       at: a.addedAt,
       personIds: whoOf([...a.personIds, ...a.eventIds.flatMap((id) => eventPeople.get(id) ?? [])]),
-      attachmentId: a.id,
+      ...(a.placeholder ? {} : { attachmentId: a.id }),
     });
   }
 

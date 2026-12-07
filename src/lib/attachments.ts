@@ -83,6 +83,7 @@ export function packSpace(space: PersonalSpace, files: Map<string, Uint8Array>, 
   };
   const missing: string[] = [];
   for (const a of space.attachments ?? []) {
+    if (a.placeholder) continue; // listed by the tree, no image yet: nothing to pack
     const bytes = files.get(a.id);
     if (!bytes) {
       missing.push(a.title);
