@@ -1,0 +1,115 @@
+0 HEAD
+1 SOUR TEST
+1 GEDC
+2 VERS 5.5.1
+1 CHAR UTF-8
+0 @S0@ SOUR
+1 TITL The Hartwell Family Story (made-up test book: not real people)
+1 AUTH Test Author
+0 @I1@ INDI
+1 NAME Thomas /Hartwell/
+1 SEX M
+1 BIRT
+2 DATE 12 MAR 1798
+2 PLAC Maidstone, Kent, England
+2 SOUR @S0@
+3 PAGE 3
+1 EVEN
+2 TYPE Convicted
+2 DATE 14 APR 1818
+2 PLAC Maidstone, Kent, England
+2 NOTE Sentenced to transportation for life for stealing a sheep.
+1 IMMI
+2 DATE 1819
+2 PLAC Sydney, New South Wales
+2 NOTE Arrived on the ship Neptune.
+1 OCCU Shepherd
+2 DATE 1828
+2 PLAC Goulburn, New South Wales
+1 DEAT
+2 DATE 1871
+2 PLAC Goulburn, New South Wales
+1 FAMS @F1@
+0 @I2@ INDI
+1 NAME Margaret /Doyle/
+1 SEX F
+1 BIRT
+2 DATE ABT 1803
+2 PLAC County Cork, Ireland
+1 IMMI
+2 DATE 1822
+2 PLAC Sydney, New South Wales
+2 NOTE Came free on the ship Neptune with her sister.
+1 DEAT
+2 DATE 1879
+2 PLAC Goulburn, New South Wales
+1 FAMS @F1@
+0 @I3@ INDI
+1 NAME James /Hartwell/
+1 SEX M
+1 BIRT
+2 DATE 1826
+2 PLAC Parramatta, New South Wales
+1 EVEN
+2 TYPE Gold rush
+2 DATE 1851
+2 PLAC Ballarat, Victoria
+2 NOTE Went to the diggings at Ballarat and was at the Eureka Stockade.
+1 OCCU Shepherd
+2 PLAC Goulburn, New South Wales
+1 DEAT
+2 DATE 1902
+2 PLAC Goulburn, New South Wales
+1 FAMC @F1@
+1 FAMS @F2@
+0 @I4@ INDI
+1 NAME Ellen /Price/
+1 SEX F
+1 BIRT
+2 DATE 1832
+1 DEAT
+2 DATE 1910
+1 FAMS @F2@
+0 @I5@ INDI
+1 NAME William James /Hartwell/
+1 SEX M
+1 BIRT
+2 DATE 4 JUN 1894
+2 PLAC Goulburn, New South Wales
+1 EVEN
+2 TYPE Enlisted
+2 DATE 17 AUG 1915
+2 PLAC Goulburn, New South Wales
+2 NOTE Enlisted in the AIF, 10th Battalion. Sailed on HMAT Ascanius.
+1 DEAT
+2 DATE 23 JUL 1916
+2 PLAC Pozieres, France
+2 NOTE Killed in action at Pozieres.
+1 FAMC @F2@
+0 @I6@ INDI
+1 NAME Rose /Hartwell/
+1 SEX F
+1 BIRT
+2 DATE 1840
+1 FAMC @F2@
+0 @I7@ INDI
+1 NAME Thomas /Hartwell/
+1 SEX M
+1 BIRT
+2 DATE 1799
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+1 CHIL @I3@
+1 MARR
+2 DATE 1824
+2 PLAC Parramatta, New South Wales
+0 @F2@ FAM
+1 HUSB @I3@
+1 WIFE @I4@
+1 CHIL @I5@
+1 CHIL @I6@
+1 MARR
+2 DATE 1855
+2 PLAC Goulburn, New South Wales
+0 TRLR

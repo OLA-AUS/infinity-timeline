@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://everriver.app/prompts/family-document/schema.v1.json",
+  "title": "EverRiver family document import bundle, version 1.0",
+  "description": "What an AI reader returns for a family document (a book, certificate, headstone, letter or notes). Every fact points to where it came from. Stated and inferred are kept apart. When sources disagree, both versions are kept and an issue is raised.",
+  "type": "object",
+  "required": ["bundle_version", "people"],
+  "additionalProperties": false,
+  "$defs": {
+    "id": { "type": "string", "minLength": 1 },
+    "refs": { "type": "array", "items": { "$ref": "#/$defs/id" }, "description": "Ids from source_refs." },
+    "region": { "type": "array", "items": { "type": "number" }, "minItems": 4, "maxItems": 4, "description": "x, y, width, height on the page, as fractions of the page (0–1)." },
+    "date": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "text_as_written": { "type": "string", "description": "The date exactly as the document writes it." },
+        "value": { "type": "string", "pattern": "^-?\\d{1,4}(-\\d{2}(-\\d{2})?)?$", "description": "YYYY, YYYY-MM or YYYY-MM-DD. Never add a month or day the document doesn't give." },
+        "qualifier": { "enum": ["exact", "about", "before", "after", "between"] },
+        "end": { "type": ["string", "null"], "description": "The later end of a 'between' date, same format as value." }
+      }
+    }
+  },
+  "properties": {
+    "bundle_version": { "const": "1.0" },
+    "part": { "type": "object", "additionalProperties": false, "description": "For a long document sent in parts.", "properties": { "number": { "type": "integer" }, "of": { "type": ["integer", "null"] }, "pages": { "type": "string", "description": "e.g. \"1–25\"" } } },
+    "document": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string" },
+        "author": { "type": "string" },
+        "year": { "type": ["string", "integer"] },
+        "kind": { "enum": ["book", "certificate", "headstone", "letter", "newspaper", "gedcom", "spreadsheet", "notes", "photo"] },
+        "pages": { "type": "integer" },
+        "page_numbering": { "enum": ["pdf", "printed"], "description": "pdf = page numbers counted from the start of the file." },
+        "file_hash": { "type": "string" }
+      }
+    },
+    "people": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "names"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "#/$defs/id", "description": "P1, P2, … Keep the same id for the same person in every part." },
+          "names": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "given": { "type": "string" },
+                "surname": { "type": "string" },
+                "type": { "enum": ["birth", "married", "aka", "religious", "misspelling"] },
+                "source_refs": { "$ref": "#/$defs/refs" }
+              }
+            }
+          },
+          "nicknames": { "type": "array", "items": { "type": "string" } },
+          "sex": { "enum": ["M", "F", "U"] },
+          "living": { "enum": ["yes", "no", "unknown"], "description": "The app works this out again with its own rules." },
+          "notes": {
+            "type": "array",
+            "items": { "type": "object", "required": ["text"], "additionalProperties": false, "properties": { "text": { "type": "string" }, "kind": { "enum": ["story", "summary", "quote"] }, "source_refs": { "$ref": "#/$defs/refs" } } }
+          },
+          "confidence": { "type": "number", "minimum": 0, "maximum": 1, "description": "How sure you are this is a real, distinct person." }
+        }
+      }
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "a", "b"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "#/$defs/id" },
+          "type": { "enum": ["parent-child", "partner", "sibling"], "description": "For parent-child, a is the parent and b the child." },
+          "a": { "$ref": "#/$defs/id" },
+          "b": { "$ref": "#/$defs/id" },
+          "pedigree": { "enum": ["birth", "adopted", "step", "foster", "unknown"] },
+          "basis": { "enum": ["stated", "inferred"] },
+          "reason": { "type": "string", "description": "Required when basis is inferred: what you inferred it from." },
+          "source_refs": { "$ref": "#/$defs/refs" }
+        }
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "people"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "#/$defs/id" },
+          "type": { "enum": ["birth", "baptism", "marriage", "divorce", "death", "burial", "residence", "occupation", "arrival", "emigration", "education", "military", "religious-vows", "land", "award", "other"] },
+          "label": { "type": "string", "description": "A short label for 'other', e.g. Convicted, Ticket of leave." },
+          "people": { "type": "array", "minItems": 1, "items": { "type": "object", "required": ["id"], "additionalProperties": false, "properties": { "id": { "$ref": "#/$defs/id" }, "role": { "enum": ["principal", "spouse", "witness", "informant", "godparent"] } } } },
+          "date": { "oneOf": [{ "$ref": "#/$defs/date" }, { "type": "null" }] },
+          "place": { "oneOf": [{ "type": "object", "additionalProperties": false, "properties": { "text_as_written": { "type": "string" }, "normalised": { "type": "string" } } }, { "type": "null" }] },
+          "value": { "type": "string", "description": "For an occupation, the job; for military, the unit." },
+          "age": { "type": "string" },
+          "cause": { "type": "string" },
+          "notes": { "type": "string" },
+          "basis": { "enum": ["stated", "inferred"] },
+          "source_refs": { "$ref": "#/$defs/refs" }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "#/$defs/id", "description": "S0 is the document itself." },
+          "title": { "type": "string" },
+          "kind": { "enum": ["certificate", "register", "newspaper", "book", "oral", "photo", "other"] },
+          "author": { "type": "string" },
+          "year": { "type": ["string", "integer"] },
+          "citation": { "type": "string" },
+          "url": { "type": "string" }
+        }
+      }
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "#/$defs/id" },
+          "source": { "$ref": "#/$defs/id" },
+          "page": { "type": ["integer", "string"] },
+          "region": { "$ref": "#/$defs/region" },
+          "quote": { "type": "string", "maxLength": 200, "description": "At most 25 words." }
+        }
+      }
+    },
+    "media": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "#/$defs/id" },
+          "page": { "type": ["integer", "string"] },
+          "region": { "$ref": "#/$defs/region" },
+          "caption": { "type": "string" },
+          "people": { "type": "array", "items": { "$ref": "#/$defs/id" } },
+          "kind": { "enum": ["photo", "document", "map", "tree"] }
+        }
+      }
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "message"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "#/$defs/id" },
+          "type": { "enum": ["conflict", "unreadable", "inferred", "missing", "possible-duplicate", "privacy", "out-of-range"] },
+          "severity": { "enum": ["check", "warning", "info"] },
+          "people": { "type": "array", "items": { "$ref": "#/$defs/id" } },
+          "events": { "type": "array", "items": { "$ref": "#/$defs/id" } },
+          "message": { "type": "string", "description": "One plain sentence, e.g. \"Thomas's death is 1871 on p. 9 but 1872 on p. 30.\"" },
+          "options": { "type": "array", "items": { "type": "object", "required": ["label"], "additionalProperties": false, "properties": { "label": { "type": "string", "description": "For a date conflict, the date itself (e.g. 1871 or 1871-05-13)." }, "source_refs": { "$ref": "#/$defs/refs" } } } },
+          "suggested": { "type": "integer", "description": "Index of the option you'd suggest, if any." },
+          "source_refs": { "$ref": "#/$defs/refs" }
+        }
+      }
+    }
+  }
+}

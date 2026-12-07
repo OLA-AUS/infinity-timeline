@@ -16,18 +16,22 @@
 // Dates use GEDCOM's own words (ABT, BEF, AFT, BET … AND, EST, CAL), which src/lib/dateInput.ts
 // already understands, so "ABT 1920" glows as a span like any uncertain date.
 //
-// Living people: anyone with no death record, born within the last LIVING_YEARS years (or with
-// no birth date at all), is marked `living`. Everything stays on this device either way, but the
-// flag matters later: living people stay hidden in any public space unless they approve.
+// Living people: decided by the family rule in familyLiving.ts (no death or burial recorded, and
+// born within 90 years, or estimated so from a parent born 1912 or later, or from a partner).
+// Everything stays on this device either way, but the flag matters later: living people stay
+// hidden in any public space unless they approve.
+//
+// Families: children get their parents (`parentIds`), partners get each other (`partnerIds`,
+// even with no dated marriage), and children of a family with no parents named get each other
+// as brothers and sisters (`siblingIds`).
 //
 // GEDCOM is a simple line format: "<level> [@ID@] <TAG> [value]". Level 0 starts a record;
 // deeper levels belong to the line above them.
 import type { FuzzyDate } from '../types';
 import { parseDateText } from './dateInput';
+import { livingStatus } from './familyLiving';
 import { newId, type PersonalEvent, type PersonalPerson, type PersonalSource, type PersonalStory } from './personal';
 
-/** No death record and born within this many years → treated as living. */
-export const LIVING_YEARS = 100;
 
 interface Line {
   level: number;
@@ -203,6 +207,7 @@ export function importGedcom(text: string, thisYear: number, now = `${thisYear}-
   const events: PersonalEvent[] = [];
   const stories: PersonalStory[] = [];
   const personByXref = new Map<string, PersonalPerson>();
+  const recordedDeath = new Set<string>(); // a DEAT/BURI line, dated or not ("1 DEAT Y")
   const profileOf = new Map<string, string[]>(); // person id → profile lines
   const addProfile = (id: string, line: string) => profileOf.set(id, [...(profileOf.get(id) ?? []), line]);
   const story = (eventId: string, text: string, l: Line) =>
@@ -295,8 +300,7 @@ export function importGedcom(text: string, thisYear: number, now = `${thisYear}-
     person.note = [...(profileOf.get(person.id) ?? []), ...notes].join('\n') || undefined;
     profileOf.delete(person.id);
 
-    const died = !!child(r, 'DEAT');
-    person.living = !died && (!person.born || person.born.latest > thisYear - LIVING_YEARS);
+    if (child(r, 'DEAT') || child(r, 'BURI') || child(r, 'CREM')) recordedDeath.add(person.id);
     people.push(person);
     personByXref.set(r.xref!, person);
   }
@@ -308,7 +312,18 @@ export function importGedcom(text: string, thisYear: number, now = `${thisYear}-
       const kid = personByXref.get(c.value ?? '');
       if (kid && partners.length) kid.parentIds = [...new Set([...(kid.parentIds ?? []), ...partners.map((p) => p.id)])];
     }
-    if (!partners.length) continue;
+    if (!partners.length) {
+      // Brothers and sisters whose parents aren't named.
+      const kids = children(r, 'CHIL').map((c) => personByXref.get(c.value ?? '')).filter((p): p is PersonalPerson => !!p);
+      for (const k of kids) {
+        const others = kids.filter((x) => x !== k).map((x) => x.id);
+        if (others.length) k.siblingIds = [...new Set([...(k.siblingIds ?? []), ...others])];
+      }
+      continue;
+    }
+    if (partners.length > 1) {
+      for (const p of partners) p.partnerIds = [...new Set([...(p.partnerIds ?? []), ...partners.filter((x) => x !== p).map((x) => x.id)])];
+    }
     const names = partners.map((p) => p.name).join(' and ');
     const ids = partners.map((p) => p.id);
     const famEvents: PersonalEvent[] = [];
@@ -339,5 +354,7 @@ export function importGedcom(text: string, thisYear: number, now = `${thisYear}-
       else for (const p of partners) p.note = [p.note, n].filter(Boolean).join('\n');
     }
   }
+  const verdicts = livingStatus(people, events, thisYear);
+  for (const p of people) p.living = !recordedDeath.has(p.id) && (verdicts.get(p.id)?.living ?? false);
   return { people, events, sources, stories, skipped };
 }

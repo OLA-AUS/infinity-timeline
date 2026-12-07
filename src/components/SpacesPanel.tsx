@@ -9,6 +9,7 @@ import type { FuzzyDate, SourceType } from '../types';
 import { formatDate } from '../lib/dates';
 import { parseDateText } from '../lib/dateInput';
 import { importGedcom } from '../lib/gedcom';
+import { issueCounts, reviewIssues } from '../lib/importStage';
 import { FAMILY_KIND_COLOR } from '../lib/time';
 import { attachmentsOf, packSpace, unpackSpace, ZIP_SUFFIX } from '../lib/attachments';
 import { readSpaceFiles, restoreSpaceFiles, storeFile } from '../lib/attachmentFiles';
@@ -259,6 +260,8 @@ function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, on
   };
   useEffect(() => { if (start) showAdd(start); }, [start]); // eslint-disable-line react-hooks/exhaustive-deps
   const familyTools = space.kind === 'family' && !!family.onOpenPerson;
+  // "2 to check" badges on people (family rivers only).
+  const toCheck = useMemo(() => (space.kind === 'family' ? issueCounts(reviewIssues(space, new Date().getFullYear())) : new Map<string, number>()), [space]);
   useEffect(() => { if (familyTools) family.onNeedWorld?.(); }, [familyTools]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Back up: one .zip with the space and every photo and file (a complete offline copy), or the
@@ -344,7 +347,6 @@ function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, on
           onOpenPerson={family.onOpenPerson!}
           onShowEvent={onShowEvent}
           onGoToWorld={(id) => family.onGoToWorld?.(id)}
-          onGedcom={(f) => void gedcom(f)}
         />
       )}
 
@@ -392,9 +394,11 @@ function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, on
         {people.length > 12 && <input type="search" className="find-person" value={findPerson} onChange={(e) => setFindPerson(e.target.value)} placeholder={`Find someone among ${people.length}…`} aria-label="Find a person" />}
         <ul className="item-list">
           {shownPeople.map((p) => (
-            <li key={p.id}>
+            <li key={p.id} className={p.checked === false ? 'unchecked' : undefined}>
               <PersonAvatar space={space} personId={p.id} />
-              <span>{family.onOpenPerson ? <button className="linkish person-link" onClick={() => family.onOpenPerson!(p.id)}>{p.name}</button> : p.name} {p.born && <small>b. {formatDate(p.born)}</small>} {p.died && <small>d. {formatDate(p.died)}</small>} {p.living && <small className="living">living · private</small>}</span>
+              <span>{family.onOpenPerson ? <button className="linkish person-link" onClick={() => family.onOpenPerson!(p.id)}>{p.name}</button> : p.name} {p.born && <small>b. {formatDate(p.born)}</small>} {p.died && <small>d. {formatDate(p.died)}</small>} {p.living && <small className="living">living · private</small>}
+                {(toCheck.get(p.id) ?? 0) > 0 && <small className="badge" title="Open them to see what to check">{toCheck.get(p.id)} to check</small>}
+                {p.checked === false && <small className="unchecked-note">not yet checked</small>}</span>
               <label className="btn" title={`Choose ${p.name}’s photo`}>📷<input type="file" accept="image/*" hidden onChange={(e) => { void setPhoto(p.id, e.target.files?.[0]); e.target.value = ''; }} /></label>
               <button onClick={() => onUpdate((s) => archive(s, 'person', p.id, now()))} aria-label={`Remove ${p.name}`}>Remove</button>
             </li>
@@ -417,7 +421,7 @@ function SpaceDetail({ space, start, onBack, onUpdate, onRemove, onShowEvent, on
         </ul>
       </Section>}
 
-      {preset.gedcom && <Section title="Import a family tree (GEDCOM)">
+      {preset.gedcom && !familyTools && <Section title="Import a family tree (GEDCOM)">
         <p className="muted small">A .ged file from Ancestry, FamilySearch, MyHeritage, Gramps and others. Births, marriages and deaths become events; everyone becomes a person. It stays on this device.</p>
         <input type="file" accept=".ged,.gedcom,text/plain" onChange={(e) => { void gedcom(e.target.files?.[0]); e.target.value = ''; }} aria-label="GEDCOM file to import" />
       </Section>}
