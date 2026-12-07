@@ -18,7 +18,7 @@ Status: ✅ done · 🟡 partly · ⬜ not yet.
 | Upload, summary, review cards, storing on commit | `src/components/FamilyImport.tsx` |
 | Placeholders and "Add the image" | `src/components/ResourcesHub.tsx` |
 | The photo add-on to the AI prompt | `prompts/family-document/photos.v1.md`, `src/lib/bookPrompt.ts` (`familyPrompt`) |
-| Storage (the existing photo store) | `src/lib/attachmentFiles.ts` (`storeImageAs`), `src/lib/images.ts` (thumbnails, in a worker where possible) |
+| Storage (the existing photo store) | `src/lib/attachmentFiles.ts` (`storeImageAs`), `src/lib/images.ts` (thumbnails in a worker where possible; `photoCopies`: HEIC → JPEG) |
 
 ## 1. What can be uploaded
 
@@ -30,7 +30,7 @@ On **📖 Import a document** (family rivers), one file picker takes any of:
 4. ✅ **Later uploads**: more images at any time from the same screen; each fills a placeholder if one fits.
 
 - ✅ jpg, jpeg, png, webp, heic accepted; `__MACOSX`, `.DS_Store`, `Thumbs.db` and `._` files ignored; anything else is listed under "not imported".
-- 🟡 **HEIC** is kept as the original. A thumbnail appears only where the browser can read HEIC (Safari); elsewhere the card shows a placeholder icon. Converting on the device needs an extra library (free, open source): not added yet, waiting on the owner.
+- ✅ **HEIC** (iPhone photos): the original is kept as it is. Where the browser can't show HEIC (everything but Safari), a full-size JPEG copy and a thumbnail are made on the device with [heic2any](https://github.com/alexcorvi/heic2any) (free, MIT; it bundles libheif, LGPL-3.0). It's its own 1.3 MB download, fetched only the first time someone adds a HEIC photo. A HEIC photo can't be previewed on the review cards before it's saved (an icon shows instead). Backups keep the original; the copies are made again on restore.
 
 ## 2. Photos linked by a GEDCOM
 
@@ -72,7 +72,7 @@ On **📖 Import a document** (family rivers), one file picker takes any of:
 
 ## 6. Storage and privacy
 
-- ✅ Each image stored once in the existing photo store (`files`), original plus a 320px thumbnail.
+- ✅ Each image stored once in the existing photo store (`files`), original plus a 320px thumbnail (and, for HEIC, a JPEG copy to view: `view` on the stored file).
 - ✅ Caption, page and the import it came from kept on the photo.
 - ✅ Photos of living people follow their record's privacy (kept on the device like everything else; never auto-attached).
 - 🟡 Large zips: opened off the page (fflate's async unzip), a "Reading…" message with **Cancel**, thumbnails made in a background worker, and "Saving photos: N of M…" while they're stored. No percentage bar while the zip is read.

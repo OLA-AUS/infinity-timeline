@@ -25,7 +25,7 @@ export function useFileUrl(key: string | undefined, which: 'thumb' | 'full' = 't
     } else {
       getFile(key)
         .then((f) => {
-          const blob = which === 'thumb' ? f?.thumb ?? f?.blob : f?.blob;
+          const blob = which === 'thumb' ? f?.thumb ?? f?.view ?? f?.blob : f?.view ?? f?.blob;
           if (!alive) return;
           if (!blob) {
             // Not saved yet: try again once it is.

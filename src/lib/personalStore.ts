@@ -18,6 +18,7 @@ export interface StoredFile {
   spaceId: string;
   blob: Blob;
   thumb?: Blob; // for photos: a small JPEG for bubbles and grids
+  view?: Blob; // for photos this browser can't show (HEIC): a JPEG copy to view; `blob` stays the original
 }
 
 let dbPromise: Promise<IDBDatabase> | null = null;

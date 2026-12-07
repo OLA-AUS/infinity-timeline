@@ -90,7 +90,7 @@ function AttachmentCard({ space, a, onEdit, onRemove, onUpdate }: { space: Perso
   const addImage = async (file: File | undefined) => {
     if (!file || !onUpdate) return;
     try {
-      await storeImageAs(space.id, a.id, file);
+      await storeImageAs(space.id, a.id, file, file.name);
       onUpdate((s) => {
         const cur = (s.attachments ?? []).find((x) => x.id === a.id);
         if (!cur) return s;
