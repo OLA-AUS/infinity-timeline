@@ -2,22 +2,23 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "plato_oubliette_1977",
   "title": "Oubliette multiplayer dungeon game on PLATO",
-  "summary": "Jim Schwaiger's Oubliette, a multiplayer first-person dungeon crawl in which players grouped up to defeat monsters, appeared on PLATO in 1977.",
+  "summary": "Jim Schwaiger's Oubliette, a multiplayer first-person dungeon crawl in which players grouped up to defeat monsters, was released to PLATO users at the University of Illinois on 18 November 1977, according to the manual of its 1983 DOS port.",
   "field": "technology",
   "date": {
-    "earliest": 1977,
-    "latest": 1978,
-    "best": 1977.5,
-    "precision": "year",
+    "earliest": 1977.879452,
+    "latest": 1977.882192,
+    "best": 1977.880822,
+    "precision": "day",
     "method": "documented",
     "sources": [
       "src_massivelyop_plato",
-      "src_if50_dnd"
+      "src_if50_dnd",
+      "src_g3a_e1_howweplay_crpgs"
     ]
   },
   "topicIds": [],
   "place": "PLATO network, United States",
-  "dateNote": "Both opened sources give 1977.",
+  "dateNote": "Both earlier sources give 1977. Dec 2026: The History of How We Play (src_g3a_e1_howweplay_crpgs) quotes the manual of the 1983 DOS port, which says Jim Schwaiger conceived the game in spring 1977 and released it to University of Illinois PLATO users on 18 November 1977; the 1978 copyright date reflects later revisions of a continuously updated game. The manual itself has not been opened.",
   "tags": [
     "PLATO",
     "online multiplayer",
@@ -26,6 +27,7 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "gaming-history-3a-firsts-consoles",
-    "researchedAt": "2026-12-01"
+    "researchedAt": "2026-12-01",
+    "manualEdits": true
   }
 }
