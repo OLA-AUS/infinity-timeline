@@ -18,7 +18,8 @@
     "date": "node scripts/make-date.mjs",
     "import:all": "node scripts/import-wikidata-all.mjs",
     "tiles": "node scripts/build-tiles.mjs",
-    "check:businesses": "node scripts/check-businesses.mjs"
+    "check:businesses": "node scripts/check-businesses.mjs",
+    "score:family": "vite-node scripts/score-family-import.ts"
   },
   "license": "AGPL-3.0-or-later",
   "dependencies": {

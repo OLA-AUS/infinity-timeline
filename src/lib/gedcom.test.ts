@@ -81,10 +81,10 @@ describe('GEDCOM import', () => {
     expect(birth.date.sources).toEqual([r.sources[0].id]);
   });
 
-  it('marks people with no death record born in the last 100 years as living', () => {
+  it('marks living people by the family rule (born within 90 years; no dates at all → not living)', () => {
     const r = importGedcom(TREE, 2026);
     const living = Object.fromEntries(r.people.map((p) => [p.name, p.living]));
-    expect(living).toEqual({ 'Albert Example': false, 'Edith Sample': false, 'Young Example': true, 'Mystery Example': true });
+    expect(living).toEqual({ 'Albert Example': false, 'Edith Sample': false, 'Young Example': true, 'Mystery Example': false });
   });
 
   it('notes what it skipped instead of guessing', () => {
@@ -181,5 +181,23 @@ describe('rich import for the mind map', () => {
   it('still imports birth dates for everyone, living or not', () => {
     expect(bill.born).toMatchObject({ earliest: 1798 });
     expect(bill.living).toBe(false);
+  });
+});
+
+describe('partners and brothers and sisters', () => {
+  it('links partners with no dated marriage, and siblings with no parents named', () => {
+    const r = importGedcom(['0 HEAD',
+      '0 @I1@ INDI', '1 NAME Ann /Doe/', '0 @I2@ INDI', '1 NAME Bob /Doe/',
+      '0 @I3@ INDI', '1 NAME Cy /Roe/', '0 @I4@ INDI', '1 NAME Di /Roe/',
+      '0 @F1@ FAM', '1 HUSB @I2@', '1 WIFE @I1@',
+      '0 @F2@ FAM', '1 CHIL @I3@', '1 CHIL @I4@', '0 TRLR'].join('\n'), 2026);
+    const by = Object.fromEntries(r.people.map((p) => [p.name, p]));
+    expect(by['Ann Doe'].partnerIds).toEqual([by['Bob Doe'].id]);
+    expect(by['Cy Roe'].siblingIds).toEqual([by['Di Roe'].id]);
+  });
+
+  it('treats "1 DEAT Y" as a recorded death', () => {
+    const r = importGedcom(['0 HEAD', '0 @I1@ INDI', '1 NAME Ann /Doe/', '1 BIRT', '2 DATE 1950', '1 DEAT Y', '0 TRLR'].join('\n'), 2026);
+    expect(r.people[0].living).toBe(false);
   });
 });

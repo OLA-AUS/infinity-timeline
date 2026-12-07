@@ -49,6 +49,16 @@ export interface PersonalPerson {
   gedcomId?: string; // the @I12@ it came from, so a re-import can find it
   /** Their mother and/or father in this space, so their lifeline branches off their parents' at birth. */
   parentIds?: string[];
+  /** Partners (from a family record, even with no dated marriage). Kept on both people. */
+  partnerIds?: string[];
+  /** Brothers and sisters whose parents aren't in the tree (otherwise shared parents say it). */
+  siblingIds?: string[];
+  /** Set by hand: "I know this person is alive" / "has died". Overrides the living rule. */
+  livingSet?: 'yes' | 'no';
+  /** Which document import added them (see `imports`), until someone marks them checked. */
+  importId?: string;
+  /** False while an imported person hasn't been looked at; true (or absent) once checked. */
+  checked?: boolean;
   /** The attachment used as their picture beside their bubble (a photo in `attachments`). */
   photoId?: string;
   archived?: boolean;
@@ -212,7 +222,46 @@ export interface PersonalSpace {
    * as keys like "link:<event id>><world id>" or "check:<check id>", so they don't come back.
    */
   dismissed?: string[];
+  /** Documents imported into this space (a book, a GEDCOM, a certificate…), newest last. */
+  imports?: ImportRecord[];
+  /**
+   * Things a document import raised that can't be worked out again from the tree itself (two
+   * pages giving different dates, unreadable words, links the reader inferred), with their
+   * status. Checks the app can recompute (ages, duplicates, privacy) aren't stored.
+   */
+  importIssues?: ImportIssue[];
   log: SpaceLogEntry[];
+}
+
+export interface ImportRecord {
+  id: string;
+  at: string;
+  fileName: string;
+  /** SHA-256 of the file, so importing the same file again can be noticed. */
+  fileHash?: string;
+  title?: string;
+  kind: string;
+  counts: { people: number; events: number; sources: number; stories: number; families: number; issues: number };
+}
+
+export type IssueType = 'conflict' | 'unreadable' | 'inferred' | 'missing' | 'possible-duplicate' | 'privacy' | 'out-of-range';
+export type IssueSeverity = 'warning' | 'check' | 'info';
+/** Where a fact came from: a page of the document, a short quote, and (later) a region of the page image. */
+export interface IssueRef { page?: number | string; quote?: string; source?: string; region?: [number, number, number, number] }
+export interface ImportIssue {
+  id: string;
+  type: IssueType;
+  severity: IssueSeverity;
+  message: string;
+  personIds: string[];
+  eventIds: string[];
+  /** Two versions that disagree, each with where it came from. */
+  options?: { label: string; date?: FuzzyDate; refs?: IssueRef[] }[];
+  suggested?: number;
+  refs?: IssueRef[];
+  status: 'open' | 'resolved' | 'dismissed' | 'later';
+  resolution?: string;
+  importId?: string;
 }
 
 // ---- Ids ---------------------------------------------------------------------------------

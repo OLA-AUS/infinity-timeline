@@ -174,6 +174,11 @@ export function formatDate(d: FuzzyDate): string {
 }
 
 /** Short label for crowded places such as the 3D river. */
+/** A date as exactly as it is known ("13 May 1913", "Jun 1913", "c. 1870"), for telling two apart. */
+export function formatPrecise(d: FuzzyDate): string {
+  return hasWideRange(d) ? `c. ${formatYear(d.best)}` : formatAt(d.best, d.precision);
+}
+
 export function formatShort(d: FuzzyDate): string {
   return hasWideRange(d) ? `c. ${formatYear(d.best)}` : formatAt(d.best, d.precision === 'day' ? 'month' : d.precision);
 }

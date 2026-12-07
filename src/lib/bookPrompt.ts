@@ -1,7 +1,23 @@
-// The instructions for turning a family history book (a PDF) into a family tree, to paste into an
-// AI chat (e.g. Claude) with the PDF attached. The chat replies with notes and a GEDCOM file
-// (family-tree.ged) that "Import a family tree" reads. Kept in step with the project doc
-// claude/family-history-extraction-prompt.md. The app never sends the book anywhere itself.
+// The instructions for reading a family document (a book, certificate, headstone photo, letter or
+// notes) in an AI chat (e.g. Claude) and bringing the result back. Two versions:
+//   FAMILY_DOC_PROMPT   prompts/family-document/v1.md + schema.v1.json: the chat replies with JSON
+//                       bundles (one per part of a long book), read by importBundle.ts. Preferred:
+//                       it keeps page refs, stated vs inferred, both versions of a conflict, and
+//                       issues to check (spec docs/specs/pdf-family-import.md, Phase 1).
+//   BOOK_PROMPT         the older GEDCOM version, kept for chats that can't produce long JSON. In
+//                       step with the project doc claude/family-history-extraction-prompt.md.
+// The app never sends the document anywhere itself.
+import promptV1 from '../../prompts/family-document/v1.md?raw';
+import schemaV1 from '../../prompts/family-document/schema.v1.json?raw';
+
+/** The prompt file without its maintainers' header (everything up to the first line "---"). */
+export function promptBody(file: string): string {
+  const i = file.search(/^---\s*$/m);
+  return (i >= 0 ? file.slice(i).replace(/^---\s*\n/, '') : file).trim();
+}
+
+export const FAMILY_DOC_PROMPT_VERSION = 1;
+export const FAMILY_DOC_PROMPT = `${promptBody(promptV1)}\n\n\`\`\`json\n${schemaV1.trim()}\n\`\`\`\n`;
 
 export const BOOK_PROMPT = `I've attached my grandad's family history, a PDF with narrative chapters and many family trees. Please extract **everything** in it into organised, sourced records, and build a family-tree file I can import into my EverRiver "My rivers" family tree. Treat this as careful archival work: accuracy matters more than speed.
 

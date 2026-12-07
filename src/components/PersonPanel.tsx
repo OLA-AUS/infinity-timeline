@@ -3,7 +3,8 @@
 //               ships, units, schools and places they share with others in the tree.
 //   In history  public-river events their life touches: suggested links (accept or dismiss) and
 //               the big events of their lifetime with their age at the time.
-//   To do       anything that looks wrong (a child born before a parent…) and what's missing.
+//   To do       things to check (the app's checks and what an import flagged, with one-tap
+//               fixes) and what's missing.
 //   Find        one-tap searches of record sites (Trove, FamilySearch, war records…).
 //   Research    (people who have died) instructions for an AI chat, and a review of its reply:
 //               every finding is accepted or skipped one by one; nothing overwrites.
@@ -12,12 +13,15 @@
 import { useMemo, useState } from 'react';
 import type { FuzzyDate } from '../types';
 import { formatDate } from '../lib/dates';
-import { lifeDates, checkTree, researchTodo } from '../lib/familyChecks';
+import { lifeDates, researchTodo } from '../lib/familyChecks';
 import { lifeContext, nameWords, suggestLinks, type WorldIndex } from '../lib/familyLinks';
 import { interviewQuestions, sharedThings, storyAnchor, THING_LABEL, thingsOf } from '../lib/familyInsights';
 import { applyFinding, parseResearchReply, recordSearches, researchPrompt, type ReviewItem } from '../lib/familyResearch';
 import { AI_CHAT_URL } from '../lib/bookPrompt';
 import { dismiss, newId, pid, upsert, type PersonalEvent, type PersonalSpace } from '../lib/personal';
+import { issueCounts, markChecked, reviewIssues, setLiving } from '../lib/importStage';
+import { livingStatus } from '../lib/familyLiving';
+import { ReviewList, useUndoable } from './FamilyImport';
 import { PersonAvatar } from './ResourcesHub';
 
 const now = () => new Date().toISOString();
@@ -51,6 +55,8 @@ export function PersonPanel({ space, personId, world, onUpdate, onOpenPerson, on
   const events = live(space.events);
   const mine = events.filter((e) => e.peopleIds.includes(p.id)).sort((a, b) => a.date.best - b.date.best);
   const { born, died } = lifeDates(p, events);
+  const toCheck = issueCounts(reviewIssues(space, thisYear)).get(p.id) ?? 0;
+  const why = livingStatus(people, events, thisYear).get(p.id)?.reason;
   const tabs: [Tab, string][] = [
     ['life', 'Life'],
     ['history', 'In history'],
@@ -71,8 +77,21 @@ export function PersonPanel({ space, personId, world, onUpdate, onOpenPerson, on
             {born && died ? ` · aged about ${Math.floor(died.best - born.best)}` : ''}
             {p.living && <span className="living"> · living · private</span>}
           </p>
+          <p className="person-flags">
+            {p.checked === false && <span className="unchecked-note">imported, not yet checked <button className="linkish" onClick={() => onUpdate((s) => markChecked(s, [p.id], now()))}>Mark checked</button></span>}
+            {toCheck > 0 && <button className="badge" onClick={() => setTab('todo')}>{toCheck} to check</button>}
+          </p>
         </div>
       </div>
+      <details className="living-set small">
+        <summary>{p.living ? 'Kept private as possibly living' : 'Shown as no longer living'}{p.livingSet ? ' (set by hand)' : ''}</summary>
+        {!p.livingSet && why && <p className="muted">{why}</p>}
+        <div className="row">
+          {p.living
+            ? <button onClick={() => onUpdate((s) => setLiving(s, p.id, false, now()))}>They have died</button>
+            : <button onClick={() => onUpdate((s) => setLiving(s, p.id, true, now()))}>They’re still living</button>}
+        </div>
+      </details>
       <div className="tabs" role="tablist">
         {tabs.map(([id, label]) => (
           <button key={id} role="tab" aria-selected={tab === id} className={tab === id ? 'on' : ''} onClick={() => setTab(id)}>{label}</button>
@@ -205,22 +224,14 @@ function HistoryTab({ space, personId, mine, born, died, world, thisYear, onUpda
 // ---- To do -----------------------------------------------------------------------------------
 
 function TodoTab({ space, personId, thisYear, onUpdate, onOpenPerson, onFind }: { space: PersonalSpace; personId: string; thisYear: number; onUpdate: Props['onUpdate']; onOpenPerson: (id: string) => void; onFind: () => void }) {
-  const checks = useMemo(() => checkTree(space, thisYear).filter((c) => c.personIds.includes(personId)), [space, thisYear, personId]);
   const todo = useMemo(() => researchTodo(space, personId, thisYear), [space, personId, thisYear]);
-  const name = (id: string) => space.people.find((x) => x.id === id)?.name ?? '';
+  const undoable = useUndoable(space, onUpdate);
   return (
     <>
       <section>
-        <h4>Worth a look ({checks.length})</h4>
-        {!checks.length && <p className="muted small">Nothing looks wrong. ✓</p>}
-        <ul className="check-list">
-          {checks.map((c) => (
-            <li key={c.id} className={c.level}>
-              <span>{c.level === 'problem' ? '⚠️' : '🔎'} {c.text} {c.personIds.filter((id) => id !== personId).map((id) => <button key={id} className="linkish" onClick={() => onOpenPerson(id)}>{name(id)}</button>)}</span>
-              <button onClick={() => onUpdate((s) => dismiss(s, c.id, now(), `Checked: ${c.text}`))}>It’s right</button>
-            </li>
-          ))}
-        </ul>
+        <h4>Worth a look</h4>
+        {undoable.note && <p className="form-error">{undoable.note}</p>}
+        <ReviewList space={space} thisYear={thisYear} personId={personId} onAct={undoable.onAct} onOpenPerson={onOpenPerson} undo={undoable.undo} empty="Nothing looks wrong. ✓" />
       </section>
       <section>
         <h4>Still to find ({todo.length})</h4>

@@ -753,6 +753,43 @@ a.btn.primary { background: #2f6bff; border-color: #2f6bff; color: #fff; }
 .story footer { color: var(--muted); font-size: 12px; margin-top: 2px; }
 .person-link { text-decoration: none; color: inherit; font-weight: 600; }
 .find-person { width: 100%; box-sizing: border-box; margin: 6px 0; }
+/* Family document import and review (FamilyImport.tsx) */
+.import-review { display: grid; gap: 10px; }
+.import-summary { padding: 10px; border-radius: 12px; background: #ffffff08; }
+.import-summary .stat-tiles { margin: 6px 0; }
+.import-warn { padding: 10px; border-radius: 12px; background: #3a2a0f55; border: 1px solid #ffcf7a55; font-size: 13.5px; }
+.import-log h4 { font-size: 13px; margin: 12px 0 4px; }
+.import-log ul { margin: 0; padding-left: 18px; }
+.review .progress { height: 6px; border-radius: 999px; background: #ffffff14; overflow: hidden; margin: 4px 0 2px; }
+.review .progress i { display: block; height: 100%; background: #6fe3b1; transition: width .25s; }
+.review .chips button.on { background: var(--accent); color: #05070f; border-color: var(--accent); font-weight: 700; }
+.review-tools { margin: 8px 0; align-items: center; }
+.review-tools input[type=search] { flex: 1 1 180px; min-width: 0; }
+.issue-list { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 8px; font-size: 13px; }
+.issue { padding: 8px 10px; border-radius: 10px; background: #ffffff08; border-left: 3px solid #7aa2ff66; display: grid; gap: 4px; }
+.issue.warning { border-left-color: #ff8a5c; }
+.issue.info { border-left-color: #ffffff22; }
+.issue.later { opacity: .75; }
+.issue p { margin: 0; }
+.issue-msg { font-size: 13.5px; }
+.issue-refs { color: #d9c9a0; font-style: italic; }
+.issue-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+.issue-actions button { font-size: 12.5px; padding: 5px 10px; }
+.issue-actions button small { color: var(--muted); font-weight: 400; }
+.issue-edit { gap: 6px; flex-wrap: wrap; align-items: center; }
+.issue-edit input { flex: 1 1 200px; min-width: 0; }
+.badge { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 999px; background: #ff8a5c33; color: #ffc9a8; border: 0; margin-left: 4px; }
+button.badge { cursor: pointer; min-height: 0; }
+.unchecked-note { display: inline-block; font-size: 11px; color: #c7d3ee; border: 1px dashed #ffffff55; border-radius: 999px; padding: 0 7px; margin-left: 4px; }
+.item-list li.unchecked { outline: 1px dashed #ffffff33; outline-offset: -1px; border-radius: 8px; }
+.person-flags { margin: 4px 0 0; display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.person-flags .unchecked-note { margin-left: 0; }
+.living-set { margin: 0 0 6px; }
+.living-set summary { color: var(--muted); cursor: pointer; }
+.living-set p { margin: 4px 0; }
+@media (max-width: 760px) {
+  .issue-actions button { min-height: 40px; }
+}
 @media (max-width: 760px) {
   .family-tools { grid-template-columns: repeat(2, 1fr); }
   .suggest-list li, .check-list li, .review-list li { flex-direction: column; }

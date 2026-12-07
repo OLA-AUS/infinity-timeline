@@ -1,0 +1,53 @@
+{
+  "bundle_version": "1.0",
+  "document": { "title": "The Hartwell Family Story (made-up test book: not real people)", "author": "Test Author", "year": "2001", "kind": "book", "pages": 40, "page_numbering": "pdf" },
+  "people": [
+    { "id": "P1", "names": [{ "given": "Thomas", "surname": "Hartwell", "type": "birth", "source_refs": ["R1"] }], "sex": "M", "notes": [{ "text": "Sentenced to transportation for life for stealing a sheep.", "kind": "story", "source_refs": ["R2"] }] },
+    { "id": "P2", "names": [{ "given": "Margaret", "surname": "Doyle", "type": "birth" }, { "given": "Margaret", "surname": "Hartwell", "type": "married" }], "sex": "F" },
+    { "id": "P3", "names": [{ "given": "James", "surname": "Hartwell" }], "nicknames": ["Jim"], "sex": "M" },
+    { "id": "P4", "names": [{ "given": "Ellen", "surname": "Price" }], "sex": "F" },
+    { "id": "P5", "names": [{ "given": "William James", "surname": "Hartwell" }], "sex": "M" },
+    { "id": "P6", "names": [{ "given": "Rose", "surname": "Hartwell" }], "sex": "F" },
+    { "id": "P7", "names": [{ "given": "Thomas", "surname": "Hartwell" }], "sex": "M" }
+  ],
+  "relationships": [
+    { "id": "L1", "type": "partner", "a": "P1", "b": "P2", "basis": "stated", "source_refs": ["R3"] },
+    { "id": "L2", "type": "parent-child", "a": "P1", "b": "P3", "basis": "stated" },
+    { "id": "L3", "type": "parent-child", "a": "P2", "b": "P3", "basis": "stated" },
+    { "id": "L4", "type": "partner", "a": "P3", "b": "P4", "basis": "stated" },
+    { "id": "L5", "type": "parent-child", "a": "P3", "b": "P5" },
+    { "id": "L6", "type": "parent-child", "a": "P4", "b": "P5" },
+    { "id": "L7", "type": "parent-child", "a": "P3", "b": "P6", "basis": "inferred", "reason": "Listed under James's family on the chart, but the text doesn't say so.", "source_refs": ["R6"] },
+    { "id": "L8", "type": "parent-child", "a": "P4", "b": "P6", "basis": "inferred", "reason": "As above." }
+  ],
+  "events": [
+    { "id": "E1", "type": "birth", "people": [{ "id": "P1" }], "date": { "text_as_written": "12th March 1798", "value": "1798-03-12", "qualifier": "exact" }, "place": { "text_as_written": "Maidstone, Kent" }, "basis": "stated", "source_refs": ["R1"] },
+    { "id": "E2", "type": "other", "label": "Convicted", "people": [{ "id": "P1" }], "date": { "value": "1818-04-14" }, "place": { "text_as_written": "Maidstone, Kent" }, "notes": "Sentenced to transportation for life", "source_refs": ["R2"] },
+    { "id": "E3", "type": "arrival", "people": [{ "id": "P1" }], "date": { "value": "1819" }, "place": { "text_as_written": "Sydney" }, "notes": "Arrived on the ship Neptune" },
+    { "id": "E4", "type": "death", "people": [{ "id": "P1" }], "date": { "value": "1871" }, "age": "73" },
+    { "id": "E5", "type": "birth", "people": [{ "id": "P2" }], "date": { "value": "1803", "qualifier": "about" }, "place": { "text_as_written": "County Cork, Ireland" } },
+    { "id": "E6", "type": "marriage", "people": [{ "id": "P1", "role": "principal" }, { "id": "P2", "role": "spouse" }], "date": { "value": "1824" }, "place": { "text_as_written": "Parramatta" }, "source_refs": ["R3"] },
+    { "id": "E7", "type": "birth", "people": [{ "id": "P3" }], "date": { "value": "1826" }, "place": { "text_as_written": "Parramatta" } },
+    { "id": "E8", "type": "death", "people": [{ "id": "P3" }], "date": { "value": "1902" } },
+    { "id": "E9", "type": "birth", "people": [{ "id": "P4" }], "date": { "value": "1832" } },
+    { "id": "E10", "type": "birth", "people": [{ "id": "P5" }], "date": { "value": "1894-06-04" } },
+    { "id": "E11", "type": "death", "people": [{ "id": "P5" }], "date": { "value": "1916-07-23" }, "place": { "text_as_written": "Pozieres, France" }, "notes": "Killed in action" },
+    { "id": "E12", "type": "birth", "people": [{ "id": "P6" }], "date": { "value": "1840" } },
+    { "id": "E13", "type": "birth", "people": [{ "id": "P7" }], "date": { "value": "1799" } },
+    { "id": "E14", "type": "military", "people": [{ "id": "P5" }], "date": { "text_as_written": "sometime in the war" }, "value": "10th Battalion" }
+  ],
+  "sources": [{ "id": "S0", "title": "The Hartwell Family Story (made-up test book: not real people)", "kind": "book" }],
+  "source_refs": [
+    { "id": "R1", "source": "S0", "page": 3, "quote": "born at Maidstone on the 12th March 1798" },
+    { "id": "R2", "source": "S0", "page": 4, "quote": "transported for life" },
+    { "id": "R3", "source": "S0", "page": 5 },
+    { "id": "R4", "source": "S0", "page": 9, "quote": "died in 1871" },
+    { "id": "R5", "source": "S0", "page": 30, "quote": "died 1872" },
+    { "id": "R6", "source": "S0", "page": 31 }
+  ],
+  "media": [{ "id": "M1", "page": 6, "caption": "Thomas and Margaret, about 1860", "people": ["P1", "P2"], "kind": "photo" }],
+  "issues": [
+    { "id": "Q1", "type": "conflict", "severity": "check", "people": ["P1"], "events": ["E4"], "message": "Thomas's death is 1871 on p. 9 but 1872 on p. 30.", "options": [{ "label": "1871", "source_refs": ["R4"] }, { "label": "1872", "source_refs": ["R5"] }], "suggested": 0, "source_refs": ["R4", "R5"] },
+    { "id": "Q2", "type": "unreadable", "severity": "info", "people": ["P6"], "message": "Rose's baptism date is smudged on p. 31.", "source_refs": ["R6"] }
+  ]
+}
