@@ -204,7 +204,7 @@ export function FamilyImport({ space, onUpdate, onOpenPerson }: { space: Persona
         const blob = images.get(path);
         if (!blob) continue;
         try {
-          await storeImageAs(space.id, id, blob);
+          await storeImageAs(space.id, id, blob, path);
         } catch {
           failed.push(path.split('/').pop() ?? path);
         }
@@ -541,7 +541,9 @@ function IssueCard({ issue: q, space, names, self, onAct, onOpenPerson, preview 
 function PhotoThumb({ space, attachmentId, preview, alt }: { space: PersonalSpace; attachmentId: string; preview?: string; alt: string }) {
   const stored = useFileUrl(preview ? undefined : fileKey(space.id, attachmentId));
   const src = preview ?? stored;
-  return src ? <a className="issue-photo" href={src} target="_blank" rel="noopener noreferrer"><img src={src} alt={alt} loading="lazy" /></a> : <span className="issue-photo none" aria-hidden>🖼</span>;
+  // A HEIC photo can't be previewed before it's saved in most browsers (it's converted on saving).
+  const [broken, setBroken] = useState(false);
+  return src && !broken ? <a className="issue-photo" href={src} target="_blank" rel="noopener noreferrer"><img src={src} alt={alt} loading="lazy" onError={() => setBroken(true)} /></a> : <span className="issue-photo none" aria-hidden>🖼</span>;
 }
 
 /** Choose one or several people from the whole tree (for "who is in this photo?"). */

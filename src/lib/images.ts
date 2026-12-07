@@ -3,6 +3,40 @@
 // just to draw a 40-pixel circle.
 const THUMB_PX = 320;
 
+/** An iPhone-style HEIC/HEIF photo (by its type, or its name when the browser gives no type). */
+export function isHeic(blob: Blob, name = ''): boolean {
+  return /^image\/hei[cf]/i.test(blob.type) || /\.hei[cf]$/i.test(name);
+}
+
+/**
+ * A JPEG copy of a HEIC photo, made on the device, or null if it can't be read. The converter
+ * (heic2any, a free open-source library) is about 1.3 MB, so it's only downloaded the first
+ * time someone adds a HEIC photo.
+ */
+export async function heicToJpeg(blob: Blob): Promise<Blob | null> {
+  try {
+    const { default: heic2any } = await import('heic2any');
+    const out = await heic2any({ blob, toType: 'image/jpeg', quality: 0.9 });
+    return Array.isArray(out) ? out[0] ?? null : out;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * The copies a photo needs to show anywhere: a thumbnail, plus (for a HEIC photo this browser
+ * can't read) a full-size JPEG to view. The original is always kept as it is.
+ */
+export async function photoCopies(blob: Blob, name = ''): Promise<{ thumb?: Blob; view?: Blob }> {
+  const thumb = await makeThumbnail(blob);
+  if (thumb) return { thumb };
+  if (!isHeic(blob, name)) return {};
+  const view = await heicToJpeg(blob);
+  if (!view) return {};
+  const small = await makeThumbnail(view);
+  return { view, ...(small ? { thumb: small } : {}) };
+}
+
 /** A thumbnail for an image file, or null if this browser can't read it (e.g. HEIC on some phones).
  *  Made in a background worker where the browser can (so a big import doesn't freeze the page),
  *  otherwise on the page itself. */
