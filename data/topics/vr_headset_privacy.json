@@ -197,6 +197,54 @@
           "note": "Quest 2 'no longer requires a Facebook login'. Still needs a Meta account. (Headline)"
         }
       ]
+    },
+    {
+      "id": "g3d_e5_claim_eff_facebook_login_consent",
+      "text": "Requiring a Facebook account to use Oculus headsets strips users of meaningful consent and of anonymity on their own device.",
+      "claimant": {
+        "id": "claimant_electronic_frontier_foundation",
+        "name": "Electronic Frontier Foundation",
+        "kind": "institution",
+        "description": "US digital civil liberties nonprofit; post by Rory Mir and Katitza Rodriguez",
+        "source": "src_g3d_e5_eff_privacy_dies_vr_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Once a headset only works with a Facebook account, users must accept Facebook's terms and real-name policy or risk bricking hardware they already bought, so consent is not freely given and vulnerable users lose anonymity.",
+      "falsifiableBy": "Evidence that Oculus users kept a practical, fully functional way to use their headsets without a Facebook account or real-name identity after the login change.",
+      "evidence": [
+        {
+          "id": "g3d_e5_claim_eff_facebook_login_consent_ev1",
+          "sourceId": "src_g3d_e5_eff_privacy_dies_vr_2020",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "EFF: 'users can no longer freely give meaningful consent and lose the freedom to be anonymous on their own device'. (section 'A Step Backwards: Requiring Facebook Login for Oculus')"
+        }
+      ]
+    },
+    {
+      "id": "g3d_e5_claim_snap_specs_privacy_design",
+      "parentClaimId": "claim_glasses_recording_consent_gap",
+      "stance": "refines",
+      "text": "Snap says its SPECS AR glasses limit bystander privacy risk by design: no facial recognition, no continuous recording, and an external LED when capturing.",
+      "claimant": {
+        "id": "claimant_snap_inc",
+        "name": "Snap Inc.",
+        "kind": "institution",
+        "description": "Maker of Snapchat and SPECS AR glasses",
+        "source": "src_g3d_e5_snap_specs_shipping_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "If glasses never identify faces, never record continuously and always light a prominent LED in the centre of the frame while capturing, bystanders get a visible signal and the device does not build silent records of them.",
+      "falsifiableBy": "Independent testing showing SPECS can capture without the LED lighting, performs face identification, or retains continuous audio or video.",
+      "evidence": [
+        {
+          "id": "g3d_e5_claim_snap_specs_privacy_design_ev1",
+          "sourceId": "src_g3d_e5_snap_specs_shipping_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Company statement: 'SPECS AR glasses do not use facial recognition to identify people, and do not continuously record or save audio, video, or photos.' Self-description, not independent verification. (section 'Privacy by Design')"
+        }
+      ]
     }
   ]
 }

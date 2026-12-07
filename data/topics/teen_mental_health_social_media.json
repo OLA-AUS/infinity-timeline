@@ -6,7 +6,10 @@
   "summary": "Advocates of a causal link cite correlational trends, experiments and official advisories; critics argue effects are small, mostly correlational and possibly reversed. Randomised reduction studies exist but mostly involve adults or students over short periods.",
   "eventIds": [
     "new_mexico_meta_verdict",
-    "kgm_bellwether_verdict"
+    "kgm_bellwether_verdict",
+    "sm4b_f3_thrul_reanalysis_2025",
+    "sm4b_f3_lemahieu_meta_2025",
+    "sm4b_f3_thimm_keyes_commentary_2025"
   ],
   "claims": [
     {
@@ -64,6 +67,20 @@
           "direction": "against",
           "relevance": 0.8,
           "note": "Review 'did not support the conclusion that social media causes changes in adolescent health at the population level'. (Summary)"
+        },
+        {
+          "id": "claim_haidt_causal_ev7",
+          "sourceId": "src_sm4b_f3_thimm_kaiser_keyes_2025",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "None of the 32 restriction trials focused on children or adolescents, 22 of 32 lasted a week or two, and average effects were small. ('Remaining questions')"
+        },
+        {
+          "id": "claim_haidt_causal_ev8",
+          "sourceId": "src_sm4b_f3_whr_2026_ch3",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Haidt and Rausch answer the product safety question 'no' and argue harms are large enough to change population-level mental health; they say they are making the case for the prosecution. (Key insights and Introduction)"
         }
       ]
     },
@@ -206,6 +223,20 @@
           "direction": "for",
           "relevance": 0.4,
           "note": "Critics' description: 27 studies, pooled d = .088 with CI including zero 'just barely'. Original article not opened. (Section 'The Ferguson Meta-Analysis')"
+        },
+        {
+          "id": "claim_ferguson_experiments_null_ev3",
+          "sourceId": "src_sm4b_f3_thrul_2025",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Using Ferguson's OSF data, the pooled effect is non-significant (d = 0.086 for all 27; d = 0.081 for 20 reduction studies) but interventions of one week or longer give d = 0.156, p = .016. (Results, paragraph 1)"
+        },
+        {
+          "id": "claim_ferguson_experiments_null_ev4",
+          "sourceId": "src_sm4b_f3_lemahieu_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "10 abstinence studies (N = 4674) show no significant effects on positive affect, negative affect or life satisfaction; adults only. (Abstract)"
         }
       ]
     },
@@ -245,6 +276,13 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "Ferguson calls the exclusions post hoc; says Jane (2024) and his reply to Thrul et al. found no duration effect when time is continuous. ('Post Hoc Study and Effect Size Exclusions' section)"
+        },
+        {
+          "id": "claim_rausch_haidt_reanalysis_ev4",
+          "sourceId": "src_sm4b_f3_thrul_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "An independent team using Ferguson's OSF data says blending experiment types and lengths hides benefits; Thrul et al. do not cite Rausch and Haidt. (Introduction and Results)"
         }
       ]
     },
@@ -270,6 +308,162 @@
           "direction": "for",
           "relevance": 0.6,
           "note": "Self-defence by author; the cited replications were not opened in this run. ('Independent Replications' and 'Conclusions' (proof pp. 8-10))"
+        },
+        {
+          "id": "claim_ferguson_reply_replicated_ev2",
+          "sourceId": "src_sm4b_f3_lemahieu_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "No significant abstinence effects and no duration effect, consistent with Ferguson's null for these outcomes; limited to adults and to affect and life satisfaction. (Abstract)"
+        },
+        {
+          "id": "claim_ferguson_reply_replicated_ev3",
+          "sourceId": "src_sm4b_f3_thimm_kaiser_keyes_2025",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The commentary says Burnell et al. (32 RCTs) give convincing evidence of small benefits on five of ten wellbeing sub-domains, not a null replication. (Introduction; 'An important contribution in the context of ongoing controversy')"
+        }
+      ]
+    },
+    {
+      "id": "sm4b_f3_claim_thrul_duration_matters",
+      "parentClaimId": "claim_ferguson_experiments_null",
+      "stance": "opposes",
+      "text": "Social media reduction or abstinence interventions of one week or longer confer mental health benefits, while those under one week give worse outcomes; an ideal length may be around three weeks.",
+      "claimant": {
+        "id": "claimant_johannes_thrul_and_colleagues_devkota_aljuboori_regan_alomai",
+        "name": "Johannes Thrul and colleagues (Devkota, AlJuboori, Regan, Alomairah, Vidal)",
+        "kind": "person",
+        "description": "Researchers at Johns Hopkins Bloomberg School of Public Health and partner institutions; authors of a reanalysis of Ferguson's 2024 meta-analysis",
+        "source": "src_sm4b_f3_thrul_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Using Ferguson's own OSF data, the pooled null came from mixing lengths: 4 studies under one week gave d = -0.175, 16 studies of a week or longer gave d = 0.156 (p = .016), and the length moderator was significant (p = .006).",
+      "falsifiableBy": "A preregistered meta-regression on a larger, independently coded set of reduction trials that finds no difference between interventions under and over one week.",
+      "evidence": [
+        {
+          "id": "sm4b_f3_claim_thrul_duration_matters_ev1",
+          "sourceId": "src_sm4b_f3_thrul_2025",
+          "direction": "for",
+          "relevance": 1,
+          "note": "Stratified d = -0.175 under one week versus d = 0.156 for one week or longer; quadratic length effect in k = 19. (Abstract; Results, paragraph 1)"
+        },
+        {
+          "id": "sm4b_f3_claim_thrul_duration_matters_ev2",
+          "sourceId": "src_sm4b_f3_lemahieu_2025",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "In 10 abstinence studies (N = 4674), duration was not significantly related to positive affect, negative affect or life satisfaction. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "sm4b_f3_claim_lemahieu_abstinence_null",
+      "parentClaimId": "claim_ferguson_experiments_null",
+      "stance": "supports",
+      "text": "Temporarily abstaining from social media had no significant effects on positive affect, negative affect or life satisfaction, so stepping away may not be the most optimal way to enhance individual well-being.",
+      "claimant": {
+        "id": "claimant_laura_lemahieu_and_colleagues_vander_zwalmen_mennes_koster_v",
+        "name": "Laura Lemahieu and colleagues (Vander Zwalmen, Mennes, Koster, Vanden Abeele, Poels)",
+        "kind": "person",
+        "description": "Communication and psychology researchers at the University of Antwerp and Ghent University",
+        "source": "src_sm4b_f3_lemahieu_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "The review was preregistered, pooled 38 effect sizes from 10 studies with 4,674 participants, analysed each outcome separately rather than as a composite, and still found no effect of abstinence or of its duration.",
+      "falsifiableBy": "Adequately powered trials of complete abstinence showing reliable improvements in affect or life satisfaction.",
+      "evidence": [
+        {
+          "id": "sm4b_f3_claim_lemahieu_abstinence_null_ev1",
+          "sourceId": "src_sm4b_f3_lemahieu_2025",
+          "direction": "for",
+          "relevance": 1,
+          "note": "No significant effects on any of the three outcomes; duration non-significant. (Abstract)"
+        },
+        {
+          "id": "sm4b_f3_claim_lemahieu_abstinence_null_ev2",
+          "sourceId": "src_sm4b_f3_thimm_kaiser_keyes_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Says Burnell et al. also found no robust effects on affect and life satisfaction, corroborated by Lemahieu et al. (Section 'Remaining questions about the effects of social media restriction', paragraph 2)"
+        },
+        {
+          "id": "sm4b_f3_claim_lemahieu_abstinence_null_ev3",
+          "sourceId": "src_sm4b_f3_thrul_2025",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Reduction interventions of one week or longer improved a composite mental health outcome (d = 0.156). (Results, paragraph 1)"
+        }
+      ]
+    },
+    {
+      "id": "sm4b_f3_claim_thimm_keyes_small_effects",
+      "parentClaimId": "claim_ferguson_reply_replicated",
+      "stance": "opposes",
+      "text": "Burnell et al. present convincing evidence that reducing or pausing social media use improves, to a relatively small degree, some domains of wellbeing for some people; the debate is far from settled.",
+      "claimant": {
+        "id": "claimant_marco_thimm_kaiser_and_katherine_keyes",
+        "name": "Marco Thimm-Kaiser and Katherine Keyes",
+        "kind": "person",
+        "description": "Epidemiologists at Columbia University Mailman School of Public Health",
+        "source": "src_sm4b_f3_thimm_kaiser_keyes_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Per the commentary, Burnell et al. pooled 32 RCTs and found effects that held across main and sensitivity analyses on five of ten sub-domains, including depressive and anxiety symptoms, with 14 of 16 depression studies using validated scales.",
+      "falsifiableBy": "An independent reanalysis of the 32 trials in which the five sub-domain effects lose significance.",
+      "evidence": [
+        {
+          "id": "sm4b_f3_claim_thimm_keyes_small_effects_ev1",
+          "sourceId": "src_sm4b_f3_thimm_kaiser_keyes_2025",
+          "direction": "for",
+          "relevance": 1,
+          "note": "States the conclusion and lists the five sub-domains with small significant effects. (Introduction; section 'An important contribution in the context of ongoing controversy')"
+        },
+        {
+          "id": "sm4b_f3_claim_thimm_keyes_small_effects_ev2",
+          "sourceId": "src_sm4b_f3_thrul_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Week-plus reduction interventions show a small benefit (d = 0.156). (Results, paragraph 1)"
+        },
+        {
+          "id": "sm4b_f3_claim_thimm_keyes_small_effects_ev3",
+          "sourceId": "src_sm4b_f3_lemahieu_2025",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Abstinence-only trials show no significant effect on affect or life satisfaction; the commentary treats this as consistent for those outcomes only. (Abstract)"
+        }
+      ]
+    },
+    {
+      "id": "sm4b_f3_claim_thimm_keyes_no_child_trials",
+      "parentClaimId": "claim_haidt_causal",
+      "stance": "refines",
+      "text": "None of the social media restriction trials focused specifically on children or adolescents, so it is unclear how the results generalise to the young people of most interest.",
+      "claimant": {
+        "id": "claimant_marco_thimm_kaiser_and_katherine_keyes",
+        "name": "Marco Thimm-Kaiser and Katherine Keyes",
+        "kind": "person",
+        "description": "Epidemiologists at Columbia University Mailman School of Public Health",
+        "source": "src_sm4b_f3_thimm_kaiser_keyes_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "Most attention on social media harm concerns children and adolescents, yet the 32 trials recruited motivated volunteers, often with two hours or less of daily use, and 22 of 32 lasted only a week or two.",
+      "falsifiableBy": "Randomised restriction trials in under-16s with heavy baseline use that replicate the adult effect sizes.",
+      "evidence": [
+        {
+          "id": "sm4b_f3_claim_thimm_keyes_no_child_trials_ev1",
+          "sourceId": "src_sm4b_f3_thimm_kaiser_keyes_2025",
+          "direction": "for",
+          "relevance": 1,
+          "note": "None of the trials focused on children or adolescents; 15 of 26 reported two hours of use a day or less. (Section 'Remaining questions about the effects of social media restriction', paragraph 1)"
+        },
+        {
+          "id": "sm4b_f3_claim_thimm_keyes_no_child_trials_ev2",
+          "sourceId": "src_sm4b_f3_lemahieu_2025",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Included studies involved adults; studies of minors were excluded. (Methods, 'Inclusion and exclusion criteria')"
         }
       ]
     }

@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "aid_f4_kff_2021",
+  "title": "KFF and Brandeis analysis links PEPFAR to 20% lower all-cause mortality",
+  "summary": "A KFF issue brief, written with Brandeis University researchers, found the all-cause mortality rate in 90 PEPFAR countries was 20.4% lower over 2004-2018 than would have been expected without PEPFAR, compared with 67 control countries. The reduction was about 25.7% in countries that prepared Country Operational Plans and 16.6% in those that did not.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2021.736986,
+    "latest": 2021.739726,
+    "best": 2021.738356,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_aid_f4_kff_2021"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "aid_f4_kff_2026",
+      "type": "led_to",
+      "note": "The 2026 KFF page says it represents an update of the 2021 mortality and maternal-child health analyses, extending estimates through 2022.",
+      "sources": [
+        "src_aid_f4_kff_2026"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "KFF page shows Published: Sep 27, 2021.",
+  "tags": [
+    "PEPFAR",
+    "all-cause mortality",
+    "KFF",
+    "difference-in-differences"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "alliances-and-aid",
+    "researchedAt": "2026-12-07"
+  }
+}
