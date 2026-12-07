@@ -242,6 +242,10 @@ export interface ImportRecord {
   title?: string;
   kind: string;
   counts: { people: number; events: number; sources: number; stories: number; families: number; issues: number };
+  /** The source every fact from this file cites ("Family record: …"). */
+  sourceId?: string;
+  /** Copies of the uploaded file(s), kept in Photos & files. */
+  attachmentIds?: string[];
 }
 
 export type IssueType = 'conflict' | 'unreadable' | 'inferred' | 'missing' | 'possible-duplicate' | 'privacy' | 'out-of-range';

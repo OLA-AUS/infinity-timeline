@@ -1,6 +1,7 @@
 // One person in a family river, with everything the family tools know about them, in tabs:
-//   Life        their events, family (tap to move to that person), notes, stories and the
-//               ships, units, schools and places they share with others in the tree.
+//   Life        their events, family (tap to move to that person), notes, stories, the
+//               ships, units, schools and places they share with others in the tree, and the
+//               family records about them.
 //   In history  public-river events their life touches: suggested links (accept or dismiss) and
 //               the big events of their lifetime with their age at the time.
 //   To do       things to check (the app's checks and what an import flagged, with one-tap
@@ -22,6 +23,7 @@ import { dismiss, newId, pid, upsert, type PersonalEvent, type PersonalSpace } f
 import { issueCounts, markChecked, reviewIssues, setLiving } from '../lib/importStage';
 import { livingStatus } from '../lib/familyLiving';
 import { ReviewList, useUndoable } from './FamilyImport';
+import { PersonRecords } from './FamilyRecords';
 import { PersonAvatar } from './ResourcesHub';
 
 const now = () => new Date().toISOString();
@@ -166,6 +168,7 @@ function LifeTab({ space, personId, mine, onOpenPerson, onShowEvent, onSuggestWo
           {stories.map((s) => <blockquote key={s.id} className="story small">{s.text}<footer>— {s.toldBy}</footer></blockquote>)}
         </section>
       )}
+      <PersonRecords space={space} personId={personId} onOpenPerson={onOpenPerson} />
     </>
   );
 }

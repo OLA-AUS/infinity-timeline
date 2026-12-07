@@ -753,6 +753,14 @@ a.btn.primary { background: #2f6bff; border-color: #2f6bff; color: #fff; }
 .story footer { color: var(--muted); font-size: 12px; margin-top: 2px; }
 .person-link { text-decoration: none; color: inherit; font-weight: 600; }
 .find-person { width: 100%; box-sizing: border-box; margin: 6px 0; }
+/* Family records (FamilyRecords.tsx) */
+.records-note { background: #ffffff0a; border-radius: 10px; padding: 8px 10px; color: #cfd8f0; }
+.record-rows { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 6px; font-size: 13px; }
+.record-rows li { display: flex; gap: 8px; align-items: flex-start; padding: 8px; border-radius: 10px; background: #ffffff08; }
+.record-icon { font-size: 18px; line-height: 1.2; }
+.record-body { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.record-body .excerpt { display: block; color: var(--muted); margin-top: 2px; }
+.record-rows .row { flex-shrink: 0; }
 /* Family document import and review (FamilyImport.tsx) */
 .import-review { display: grid; gap: 10px; }
 .import-summary { padding: 10px; border-radius: 12px; background: #ffffff08; }

@@ -15,7 +15,8 @@ import { useMemo, useRef, useState } from 'react';
 import { parseDateText } from '../lib/dateInput';
 import { AI_CHAT_URL, BOOK_PROMPT, FAMILY_DOC_PROMPT } from '../lib/bookPrompt';
 import { bundleToItems, readBundleTexts, type StagedItems } from '../lib/importBundle';
-import { applyAction, dismissAllInfo, fileHash, gedcomItems, issueSummary, reviewIssues, sameFileImported, stageImport, type IssueAction, type ReviewIssue } from '../lib/importStage';
+import { applyAction, attachRecordFile, dismissAllInfo, fileHash, gedcomItems, issueSummary, recordSource, reviewIssues, sameFileImported, stageImport, type IssueAction, type ReviewIssue, type StageInput } from '../lib/importStage';
+import { storeFile } from '../lib/attachmentFiles';
 import { newId, type ImportIssue, type IssueRef, type PersonalSpace } from '../lib/personal';
 
 const now = () => new Date().toISOString();
@@ -33,21 +34,35 @@ interface ReadResult {
   media: number;
   pages?: number;
   parts: number;
+  /** About the document, for its family-record source. */
+  doc?: { kind?: string; year?: string | number; author?: string };
+  /** The uploaded file(s), kept in Photos & files once committed. */
+  files: File[];
 }
 
-async function readUpload(texts: string[], fileName: string, thisYear: number): Promise<ReadResult> {
+async function readUpload(texts: string[], fileName: string, thisYear: number, files: File[]): Promise<ReadResult> {
   const hash = await fileHash(new TextEncoder().encode(texts.join('\n')).buffer as ArrayBuffer);
   const isGed = (t: string) => /^\s*0\s+HEAD\b/m.test(t) && /^\s*0\s+@[^@]+@\s+INDI\b/m.test(t);
   if (texts.some(isGed)) {
     if (texts.length > 1) throw new Error('Choose one family-tree (GEDCOM) file at a time.');
-    return { kind: 'gedcom', fileName, hash, items: gedcomItems(texts[0], thisYear, now()), media: 0, parts: 1 };
+    return { kind: 'gedcom', fileName, hash, items: gedcomItems(texts[0], thisYear, now()), media: 0, parts: 1, files };
   }
   const bundle = readBundleTexts(texts);
   const parts = texts.length > 1 ? texts.length : (texts[0].match(/```/g)?.length ?? 0) / 2 || 1;
-  return { kind: 'bundle', fileName, hash, title: bundle.document?.title, items: bundleToItems(bundle, now()), media: bundle.media?.length ?? 0, pages: bundle.document?.pages, parts };
+  return { kind: 'bundle', fileName, hash, title: bundle.document?.title, items: bundleToItems(bundle, now()), media: bundle.media?.length ?? 0, pages: bundle.document?.pages, parts, doc: { kind: bundle.document?.kind, year: bundle.document?.year, author: bundle.document?.author }, files };
 }
 
 const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+
+/** What's staged: the items, plus the file as a family record every fact cites. */
+const stageInput = (r: ReadResult, at: string, sourceId: string): StageInput => ({
+  kind: r.kind,
+  fileName: r.fileName,
+  fileHash: r.hash,
+  title: r.title,
+  items: r.items,
+  record: recordSource({ kind: r.kind, fileName: r.fileName, title: r.title, documentKind: r.doc?.kind, year: r.doc?.year, author: r.doc?.author }, at, sourceId),
+});
 
 // ---- The importer --------------------------------------------------------------------------------
 
@@ -60,7 +75,7 @@ export function FamilyImport({ space, onUpdate, onOpenPerson }: { space: Persona
   const [read, setRead] = useState<ReadResult | null>(null);
   const [repeatOk, setRepeatOk] = useState(false);
   // The staged copy: built once from the tree as it was, then one entry per action (for Undo).
-  const [stage, setStage] = useState<{ importId: string; at: string; baseAt: string; space: PersonalSpace } | null>(null);
+  const [stage, setStage] = useState<{ importId: string; at: string; sourceId: string; baseAt: string; space: PersonalSpace } | null>(null);
   const [steps, setSteps] = useState<{ label: string; step: Step; after: PersonalSpace }[]>([]);
   const current = steps.length ? steps[steps.length - 1].after : stage?.space;
 
@@ -68,16 +83,17 @@ export function FamilyImport({ space, onUpdate, onOpenPerson }: { space: Persona
 
   const begin = (r: ReadResult) => {
     const importId = newId('import');
+    const sourceId = newId('src');
     const at = now();
-    setStage({ importId, at, baseAt: space.updatedAt, space: stageImport(space, { kind: r.kind, fileName: r.fileName, fileHash: r.hash, title: r.title, items: r.items }, importId, at, thisYear) });
+    setStage({ importId, at, sourceId, baseAt: space.updatedAt, space: stageImport(space, stageInput(r, at, sourceId), importId, at, thisYear) });
     setSteps([]);
   };
 
-  const load = async (texts: string[], fileName: string) => {
+  const load = async (texts: string[], fileName: string, files: File[]) => {
     setError('');
     setDone('');
     try {
-      const r = await readUpload(texts, fileName, thisYear);
+      const r = await readUpload(texts, fileName, thisYear, files);
       if (!r.items.people.length) throw new Error('No people found in that file.');
       setRead(r);
       setRepeatOk(false);
@@ -100,12 +116,28 @@ export function FamilyImport({ space, onUpdate, onOpenPerson }: { space: Persona
     onUpdate((s) => {
       if (s.updatedAt === stage.baseAt) return current;
       // The tree changed while reviewing: stage again onto it and repeat each action.
-      let next = stageImport(s, { kind: read.kind, fileName: read.fileName, fileHash: read.hash, title: read.title, items: read.items }, stage.importId, stage.at, thisYear);
+      let next = stageImport(s, stageInput(read, stage.at, stage.sourceId), stage.importId, stage.at, thisYear);
       for (const step of replay) next = step(next);
       return next;
     });
     const left = reviewIssues(current, thisYear).filter((q) => q.severity !== 'info' && isNew(current, stage.importId, q)).length;
-    setDone(`Added ${plural(read.items.people.length, 'person', 'people')} to the tree.${left ? ` ${plural(left, 'thing')} still to check: they’re in ✅ Check the tree, and on each person.` : ''}`);
+    const added = `Added ${plural(read.items.people.length, 'person', 'people')} to the tree.${left ? ` ${plural(left, 'thing')} still to check: they’re in ✅ Check the tree, and on each person.` : ''}`;
+    setDone(added);
+    // Keep the file itself as a family record, about everyone it added (🗂 Family records).
+    const { importId } = stage;
+    const personIds = read.items.people.map((p) => p.id);
+    const files = read.files;
+    void (async () => {
+      try {
+        for (const f of files) {
+          const a = await storeFile(space.id, f, { personIds });
+          onUpdate((s) => attachRecordFile(s, importId, { ...a, description: 'The file this import came from.' }, now()));
+        }
+        setDone(`${added} The file is kept in 🗂 Family records.`);
+      } catch (e) {
+        setDone(`${added} The file itself couldn’t be kept: ${(e as Error).message}`);
+      }
+    })();
     reset();
   };
 
@@ -183,13 +215,13 @@ export function FamilyImport({ space, onUpdate, onOpenPerson }: { space: Persona
           <input type="file" multiple accept=".json,.txt,.md,.ged,.gedcom,application/json,text/plain" aria-label="The chat’s reply, or a family-tree file" onChange={(e) => {
             const files = [...(e.target.files ?? [])];
             e.target.value = '';
-            if (files.length) void Promise.all(files.map((f) => f.text())).then((texts) => load(texts, files.map((f) => f.name).join(', ')));
+            if (files.length) void Promise.all(files.map((f) => f.text())).then((texts) => load(texts, files.map((f) => f.name).join(', '), files));
           }} />
           <textarea rows={4} value={pasted} onChange={(e) => setPasted(e.target.value)} placeholder="…or paste the whole reply here, with every ```json part" aria-label="Paste the chat’s reply" />
-          {pasted.trim() && <div className="row"><button className="primary" onClick={() => void load([pasted], 'Pasted reply')}>Read it</button></div>}
+          {pasted.trim() && <div className="row"><button className="primary" onClick={() => { const name = `ai-reply-${now().slice(0, 10)}.txt`; void load([pasted], name, [new File([pasted], name, { type: 'text/plain' })]); }}>Read it</button></div>}
           {error && <p className="form-error" role="alert">{error}</p>}
         </li>
-        <li><b>Check and add.</b> You’ll see what was found and a list of things to check. Nothing goes into the tree until you say so.</li>
+        <li><b>Check and add.</b> You’ll see what was found and a list of things to check. Nothing goes into the tree until you say so. The file is then kept as a family record, and every fact from it points back to it.</li>
       </ol>
       <details>
         <summary className="small">Using a chat that can’t give long JSON answers?</summary>
