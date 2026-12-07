@@ -2,13 +2,13 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "lol_worlds_2024_peak",
   "title": "LoL Worlds 2024 sets esports viewing record",
-  "summary": "Worlds 2024 peaked at 6.94M concurrent viewers per Esports Charts.",
+  "summary": "The 2024 League of Legends World Championship grand final, won 3-2 by T1 over Bilibili Gaming, peaked at 6.94M concurrent viewers per Esports Charts, a new esports record at the time.",
   "field": "culture",
   "date": {
-    "earliest": 2024,
-    "latest": 2025,
-    "best": 2024.5,
-    "precision": "year",
+    "earliest": 2024.836066,
+    "latest": 2024.838798,
+    "best": 2024.837432,
+    "precision": "day",
     "method": "documented",
     "sources": [
       "src_escharts_worlds2024"
@@ -21,6 +21,8 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "gaming-history-3b-releases-industry",
-    "researchedAt": "2026-11-29"
-  }
+    "researchedAt": "2026-11-29",
+    "manualEdits": true
+  },
+  "dateNote": "Final on 2 Nov 2024 (Esports Charts news item of that day, src_escharts_worlds2024: 'touching 6.94M Peak Viewers'). Esports Charts' records page, seen only in a search snippet, lists 6,941,610 as the headline record and 6,856,769 in its per-game table; the 6.94M figure is kept. Chinese platforms are excluded from Esports Charts' counts."
 }

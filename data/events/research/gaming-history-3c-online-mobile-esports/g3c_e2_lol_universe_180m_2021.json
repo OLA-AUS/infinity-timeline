@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "g3c_e2_lol_universe_180m_2021",
+  "title": "Riot reports 180 million monthly players across League-universe games (company-reported)",
+  "summary": "On 1 Nov 2021 Riot Games tweeted that its League-universe games reached 180 million players in October 2021. Riot told PC Gamer the total sums five games, so one person playing several titles counts more than once.",
+  "field": "technology",
+  "date": {
+    "earliest": 2021.832877,
+    "latest": 2021.835616,
+    "best": 2021.834247,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_g3c_e2_techspot_180m_2021"
+    ]
+  },
+  "topicIds": [
+    "g3c_e2_topic_lol_player_growth"
+  ],
+  "place": "Global",
+  "dateNote": "Date of the Riot Games tweet quoted in the TechSpot article (published 2 Nov 2021); the count refers to October 2021.",
+  "tags": [
+    "league_of_legends",
+    "riot_games",
+    "player_figures",
+    "company_reported",
+    "wild_rift",
+    "teamfight_tactics"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3c-online-mobile-esports",
+    "researchedAt": "2026-12-06"
+  }
+}

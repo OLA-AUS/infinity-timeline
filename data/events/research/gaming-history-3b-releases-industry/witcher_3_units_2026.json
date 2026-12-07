@@ -2,23 +2,24 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "witcher_3_units_2026",
   "title": "The Witcher 3 passes 65 million copies sold",
-  "summary": "CD PROJEKT RED's first-half 2026 results release says The Witcher 3: Wild Hunt has sold over 65 million copies and the Witcher series over 90 million. Company-reported copies sold.",
+  "summary": "CD PROJEKT's Q1 2026 results release (May 2026) said The Witcher 3: Wild Hunt had reached 65 million cumulative sales, and its first-half 2026 release (2 Sep 2026) repeats 'over 65 million copies', with the Witcher series over 90 million. Company-reported copies sold.",
   "field": "economics",
   "date": {
-    "earliest": 2026.668493,
-    "latest": 2026.671233,
-    "best": 2026.669863,
-    "precision": "day",
+    "earliest": 2026.328767,
+    "latest": 2026.413699,
+    "best": 2026.371233,
+    "precision": "month",
     "method": "documented",
     "sources": [
-      "src_cdpr_h1_2026"
+      "src_cdpr_h1_2026",
+      "src_g3b_e3_cdpr_q1_2026"
     ]
   },
   "topicIds": [
     "best_selling_games"
   ],
   "place": "Warsaw, Poland",
-  "dateNote": "Date of the H1 2026 results release. The 65M threshold was first announced in CD PROJEKT's Q1 2026 results release of 28 May 2026, which said Wild Hunt 'has reached the 65 million cumulative sales threshold'; the researcher did not open that release (see openQuestions).",
+  "dateNote": "Dated to May 2026 in Dec 2026: CD PROJEKT's Q1 2026 results release (src_g3b_e3_cdpr_q1_2026, file dated 2026/05) already says 'The Witcher 3: Wild Hunt has reached the 65 million cumulative sales threshold'; the PDF shows no exact day (28 May 2026 per earlier research, not confirmed). The H1 2026 release of 2 Sep 2026 (src_cdpr_h1_2026) repeats 'over 65 million copies'.",
   "tags": [
     "CD PROJEKT RED",
     "company-reported",

@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "g3c_e2_lol_67m_monthly_2014",
+  "title": "Riot reports 67 million monthly League of Legends players (company-reported)",
+  "summary": "Figures released by Riot Games in January 2014 put League of Legends at 67 million monthly players (up from 32 million in 2012), 27 million daily players and over 7.5 million concurrent players. These are company-reported figures as relayed by MCV and Forbes.",
+  "field": "technology",
+  "date": {
+    "earliest": 2014,
+    "latest": 2014.084932,
+    "best": 2014.042466,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_g3c_e2_mcv_67m_2014",
+      "src_g3c_e2_forbes_100m_2016"
+    ]
+  },
+  "topicIds": [
+    "g3c_e2_topic_lol_player_growth"
+  ],
+  "place": "Global",
+  "dateNote": "MCV article dated 28 Jan 2014; Forbes (2016) dates the release to January 2014; the exact Riot release day was not opened.",
+  "tags": [
+    "league_of_legends",
+    "riot_games",
+    "player_figures",
+    "company_reported"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3c-online-mobile-esports",
+    "researchedAt": "2026-12-06"
+  }
+}

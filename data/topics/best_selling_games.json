@@ -40,6 +40,13 @@
           "direction": "for",
           "relevance": 0.7,
           "note": "Only the metadata loaded; the article body and the original company statement were not read. (page meta description)"
+        },
+        {
+          "id": "claim_minecraft_425m_ev2",
+          "sourceId": "src_g3b_e3_pocketgamer_xp",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "PocketGamer.biz (9 Oct 2026), reporting Xbox's XP announcement: Minecraft sales 'grew from 350 million units to more than 425m' during Kayleen Walters' time at Mojang. Company figure relayed by trade press; basis not stated. The figure originates with Microsoft/Xbox (Xbox Wire, 8 Oct 2026; not opened)."
         }
       ]
     },
@@ -63,6 +70,13 @@
           "direction": "for",
           "relevance": 0.95,
           "note": "Company-reported sell-in. (About Rockstar Games paragraph)"
+        },
+        {
+          "id": "claim_gta_v_235m_ev2",
+          "sourceId": "src_g3b_e3_t2_10k_fy2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Take-Two FY2026 10-K (May 2026), Item 1: GTA V 'has sold-in over 225 million units worldwide', the earlier sell-in total."
         }
       ]
     },
@@ -196,6 +210,13 @@
           "direction": "for",
           "relevance": 0.9,
           "note": "Basis ('copies sold') not defined. (lead section)"
+        },
+        {
+          "id": "claim_witcher3_65m_ev2",
+          "sourceId": "src_g3b_e3_cdpr_q1_2026",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "CD PROJEKT Q1 2026 results release (May 2026): 'The Witcher 3: Wild Hunt has reached the 65 million cumulative sales threshold' (body quote has a typo, 'more than 65 copies'). Company-reported; basis not stated."
         }
       ]
     },
@@ -272,6 +293,204 @@
           "direction": "for",
           "relevance": 0.8,
           "note": "Footnote: based on company estimates through end of day Nov 19 worldwide; the 'record' framing is the company's own claim. (headline and first paragraphs)"
+        }
+      ]
+    },
+    {
+      "id": "g3b_e3_claim_sensortower_gtavi",
+      "parentClaimId": "claim_gta_vi_launch",
+      "stance": "refines",
+      "text": "GTA VI had sold an estimated 19.1 million copies worth about $1.84 billion by the morning of its 19 November 2026 release.",
+      "claimant": {
+        "id": "claimant_sensor_tower",
+        "name": "Sensor Tower",
+        "kind": "institution",
+        "description": "Market-intelligence firm that publishes third-party estimates of digital game sales",
+        "source": "src_g3b_e3_mensjournal_sensortower"
+      },
+      "madeAt": 2026,
+      "steelman": "An outside tracker gives a number that does not depend on the publisher's own estimate, published before Take-Two said anything.",
+      "falsifiableBy": "Take-Two's Q3 FY2027 results (due Feb 2027) or a Sensor Tower methodology note showing different coverage or totals.",
+      "evidence": [
+        {
+          "id": "g3b_e3_claim_sensortower_gtavi_ev1",
+          "sourceId": "src_g3b_e3_mensjournal_sensortower",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Gives 19.1 million copies and about $1.84 billion by release morning; says Take-Two had not confirmed numbers. (article description, 19 Nov 2026)"
+        },
+        {
+          "id": "g3b_e3_claim_sensortower_gtavi_ev2",
+          "sourceId": "src_g3b_e3_fox5dc_sensortower",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Estimated $1.84 billion in revenue by the Thursday release, according to Sensor Tower. (article description, 19 Nov 2026)"
+        },
+        {
+          "id": "g3b_e3_claim_sensortower_gtavi_ev3",
+          "sourceId": "src_rockstar_gta6_launch_8k_2026",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Take-Two reports 32.5 million units sold pre-release and $3.79bn day-one retail sales; different measure and time window, so not like-for-like. (paragraph 2 and footnote)"
+        }
+      ]
+    },
+    {
+      "id": "g3b_e3_claim_t2_gtavi_basis",
+      "parentClaimId": "claim_gta_vi_launch",
+      "stance": "refines",
+      "text": "GTA VI's $3.79 billion is day-one retail sales based on company estimates through the end of 19 November worldwide, and the game sold 32.5 million units pre-release.",
+      "claimant": {
+        "id": "claimant_take_two_interactive_rockstar_games",
+        "name": "Take-Two Interactive / Rockstar Games",
+        "kind": "institution",
+        "description": "Publisher of Grand Theft Auto VI",
+        "source": "src_rockstar_gta6_launch_8k_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "The publisher sees sales across every storefront and retailer, while third-party trackers see only part of the market.",
+      "falsifiableBy": "Audited Q3 FY2027 results reporting GTA VI unit or Net Bookings figures inconsistent with the estimate.",
+      "evidence": [
+        {
+          "id": "g3b_e3_claim_t2_gtavi_basis_ev1",
+          "sourceId": "src_rockstar_gta6_launch_8k_2026",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "Footnote reads 'based on company estimates through end of day November 19th worldwide'. Company-reported retail sales value, not Net Bookings. (headline, paragraphs 1-2, asterisk footnote)"
+        },
+        {
+          "id": "g3b_e3_claim_t2_gtavi_basis_ev2",
+          "sourceId": "src_ttwo_q2fy27_8k_2026",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Take-Two's reporting metric counts digital sales plus physical sell-in, a different basis from consumer retail sales value. (Net Bookings footnote)"
+        }
+      ]
+    },
+    {
+      "id": "g3b_e3_claim_gtav_2013_sellthrough",
+      "parentClaimId": "claim_gta_sell_in_basis",
+      "stance": "refines",
+      "text": "Grand Theft Auto V achieved first-day sell-through of more than $800 million worldwide, excluding Japan and Brazil, according to company estimates.",
+      "claimant": {
+        "id": "claimant_take_two_interactive",
+        "name": "Take-Two Interactive",
+        "kind": "institution",
+        "description": "Publisher of Grand Theft Auto V",
+        "source": "src_g3b_e3_t2_gtav_2013_8k"
+      },
+      "madeAt": 2013,
+      "steelman": "Shows Take-Two uses sell-through (consumer sales) wording for launch dollars, while its lifetime unit totals are sell-in.",
+      "falsifiableBy": "A later Take-Two filing restating the 2013 first-day figure on a different basis.",
+      "evidence": [
+        {
+          "id": "g3b_e3_claim_gtav_2013_sellthrough_ev1",
+          "sourceId": "src_g3b_e3_t2_gtav_2013_8k",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "'first day sell-through of more than $800 million worldwide'. Company-reported sell-through. (paragraph 1)"
+        },
+        {
+          "id": "g3b_e3_claim_gtav_2013_sellthrough_ev2",
+          "sourceId": "src_g3b_e3_t2_10k_fy2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Lifetime totals for the same game are stated as 'sold-in over 225 million units', a different basis. (Item 1 Business, Rockstar Games paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "g3b_e3_claim_t2_netbookings_def",
+      "parentClaimId": "claim_gta_sell_in_basis",
+      "stance": "refines",
+      "text": "Net Bookings is the net amount of products and services sold digitally or sold-in physically during the period.",
+      "claimant": {
+        "id": "claimant_take_two_interactive",
+        "name": "Take-Two Interactive",
+        "kind": "institution",
+        "description": "Publisher of Grand Theft Auto and Red Dead Redemption",
+        "source": "src_ttwo_q2fy27_8k_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "For physical copies, the company's own operating metric counts shipments to retail, not sales to players.",
+      "falsifiableBy": "A Take-Two filing redefining Net Bookings to count physical sell-through.",
+      "evidence": [
+        {
+          "id": "g3b_e3_claim_t2_netbookings_def_ev1",
+          "sourceId": "src_ttwo_q2fy27_8k_2026",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Definition quoted directly from the 9 Nov 2026 release. (footnote * under Second Quarter Fiscal 2027 highlights)"
+        }
+      ]
+    },
+    {
+      "id": "g3b_e3_claim_piscatella_digital_opacity",
+      "parentClaimId": "claim_gta_sell_in_basis",
+      "stance": "refines",
+      "text": "Industry revenue now comes heavily from digital sales, and access to those numbers is tightly controlled, limiting public per-title sales data.",
+      "claimant": {
+        "id": "claimant_mat_piscatella",
+        "name": "Mat Piscatella",
+        "kind": "person",
+        "description": "Video game industry analyst at Circana (formerly NPD)",
+        "source": "src_g3b_e3_axios_circana_2023"
+      },
+      "steelman": "Explains why third-party trackers and publisher figures diverge and why lifetime totals are rarely sell-through.",
+      "falsifiableBy": "Platform holders or publishers routinely publishing per-title digital sell-through data.",
+      "evidence": [
+        {
+          "id": "g3b_e3_claim_piscatella_digital_opacity_ev1",
+          "sourceId": "src_g3b_e3_axios_circana_2023",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Axios paraphrases Piscatella; also says Circana charts use physical sales plus digital data from willing publishers. The page shows no byline or date (URL path 2023/11/02). ('What they're saying' section)"
+        }
+      ]
+    },
+    {
+      "id": "g3b_e4_claim_pubg_75m",
+      "text": "PUBG: Battlegrounds had sold more than 75 million copies across PC and consoles by December 2021, before its free-to-play switch.",
+      "claimant": {
+        "id": "claimant_krafton_inc",
+        "name": "KRAFTON, Inc.",
+        "kind": "institution",
+        "description": "South Korean publisher of PUBG: Battlegrounds",
+        "source": "src_g3b_e4_krafton_pubg_f2p"
+      },
+      "madeAt": 2021,
+      "steelman": "The figure comes from the publisher's own press release, issued when paid sales were about to stop. That makes it a natural final count of paid copies.",
+      "falsifiableBy": "A Krafton financial filing or later statement giving a lower paid-copy total for PC and consoles at the end of 2021, or showing that the figure includes free or bundled activations.",
+      "evidence": [
+        {
+          "id": "g3b_e4_claim_pubg_75m_ev1",
+          "sourceId": "src_g3b_e4_krafton_pubg_f2p",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "Company-reported; basis (sell-in or sell-through) not stated. (Press release, paragraph on sales: 'has sold more than 75 million copies across PC and consoles')"
+        }
+      ]
+    },
+    {
+      "id": "g3b_e4_claim_cyberpunk_40m",
+      "text": "Cyberpunk 2077 had crossed 40 million copies sold by mid-2026, nearly six years after release, and its Phantom Liberty expansion had sold 15 million copies in less than three years.",
+      "claimant": {
+        "id": "claimant_cd_projekt_red",
+        "name": "CD PROJEKT RED",
+        "kind": "institution",
+        "description": "Polish developer and publisher of Cyberpunk 2077",
+        "source": "src_cdpr_h1_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "CD Projekt is listed on the Warsaw exchange and reports sales milestones in its results releases, so the figure is a formal company statement rather than marketing copy.",
+      "falsifiableBy": "A CD Projekt filing that restates the cumulative figure, or that defines the 40 million figure as sell-in or as including expansion units.",
+      "evidence": [
+        {
+          "id": "g3b_e4_claim_cyberpunk_40m_ev1",
+          "sourceId": "src_cdpr_h1_2026",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "Company-reported; basis not stated in this release. Phantom Liberty figure: 'has sold 15 million copies in less than three years'. (H1 2026 release: 'Cyberpunk 2077 has crossed the 40 million copies sold threshold')"
         }
       ]
     }

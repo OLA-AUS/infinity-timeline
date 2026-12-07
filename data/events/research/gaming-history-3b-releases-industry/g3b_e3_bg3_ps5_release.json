@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "g3b_e3_bg3_ps5_release",
+  "title": "Baldur's Gate 3 PlayStation 5 release",
+  "summary": "Larian Studios split the launch of Baldur's Gate 3, moving the PC release to 3 August 2023 and setting the PS5 version for 6 September 2023. The PS5 delay was attributed to work on reaching 60 frames per second.",
+  "field": "culture",
+  "date": {
+    "earliest": 2023.679452,
+    "latest": 2023.682192,
+    "best": 2023.680822,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_g3b_e3_digitaltrends_bg3"
+    ]
+  },
+  "topicIds": [],
+  "place": "Worldwide",
+  "dateNote": "Date from a 29 Jun 2023 pre-release announcement report; no post-launch confirmation opened.",
+  "tags": [
+    "baldurs-gate-3",
+    "larian",
+    "ps5",
+    "release"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-12-07"
+  },
+  "links": [
+    {
+      "to": "baldurs_gate_3_release",
+      "type": "part_of",
+      "note": "Staggered platform rollout: PC on 3 Aug 2023, PS5 on 6 Sep 2023.",
+      "sources": [
+        "src_g3b_e3_digitaltrends_bg3"
+      ]
+    }
+  ]
+}

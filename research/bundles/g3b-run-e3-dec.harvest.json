@@ -1,0 +1,294 @@
+{
+  "bundle": "gaming-history-3b-releases-industry",
+  "researchedAt": "2026-12-07",
+  "scope": "delta Run E part 3: independent Sensor Tower estimate for GTA VI launch vs Take-Two's $3.79bn day-one retail figure; Take-Two's own sell-in vs sell-through wording (2013 GTA V launch, FY2026 10-K, Q2 FY2027 Net Bookings definition); company-reported totals for RDR2, GTA V, Witcher 3, Wii Sports and Minecraft; Baldur's Gate 3 PS5 date. Landmark-release backfill deferred (see 3b STATUS).",
+  "sources": [
+    {
+      "id": "src_g3b_e3_mensjournal_sensortower",
+      "title": "GTA 6 Sold an Estimated 19 Million Copies by Launch Day. GTA V's 24-Hour Record Was 11 Million",
+      "type": "journalism",
+      "authors": [
+        "Xavier Sintra"
+      ],
+      "publisher": "Men's Journal",
+      "publishedAt": 2026,
+      "url": "https://www.mensjournal.com/news/gta-6-sales-19-million-copies-gta-v-record",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened. Published 19 Nov 2026. Article description: Sensor Tower's estimate puts GTA VI at 19.1 million copies and about $1.84 billion by the morning of its 19 Nov release; Take-Two had not confirmed any numbers. Attributes the Sensor Tower figure to Reuters reporting. Body text beyond header metadata did not render in fetch."
+    },
+    {
+      "id": "src_g3b_e3_fox5dc_sensortower",
+      "title": "GTA VI pulls in estimated $1.84 billion by release day, more than double GTA V's launch record",
+      "type": "journalism",
+      "authors": [
+        "Amanda Hurley"
+      ],
+      "publisher": "FOX 5 DC",
+      "publishedAt": 2026,
+      "url": "https://www.fox5dc.com/news/gta-vi-pulls-estimated-1-84-billion-release-day-more-than-double-gta-vs-launch-record",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened. Dated 19 Nov 2026. Page description: GTA VI 'generated an estimated $1.84 billion in revenue by its Thursday release, according to Sensor Tower'. Fetch rendered metadata and navigation only."
+    },
+    {
+      "id": "src_g3b_e3_t2_gtav_2013_8k",
+      "title": "Grand Theft Auto V Retail Sales Exceed $800 Million Worldwide During First Day of Launch (Form 8-K Exhibit 99.1)",
+      "type": "primary_document",
+      "authors": [],
+      "publisher": "Take-Two Interactive Software, Inc. (SEC EDGAR)",
+      "publishedAt": 2013,
+      "url": "https://www.sec.gov/Archives/edgar/data/946581/000110465913070819/a13-20938_1ex99d1.htm",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened. Dated 18 Sep 2013: GTA V launched 17 Sep on PS3 and Xbox 360 and 'achieved first day sell-through of more than $800 million worldwide, excluding the upcoming launch in Japan and Brazil, according to Company estimates'. Company-reported sell-through (dollar value)."
+    },
+    {
+      "id": "src_g3b_e3_t2_10k_fy2026",
+      "title": "Take-Two Interactive Software, Inc. Form 10-K for fiscal year ended March 31, 2026",
+      "type": "primary_document",
+      "authors": [],
+      "publisher": "Take-Two Interactive Software, Inc. (SEC EDGAR)",
+      "publishedAt": 2026,
+      "url": "https://www.sec.gov/Archives/edgar/data/946581/000162828026037434/ttwo-20260331.htm",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened. Item 1 Business: GTA series 'sold-in over 465 million units'; GTA V 'sold-in over 225 million units'; RDR2 'sold-in more than 80 million units'; GTA VI planned for 19 Nov 2026. Share count dated 11 May 2026. Company-reported sell-in."
+    },
+    {
+      "id": "src_g3b_e3_t2_q2fy27_release",
+      "title": "Take-Two Interactive Software, Inc. Reports Results for Fiscal Second Quarter 2027 (Form 8-K Exhibit 99.1)",
+      "type": "primary_document",
+      "authors": [],
+      "publisher": "Take-Two Interactive Software, Inc. (SEC EDGAR)",
+      "publishedAt": 2026,
+      "url": "https://www.sec.gov/Archives/edgar/data/946581/000162828026072175/ttwo2q27earningsrelease.htm",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened. Dated 9 Nov 2026: Net Bookings $1.60bn; Net Bookings defined as 'the net amount of products and services sold digitally or sold-in physically during the period'; Zelnick says GTA VI pre-orders reached 'unprecedented levels'. Opened portion contains no per-title unit totals."
+    },
+    {
+      "id": "src_g3b_e3_axios_circana_2023",
+      "title": "Gaming has hits, but few know how big they are",
+      "type": "journalism",
+      "authors": [],
+      "publisher": "Axios",
+      "publishedAt": 2023,
+      "url": "https://www.axios.com/2023/11/02/video-game-sales-circana-npd",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened. 2 Nov 2023 article: Circana (formerly NPD) does not regularly release per-title US metrics; charts combine physical sales and digital data from publishers willing to share; Circana analyst Mat Piscatella says digital sales access is 'tightly controlled'. Byline not shown in fetched text."
+    },
+    {
+      "id": "src_g3b_e3_windowscentral_mc300m",
+      "title": "Minecraft crosses 300 million copies sold as it prepares to celebrate its 15th anniversary",
+      "type": "journalism",
+      "authors": [
+        "Zachary Boddy"
+      ],
+      "publisher": "Windows Central",
+      "publishedAt": 2023,
+      "url": "https://www.windowscentral.com/gaming/minecraft/minecraft-crosses-300-million-copies-sold-as-it-prepares-to-celebrate-its-15th-anniversary",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened. Published 15 Oct 2023: Mojang confirmed at Minecraft Live 2023 that Minecraft 'recently crossed over 300 million copies sold'; quotes Helen Chiang, head of Mojang Studios; previous official figure 238 million (April 2021). Company figure; sell-in/sell-through basis not stated."
+    },
+    {
+      "id": "src_g3b_e3_pocketgamer_xp",
+      "title": "Xbox creates XP division to expand its gaming franchises",
+      "type": "journalism",
+      "authors": [
+        "Isa Muhammad"
+      ],
+      "publisher": "PocketGamer.biz",
+      "publishedAt": 2026,
+      "url": "https://www.pocketgamer.biz/xbox-creates-xp-division-to-expand-its-gaming-franchises/",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened. 9 Oct 2026 report of Xbox's XP announcement: during Kayleen Walters' time at Mojang 'Minecraft sales grew from 350 million units to more than 425m'. Company figure relayed by trade press; basis (sell-in/sell-through) not stated."
+    },
+    {
+      "id": "src_g3b_e3_cdpr_q1_2026",
+      "title": "CD PROJEKT wraps up the first quarter of 2026 (press release)",
+      "type": "primary_document",
+      "authors": [],
+      "publisher": "CD PROJEKT S.A.",
+      "publishedAt": 2026,
+      "url": "https://www.cdprojekt.com/en/wp-content/uploads-en/2026/05/press-release-q1-2026-earnings.pdf",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened. Headline bullet: 'The Witcher 3: Wild Hunt has reached the 65 million cumulative sales threshold'; body quote from Michal Nowakowski reads 'more than 65 copies' (missing 'million', a typo). Q1 2026 revenue 191m PLN. No Cyberpunk 2077 unit total. Company-reported; basis not stated."
+    },
+    {
+      "id": "src_g3b_e3_digitaltrends_bg3",
+      "title": "Baldur's Gate 3's release date just got delayed and moved up at the same time",
+      "type": "journalism",
+      "authors": [
+        "Tomas Franzese"
+      ],
+      "publisher": "Digital Trends",
+      "publishedAt": 2023,
+      "url": "https://www.digitaltrends.com/gaming/baldurs-gate-3-pc-ps5-new-release-dates/",
+      "isbn": null,
+      "doi": null,
+      "funders": [],
+      "notes": "Opened. Published 29 Jun 2023: the PC version of Baldur's Gate 3 moves to 3 August and the PS5 version 'comes out on September 6'. Pre-release scheduling report, not a confirmation of launch."
+    }
+  ],
+  "events": [
+    {
+      "id": "g3b_e3_gtavi_sensortower_estimate",
+      "title": "Sensor Tower estimates GTA VI at 19.1M copies and $1.84bn by release morning",
+      "summary": "Market-data firm Sensor Tower estimated that Grand Theft Auto VI had sold 19.1 million copies for about $1.84 billion by the morning of its 19 November 2026 release. Take-Two had not confirmed any figures at that point.",
+      "field": "economics",
+      "kind": "milestone",
+      "date": {
+        "earliest": "2026-11-19",
+        "latest": "2026-11-19",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "Estimate as of the morning of 19 Nov 2026 per Men's Journal (citing Reuters); third-party estimate, not company data.",
+      "place": "Worldwide",
+      "wikidata": null,
+      "sources": [
+        "src_g3b_e3_mensjournal_sensortower",
+        "src_g3b_e3_fox5dc_sensortower"
+      ],
+      "tags": [
+        "gta-vi",
+        "sensor-tower",
+        "sales-estimate",
+        "third-party"
+      ]
+    },
+    {
+      "id": "g3b_e3_gtav_first_day_2013",
+      "title": "Take-Two reports GTA V first-day sell-through above $800 million",
+      "summary": "Take-Two announced that Grand Theft Auto V achieved first-day sell-through of more than $800 million worldwide, excluding Japan and Brazil, according to company estimates. The game had launched on 17 September 2013 on PlayStation 3 and Xbox 360.",
+      "field": "economics",
+      "kind": "milestone",
+      "date": {
+        "earliest": "2013-09-18",
+        "latest": "2013-09-18",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "Date of the press release filed as 8-K Exhibit 99.1; the figure covers the first day of sale (17 Sep 2013). Company-reported sell-through in dollars.",
+      "place": "Worldwide",
+      "wikidata": null,
+      "sources": [
+        "src_g3b_e3_t2_gtav_2013_8k"
+      ],
+      "tags": [
+        "gta-v",
+        "take-two",
+        "sell-through",
+        "launch-sales"
+      ]
+    },
+    {
+      "id": "g3b_e3_minecraft_300m_2023",
+      "title": "Mojang confirms Minecraft passed 300 million copies sold",
+      "summary": "At Minecraft Live 2023 Mojang Studios confirmed that Minecraft had recently crossed 300 million copies sold, up from the 238 million last reported in April 2021. Head of Mojang Studios Helen Chiang announced the figure.",
+      "field": "economics",
+      "kind": "milestone",
+      "date": {
+        "earliest": "2023-10-01",
+        "latest": "2023-10-31",
+        "precision": "month"
+      },
+      "end": null,
+      "dateNote": "Announced 15 Oct 2023 at Minecraft Live; the exact crossing date is not given ('recently crossed'). Company figure; sell-in/sell-through basis not stated.",
+      "place": "Worldwide",
+      "wikidata": null,
+      "sources": [
+        "src_g3b_e3_windowscentral_mc300m"
+      ],
+      "tags": [
+        "minecraft",
+        "mojang",
+        "microsoft",
+        "sales-milestone"
+      ]
+    },
+    {
+      "id": "g3b_e3_t2_fy2026_unit_totals",
+      "title": "Take-Two FY2026 10-K: RDR2 sold-in over 80M, GTA V over 225M",
+      "summary": "Take-Two's annual report for the fiscal year ended 31 March 2026 stated that Red Dead Redemption 2 had sold-in more than 80 million units and Grand Theft Auto V over 225 million units worldwide. Both are company-reported sell-in totals.",
+      "field": "economics",
+      "kind": "milestone",
+      "date": {
+        "earliest": "2026-05-01",
+        "latest": "2026-05-31",
+        "precision": "month"
+      },
+      "end": null,
+      "dateNote": "Filing date not shown in the opened text; the share count is dated 11 May 2026, so the filing falls in May 2026. By 20 Nov 2026 Take-Two put GTA V at nearly 235M sold-in.",
+      "place": "New York, United States",
+      "wikidata": null,
+      "sources": [
+        "src_g3b_e3_t2_10k_fy2026"
+      ],
+      "tags": [
+        "take-two",
+        "rdr2",
+        "gta-v",
+        "sell-in",
+        "10-k"
+      ]
+    },
+    {
+      "id": "g3b_e3_bg3_ps5_release",
+      "title": "Baldur's Gate 3 PlayStation 5 release",
+      "summary": "Larian Studios split the launch of Baldur's Gate 3, moving the PC release to 3 August 2023 and setting the PS5 version for 6 September 2023. The PS5 delay was attributed to work on reaching 60 frames per second.",
+      "field": "culture",
+      "kind": "release",
+      "date": {
+        "earliest": "2023-09-06",
+        "latest": "2023-09-06",
+        "precision": "day"
+      },
+      "end": null,
+      "dateNote": "Date from a 29 Jun 2023 pre-release announcement report; no post-launch confirmation opened.",
+      "place": "Worldwide",
+      "wikidata": null,
+      "sources": [
+        "src_g3b_e3_digitaltrends_bg3"
+      ],
+      "tags": [
+        "baldurs-gate-3",
+        "larian",
+        "ps5",
+        "release"
+      ]
+    }
+  ],
+  "links": [],
+  "groups": [],
+  "topics": [
+    {
+      "id": "g3b_e3_sales_metrics",
+      "title": "How video game sales figures are measured",
+      "question": "What do publisher launch figures and third-party estimates actually count, and why do they diverge?",
+      "eventIds": [
+        "g3b_e3_gtav_first_day_2013",
+        "g3b_e3_gtavi_sensortower_estimate",
+        "gta_vi_launch_sales_2026",
+        "g3b_e3_t2_fy2026_unit_totals"
+      ],
+      "summary": "Take-Two reports launch-day dollars as retail sales or sell-through estimates, lifetime units as sell-in, and Net Bookings as digital sales plus physical sell-in. Third-party firms such as Sensor Tower publish their own estimates, and Circana's Mat Piscatella says access to digital sales data is tightly controlled."
+    }
+  ],
+  "claims": [],
+  "openQuestions": []
+}

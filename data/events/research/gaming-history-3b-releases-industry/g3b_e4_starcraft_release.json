@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "g3b_e4_starcraft_release",
+  "title": "StarCraft released by Blizzard",
+  "summary": "Blizzard's real-time strategy game StarCraft launched on 31 March 1998. TechSpot calls it the granddaddy of eSports and a way of life for some players in South Korea.",
+  "field": "culture",
+  "date": {
+    "earliest": 1998.243836,
+    "latest": 1998.246575,
+    "best": 1998.245205,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_g3b_e4_techspot_starcraft20"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Windows release. Blizzard marked the 20th anniversary on 30 and 31 Mar 2018.",
+  "tags": [
+    "blizzard",
+    "real-time-strategy",
+    "esports",
+    "south-korea",
+    "pc"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3b-releases-industry",
+    "researchedAt": "2026-12-07"
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "g3c_e2_topic_lol_player_growth",
+  "title": "League of Legends player growth (company-reported milestones)",
+  "question": "How many people play League of Legends?",
+  "summary": "Every figure here is company-reported by Riot and uses a different metric: downloads (2010), monthly players (2014, 2016), average daily peak concurrency (2019) and a multi-game monthly total that double-counts cross-title players (2021). They show growth but are not a like-for-like series and none is independently audited.",
+  "eventIds": [
+    "g3c_e2_lol_1m_downloads_2010",
+    "g3c_e2_lol_67m_monthly_2014",
+    "g3c_e2_lol_100m_monthly_2016",
+    "g3c_e2_lol_8m_daily_peak_ccu_2019",
+    "g3c_e2_lol_universe_180m_2021"
+  ],
+  "claims": [
+    {
+      "id": "g3c_e2_claim_lol_1m_downloads_2010",
+      "text": "Company-reported (4 Feb 2010): League of Legends had been downloaded by more than 1 million gamers in North America and Europe three months after launch, with more than 150,000 playing each day.",
+      "claimant": {
+        "id": "claimant_riot_games",
+        "name": "Riot Games",
+        "kind": "institution",
+        "description": "Developer and publisher of League of Legends",
+        "source": "src_g3c_e2_mmohuts_riot_pr_2010"
+      },
+      "madeAt": 2010,
+      "steelman": "Downloads are a clear count of installs from Riot's own distribution and were the standard metric for a free download.",
+      "falsifiableBy": "Independent download or account data for Nov 2009 to Feb 2010 showing materially fewer than 1 million downloads.",
+      "evidence": [
+        {
+          "id": "g3c_e2_claim_lol_1m_downloads_2010_ev1",
+          "sourceId": "src_g3c_e2_mmohuts_riot_pr_2010",
+          "direction": "for",
+          "relevance": 0.85,
+          "note": "Downloaded by more than 1 million gamers in North America and Europe; more than 150,000 gamers compete each day. (The Original Press Release, paras. 1 and 3)"
+        },
+        {
+          "id": "g3c_e2_claim_lol_1m_downloads_2010_ev2",
+          "sourceId": "src_g3c_e2_worthplaying_2010",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Same download and daily-player figures in an abridged copy of the release. (bold release excerpt)"
+        }
+      ]
+    },
+    {
+      "id": "g3c_e2_claim_lol_67m_monthly_2014",
+      "text": "Company-reported (January 2014): League of Legends had 67 million monthly players, 27 million daily players and over 7.5 million concurrent players.",
+      "claimant": {
+        "id": "claimant_riot_games",
+        "name": "Riot Games",
+        "kind": "institution",
+        "description": "Developer and publisher of League of Legends",
+        "source": "src_g3c_e2_mcv_67m_2014"
+      },
+      "madeAt": 2014,
+      "steelman": "Riot operates the servers and can count unique active accounts directly.",
+      "falsifiableBy": "Audited or third-party telemetry for January 2014 showing a materially lower monthly count.",
+      "evidence": [
+        {
+          "id": "g3c_e2_claim_lol_67m_monthly_2014_ev1",
+          "sourceId": "src_g3c_e2_mcv_67m_2014",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Figures released by Riot Games show 67 million users are playing it every month; 27 million daily; over 7.5 million concurrently. (paras. 1-5)"
+        },
+        {
+          "id": "g3c_e2_claim_lol_67m_monthly_2014_ev2",
+          "sourceId": "src_g3c_e2_forbes_100m_2016",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Recalls January 2014: 67 million monthly players, with 27 million playing daily. (para. 3)"
+        }
+      ]
+    },
+    {
+      "id": "g3c_e2_claim_lol_100m_monthly_2016",
+      "text": "Company-reported (13 Sep 2016): League of Legends had 100 million monthly players, per Riot co-founders Marc Merrill and Brandon Beck in an interview with Polygon's Phil Kollar.",
+      "claimant": {
+        "id": "claimant_riot_games_co_founders_marc_merrill_and_brandon_beck",
+        "name": "Riot Games (co-founders Marc Merrill and Brandon Beck)",
+        "kind": "institution",
+        "description": "Riot Games co-founders interviewed by Polygon's Phil Kollar",
+        "source": "src_g3c_e2_forbes_100m_2016"
+      },
+      "madeAt": 2016,
+      "steelman": "The figure comes from the operator's own account data at a time Riot had stopped publishing numbers, so it was not a routine marketing release.",
+      "falsifiableBy": "Riot or Tencent disclosures for 2016 giving a materially lower monthly active count for League of Legends alone.",
+      "evidence": [
+        {
+          "id": "g3c_e2_claim_lol_100m_monthly_2016_ev1",
+          "sourceId": "src_g3c_e2_forbes_100m_2016",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Riot executives quietly confirmed that the game has 100M monthly players. (para. 2)"
+        }
+      ]
+    },
+    {
+      "id": "g3c_e2_claim_lol_8m_daily_peak_ccu_2019",
+      "text": "Company-reported (Sep 2019): 'Every day we see about 8 million peak concurrent players in League', the average daily peak across all Riot, Tencent and Garena regions in August 2019.",
+      "claimant": {
+        "id": "claimant_riot_games",
+        "name": "Riot Games",
+        "kind": "institution",
+        "description": "Developer and publisher of League of Legends",
+        "source": "src_g3c_e2_riot_10yrs_2019"
+      },
+      "madeAt": 2019,
+      "steelman": "Peak concurrency is a stricter metric than monthly players and is measured directly on Riot and partner servers.",
+      "falsifiableBy": "Server telemetry for 2019 showing average daily peaks well below 8 million.",
+      "evidence": [
+        {
+          "id": "g3c_e2_claim_lol_8m_daily_peak_ccu_2019_ev1",
+          "sourceId": "src_g3c_e2_riot_10yrs_2019",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Riot's own wording and its footnoted method (average daily PCU, August, Riot/Tencent/Garena regions). (post body and footnote)"
+        },
+        {
+          "id": "g3c_e2_claim_lol_8m_daily_peak_ccu_2019_ev2",
+          "sourceId": "src_g3c_e2_gamesbeat_8m_2019",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Riot Games said today that the game hits about 8 million peak concurrent players every single day. (para. 1)"
+        },
+        {
+          "id": "g3c_e2_claim_lol_8m_daily_peak_ccu_2019_ev3",
+          "sourceId": "src_g3c_e2_wapo_lol_ten_years_2019",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "League typically has 8 million playing on any given day in 2019. (Looking ahead section, para. 1)"
+        }
+      ]
+    },
+    {
+      "id": "g3c_e2_claim_lol_universe_180m_2021",
+      "text": "Company-reported (1 Nov 2021): Riot's League-universe games had 180 million players in October 2021, a total summed across five titles (League of Legends, Wild Rift, Legends of Runeterra, Teamfight Tactics and Fight for the Golden Spatula) that counts a person once per game played.",
+      "claimant": {
+        "id": "claimant_riot_games",
+        "name": "Riot Games",
+        "kind": "institution",
+        "description": "Developer and publisher of League of Legends and related titles",
+        "source": "src_g3c_e2_techspot_180m_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "The total reflects real engagement across the franchise, including mobile titles that reach players the PC game does not.",
+      "falsifiableBy": "A Riot breakdown showing de-duplicated unique players far below 180 million, or per-title totals that do not sum to it.",
+      "evidence": [
+        {
+          "id": "g3c_e2_claim_lol_universe_180m_2021_ev1",
+          "sourceId": "src_g3c_e2_techspot_180m_2021",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "180 million players in October; same person playing all five games counts as five active players. (paras. 1 and 3-5)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "g3c_e2_lol_100m_monthly_2016",
+  "title": "Riot confirms 100 million monthly League of Legends players (company-reported)",
+  "summary": "In an interview with Polygon published on 13 Sep 2016, Riot executives confirmed League of Legends had 100 million monthly players, the first update since January 2014. The figure is company-reported and relayed by Forbes.",
+  "field": "technology",
+  "date": {
+    "earliest": 2016.699454,
+    "latest": 2016.702186,
+    "best": 2016.70082,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_g3c_e2_forbes_100m_2016"
+    ]
+  },
+  "topicIds": [
+    "g3c_e2_topic_lol_player_growth"
+  ],
+  "place": "Global",
+  "dateNote": "Forbes article dated 13 Sep 2016 says the figure was released alongside the Polygon story that day; the Polygon interview itself was not opened.",
+  "tags": [
+    "league_of_legends",
+    "riot_games",
+    "player_figures",
+    "company_reported"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3c-online-mobile-esports",
+    "researchedAt": "2026-12-06"
+  }
+}
