@@ -1,24 +1,26 @@
 {
   "$schema": "../../../schema/event.schema.json",
   "id": "dvd_sales_peak_2005",
-  "title": "US DVD sales peak",
-  "summary": "US consumer spending on DVD purchases peaked in the mid-2000s. DEG-based sources give $16.3 billion (2005) or $16.6 billion (2006) as the high point.",
+  "title": "US consumer spending on DVD sell-through peaks (DEG)",
+  "summary": "US consumer spending on buying DVDs peaked in 2006 on DEG figures: $16.3 billion in 2005, $16.6 billion in 2006, then $16 billion in 2007. On the broader measure of all home video (DVD and VHS, sales and rentals), 2005 was slightly higher, at $24.3 billion against $24.2 billion in 2006.",
   "field": "economics",
   "date": {
-    "earliest": 2005,
-    "latest": 2006,
-    "best": 2005.5,
+    "earliest": 2006,
+    "latest": 2007,
+    "best": 2006.5,
     "precision": "year",
     "method": "documented",
     "sources": [
       "src_sec_image_10q_2007",
       "src_cordcutters_deg_2024",
-      "src_f_smn_deg_2006"
+      "src_f_smn_deg_2006",
+      "src_s5a_f1_supermarketnews_dvd_2007",
+      "src_s5a_f1_variety_dvd_2007"
     ]
   },
   "topicIds": [],
   "place": "United States",
-  "dateNote": "The peak year depends on the measure and on DEG's revisions. Opened sources: a DEG figure of 'over $16 billion' for 2005 (src_cordcutters_deg_2024), and DEG's year-end 2006 report as relayed by Supermarket News (10 Jan 2007, src_f_smn_deg_2006): DVD sell-through $16.6bn in 2006 vs $16.3bn in 2005, and total DVD spending (with rental) $24.1bn vs $22.8bn, while total home video including VHS slipped to $24.2bn from $24.3bn. Later DEG tables reportedly revised 2006 (not opened). Keep each figure with its source; the year stays a 2005–2006 range.",
+  "dateNote": "Measure: consumer spending on DVD sell-through in dollars (not units), per DEG as reported by Supermarket News (10 Jan and 12 Feb 2007: $16.3bn in 2005, $16.6bn in 2006) and Variety (2008: $16bn in 2007, 'down $600 million from the previous year'). A DEG figure of 'over $16 billion' for 2005 (src_cordcutters_deg_2024) fits. Total DVD spending with rentals was $22.8bn (2005) and $24.1bn (2006); total home video including VHS slipped from $24.3bn to $24.2bn, so on that measure the peak is 2005. Unit figures not found. Moved from a 2005-2006 range to 2006 in Run F part 1; the id still says 2005.",
   "tags": [
     "dvd",
     "physical_media"

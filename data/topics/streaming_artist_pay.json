@@ -296,6 +296,27 @@
           "direction": "for",
           "relevance": 0.6,
           "note": "Song rightsholders 'not effectively remunerated'; parity of song and recording. (HC 50 para 88)"
+        },
+        {
+          "id": "claim_dcms_streaming_reset_ev9",
+          "sourceId": "src_s5a_f1_dcms_hc50_embargoed",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "'Streaming needs a complete reset.' (HC 50 embargoed advance copy, para 41)"
+        },
+        {
+          "id": "claim_dcms_streaming_reset_ev10",
+          "sourceId": "src_s5a_f1_dcms_hc50_embargoed",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Calls for CMA advice on whether recorded-music competition is distorted, and greater licensing obligations on UGC-hosting services. (HC 50 Summary, p. 3)"
+        },
+        {
+          "id": "claim_dcms_streaming_reset_ev11",
+          "sourceId": "src_s5a_f1_cms_hc156_2024",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "The 2024 Creator remuneration report restates that the Economics of music streaming report called for a 'complete reset'. (HC 156 para 62)"
         }
       ]
     },
@@ -463,6 +484,37 @@
           "direction": "for",
           "relevance": 0.3,
           "note": "Confirms sample size and field dates. (landing page)"
+        }
+      ]
+    },
+    {
+      "id": "s5a_f1_claim_cms_2024_revenue_split",
+      "stance": "supports",
+      "text": "After VAT, about 30% of UK streaming revenue goes to streaming services, with recording rights taking about 55% and publishing rights about 15%, a split that under-rewards songwriters and composers. For context only, from a search snippet and not opened: a CMA press release says the publishing share rose from 8% in 2008 to 15% in 2021.",
+      "claimant": {
+        "id": "claimant_house_of_commons_culture_media_and_sport_committee",
+        "name": "House of Commons Culture, Media and Sport Committee",
+        "kind": "institution",
+        "description": "UK parliamentary select committee (formerly DCMS Committee) that reported on music streaming in 2021 and creator remuneration in 2024",
+        "source": "src_s5a_f1_cms_hc156_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "The split is drawn from the Committee's own 2021 inquiry evidence, restated in 2024, and the CMA itself said competition policy cannot fix the split, leaving it to Government.",
+      "falsifiableBy": "Audited label, publisher and service accounts showing materially different UK shares of after-VAT streaming revenue, e.g. publishing well above 15%.",
+      "evidence": [
+        {
+          "id": "s5a_f1_claim_cms_2024_revenue_split_ev1",
+          "sourceId": "src_s5a_f1_cms_hc156_2024",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "States recording and publishing shares 'broadly equate to 55% and 15%' after about 30% to streaming services (after VAT). (para 74; Fig. 1)"
+        },
+        {
+          "id": "s5a_f1_claim_cms_2024_revenue_split_ev2",
+          "sourceId": "src_s5a_f1_dcms_hc50_embargoed",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "2021 report: services generally assumed 30% (AIM posits closer to 35%), masters approx 55%, songs approx 15% of the gross revenue pot. (para 26)"
         }
       ]
     }

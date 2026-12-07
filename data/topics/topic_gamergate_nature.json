@@ -210,6 +210,13 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "quantitative sample: Women critics and developers received more tagged tweets than the journalists sampled. (tweet-count paras)"
+        },
+        {
+          "id": "claim_gamergate_ethics_ev7",
+          "sourceId": "src_reason_young_airplay_2015",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Cathy Young (a pro-GamerGate panellist) reports that neutral SPJ panellists agreed the cited cases were examples of poor ethics. (paragraph on the morning session)"
         }
       ]
     },
@@ -594,6 +601,13 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "Zaid Jilani (Salon) counts Sommers among the 'highly suspect heroes' the movement anointed and says she has no real history with video games. 'Far-right anti-feminist writers' is Jilani's label. (para 5)"
+        },
+        {
+          "id": "claim_sommers_moderation_ev4",
+          "sourceId": "src_g3e_f2_aei_critics_gamergate_2014",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "AEI's own page dates the episode 27 Oct 2014 and credits Sommers; the video itself was not watched. (page header and description)"
         }
       ]
     },
@@ -665,6 +679,84 @@
           "direction": "against",
           "relevance": 0.3,
           "note": "Casey Bukro (AdviceLine) frames GamerGate as 'touched by lunacy' and lists the earlier bomb threat in Washington DC and the Utah State University threat as part of a pattern, without endorsing Koretzky's 50-50 estimate. (paras 1, 12)"
+        },
+        {
+          "id": "claim_koretzky_press_handling_ev3",
+          "sourceId": "src_g3e_f2_buzzfeed_airplay_2015",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Koretzky told BuzzFeed News GamerGate coverage 'wasn't as thorough as it should have been'. (paragraph beginning 'Koretzky sees AirPlay')"
+        },
+        {
+          "id": "claim_koretzky_press_handling_ev4",
+          "sourceId": "src_reason_young_airplay_2015",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Cathy Young reports Koretzky wanted to focus on how media should cover leaderless online movements. (paragraph on the afternoon panel)"
+        }
+      ]
+    },
+    {
+      "id": "g3e_f2_claim_young_coverage_onesided",
+      "parentClaimId": "claim_gamergate_ethics",
+      "stance": "refines",
+      "text": "Media coverage of GamerGate 'may well be the worst, most one-sided journalism I've seen in my entire career.'",
+      "claimant": {
+        "id": "claimant_cathy_young",
+        "name": "Cathy Young",
+        "kind": "person",
+        "description": "Journalist and Reason contributor; pro-GamerGate panellist at SPJ AirPlay 2015",
+        "source": "src_reason_young_airplay_2015"
+      },
+      "madeAt": 2015,
+      "steelman": "At AirPlay even neutral SPJ panellists agreed that cited cases were poor ethics and were impressed by examples of skewed coverage, suggesting the press narrative left out legitimate grievances.",
+      "falsifiableBy": "A systematic content analysis of 2014-2015 GamerGate coverage showing balanced sourcing of supporters and critics.",
+      "evidence": [
+        {
+          "id": "g3e_f2_claim_young_coverage_onesided_ev1",
+          "sourceId": "src_reason_young_airplay_2015",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Young states the claim and reports neutral panellists agreeing on examples of poor ethics and skewed coverage. (paragraph on the afternoon panel)"
+        },
+        {
+          "id": "g3e_f2_claim_young_coverage_onesided_ev2",
+          "sourceId": "src_g3e_f2_buzzfeed_airplay_2015",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Bernstein says many reporters extensively documented GamerGate's harassment, framing the coverage as accurate. (paragraph beginning 'Of course, if you were paying attention')"
+        }
+      ]
+    },
+    {
+      "id": "g3e_f2_claim_bernstein_goon_squad",
+      "parentClaimId": "claim_gamergate_ethics",
+      "stance": "opposes",
+      "text": "GamerGate 'acts like a goon squad that gussied up its retrograde agenda in language about journalistic malpractice.'",
+      "claimant": {
+        "id": "claimant_joseph_bernstein",
+        "name": "Joseph Bernstein",
+        "kind": "person",
+        "description": "BuzzFeed News reporter covering the SPJ AirPlay event",
+        "source": "src_g3e_f2_buzzfeed_airplay_2015"
+      },
+      "madeAt": 2015,
+      "steelman": "Bernstein points to concrete outcomes attributed to the movement: advertiser pressure on outlets, doxxing of women in the games industry, and scores of death and rape threats, which outweigh its stated ethics concerns.",
+      "falsifiableBy": "Evidence that the documented threats and doxxing came predominantly from actors outside GamerGate and that its activity centred on verifiable ethics complaints.",
+      "evidence": [
+        {
+          "id": "g3e_f2_claim_bernstein_goon_squad_ev1",
+          "sourceId": "src_g3e_f2_buzzfeed_airplay_2015",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "States the claim and lists advertiser campaigns, doxxing and threats. (paragraph beginning 'Of course, if you were paying attention')"
+        },
+        {
+          "id": "g3e_f2_claim_bernstein_goon_squad_ev2",
+          "sourceId": "src_reason_young_airplay_2015",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Young reports neutral panellists agreed GamerGate had legitimate grievances about specific ethics lapses. (paragraph on the morning session)"
         }
       ]
     }

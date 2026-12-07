@@ -189,6 +189,27 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "WHO country aggregates, 2000 vs 2006: no significant focus vs non-focus difference in fractional change for 13 of 14 health indicators. The authors conclude vertical programmes 'may have little or no impact' on untargeted outcomes. (Abstract (Results; Conclusions))"
+        },
+        {
+          "id": "aid_claim_pepfar_mortality_ev6",
+          "sourceId": "src_aid_f4_reply_2012",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "The authors maintain the main mortality risk estimate is unaffected by Shelton's point and give a point estimate of 740,800 deaths averted (95% CI 443,300 to 1,808,500). (Reply, first paragraph)"
+        },
+        {
+          "id": "aid_claim_pepfar_mortality_ev7",
+          "sourceId": "src_aid_f4_gaumer_2024",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "The authors say their estimates are similar in size to Bendavid (2012) and attribute a 10-21% all-cause mortality decline to PEPFAR; same research team as the KFF briefs. (Discussion; Strengths and limitations)"
+        },
+        {
+          "id": "aid_claim_pepfar_mortality_ev8",
+          "sourceId": "src_aid_f4_gaumer_bmjopen_2023",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Describes the 2003-2008 DHS study's all-cause reductions beyond HIV deaths as not statistically significant and deemed inconclusive by its authors. (Introduction, final literature paragraph)"
         }
       ]
     },
@@ -242,6 +263,160 @@
           "direction": "for",
           "relevance": 0.4,
           "note": "3ie summary: the replication team 'cautiously support the findings by the original authors'. (Summary text)"
+        },
+        {
+          "id": "aid_claim_pepfar_replication_ev6",
+          "sourceId": "src_aid_f4_gaumer_2024",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "A country-panel difference-in-differences design finds all-cause mortality reductions consistent with the replicated finding. (Discussion)"
+        }
+      ]
+    },
+    {
+      "id": "aid_f4_claim_shelton",
+      "parentClaimId": "aid_claim_pepfar_mortality",
+      "stance": "refines",
+      "text": "Bendavid and colleagues' projection of PEPFAR-associated adult deaths averted is probably too high, because it applied essentially the same 15% mortality reduction to Nigeria and Ethiopia, where HIV prevalence is much lower, instead of weighting by prevalence and population size.",
+      "claimant": {
+        "id": "claimant_james_d_shelton",
+        "name": "James D. Shelton",
+        "kind": "person",
+        "description": "Physician at the Bureau for Global Health, US Agency for International Development (affiliation as printed in JAMA)",
+        "source": "src_aid_f4_shelton_2012"
+      },
+      "madeAt": 2012,
+      "steelman": "Nigeria and Ethiopia together hold 60% of the population of the 9 focus countries but have HIV prevalence of 3.6% and 1.4%, against an average of 8.5% in the other 7. If treatment numbers there are similar to the smaller countries, a uniform 15% mortality reduction would inflate the total.",
+      "falsifiableBy": "Country-specific re-estimation showing that the deaths-averted estimates for Nigeria and Ethiopia were already well below 15% and correctly weighted by prevalence and population.",
+      "evidence": [
+        {
+          "id": "aid_f4_claim_shelton_ev1",
+          "sourceId": "src_aid_f4_shelton_2012",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "States the analysis may have overestimated the association; Nigeria and Ethiopia are 60% of focus-country population with prevalence 3.6% and 1.4% versus an 8.5% average elsewhere; eTable 3 projected essentially the same 15% reduction. (Letter, first paragraph)"
+        },
+        {
+          "id": "aid_f4_claim_shelton_ev2",
+          "sourceId": "src_aid_f4_reply_2012",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Authors say the concern is only relevant to the deaths-averted estimate, not the main risk estimate. Country-specific deaths-averted estimates ranged from 2.4% to 17.4%. They call his low-prevalence point well taken and stress uncertainty: 95% CI 443,300 to 1,808,500, point estimate 740,800. (Reply, first paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "aid_f4_claim_gaumer_acm",
+      "parentClaimId": "aid_claim_pepfar_mortality",
+      "stance": "supports",
+      "text": "PEPFAR presence was associated with a 10-21% reduction in all-cause mortality across 90 recipient countries over 2004-2018, with larger reductions where funding and planning were most intensive, suggesting spillover benefits beyond HIV.",
+      "claimant": {
+        "id": "claimant_gary_gaumer",
+        "name": "Gary Gaumer",
+        "kind": "person",
+        "description": "Lead author, Institute for Global Health and Development, Heller School, Brandeis University",
+        "source": "src_aid_f4_gaumer_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Across five model specifications on a 157-country panel, every all-PEPFAR estimate is negative and significant. Effects scale with funding intensity (16.5-27.4% in high-spending countries against 5.5-14.0% in low-spending ones), and the authors report that the parallel-trends tests on pre-2004 data were upheld.",
+      "falsifiableBy": "A design that controls for country-specific post-2003 health policies, or uses staggered or alternative difference-in-differences estimators, and finds no significant all-cause mortality effect.",
+      "evidence": [
+        {
+          "id": "aid_f4_claim_gaumer_acm_ev1",
+          "sourceId": "src_aid_f4_gaumer_2024",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "All PEPFAR 10.2-21.0%; COP 14.7-24.5%; high intensity 16.5-27.4%; low intensity 5.5-14.0%; mean 2004 ACM 10.5 per 1,000 in PEPFAR countries. (Abstract; Table 2, Approximate % reduction in ACM row)"
+        },
+        {
+          "id": "aid_f4_claim_gaumer_acm_ev2",
+          "sourceId": "src_aid_f4_gaumer_2024",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "With yearly domestic health spending added, the coefficients drop to -1.072 (all PEPFAR) and are not significant for the medium (-0.638) and low (-0.527) spending cohorts. The Hausman test found the time-varying covariates endogenous, and the authors say the effect could be over- or underestimated. (Table 2, Model 5; Results and Strengths and limitations sections)"
+        },
+        {
+          "id": "aid_f4_claim_gaumer_acm_ev3",
+          "sourceId": "src_aid_f4_kff_2021",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Same research team's earlier brief: ACM 20.4% lower than expected; 26.6% in high-spending countries; 25.7% in COP versus 16.6% in non-COP countries. KFF cautions that there may be other unobserved differences between control and PEPFAR countries. (Findings section)"
+        },
+        {
+          "id": "aid_f4_claim_gaumer_acm_ev4",
+          "sourceId": "src_aid_f4_kff_2026",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Extending the analysis to 2004-2022, ACM was 2.5 deaths per 1,000 lower than expected, a 23.4% reduction from the 2004 baseline; 28.0% in COP countries. (Findings, first subsection)"
+        }
+      ]
+    },
+    {
+      "id": "aid_f4_claim_kff_spillover",
+      "parentClaimId": "aid_claim_pepfar_mortality",
+      "stance": "refines",
+      "text": "PEPFAR's health effects extend beyond HIV: its investments were associated with significantly lower maternal and child mortality and higher childhood immunization in recipient countries, persisting through 2022.",
+      "claimant": {
+        "id": "claimant_kff",
+        "name": "KFF",
+        "kind": "institution",
+        "description": "US health policy research organization; KFF Global Health and HIV Policy program authored the analyses with academic partners",
+        "source": "src_aid_f4_kff_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "Over 2004-2022, maternal mortality was 119.1 per 100,000 live births lower than expected (29.1%) and child mortality 30 per 1,000 live births lower (38.0%), with larger effects in COP countries (31.3% and 40.3%). The peer-reviewed BMJ Open version found no crowding out across seven indicators.",
+      "falsifiableBy": "Analyses showing that maternal and child mortality declines in PEPFAR countries are explained by unobserved country differences or other donors' programmes, or showing displacement of non-HIV services.",
+      "evidence": [
+        {
+          "id": "aid_f4_claim_kff_spillover_ev1",
+          "sourceId": "src_aid_f4_kff_2026",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Maternal mortality ratio 119.1 per 100,000 lower (29.1%); child mortality 30 per 1,000 lower (38.0%); COP countries 31.3% and 40.3%. (Findings, second subsection)"
+        },
+        {
+          "id": "aid_f4_claim_kff_spillover_ev2",
+          "sourceId": "src_aid_f4_gaumer_bmjopen_2023",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Large, favourable effects on childhood immunisation, child mortality and maternal mortality in all segments of recipient countries; no evidence of crowding out. (Abstract, Results and Conclusions)"
+        },
+        {
+          "id": "aid_f4_claim_kff_spillover_ev3",
+          "sourceId": "src_aid_f4_gaumer_bmjopen_2023",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The paper itself notes earlier studies found PEPFAR not significantly associated with infant or under-5 mortality, HIV funding associated with reduced immunizations, and inconclusive early spillover results. (Introduction, literature review paragraphs)"
+        }
+      ]
+    },
+    {
+      "id": "aid_f4_claim_bendavid_2009",
+      "text": "After 4 years of PEPFAR activity, HIV-related deaths fell faster in the African focus countries than in control countries, but trends in adult HIV prevalence did not differ.",
+      "claimant": {
+        "id": "claimant_eran_bendavid",
+        "name": "Eran Bendavid",
+        "kind": "person",
+        "description": "Lead author, Stanford University (with Jayanta Bhattacharya)",
+        "source": "src_aid_f4_annals_2009"
+      },
+      "madeAt": 2009,
+      "steelman": "Using 451 country-year observations from 12 focus and 29 control countries, the authors found the 2004-2007 difference significant (10.5%, P = 0.001), while pre-2003 trends in HIV-related deaths did not differ, and estimates were stable after sensitivity analysis.",
+      "falsifiableBy": "Evidence that focus-country selection or other concurrent programmes, rather than PEPFAR, account for the post-2004 divergence in HIV-related deaths.",
+      "evidence": [
+        {
+          "id": "aid_f4_claim_bendavid_2009_ev1",
+          "sourceId": "src_aid_f4_annals_2009",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Annual change in HIV-related deaths 10.5% lower in focus countries 2004-2007 (P = 0.001); prevalence change did not significantly differ. (Abstract, Results and Conclusion)"
+        },
+        {
+          "id": "aid_f4_claim_bendavid_2009_ev2",
+          "sourceId": "src_aid_f4_annals_2009",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Focus countries were not selected at random, and many factors other than PEPFAR could have contributed to the findings. (Abstract, Limitation; summary Caution)"
         }
       ]
     }

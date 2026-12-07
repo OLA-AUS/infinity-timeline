@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "g3e_f2_fbi_investigation_closed_2015",
+  "title": "FBI closing report on Gamergate-linked threat investigation",
+  "summary": "An FBI closing report dated 21 September 2015, released in heavily redacted form in 2017, states that after reviewing threats, issuing subpoenas and tracking IP addresses 'no additional subjects or actionable leads were developed.' Engadget reports the investigation was closed that year.",
+  "field": "politics",
+  "date": {
+    "earliest": 2015.720548,
+    "latest": 2015.723288,
+    "best": 2015.721918,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_g3e_f2_engadget_fbi_2017",
+      "src_g3e_f2_stevivor_fbi_2017"
+    ]
+  },
+  "topicIds": [
+    "topic_g3e_f2_fbi_outcome"
+  ],
+  "place": "United States",
+  "dateNote": "Date of the closing report as reported by Engadget (27 Jan 2017) and Stevivor (2017), both of which read the released file. The FBI Vault PDF was not opened (bot block), so the date is second-hand.",
+  "tags": [
+    "FBI",
+    "investigation",
+    "closing report",
+    "FOIA"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaming-history-3e-gamergate",
+    "researchedAt": "2026-12-07"
+  },
+  "links": [
+    {
+      "to": "fbi_file_release_2017",
+      "type": "led_to",
+      "note": "The closed investigation's records, including the 21 Sep 2015 closing report, were released under FOIA and posted on the FBI website in January 2017.",
+      "sources": [
+        "src_runf_register_fbi_2017",
+        "src_g3e_f2_engadget_fbi_2017"
+      ]
+    }
+  ]
+}
