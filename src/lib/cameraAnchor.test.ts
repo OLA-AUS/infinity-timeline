@@ -2,7 +2,7 @@
 // on its anchor, and nested expand / collapse keep the camera at the right moment.
 import { describe, expect, it } from 'vitest';
 import { ymdToYear } from './dates';
-import { anchorMoments, cameraFrame, cameraTime, easeOut, RIG, transitionPose, type CameraPose, groundPerPixel, flingDecay } from './cameraAnchor';
+import { anchorMoments, cameraFrame, cameraTime, easeOut, RIG, transitionPose, type CameraPose, groundPerPixel, flingDecay, dragAxis, sidewaysPerPixel } from './cameraAnchor';
 import { blendScales, makeScale, type TimeScale } from './timeScale';
 import { chooseLevel, collapse, continueWindow, expandCluster, FULL_RIVER, type ViewChange } from './viewStack';
 
@@ -107,5 +107,18 @@ describe('groundPerPixel and flingDecay', () => {
     expect(flingDecay(1, 325)).toBeCloseTo(Math.exp(-1));
     expect(flingDecay(-2, 100)).toBeLessThan(0);
     expect(Math.abs(flingDecay(-2, 100))).toBeLessThan(2);
+  });
+});
+
+describe('sideways panning', () => {
+  it('tells a sideways drag from an up-and-down one once it has moved a little', () => {
+    expect(dragAxis(3, 2)).toBeNull();
+    expect(dragAxis(20, 4)).toBe('x');
+    expect(dragAxis(-4, 30)).toBe('y');
+  });
+
+  it('pans about one pixel of lanes per pixel of drag', () => {
+    // At the point the phone camera looks at, the screen's height spans about 24 units.
+    expect(sidewaysPerPixel(RIG.mobile, 70, 600) * 600).toBeCloseTo(24.1, 0);
   });
 });

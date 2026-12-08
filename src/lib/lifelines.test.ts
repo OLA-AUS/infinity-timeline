@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { familyLayout, familyName, SURNAME_COLORS } from './lifelines';
+import { branchYears, familyLayout, familyName, SURNAME_COLORS } from './lifelines';
 import type { PersonalEvent, PersonalPerson } from './personal';
 import type { FuzzyDate } from '../types';
 
@@ -99,5 +99,48 @@ describe('family lifelines', () => {
     expect(familyName('John William Smith')).toBe('smith');
     expect(familyName('Mary (Polly) Brown')).toBe('brown');
     expect(familyName('Mary Smith née Jones')).toBe('jones');
+  });
+
+  it('shares a column between people who never lived at the same time', () => {
+    const apart = familyLayout([person('a', 'Ada Long', 1700, 1750), person('b', 'Ben Short', 1800, 1850)], [], now);
+    expect(apart.width).toBe(1);
+  });
+
+  it('keeps a big family about as wide as the most people alive at once, with children near their parents', () => {
+    // Four generations, three children each, each marrying someone from outside the family.
+    const ps: PersonalPerson[] = [person('g0', 'Root Smith', 1800, 1860), person('g0w', 'Wife Jones', 1802, 1862)];
+    const evs: PersonalEvent[] = [ev('m0', 'marriage', 1825, ['g0', 'g0w'])];
+    let parents = [['g0', 'g0w']];
+    for (let gen = 1; gen <= 3; gen++) {
+      const next: string[][] = [];
+      for (const [pa, pb] of parents) {
+        for (let k = 0; k < 3; k++) {
+          const id = `${pa}-${k}`;
+          const born = 1800 + gen * 30 + k * 2;
+          ps.push(person(id, `Kid${gen}${k} Smith`, born, born + 55, [pa, pb]));
+          ps.push(person(`${id}w`, `Spouse${gen}${k} Brown`, born + 1, born + 56));
+          evs.push(ev(`m-${id}`, 'marriage', born + 25, [id, `${id}w`]));
+          next.push([id, `${id}w`]);
+        }
+      }
+      parents = next;
+    }
+    const F = familyLayout(ps, evs, now);
+    // The most people alive in any one year (with the short bends either side of a life).
+    const alive = (y: number) => ps.filter((p) => p.born!.best - 3 <= y && y <= p.died!.best + 3).length;
+    const most = Math.max(...Array.from({ length: 200 }, (_, i) => alive(1800 + i)));
+    expect(F.width).toBeLessThan(ps.length); // columns are reused across generations
+    expect(F.width).toBeLessThanOrEqual(most + 4);
+    for (const p of ps.filter((q) => q.parentIds)) {
+      const [pa, pb] = p.parentIds!;
+      const mid = (F.homeSlot.get(pa)! + F.homeSlot.get(pb)!) / 2;
+      expect(Math.abs(F.homeSlot.get(p.id)! - mid)).toBeLessThan(F.width); // never the far side of a tree-wide jump
+    }
+  });
+
+  it('takes longer over a long branch, so it sweeps out rather than cutting across', () => {
+    expect(branchYears(1)).toBe(3);
+    expect(branchYears(20)).toBeGreaterThan(branchYears(5));
+    expect(branchYears(500)).toBe(25);
   });
 });

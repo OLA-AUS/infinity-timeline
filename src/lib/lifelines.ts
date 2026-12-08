@@ -38,6 +38,10 @@ export interface FamilyLayout {
 const JOIN = 0.3;
 /** How long (years) a bend takes: a child leaving its parents, a couple joining or parting. */
 const BEND = 3;
+/** A child's branch off its parents takes longer the further it goes: years per thread-width, and the most. */
+const BRANCH_PER_THREAD = 0.6;
+const BRANCH_MAX = 25;
+export const branchYears = (threads: number) => Math.min(BRANCH_MAX, Math.max(BEND, threads * BRANCH_PER_THREAD));
 /** Without a death date, how long to draw a life before fading it out. */
 const ASSUMED_LIFESPAN = 75;
 
@@ -113,7 +117,72 @@ export function familyLayout(peopleIn: PersonalPerson[], eventsIn: PersonalEvent
   const order: string[] = [];
   [...people].filter((p) => parentsOf(p).length === 0).sort((x, y) => born(x) - born(y)).forEach((p) => order.push(...arrange(p.id, 'right')));
   people.forEach((p) => order.push(...arrange(p.id, 'right'))); // anyone left over (e.g. a loop in bad data)
-  const home = new Map(order.map((id, i) => [id, i - (order.length - 1) / 2]));
+  // ---- Columns: near your parents, shared over time ----
+  // Each person takes the free column nearest their parents (older children on the left, younger
+  // on the right) or, for someone who married in, next to their partner on the side away from
+  // the partner's parents. A column is free once its last thread has ended, so the family is only
+  // as wide as the most people alive at once, and a child's thread branches off its parents'
+  // with a short step instead of a long sideways line (with one column per person ever recorded,
+  // a 262-person tree was hundreds of threads wide).
+  const span = new Map<string, [number, number]>();
+  for (const id of order) {
+    const p = byId.get(id)!;
+    const s0 = p.born?.best ?? Math.min(...events.filter((e) => e.peopleIds.includes(id)).map((e) => e.date.best));
+    if (!Number.isFinite(s0)) continue;
+    const e0 = p.died?.best ?? (p.living ? now : Math.min(now, s0 + ASSUMED_LIFESPAN));
+    span.set(id, [s0 - BEND, Math.max(s0, e0) + BEND]);
+  }
+  const column = new Map<string, number>();
+  const occupants = new Map<number, [number, number][]>();
+  const free = (col: number, sp: [number, number]) => !(occupants.get(col) ?? []).some(([f, t]) => f < sp[1] && sp[0] < t);
+  const take = (id: string, col: number) => {
+    column.set(id, col);
+    const sp = span.get(id);
+    if (sp) occupants.set(col, [...(occupants.get(col) ?? []), sp]);
+  };
+  /** The first free column going one way from `from` (not including it), or both ways nearest first. */
+  const nearest = (from: number, sp: [number, number], dir: -1 | 1 | 0): number => {
+    if (dir === 0 && free(from, sp)) return from;
+    for (let k = 1; ; k++) {
+      if (dir !== -1 && free(from + k, sp)) return from + k;
+      if (dir !== 1 && free(from - k, sp)) return from - k;
+    }
+  };
+  const placing = new Set<string>();
+  const place = (id: string): number => {
+    const done = column.get(id);
+    if (done !== undefined) return done;
+    const sp = span.get(id) ?? [0, 0];
+    if (placing.has(id)) return 0; // a loop in bad data
+    placing.add(id);
+    const p = byId.get(id)!;
+    const ps = parentsOf(p).filter((q) => span.has(q) || column.has(q));
+    let col: number;
+    if (ps.length) {
+      const cols = ps.map(place);
+      const sibs = [...new Set(ps.flatMap(kidsOf))].sort((x, y) => born(x) - born(y));
+      const older = sibs.findIndex((k) => k.id === id) < Math.ceil(sibs.length / 2);
+      col = older ? nearest(Math.min(...cols), sp, -1) : nearest(Math.max(...cols), sp, 1);
+    } else {
+      const partner = partnersOf(id).find((q) => parentsOf(byId.get(q)!).length) ?? partnersOf(id).find((q) => column.has(q));
+      if (partner) {
+        const pc = place(partner);
+        const theirParents = parentsOf(byId.get(partner)!).map((q) => column.get(q)).filter((c): c is number => c !== undefined);
+        const away: -1 | 1 = theirParents.length && pc < theirParents.reduce((a, c) => a + c, 0) / theirParents.length ? -1 : 1;
+        col = nearest(pc, sp, away);
+      } else {
+        col = nearest(0, sp, 0);
+      }
+    }
+    take(id, col);
+    return col;
+  };
+  [...order].sort((x, y) => born(byId.get(x)!) - born(byId.get(y)!)).forEach(place);
+  const cols = [...column.values()];
+  const lo = Math.min(...cols);
+  const hi = Math.max(...cols);
+  const columns = hi - lo + 1;
+  const home = new Map(order.map((id) => [id, column.get(id)! - (lo + hi) / 2]));
 
   // ---- Surname colours, oldest first (the founding family gets the first colour) ----
   const colorOfName = new Map<string, string>();
@@ -139,7 +208,9 @@ export function familyLayout(peopleIn: PersonalPerson[], eventsIn: PersonalEvent
     const parentLines = parentsOf(p).map((q) => lines.get(q)).filter((l): l is Lifeline => !!l);
     if (parentLines.length && p.born) {
       const from = parentLines.reduce((s, l) => s + slotAt(l.points, start), 0) / parentLines.length;
-      pts.push({ year: start, slot: from }, { year: start + BEND, slot: own });
+      // A long step sideways takes longer, so it reads as a branch sweeping out across the river,
+      // not a flat line across the screen.
+      pts.push({ year: start, slot: from }, { year: Math.max(start, Math.min(end, start + branchYears(Math.abs(own - from)))), slot: own });
     } else {
       pts.push({ year: start, slot: own });
     }
@@ -183,7 +254,7 @@ export function familyLayout(peopleIn: PersonalPerson[], eventsIn: PersonalEvent
     }
   }
   const personSlot = new Map([...lines.values()].map((l) => [l.personId, l.points[0].slot]));
-  return { lines: [...lines.values()], eventSlot, personSlot, homeSlot: home, width: order.length };
+  return { lines: [...lines.values()], eventSlot, personSlot, homeSlot: home, width: columns };
 }
 
 /** Drop repeated points (same year and slot) so lines stay clean. */
