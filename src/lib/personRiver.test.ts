@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { FuzzyDate } from '../types';
 import type { PersonalEvent, PersonalPerson } from './personal';
-import { descendants, estimateBirths, lineage, oldestAncestor, personRiver, wholeFamilyRiver } from './personRiver';
+import { ancestryRiver, descendants, estimateBirths, lineage, oldestAncestor, personRiver, virtualPerson, wholeFamilyRiver } from './personRiver';
 
 // A made-up family: a convict founder marries twice; one son has a family of his own; the
 // youngest generation has no dates at all (as a family book often leaves the living).
@@ -71,8 +71,9 @@ describe('person rivers', () => {
     const kate = R.layout.lines.find((l) => l.personId === 'kate')!;
     expect(mary.points.some((p) => p.slot < 0)).toBe(true); // on the left
     expect(Math.max(...mary.points.map((p) => p.year))).toBeLessThan(1842); // until she died
-    expect(kate.points[1].year).toBeCloseTo(1843.5); // from the second wedding
-    expect(R.layout.personSlot.get('mary')).toBe(R.layout.personSlot.get('kate')); // never together, so the same column
+    expect(kate.points[2].year).toBeCloseTo(1843.5); // joins at the second wedding
+    // Kate's life before the wedding (dashed) overlaps Mary's, so she's a column further out.
+    expect(R.layout.personSlot.get('kate')!).toBeLessThan(R.layout.personSlot.get('mary')!);
     expect(R.events.has('d-mary')).toBe(true); // her death ends their time together
     expect(R.branches.filter((b) => b.kind === 'partner').map((b) => b.label)).toEqual(['Mary Brown', 'Kate Green']);
   });
@@ -80,11 +81,12 @@ describe('person rivers', () => {
   it('branches each child off at their birth, with how many descendants they have', () => {
     const R = personRiver(people, events, 'john', NOW)!;
     const tom = R.branches.find((b) => b.kind === 'child' && b.personIds[0] === 'tom')!;
-    expect(tom.detail).toBe('1 child · 2 descendants');
+    expect(tom.detail).toBe('born 1830 · 1 child · 2 descendants');
     expect(tom.slot).toBeGreaterThan(0); // on the right
     const ann = R.branches.find((b) => b.personIds[0] === 'ann')!;
-    expect(ann.detail).toBe('no children recorded');
+    expect(ann.detail).toBe('born 1845'); // no "no children recorded": less to read
     expect(R.events.has('b-tom')).toBe(true);
+    expect(R.quiet.has('b-tom')).toBe(true); // a dot, no label: the branch names them
     const line = R.layout.lines.find((l) => l.personId === 'tom')!;
     expect(line.openEnded).toBe(true); // a short branch that fades: their life is on their own river
   });
@@ -92,9 +94,54 @@ describe('person rivers', () => {
   it('labels an estimated birth and points back up to the parents', () => {
     const R = personRiver(people, events, 'will', NOW)!;
     const neve = R.branches.find((b) => b.personIds[0] === 'neve')!;
-    expect(neve.label).toMatch(/Neve Smith \(born about 18\d\d, estimated\)/);
+    expect(neve.label).toBe('Neve Smith');
+    expect(neve.detail).toMatch(/born about 18\d\d, estimated/);
+    // An estimated birth still gets a dot (made up for the view, never saved).
+    const dot = R.virtual.find((v) => v.peopleIds[0] === 'neve')!;
+    expect(dot.kind).toBe('birth');
+    expect(R.events.has(dot.id)).toBe(true);
+    expect(virtualPerson(dot.id)).toBe('neve');
     const up = R.branches.find((b) => b.kind === 'parents')!;
     expect(up.label).toBe('Thomas Smith & Jane Wilson');
+  });
+
+  it("starts a partner's thread at their birth, dashed until the wedding", () => {
+    const R = personRiver(people, events, 'tom', NOW)!;
+    const jane = R.layout.lines.find((l) => l.personId === 'jane')!;
+    expect(jane.points[0].year).toBeCloseTo(1832.5); // her birth
+    expect(jane.dashedUntil).toBeCloseTo(1858.5); // dashed until the wedding
+    const chip = R.branches.find((b) => b.kind === 'partner')!;
+    expect(chip.year).toBeLessThan(1840); // her name where her thread starts
+  });
+
+  it('marks a couple with no wedding recorded, and gives same-year brothers and sisters their own columns', () => {
+    const kids = [person('a', 'A Smith', 1880, 1950, ['p', 'q']), person('b', 'B Smith', 1880, 1950, ['p', 'q']), person('c', 'C Smith', 1881, 1950, ['p', 'q'])];
+    const fam = [person('p', 'P Smith', 1850, 1920), person('q', 'Q Jones', 1855, 1925), ...kids];
+    const R = personRiver(fam, [], 'p', NOW)!;
+    const tog = R.virtual.find((v) => v.kind === 'marriage')!;
+    expect(tog.title).toMatch(/together by about 1880 \(no marriage recorded\)/);
+    expect(virtualPerson(tog.id)).toBe('q');
+    const slots = R.branches.filter((b) => b.kind === 'child').map((b) => b.slot);
+    expect(new Set(slots).size).toBe(3); // side by side, not on top of each other
+  });
+
+  it("flows every known ancestor into a person's family history, with brothers and sisters lightly", () => {
+    const R = ancestryRiver(people, events, 'neve', NOW)!;
+    const ids = R.layout.lines.map((l) => l.personId);
+    expect(ids).toEqual(expect.arrayContaining(['neve', 'will', 'tom', 'jane', 'john', 'mary']));
+    expect(ids).not.toContain('kate'); // a step-grandmother isn't an ancestor
+    // Tom's stream flows into Will's at Will's birth.
+    const tom = R.layout.lines.find((l) => l.personId === 'tom')!;
+    expect(tom.points[tom.points.length - 1].year).toBeCloseTo(1860.5);
+    expect(tom.points[tom.points.length - 1].slot).toBe(R.layout.personSlot.get('will'));
+    // Father's side on the left, mother's on the right.
+    expect(R.layout.personSlot.get('tom')!).toBeLessThan(R.layout.personSlot.get('jane')!);
+    // Ann is Tom's half-sister: a light branch.
+    const ann = R.layout.lines.find((l) => l.personId === 'ann')!;
+    expect(ann.faint).toBe(true);
+    expect(R.branches.find((b) => b.personIds[0] === 'ann')?.kind).toBe('sibling');
+    expect(R.events.has('wed3')).toBe(true); // Tom and Jane's wedding, where their streams meet
+    expect(R.window.start).toBeLessThan(1801);
   });
 
   it('gives a person with no dates a river of their own', () => {

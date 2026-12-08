@@ -5,8 +5,16 @@
 // death parts them. Each child branches off at their birth as a short side-stream with their name
 // and how many children and descendants they have; tapping it dives into that child's river,
 // which becomes the main stream in turn. Their parents sit at the top ("↑ parents").
+// A partner's thread starts at their own birth and is dashed until the wedding, so you can see
+// where they came from; a couple with no wedding recorded get a "together by about…" marker.
+// Children get a column each, packed so close-together brothers and sisters sit side by side
+// and their branches don't run into each other. Children's birth dots carry no label (their
+// branch already names them), which keeps a big family readable.
 // "Whole family from here" draws everyone descended from the current person (and their partners)
 // in one river, with the family lifelines (src/lib/lifelines.ts).
+// "Family history" (ancestryRiver) is the other way: every known direct ancestor, both sides,
+// as streams that flow together generation by generation into the person, like tributaries into
+// a river; brothers and sisters along the way show only lightly.
 //
 // People with no dates (common for the living, and for anyone a family book only names) get a
 // birth year estimated from their parents, children or partner, marked as an estimate, so they
@@ -25,6 +33,20 @@ const STUB = 6;
 const LIFESPAN = 75;
 /** Breathing room either side of a life, so its first and last events aren't on the edge (years). */
 const PAD = 2;
+/** Years a child's name needs below the next branch in the same column. */
+const CHIP_YEARS = 3;
+/** On a family-history river: how long an ancestor's stream takes to flow into their child's, and a brother or sister's light branch. */
+const BEND_YEARS = 4;
+const SIB_STUB = 3;
+
+/** Ids of the markers made up for the river (never saved): an estimated birth, a couple with no wedding. */
+export const VIRTUAL = 'virtual-';
+const virtualBirth = (personId: string) => `${VIRTUAL}birth-${personId}`;
+/** The person a made-up marker is about, from its id. */
+export function virtualPerson(localId: string): string | null {
+  const m = /^virtual-(?:birth|together)-(.+?)(?:~.*)?$/.exec(localId);
+  return m ? m[1] : null;
+}
 
 export interface BirthEstimate {
   best: number;
@@ -34,10 +56,10 @@ export interface BirthEstimate {
   from: 'events' | 'parents' | 'children' | 'partner';
 }
 
-/** A side-stream on a person's river: a child, a partner or their parents. */
+/** A side-stream on a person's river: a child, a partner or their parents (or, on a family-history river, an ancestor or a brother or sister). */
 export interface Branch {
   personIds: string[];
-  kind: 'child' | 'partner' | 'parents';
+  kind: 'child' | 'partner' | 'parents' | 'ancestor' | 'sibling';
   year: number;
   slot: number;
   label: string;
@@ -52,6 +74,10 @@ export interface PersonRiver {
   people: Set<string>;
   /** Events that show. */
   events: Set<string>;
+  /** Events drawn as dots without a label (their branch names them). */
+  quiet: Set<string>;
+  /** Markers made up for this river only (estimated births, "together by about…"): never saved. */
+  virtual: PersonalEvent[];
   branches: Branch[];
   /** The years the river is locked to. */
   window: { start: number; end: number };
@@ -200,6 +226,19 @@ export function lineage(peopleIn: PersonalPerson[], id: string): string[] {
   return out;
 }
 
+/** A made-up birth marker for someone whose birth is only estimated. */
+function estimatedBirth(p: PersonalPerson, e: BirthEstimate): PersonalEvent {
+  return {
+    id: virtualBirth(p.id),
+    title: `Birth of ${p.name} (about ${Math.round(e.best)}, estimated)`,
+    date: { earliest: e.earliest, latest: e.latest, best: e.best, precision: 'decade', method: 'community', sources: [] },
+    summary: `No birth date in the tree: estimated from their ${e.from === 'events' ? 'own records' : e.from}. Add the date on their page.`,
+    peopleIds: [p.id],
+    sourceIds: [],
+    kind: 'birth',
+  };
+}
+
 const colorFor = (names: Map<string, string>, name: string) => {
   const f = familyName(name);
   if (!names.has(f)) names.set(f, SURNAME_COLORS[names.size % SURNAME_COLORS.length]);
@@ -225,11 +264,26 @@ export function personRiver(peopleIn: PersonalPerson[], eventsIn: PersonalEvent[
   const lines: Lifeline[] = [];
   const eventSlot = new Map<string, number>();
   const personSlot = new Map<string, number>([[focusId, 0]]);
-  const shownPeople = new Set<string>([focusId]);
   const shownEvents = new Set<string>(ownEvents.map((e) => e.id));
+  const quiet = new Set<string>();
+  const virtual: PersonalEvent[] = [];
   const branches: Branch[] = [];
+  const birthEvent = (id: string) => events.find((e) => e.kind === 'birth' && e.peopleIds[0] === id);
+  /** Show someone's birth as a dot at `slot`: their own birth event, or an estimated one. */
+  const showBirth = (id: string, slot: number, label: boolean) => {
+    const real = birthEvent(id);
+    const e = est.get(id);
+    const ev = real ?? (e ? estimatedBirth(F.byId.get(id)!, e) : null);
+    if (!ev) return;
+    if (!real) virtual.push(ev);
+    shownEvents.add(ev.id);
+    eventSlot.set(ev.id, slot);
+    if (!label) quiet.add(ev.id);
+  };
+  if (!birthEvent(focusId)) showBirth(focusId, 0, true);
 
-  // ---- Partners, side by side on the left, from the wedding until they part ----
+  // ---- Partners, side by side on the left: from their own birth (dashed) to the wedding, then
+  // alongside until they part ----
   const marriages = events.filter((e) => (e.kind === 'marriage' || e.kind === 'divorce') && e.peopleIds.includes(focusId));
   const kids = F.kidsOf(focusId).sort((a, b) => (bornOf(a) ?? 0) - (bornOf(b) ?? 0));
   const partnerIds = [...new Set([...F.partnersOf(focusId), ...kids.flatMap((k) => F.parents(k))])].filter((q) => q !== focusId);
@@ -241,26 +295,50 @@ export function personRiver(peopleIn: PersonalPerson[], eventsIn: PersonalEvent[
     const Q = F.byId.get(q)!;
     const deaths = [Q.died?.best, P.died?.best].filter((y): y is number => y !== undefined && y >= from);
     const to = Math.min(end, ...(div.length ? [Math.max(...div)] : []), ...deaths, ...(deaths.length || div.length ? [] : [end]));
-    return { id: q, from, to: Math.max(to, from + 1), divorced: div.length > 0 };
+    return { id: q, from, to: Math.max(to, from + 1), divorced: div.length > 0, wedded: wed.length > 0 };
   }).sort((a, b) => a.from - b.from);
-  // Partners who overlap in time take the next column out.
+  // Partners who overlap in time (birth to parting) take the next column out.
+  const span = (t: (typeof together)[number]) => [Math.min(t.from - 2, bornOf(t.id) ?? t.from), t.to] as const;
   const partnerCol = new Map<string, number>();
   together.forEach((t, i) => {
     let col = -1;
-    while (together.slice(0, i).some((o) => partnerCol.get(o.id) === col && o.from < t.to && t.from < o.to)) col -= 1;
+    const [a0, a1] = span(t);
+    while (together.slice(0, i).some((o) => partnerCol.get(o.id) === col && span(o)[0] < a1 && a0 < span(o)[1])) col -= 1;
     partnerCol.set(t.id, col);
   });
+  let early = 0; // partners born before this life starts: their names are staggered at the start
   for (const t of together) {
     const Q = F.byId.get(t.id)!;
     const col = partnerCol.get(t.id)!;
-    const pts = [{ year: t.from - 2, slot: col - 1.2 }, { year: t.from, slot: col }, { year: t.to, slot: col }];
-    if (t.divorced) pts.push({ year: t.to + 2, slot: col - 1.2 });
-    lines.push({ personId: t.id, name: Q.name, color: colorFor(names, Q.name), points: pts, openEnded: false });
-    personSlot.set(t.id, col);
-    shownPeople.add(t.id);
+    const out = col - 1.2;
+    const qb = bornOf(t.id);
+    // Their thread starts at their birth, or at the start of this river if they were born before it.
+    const first = qb === undefined ? undefined : Math.max(qb, start - PAD);
+    const pts = [{ year: t.from - 2, slot: out }, { year: t.from, slot: col }, { year: t.to, slot: col }];
+    if (first !== undefined && first < t.from - 2) pts.unshift({ year: first, slot: out });
+    if (t.divorced) pts.push({ year: t.to + 2, slot: out });
+    lines.push({ personId: t.id, name: Q.name, color: colorFor(names, Q.name), points: pts, openEnded: false, dashedUntil: t.from });
+    personSlot.set(t.id, out);
+    if (qb !== undefined && qb >= start - PAD && qb < t.from - 2) showBirth(t.id, out, true);
     for (const e of marriages.filter((m) => m.peopleIds.includes(t.id))) {
       shownEvents.add(e.id);
       eventSlot.set(e.id, col / 2);
+    }
+    if (!t.wedded) {
+      // No wedding recorded (a partner known only as a child's other parent): a marker where
+      // they come together, so the join isn't a mystery.
+      const v: PersonalEvent = {
+        id: `${VIRTUAL}together-${t.id}~${focusId}`,
+        title: `${Q.name} and ${P.name} together by about ${Math.round(t.from)} (no marriage recorded)`,
+        date: { earliest: t.from - 4, latest: t.from + 1, best: t.from, precision: 'year', method: 'community', sources: [] },
+        summary: 'Worked out from their first child. Add the marriage, if it’s known, to place it exactly.',
+        peopleIds: [t.id, focusId],
+        sourceIds: [],
+        kind: 'marriage',
+      };
+      virtual.push(v);
+      shownEvents.add(v.id);
+      eventSlot.set(v.id, col / 2);
     }
     // The partner's death while they were together shows on their thread.
     for (const e of events) {
@@ -269,40 +347,46 @@ export function personRiver(peopleIn: PersonalPerson[], eventsIn: PersonalEvent[
         eventSlot.set(e.id, col);
       }
     }
-    branches.push({ personIds: [t.id], kind: 'partner', year: t.from + 1, slot: col - 0.6, label: Q.name });
+    // Their name where their thread starts, so you can tell who is coming to join.
+    const before = qb !== undefined && qb < start - PAD;
+    const at = first !== undefined && first < t.from - 2 ? first + 1 + (before ? 2.5 * early++ : 0) : t.from - 1;
+    const when = qb === undefined ? undefined : est.has(t.id) ? `born about ${Math.round(qb)}, estimated` : `born ${Math.floor(qb)}`;
+    branches.push({ personIds: [t.id], kind: 'partner', year: at, slot: out - 0.4, label: Q.name, ...(when ? { detail: when } : {}) });
   }
 
   // ---- Their own thread, down the middle ----
   lines.unshift({ personId: focusId, name: P.name, color: colorFor(names, P.name), points: [{ year: start, slot: 0 }, { year: end, slot: 0 }], openEnded: !P.died && !P.living });
   for (const e of ownEvents) if (!eventSlot.has(e.id)) eventSlot.set(e.id, 0);
 
-  // ---- Children, branching off to the right at their birth ----
-  kids.forEach((k, i) => {
+  // ---- Children, branching off to the right at their birth, a column each ----
+  // A column is free again once the branch above has faded and its name has room.
+  const colFreeFrom: number[] = [];
+  for (const k of kids) {
     const K = F.byId.get(k)!;
     const b = bornOf(k);
-    if (b === undefined) return;
+    if (b === undefined) continue;
     const other = F.parents(k).find((q) => q !== focusId);
     const fromSlot = other !== undefined && partnerCol.has(other) ? partnerCol.get(other)! / 2 : 0;
-    const slot = 1.2 + (i % 3) * 1.4; // three columns, so close-together brothers and sisters don't share a label spot
+    let j = 0;
+    while (colFreeFrom[j] !== undefined && colFreeFrom[j] > b) j++;
+    colFreeFrom[j] = b + STUB + CHIP_YEARS;
+    const slot = 1.2 + j * 1.5;
     lines.push({ personId: k, name: K.name, color: colorFor(names, K.name), points: [{ year: b, slot: fromSlot }, { year: b + 2, slot }, { year: b + STUB, slot }], openEnded: true });
-    for (const e of events) if (e.kind === 'birth' && e.peopleIds[0] === k) {
-      shownEvents.add(e.id);
-      eventSlot.set(e.id, fromSlot);
-    }
+    showBirth(k, fromSlot, false);
     personSlot.set(k, fromSlot);
     const n = F.kidsOf(k).length;
     const all = descendants(people, k).length;
-    const estimated = est.has(k) ? ' (born about ' + Math.round(b) + ', estimated)' : '';
+    const when = est.has(k) ? `born about ${Math.round(b)}, estimated` : `born ${Math.floor(b)}`;
     branches.push({
       personIds: [k],
       kind: 'child',
       year: b + STUB,
       slot,
-      label: K.name + estimated,
-      detail: n ? `${n} ${n === 1 ? 'child' : 'children'}${all > n ? ` · ${all} descendants` : ''}` : 'no children recorded',
+      label: K.name,
+      detail: [when, n ? `${n} ${n === 1 ? 'child' : 'children'}${all > n ? ` · ${all} descendants` : ''}` : null].filter(Boolean).join(' · '),
     });
     end = Math.max(end, b + STUB + 1);
-  });
+  }
 
   // ---- Up to their parents ----
   const parents = F.parents(focusId);
@@ -314,8 +398,10 @@ export function personRiver(peopleIn: PersonalPerson[], eventsIn: PersonalEvent[
   const width = Math.ceil(Math.max(...slots.map(Math.abs)) * 2) + 2;
   return {
     layout: { lines, eventSlot, personSlot, homeSlot: new Map(personSlot), width },
-    people: shownPeople,
+    people: new Set([focusId]),
     events: shownEvents,
+    quiet,
+    virtual,
     branches,
     window: { start: start - PAD, end: Math.min(now + 1, end + PAD) },
   };
@@ -334,14 +420,156 @@ export function wholeFamilyRiver(peopleIn: PersonalPerson[], eventsIn: PersonalE
   const subset = people.filter((p) => ids.has(p.id));
   const subEvents = events.filter((e) => e.peopleIds.some((q) => ids.has(q)));
   const layout = familyLayout(subset, subEvents, now);
+  // Estimated births get a dot too, where their thread starts.
+  const virtual = [...ids].filter((id) => est.has(id) && !subEvents.some((e) => e.kind === 'birth' && e.peopleIds[0] === id)).map((id) => estimatedBirth(F.byId.get(id)!, est.get(id)!));
+  for (const v of virtual) layout.eventSlot.set(v.id, layout.personSlot.get(v.peopleIds[0]) ?? 0);
   const years = layout.lines.flatMap((l) => l.points.map((p) => p.year));
   const start = F.byId.get(rootId)!.born?.best ?? Math.min(...years);
   const end = Math.max(...years, start + 1);
   return {
     layout,
     people: ids,
-    events: new Set(subEvents.map((e) => e.id)),
+    events: new Set([...subEvents.map((e) => e.id), ...virtual.map((v) => v.id)]),
+    quiet: new Set(virtual.map((v) => v.id)),
+    virtual,
     branches: [],
     window: { start: start - PAD, end: Math.min(now + 1, end + PAD) },
+  };
+}
+
+/** How many generations back a family-history river goes. */
+export const MAX_GENERATIONS = 12;
+/** Room between neighbouring ancestors' streams (thread widths). */
+const ANCESTOR_GAP = 1.6;
+
+/**
+ * A person's family history: every known direct ancestor on both sides, as streams that flow
+ * together generation by generation into the person (a couple's two streams meet where their
+ * child is born), then the person's own life. Brothers and sisters of everyone on the line
+ * branch off lightly. Laid out like a family tree on its side: each ancestor's place is the
+ * middle of their parents', so the river is as wide as the number of earliest known ancestors.
+ */
+export function ancestryRiver(peopleIn: PersonalPerson[], eventsIn: PersonalEvent[], focusId: string, now: number): PersonRiver | null {
+  const events = live(eventsIn);
+  const est = estimateBirths(peopleIn, events);
+  const people = withEstimates(live(peopleIn), est);
+  const F = family(people, events);
+  const P = F.byId.get(focusId);
+  if (!P) return null;
+  const bornOf = (id: string) => F.byId.get(id)?.born?.best;
+
+  // Places, like a family tree turned on its side: fathers' side first (left), mothers' second.
+  const slotOf = new Map<string, number>();
+  const childOf = new Map<string, string>(); // each ancestor → the child they're on the line through
+  let leaf = 0;
+  const place = (id: string, depth: number): number => {
+    const seen = slotOf.get(id);
+    if (seen !== undefined) return seen; // the same ancestor twice (cousins who married): one stream
+    slotOf.set(id, NaN);
+    const ps = depth < MAX_GENERATIONS ? F.parents(id).sort((a, b) => Number(F.byId.get(a)?.sex === 'F') - Number(F.byId.get(b)?.sex === 'F')) : [];
+    const kids = ps.map((q) => {
+      if (!childOf.has(q)) childOf.set(q, id);
+      return place(q, depth + 1);
+    }).filter((x) => Number.isFinite(x));
+    const s = kids.length ? kids.reduce((a, b) => a + b, 0) / kids.length : leaf++ * ANCESTOR_GAP;
+    slotOf.set(id, s);
+    return s;
+  };
+  const middle = place(focusId, 0);
+  for (const [id, s] of slotOf) slotOf.set(id, s - middle);
+
+  const names = new Map<string, string>();
+  const lines: Lifeline[] = [];
+  const eventSlot = new Map<string, number>();
+  const personSlot = new Map<string, number>();
+  const shownEvents = new Set<string>();
+  const quiet = new Set<string>();
+  const virtual: PersonalEvent[] = [];
+  const branches: Branch[] = [];
+  const birthEvent = (id: string) => events.find((e) => e.kind === 'birth' && e.peopleIds[0] === id);
+  const showBirth = (id: string, slot: number) => {
+    const real = birthEvent(id);
+    const e = est.get(id);
+    const ev = real ?? (e ? estimatedBirth(F.byId.get(id)!, e) : null);
+    if (!ev) return;
+    if (!real) virtual.push(ev);
+    shownEvents.add(ev.id);
+    eventSlot.set(ev.id, slot);
+    quiet.add(ev.id);
+  };
+
+  // ---- Each ancestor: their own stream from birth, flowing into their child's at its birth ----
+  for (const [id, slot] of slotOf) {
+    if (id === focusId) continue;
+    const A = F.byId.get(id)!;
+    const child = childOf.get(id)!;
+    const ab = bornOf(id);
+    const cb = bornOf(child);
+    if (ab === undefined || cb === undefined) continue;
+    const cs = slotOf.get(child)!;
+    const meet = Math.max(cb - BEND_YEARS, Math.min(ab + 1, cb - 0.5));
+    lines.push({ personId: id, name: A.name, color: colorFor(names, A.name), points: [{ year: Math.min(ab, meet - 0.5), slot }, { year: meet, slot }, { year: cb, slot: cs }], openEnded: false });
+    personSlot.set(id, slot);
+    showBirth(id, slot);
+    branches.push({ personIds: [id], kind: 'ancestor', year: Math.min(ab, meet - 0.5) + 1, slot: slot + 0.15, label: A.name, detail: est.has(id) ? `born about ${Math.round(ab)}, estimated` : `born ${Math.floor(ab)}` });
+  }
+  // Each couple on the line: their wedding where their two streams are about to meet.
+  for (const [id] of slotOf) {
+    const ps = F.parents(id).filter((q) => slotOf.has(q) && childOf.get(q) === id);
+    if (ps.length !== 2) continue;
+    for (const e of events) {
+      if (e.kind === 'marriage' && ps.every((q) => e.peopleIds.includes(q))) {
+        shownEvents.add(e.id);
+        eventSlot.set(e.id, slotOf.get(id)!);
+      }
+    }
+  }
+
+  // ---- The person's own life, down the middle at the end ----
+  const start = bornOf(focusId) ?? now - 30;
+  const ownEvents = events.filter((e) => e.peopleIds.includes(focusId) && Number.isFinite(e.date?.best));
+  const lastOwn = Math.max(start, ...ownEvents.map((e) => e.date.best));
+  let end = P.died?.best ?? (P.living ? now : Math.min(now, Math.max(lastOwn, start + LIFESPAN)));
+  end = Math.max(end, lastOwn);
+  lines.unshift({ personId: focusId, name: P.name, color: colorFor(names, P.name), points: [{ year: start, slot: 0 }, { year: end, slot: 0 }], openEnded: !P.died && !P.living });
+  personSlot.set(focusId, 0);
+  for (const e of ownEvents) {
+    shownEvents.add(e.id);
+    if (!eventSlot.has(e.id)) eventSlot.set(e.id, 0);
+  }
+  if (!birthEvent(focusId)) showBirth(focusId, 0);
+
+  // ---- Brothers and sisters of everyone on the line, lightly ----
+  for (const [id, slot] of slotOf) {
+    const ps = F.parents(id);
+    if (!ps.length) continue;
+    const sibs = [...new Set(ps.flatMap((q) => F.kidsOf(q)))].filter((k) => k !== id && !slotOf.has(k)).sort((a, b) => (bornOf(a) ?? 0) - (bornOf(b) ?? 0));
+    sibs.forEach((k, i) => {
+      const K = F.byId.get(k)!;
+      const b = bornOf(k);
+      if (b === undefined) return;
+      // Alternate sides, each pair a little further out and later, so same-year ones don't stack.
+      const side = i % 2 ? -1 : 1;
+      const n = Math.floor(i / 2);
+      const to = slot + side * (0.8 + n * 1.1);
+      const tip = b + SIB_STUB + n * 1.5;
+      lines.push({ personId: k, name: K.name, color: colorFor(names, K.name), points: [{ year: b, slot }, { year: tip, slot: to }], openEnded: true, faint: true });
+      const sex = F.byId.get(k)?.sex;
+      branches.push({ personIds: [k], kind: 'sibling', year: tip, slot: to, label: K.name, detail: `${sex === 'M' ? 'brother' : sex === 'F' ? 'sister' : 'brother or sister'} of ${F.byId.get(id)!.name.split(/\s+/)[0]}` });
+    });
+  }
+
+  const allYears = lines.flatMap((l) => l.points.map((p) => p.year));
+  const first = Math.min(start, ...allYears);
+  const slots = [...personSlot.values(), ...lines.flatMap((l) => l.points.map((p) => p.slot))];
+  const width = Math.ceil(Math.max(0.5, ...slots.map(Math.abs)) * 2) + 2;
+  return {
+    layout: { lines, eventSlot, personSlot, homeSlot: new Map(personSlot), width },
+    people: new Set([focusId]),
+    events: shownEvents,
+    quiet,
+    virtual,
+    branches,
+    window: { start: first - PAD, end: Math.min(now + 1, end + PAD) },
   };
 }

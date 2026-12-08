@@ -44,11 +44,13 @@ interface Props {
   onGoToWorld: (worldId: string) => void;
   /** Open "Suggest a world event", pre-filled from a family event. */
   onSuggestWorld: (ev: PersonalEvent) => void;
+  /** Show them on the river: their own life, or their family history (every ancestor flowing into them). */
+  onOpenRiver?: (mode: 'life' | 'ancestry') => void;
   onBack: () => void;
   onClose: () => void;
 }
 
-export function PersonPanel({ space, personId, world, onUpdate, onOpenPerson, onShowEvent, onGoToWorld, onSuggestWorld, onBack, onClose }: Props) {
+export function PersonPanel({ space, personId, world, onUpdate, onOpenPerson, onShowEvent, onGoToWorld, onSuggestWorld, onOpenRiver, onBack, onClose }: Props) {
   const p = space.people.find((x) => x.id === personId);
   const [tab, setTab] = useState<Tab>('life');
   if (!p) return null;
@@ -83,6 +85,12 @@ export function PersonPanel({ space, personId, world, onUpdate, onOpenPerson, on
             {p.checked === false && <span className="unchecked-note">imported, not yet checked <button className="linkish" onClick={() => onUpdate((s) => markChecked(s, [p.id], now()))}>Mark checked</button></span>}
             {toCheck > 0 && <button className="badge" onClick={() => setTab('todo')}>{toCheck} to check</button>}
           </p>
+          {onOpenRiver && (
+            <div className="row person-rivers">
+              <button onClick={() => onOpenRiver('life')} title="Their own life, partners and children">🌊 Their river</button>
+              {(p.parentIds ?? []).some((q) => people.some((x) => x.id === q)) && <button onClick={() => onOpenRiver('ancestry')} title="Every known ancestor, both sides, flowing into them">🧬 Family history</button>}
+            </div>
+          )}
         </div>
       </div>
       <details className="living-set small">

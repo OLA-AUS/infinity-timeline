@@ -16,12 +16,16 @@ interface ScaleBarProps {
   level: ScaleLevel;
   periodAvailable: boolean;
   onChoose: (level: ScaleLevel) => void;
+  /** Only these levels (a person's river: their whole span, years, months). */
+  levels?: ScaleLevel[];
+  /** Other names for levels (a person's river calls its span "Whole life"). */
+  labels?: Partial<Record<ScaleLevel, string>>;
 }
 
-export function ScaleBar({ level, periodAvailable, onChoose }: ScaleBarProps) {
+export function ScaleBar({ level, periodAvailable, onChoose, levels = SCALE_LEVELS, labels = {} }: ScaleBarProps) {
   return (
     <div className="scale-bar" role="radiogroup" aria-label="Time scale">
-      {SCALE_LEVELS.map((l) => {
+      {levels.map((l) => {
         const disabled = l === 'period' && !periodAvailable;
         return (
           <button
@@ -33,7 +37,7 @@ export function ScaleBar({ level, periodAvailable, onChoose }: ScaleBarProps) {
             title={disabled ? 'Expand a cluster of events first: click overlapping bubbles, then "Expand these events"' : undefined}
             onClick={() => l !== level && onChoose(l)}
           >
-            {LEVEL_LABEL[l]}
+            {labels[l] ?? LEVEL_LABEL[l]}
           </button>
         );
       })}

@@ -107,12 +107,14 @@ interface Props {
   onBranch?: (b: RiverBranch) => void;
   /** The years the river is locked to (a person's river): travel stops at either end. */
   lockYears?: { start: number; end: number } | null;
+  /** Events drawn as dots without a label (a child's birth on a person's river: their branch names them). */
+  quietIds?: Set<string>;
 }
 
 /** A tappable side-stream on a person's river, at a moment and a sideways slot (in threads). */
 export interface RiverBranch {
   key: string;
-  kind: 'child' | 'partner' | 'parents';
+  kind: 'child' | 'partner' | 'parents' | 'ancestor' | 'sibling';
   year: number;
   slot: number;
   label: string;
@@ -128,9 +130,9 @@ function Branches({ scale, branches, onBranch }: { scale: TimeScale; branches: R
   return (
     <group>
       {branches.map((b) => (
-        <Html key={b.key} position={place(scale, b.year, b.slot * THREAD_SPACING, 0.3)} center={b.kind !== 'child'} distanceFactor={14} zIndexRange={[6, 5]}>
-          <button className={`branch-chip ${b.kind}`} onClick={() => onBranch?.(b)} title={b.kind === 'child' ? `Open ${b.label}'s river` : b.kind === 'parents' ? 'Up to their parents' : `Open ${b.label}'s river`}>
-            {b.kind === 'parents' ? '↑ ' : ''}{b.label}{b.kind === 'child' ? ' ›' : ''}
+        <Html key={b.key} position={place(scale, b.year, b.slot * THREAD_SPACING, 0.3)} center={b.kind === 'parents' || b.kind === 'partner'} distanceFactor={14} zIndexRange={[6, 5]}>
+          <button className={`branch-chip ${b.kind}`} onClick={() => onBranch?.(b)} title={b.kind === 'parents' ? 'Up to their parents' : `Open ${b.label}'s river`}>
+            {b.kind === 'parents' ? '↑ ' : ''}{b.label}{b.kind === 'child' || b.kind === 'ancestor' || b.kind === 'sibling' ? ' ›' : ''}
             {b.detail && <small>{b.detail}</small>}
           </button>
         </Html>
@@ -262,6 +264,7 @@ function Lifelines({ scale, lines }: { scale: TimeScale; lines: Lifeline[] }) {
     () =>
       lines.map((l) => {
         const pts: [number, number, number][] = [];
+        let dashEnd = 0; // how many of the points are in the dashed part
         for (let i = 1; i < l.points.length; i++) {
           const p = l.points[i - 1];
           const q = l.points[i];
@@ -273,15 +276,22 @@ function Lifelines({ scale, lines }: { scale: TimeScale; lines: Lifeline[] }) {
             const f = q.year === p.year ? 1 : (year - p.year) / (q.year - p.year);
             const slot = p.slot + (q.slot - p.slot) * f;
             pts.push([meander(year) + slot * THREAD_SPACING, 0.05, -scale.toS(year)]);
+            if (l.dashedUntil !== undefined && year <= l.dashedUntil) dashEnd = pts.length;
           }
         }
-        return { key: l.personId, color: l.color, pts, faded: l.openEnded };
+        return { key: l.personId, color: l.color, dashed: pts.slice(0, dashEnd), pts: pts.slice(Math.max(0, dashEnd - 1)), faded: l.openEnded, faint: !!l.faint };
       }),
     [lines, scale],
   );
   return (
     <group>
-      {drawn.map((d) => d.pts.length > 1 && <Line key={d.key} points={d.pts} color={d.color} lineWidth={2.4} transparent opacity={d.faded ? 0.45 : 0.9} />)}
+      {drawn.map((d) => (
+        <group key={d.key}>
+          {/* A partner's life before the wedding: dashed, from their birth to where they join. */}
+          {d.dashed.length > 1 && <Line points={d.dashed} color={d.color} lineWidth={1.8} dashed dashSize={0.35} gapSize={0.3} transparent opacity={0.75} />}
+          {d.pts.length > 1 && <Line points={d.pts} color={d.color} lineWidth={d.faint ? 1.4 : 2.4} transparent opacity={d.faint ? 0.25 : d.faded ? 0.45 : 0.9} />}
+        </group>
+      ))}
     </group>
   );
 }
@@ -1142,8 +1152,9 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void; do
         major: score >= LOD_THRESHOLD[level],
         pinned: ev.id === highlightId,
         // These mirror where EventNode draws its label, so the planner can tell which collide.
-        labelW: ((ev.title.length + 10) * 6.8 + 18) * labelScale,
-        labelH: 24 * labelScale,
+        // A quiet event (a child's birth on a person's river) keeps its dot but takes no label room.
+        labelW: props.quietIds?.has(ev.id) ? 1 : ((ev.title.length + 10) * 6.8 + 18) * labelScale,
+        labelH: props.quietIds?.has(ev.id) ? 1 : 24 * labelScale,
         labelLift: (radius + 0.6) * upPx,
       });
     }
@@ -1259,7 +1270,7 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void; do
         const together = props.countOverlaps && showLabel ? overlapping(plan, id).length : 0;
         return (
           <group key={id}>
-            <EventNode ev={ev} resolved={r} scale={display} onClick={() => bubbleClick(id)} highlighted={highlightId === id} selected={selectedId === id} showLabel={showLabel} labelBelow={labelBelow} mobile={mobile} cursor={cursor} together={together} />
+            <EventNode ev={ev} resolved={r} scale={display} onClick={() => bubbleClick(id)} highlighted={highlightId === id} selected={selectedId === id} showLabel={showLabel && !props.quietIds?.has(id)} labelBelow={labelBelow} mobile={mobile} cursor={cursor} together={together} />
             {spanVisible(r.date, display) && <UncertaintySpan resolved={r} lane={props.lanes.xOf(ev)} color={colorOf(ev)} y={0.6} scale={display} dim={!!ev.provenance} />}
           </group>
         );

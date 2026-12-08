@@ -44,7 +44,7 @@ import { useRiverLines } from './lib/useRiverLines';
 import { maxLines, visibleLines } from './lib/riverLines';
 import { LinesSheet } from './components/LinesSheet';
 import { LOCK_MARGIN, lockRange } from './lib/cameraAnchor';
-import { lineage, oldestAncestor, estimateBirths, personRiver, wholeFamilyRiver, withEstimates, type PersonRiver } from './lib/personRiver';
+import { ancestryRiver, lineage, oldestAncestor, estimateBirths, personRiver, virtualPerson, VIRTUAL, wholeFamilyRiver, withEstimates, type PersonRiver } from './lib/personRiver';
 import { setRiverStraight } from './lib/time';
 import { presetFor } from './lib/spacePresets';
 import { formatShort } from './lib/dates';
@@ -82,6 +82,11 @@ const MOBILE_WIDTH = 760;
 const DEFAULT_RELEVANCE = 0.4;
 /** The breadcrumb trail keeps this many steps. */
 const MAX_TRAIL = 12;
+/** How a family person's river is shown: their life, everyone descended from them, or their family history. */
+type PersonMode = 'life' | 'whole' | 'ancestry';
+/** On a person's river the scale bar is about them: their whole span, then years and months (no full river to get lost in). */
+const PERSON_LEVELS: ScaleLevel[] = ['period', 'years', 'months'];
+const PERSON_SPAN_LABEL: Record<PersonMode, string> = { life: 'Whole life', whole: 'Whole family', ancestry: 'Whole history' };
 
 const clamp = (n: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, n));
 /** Which stop an event is on a topic river (the river's start if it isn't on it). */
@@ -126,27 +131,31 @@ export default function App() {
   const [leaving, setLeaving] = useState<number | null>(null);
   const focusSpace = personal.spaces.find((s) => s.id === laneFocus && !s.hidden);
   // A family is shown one person at a time (src/lib/personRiver.ts): their life down the middle,
-  // partners alongside, children branching off to dive into, or the whole family from them down.
+  // partners alongside, children branching off to dive into ('life'), the whole family from them
+  // down ('whole'), or their family history: every known ancestor flowing into them ('ancestry').
   // A diary is one line with every entry on it.
   const isFamily = !!focusSpace && !presetFor(focusSpace.kind).line;
-  const [personView, setPersonView] = useState<{ spaceId: string; id: string; whole: boolean } | null>(null);
+  const [personView, setPersonView] = useState<{ spaceId: string; id: string; mode: PersonMode } | null>(null);
   const familyStart = useMemo(
     () => (isFamily ? oldestAncestor(focusSpace!.people, estimateBirths(focusSpace!.people, focusSpace!.events)) : null),
     [isFamily, focusSpace],
   );
   const personId = isFamily ? (personView?.spaceId === focusSpace!.id && focusSpace!.people.some((p) => p.id === personView.id && !p.archived) ? personView.id : familyStart) : null;
-  const wholeFamily = !!personView?.whole && personView.id === personId;
+  const personMode: PersonMode = personView && personView.id === personId ? personView.mode : 'life';
+  const wholeFamily = personMode !== 'life';
   const pr: PersonRiver | null = useMemo(() => {
     if (!isFamily || !personId) return null;
     const now = new Date().getFullYear();
-    return wholeFamily ? wholeFamilyRiver(focusSpace!.people, focusSpace!.events, personId, now) : personRiver(focusSpace!.people, focusSpace!.events, personId, now);
-  }, [isFamily, focusSpace, personId, wholeFamily]);
+    const make = personMode === 'whole' ? wholeFamilyRiver : personMode === 'ancestry' ? ancestryRiver : personRiver;
+    return make(focusSpace!.people, focusSpace!.events, personId, now);
+  }, [isFamily, focusSpace, personId, personMode]);
   const family = pr?.layout ?? null;
+  const quietIds = useMemo(() => (pr && focusSpace ? new Set([...pr.quiet].map((id) => pid(focusSpace.id, id))) : undefined), [pr, focusSpace]);
   /** The breadcrumb from the top of the tree down to the person shown. */
   const personTrail = useMemo(() => (pr && personId ? lineage(focusSpace!.people, personId).map((id) => ({ id, name: focusSpace!.people.find((p) => p.id === id)?.name ?? 'Someone' })) : []), [pr, personId, focusSpace]);
-  const openPerson = useCallback((spaceId: string, id: string, whole = false) => {
+  const openPerson = useCallback((spaceId: string, id: string, mode: PersonMode = 'life') => {
     setLaneFocus(spaceId);
-    setPersonView({ spaceId, id, whole });
+    setPersonView({ spaceId, id, mode });
   }, []);
   // A person's river runs straight: the gentle bends of the world river only got in the way.
   setRiverStraight(!!pr);
@@ -201,7 +210,8 @@ export default function App() {
     const view = {
       ...focusSpace,
       people: withEstimates(focusSpace.people, est).filter((p) => pr.people.has(p.id)),
-      events: focusSpace.events.filter((e) => pr.events.has(e.id)),
+      // Plus the markers made up for this view only: estimated births, "together by about…".
+      events: [...focusSpace.events.filter((e) => pr.events.has(e.id)), ...pr.virtual],
     };
     return withSpaces(withBulk, personal.spaces.map((sp) => (sp.id === focusSpace.id ? view : sp)));
   }, [pr, focusSpace, data, withBulk, personal.spaces]);
@@ -306,7 +316,7 @@ export default function App() {
     const next = { ...change, anchor: { at: years[Math.floor(years.length / 2)] } };
     focusStack.current = next.stack;
     apply(next);
-  }, [focusSpace?.id, personId, wholeFamily, pr?.window.start, pr?.window.end]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [focusSpace?.id, personId, personMode, pr?.window.start, pr?.window.end]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Scrolling past the open block opens the next (or previous) one, like Continue does:
   // 1830s → 1840s going forward, → 1820s going back. It goes by where the camera is heading
@@ -350,7 +360,7 @@ export default function App() {
 
   /** + / − keys: one step along the scale bar (skipping Period unless one is expanded). */
   const stepScale = (dir: 1 | -1) => {
-    const usable = SCALE_LEVELS.filter((l) => l !== 'period' || periodAvailable(stack));
+    const usable = pr ? PERSON_LEVELS : SCALE_LEVELS.filter((l) => l !== 'period' || periodAvailable(stack));
     const next = usable[usable.indexOf(level) + dir];
     if (next) chooseScale(next);
   };
@@ -622,6 +632,14 @@ export default function App() {
   // On a results river, a result that isn't loaded yet fetches its tile before its map opens.
   const [pendingOpen, setPendingOpen] = useState<string | null>(null);
   const openFromRiver = useCallback((id: string) => {
+    // A marker made up for a person's river (an estimated birth, "together by about…") opens the
+    // page of the person it's about, where the real date can be added.
+    const local = parsePid(id);
+    if (local && local.localId.startsWith(VIRTUAL)) {
+      const who = virtualPerson(local.localId);
+      if (who) setPanel({ kind: 'entity', id: pid(local.spaceId, who) });
+      return;
+    }
     const r = resultsRiver?.results.find((x) => x.id === id);
     if (r && r.tile !== undefined && !data.events.some((e) => e.id === id)) {
       bulk.ensureTile(r.tile).then(() => setPendingOpen(id));
@@ -725,6 +743,7 @@ export default function App() {
           openPerson(focusSpace.id, to);
         }}
         lockYears={pr && !resultsRiver ? pr.window : null}
+        quietIds={resultsRiver ? undefined : quietIds}
       />
 
       {/* The main river's header: brand and the big date on one line, the scale bar under it,
@@ -737,12 +756,15 @@ export default function App() {
             <div className="brand">∞ Infinity Timeline <span className="demo-tag">prototype · demo data</span></div>
             <div className="year" aria-live="polite">{formatForWindow(year, window_)}</div>
           </div>
-          <ScaleBar level={level} periodAvailable={periodAvailable(stack)} onChoose={chooseScale} />
+          {pr && !resultsRiver
+            ? <ScaleBar level={level === 'full' ? 'period' : level} periodAvailable levels={PERSON_LEVELS} labels={{ period: PERSON_SPAN_LABEL[personMode] }} onChoose={chooseScale} />
+            : <ScaleBar level={level} periodAvailable={periodAvailable(stack)} onChoose={chooseScale} />}
           {/* Search at the top, under the scale: its results open downwards, into the room above
               a phone's keyboard, and the "results river" chip sits right under it. While a period
               is expanded, its breadcrumb shares this row instead of taking a line of its own. */}
-          <div className={`dock-row${stack.length > 1 ? ' with-crumbs' : ''}`}>
-            <Breadcrumb labels={crumbs(stack)} onGoTo={(i) => apply(goToStep(stack, i))} />
+          <div className={`dock-row${stack.length > 1 && !(pr && !resultsRiver) ? ' with-crumbs' : ''}`}>
+            {/* On a person's river the person bar below is the breadcrumb. */}
+            {!(pr && !resultsRiver) && <Breadcrumb labels={crumbs(stack)} onGoTo={(i) => apply(goToStep(stack, i))} />}
             {/* In a focused space this opens straight at its Add event form. */}
             <button
               className="spaces-btn"
@@ -801,11 +823,17 @@ export default function App() {
                   </span>
                 ))}
               </span>
-              {wholeFamily ? (
-                <button className="person-toggle" onClick={() => openPerson(focusSpace.id, personId!)} title="Back to just this person's river">↩ Just {personTrail[personTrail.length - 1]?.name.split(' ')[0]}</button>
-              ) : (
-                <button className="person-toggle" onClick={() => openPerson(focusSpace.id, personId!, true)} title="Everyone descended from this person, with their partners, in one river">🌳 Whole family from here</button>
-              )}
+              <span className="person-modes" role="group" aria-label="How to show them">
+                {([
+                  ['life', '👤', 'Life', 'Just their own life, partners and children'],
+                  ['ancestry', '🧬', 'Family history', 'Every known ancestor, both sides, flowing into them'],
+                  ['whole', '🌳', 'Whole family', 'Everyone descended from them, with their partners, in one river'],
+                ] as const).map(([m, icon, label, title]) => (
+                  <button key={m} className={`person-toggle${personMode === m ? ' on' : ''}`} aria-pressed={personMode === m} title={title} onClick={() => personMode !== m && openPerson(focusSpace.id, personId!, m)}>
+                    {icon} {mobile && personMode !== m ? '' : label}
+                  </button>
+                ))}
+              </span>
             </div>
           )}
           {resultsRiver?.business && (
@@ -986,6 +1014,7 @@ export default function App() {
               setSpacesOpen(false); setBusinessFormOpen(false); setLinesOpen(false);
               setSuggestOpen(true);
             }}
+            onOpenRiver={space.hidden || presetFor(space.kind).line ? undefined : (mode) => { setPanel(null); openPerson(space.id, personId, mode); }}
             onBack={() => { setPanel(null); openSpaces({ spaceId: space.id }); }}
             onClose={() => setPanel(null)}
           />
