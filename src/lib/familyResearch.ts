@@ -7,6 +7,10 @@
 //   • researchPrompt: instructions to paste into an AI chat (e.g. Claude with web search) to look
 //     for records about a person who has died: what we know, what's missing, and the exact
 //     reply format. Never offered for living people.
+//   • missingDates + missingDatesPrompt + parseMissingReply: the same for the whole tree at once,
+//     for births and deaths only — everyone who has died but has no birth or death date, in parts
+//     of MISSING_BATCH people, with one reply listing findings per person. Living people are never
+//     in it: their dates are for the family to fill in, on the device.
 //   • parseResearchReply: reads that reply back as findings to review one by one. Accepting a
 //     finding never overwrites what's there: a different date becomes a dated proposal with its
 //     evidence (the same rules as any date dispute), and a new fact becomes an event with its
@@ -18,6 +22,7 @@ import { LINK_TYPES } from '../types';
 import { formatDate, yearToYmd } from './dates';
 import { parseDateText } from './dateInput';
 import { lifeDates, researchTodo } from './familyChecks';
+import { livingStatus } from './familyLiving';
 import { SOURCE_TYPES, type FamilyEventKind, type PersonalPerson, type PersonalSpace } from './personal';
 
 const live = <T extends { archived?: boolean }>(xs: T[]) => xs.filter((x) => !x.archived);
@@ -190,6 +195,11 @@ export function parseResearchReply(text: string): ReviewItem[] {
   }
   const findings = (raw as { findings?: unknown }).findings;
   if (!Array.isArray(findings)) throw new Error('The reply has no “findings” list.');
+  return readFindings(findings, 'f');
+}
+
+/** Turn a reply's list of findings into items to review (anything unreadable is left out). */
+function readFindings(findings: unknown[], idPrefix: string): ReviewItem[] {
   const cleanSources = (xs: unknown): FoundSource[] =>
     (Array.isArray(xs) ? xs : [])
       .filter((s): s is Record<string, unknown> => !!s && typeof s === 'object' && typeof (s as { title?: unknown }).title === 'string')
@@ -204,22 +214,152 @@ export function parseResearchReply(text: string): ReviewItem[] {
     if (!f || typeof f !== 'object') return [];
     const o = f as Record<string, unknown>;
     const sources = cleanSources(o.sources);
+    const id = `${idPrefix}${i}`;
     if (o.kind === 'date' && DATE_EVENTS.includes(o.event as (typeof DATE_EVENTS)[number]) && typeof o.date === 'string') {
       const date = parseDateText(o.date.replace(/\bAND\b/i, 'and'), 'documented');
       const finding: Finding = { kind: 'date', event: o.event as (typeof DATE_EVENTS)[number], date: o.date, ...(typeof o.place === 'string' ? { place: o.place } : {}), ...(typeof o.confidence === 'string' ? { confidence: o.confidence } : {}), sources, ...(typeof o.note === 'string' ? { note: o.note } : {}) };
-      return [{ id: `f${i}`, finding, date, summary: `${o.event}: ${o.date}${o.place ? `, ${o.place}` : ''}`, ...(date ? {} : { problem: `Couldn’t read the date “${o.date}”.` }), ...(!sources.length ? { problem: 'No source given, so it can’t be added.' } : {}) }];
+      return [{ id, finding, date, summary: `${o.event}: ${o.date}${o.place ? `, ${o.place}` : ''}`, ...(date ? {} : { problem: `Couldn’t read the date “${o.date}”.` }), ...(!sources.length ? { problem: 'No source given, so it can’t be added.' } : {}) }];
     }
     if (o.kind === 'event' && typeof o.title === 'string' && typeof o.date === 'string') {
       const date = parseDateText(o.date.replace(/\bAND\b/i, 'and'), 'documented');
       const finding: Finding = { kind: 'event', title: o.title.slice(0, 200), date: o.date, ...(typeof o.place === 'string' ? { place: o.place } : {}), ...(typeof o.confidence === 'string' ? { confidence: o.confidence } : {}), sources, ...(typeof o.note === 'string' ? { note: o.note } : {}) };
-      return [{ id: `f${i}`, finding, date, summary: `${o.title} (${o.date})`, ...(date ? {} : { problem: `Couldn’t read the date “${o.date}”.` }), ...(!sources.length ? { problem: 'No source given, so it can’t be added.' } : {}) }];
+      return [{ id, finding, date, summary: `${o.title} (${o.date})`, ...(date ? {} : { problem: `Couldn’t read the date “${o.date}”.` }), ...(!sources.length ? { problem: 'No source given, so it can’t be added.' } : {}) }];
     }
     if (o.kind === 'world_link' && typeof o.eventTitle === 'string' && typeof o.worldEvent === 'string') {
       const type = LINK_TYPES.includes(o.type as LinkType) ? (o.type as LinkType) : 'part_of';
       const finding: Finding = { kind: 'world_link', eventTitle: o.eventTitle, worldEvent: o.worldEvent, type, ...(typeof o.why === 'string' ? { why: o.why } : {}), sources };
-      return [{ id: `f${i}`, finding, summary: `“${o.eventTitle}” ${type.replace('_', ' ')} ${o.worldEvent}` }];
+      return [{ id, finding, summary: `“${o.eventTitle}” ${type.replace('_', ' ')} ${o.worldEvent}` }];
     }
     return [];
+  });
+}
+
+// ---- The whole tree at once: missing births and deaths -----------------------------------------
+
+/** How many people go in one prompt (a long list makes an AI chat skim). */
+export const MISSING_BATCH = 30;
+
+export interface MissingPerson {
+  id: string;
+  name: string;
+  needs: ('birth' | 'death')[];
+}
+
+/**
+ * Who has no birth or death date. People who have died (or are old enough to have) go in
+ * `research`, for the AI prompt; living people with no birth date go in `living`, for the family
+ * to fill in themselves — they're never sent anywhere. Oldest first, as far as we can tell.
+ */
+export function missingDates(space: PersonalSpace, thisYear: number): { research: MissingPerson[]; living: MissingPerson[] } {
+  const people = live(space.people);
+  const events = live(space.events);
+  const status = livingStatus(people, events, thisYear);
+  const research: (MissingPerson & { y: number })[] = [];
+  const living: (MissingPerson & { y: number })[] = [];
+  for (const p of people) {
+    const { born, died } = lifeDates(p, events);
+    const v = status.get(p.id);
+    const isLiving = p.living ?? v?.living ?? false;
+    const y = born?.best ?? v?.born ?? Infinity;
+    if (isLiving) {
+      if (!born) living.push({ id: p.id, name: p.name, needs: ['birth'], y });
+      continue;
+    }
+    const needs = [...(!born ? ['birth' as const] : []), ...(!died ? ['death' as const] : [])];
+    if (needs.length) research.push({ id: p.id, name: p.name, needs, y });
+  }
+  const tidy = (xs: (MissingPerson & { y: number })[]) => xs.sort((a, b) => a.y - b.y || a.name.localeCompare(b.name)).map(({ y: _y, ...rest }) => rest);
+  return { research: tidy(research), living: tidy(living) };
+}
+
+/**
+ * Instructions for an AI chat (with web search) to find birth and death records for a list of
+ * people who have died, with what the family knows about each so the right person is found, and
+ * one reply format for all of them. `part` says which part of how many, when the list is split.
+ */
+export function missingDatesPrompt(space: PersonalSpace, list: MissingPerson[], part: { index: number; total: number }, thisYear: number): string {
+  const people = live(space.people);
+  const events = live(space.events);
+  const byId = new Map(people.map((p) => [p.id, p]));
+  const status = livingStatus(people, events, thisYear);
+  const isLiving = (id: string) => byId.get(id)?.living ?? status.get(id)?.living ?? false;
+  const name = (id: string) => byId.get(id)?.name ?? 'someone';
+  // Never pass on anything about living relatives beyond the fact that they exist (whether marked
+  // living or only likely to be), and leave out notes, which can mention anyone.
+  const safe = (id: string) => (isLiving(id) ? 'a living relative' : name(id));
+  const blocks = list.map((m) => {
+    const p = byId.get(m.id);
+    if (!p || isLiving(p.id)) return null;
+    const mine = events.filter((e) => e.peopleIds.includes(p.id) && Number.isFinite(e.date?.best)).sort((a, b) => a.date.best - b.date.best);
+    const { born, died } = lifeDates(p, events);
+    const parents = (p.parentIds ?? []).filter((q) => byId.has(q));
+    const kids = people.filter((x) => x.parentIds?.includes(p.id));
+    // Partners: from marriages, and the other parent of their children.
+    const partners = [...new Set([...mine.filter((e) => e.kind === 'marriage' || e.kind === 'divorce').flatMap((e) => e.peopleIds), ...kids.flatMap((c) => c.parentIds ?? [])].filter((q) => q !== p.id && byId.has(q)))];
+    return [
+      `### ${p.name} [id: ${p.id}]`,
+      `Missing: ${m.needs.join(' and ')} date`,
+      born ? `- Born: ${dateWords(born)}` : null,
+      died ? `- Died: ${dateWords(died)}` : null,
+      parents.length ? `- Parents: ${parents.map(safe).join(' and ')}` : null,
+      partners.length ? `- Partner(s): ${partners.map(safe).join(', ')}` : null,
+      kids.length ? `- Children: ${kids.map((c) => (isLiving(c.id) ? 'a living relative' : `${c.name}${c.born ? ` (b. ${dateWords(c.born)})` : ''}`)).join(', ')}` : null,
+      ...mine.slice(0, 8).map((e) => `- ${dateWords(e.date)}: ${e.title}${e.place ? ` (${e.place})` : ''}`),
+    ].filter((l) => l !== null).join('\n');
+  }).filter((b): b is string => b !== null);
+  const lines = [
+    `Please find birth and death records for the ${blocks.length} people below${part.total > 1 ? ` (part ${part.index} of ${part.total})` : ''}. They have all died; this is family-history research. What we know about each comes from our own family records: use it to make sure you find the right person, not as proof.`,
+    '',
+    'How to research:',
+    '1. Search the web, and where you can open them: state and national birth, death and marriage indexes (Australia, New Zealand, the UK and Ireland), Trove and Papers Past (newspapers: death notices, funeral notices, obituaries), FamilySearch, BillionGraves, Find a Grave and council cemetery records, FreeBMD, convict and shipping records, and war records.',
+    '2. Only report something you found on a page you actually opened, with its address. Never guess, calculate or fill in a date from an age. If two records disagree, report both.',
+    '3. For each record, say how sure you are that it is this person (high, medium or low) and why: matching parents, spouse, place, age or children.',
+    '4. It is fine to find nothing for someone: leave them out of the JSON, or give them an empty list. Do not include anything about people who may still be alive.',
+    '5. A baptism or burial record is useful too when there is no birth or death record.',
+    '',
+    ...blocks.flatMap((b) => [b, '']),
+    'Reply with your findings in plain words first, then ONE JSON code block in exactly this shape, using each person\'s id from the list:',
+    '```json',
+    JSON.stringify(
+      {
+        people: [
+          {
+            id: 'id-from-the-list',
+            name: 'Their name',
+            findings: [
+              { kind: 'date', event: 'death', date: '3 JUN 1921', place: 'Town, Region, Country', confidence: 'high', sources: [{ title: 'Record title', url: 'https://…', type: 'primary_document', year: 1921, quote: 'short quote' }], note: 'why this is the same person' },
+            ],
+          },
+        ],
+      },
+      null,
+      1,
+    ),
+    '```',
+    'Dates: "12 MAR 1838", "MAR 1838", "1838", "ABT 1838", "BET 1835 AND 1840". Event kinds: birth, baptism, death, burial.',
+  ];
+  return lines.join('\n');
+}
+
+/** Read the reply to missingDatesPrompt: findings to review, grouped by person (matched by id, else by exact name). */
+export function parseMissingReply(text: string, space: PersonalSpace): { personId: string; name: string; items: ReviewItem[] }[] {
+  let raw: unknown;
+  try {
+    raw = extractJson(text);
+  } catch {
+    throw new Error('Couldn’t find the JSON block in that reply. Paste the whole reply, including the part in ```json … ```.');
+  }
+  const list = (raw as { people?: unknown }).people;
+  if (!Array.isArray(list)) throw new Error('The reply has no “people” list.');
+  const people = live(space.people);
+  return list.flatMap((entry, i) => {
+    if (!entry || typeof entry !== 'object') return [];
+    const o = entry as { id?: unknown; name?: unknown; findings?: unknown };
+    const p = people.find((x) => x.id === o.id) ?? people.find((x) => typeof o.name === 'string' && sameText(x.name, o.name));
+    if (!p || !Array.isArray(o.findings)) return [];
+    // Only births and deaths (and baptisms and burials) are asked for; anything else is left out.
+    const items = readFindings(o.findings, `p${i}-`).filter((it) => it.finding.kind === 'date');
+    return items.length ? [{ personId: p.id, name: p.name, items }] : [];
   });
 }
 
