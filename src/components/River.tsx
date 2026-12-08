@@ -47,7 +47,7 @@ import { formatShort, formatYear } from '../lib/dates';
 import { resolveAllDates, resolveEventDate, type ResolvedDate } from '../lib/dateDispute';
 import { importanceMap, LOD_THRESHOLD } from '../lib/importance';
 import { FAN_ROW, fanPositions, fanRadius, overlapping, planKey, planScreen, type RiverPlan, type ScreenItem } from '../lib/cluster';
-import { anchorMoments, cameraFrame, cameraTime, easeOut, EXPAND_MS, flingDecay, groundPerPixel, meander, RIG, transitionPose, type CameraPose } from '../lib/cameraAnchor';
+import { anchorMoments, cameraFrame, cameraTime, dragAxis, easeOut, EXPAND_MS, flingDecay, groundPerPixel, meander, RIG, sidewaysPerPixel, transitionPose, type CameraPose } from '../lib/cameraAnchor';
 import { blendScales, formatAtUnit, makeScale, windowTicks, type ScaleLevel, type TimeScale, type TimeWindow } from '../lib/timeScale';
 import { currentWindow, type ViewChange } from '../lib/viewStack';
 import { place, spanVisible, UncertaintySpan } from './RiverSpans';
@@ -963,7 +963,7 @@ function BubbleMenu({ ev, resolved, at, onOpen, onClose }: {
 }
 
 /** Everything inside the 3D canvas: camera, animations, level-of-detail planner and the river. */
-function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void; dotTap: MutableRefObject<((e: MouseEvent) => void) | undefined> }) {
+function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void; dotTap: MutableRefObject<((e: MouseEvent) => void) | undefined>; pan: number }) {
   const { fan, setFan } = props;
   const { data, view, level, highlightId, selectedId, onSelect, mobile, showImported, onOpenEvent, onOpenEntity } = props;
   const { camera, size, gl } = useThree();
@@ -996,7 +996,8 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void; do
   // `sideFocus` (a lane chosen in the legend) wins over the highlighted item.
   const focusItem = highlightId ? (byId.get(highlightId) ?? data.entities.find((e) => e.id === highlightId)) : undefined;
   const autoSide = focusItem ? props.lanes.xOf(focusItem) * (mobile ? (focusItem.space ? 1 : 0.8) : 0.3) : 0;
-  const sidewaysTarget = props.sideFocus ?? autoSide;
+  // Dragging left or right pans across the lanes (`pan`), on top of wherever the focus puts the camera.
+  const sidewaysTarget = Math.max(-props.lanes.extent, Math.min(props.lanes.extent, (props.sideFocus ?? autoSide) + props.pan));
 
   /** Put the camera where `pose` says, for the scale currently drawn, and report the time there. */
   const applyCamera = () => {
@@ -1278,6 +1279,12 @@ export function River(props: Props) {
   fanOpen.current = !!fan;
   // Where the last press started, so a drag that ends on empty water isn't taken as a tap there.
   const pressAt = useRef<{ x: number; y: number } | null>(null);
+  // How far the river has been dragged sideways, across its lanes. Back to the middle when the
+  // lanes change (a space focused or left) or something new is highlighted.
+  const [pan, setPan] = useState(0);
+  const extent = useRef(props.lanes.extent);
+  extent.current = props.lanes.extent;
+  useEffect(() => setPan(0), [props.lanes.focus, props.highlightId]);
 
   // Scroll / drag / swipe / arrow keys travel through time; + / − step the scale bar.
   // While a cluster is fanned out, the river is locked: scrolling or swiping moves the list
@@ -1297,6 +1304,13 @@ export function River(props: Props) {
     // and a flick carries on and slows to a stop, so you can move a little to read a family's
     // events or flick to cross centuries. With a mouse, dragging scrubs as before.
     const perPx = () => (mobile ? groundPerPixel(RIG.mobile, 70, el.clientHeight) : 0.15);
+    // Left and right pan across the lanes (a family's people, the world's lines); each drag goes
+    // one way or the other, decided once it has moved a little.
+    const perPxX = () => sidewaysPerPixel(mobile ? RIG.mobile : RIG.desktop, mobile ? 70 : 60, el.clientHeight);
+    let axis: 'x' | 'y' | null = null;
+    let startX = 0;
+    let startY = 0;
+    let lastX = 0;
     let lastY: number | null = null;
     let lastT = 0;
     let vel = 0; // scale units per millisecond, from the last moves
@@ -1306,11 +1320,23 @@ export function River(props: Props) {
       stopFling();
       pressAt.current = { x: e.clientX, y: e.clientY };
       lastY = fanOpen.current ? null : e.clientY;
+      lastX = startX = e.clientX;
+      startY = e.clientY;
+      axis = null;
       lastT = performance.now();
       vel = 0;
     };
     const move = (e: PointerEvent) => {
       if (lastY === null) return;
+      axis ??= dragAxis(e.clientX - startX, e.clientY - startY);
+      if (axis === null) return;
+      if (axis === 'x') {
+        const dx = e.clientX - lastX;
+        lastX = e.clientX;
+        const lim = extent.current + 2;
+        setPan((p) => Math.max(-lim, Math.min(lim, p - dx * perPxX())));
+        return;
+      }
       const now = performance.now();
       // Later times are further up the screen, so pulling the river down brings them towards
       // you: the river moves with your finger, like any list on a phone.
@@ -1322,7 +1348,7 @@ export function River(props: Props) {
       setTargetS((s) => clamp(s + ds));
     };
     const up = () => {
-      const flick = mobile && lastY !== null && performance.now() - lastT < 80 && Math.abs(vel) > 0.002;
+      const flick = mobile && axis === 'y' && lastY !== null && performance.now() - lastT < 80 && Math.abs(vel) > 0.002;
       lastY = null;
       if (!flick) return;
       let prev = performance.now();
@@ -1363,7 +1389,7 @@ export function River(props: Props) {
   return (
     <div ref={wrap} className="river" style={{ touchAction: 'none' }}>
       <Canvas camera={{ fov: mobile ? 70 : 60, near: 0.1, far: 400 }} dpr={mobile ? [1, 1.5] : [1, 2]} onPointerMissed={(e) => { const p = pressAt.current; if (!p || Math.hypot(e.clientX - p.x, e.clientY - p.y) <= TAP_SLOP) dotTap.current?.(e); }}>
-        {props.topic ? <TopicScene {...props.topic} /> : <Scene {...props} fan={fan} setFan={setFan} dotTap={dotTap} />}
+        {props.topic ? <TopicScene {...props.topic} /> : <Scene {...props} fan={fan} setFan={setFan} dotTap={dotTap} pan={pan} />}
       </Canvas>
       {/* While a cluster is fanned out, dim everything else; a click on the dim closes the ring. */}
       {fan && !props.topic && <div className="scene-dim" onPointerDown={() => setFan(null)} />}

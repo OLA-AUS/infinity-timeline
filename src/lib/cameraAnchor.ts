@@ -51,6 +51,21 @@ export function groundPerPixel(rig: Rig, fovDeg: number, heightPx: number): numb
 }
 
 /**
+ * How far sideways (in world units) one screen pixel covers at the point the camera looks at.
+ * Dragging left or right pans across the lanes by this much per pixel.
+ */
+export function sidewaysPerPixel(rig: Rig, fovDeg: number, heightPx: number): number {
+  const dist = Math.hypot(rig.back + rig.ahead, rig.height);
+  return (2 * dist * Math.tan((fovDeg * Math.PI) / 360)) / Math.max(1, heightPx);
+}
+
+/** Which way a drag goes, once it has moved far enough to tell (`null` until then). */
+export function dragAxis(dx: number, dy: number, slop = 8): 'x' | 'y' | null {
+  if (Math.hypot(dx, dy) < slop) return null;
+  return Math.abs(dx) > Math.abs(dy) ? 'x' : 'y';
+}
+
+/**
  * A flick keeps the river moving after your finger lifts, slowing smoothly to a stop.
  * `velocity` is in scale units per millisecond; returns the new velocity after `dt` ms.
  */

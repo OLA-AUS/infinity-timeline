@@ -151,8 +151,8 @@ Spec and status: [specs/gedcom-photos-import.md](specs/gedcom-photos-import.md).
 **Lifelines** (`src/lib/lifelines.ts`, pure and tested): each person is a thread from birth to death.
 
 - **Partners:** threads come together at marriage and run side by side. A divorce parts them again, and both threads carry on.
-- **Children:** a child's thread branches off between its parents' threads at birth, then settles into its own column.
-- **Order:** a couple sits together, with their older children on the left and younger on the right, each child's family nested the same way. Siblings stay next to where they branch off.
+- **Children:** a child's thread branches off between its parents' threads at birth, then settles into its own column. A longer step sideways takes longer (`branchYears`, up to 25 years), so it sweeps out across the river instead of cutting straight across the screen.
+- **Columns:** each person takes the free column nearest their parents (older children on the left, younger on the right); someone who married in sits next to their partner, on the side away from the partner's parents. A column is free again once its thread has ended, so the family is only about as wide as the most people alive at once. (With one column per person ever recorded, a 262-person tree was 262 threads wide, with children branching off in long sideways lines.)
 - **Colour:** threads are coloured by family name, oldest family first ("née" names count). A family that marries in arrives in its own colour.
 - **Open ends:** with no death date and not marked living, a life is drawn for 75 years and fades out.
 
@@ -162,6 +162,7 @@ Spec and status: [specs/gedcom-photos-import.md](specs/gedcom-photos-import.md).
 - Other spaces shrink to single lines on whichever side they were on. For example, focusing Friends in [World] [Family] [Friends] [Work] gives World · Family | Friends | Work.
 - Tap a single line's name to switch to it. "↩ World" (in the legend, or on the world line) goes back to the main river.
 - While a space is focused, the legend shows the marker colours, and search picks inside that space keep the focus.
+- Drag left or right to pan across the threads (on phones and with a mouse); the pan goes back to the middle when you focus another space or pick something.
 - Focusing a space opens the river at the space's own years (a Period from its first to its last date, shown in the breadcrumb), with the camera at the middle of its dates, so a family from 1820 to 2000 fills the screen instead of a sliver of the full river. ↩ World goes back to the full river, unless you've chosen another view since.
 - Opening a space travels to its own time (the middle of its dates).
 
