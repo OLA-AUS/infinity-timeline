@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_i3_ssmsi24",
+  "title": "SSMSI final 2024 crime bilan reports foreign nationals' share of police suspects",
+  "summary": "SSMSI's definitive 2024 bilan reports that foreign nationals were 13% of people identified by police as suspects (mis en cause) for recorded sexual violence in 2024, as in 2016, against 8% of residents. The Interior Ministry, citing SSMSI, put the foreign share at 18% of homicide suspects in 2024.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.49589,
+    "latest": 2025.580822,
+    "best": 2025.538356,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_mig_i3_ssmsi_bilan24",
+      "src_mig_i3_an9474"
+    ]
+  },
+  "topicIds": [],
+  "place": "France",
+  "dateNote": "The bilan says its companion Atlas was published on 10 July 2025, and the Assemblee nationale question dates the bilan to July 2025. The figures count foreign citizenship (not country of birth) among police-identified suspects in cleared offences, without prejudging court outcomes. SSMSI warns that nationality data are too limited for more than basic analysis.",
+  "tags": [
+    "France",
+    "crime statistics",
+    "nationality",
+    "suspects",
+    "SSMSI",
+    "official data"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-08"
+  }
+}

@@ -163,6 +163,20 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "Conspiracy Watch calls the 'Kalergi plan' replacement-plot variant 'a baseless anti-foreign and antisemitic conspiracy theory'."
+        },
+        {
+          "id": "mig_claim_plot_ev8",
+          "sourceId": "src_gr_deadline_carlson_2021",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Documents Carlson saying on 8 Apr 2021 that the Democratic Party is trying to replace the current electorate, and 'That's true'. (segment quotation)"
+        },
+        {
+          "id": "mig_claim_plot_ev9",
+          "sourceId": "src_mig_i3_nbc",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "NBC reports a New York Times count of more than 400 episodes in which Carlson backed the idea; a second-hand count. (paragraph on the 400-plus episodes)"
         }
       ]
     },
@@ -464,6 +478,70 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Teixeira maintains part of the thesis: 'Demographic changes really do favor Democrats—to an extent.' (section 'The Real Nature of the Obama Coalition')"
+        }
+      ]
+    },
+    {
+      "id": "mig_i3_claim_adl",
+      "parentClaimId": "mig_claim_plot",
+      "stance": "opposes",
+      "text": "Carlson's 8 April 2021 remarks endorse a white supremacist trope (the 'great replacement theory'), and calling them a voting-rights question is a straw man.",
+      "claimant": {
+        "id": "claimant_anti_defamation_league_jonathan_greenblatt_ceo",
+        "name": "Anti-Defamation League (Jonathan Greenblatt, CEO)",
+        "kind": "institution",
+        "description": "US Jewish civil-rights organisation that tracks antisemitism and extremism. Its stake is advocacy against antisemitism; its funding was not researched in this pass.",
+        "source": "src_gr_deadline_carlson_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "Greenblatt argues that Carlson first dismissed the theory and then endorsed it in the next breath, using the voting-rights framing as cover. On this view, the core claim that elites are deliberately importing a new electorate is the same as in the replacement theory, whatever label is used.",
+      "falsifiableBy": "A full transcript showing Carlson made no claim of deliberate intent to replace current voters. Alternatively, evidence that the intent claim is supported by documented party strategy rather than inferred from demographic change.",
+      "evidence": [
+        {
+          "id": "mig_i3_claim_adl_ev1",
+          "sourceId": "src_gr_deadline_carlson_2021",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Carlson: the Democratic Party is trying to replace the current electorate with 'more obedient voters from the Third World'. He adds, 'That's true.' (Segment quotation, paragraph beginning 'In the segment')"
+        },
+        {
+          "id": "mig_i3_claim_adl_ev2",
+          "sourceId": "src_gr_deadline_carlson_2021",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Carlson: 'the white replacement theory? No, no, no. This is a voting-rights question.' Fox relies on this line. (Segment quotation, paragraph beginning 'Carlson added')"
+        }
+      ]
+    },
+    {
+      "id": "mig_i3_claim_murdoch",
+      "parentClaimId": "mig_claim_plot",
+      "stance": "refines",
+      "text": "Carlson's 8 April 2021 segment did not advance replacement theory; he 'decried and rejected' it and framed demographic change as a voting-rights issue.",
+      "claimant": {
+        "id": "claimant_lachlan_murdoch",
+        "name": "Lachlan Murdoch",
+        "kind": "person",
+        "description": "Executive Chairman and CEO of Fox Corporation, which employed Carlson and aired the segment. He has a direct corporate stake in the outcome.",
+        "source": "src_gr_deadline_carlson_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "Murdoch argues that Carlson explicitly rejected the racial framing and argued about vote dilution from immigration. Vote dilution is a claim about political arithmetic, not about race or a conspiracy.",
+      "falsifiableBy": "The same broadcast containing Carlson's assertion that the replacement is deliberate and 'true'. Murdoch's own reading does not account for that assertion.",
+      "evidence": [
+        {
+          "id": "mig_i3_claim_murdoch_ev1",
+          "sourceId": "src_gr_deadline_carlson_2021",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Murdoch: 'A full review of the guest interview indicates that Mr. Carlson decried and rejected replacement theory.' (Murdoch letter quotation, paragraph beginning 'A full review')"
+        },
+        {
+          "id": "mig_i3_claim_murdoch_ev2",
+          "sourceId": "src_gr_deadline_carlson_2021",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Carlson said the left becomes hysterical 'because that's what's happening, actually. Let's just say it: That's true.' (Segment quotation, paragraph beginning 'In the segment')"
         }
       ]
     }

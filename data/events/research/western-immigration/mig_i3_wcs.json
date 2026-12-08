@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "mig_i3_wcs",
+  "title": "Windrush Compensation Scheme launched",
+  "summary": "The Home Office launched the Windrush Compensation Scheme on 3 April 2019 for people who suffered losses because they could not show a right to live in the UK. By the end of November 2023 it had paid GBP 75.23 million across 2,076 claims.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019.252055,
+    "latest": 2019.254795,
+    "best": 2019.253425,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_mig_i3_howcs23"
+    ]
+  },
+  "topicIds": [],
+  "place": "United Kingdom",
+  "dateNote": "The launch date is from the Home Office factsheet. The scheme has no end date: the Home Office says it will stay open 'as long as they are needed'. The latest total from an opened page is to end-November 2023; later Home Office totals are listed in openQuestions as NOT OPENED.",
+  "tags": [
+    "Windrush",
+    "compensation",
+    "Home Office",
+    "UK"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "western-immigration",
+    "researchedAt": "2026-12-08"
+  },
+  "links": [
+    {
+      "to": "mig_wind",
+      "type": "response_to",
+      "note": "The Home Office presents the compensation scheme as putting right injustices faced by some people from the Windrush generation. Eligibility covers Commonwealth arrivals before 1973.",
+      "sources": [
+        "src_mig_i3_howcs23"
+      ]
+    }
+  ]
+}
