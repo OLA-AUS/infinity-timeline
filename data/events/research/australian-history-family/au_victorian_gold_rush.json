@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_victorian_gold_rush",
+  "title": "Victorian gold rush (Clunes, Ballarat, Castlemaine, Bendigo)",
+  "summary": "After Victoria offered a 200 pound reward for gold within 200 miles of Melbourne, gold was found within six months at Clunes and then at Ballarat, Castlemaine and Bendigo, and the Victorian rush came to account for more than a third of world gold production in the 1850s. The NMA says Victoria's population grew from 76,000 to 540,000 between 1851 and 1860.",
+  "field": "economics",
+  "date": {
+    "earliest": 1851.413699,
+    "latest": 1851.49589,
+    "best": 1851.454795,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_au_nma_gold_rushes",
+      "src_au_nma_eureka"
+    ]
+  },
+  "end": {
+    "earliest": 1850,
+    "latest": 1860,
+    "best": 1855,
+    "precision": "decade",
+    "method": "documented",
+    "sources": [
+      "src_au_nma_gold_rushes",
+      "src_au_nma_eureka"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "au_ophir_nsw_gold_rush",
+      "type": "response_to",
+      "note": "NMA: as men left Victoria for the NSW goldfields, the Victorian Government offered a reward for gold found near Melbourne.",
+      "sources": [
+        "src_au_nma_gold_rushes"
+      ]
+    },
+    {
+      "to": "au_eureka_stockade",
+      "type": "led_to",
+      "note": "NMA: tensions between new political ideas brought by migrants and the colonial establishment culminated in the Eureka Stockade; the licence fee became contentious as surface gold ran out.",
+      "sources": [
+        "src_au_nma_gold_rushes",
+        "src_au_nma_eureka"
+      ]
+    }
+  ],
+  "place": "Victoria (Clunes, Ballarat, Castlemaine, Bendigo)",
+  "dateNote": "Start: the Victorian government reported gold discoveries in June 1851 (NMA Eureka page). End is the 1850s decade, matching NMA's 'in the 1850s' framing; there is no sharp end date.",
+  "tags": [
+    "gold rush",
+    "Victoria",
+    "Ballarat",
+    "Bendigo",
+    "migration"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-07"
+  }
+}

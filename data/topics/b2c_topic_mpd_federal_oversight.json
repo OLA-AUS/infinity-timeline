@@ -1,0 +1,76 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "b2c_topic_mpd_federal_oversight",
+  "title": "Federal oversight of the Minneapolis Police Department",
+  "question": "Did the DOJ's 2023 findings establish a basis for a federal consent decree over Minneapolis police?",
+  "summary": "In 2023 the DOJ found civil rights violations by the MPD and linked them to George Floyd's death. In 2025 a federal court dismissed the consent decree case at DOJ's request, expressing grave misgivings and noting that the filing lacked data on violations.",
+  "eventIds": [
+    "b2c_doj_mpd_findings_2023",
+    "b2c_mpd_federal_consent_decree_dismissed_2025",
+    "george_floyd_murder"
+  ],
+  "claims": [
+    {
+      "id": "b2c_claim_doj_mpd_pattern",
+      "text": "The patterns and practices of conduct by the Minneapolis Police Department eroded community trust and made what happened to George Floyd possible.",
+      "claimant": {
+        "id": "claimant_merrick_b_garland",
+        "name": "Merrick B. Garland",
+        "kind": "person",
+        "description": "U.S. Attorney General (2021-2025)",
+        "source": "src_b2c_doj_mpd_gallery"
+      },
+      "madeAt": 2023,
+      "steelman": "The statement closed a two-year federal investigation launched after Floyd's murder. KSTP summarizes that investigation as finding a pattern of racist and abusive behavior that violated residents' civil rights, which points to systemic rather than individual failures.",
+      "falsifiableBy": "Release of the underlying stop and use-of-force data showing no departure from lawful, non-discriminatory practice; or an adjudicated court finding rejecting the pattern-or-practice conclusions.",
+      "evidence": [
+        {
+          "id": "b2c_claim_doj_mpd_pattern_ev1",
+          "sourceId": "src_b2c_doj_mpd_gallery",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Garland: the patterns 'made what happened to George Floyd possible.' (first Garland quotation)"
+        },
+        {
+          "id": "b2c_claim_doj_mpd_pattern_ev2",
+          "sourceId": "src_b2c_kstp_decree_dismissed",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "KSTP: the investigation found MPD engaged in a pattern of racist and abusive behavior. (third paragraph)"
+        },
+        {
+          "id": "b2c_claim_doj_mpd_pattern_ev3",
+          "sourceId": "src_b2c_kstp_decree_dismissed",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The 2025 court filing says the investigation and decree do not include data on the city or MPD violating the law. (fourth paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "b2c_claim_court_decree_superfluous",
+      "parentClaimId": "b2c_claim_doj_mpd_pattern",
+      "stance": "opposes",
+      "text": "The court had grave misgivings that the proposed federal consent decree served the public interest and considered it superfluous given the city's state agreement.",
+      "claimant": {
+        "id": "claimant_u_s_federal_district_court_in_minnesota",
+        "name": "U.S. federal district court in Minnesota",
+        "kind": "institution",
+        "description": "Federal trial court that ruled on the US motion to dismiss the Minneapolis consent decree case",
+        "source": "src_b2c_kstp_decree_dismissed"
+      },
+      "madeAt": 2025,
+      "steelman": "A court asked to make a decree enforceable must test whether it remedies proven violations. The filing lacked data on violations, so no court could evaluate it, and the city was already bound by a state agreement with the Minnesota Department of Human Rights.",
+      "falsifiableBy": "Data showing the state agreement leaves material gaps that only a federal decree would have covered, or a record showing the DOJ findings were supported by data before the court.",
+      "evidence": [
+        {
+          "id": "b2c_claim_court_decree_superfluous_ev1",
+          "sourceId": "src_b2c_kstp_decree_dismissed",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Quotes 'grave misgivings' and 'superfluous', and the filing's statement that without data no court could evaluate the decree. (paragraphs 2-5)"
+        }
+      ]
+    }
+  ]
+}

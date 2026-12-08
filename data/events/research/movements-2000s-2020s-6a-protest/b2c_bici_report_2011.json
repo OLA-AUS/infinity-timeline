@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b2c_bici_report_2011",
+  "title": "Bahrain Independent Commission of Inquiry report released",
+  "summary": "The commission led by Cherif Bassiouni reported that Bahraini security forces used excessive force and that many detainees were tortured, and found no proof of an Iran link or of rights violations caused by the Peninsula Shield forces. Bassiouni put the death toll from the unrest at 35, including five security personnel, and the commission said 2,929 people were detained.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.893151,
+    "latest": 2011.89589,
+    "best": 2011.894521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_b2c_aljazeera_bici",
+      "src_b2c_npr_yemen_deal"
+    ]
+  },
+  "topicIds": [
+    "b2c_topic_bahrain_gcc_intervention"
+  ],
+  "links": [
+    {
+      "to": "b2c_bahrain_uprising_begins_2011",
+      "type": "response_to",
+      "note": "BICI investigated the February-March 2011 events.",
+      "sources": [
+        "src_b2c_aljazeera_bici"
+      ]
+    }
+  ],
+  "place": "Manama, Bahrain",
+  "dateNote": "Al Jazeera and NPR, both dated 23 November 2011, say the report was released on Wednesday.",
+  "tags": [
+    "bahrain",
+    "bici",
+    "bassiouni",
+    "human-rights",
+    "inquiry"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-07"
+  }
+}

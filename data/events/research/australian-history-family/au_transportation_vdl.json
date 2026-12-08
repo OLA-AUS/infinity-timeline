@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_transportation_vdl",
+  "title": "Convict transportation to Van Diemen's Land",
+  "summary": "Convicts were sent to Van Diemen's Land (Tasmania) from 1803, when the Calcutta brought the first from NSW, until 1853, when the St Vincent landed the final convicts at Hobart. Libraries Tasmania says over 75,000 convicts served time in VDL.",
+  "field": "politics",
+  "date": {
+    "earliest": 1803,
+    "latest": 1804,
+    "best": 1803.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_au_libtas_convict_life",
+      "src_au_nma_convict_ends_dc"
+    ]
+  },
+  "end": {
+    "earliest": 1853,
+    "latest": 1854,
+    "best": 1853.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_au_libtas_convict_life",
+      "src_au_nma_convict_ends_dc"
+    ]
+  },
+  "topicIds": [],
+  "place": "Van Diemen's Land (Tasmania)",
+  "dateNote": "Libraries Tasmania says all VDL convicts came via NSW until 1812, yet also that the Indefatigible (sic) brought the first convicts direct from England in 1811. NMA Digital Classroom confirms transportation to VDL ended in 1853.",
+  "tags": [
+    "convicts",
+    "transportation",
+    "Tasmania",
+    "Van Diemen's Land",
+    "Port Arthur"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-07"
+  }
+}

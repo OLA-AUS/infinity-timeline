@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_great_depression_australia",
+  "title": "Great Depression in Australia",
+  "summary": "After the October 1929 Wall Street crash the Australian economy collapsed, and official unemployment peaked at 32 per cent in 1932, with national income down by a third. By the start of the Second World War unemployment was down to 11 per cent.",
+  "field": "economics",
+  "date": {
+    "earliest": 1929,
+    "latest": 1930,
+    "best": 1929.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_au2_nma_great_depression"
+    ]
+  },
+  "end": {
+    "earliest": 1939,
+    "latest": 1940,
+    "best": 1939.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_au2_nma_great_depression"
+    ]
+  },
+  "topicIds": [],
+  "place": "Australia",
+  "dateNote": "The NMA says it took 'almost a decade' to recover; the 1939 end marks its 11 per cent figure at the start of WWII, not a formal end date.",
+  "tags": [
+    "depression",
+    "unemployment",
+    "economic-crisis"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-08",
+    "qid": "Q5599048",
+    "manualEdits": true
+  }
+}

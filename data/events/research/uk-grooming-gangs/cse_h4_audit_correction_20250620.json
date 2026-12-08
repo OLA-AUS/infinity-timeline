@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_h4_audit_correction_20250620",
+  "title": "Casey audit PDF corrected at page 52",
+  "summary": "The Home Office updated the audit PDF at paragraph 1 on page 52. The original sentence said the audit sought health data from DHSC and the Government of Wales; Wales said it was never asked.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.465753,
+    "latest": 2025.468493,
+    "best": 2025.467123,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "cse_src_h2_govuk_audit_page",
+      "src_cse_h4_wales_foi"
+    ]
+  },
+  "topicIds": [],
+  "place": "London, England",
+  "dateNote": "gov.uk update history: 20 June 2025. Welsh Government FOI (15 Jul 2025): Casey apologised to the First Minister on 20 June.",
+  "tags": [
+    "casey_audit",
+    "correction",
+    "wales"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-12-08"
+  }
+}

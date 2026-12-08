@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_conscription_referendum_1917",
+  "title": "Second conscription referendum rejected",
+  "summary": "Hughes put a second conscription vote, proposing a ballot to make up shortfalls in voluntary enlistment, on 20 December 1917, and it was defeated by a larger majority than in 1916. The Shrine of Remembrance gives 1,015,159 yes and 1,181,747 no votes.",
+  "field": "politics",
+  "date": {
+    "earliest": 1917.967123,
+    "latest": 1917.969863,
+    "best": 1917.968493,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_au2_nma_conscription",
+      "src_au2_shrine_lottery"
+    ]
+  },
+  "topicIds": [
+    "au_topic_conscription_ww1"
+  ],
+  "place": "Australia",
+  "dateNote": "Date from the NMA; vote counts from the Shrine of Remembrance.",
+  "tags": [
+    "ww1",
+    "conscription",
+    "mannix"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-08",
+    "qid": "Q3454838",
+    "manualEdits": true
+  }
+}

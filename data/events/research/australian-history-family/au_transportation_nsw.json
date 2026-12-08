@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_transportation_nsw",
+  "title": "Convict transportation to New South Wales",
+  "summary": "Convicts were transported to New South Wales from 1788 until transportation there ceased, which the NMA dates to 1840 following the 1837 Molesworth inquiry. Libraries Tasmania says NSW received over 80,000 convicts between 1788 and 1842.",
+  "field": "politics",
+  "date": {
+    "earliest": 1788.068306,
+    "latest": 1788.071038,
+    "best": 1788.069672,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_au_nma_convict_ends",
+      "src_au_nma_convict_ends_dc",
+      "src_au_libtas_convict_life"
+    ]
+  },
+  "end": {
+    "earliest": 1840,
+    "latest": 1841,
+    "best": 1840.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_au_nma_convict_ends",
+      "src_au_nma_convict_ends_dc",
+      "src_au_libtas_convict_life"
+    ]
+  },
+  "topicIds": [],
+  "place": "New South Wales",
+  "dateNote": "End year 1840 per NMA (both pages); Libraries Tasmania frames its NSW total as 1788 to 1842. The two sources differ and both are kept.",
+  "tags": [
+    "convicts",
+    "transportation",
+    "New South Wales"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-07"
+  }
+}

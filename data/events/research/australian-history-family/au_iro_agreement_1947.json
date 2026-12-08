@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_iro_agreement_1947",
+  "title": "Australia signs displaced persons agreement with the IRO",
+  "summary": "In July 1947 Australia signed an agreement with the International Refugee Organisation to resettle 4,000 displaced persons in the first year and 12,000 annually after that. Displaced persons had to complete a two-year work contract in specified locations.",
+  "field": "politics",
+  "date": {
+    "earliest": 1947.49589,
+    "latest": 1947.580822,
+    "best": 1947.538356,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_au2_naa_baltic"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "au_dp_first_transport_1947",
+      "type": "led_to",
+      "note": "The NAA describes the July 1947 IRO agreement and then the first Baltic refugee voyage under it.",
+      "sources": [
+        "src_au2_naa_baltic"
+      ]
+    }
+  ],
+  "place": "Australia",
+  "dateNote": "Month only, from the NAA blog.",
+  "tags": [
+    "migration",
+    "displaced-persons",
+    "postwar"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-08"
+  }
+}

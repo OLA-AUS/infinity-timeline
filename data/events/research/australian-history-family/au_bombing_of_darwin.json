@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_bombing_of_darwin",
+  "title": "Bombing of Darwin",
+  "summary": "On 19 February 1942 Japanese forces made two air raids on Darwin, the first attack on mainland Australia: 188 aircraft launched from four carriers, then a second raid by 54 land-based bombers. The NAA fact sheet says the raids killed 235 people and wounded 300 to 400, while the AWM says the official historians concluded 'about 243' had died and puts the toll at about 250.",
+  "field": "politics",
+  "date": {
+    "earliest": 1942.134247,
+    "latest": 1942.136986,
+    "best": 1942.135616,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_au_naa_fs195_darwin",
+      "src_au_awm_darwin_stanley"
+    ]
+  },
+  "topicIds": [],
+  "place": "Darwin, Northern Territory",
+  "dateNote": "Single day of the first two raids. The NAA says raids on the Top End continued until November 1943. The AWM rejects a claimed 1,024 dead as unsubstantiated.",
+  "tags": [
+    "WWII",
+    "Darwin",
+    "air raid",
+    "home front"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-07"
+  }
+}

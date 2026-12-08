@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b2c_yemen_gcc_deal_signed_2011",
+  "title": "Saleh signs GCC transition deal in Riyadh",
+  "summary": "Yemeni President Ali Abdullah Saleh signed the Gulf Cooperation Council-brokered accord in Riyadh, shifting power to Vice President Abd Rabbu Mansour Hadi within 30 days, with immunity from prosecution and early presidential elections within 90 days. Protest organizer Walid al-Ammar criticized it as a pact between parties that ignored protesters' demands.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.893151,
+    "latest": 2011.89589,
+    "best": 2011.894521,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_b2c_npr_yemen_deal"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "b2c_hadi_sworn_in_2012",
+      "type": "led_to",
+      "note": "CSMonitor: Hadi took office under the transition agreement brokered by the Gulf Cooperation Council.",
+      "sources": [
+        "src_b2c_csm_hadi",
+        "src_b2c_npr_yemen_deal"
+      ]
+    }
+  ],
+  "place": "Riyadh, Saudi Arabia",
+  "dateNote": "NPR article dated 23 November 2011 says Saleh signed on Wednesday at a ceremony in Riyadh.",
+  "tags": [
+    "yemen",
+    "gcc-initiative",
+    "saleh",
+    "hadi",
+    "immunity"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-07"
+  }
+}

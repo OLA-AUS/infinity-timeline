@@ -1,0 +1,165 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "au_topic_stolen_generations",
+  "title": "Stolen Generations: policy and characterisation",
+  "question": "What were the child removal policies and how should they be characterised?",
+  "summary": "HREOC's 1997 report traced protection laws and the 1937 absorption resolution, and estimated that one in three to one in ten Indigenous children were removed between about 1910 and 1970. In 1997 John Howard expressed personal sorrow but said the report would be scrutinised. In 2009 Keith Windschuttle argued that removals were mainly for welfare and put the total at about 8250, and reviewer Dean Ashenden called his conclusions half-truths. Parliament apologised in 2008.",
+  "eventIds": [
+    "au_native_welfare_conference_1937",
+    "au_bth_report_tabled",
+    "au_national_apology_2008"
+  ],
+  "claims": [
+    {
+      "id": "au_claim_hreoc_one_in_three",
+      "text": "Between one in three and one in ten Indigenous children were forcibly removed from their families and communities from about 1910 until 1970.",
+      "claimant": {
+        "id": "claimant_human_rights_and_equal_opportunity_commission",
+        "name": "Human Rights and Equal Opportunity Commission",
+        "kind": "institution",
+        "description": "Australian statutory human rights body (now the Australian Human Rights Commission) that ran the National Inquiry",
+        "source": "src_au2_bth_ch2"
+      },
+      "madeAt": 1997,
+      "steelman": "The estimate draws on several independent methods: Read's count of 5,625 NSW removals from official records, Hunter's Kimberley survey, Kamien's Bourke survey (one in three), McKendrick's 30 per cent, and the 1994 ABS figure of 10 per cent for people aged 25 and over.",
+      "falsifiableBy": "Reconstructed national removal records or representative surveys showing a removal share outside the one-in-ten to one-in-three range for 1910-1970.",
+      "evidence": [
+        {
+          "id": "au_claim_hreoc_one_in_three_ev1",
+          "sourceId": "src_au2_bth_ch2",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "Quote: 'Nationally we can conclude with confidence that between one in three and one in ten Indigenous children were forcibly removed'. (Chapter 2, section 'Estimating the numbers removed', final paragraph)"
+        },
+        {
+          "id": "au_claim_hreoc_one_in_three_ev2",
+          "sourceId": "src_au2_bth_ch2",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "The report itself says it is not possible to state numbers 'with any precision' because many records did not survive. (Chapter 2, 'Estimating the numbers removed', opening paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "au_claim_howard_sorrow_scrutiny",
+      "parentClaimId": "au_claim_hreoc_one_in_three",
+      "stance": "refines",
+      "text": "Past injustices to Indigenous Australians should be acknowledged with personal sorrow, but the HREOC report must be scrutinised and Australian history not portrayed as little more than a disgraceful record.",
+      "claimant": {
+        "id": "claimant_john_howard",
+        "name": "John Howard",
+        "kind": "person",
+        "description": "Prime Minister of Australia 1996-2007",
+        "source": "src_au2_howard_1997"
+      },
+      "madeAt": 1997,
+      "steelman": "Howard acknowledged treatment of Indigenous Australians as 'the most blemished chapter in our history' and expressed sorrow. He argued that reconciliation should target practical disadvantage in health, housing, education and employment rather than rest 'solely on a sense of national guilt and shame'.",
+      "falsifiableBy": "Evidence that the report's findings were accepted or rejected without analysis, or that a policy based on national apology improved Indigenous outcomes more than practical programmes did.",
+      "evidence": [
+        {
+          "id": "au_claim_howard_sorrow_scrutiny_ev1",
+          "sourceId": "src_au2_howard_1997",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Quote: 'It will neither be uncritically accepted nor summarily swept aside.' He adds that he feels 'deep sorrow' personally. (Transcript 10361, paragraphs on the HREOC report)"
+        },
+        {
+          "id": "au_claim_howard_sorrow_scrutiny_ev2",
+          "sourceId": "src_au2_nma_apology",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The NMA notes that by 2001 all states and territories had apologised and 'Only the Australian Government, under John Howard, demurred.' (Section 'First apologies')"
+        }
+      ]
+    },
+    {
+      "id": "au_claim_windschuttle_no_sg",
+      "parentClaimId": "au_claim_hreoc_one_in_three",
+      "stance": "opposes",
+      "text": "There were no Stolen Generations: few Aboriginal children were forcibly removed, most removals were for welfare rather than race, and the total was about 8250.",
+      "claimant": {
+        "id": "claimant_keith_windschuttle",
+        "name": "Keith Windschuttle",
+        "kind": "person",
+        "description": "Australian historian and Quadrant editor; author of The Fabrication of Aboriginal History Vol. 3 (2009)",
+        "source": "src_au2_ashenden_2010"
+      },
+      "madeAt": 2010,
+      "steelman": "As summarised by a critical reviewer, Windschuttle's 600+ page book, with more than 1500 footnotes, argues from the records that removals of 'half-caste' children answered specific welfare vulnerabilities. He relies on the Cubillo case, where the court found the policies were motivated by welfare rather than racial obliteration.",
+      "falsifiableBy": "Archival evidence of removal numbers far above about 8250, or documents showing removals ordered on race without findings of neglect.",
+      "evidence": [
+        {
+          "id": "au_claim_windschuttle_no_sg_ev1",
+          "sourceId": "src_au2_ashenden_2010",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Ashenden reports Windschuttle's argument that most removals were 'on the ground not of race but of welfare' and that 'the real total was about 8250'. (Paragraphs 4-5 of the review)"
+        },
+        {
+          "id": "au_claim_windschuttle_no_sg_ev2",
+          "sourceId": "src_au2_bth_ch2",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "HREOC says protection legislation let officials 'simply order the removal' of an Indigenous child without proving neglect to a court. (Chapter 2, 'Merging and absorption')"
+        }
+      ]
+    },
+    {
+      "id": "au_claim_ashenden_halftruths",
+      "parentClaimId": "au_claim_windschuttle_no_sg",
+      "stance": "opposes",
+      "text": "Windschuttle's conclusions are half-truths reached by selecting only evidence that can disprove a narrowly framed charge.",
+      "claimant": {
+        "id": "claimant_dean_ashenden",
+        "name": "Dean Ashenden",
+        "kind": "person",
+        "description": "Australian writer and reviewer for Inside Story",
+        "source": "src_au2_ashenden_2010"
+      },
+      "madeAt": 2010,
+      "steelman": "Ashenden argues that Windschuttle's method is forensic rather than historical: he frames a tight accusation, selects only events and evidence that can rebut it, and then generalises to national character. He also concedes that Windschuttle is not 'completely wrong about everything'.",
+      "falsifiableBy": "A demonstration that Windschuttle's book engages fully with the contrary evidence it is accused of omitting.",
+      "evidence": [
+        {
+          "id": "au_claim_ashenden_halftruths_ev1",
+          "sourceId": "src_au2_ashenden_2010",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Quote: 'These conclusions, in my view, represent half-truths, contrived and disingenuous'. (Paragraphs 6-7 of the review)"
+        }
+      ]
+    },
+    {
+      "id": "au_claim_rudd_apology",
+      "parentClaimId": "au_claim_hreoc_one_in_three",
+      "stance": "supports",
+      "text": "Successive Parliaments and governments inflicted profound grief, suffering and loss through laws and policies of removing Aboriginal and Torres Strait Islander children, warranting a formal apology.",
+      "claimant": {
+        "id": "claimant_kevin_rudd",
+        "name": "Kevin Rudd",
+        "kind": "person",
+        "description": "Prime Minister of Australia 2007-2010 and 2013",
+        "source": "src_au2_nma_apology"
+      },
+      "madeAt": 2025,
+      "steelman": "The apology followed the Bringing Them Home recommendations five and six and apologies from every state and territory by 2001. Social Justice Commissioner Tom Calma said parliament had thereby acknowledged the existence and impacts of forcible removal.",
+      "falsifiableBy": "Evidence that the removals were not the product of parliamentary laws and government policies.",
+      "evidence": [
+        {
+          "id": "au_claim_rudd_apology_ev1",
+          "sourceId": "src_au2_nma_apology",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Quote: 'We apologise especially for the removal of Aboriginal and Torres Strait Islander children from their families, their communities and their country.' madeAt is the NMA page year (2025); the speech was 2008. (Quoted text under 'Prime Minister Kevin Rudd, 13 February 2008')"
+        },
+        {
+          "id": "au_claim_rudd_apology_ev2",
+          "sourceId": "src_au2_bth_ch2",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "By 1911 the NT and every state except Tasmania had protectionist legislation, in some places making the Chief Protector legal guardian of all Aboriginal children. (Chapter 2, 'Protection and segregation')"
+        }
+      ]
+    }
+  ]
+}

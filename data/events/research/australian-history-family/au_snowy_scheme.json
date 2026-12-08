@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_snowy_scheme",
+  "title": "Snowy Mountains Hydro-Electric Scheme built",
+  "summary": "Construction began on 17 October 1949 when Governor-General McKell, Prime Minister Chifley and William Hudson fired the first blast at Adaminaby, and the NMA says more than 100,000 people from 32 countries worked for the authority, peaking at 7,300 in 1959. The scheme was officially opened in 1972, work continued until 1974, and 121 men were killed.",
+  "field": "technology",
+  "date": {
+    "earliest": 1949.791781,
+    "latest": 1949.794521,
+    "best": 1949.793151,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_au2_nma_snowy"
+    ]
+  },
+  "end": {
+    "earliest": 1974,
+    "latest": 1975,
+    "best": 1974.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_au2_nma_snowy"
+    ]
+  },
+  "topicIds": [],
+  "place": "Snowy Mountains, New South Wales",
+  "dateNote": "The NMA intro says 'more than 30 nations' made up about 65 per cent of the workforce; its body says 32 countries and two-thirds from overseas. Both are given as stated.",
+  "tags": [
+    "migration",
+    "engineering",
+    "hydro"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-08"
+  }
+}

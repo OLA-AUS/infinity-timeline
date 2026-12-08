@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_mabo_decision",
+  "title": "High Court decides Mabo v Queensland (No 2)",
+  "summary": "On 3 June 1992 six of the seven High Court judges agreed that the Meriam people held traditional ownership of Mer (Murray Island), and the court held that native title existed for all Indigenous people. The NMA says the decision rendered terra nullius a legal fiction and led to the Native Title Act 1993.",
+  "field": "politics",
+  "date": {
+    "earliest": 1992.420765,
+    "latest": 1992.423497,
+    "best": 1992.422131,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_au2_nma_mabo"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "au_native_title_act_1993",
+      "type": "led_to",
+      "note": "NMA: 'The decision led to the passing of the Native Title Act 1993'.",
+      "sources": [
+        "src_au2_nma_mabo"
+      ]
+    }
+  ],
+  "place": "Canberra, Australia",
+  "dateNote": "The case was lodged in May 1982 and Mabo No. 1 was decided in December 1988 (NMA).",
+  "tags": [
+    "land-rights",
+    "native-title",
+    "high-court"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-08",
+    "qid": "Q1501525",
+    "manualEdits": true
+  }
+}

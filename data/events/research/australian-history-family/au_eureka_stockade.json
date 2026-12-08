@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_eureka_stockade",
+  "title": "Eureka Stockade",
+  "summary": "Early on Sunday 3 December 1854, troops and police attacked the stockade miners had built at the Eureka diggings in Ballarat after raising the Southern Cross flag on 29 November in protest at the goldfields administration. The NMA says at least 22 miners and five soldiers were killed (its video note says five or six soldiers), and that 113 miners were arrested, 13 of whom were tried by jury and released.",
+  "field": "politics",
+  "date": {
+    "earliest": 1854.920548,
+    "latest": 1854.923288,
+    "best": 1854.921918,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_au_nma_eureka",
+      "src_au_nma_gold_rushes"
+    ]
+  },
+  "topicIds": [],
+  "place": "Eureka diggings, Ballarat, Victoria",
+  "dateNote": "Assault date per NMA; the flag was raised on 29 November 1854 and the stockade was built in the days after.",
+  "tags": [
+    "gold rush",
+    "Eureka",
+    "rebellion",
+    "democracy",
+    "Peter Lalor"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-07"
+  }
+}

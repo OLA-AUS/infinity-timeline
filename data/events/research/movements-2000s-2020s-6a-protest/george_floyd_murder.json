@@ -14,7 +14,9 @@
       "s_pew_2025"
     ]
   },
-  "topicIds": [],
+  "topicIds": [
+    "b2c_topic_mpd_federal_oversight"
+  ],
   "links": [
     {
       "to": "protests_2020_us",
@@ -31,6 +33,14 @@
       "note": "The trial concerned the 25 May 2020 arrest in which Floyd died.",
       "sources": [
         "src_wapo_chauvin_verdict_2021"
+      ]
+    },
+    {
+      "to": "b2c_doj_mpd_findings_2023",
+      "type": "led_to",
+      "note": "KSTP: the two-year DOJ investigation was launched after the murder of George Floyd.",
+      "sources": [
+        "src_b2c_kstp_decree_dismissed"
       ]
     }
   ],

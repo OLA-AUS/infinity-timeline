@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b2c_bahrain_uprising_begins_2011",
+  "title": "Bahrain uprising begins",
+  "summary": "Shia Muslim-led protests demanding democratic change began in Bahrain on 14 February 2011, with protesters inspired by the uprisings that toppled the leaders of Egypt and Tunisia. The Pearl roundabout in Manama became the focal point of weeks of protests.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.120548,
+    "latest": 2011.123288,
+    "best": 2011.121918,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_b2c_aljazeera_bici",
+      "src_b2c_nbc_saudi_troops",
+      "src_b2c_npr_yemen_deal"
+    ]
+  },
+  "topicIds": [
+    "b2c_topic_bahrain_gcc_intervention"
+  ],
+  "links": [
+    {
+      "to": "b2c_gcc_forces_enter_bahrain_2011",
+      "type": "led_to",
+      "note": "Bahrain said it asked Gulf troops for support after a month of protests; the troops arrived a day after protesters overran police and blocked roads.",
+      "sources": [
+        "src_b2c_nbc_saudi_troops"
+      ]
+    }
+  ],
+  "place": "Manama, Bahrain",
+  "dateNote": "Al Jazeera's video caption says unrest rocked Bahrain between 14 February and 18 March; NPR says the inquiry's study covered 14 February to 30 March.",
+  "tags": [
+    "bahrain",
+    "arab-spring",
+    "pearl-roundabout",
+    "protest"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-07"
+  }
+}

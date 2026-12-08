@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_first_fleet_sydney_cove",
+  "title": "First Fleet establishes convict settlement at Sydney Cove",
+  "summary": "The First Fleet of 11 ships, commanded by Captain Arthur Phillip, set up a convict settlement at Sydney Cove (now Circular Quay) on 26 January 1788, the beginning of European colonisation and of convict transportation to Australia. Its arrival immediately affected the Eora nation, the traditional Aboriginal owners of the Sydney area.",
+  "field": "politics",
+  "date": {
+    "earliest": 1788.068306,
+    "latest": 1788.071038,
+    "best": 1788.069672,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_au_nma_first_fleet_dc"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "au_transportation_nsw",
+      "type": "led_to",
+      "note": "NMA: the First Fleet was the beginning of convict transportation and was followed by many other fleets of convict ships.",
+      "sources": [
+        "src_au_nma_first_fleet_dc"
+      ]
+    },
+    {
+      "to": "au_transportation_vdl",
+      "type": "led_to",
+      "note": "Libraries Tasmania: the first VDL convicts came from NSW on the Calcutta in 1803, and until 1812 all came via NSW.",
+      "sources": [
+        "src_au_libtas_convict_life"
+      ]
+    }
+  ],
+  "place": "Sydney Cove (now Circular Quay), Port Jackson, New South Wales",
+  "dateNote": "Day as given by the NMA Digital Classroom page.",
+  "tags": [
+    "convicts",
+    "colonisation",
+    "First Fleet",
+    "Eora",
+    "New South Wales"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-07"
+  }
+}

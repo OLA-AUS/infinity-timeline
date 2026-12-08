@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_referendum_1967",
+  "title": "1967 referendum on Aboriginal people",
+  "summary": "On 27 May 1967 Australians voted to amend the Constitution so that Aboriginal and Torres Strait Islander peoples would be counted in the population and the Commonwealth could make laws for them. AIATSIS reports 90.77 per cent voted Yes, with a Yes majority in every state, and notes that the referendum did not give Aboriginal people the vote.",
+  "field": "politics",
+  "date": {
+    "earliest": 1967.4,
+    "latest": 1967.40274,
+    "best": 1967.40137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_au_aiatsis_1967",
+      "src_au_nma_federation"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "au_constitution_act_assent",
+      "type": "response_to",
+      "note": "NMA: the Constitution gave the federal government no power to make special laws for Indigenous people, a situation not rectified until the 1967 referendum.",
+      "sources": [
+        "src_au_nma_federation",
+        "src_au_aiatsis_1967"
+      ]
+    }
+  ],
+  "place": "Australia (national referendum)",
+  "dateNote": "Polling day per AIATSIS.",
+  "tags": [
+    "referendum",
+    "Aboriginal and Torres Strait Islander peoples",
+    "Constitution",
+    "civil rights"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-07"
+  }
+}

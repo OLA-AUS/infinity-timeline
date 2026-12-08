@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_conscription_referendum_1916",
+  "title": "First conscription referendum (plebiscite) rejected",
+  "summary": "Prime Minister Billy Hughes put a non-binding vote on compulsory overseas military service to the people on 28 October 1916, and it failed by a margin of 3.2 per cent according to the NMA. The Shrine of Remembrance gives 1,087,557 yes and 1,160,033 no votes.",
+  "field": "politics",
+  "date": {
+    "earliest": 1916.822404,
+    "latest": 1916.825137,
+    "best": 1916.82377,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_au2_nma_conscription",
+      "src_au2_shrine_lottery"
+    ]
+  },
+  "topicIds": [
+    "au_topic_conscription_ww1"
+  ],
+  "links": [
+    {
+      "to": "au_conscription_referendum_1917",
+      "type": "led_to",
+      "note": "After the 1916 defeat Hughes won an election on a promise not to introduce conscription without a further vote, and held the second referendum in December 1917.",
+      "sources": [
+        "src_au2_shrine_lottery",
+        "src_au2_nma_conscription"
+      ]
+    }
+  ],
+  "place": "Australia",
+  "dateNote": "Vote counts from the Shrine of Remembrance; the 3.2 per cent margin from the NMA. The NAA fact sheet blocked access and was not opened.",
+  "tags": [
+    "ww1",
+    "conscription",
+    "hughes"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-08",
+    "qid": "Q3454837",
+    "manualEdits": true
+  }
+}

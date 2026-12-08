@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_constitution_act_assent",
+  "title": "Royal Assent to the Commonwealth of Australia Constitution Act 1900 (UK)",
+  "summary": "Queen Victoria signed the Royal Commission of Assent to the Commonwealth of Australia Constitution Act 1900 (UK) on 9 July 1900, four days after the British Parliament passed it on 5 July. The NMA notes Western Australia voted on Federation only on 31 July 1900, after assent.",
+  "field": "politics",
+  "date": {
+    "earliest": 1900.517808,
+    "latest": 1900.520548,
+    "best": 1900.519178,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_au_aph_inauguration",
+      "src_au_nma_federation"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "au_federation_inauguration",
+      "type": "caused",
+      "note": "APH: on 17 September 1900 the Queen proclaimed that the Commonwealth would come into existence on 1 January 1901 under the Act.",
+      "sources": [
+        "src_au_aph_inauguration",
+        "src_au_nma_federation"
+      ]
+    }
+  ],
+  "place": "Windsor Castle, United Kingdom",
+  "dateNote": "Assent date per APH Art Collections story; NMA gives passage on 5 July and assent four days later.",
+  "tags": [
+    "Federation",
+    "Constitution",
+    "law"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-07"
+  }
+}

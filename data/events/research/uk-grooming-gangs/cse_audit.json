@@ -14,7 +14,8 @@
       "src_cse_audit",
       "src_cse_resp",
       "src_cse_cl",
-      "cse_src_h2_govuk_audit_page"
+      "cse_src_h2_govuk_audit_page",
+      "src_cse_h4_wales_foi"
     ]
   },
   "topicIds": [
@@ -29,5 +30,17 @@
     "bundle": "uk-grooming-gangs",
     "researchedAt": "2026-11-30",
     "manualEdits": true
-  }
+  },
+  "links": [
+    {
+      "to": "cse_h4_audit_correction_20250620",
+      "type": "led_to",
+      "note": "Error in published audit raised by Welsh Government, corrected four days after publication.",
+      "sources": [
+        "src_cse_h4_wales_foi",
+        "cse_src_h2_govuk_audit_page"
+      ]
+    }
+  ],
+  "dateNote": "The audit PDF was amended on 20 June 2025 at paragraph 1 on page 52 (gov.uk update history): the original sentence said health data had been sought from DHSC and the Government of Wales, and the Welsh Government says it was never asked (FOI ATISN 24842)."
 }
