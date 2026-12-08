@@ -20,7 +20,11 @@ export const S_MIN = yearToS(-3500);
 export const S_MAX = yearToS(2027);
 
 /** Gentle side-to-side meander of the river, so it doesn't look like a ruler. */
-export const riverX = (s: number) => Math.sin(s * 0.03) * 6;
+// The river's gentle sideways bends. A person's river (a family shown one life at a time) runs
+// straight instead: set by App while one is open.
+let straight = false;
+export const setRiverStraight = (on: boolean) => { straight = on; };
+export const riverX = (s: number) => (straight ? 0 : Math.sin(s * 0.03) * 6);
 
 /** Sideways offset of each field's lane from the river's centre line. */
 export const laneOffset = (field: Field) => (FIELDS.indexOf(field) - (FIELDS.length - 1) / 2) * 2.2;

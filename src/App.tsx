@@ -43,7 +43,9 @@ import { parsePid, pid, PERSONAL_PREFIX, updateSpace, votePersonal, withSpaces }
 import { useRiverLines } from './lib/useRiverLines';
 import { maxLines, visibleLines } from './lib/riverLines';
 import { LinesSheet } from './components/LinesSheet';
-import { familyLayout } from './lib/lifelines';
+import { LOCK_MARGIN, lockRange } from './lib/cameraAnchor';
+import { lineage, oldestAncestor, estimateBirths, personRiver, wholeFamilyRiver, withEstimates, type PersonRiver } from './lib/personRiver';
+import { setRiverStraight } from './lib/time';
 import { presetFor } from './lib/spacePresets';
 import { formatShort } from './lib/dates';
 import { clusterLabel, clusterRiver, clusterTheme, resultsDataset, resultYears, riverLabel, type ResultsRiver } from './lib/resultsRiver';
@@ -123,8 +125,31 @@ export default function App() {
   /** Set while asking "leaving the selected events?": the time the river was scrolled to. */
   const [leaving, setLeaving] = useState<number | null>(null);
   const focusSpace = personal.spaces.find((s) => s.id === laneFocus && !s.hidden);
-  // A family is drawn as lifelines; a diary is one line with every entry on it.
-  const family = useMemo(() => (focusSpace && !presetFor(focusSpace.kind).line ? familyLayout(focusSpace.people, focusSpace.events, new Date().getFullYear()) : null), [focusSpace]);
+  // A family is shown one person at a time (src/lib/personRiver.ts): their life down the middle,
+  // partners alongside, children branching off to dive into, or the whole family from them down.
+  // A diary is one line with every entry on it.
+  const isFamily = !!focusSpace && !presetFor(focusSpace.kind).line;
+  const [personView, setPersonView] = useState<{ spaceId: string; id: string; whole: boolean } | null>(null);
+  const familyStart = useMemo(
+    () => (isFamily ? oldestAncestor(focusSpace!.people, estimateBirths(focusSpace!.people, focusSpace!.events)) : null),
+    [isFamily, focusSpace],
+  );
+  const personId = isFamily ? (personView?.spaceId === focusSpace!.id && focusSpace!.people.some((p) => p.id === personView.id && !p.archived) ? personView.id : familyStart) : null;
+  const wholeFamily = !!personView?.whole && personView.id === personId;
+  const pr: PersonRiver | null = useMemo(() => {
+    if (!isFamily || !personId) return null;
+    const now = new Date().getFullYear();
+    return wholeFamily ? wholeFamilyRiver(focusSpace!.people, focusSpace!.events, personId, now) : personRiver(focusSpace!.people, focusSpace!.events, personId, now);
+  }, [isFamily, focusSpace, personId, wholeFamily]);
+  const family = pr?.layout ?? null;
+  /** The breadcrumb from the top of the tree down to the person shown. */
+  const personTrail = useMemo(() => (pr && personId ? lineage(focusSpace!.people, personId).map((id) => ({ id, name: focusSpace!.people.find((p) => p.id === id)?.name ?? 'Someone' })) : []), [pr, personId, focusSpace]);
+  const openPerson = useCallback((spaceId: string, id: string, whole = false) => {
+    setLaneFocus(spaceId);
+    setPersonView({ spaceId, id, whole });
+  }, []);
+  // A person's river runs straight: the gentle bends of the world river only got in the way.
+  setRiverStraight(!!pr);
   const lanes = useMemo(() => {
     const opts = { combine: true, maxLines: maxL };
     if (laneFocus === MINE && laneTags.length > 1) return laneLayout(laneTags, MINE, undefined, 0, false, shownFields, opts);
@@ -168,8 +193,21 @@ export default function App() {
   // What the river draws: only a search's results (on every line), or everything on the lines
   // that are showing. Hidden lines are still searched and still open in claim maps.
   const offRiver = useMemo(() => new Set<Field>(lines.prefs.order.filter((f) => !shownFields.includes(f))), [lines.prefs, shownFields]);
+  // On a person's river only that person's part of the family shows, with estimated births for
+  // anyone the tree has no date for (so they have a place, and a branch to tap).
+  const riverBase = useMemo(() => {
+    if (!pr || !focusSpace) return data;
+    const est = estimateBirths(focusSpace.people, focusSpace.events);
+    const view = {
+      ...focusSpace,
+      people: withEstimates(focusSpace.people, est).filter((p) => pr.people.has(p.id)),
+      events: focusSpace.events.filter((e) => pr.events.has(e.id)),
+    };
+    return withSpaces(withBulk, personal.spaces.map((sp) => (sp.id === focusSpace.id ? view : sp)));
+  }, [pr, focusSpace, data, withBulk, personal.spaces]);
   const riverData = useMemo(() => {
     if (resultsRiver) return resultsDataset(data, resultsRiver);
+    if (riverBase !== data) return riverBase;
     if (!offRiver.size) return data;
     const on = (x: { field: Field; space?: unknown }) => !!x.space || !offRiver.has(x.field);
     return { ...data, events: data.events.filter(on), entities: data.entities.filter(on) };
@@ -244,6 +282,16 @@ export default function App() {
   // dates. Going back to the world returns to the full river, unless you've moved on since.
   const focusStack = useRef<ViewStack | null>(null);
   useEffect(() => {
+    if (pr) {
+      // A person's river is locked to their years (whole family: from them to the last life).
+      const change = expandCluster(FULL_RIVER, [pr.window.start, pr.window.end]);
+      // About 1.5 river units a year (a busy decade fills about half a phone screen), at most 160.
+      const steps = change.stack.map((st, i) => (i === change.stack.length - 1 && st.window ? { ...st, window: { ...st.window, length: Math.max(40, Math.min(160, (pr.window.end - pr.window.start) * 1.5)) } } : st));
+      const next = { stack: steps, anchor: { at: pr.window.start } };
+      focusStack.current = next.stack;
+      apply(next);
+      return;
+    }
     if (!focusSpace) {
       if (focusStack.current && view.change.stack === focusStack.current) apply({ stack: FULL_RIVER, anchor: { camera: true } });
       focusStack.current = null;
@@ -258,7 +306,7 @@ export default function App() {
     const next = { ...change, anchor: { at: years[Math.floor(years.length / 2)] } };
     focusStack.current = next.stack;
     apply(next);
-  }, [focusSpace?.id]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [focusSpace?.id, personId, wholeFamily, pr?.window.start, pr?.window.end]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Scrolling past the open block opens the next (or previous) one, like Continue does:
   // 1830s → 1840s going forward, → 1820s going back. It goes by where the camera is heading
@@ -270,6 +318,15 @@ export default function App() {
   useEffect(() => {
     if (path || !window_) return;
     const at = scale.toYear(targetS);
+    if (pr && scale.window) {
+      // Locked to the person's years: the river stops near their start and end.
+      const [lo, hi] = lockRange(scale, pr.window, mobile ? LOCK_MARGIN.mobile : LOCK_MARGIN.desktop);
+      const s = Math.min(hi, Math.max(lo, targetS));
+      if (Math.abs(s - targetS) > 1e-6) {
+        setTargetS(s);
+        return;
+      }
+    }
     if (resultsRiver && riverWindow) {
       const margin = (riverWindow.end - riverWindow.start) * FOLLOW_MARGIN;
       const outside = at < riverWindow.start - margin || at > riverWindow.end + margin;
@@ -281,7 +338,7 @@ export default function App() {
       }
     }
     apply(followTarget(stack, at));
-  }, [targetS, stack, scale, window_, path, apply, resultsRiver, riverWindow, leaving, sFor]);
+  }, [targetS, stack, scale, window_, path, apply, resultsRiver, riverWindow, leaving, sFor, pr, mobile]);
 
   const selectedYear = () => {
     const ev = selected ? data.events.find((e) => e.id === selected) : undefined;
@@ -315,11 +372,18 @@ export default function App() {
 
   /** Fly to where an entity was born/founded (the "rabbit hole" jump). */
   const jumpToEntity = useCallback((id: string) => {
+    const local = parsePid(id);
+    const famSpace = local && personal.spaces.find((sp) => sp.id === local.spaceId && !presetFor(sp.kind).line);
+    if (famSpace && local && famSpace.people.some((p) => p.id === local.localId)) {
+      setPath(null);
+      openPerson(famSpace.id, local.localId); // a family member: their own river
+      return;
+    }
     const e = data.entities.find((x) => x.id === id);
     if (!e) return;
     setPath(null);
     flyTo(e.founded, id);
-  }, [data, flyTo]);
+  }, [data, flyTo, personal.spaces, openPerson]);
 
   // ---- Topic rivers ----
 
@@ -465,6 +529,18 @@ export default function App() {
       bulk.ensureTile(r.tile).then(() => setPendingPick(r));
       return;
     }
+    // Someone in a family river (or one of their events): open that person's river, where they
+    // and their branches are, rather than flying the full river to a date they may not have.
+    const local = parsePid(r.id);
+    const famSpace = local && personal.spaces.find((sp) => sp.id === local.spaceId && !presetFor(sp.kind).line);
+    if (famSpace && local) {
+      const who = r.kind === 'entity' ? local.localId : famSpace.events.find((e) => e.id === local.localId)?.peopleIds[0];
+      if (who && famSpace.people.some((p) => p.id === who)) {
+        openPerson(famSpace.id, who);
+        setHighlight(r.id);
+        return;
+      }
+    }
     if (r.kind === 'event') return flyToEvent(r.id);
     if (r.kind === 'entity') {
       jumpToEntity(r.id);
@@ -472,7 +548,7 @@ export default function App() {
       return;
     }
     openClaim(r.id, r.eventId!); // a claim: fly to its event, then open the map at the claim
-  }, [flyToEvent, jumpToEntity, openClaim, data, bulk, revealLine]);
+  }, [flyToEvent, jumpToEntity, openClaim, data, bulk, revealLine, personal.spaces, openPerson]);
 
   // Finish a pick once its tile has arrived and the item is on the river.
   const [pendingPick, setPendingPick] = useState<SearchResult | null>(null);
@@ -639,8 +715,16 @@ export default function App() {
         spaces={resultsRiver ? [] : laneTags}
         sideFocus={resultsRiver ? resultsSide : sideFocus}
         lanes={resultsRiver?.business ? businessLanes : resultsRiver ? plainLanes : lanes}
-        lifelines={family?.lines}
+        lifelines={resultsRiver ? undefined : family?.lines}
         onPickLane={(key) => setLaneFocus(key)}
+        branches={pr && !resultsRiver ? pr.branches.map((b, i) => ({ ...b, key: `${b.kind}-${b.personIds.join('+')}-${i}` })) : undefined}
+        onBranch={(b) => {
+          if (!focusSpace) return;
+          // Up goes to the parent on the bloodline (the one the breadcrumb follows).
+          const to = b.kind === 'parents' ? (personTrail.length > 1 ? personTrail[personTrail.length - 2].id : b.personIds[0]) : b.personIds[0];
+          openPerson(focusSpace.id, to);
+        }}
+        lockYears={pr && !resultsRiver ? pr.window : null}
       />
 
       {/* The main river's header: brand and the big date on one line, the scale bar under it,
@@ -702,6 +786,27 @@ export default function App() {
             <button className="results-chip" onClick={leaveResultsRiver} title="Back to the full river">
               <span>🌊 {riverLabel(resultsRiver)}</span> <b>✕ Close</b>
             </button>
+          )}
+          {pr && !resultsRiver && focusSpace && (
+            <div className="results-chip person-bar" role="navigation" aria-label="Whose river this is">
+              <span className="person-trail" ref={(el) => { if (el) el.scrollLeft = el.scrollWidth; /* the person shown is at the end */ }}>
+                {personTrail.map((t, i) => (
+                  <span key={t.id}>
+                    {i > 0 && <i>›</i>}
+                    {i < personTrail.length - 1 || wholeFamily ? (
+                      <button onClick={() => openPerson(focusSpace.id, t.id)}>{t.name}</button>
+                    ) : (
+                      <b className="here">{t.name}</b>
+                    )}
+                  </span>
+                ))}
+              </span>
+              {wholeFamily ? (
+                <button className="person-toggle" onClick={() => openPerson(focusSpace.id, personId!)} title="Back to just this person's river">↩ Just {personTrail[personTrail.length - 1]?.name.split(' ')[0]}</button>
+              ) : (
+                <button className="person-toggle" onClick={() => openPerson(focusSpace.id, personId!, true)} title="Everyone descended from this person, with their partners, in one river">🌳 Whole family from here</button>
+              )}
+            </div>
           )}
           {resultsRiver?.business && (
             <button className="results-chip biz-chip" onClick={leaveResultsRiver} title="Back to the main river">

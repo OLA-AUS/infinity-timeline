@@ -47,7 +47,7 @@ import { formatShort, formatYear } from '../lib/dates';
 import { resolveAllDates, resolveEventDate, type ResolvedDate } from '../lib/dateDispute';
 import { importanceMap, LOD_THRESHOLD } from '../lib/importance';
 import { FAN_ROW, fanPositions, fanRadius, overlapping, planKey, planScreen, type RiverPlan, type ScreenItem } from '../lib/cluster';
-import { anchorMoments, cameraFrame, cameraTime, dragAxis, easeOut, EXPAND_MS, flingDecay, groundPerPixel, meander, RIG, sidewaysPerPixel, transitionPose, type CameraPose } from '../lib/cameraAnchor';
+import { anchorMoments, cameraFrame, cameraTime, dragAxis, easeOut, EXPAND_MS, flingDecay, groundPerPixel, LOCK_MARGIN, lockRange, meander, RIG, sidewaysPerPixel, transitionPose, type CameraPose } from '../lib/cameraAnchor';
 import { blendScales, formatAtUnit, makeScale, windowTicks, type ScaleLevel, type TimeScale, type TimeWindow } from '../lib/timeScale';
 import { currentWindow, type ViewChange } from '../lib/viewStack';
 import { place, spanVisible, UncertaintySpan } from './RiverSpans';
@@ -102,6 +102,41 @@ interface Props {
   sideFocus: number | null;
   /** Tap a lane's floating name: a space id to focus it, or 'world' to go back to the main river. */
   onPickLane?: (key: string) => void;
+  /** On a person's river: the side-streams to tap (children, partners, parents). See src/lib/personRiver.ts. */
+  branches?: RiverBranch[];
+  onBranch?: (b: RiverBranch) => void;
+  /** The years the river is locked to (a person's river): travel stops at either end. */
+  lockYears?: { start: number; end: number } | null;
+}
+
+/** A tappable side-stream on a person's river, at a moment and a sideways slot (in threads). */
+export interface RiverBranch {
+  key: string;
+  kind: 'child' | 'partner' | 'parents';
+  year: number;
+  slot: number;
+  label: string;
+  detail?: string;
+  personIds: string[];
+}
+
+/**
+ * The side-streams of a person's river as labels you can tap: a child's name where their branch
+ * fades ("dive in"), a partner's name beside their thread, and "↑ parents" at the start of the life.
+ */
+function Branches({ scale, branches, onBranch }: { scale: TimeScale; branches: RiverBranch[]; onBranch?: (b: RiverBranch) => void }) {
+  return (
+    <group>
+      {branches.map((b) => (
+        <Html key={b.key} position={place(scale, b.year, b.slot * THREAD_SPACING, 0.3)} center={b.kind !== 'child'} distanceFactor={14} zIndexRange={[6, 5]}>
+          <button className={`branch-chip ${b.kind}`} onClick={() => onBranch?.(b)} title={b.kind === 'child' ? `Open ${b.label}'s river` : b.kind === 'parents' ? 'Up to their parents' : `Open ${b.label}'s river`}>
+            {b.kind === 'parents' ? '↑ ' : ''}{b.label}{b.kind === 'child' ? ' ›' : ''}
+            {b.detail && <small>{b.detail}</small>}
+          </button>
+        </Html>
+      ))}
+    </group>
+  );
 }
 
 /** Years that get a big faint label beside the full river. */
@@ -1210,9 +1245,10 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void; do
       <Stars radius={150} depth={60} count={3000} factor={4} fade speed={0.5} />
       <Lanes scale={display} layout={props.lanes} onPick={props.onPickLane} />
       {props.lifelines && <Lifelines scale={display} lines={props.lifelines} />}
+      {props.branches && <Branches scale={display} branches={props.branches} onBranch={props.onBranch} />}
       <Particles />
       <Ticks scale={display} />
-      <EndCaps scale={display} mobile={mobile} onContinue={props.onContinue} onCollapse={props.onCollapse} />
+      {!props.lockYears && <EndCaps scale={display} mobile={mobile} onContinue={props.onContinue} onCollapse={props.onCollapse} />}
 
       {plan.bubbles.map(({ id, showLabel, labelBelow }) => {
         const ev = byId.get(id);
@@ -1292,7 +1328,9 @@ export function River(props: Props) {
   useEffect(() => {
     const el = wrap.current;
     if (!el) return;
-    const clamp = (s: number) => Math.max(scale.sMin, Math.min(scale.sMax, s));
+    const lock = props.lockYears;
+    const [lo, hi] = lock ? lockRange(scale, lock, mobile ? LOCK_MARGIN.mobile : LOCK_MARGIN.desktop) : [scale.sMin, scale.sMax];
+    const clamp = (s: number) => Math.max(lo, Math.min(hi, s));
     const typing = (t: EventTarget | null) => t instanceof HTMLElement && (t.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(t.tagName));
     const onWheel = (e: WheelEvent) => {
       if (fanOpen.current) return; // let the event list scroll instead
@@ -1384,10 +1422,10 @@ export function River(props: Props) {
       window.removeEventListener('pointercancel', up);
       window.removeEventListener('keydown', key);
     };
-  }, [setTargetS, mobile, scale]);
+  }, [setTargetS, mobile, scale, props.lockYears]);
 
   return (
-    <div ref={wrap} className="river" style={{ touchAction: 'none' }}>
+    <div ref={wrap} className={`river ${props.lockYears ? 'person-river' : ''}`} style={{ touchAction: 'none' }}>
       <Canvas camera={{ fov: mobile ? 70 : 60, near: 0.1, far: 400 }} dpr={mobile ? [1, 1.5] : [1, 2]} onPointerMissed={(e) => { const p = pressAt.current; if (!p || Math.hypot(e.clientX - p.x, e.clientY - p.y) <= TAP_SLOP) dotTap.current?.(e); }}>
         {props.topic ? <TopicScene {...props.topic} /> : <Scene {...props} fan={fan} setFan={setFan} dotTap={dotTap} pan={pan} />}
       </Canvas>

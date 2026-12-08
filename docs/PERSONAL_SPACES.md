@@ -156,6 +156,19 @@ Spec and status: [specs/gedcom-photos-import.md](specs/gedcom-photos-import.md).
 - **Colour:** threads are coloured by family name, oldest family first ("née" names count). A family that marries in arrives in its own colour.
 - **Open ends:** with no death date and not marked living, a life is drawn for 75 years and fades out.
 
+### Rivers in rivers: one person at a time
+
+A family river opens on one person's river (`src/lib/personRiver.ts`, pure and tested; wired up in App.tsx):
+
+- **Where it starts:** the founder at the top of the tree, someone with no parents recorded and the most descendants (`oldestAncestor`).
+- **A person's river:** their life down the middle, locked to their years (`lockYears` in River: travel stops near each end; no Continue or Collapse caps), with their own events on it. The river runs straight (`setRiverStraight` in time.ts) and the window is shorter than a usual period (`TimeWindow.length`, about 1.5 units a year), so a busy decade fills about half a phone screen.
+- **Partners** join on the left from the wedding until a divorce or a death parts them; partners who were never together at the same time share a column. Their names are tappable.
+- **Children** branch off on the right at their birth as short, fading side-streams, with a tappable label: their name and "N children · M descendants". Tapping dives into that child's river, which becomes the main stream.
+- **Up:** "↑ <parents>" sits at the start of the life; it goes to the parent on the bloodline.
+- **The bar under the search bar** shows the way down from the top of the tree (`lineage`), each name tappable, and **🌳 Whole family from here**: everyone descended from the current person, with their partners, as lifelines (`wholeFamilyRiver`), until **↩ Just <name>**.
+- **People with no dates** (often the living, or anyone a family book only names) get a birth year estimated from their own earliest event, else their parents (a generation later, undated brothers and sisters a couple of years apart), else their children, else a partner (`estimateBirths`). The estimate is shown as "born about 1991, estimated" and is never saved into the tree.
+- **Search:** picking a family member, or one of their events, opens that person's river instead of flying the full river to a date they may not have.
+
 **Focus view** (`src/lib/laneLayout.ts`, pure and tested): tap a space's chip, or its floating name on the river, and that space becomes the whole river, drawn as lifelines.
 
 - The world river shrinks to a single line on the far left.

@@ -824,3 +824,22 @@ button.badge { cursor: pointer; min-height: 0; }
   .family-tools { grid-template-columns: repeat(2, 1fr); }
   .suggest-list li, .check-list li, .review-list li { flex-direction: column; }
 }
+
+/* A person's river (src/lib/personRiver.ts): who you're looking at, the way down from the top of
+   the tree, and the whole-family switch, under the search bar. Children and partners are tappable
+   names on the river itself. */
+.person-bar { justify-content: space-between; }
+.person-trail { display: flex; align-items: center; gap: 2px; overflow-x: auto; white-space: nowrap; scrollbar-width: none; min-width: 0; }
+.person-trail::-webkit-scrollbar { display: none; }
+.person-trail > span { overflow: visible; flex: none; }
+.person-trail i { color: var(--muted); font-style: normal; margin: 0 4px; }
+.person-trail button { background: none; border: 0; color: #9fc3ff; padding: 4px 2px; font: inherit; cursor: pointer; }
+.person-trail .here { color: #fff; }
+.person-toggle { flex: none; background: #5cc8ff22; color: #fff; border: 1px solid #5cc8ff55; border-radius: 8px; padding: 4px 10px; font: inherit; cursor: pointer; }
+.branch-chip { display: flex; flex-direction: column; align-items: flex-start; white-space: nowrap; font: inherit; font-size: 15px; color: #fff; background: #0b1020e6; border: 1px solid #ffffff55; border-radius: 10px; padding: 5px 10px; cursor: pointer; transform: translateX(8px); }
+.branch-chip small { color: var(--muted); font-size: 12px; }
+/* On a person's river there are only a few labels at a time, so they can be bigger and easier to read. */
+.person-river .ev-label.personal { font-size: 15px; }
+.branch-chip.child { border-color: #7ee0b0aa; }
+.branch-chip.partner { border-color: #ff8fb1aa; transform: translateX(-100%) translateX(-8px); }
+.branch-chip.parents { border-color: #9fc3ffaa; transform: translateY(70%); }

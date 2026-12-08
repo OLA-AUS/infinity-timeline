@@ -66,6 +66,22 @@ export function dragAxis(dx: number, dy: number, slop = 8): 'x' | 'y' | null {
 }
 
 /**
+ * Where the camera's followed point may go on a river locked to some years (a person's river).
+ * On phones the followed point is the middle of the screen, so it stops `margin` units inside
+ * each end: the start of the life sits near the bottom of the screen and the end near the top,
+ * instead of half the screen showing the dark water before they were born. A span shorter than
+ * a screen is simply centred.
+ */
+export function lockRange(scale: TimeScale, years: { start: number; end: number }, margin: number): [number, number] {
+  const lo = Math.max(scale.sMin, scale.toS(years.start));
+  const hi = Math.min(scale.sMax, scale.toS(years.end));
+  if (hi - lo <= 2 * margin) return [(lo + hi) / 2, (lo + hi) / 2];
+  return [lo + margin, hi - margin];
+}
+/** How far inside each end the phone camera stops (clear of the header above and the legend below). */
+export const LOCK_MARGIN = { mobile: 6, desktop: 0 };
+
+/**
  * A flick keeps the river moving after your finger lifts, slowing smoothly to a stop.
  * `velocity` is in scale units per millisecond; returns the new velocity after `dt` ms.
  */

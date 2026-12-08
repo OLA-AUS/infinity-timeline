@@ -2,7 +2,7 @@
 // on its anchor, and nested expand / collapse keep the camera at the right moment.
 import { describe, expect, it } from 'vitest';
 import { ymdToYear } from './dates';
-import { anchorMoments, cameraFrame, cameraTime, easeOut, RIG, transitionPose, type CameraPose, groundPerPixel, flingDecay, dragAxis, sidewaysPerPixel } from './cameraAnchor';
+import { anchorMoments, cameraFrame, cameraTime, easeOut, RIG, transitionPose, type CameraPose, groundPerPixel, flingDecay, dragAxis, sidewaysPerPixel, lockRange } from './cameraAnchor';
 import { blendScales, makeScale, type TimeScale } from './timeScale';
 import { chooseLevel, collapse, continueWindow, expandCluster, FULL_RIVER, type ViewChange } from './viewStack';
 
@@ -120,5 +120,18 @@ describe('sideways panning', () => {
   it('pans about one pixel of lanes per pixel of drag', () => {
     // At the point the phone camera looks at, the screen's height spans about 24 units.
     expect(sidewaysPerPixel(RIG.mobile, 70, 600) * 600).toBeCloseTo(24.1, 0);
+  });
+});
+
+describe('lockRange', () => {
+  const sc = makeScale({ level: 'period', start: 1900, end: 1980, tick: 'years', length: 56 });
+  it('keeps the camera a little inside each end of a locked life', () => {
+    const [lo, hi] = lockRange(sc, { start: 1900, end: 1980 }, 10);
+    expect(lo).toBeCloseTo(sc.toS(1900) + 10);
+    expect(hi).toBeCloseTo(sc.toS(1980) - 10);
+  });
+  it('centres a life shorter than a screen', () => {
+    const [lo, hi] = lockRange(sc, { start: 1900, end: 1910 }, 10);
+    expect(lo).toBe(hi);
   });
 });

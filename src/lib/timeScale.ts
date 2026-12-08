@@ -35,6 +35,9 @@ export interface TimeWindow {
   start: Year; // inclusive
   end: Year; // exclusive
   tick: TickUnit;
+  /** How long the window is on the river, if not the usual WINDOW_LENGTH (a person's river is
+   *  shorter, so a whole life fits in a couple of screens). */
+  length?: number;
 }
 
 /** How long a window is on the river, in world units (≈ a few screens of travel). */
@@ -108,7 +111,7 @@ export function makeScale(window: TimeWindow | null): TimeScale {
   }
   const { start: a, end: b } = window;
   const c = OUTSIDE_SQUEEZE;
-  const L = WINDOW_LENGTH;
+  const L = window.length ?? WINDOW_LENGTH;
   const bA = yearToS(a);
   const bB = yearToS(b);
   const s0 = c * bA; // where the window begins on the river
