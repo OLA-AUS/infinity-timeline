@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b2c_gcc_forces_enter_bahrain_2011",
+  "title": "GCC Peninsula Shield forces enter Bahrain",
+  "summary": "About 1,000 Saudi soldiers entered Bahrain as part of a Gulf Cooperation Council force to guard government installations, the UAE said it sent 500 police, and Bahrain said it had asked for support under a GCC defence pact. Opposition groups including Wefaq called the move a blatant occupation.",
+  "field": "politics",
+  "date": {
+    "earliest": 2011.19726,
+    "latest": 2011.2,
+    "best": 2011.19863,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_b2c_nbc_saudi_troops",
+      "src_b2c_aljazeera_bici"
+    ]
+  },
+  "topicIds": [
+    "b2c_topic_bahrain_gcc_intervention"
+  ],
+  "place": "Bahrain (via the King Fahd causeway from Saudi Arabia)",
+  "dateNote": "The Reuters report on NBC says the troops entered 'on Monday', the day after the protesters' barricades captioned Sunday, March 13, 2011; that Monday was 14 March 2011. Al Jazeera separately describes 'some 1,000 Gulf troops'.",
+  "tags": [
+    "bahrain",
+    "gcc",
+    "peninsula-shield",
+    "saudi-arabia",
+    "uae"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-07"
+  }
+}

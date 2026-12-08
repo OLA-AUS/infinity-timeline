@@ -113,6 +113,13 @@
           "direction": "for",
           "relevance": 0.3,
           "note": "Afzal to MPs (13 Nov 2012, Q202): 'The vast majority of it takes place with white males being involved.' An unquantified prosecutor's assertion with no dataset cited."
+        },
+        {
+          "id": "cse_claim_national_ev5",
+          "sourceId": "src_cse_h4_hc68",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Cites CEOP's 2011 assessment as finding no consistent patterns connected to culture or ethnicity in offender profiles. (para 10, p. 6)"
         }
       ]
     },
@@ -297,6 +304,38 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "Mail on Sunday clarified the claim referred to Rotherham, Rochdale and Telford; Home Office 2020 found offenders 'most commonly white'. (body)"
+        }
+      ]
+    },
+    {
+      "id": "cse_h4_claim_csacentre_defendants",
+      "parentClaimId": "cse_claim_national",
+      "stance": "refines",
+      "text": "The CSA Centre reports that for defendants proceeded against for all child sexual abuse offences in 2023, ethnicity was recorded in 69% of cases and, where recorded, nine in ten were White.",
+      "claimant": {
+        "id": "claimant_centre_of_expertise_on_child_sexual_abuse_stephanie_kewley_k",
+        "name": "Centre of expertise on child sexual abuse (Stephanie Kewley, Kairika Karsna)",
+        "kind": "institution",
+        "description": "Home Office-funded research centre hosted by Barnardo's",
+        "source": "src_cse_csa23"
+      },
+      "madeAt": 2025,
+      "steelman": "National court data, collected to agreed definitions, show White defendants predominate where ethnicity is recorded across all child sexual abuse prosecutions.",
+      "falsifiableBy": "Complete ethnicity recording, or data limited to group-based CSE defendants, showing a different distribution. The figure covers all CSA, not group-based cases, and 31% are unrecorded.",
+      "evidence": [
+        {
+          "id": "cse_h4_claim_csacentre_defendants_ev1",
+          "sourceId": "src_cse_csa23",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "States 69% recording and nine in ten White where recorded; White British over-represented versus population. Counts defendants proceeded against, not convictions. (Executive summary, Court proceedings, p.8)"
+        },
+        {
+          "id": "cse_h4_claim_csacentre_defendants_ev2",
+          "sourceId": "src_cse_csa23",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Authors' own caveat: agency data 'cannot be the basis for understanding the nature or the scale' of child sexual abuse. (Introduction, p.10-11)"
         }
       ]
     }

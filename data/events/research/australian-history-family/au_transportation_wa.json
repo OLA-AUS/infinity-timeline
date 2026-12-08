@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_transportation_wa",
+  "title": "Convict transportation to Western Australia",
+  "summary": "After London authorised Western Australia's conversion into a penal colony in May 1849, adult male convicts arrived from 1850 and built infrastructure including the Albany-Perth road, Fremantle Bridge and Fremantle Prison. Libraries Tasmania puts the number sent to the Swan River Settlement between 1850 and 1868 at just under 10,000.",
+  "field": "politics",
+  "date": {
+    "earliest": 1850,
+    "latest": 1851,
+    "best": 1850.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_au_nma_convict_ends",
+      "src_au_nma_convict_ends_dc",
+      "src_au_libtas_convict_life"
+    ]
+  },
+  "end": {
+    "earliest": 1868.021858,
+    "latest": 1868.02459,
+    "best": 1868.023224,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_au_nma_convict_ends",
+      "src_au_nma_convict_ends_dc",
+      "src_au_libtas_convict_life"
+    ]
+  },
+  "topicIds": [],
+  "place": "Western Australia (Swan River Colony, Fremantle)",
+  "dateNote": "Start year 1850 per NMA; ends with the Hougoumont's arrival on 9 January 1868 (NMA).",
+  "tags": [
+    "convicts",
+    "transportation",
+    "Western Australia",
+    "Fremantle"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-07"
+  }
+}

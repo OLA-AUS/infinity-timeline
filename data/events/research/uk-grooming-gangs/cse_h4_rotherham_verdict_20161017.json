@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_h4_rotherham_verdict_20161017",
+  "title": "Eight men convicted at Sheffield Crown Court in Rotherham abuse trial",
+  "summary": "Eight men, with Sageer Hussain named as ringleader, were convicted at Sheffield Crown Court of offences including rape and indecent assault against three girls in Rotherham between 1999 and 2003. Sentencing was set for 4 November 2016.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.79235,
+    "latest": 2016.795082,
+    "best": 2016.793716,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cse_h4_rayo_2016",
+      "cse_src_itv_20161104"
+    ]
+  },
+  "topicIds": [],
+  "place": "Sheffield, England",
+  "dateNote": "Verdict date from Greatest Hits Radio, published 17 Oct 2016; South Yorkshire Police led the case. No opened major outlet names it Operation Clover.",
+  "tags": [
+    "rotherham",
+    "trial",
+    "south_yorkshire_police"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-12-08"
+  },
+  "links": [
+    {
+      "to": "cse_rotherham_sentencing_20161104",
+      "type": "led_to",
+      "note": "Verdict 17 Oct 2016; sentencing set for 4 November.",
+      "sources": [
+        "src_cse_h4_rayo_2016",
+        "cse_src_itv_20161104"
+      ]
+    }
+  ]
+}

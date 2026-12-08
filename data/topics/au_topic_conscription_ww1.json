@@ -1,0 +1,74 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "au_topic_conscription_ww1",
+  "title": "WW1 conscription",
+  "question": "Should Australia have conscripted men for overseas service in the First World War?",
+  "summary": "Billy Hughes argued that conscription was needed to sustain the AIF after the Somme losses. Opponents, led prominently in 1917 by Archbishop Daniel Mannix, defeated both votes.",
+  "eventIds": [
+    "au_conscription_referendum_1916",
+    "au_conscription_referendum_1917"
+  ],
+  "claims": [
+    {
+      "id": "au_claim_hughes_conscription",
+      "text": "Conscription for overseas service was necessary to keep up the AIF and fulfil Australia's commitments.",
+      "claimant": {
+        "id": "claimant_william_billy_hughes",
+        "name": "William (Billy) Hughes",
+        "kind": "person",
+        "description": "Prime Minister of Australia 1915-1923",
+        "source": "src_au2_nma_conscription"
+      },
+      "madeAt": 2026,
+      "steelman": "In the seven weeks after the Somme attack began the AIF lost close to 6,800 men, with another 17,000 wounded. August 1916 enlistments were only 6,345, against a British war council request for a special draft of 20,000 plus 16,500 a month.",
+      "falsifiableBy": "Evidence that voluntary enlistment could have met the reinforcement requirements.",
+      "evidence": [
+        {
+          "id": "au_claim_hughes_conscription_ev1",
+          "sourceId": "src_au2_nma_conscription",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Hughes quote: 'To falter now is to make the great sacrifice of lives of no avail'. madeAt is the NMA page year. (Section 'Billy Hughes and the Somme' and quote dated 30 August 1916)"
+        },
+        {
+          "id": "au_claim_hughes_conscription_ev2",
+          "sourceId": "src_au2_shrine_lottery",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Voters rejected the proposal in 1916 (1,160,033 no) and again in 1917 (1,181,747 no). (Vote results paragraphs)"
+        }
+      ]
+    },
+    {
+      "id": "au_claim_mannix_no",
+      "parentClaimId": "au_claim_hughes_conscription",
+      "stance": "opposes",
+      "text": "Australians should reject conscription, putting Australia first and the Empire second rather than submitting to military domination in a 'sordid trade war'.",
+      "claimant": {
+        "id": "claimant_daniel_mannix",
+        "name": "Daniel Mannix",
+        "kind": "person",
+        "description": "Catholic Archbishop of Melbourne; most prominent No campaigner in 1917",
+        "source": "src_au2_shrine_lottery"
+      },
+      "steelman": "The No case won both votes, the second by a larger margin, and the NMA notes that the working class and unionists felt they bore the brunt of the war.",
+      "falsifiableBy": "Evidence that Australia's military commitments could not have been sustained without conscription and that the war was not, as Mannix said, a trade war.",
+      "evidence": [
+        {
+          "id": "au_claim_mannix_no_ev1",
+          "sourceId": "src_au2_shrine_lottery",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Mannix quote: 'I make no apology for putting Australia first and the Empire second.' The source shows no publication year, so madeAt is null. (Paragraph on Mannix in the 1917 campaign)"
+        },
+        {
+          "id": "au_claim_mannix_no_ev2",
+          "sourceId": "src_au2_nma_conscription",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "NMA: 'for all the animosity around the issue, most Australians still believed the war was a just cause.' (Section 'First referendum')"
+        }
+      ]
+    }
+  ]
+}

@@ -5,10 +5,10 @@
   "summary": "The CPS reported three convictions in a Rotherham investigation. Operation totals overlap with individual cases.",
   "field": "politics",
   "date": {
-    "earliest": 2025.161644,
-    "latest": 2025.246575,
-    "best": 2025.20411,
-    "precision": "month",
+    "earliest": 2025.167123,
+    "latest": 2025.169863,
+    "best": 2025.168493,
+    "precision": "day",
     "method": "documented",
     "sources": [
       "src_cse_stow"
@@ -22,7 +22,8 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "uk-grooming-gangs",
-    "researchedAt": "2026-11-30"
+    "researchedAt": "2026-11-30",
+    "manualEdits": true
   },
   "links": [
     {
@@ -31,5 +32,6 @@
       "note": "Stovewood prosecution within the Rotherham Sheffield Crown Court series; sources for the item are on file.",
       "sources": []
     }
-  ]
+  ],
+  "dateNote": "Checked at import (8 Dec 2026): the CPS release on file is dated 4 March 2025 and says two of the men were found guilty on 3 March 2025 (a third had pleaded guilty earlier). This is a different Stovewood case from the July 2025 trial (cse_h4_sageer_conviction_20250723)."
 }

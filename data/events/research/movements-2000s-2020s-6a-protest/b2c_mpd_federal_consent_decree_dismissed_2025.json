@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b2c_mpd_federal_consent_decree_dismissed_2025",
+  "title": "Federal judge dismisses Minneapolis consent decree case",
+  "summary": "A federal judge granted the United States' motion to dismiss its consent decree case against the City of Minneapolis, citing 'grave misgivings' that the decree served the public interest. The court called the decree superfluous given the city's agreement with the Minnesota Department of Human Rights.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.4,
+    "latest": 2025.40274,
+    "best": 2025.40137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_b2c_kstp_decree_dismissed"
+    ]
+  },
+  "topicIds": [
+    "b2c_topic_mpd_federal_oversight"
+  ],
+  "place": "Minnesota, USA (federal district court)",
+  "dateNote": "The KSTP article published 27 May 2025 says the judge ruled 'on Tuesday', which was 27 May 2025.",
+  "tags": [
+    "blm",
+    "minneapolis",
+    "consent-decree",
+    "doj",
+    "policing"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-07"
+  }
+}

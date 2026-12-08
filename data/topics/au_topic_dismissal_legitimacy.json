@@ -1,0 +1,106 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "au_topic_dismissal_legitimacy",
+  "title": "The 1975 dismissal and the reserve powers",
+  "question": "Was the 1975 dismissal a legitimate use of the reserve powers?",
+  "summary": "Kerr's statement argued that a Prime Minister who cannot obtain supply must advise an election or resign, and that Kerr had the authority and duty to act. Whitlam condemned the dismissal on the day it happened. The NMA notes that people still debate it. Anne Twomey reads the Palace letters as showing no royal encouragement; another Conversation analysis (byline not rendered) reads them as showing a palace nudge.",
+  "eventIds": [
+    "au_whitlam_dismissal_1975"
+  ],
+  "claims": [
+    {
+      "id": "au_claim_kerr_reasons",
+      "text": "A Prime Minister who cannot obtain supply must advise a general election or resign; because Whitlam refused, the Governor-General had the authority and duty to withdraw his commission.",
+      "claimant": {
+        "id": "claimant_sir_john_kerr",
+        "name": "Sir John Kerr",
+        "kind": "person",
+        "description": "Governor-General of Australia who dismissed the Whitlam government on 11 November 1975",
+        "source": "src_au_kerr_statement"
+      },
+      "madeAt": 1975,
+      "steelman": "The Senate had constitutional power to refuse supply, it had twice resolved to proceed no further with the Appropriation Bills, and Kerr concluded there was no likelihood of compromise; an election for both Houses let the people decide.",
+      "falsifiableBy": "Contemporary evidence that supply or a compromise was attainable before government funds ran out, or that a non-dismissal path to an early election was available and acceptable to Kerr.",
+      "evidence": [
+        {
+          "id": "au_claim_kerr_reasons_ev1",
+          "sourceId": "src_au_kerr_statement",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "States 'I have the authority and indeed the duty under the Constitution to withdraw his Commission as Prime Minister.' (Summary, third paragraph)"
+        },
+        {
+          "id": "au_claim_kerr_reasons_ev2",
+          "sourceId": "src_au_conv_fingerprints",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Argues the letters show Kerr knew Whitlam planned a double dissolution by February 1976, so dismissal shortened the crisis by at most three months. (Paragraphs 3-4)"
+        }
+      ]
+    },
+    {
+      "id": "au_claim_whitlam_cur",
+      "parentClaimId": "au_claim_kerr_reasons",
+      "stance": "opposes",
+      "text": "The dismissal and dissolution were wrongful: the House of Representatives had resolved that Fraser lacked its confidence and asked that Whitlam be recommissioned, yet the Governor-General acted anyway.",
+      "claimant": {
+        "id": "claimant_gough_whitlam",
+        "name": "Gough Whitlam",
+        "kind": "person",
+        "description": "Prime Minister of Australia from 5 December 1972 until his dismissal on 11 November 1975",
+        "source": "src_au_pmt_whitlam_1975"
+      },
+      "madeAt": 1975,
+      "steelman": "A government holding the confidence of the elected lower house was removed by an unelected officer, who signed the dissolution proclamation even after the House voted no confidence in Fraser.",
+      "falsifiableBy": "Evidence that the House's no-confidence resolution reached Kerr only after the dissolution had already taken legal effect, so it could not bear on the decision.",
+      "evidence": [
+        {
+          "id": "au_claim_whitlam_cur_ev1",
+          "sourceId": "src_au_pmt_whitlam_1975",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Whitlam: 'well may we say God Save the Queen because nothing will save the Governor-General'; says the House told the Speaker Fraser lacked its confidence. (Transcript 31860, paras 1-4)"
+        },
+        {
+          "id": "au_claim_whitlam_cur_ev2",
+          "sourceId": "src_au_nma_dismissal_dc",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "NMA records the view that an unelected officer should not be able to sack an elected prime minister, alongside the opposing view. (How is the dismissal remembered?)"
+        }
+      ]
+    },
+    {
+      "id": "au_claim_twomey_palace",
+      "parentClaimId": "au_claim_kerr_reasons",
+      "stance": "refines",
+      "text": "The Palace letters show the Queen neither directed nor encouraged Kerr to dismiss Whitlam; whether the last-resort point for using the reserve powers had been reached remains open to debate.",
+      "claimant": {
+        "id": "claimant_anne_twomey",
+        "name": "Anne Twomey",
+        "kind": "person",
+        "description": "Australian constitutional law scholar; author of The Conversation analysis of the Palace letters",
+        "source": "src_au_conv_twomey_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Charteris wrote on 17 November 1975 that not telling the Queen in advance showed 'perfect constitutional propriety', and the palace stressed the powers were for the last resort only.",
+      "falsifiableBy": "Palace-side correspondence showing the Queen or her private secretary urging Kerr toward dismissal before 11 November 1975.",
+      "evidence": [
+        {
+          "id": "au_claim_twomey_palace_ev1",
+          "sourceId": "src_au_conv_twomey_2020",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Quotes Charteris (17 Nov 1975) and the 'last resort' caveat; says whether the end had come 'is essentially what continues to be debated today'. (Opening paragraphs; 'Advice from the palace')"
+        },
+        {
+          "id": "au_claim_twomey_palace_ev2",
+          "sourceId": "src_au_conv_fingerprints",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Reads Charteris's 24 September 1975 postscript citing Eugene Forsey as a specific nudge toward dissolution. (Paragraphs 5-7)"
+        }
+      ]
+    }
+  ]
+}

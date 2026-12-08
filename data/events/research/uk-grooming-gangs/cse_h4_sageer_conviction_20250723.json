@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cse_h4_sageer_conviction_20250723",
+  "title": "Stovewood trial convicts three men incl. Sageer Hussain",
+  "summary": "After a trial at Sheffield Crown Court, Kessur Ajaib and Mohammed Makhmood were found guilty of raping a girl, and co-defendant Sageer Hussain of raping a second girl. The NCA's Operation Stovewood investigated.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.556164,
+    "latest": 2025.558904,
+    "best": 2025.557534,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cse_h4_nca_ajaib"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "cse_h4_sageer_sentence_20251111",
+      "type": "led_to",
+      "note": "Conviction 23 Jul 2025; sentence Nov 2025.",
+      "sources": [
+        "src_cse_h4_nca_ajaib"
+      ]
+    },
+    {
+      "to": "cse_h4_ajaib_makhmood_sentence_20251222",
+      "type": "led_to",
+      "note": "Same trial; co-defendants sentenced 22 Dec 2025.",
+      "sources": [
+        "src_cse_h4_nca_ajaib"
+      ]
+    }
+  ],
+  "place": "Sheffield, England",
+  "dateNote": "NCA release of 22 Dec 2025 gives 23 July 2025; all three were charged in February 2024.",
+  "tags": [
+    "operation_stovewood",
+    "rotherham",
+    "conviction"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "uk-grooming-gangs",
+    "researchedAt": "2026-12-08"
+  }
+}

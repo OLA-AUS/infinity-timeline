@@ -1,0 +1,90 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "b2c_topic_bahrain_gcc_intervention",
+  "title": "The GCC intervention in Bahrain (2011)",
+  "question": "Was the March 2011 Peninsula Shield deployment an occupation used against Bahraini protesters, or a guard for installations that committed no rights violations?",
+  "summary": "Bahrain's opposition called the entry of Gulf forces a blatant occupation. The Bahrain Independent Commission of Inquiry found no proof of rights violations caused by the Peninsula Shield forces, while Al Jazeera reports that security forces boosted by Gulf troops crushed the Pearl Square uprising.",
+  "eventIds": [
+    "b2c_gcc_forces_enter_bahrain_2011",
+    "b2c_bici_report_2011",
+    "b2c_bahrain_uprising_begins_2011"
+  ],
+  "claims": [
+    {
+      "id": "b2c_claim_bahrain_opposition_occupation",
+      "text": "The entry of Gulf soldiers and military equipment into Bahrain was a blatant occupation that threatened Bahrainis with an undeclared war.",
+      "claimant": {
+        "id": "claimant_bahraini_opposition_groups_including_al_wefaq",
+        "name": "Bahraini opposition groups including Al Wefaq",
+        "kind": "institution",
+        "description": "Coalition of Bahraini opposition groups including the largest Shiite party, Wefaq",
+        "source": "src_b2c_nbc_saudi_troops"
+      },
+      "madeAt": 2011,
+      "steelman": "Some 150 armoured troop carriers crossed the causeway to back a ruling family facing a month of mass protests. The Pentagon said it was not told in advance, and analysts saw the move as Saudi concern that concessions could inspire Saudi Shiites. Al Jazeera reports that security forces boosted by some 1,000 Gulf troops crushed the Pearl Square uprising.",
+      "falsifiableBy": "Documentation that GCC units neither took part in nor enabled the suppression of protests, for example the full BICI chapter on the Peninsula Shield deployment.",
+      "evidence": [
+        {
+          "id": "b2c_claim_bahrain_opposition_occupation_ev1",
+          "sourceId": "src_b2c_nbc_saudi_troops",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Opposition statement calls the entry 'a blatant occupation' and warns of 'an undeclared war by armed troops'. (section 'Blatant occupation')"
+        },
+        {
+          "id": "b2c_claim_bahrain_opposition_occupation_ev2",
+          "sourceId": "src_b2c_aljazeera_bici",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Al Jazeera: in March, Bahraini security forces 'boosted by some 1,000 Gulf troops' crushed the uprising in Pearl Square. (paragraph after 'Rights abuses' figures)"
+        },
+        {
+          "id": "b2c_claim_bahrain_opposition_occupation_ev3",
+          "sourceId": "src_b2c_aljazeera_bici",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "BICI chair: no proof of human rights violations caused by the presence of the Peninsula Shield forces. (Bassiouni quote on Peninsula Shield)"
+        }
+      ]
+    },
+    {
+      "id": "b2c_claim_bici_no_psf_violations",
+      "parentClaimId": "b2c_claim_bahrain_opposition_occupation",
+      "stance": "opposes",
+      "text": "The commission did not find any proof of human rights violations caused by the presence of the Peninsula Shield forces in Bahrain.",
+      "claimant": {
+        "id": "claimant_cherif_bassiouni",
+        "name": "Cherif Bassiouni",
+        "kind": "person",
+        "description": "Chair and lead investigator of the Bahrain Independent Commission of Inquiry",
+        "source": "src_b2c_aljazeera_bici"
+      },
+      "madeAt": 2011,
+      "steelman": "The commission was the most comprehensive document on security-force conduct in any 2011 uprising, according to NPR, and it was harsh on Bahrain's own forces, finding excessive force and torture. A body willing to condemn the host government had no evident reason to clear the Gulf forces. The Saudi source said the force was there to guard government installations.",
+      "falsifiableBy": "Credible documented incidents of abuse by identifiable GCC Peninsula Shield units in Bahrain in March-April 2011.",
+      "evidence": [
+        {
+          "id": "b2c_claim_bici_no_psf_violations_ev1",
+          "sourceId": "src_b2c_aljazeera_bici",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Direct quote of the finding as delivered at the report's release. (Bassiouni quote, 'Rights abuses' section)"
+        },
+        {
+          "id": "b2c_claim_bici_no_psf_violations_ev2",
+          "sourceId": "src_b2c_npr_yemen_deal",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "NPR calls the study the most comprehensive document on security-force actions during any of the 2011 uprisings. (section 'Report Details Crackdown Abuses In Bahrain')"
+        },
+        {
+          "id": "b2c_claim_bici_no_psf_violations_ev3",
+          "sourceId": "src_b2c_nbc_saudi_troops",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "The Saudi source said the force would guard government installations. (paragraph quoting a Saudi official source)"
+        }
+      ]
+    }
+  ]
+}

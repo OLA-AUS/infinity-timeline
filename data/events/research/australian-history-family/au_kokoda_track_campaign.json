@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_kokoda_track_campaign",
+  "title": "Kokoda Track campaign",
+  "summary": "Japanese South Seas Detachment troops began landing at Gona on 21 July 1942; the Australians fought a withdrawal to Imita Ridge by 17 September, then advanced and crossed the Kumusi at Wairopi in mid-November. The AWM gives approximately 625 Australians killed, over 1,600 wounded and more than 4,000 sickness casualties, while the DVA's Kokoda 1942 booklet says over 600 died and a further 1000 were wounded.",
+  "field": "politics",
+  "date": {
+    "earliest": 1942.550685,
+    "latest": 1942.553425,
+    "best": 1942.552055,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_au_awm_kokoda",
+      "src_au_dva_kokoda_1942"
+    ]
+  },
+  "end": {
+    "earliest": 1942.832877,
+    "latest": 1942.915068,
+    "best": 1942.873973,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_au_awm_kokoda",
+      "src_au_dva_kokoda_1942"
+    ]
+  },
+  "topicIds": [],
+  "place": "Kokoda Track, Owen Stanley Range, Territory of Papua",
+  "dateNote": "Start is the Gona landing (AWM; the DVA says the night of 21-22 July). First contact was at Awala on 23 July. The end is the mid-November Kumusi crossing (AWM), given at month precision.",
+  "tags": [
+    "WWII",
+    "Kokoda",
+    "Papua",
+    "39th Battalion"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-07"
+  }
+}

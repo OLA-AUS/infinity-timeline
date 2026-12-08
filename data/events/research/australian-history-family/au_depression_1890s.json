@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_depression_1890s",
+  "title": "1890s depression in Australia",
+  "summary": "After the 1870s-80s boom, the depression began in 1891 with real GDP falling by around 10 per cent in the first year and more than 20 per cent retail-price deflation from 1891 to 1897. The RBA notes Boehm's view that real income per head did not pass its pre-depression peak until 1907-1909.",
+  "field": "economics",
+  "date": {
+    "earliest": 1891,
+    "latest": 1892,
+    "best": 1891.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_au2_rba_1890s"
+    ]
+  },
+  "topicIds": [],
+  "place": "Australian colonies",
+  "dateNote": "Onset year from the RBA research guide; no single end date is given, so end is null.",
+  "tags": [
+    "depression",
+    "economic-crisis",
+    "1890s"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-08"
+  }
+}

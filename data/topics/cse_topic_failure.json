@@ -50,6 +50,13 @@
           "direction": "against",
           "relevance": 0.8,
           "note": "Poor investigations and victim blaming also occurred without evidence of any racial motive. (Annex B, themes across investigations)"
+        },
+        {
+          "id": "cse_claim_silence_ev4",
+          "sourceId": "src_cse_h4_hc68",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Councils were 'inexcusably slow' to recognise organised abuse. (para 55, p. 27)"
         }
       ]
     },
@@ -128,6 +135,13 @@
           "direction": "against",
           "relevance": 0.8,
           "note": "Suppression of challenge and bullying indicate that some failures involved choices as well as incapacity. (Executive summary and council culture)"
+        },
+        {
+          "id": "cse_claim_system_ev4",
+          "sourceId": "src_cse_h4_hc68",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'The failure of these cases has been both systemic and cultural.' (para 18, p. 11)"
         }
       ]
     },
@@ -181,6 +195,13 @@
           "direction": "against",
           "relevance": 0.2,
           "note": "Context, not a rebuttal: Lloyd died on 17 Jan 2024, a year before the claim was made public (Jan 2025), so no response from him exists."
+        },
+        {
+          "id": "cse_claim_electoral_ev6",
+          "sourceId": "src_cse_h4_spectator_singh",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Op-ed quoting Danczuk's X post that senior Labour politicians warned him off mentioning perpetrators' ethnicity. Not independent: it relays the claimant, and the author speculates on vote-bloc motives. (paras 5-6)"
         }
       ]
     },
@@ -266,6 +287,13 @@
           "direction": "against",
           "relevance": 0.3,
           "note": "Competing assertion by a government claimant that 'political correctness' stopped action. It is a claim, not evidence about the 2009 Rochdale file. (Sunak quote)"
+        },
+        {
+          "id": "cse_claim_h_incompetence_ev4",
+          "sourceId": "src_cse_h4_hc68",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "The committee attributes council failure to indifference or a lack of curiosity, not concealment. (paras 54-55, p. 27)"
         }
       ]
     },
@@ -319,6 +347,13 @@
           "direction": "for",
           "relevance": 0.8,
           "note": "SYP: 'We're deeply sorry that Sammy was not identified as a victim at the time of the abuse against her'. (South Yorkshire Police statement)"
+        },
+        {
+          "id": "cse_claim_h2_survivor_treatment_ev6",
+          "sourceId": "src_cse_h4_hc68",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Victims who sought help 'were treated in an appalling manner'. (para 56, p. 28)"
         }
       ]
     },
@@ -397,6 +432,13 @@
           "direction": "for",
           "relevance": 0.8,
           "note": "Review links the CPS view to an under-resourced investigation: 'needed to be resourced accordingly, but the additional resources were not provided.' (paras on 2008-09 investigation)"
+        },
+        {
+          "id": "cse_claim_starmer_credibility_tests_2012_ev4",
+          "sourceId": "src_cse_h4_hc68",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The DPP acknowledged the credibility approach had been inappropriately cautious. (para 57, p. 29; para 60, p. 30)"
         }
       ]
     },
@@ -520,6 +562,66 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "Her own solicitor calls it 'quite standard in these types of cases that the authorities don't admit' fault, suggesting routine litigation posture rather than case-specific bad faith. Defendants declined to comment. (solicitor quotes, final section)"
+        }
+      ]
+    },
+    {
+      "id": "cse_h4_claim_hac_shared_blame",
+      "text": "The Home Affairs Committee concluded that police, social services and the CPS must all bear responsibility for leaving vulnerable children unprotected.",
+      "claimant": {
+        "id": "claimant_house_of_commons_home_affairs_committee",
+        "name": "House of Commons Home Affairs Committee",
+        "kind": "institution",
+        "description": "Commons select committee scrutinising the Home Office; chaired by Keith Vaz in 2013",
+        "source": "src_cse_h4_hc68"
+      },
+      "madeAt": 2013,
+      "steelman": "In Rochdale each agency failed in turn: the CPS judged the witness not credible in 2009, police did not challenge that, and social care treated cases individually.",
+      "falsifiableBy": "Records showing police and social care acted fully in 2008-09 and only the CPS decision prevented charges.",
+      "evidence": [
+        {
+          "id": "cse_h4_claim_hac_shared_blame_ev1",
+          "sourceId": "src_cse_h4_hc68",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Committee conclusion naming police, social services and the CPS. (para 16, p.10) Also: Police did not challenge the 2009 CPS refusal; DCS Doyle told the committee a challenge would have been appropriate. (para 61, p.30)"
+        },
+        {
+          "id": "cse_h4_claim_hac_shared_blame_ev2",
+          "sourceId": "src_cse_h4_hc68",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Committee commends the CPS under Starmer and Afzal for admitting victims were let down, a partial counterweight to blame on the CPS. (para 68, p.33)"
+        }
+      ]
+    },
+    {
+      "id": "cse_h4_claim_hac_council_curiosity",
+      "text": "The Home Affairs Committee found Rochdale and Rotherham councils 'inexcusably slow' to recognise organised abuse, largely through a lack of professional curiosity or indifference.",
+      "claimant": {
+        "id": "claimant_house_of_commons_home_affairs_committee",
+        "name": "House of Commons Home Affairs Committee",
+        "kind": "institution",
+        "description": "Commons select committee scrutinising the Home Office",
+        "source": "src_cse_h4_hc68"
+      },
+      "madeAt": 2013,
+      "steelman": "Working groups, a steering group and a specialist team existed in Rochdale, yet the chief executive said he knew nothing before the 2010 arrests.",
+      "falsifiableBy": "Documents showing senior council leaders were briefed on CSE before 2010 and acted on it.",
+      "evidence": [
+        {
+          "id": "cse_h4_claim_hac_council_curiosity_ev1",
+          "sourceId": "src_cse_h4_hc68",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Committee: councils 'inexcusably slow'; 'woeful lack of professional curiosity or indifference'. (para 55, p.27) Also: Committee says either indifference 'or more likely a desire for a quiet life'. (para 54, p.27)"
+        },
+        {
+          "id": "cse_h4_claim_hac_council_curiosity_ev2",
+          "sourceId": "src_cse_h4_hc68",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Rotherham's Joyce Thacker told the committee she did not 'fully accept that we have failed dismally'. (para 40, p.20)"
         }
       ]
     }

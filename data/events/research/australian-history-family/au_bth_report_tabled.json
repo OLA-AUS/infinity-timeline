@@ -1,0 +1,55 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_bth_report_tabled",
+  "title": "Bringing Them Home report tabled in Federal Parliament",
+  "summary": "The HREOC National Inquiry into the Separation of Aboriginal and Torres Strait Islander Children from Their Families, instigated by Attorney-General Michael Lavarch in May 1995, took evidence from 535 First Nations people and made 54 recommendations, including apologies. On 26 May 1997 Prime Minister John Howard said the report would be tabled in Parliament that week.",
+  "field": "politics",
+  "date": {
+    "earliest": 1997.328767,
+    "latest": 1997.413699,
+    "best": 1997.371233,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_au2_nma_apology",
+      "src_au2_howard_1997",
+      "src_au2_bth_ch2"
+    ]
+  },
+  "topicIds": [
+    "au_topic_stolen_generations"
+  ],
+  "links": [
+    {
+      "to": "au_national_apology_2008",
+      "type": "led_to",
+      "note": "The NMA says the journey to the National Apology began with the Bringing Them Home report and that the Apology had its origins in it.",
+      "sources": [
+        "src_au2_nma_apology"
+      ]
+    },
+    {
+      "to": "au_native_welfare_conference_1937",
+      "type": "response_to",
+      "note": "Bringing Them Home's terms of reference required it to trace past laws, practices and policies of removal; Chapter 2 treats the 1937 conference as the start of assimilation policy.",
+      "sources": [
+        "src_au2_bth_ch2",
+        "src_au2_nma_apology"
+      ]
+    }
+  ],
+  "place": "Canberra, Australia",
+  "dateNote": "Howard's speech of 26 May 1997 says the report 'will be tabled' that week. The exact tabling day, from a Parliamentary Library note I have not opened, is held as a pending correction in openQuestions, so month precision is kept.",
+  "tags": [
+    "stolen-generations",
+    "hreoc",
+    "inquiry"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-08",
+    "qid": "Q4968373",
+    "manualEdits": true
+  }
+}

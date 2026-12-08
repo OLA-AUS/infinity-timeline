@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_first_parliament_opening",
+  "title": "First federal Parliament opened in Melbourne",
+  "summary": "The Duke of Cornwall and York (later King George V) opened the first federal Parliament in the Royal Exhibition Building, Melbourne, on 9 May 1901, after the first federal election on 29-30 March 1901. Parliament was to sit in Melbourne until a new federal capital was built.",
+  "field": "politics",
+  "date": {
+    "earliest": 1901.350685,
+    "latest": 1901.353425,
+    "best": 1901.352055,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_au_nma_federation"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "au_immigration_restriction_act_1901",
+      "type": "led_to",
+      "note": "NMA: one of the first things the first federal Parliament did was enshrine the White Australia policy in law.",
+      "sources": [
+        "src_au_nma_federation",
+        "src_au_foundingdocs_ira"
+      ]
+    }
+  ],
+  "place": "Royal Exhibition Building, Melbourne, Victoria",
+  "dateNote": "Day per NMA Federation page.",
+  "tags": [
+    "Federation",
+    "Parliament",
+    "Melbourne"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-07"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_federation_inauguration",
+  "title": "Federation: Commonwealth of Australia inaugurated at Centennial Park",
+  "summary": "On 1 January 1901 the Commonwealth of Australia was proclaimed at a ceremony in Centennial Park, Sydney, uniting the six colonies as states. The APH says 100,000 spectators saw Governor-General Lord Hopetoun take his oath and swear in Prime Minister Edmund Barton and his ministry, while the NMA dates the swearing-in of the first ministry to 31 December 1900.",
+  "field": "politics",
+  "date": {
+    "earliest": 1901,
+    "latest": 1901.00274,
+    "best": 1901.00137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_au_nma_federation",
+      "src_au_aph_inauguration"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "au_first_parliament_opening",
+      "type": "led_to",
+      "note": "NMA: the first federal election (29-30 March 1901) followed Federation and the first Parliament opened on 9 May 1901.",
+      "sources": [
+        "src_au_nma_federation"
+      ]
+    }
+  ],
+  "place": "Centennial Park, Sydney, New South Wales",
+  "dateNote": "Sources conflict on the ministry's swearing-in (APH: at the 1 Jan 1901 ceremony; NMA: 31 Dec 1900); both are kept. The APH says about 500,000 people lined the parade route.",
+  "tags": [
+    "Federation",
+    "Barton",
+    "Hopetoun",
+    "nationhood"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-07"
+  }
+}

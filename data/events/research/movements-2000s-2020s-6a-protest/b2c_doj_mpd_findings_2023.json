@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b2c_doj_mpd_findings_2023",
+  "title": "DOJ finds civil rights violations by Minneapolis police",
+  "summary": "The Justice Department announced findings of civil rights violations by the Minneapolis Police Department and the City of Minneapolis, with Attorney General Merrick Garland saying the patterns observed 'made what happened to George Floyd possible.' KSTP describes the two-year investigation, launched after Floyd's murder, as finding a pattern of racist and abusive behavior.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.454795,
+    "latest": 2023.457534,
+    "best": 2023.456164,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_b2c_doj_mpd_gallery",
+      "src_b2c_kstp_decree_dismissed"
+    ]
+  },
+  "topicIds": [
+    "b2c_topic_mpd_federal_oversight"
+  ],
+  "links": [
+    {
+      "to": "b2c_mpd_federal_consent_decree_dismissed_2025",
+      "type": "led_to",
+      "note": "KSTP: the consent decree that the court dismissed grew out of the DOJ investigation's findings.",
+      "sources": [
+        "src_b2c_kstp_decree_dismissed"
+      ]
+    }
+  ],
+  "place": "Minneapolis, Minnesota, USA",
+  "dateNote": "The DOJ gallery page is dated Friday, June 16, 2023.",
+  "tags": [
+    "blm",
+    "minneapolis",
+    "doj",
+    "pattern-or-practice",
+    "policing"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-07"
+  }
+}

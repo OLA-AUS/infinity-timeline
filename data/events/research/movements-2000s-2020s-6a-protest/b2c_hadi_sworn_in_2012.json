@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "b2c_hadi_sworn_in_2012",
+  "title": "Hadi sworn in as Yemen's president",
+  "summary": "Abd Rabbu Mansour Hadi took the oath of office before Yemen's parliament after an uncontested election, ending Ali Abdullah Saleh's three-decade rule. The Christian Science Monitor called Yemen the fourth nation to remove its leader since the Arab spring began.",
+  "field": "politics",
+  "date": {
+    "earliest": 2012.150273,
+    "latest": 2012.153005,
+    "best": 2012.151639,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_b2c_csm_hadi"
+    ]
+  },
+  "topicIds": [],
+  "place": "Sanaa, Yemen",
+  "dateNote": "The CSMonitor article dated 25 February 2012 reports the oath 'on Saturday'; a larger inauguration ceremony was scheduled for the following Monday.",
+  "tags": [
+    "yemen",
+    "hadi",
+    "saleh",
+    "transition"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "movements-2000s-2020s-6a-protest",
+    "researchedAt": "2026-12-07"
+  }
+}

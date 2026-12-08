@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_hougoumont_last_convicts",
+  "title": "Hougoumont lands the last convicts; transportation to Australia ends",
+  "summary": "The convict transport Hougoumont arrived at Fremantle on 9 January 1868 carrying the last convicts sent to Australia, ending 80 years of penal transportation. The NMA's main Defining Moments page gives 279 convicts aboard, while its Digital Classroom page gives 269; the Digital Classroom page puts the 1788-1868 total at more than 162,000 convicts.",
+  "field": "politics",
+  "date": {
+    "earliest": 1868.021858,
+    "latest": 1868.02459,
+    "best": 1868.023224,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_au_nma_convict_ends",
+      "src_au_nma_convict_ends_dc"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "au_transportation_wa",
+      "type": "part_of",
+      "note": "NMA: the Hougoumont's arrival ended transportation to Western Australia, and with it to Australia.",
+      "sources": [
+        "src_au_nma_convict_ends",
+        "src_au_nma_convict_ends_dc"
+      ]
+    }
+  ],
+  "place": "Fremantle, Western Australia",
+  "dateNote": "Both opened NMA pages give 9 January 1868. A 10 January date appears only in unopened sources and is not used. The NMA First Fleet page gives a different total, over 150,000.",
+  "tags": [
+    "convicts",
+    "Hougoumont",
+    "end of transportation",
+    "family history"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-07"
+  }
+}

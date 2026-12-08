@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "au_bank_crisis_1893",
+  "title": "1893 bank crashes",
+  "summary": "The banking panic began in earnest when the Commercial Bank of Australia, the largest bank in Victoria, suspended payments on 5 April 1893, and within six weeks 13 trading banks had suspended. By August 1893, 12 of the 13 had adopted reconstruction plans that let them reopen.",
+  "field": "economics",
+  "date": {
+    "earliest": 1893.257534,
+    "latest": 1893.260274,
+    "best": 1893.258904,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_au2_rba_1890s"
+    ]
+  },
+  "end": {
+    "earliest": 1893.580822,
+    "latest": 1893.665753,
+    "best": 1893.623288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_au2_rba_1890s"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "au_depression_1890s",
+      "type": "part_of",
+      "note": "The RBA says the depression reached its lowest point in 1893 at the same time as the banking crisis.",
+      "sources": [
+        "src_au2_rba_1890s"
+      ]
+    }
+  ],
+  "place": "Melbourne and the Australian colonies",
+  "dateNote": "The RBA guide also records earlier suspensions of the Mercantile Bank (5 March 1892) and Federal Bank (January 1893); 5 April 1893 is used as the start of the panic.",
+  "tags": [
+    "banking",
+    "economic-crisis",
+    "1890s"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "australian-history-family",
+    "researchedAt": "2026-12-08",
+    "qid": "Q4824853",
+    "manualEdits": true
+  }
+}
