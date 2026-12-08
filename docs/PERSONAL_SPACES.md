@@ -162,6 +162,7 @@ Spec and status: [specs/gedcom-photos-import.md](specs/gedcom-photos-import.md).
 - Other spaces shrink to single lines on whichever side they were on. For example, focusing Friends in [World] [Family] [Friends] [Work] gives World · Family | Friends | Work.
 - Tap a single line's name to switch to it. "↩ World" (in the legend, or on the world line) goes back to the main river.
 - While a space is focused, the legend shows the marker colours, and search picks inside that space keep the focus.
+- Focusing a space opens the river at the space's own years (a Period from its first to its last date, shown in the breadcrumb), with the camera at the middle of its dates, so a family from 1820 to 2000 fills the screen instead of a sliver of the full river. ↩ World goes back to the full river, unless you've chosen another view since.
 - Opening a space travels to its own time (the middle of its dates).
 
 ## The next phase

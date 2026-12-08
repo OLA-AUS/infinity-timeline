@@ -23,7 +23,9 @@ button:hover { background: #24304d; }
 .river { position: absolute; inset: 0; }
 
 /* HUD */
-.hud { z-index: 9; /* above the bottom bar and the river's labels (≤ 8), so the search panel and results chip are never covered */ position: absolute; top: 0; left: 0; right: 0; display: flex; justify-content: space-between; align-items: center; padding: 14px 20px; pointer-events: none; }
+.hud { z-index: 9; /* above the bottom bar and the river's labels (≤ 8), so the search panel and results chip are never covered */ position: absolute; top: 0; left: 0; right: 0; display: flex; justify-content: space-between; align-items: center; padding: 14px 20px; pointer-events: none;
+  /* A fade behind the header, so labels passing under it don't clash with the brand, date and buttons. */
+  background: linear-gradient(#05070fe6, #05070fb8 70%, transparent); }
 .brand { font-weight: 700; letter-spacing: 0.02em; }
 .demo-tag { font-weight: 400; font-size: 11px; color: #f5b83d; border: 1px solid #f5b83d55; border-radius: 999px; padding: 2px 8px; margin-left: 8px; }
 .year { font-size: 42px; font-weight: 800; font-variant-numeric: tabular-nums; text-shadow: 0 0 24px #7aa2ff88; white-space: nowrap; }

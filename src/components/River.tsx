@@ -47,11 +47,11 @@ import { formatShort, formatYear } from '../lib/dates';
 import { resolveAllDates, resolveEventDate, type ResolvedDate } from '../lib/dateDispute';
 import { importanceMap, LOD_THRESHOLD } from '../lib/importance';
 import { FAN_ROW, fanPositions, fanRadius, overlapping, planKey, planScreen, type RiverPlan, type ScreenItem } from '../lib/cluster';
-import { anchorMoments, cameraFrame, cameraTime, easeOut, EXPAND_MS, meander, RIG, transitionPose, type CameraPose } from '../lib/cameraAnchor';
+import { anchorMoments, cameraFrame, cameraTime, easeOut, EXPAND_MS, flingDecay, groundPerPixel, meander, RIG, transitionPose, type CameraPose } from '../lib/cameraAnchor';
 import { blendScales, formatAtUnit, makeScale, windowTicks, type ScaleLevel, type TimeScale, type TimeWindow } from '../lib/timeScale';
 import { currentWindow, type ViewChange } from '../lib/viewStack';
 import { place, spanVisible, UncertaintySpan } from './RiverSpans';
-import { HitArea, MIN_TAP_RADIUS } from './HitArea';
+import { HitArea, MIN_TAP_RADIUS, TAP_SLOP, wasDrag } from './HitArea';
 import { nearestWithin } from '../lib/dotPick';
 import { TopicScene, type TopicProps } from './TopicRiver';
 
@@ -534,7 +534,7 @@ function FaintDots({ events, faint, outside, resolved, scale, mobile, onSelect }
         {...(mobile ? { raycast: () => null } : {})}
         onPointerMove={(e) => { e.stopPropagation(); setHover(e.instanceId ?? null); document.body.style.cursor = hoverable(e.instanceId ?? null) ? 'pointer' : 'auto'; }}
         onPointerOut={() => { setHover(null); document.body.style.cursor = 'auto'; }}
-        onClick={(e) => { e.stopPropagation(); if (e.instanceId !== undefined && hoverable(e.instanceId)) onSelect(events[e.instanceId].id); }}
+        onClick={(e) => { e.stopPropagation(); if (!wasDrag(e) && e.instanceId !== undefined && hoverable(e.instanceId)) onSelect(events[e.instanceId].id); }}
       >
         {/* 20 triangles: at this size it looks round, and thousands of dots stay cheap to draw */}
         <icosahedronGeometry args={[0.09, 0]} />
@@ -635,7 +635,7 @@ function EntityDots({ entities, scale, win, mobile, onOpen }: {
         {...(mobile ? { raycast: () => null } : {})}
         onPointerMove={(e) => { e.stopPropagation(); setHover(e.instanceId ?? null); document.body.style.cursor = 'pointer'; }}
         onPointerOut={() => { setHover(null); document.body.style.cursor = 'auto'; }}
-        onClick={(e) => { e.stopPropagation(); if (e.instanceId !== undefined) onOpen(entities[e.instanceId].id); }}
+        onClick={(e) => { e.stopPropagation(); if (!wasDrag(e) && e.instanceId !== undefined) onOpen(entities[e.instanceId].id); }}
       >
         <octahedronGeometry args={[0.1]} />
         <meshBasicMaterial color="#c9d2e6" transparent opacity={0.35} />
@@ -1276,6 +1276,8 @@ export function River(props: Props) {
   const dotTap = useRef<((e: MouseEvent) => void) | undefined>(undefined);
   const fanOpen = useRef(false);
   fanOpen.current = !!fan;
+  // Where the last press started, so a drag that ends on empty water isn't taken as a tap there.
+  const pressAt = useRef<{ x: number; y: number } | null>(null);
 
   // Scroll / drag / swipe / arrow keys travel through time; + / − step the scale bar.
   // While a cluster is fanned out, the river is locked: scrolling or swiping moves the list
@@ -1288,17 +1290,52 @@ export function River(props: Props) {
     const onWheel = (e: WheelEvent) => {
       if (fanOpen.current) return; // let the event list scroll instead
       e.preventDefault();
+      stopFling();
       setTargetS((s) => clamp(s + e.deltaY * 0.015));
     };
+    // On phones the river follows your finger (one pixel of drag moves it about one pixel on screen),
+    // and a flick carries on and slows to a stop, so you can move a little to read a family's
+    // events or flick to cross centuries. With a mouse, dragging scrubs as before.
+    const perPx = () => (mobile ? groundPerPixel(RIG.mobile, 70, el.clientHeight) : 0.15);
     let lastY: number | null = null;
-    const down = (e: PointerEvent) => { lastY = fanOpen.current ? null : e.clientY; };
+    let lastT = 0;
+    let vel = 0; // scale units per millisecond, from the last moves
+    let fling = 0; // animation frame of a running flick
+    const stopFling = () => { if (fling) cancelAnimationFrame(fling); fling = 0; };
+    const down = (e: PointerEvent) => {
+      stopFling();
+      pressAt.current = { x: e.clientX, y: e.clientY };
+      lastY = fanOpen.current ? null : e.clientY;
+      lastT = performance.now();
+      vel = 0;
+    };
     const move = (e: PointerEvent) => {
       if (lastY === null) return;
-      const d = lastY - e.clientY;
+      const now = performance.now();
+      // Later times are further up the screen, so pulling the river down brings them towards
+      // you: the river moves with your finger, like any list on a phone.
+      const ds = (mobile ? e.clientY - lastY : lastY - e.clientY) * perPx();
+      const dt = now - lastT;
+      if (dt > 0) vel = 0.7 * (ds / dt) + 0.3 * vel;
       lastY = e.clientY;
-      setTargetS((s) => clamp(s + d * (mobile ? 0.25 : 0.15)));
+      lastT = now;
+      setTargetS((s) => clamp(s + ds));
     };
-    const up = () => { lastY = null; };
+    const up = () => {
+      const flick = mobile && lastY !== null && performance.now() - lastT < 80 && Math.abs(vel) > 0.002;
+      lastY = null;
+      if (!flick) return;
+      let prev = performance.now();
+      const step = (now: number) => {
+        const dt = Math.min(50, now - prev);
+        prev = now;
+        const ds = vel * dt;
+        vel = flingDecay(vel, dt);
+        setTargetS((s) => clamp(s + ds));
+        fling = Math.abs(vel) > 0.0005 ? requestAnimationFrame(step) : 0;
+      };
+      fling = requestAnimationFrame(step);
+    };
     const key = (e: KeyboardEvent) => {
       if (typing(e.target) || topicOpen.current || fanOpen.current) return; // not while typing, or while a map or event list is open
       if (e.key === 'ArrowUp' || e.key === 'ArrowRight') setTargetS((s) => clamp(s + 5));
@@ -1313,6 +1350,7 @@ export function River(props: Props) {
     window.addEventListener('pointercancel', up);
     window.addEventListener('keydown', key);
     return () => {
+      stopFling();
       el.removeEventListener('wheel', onWheel);
       el.removeEventListener('pointerdown', down);
       window.removeEventListener('pointermove', move);
@@ -1324,7 +1362,7 @@ export function River(props: Props) {
 
   return (
     <div ref={wrap} className="river" style={{ touchAction: 'none' }}>
-      <Canvas camera={{ fov: mobile ? 70 : 60, near: 0.1, far: 400 }} dpr={mobile ? [1, 1.5] : [1, 2]} onPointerMissed={(e) => dotTap.current?.(e)}>
+      <Canvas camera={{ fov: mobile ? 70 : 60, near: 0.1, far: 400 }} dpr={mobile ? [1, 1.5] : [1, 2]} onPointerMissed={(e) => { const p = pressAt.current; if (!p || Math.hypot(e.clientX - p.x, e.clientY - p.y) <= TAP_SLOP) dotTap.current?.(e); }}>
         {props.topic ? <TopicScene {...props.topic} /> : <Scene {...props} fan={fan} setFan={setFan} dotTap={dotTap} />}
       </Canvas>
       {/* While a cluster is fanned out, dim everything else; a click on the dim closes the ring. */}
