@@ -105,6 +105,13 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Review section 1, excess spikes mirror COVID waves"
+        },
+        {
+          "id": "cov_claim_vaccines_drove_excess_deaths_ev6",
+          "sourceId": "src_cov_cl2_pallari_ije_2025",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Vaccination efforts were associated with lower excess mortality in 2022; ecological design. (Abstract, Conclusion)"
         }
       ]
     },
@@ -151,6 +158,20 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "Abstract Results and Table 1, ecological: vaccinations associated with reduced 2022 excess (beta -0.49)"
+        },
+        {
+          "id": "cov_claim_excess_spike_track_vax_status_ev5",
+          "sourceId": "src_cov_cl3_govresp_excess_2025",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The Government did not support ABS tracking of vaccination status; it says AIR data is linked with ABS PLIDA and the AIHW COVID-19 Register for approved researchers. (Group 1, Dissenting Recommendation Senator Rennick 1)"
+        },
+        {
+          "id": "cov_claim_excess_spike_track_vax_status_ev6",
+          "sourceId": "src_cov_cl3_babet_dissent_2024",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "The ABS confirmed vaccination status is not reported with death registrations and it does not track deaths by vaccination status. (paras 1.28-1.31)"
         }
       ]
     },
@@ -286,6 +307,13 @@
           "direction": "against",
           "relevance": 0.3,
           "note": "Authors acknowledge 'a potential residual risk of ecological fallacy'. (Discussion, 'Impact of vaccination')"
+        },
+        {
+          "id": "cov_cl2_claim_pallari_2025_ev3",
+          "sourceId": "src_cov_cl2_pallari_ije_2025",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "All 21 countries had 2022 excess mortality, from 8.6 (Peru) to 116.2 (Georgia) per 100,000, against a 2015-19 baseline; rates not directly comparable. (Abstract)"
         }
       ]
     },
@@ -316,6 +344,59 @@
           "direction": "for",
           "relevance": 0.5,
           "note": "Care-access disruptions and overburdened systems contributed to excess mortality even post pandemic. (Discussion, 'Patterns of excess mortality')"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl3_claim_babet_vax_excess",
+      "parentClaimId": "cov_claim_vaccines_drove_excess_deaths",
+      "stance": "supports",
+      "text": "Senator Ralph Babet's dissent says the evidence shows 'COVID-19 vaccines may have caused more death and injury than is admitted or considered by the Australian government'.",
+      "claimant": {
+        "id": "claimant_ralph_babet",
+        "name": "Ralph Babet",
+        "kind": "person",
+        "description": "United Australia Party senator; author of a dissenting report to the Senate Excess Mortality inquiry",
+        "source": "src_cov_cl3_babet_dissent_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "The dissent cites Western Australian surveillance showing 264.1 adverse events per 100,000 COVID-19 vaccine doses versus 11.1 for other vaccines in 2021, and notes the ABS does not record vaccination status on death registrations, so the link was never directly tested in official mortality data.",
+      "falsifiableBy": "Linked analyses of the Australian Immunisation Register and death registrations (ABS PLIDA or AIHW COVID-19 Register) showing no excess all-cause mortality associated with vaccination.",
+      "evidence": [
+        {
+          "id": "cov_cl3_claim_babet_vax_excess_ev1",
+          "sourceId": "src_cov_cl3_babet_dissent_2024",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Vaccine-harm arguments including AMPS estimate of about 40,000 excess deaths 2021-2023 vs the ABS figure of 29,601, and COVID at most 29% of excess; AMPS and ABS use different baselines; the Actuaries Institute's own annual estimates are in a NOT OPENED line. (Paras 1.18-1.36)"
+        },
+        {
+          "id": "cov_cl3_claim_babet_vax_excess_ev2",
+          "sourceId": "src_cov_cl3_babet_dissent_2024",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "The dissent quotes the Actuaries Institute: 'The available evidence does not support a significant contribution to excess mortality by the adverse side-effects of COVID-19 vaccines.' (Para 1.40)"
+        },
+        {
+          "id": "cov_cl3_claim_babet_vax_excess_ev3",
+          "sourceId": "src_cov_cl3_babet_dissent_2024",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "16 deaths confirmed by the Department as caused by vaccine injury among 69,788,192 doses in 2021-2023; counts confirmed causal deaths, not death reports. (Para 1.21)"
+        },
+        {
+          "id": "cov_cl3_claim_babet_vax_excess_ev4",
+          "sourceId": "src_cov_cl3_govresp_excess_2025",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Government did not support reviewing every death report and 'rejects any assertion' the TGA's assessment of COVID-19 vaccines was insufficient. (Group 2 (Babet Rec 10) and Group 4)"
+        },
+        {
+          "id": "cov_cl3_claim_babet_vax_excess_ev5",
+          "sourceId": "src_cov_cl2_pallari_ije_2025",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Across 21 countries, 2022 excess deaths were mainly non-COVID-19 and vaccination efforts were associated with lower excess mortality; ecological design, 2015-19 baseline. (Abstract, Results and Conclusion)"
         }
       ]
     }

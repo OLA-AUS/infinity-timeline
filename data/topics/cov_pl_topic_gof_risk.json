@@ -144,6 +144,20 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "Paul: NIH funded it 'despite Administration testimony to Congress to the contrary'. (para 1)"
+        },
+        {
+          "id": "cov_pl_claim_wiv_not_eppp_ev7",
+          "sourceId": "src_cov_cl4_oversight_fauci_wrapup_2024",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The subcommittee majority cites Lawrence Tabak telling the subcommittee NIH did fund gain-of-function research in Wuhan. (Key Hearing Takeaways, third bullet)"
+        },
+        {
+          "id": "cov_pl_claim_wiv_not_eppp_ev8",
+          "sourceId": "src_cov_cl4_oversight_fauci_wrapup_2024",
+          "direction": "for",
+          "relevance": 0.2,
+          "note": "Records Fauci restating at the 3 Jun 2024 hearing that the NIH did not fund gain-of-function research at the WIV; the claimant repeating the claim, not independent support. (Key Hearing Takeaways, third bullet)"
         }
       ]
     },
@@ -241,6 +255,31 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "The order says it balances preventing catastrophe 'with maintaining readiness against biological threats'. (Sec. 2)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl4_claim_fauci_misleading_gof",
+      "parentClaimId": "cov_pl_claim_wiv_not_eppp",
+      "stance": "opposes",
+      "text": "Fauci's June 2024 statement that NIH did not fund gain-of-function research at the Wuhan Institute of Virology was misleading, because NIH's former acting director told the subcommittee it did.",
+      "claimant": {
+        "id": "claimant_house_select_subcommittee_on_the_coronavirus_pandemic_republ",
+        "name": "House Select Subcommittee on the Coronavirus Pandemic (Republican majority)",
+        "kind": "institution",
+        "description": "Majority of a U.S. House select subcommittee, chaired by Brad Wenstrup",
+        "source": "src_cov_cl4_oversight_fauci_wrapup_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "Lawrence Tabak testified that under a generic definition NIH did fund gain-of-function work in Wuhan, so a denial resting on a narrow regulatory definition misleads the public.",
+      "falsifiableBy": "Showing that the EcoHealth/WIV experiments did not meet the generic definition Tabak used, or that Fauci's statement was explicitly limited to the P3CO definition and understood that way.",
+      "evidence": [
+        {
+          "id": "cov_cl4_claim_fauci_misleading_gof_ev1",
+          "sourceId": "src_cov_cl4_oversight_fauci_wrapup_2024",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "This is the claimant's own release; it cites Tabak's testimony but does not quote the definition he used. (Key Hearing Takeaways, third bullet)"
         }
       ]
     }

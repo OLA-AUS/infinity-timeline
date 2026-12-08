@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl4_fauci_select_hearing_2024",
+  "title": "Anthony Fauci testifies publicly before the House Select Subcommittee on the Coronavirus Pandemic",
+  "summary": "At the hearing Fauci said the NIH did not fund gain-of-function research at the Wuhan Institute of Virology. The subcommittee majority called this misleading and cited Lawrence Tabak's statement that NIH did fund such research in Wuhan.",
+  "field": "science",
+  "date": {
+    "earliest": 2024.420765,
+    "latest": 2024.423497,
+    "best": 2024.422131,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl4_oversight_fauci_wrapup_2024"
+    ]
+  },
+  "topicIds": [],
+  "place": "Washington, D.C.",
+  "dateNote": "Majority wrap-up dated 4 Jun 2024 refers to yesterday's hearing.",
+  "tags": [
+    "fauci",
+    "gain_of_function",
+    "wiv",
+    "congress"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-08",
+    "manualEdits": true
+  }
+}

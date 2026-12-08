@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl3_who_masks_20200406",
+  "title": "WHO interim guidance: Advice on the use of masks in the context of COVID-19 (6 April 2020)",
+  "summary": "WHO said there was 'currently no evidence' that masks worn by healthy persons in the wider community prevent infection and that medical masks should be reserved for health care workers. It gave decision makers a risk-based approach and made no recommendation for or against nonmedical masks.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.262295,
+    "latest": 2020.265027,
+    "best": 2020.263661,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl3_who_masks_20200406"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Date printed on the document header 'Interim guidance 6 April 2020'.",
+  "tags": [
+    "masks",
+    "WHO",
+    "guidance"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-08"
+  },
+  "links": [
+    {
+      "to": "cov_cl_who_mask_guidance_2020_06",
+      "type": "led_to",
+      "note": "The April 2020 guidance said WHO 'will update its guidance when new evidence becomes available'; the June 2020 guidance is the next version in this bundle.",
+      "sources": [
+        "src_cov_cl3_who_masks_20200406"
+      ]
+    }
+  ]
+}

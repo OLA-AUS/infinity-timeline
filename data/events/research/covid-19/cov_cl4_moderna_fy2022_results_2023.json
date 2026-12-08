@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl4_moderna_fy2022_results_2023",
+  "title": "Moderna reports full-year 2022 revenues of 19.3 billion dollars",
+  "summary": "Moderna reported full-year 2022 revenues of 19.3 billion dollars and GAAP net income of 8.4 billion dollars. Its CEO said it made more than 800 million COVID-19 vaccine doses in 2021.",
+  "field": "economics",
+  "date": {
+    "earliest": 2023.145205,
+    "latest": 2023.147945,
+    "best": 2023.146575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl4_moderna_fy2022_release_2023"
+    ]
+  },
+  "topicIds": [],
+  "place": "Cambridge, MA",
+  "dateNote": "Release date.",
+  "tags": [
+    "moderna",
+    "spikevax",
+    "revenue"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-08",
+    "manualEdits": true
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl3_au_govresp_excess_2025",
+  "title": "Australian Government responds to the Senate Excess Mortality report",
+  "summary": "The Government accepted the committee's ABS-data, CDC and witness-respect recommendations but did not support Senator Rennick's call for the ABS to track vaccination status or Senator Babet's calls for a royal commission and an extended COVID-19 Vaccine Claims Scheme. It said the scheme opened on 13 December 2021 and closed to new claims on 30 September 2024, and it 'rejects any assertion' that the TGA's vaccine assessment was insufficient.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.580822,
+    "latest": 2025.665753,
+    "best": 2025.623288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl3_govresp_excess_2025"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "cov_cl3_au_excess_dissent_babet_2024",
+      "type": "response_to",
+      "note": "The response answers the dissenting recommendations of Senators Babet and Rennick one by one.",
+      "sources": [
+        "src_cov_cl3_govresp_excess_2025"
+      ]
+    }
+  ],
+  "place": "Canberra, Australia",
+  "dateNote": "Cover dated 'AUGUST 2025'.",
+  "tags": [
+    "excess deaths",
+    "Australia",
+    "compensation",
+    "royal commission"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-08"
+  }
+}

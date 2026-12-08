@@ -2,7 +2,7 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "cov_au_vaccine_claims_closed_2024",
   "title": "Australia's COVID-19 Vaccine Claims Scheme closes to new claims",
-  "summary": "The no-fault scheme stopped taking claims on 30 September 2024, leaving no dedicated pathway for later vaccine injuries. The ABC reported 418 of 4,941 claims approved, worth $38.6 million.",
+  "summary": "The no-fault scheme stopped taking claims on 30 September 2024, leaving no dedicated pathway for later vaccine injuries. The ABC reported 418 of 4,941 claims approved, worth $38.6 million. Later counts differ by date and by what is counted: ABC 7.30 reported 522 approved of 4,962 (Sep 2025), and Services Australia figures reported by the ABC gave 560 compensated of 4,964 (Apr 2026).",
   "field": "politics",
   "date": {
     "earliest": 2024.745902,
@@ -11,14 +11,17 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_cov_abc_vaccine_claims_2024"
+      "src_cov_abc_vaccine_claims_2024",
+      "src_cov_cl3_govresp_excess_2025",
+      "src_cov_cl3_abc_730_2025",
+      "src_cov_cl3_abc_730_2026"
     ]
   },
   "topicIds": [
     "cov_cl2_topic_compensation"
   ],
   "place": "Australia",
-  "dateNote": "Scheme opened 13 Dec 2021 per a Department of Health statement quoted in secondary sources (not opened).",
+  "dateNote": "The Australian Government's August 2025 response to the Senate Excess Mortality report says the scheme opened on 13 December 2021 and closed to new claims on 30 September 2024. The three sets of figures above are kept separate, not merged.",
   "tags": [
     "compensation",
     "Australia",
@@ -27,6 +30,7 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "covid-19",
-    "researchedAt": "2026-12-04"
+    "researchedAt": "2026-12-04",
+    "manualEdits": true
   }
 }

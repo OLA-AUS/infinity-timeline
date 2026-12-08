@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl3_recovery_dexa_announce_20200616",
+  "title": "RECOVERY trial announces dexamethasone cuts COVID-19 deaths",
+  "summary": "RECOVERY's chief investigators announced that dexamethasone 6 mg daily for ten days (2,104 patients vs 4,321 on usual care) cut deaths by one-third in ventilated patients (rate ratio 0.65) and by one fifth in those on oxygen only (0.80), with no benefit without respiratory support. Peter Horby called it 'the first drug to be shown to improve survival in COVID-19'.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2020.456284,
+    "latest": 2020.459016,
+    "best": 2020.45765,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl3_oxford_dexa_2020"
+    ]
+  },
+  "topicIds": [],
+  "place": "Oxford, United Kingdom",
+  "dateNote": "Release dated 16 June 2020; recruitment to the dexamethasone arm halted 8 June 2020.",
+  "tags": [
+    "treatments",
+    "RECOVERY",
+    "dexamethasone"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-08"
+  },
+  "links": [
+    {
+      "to": "cov_cl_recovery_dexa_nejm_2021",
+      "type": "led_to",
+      "note": "The release announced results before publication and said the investigators were 'working to publish the full details as soon as possible'.",
+      "sources": [
+        "src_cov_cl3_oxford_dexa_2020"
+      ]
+    }
+  ]
+}
