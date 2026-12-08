@@ -5,10 +5,10 @@
   "summary": "Génération identitaire (GI), a group founded in France, rose to prominence by occupying a mosque in Poitiers, 'the first of many stunts', according to Al Jazeera. Al Jazeera says GI advocated 'defending the identity and culture of white Europeans' and decried what it called the 'great replacement'. In 2017 GI staged the 'Defend Europe' boat stunt against refugee rescues.",
   "field": "politics",
   "date": {
-    "earliest": 2012,
-    "latest": 2014,
-    "best": 2013,
-    "precision": "year",
+    "earliest": 2012.800546,
+    "latest": 2012.803279,
+    "best": 2012.801913,
+    "precision": "day",
     "method": "documented",
     "sources": [
       "src_gr_aljazeera_gi_2021",
@@ -20,7 +20,7 @@
     "gr_topic_origins"
   ],
   "place": "Poitiers, France",
-  "dateNote": "Al Jazeera dates the occupation to 'some eight years' before March 2021. France 3 Nouvelle-Aquitaine reports that 73 activists claiming GI invaded the mosque building site around 6 a.m. on 20 Oct 2012 and were removed by police after six hours (search snippet; the page blocks fetching). The 2012 founding was seen only in snippets.",
+  "dateNote": "Saturday 20 October 2012, from Assemblée nationale written question 8630 (JO 30 Oct 2012) and the Interior Ministry's answer (JO 15 Jan 2013); the earlier year-range dating is corrected. The question says 'plus de 70 manifestants' occupied the mosque under construction at Buxerolles, near Poitiers; the ministry's answer says 80 members climbed onto the roof. Al Jazeera dates the occupation to 'some eight years' before March 2021. France 3 Nouvelle-Aquitaine reports that 73 activists claiming GI invaded the mosque building site around 6 a.m. on 20 Oct 2012 and were removed by police after six hours (search snippet; the page blocks fetching). The 2012 founding was seen only in snippets.",
   "tags": [
     "Génération identitaire",
     "identitarian",
@@ -29,7 +29,8 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "great-replacement-theory",
-    "researchedAt": "2026-12-03"
+    "researchedAt": "2026-12-03",
+    "manualEdits": true
   },
   "links": [
     {
@@ -38,6 +39,14 @@
       "note": "Prosecution.",
       "sources": [
         "src_gr_france3_poitiers"
+      ]
+    },
+    {
+      "to": "gr_j4_gi_dissolution_declined_2013",
+      "type": "led_to",
+      "note": "The occupation prompted calls for dissolution, which the ministry examined and declined in its answer to QE 8630.",
+      "sources": [
+        "src_gr_an_qe8630"
       ]
     }
   ]
