@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { AI_CLAIMANT, applyFinding, dateWords, parseResearchReply, recordSearches, researchPrompt } from './familyResearch';
+import { AI_CLAIMANT, applyFinding, dateWords, missingDates, missingDatesPrompt, parseMissingReply, parseResearchReply, recordSearches, researchPrompt } from './familyResearch';
 import { fd, testTree } from './familyTestTree';
 import { suggestionFromFamily } from './suggest';
 
@@ -79,6 +79,67 @@ describe('parseResearchReply and applyFinding', () => {
     const b = applyFinding(testTree(), 'william', items[3], deps);
     expect(b.space.links[0]).toMatchObject({ from: 'e_arr', to: 'lm_ww1', toWorld: true, type: 'part_of' });
     expect(applyFinding(testTree(), 'william', items[4], deps).ok).toBe(false);
+  });
+});
+
+describe('missing births and deaths, for the whole tree', () => {
+  // The test tree plus: Kid has no death; Ben has no dates at all (son of John, so long dead);
+  // Zoe is living with no birth date and is Ben's daughter.
+  const tree = () => {
+    const s = testTree();
+    return {
+      ...s,
+      people: [
+        ...s.people,
+        { id: 'ben', name: 'Ben Example', parentIds: ['john'] },
+        { id: 'zoe', name: 'Zoe Example', living: true, parentIds: ['ben'] },
+      ],
+    };
+  };
+
+  it('lists people who have died with what is missing, and keeps living people apart', () => {
+    const m = missingDates(tree(), 2026);
+    expect(m.research.find((x) => x.id === 'ben')?.needs).toEqual(['birth', 'death']);
+    expect(m.research.find((x) => x.id === 'kid')?.needs).toEqual(['death']);
+    expect(m.research.some((x) => x.id === 'william')).toBe(false);
+    expect(m.research.some((x) => x.id === 'zoe' || x.id === 'ann')).toBe(false);
+    expect(m.living.map((x) => x.id)).toEqual(['zoe']);
+  });
+
+  it('writes one prompt with ids and relatives, never naming the living', () => {
+    const s = tree();
+    const m = missingDates(s, 2026);
+    const prompt = missingDatesPrompt(s, [...m.research, { id: 'zoe', name: 'Zoe Example', needs: ['birth'] }], { index: 1, total: 2 }, 2026);
+    expect(prompt).toContain('[id: ben]');
+    expect(prompt).toContain('Parents: John Example');
+    expect(prompt).toContain('part 1 of 2');
+    expect(prompt).toContain('Children: a living relative');
+    expect(prompt).not.toContain('Zoe');
+    expect(prompt).not.toContain('[id: zoe]');
+    // Notes stay on the device in the whole-tree prompt.
+    expect(prompt).not.toContain('Transported on the ship');
+  });
+
+  it('reads the reply back per person, by id or exact name, births and deaths only', () => {
+    const s = tree();
+    const reply = 'Found two.\n```json\n' + JSON.stringify({
+      people: [
+        { id: 'ben', name: 'Ben Example', findings: [
+          { kind: 'date', event: 'birth', date: '4 MAY 1852', confidence: 'high', sources: [{ title: 'NSW birth index 1852/123', url: 'https://example.org/b' }] },
+          { kind: 'event', title: 'Moves to Bathurst', date: '1880', sources: [{ title: 'x' }] },
+        ] },
+        { name: 'Kid Example', findings: [{ kind: 'date', event: 'death', date: '1901', sources: [] }] },
+        { id: 'nobody', findings: [{ kind: 'date', event: 'death', date: '1900', sources: [{ title: 'y' }] }] },
+      ],
+    }) + '\n```';
+    const groups = parseMissingReply(reply, s);
+    expect(groups.map((g) => g.personId)).toEqual(['ben', 'kid']);
+    expect(groups[0].items).toHaveLength(1);
+    expect(groups[1].items[0].problem).toMatch(/No source/);
+    const r = applyFinding(s, 'ben', groups[0].items[0], { now: '2026-12-08T00:00:00.000Z', newId: (p: string) => `${p}_1`, resolveWorld: () => null });
+    expect(r.ok).toBe(true);
+    expect(r.space.people.find((p) => p.id === 'ben')?.born?.earliest).toBeCloseTo(1852.3, 1);
+    expect(() => parseMissingReply('no json here', s)).toThrow(/JSON/);
   });
 });
 

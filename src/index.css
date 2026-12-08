@@ -843,3 +843,8 @@ button.badge { cursor: pointer; min-height: 0; }
 .branch-chip.child { border-color: #7ee0b0aa; }
 .branch-chip.partner { border-color: #ff8fb1aa; transform: translateX(-100%) translateX(-8px); }
 .branch-chip.parents { border-color: #9fc3ffaa; transform: translateY(70%); }
+
+/* Find missing births and deaths: findings grouped by person. */
+.finding-group { margin: 10px 0; }
+.finding-group > .linkish { font-size: 15px; }
+.plain-list { list-style: none; padding: 0; margin: 4px 0; display: flex; flex-wrap: wrap; gap: 6px 14px; }
