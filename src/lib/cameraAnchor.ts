@@ -37,6 +37,26 @@ export const RIG: Record<'desktop' | 'mobile', Rig> = {
   mobile: { back: 10, height: 14, ahead: 0 },
 };
 
+/**
+ * How far along the river (in scale units) one screen pixel covers near the point the camera
+ * follows, for a camera looking down at it. Dragging on a phone moves the river by this much
+ * per pixel, so the river follows your finger instead of racing ahead of it.
+ */
+export function groundPerPixel(rig: Rig, fovDeg: number, heightPx: number): number {
+  const run = rig.back + rig.ahead;
+  const dist = Math.hypot(run, rig.height);
+  const tilt = Math.atan2(rig.height, run); // how steeply the camera looks down
+  const visible = (2 * dist * Math.tan((fovDeg * Math.PI) / 360)) / Math.sin(tilt);
+  return visible / Math.max(1, heightPx);
+}
+
+/**
+ * A flick keeps the river moving after your finger lifts, slowing smoothly to a stop.
+ * `velocity` is in scale units per millisecond; returns the new velocity after `dt` ms.
+ */
+export const FLING_TAU = 325;
+export const flingDecay = (velocity: number, dt: number) => velocity * Math.exp(-dt / FLING_TAU);
+
 /** How long a level change or expansion animates, in milliseconds. */
 export const EXPAND_MS = 500;
 

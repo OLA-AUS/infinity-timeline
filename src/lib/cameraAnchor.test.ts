@@ -2,7 +2,7 @@
 // on its anchor, and nested expand / collapse keep the camera at the right moment.
 import { describe, expect, it } from 'vitest';
 import { ymdToYear } from './dates';
-import { anchorMoments, cameraFrame, cameraTime, easeOut, RIG, transitionPose, type CameraPose } from './cameraAnchor';
+import { anchorMoments, cameraFrame, cameraTime, easeOut, RIG, transitionPose, type CameraPose, groundPerPixel, flingDecay } from './cameraAnchor';
 import { blendScales, makeScale, type TimeScale } from './timeScale';
 import { chooseLevel, collapse, continueWindow, expandCluster, FULL_RIVER, type ViewChange } from './viewStack';
 
@@ -92,3 +92,20 @@ for (const [name, rig] of Object.entries(RIG)) {
     });
   });
 }
+
+describe('groundPerPixel and flingDecay', () => {
+  it('covers the river the camera sees across the screen height', () => {
+    // The phone camera sits 10 back and 14 up: about 29.6 units of river fill the screen height.
+    const perPx = groundPerPixel(RIG.mobile, 70, 600);
+    expect(perPx * 600).toBeCloseTo(29.6, 0);
+    // A taller screen shows the same river, so each pixel covers less.
+    expect(groundPerPixel(RIG.mobile, 70, 900)).toBeLessThan(perPx);
+  });
+
+  it('slows a flick smoothly to a stop', () => {
+    expect(flingDecay(1, 0)).toBe(1);
+    expect(flingDecay(1, 325)).toBeCloseTo(Math.exp(-1));
+    expect(flingDecay(-2, 100)).toBeLessThan(0);
+    expect(Math.abs(flingDecay(-2, 100))).toBeLessThan(2);
+  });
+});

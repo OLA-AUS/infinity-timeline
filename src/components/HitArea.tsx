@@ -8,6 +8,14 @@ import * as THREE from 'three';
 /** Minimum tap-target radius in screen pixels. */
 export const MIN_TAP_RADIUS = { mobile: 22, desktop: 9 };
 
+/**
+ * A press that moved further than this (in pixels) was a drag, not a tap. On phones the river
+ * moves with your finger, so the bubble you pressed is still under it when you let go: without
+ * this, every drag that started on a bubble would open it.
+ */
+export const TAP_SLOP = 10;
+export const wasDrag = (e: { delta?: number }) => (e.delta ?? 0) > TAP_SLOP;
+
 export function HitArea({ radius, minPx, onClick, onOver, onOut }: {
   radius: number;
   minPx: number;
@@ -30,7 +38,7 @@ export function HitArea({ radius, minPx, onClick, onOver, onOut }: {
   return (
     <mesh
       ref={ref}
-      onClick={(e) => { e.stopPropagation(); onClick(); }}
+      onClick={(e) => { e.stopPropagation(); if (!wasDrag(e)) onClick(); }}
       onPointerOver={(e) => { e.stopPropagation(); onOver?.(); document.body.style.cursor = 'pointer'; }}
       onPointerOut={() => { onOut?.(); document.body.style.cursor = 'auto'; }}
     >

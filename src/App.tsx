@@ -68,6 +68,7 @@ import {
   levelForPrecision,
   periodAvailable,
   type ViewChange,
+  type ViewStack,
 } from './lib/viewStack';
 import type { SearchResult } from './lib/search';
 import { visibleRange } from './lib/bulk';
@@ -138,13 +139,6 @@ export default function App() {
   const plainLanes = useMemo(() => laneLayout([], null), []);
   // A business's own river has one line: its own.
   const businessLanes = useMemo(() => laneLayout([], null, undefined, 0, false, ['business']), []);
-  // Opening a space as the full river travels to its own time (the middle of its dates), so a
-  // family that lived in the 1800s isn't off-screen while the camera sits in 1900.
-  useEffect(() => {
-    if (!focusSpace) return;
-    const years = [...focusSpace.people.filter((p) => !p.archived && p.born).map((p) => p.born!.best), ...focusSpace.events.filter((e) => !e.archived).map((e) => e.date.best)].sort((a, b) => a - b);
-    if (years.length) setTargetS(sFor(scale, years[Math.floor(years.length / 2)]));
-  }, [focusSpace?.id]); // eslint-disable-line react-hooks/exhaustive-deps
   const [view, setView] = useState<ViewRequest>({ change: { stack: FULL_RIVER, anchor: { camera: true } }, seq: 0 });
   const stack = view.change.stack;
   const window_ = currentWindow(stack);
@@ -243,6 +237,28 @@ export default function App() {
     const a = change.anchor;
     setTargetS(sFor(next, 'at' in a ? a.at : yearRef.current + (a.shift ?? 0)));
   }, [sFor]);
+
+  // Opening a space as the full river opens the river at the space's own years: a family from
+  // 1820 to 2000 fills the screen instead of sitting in a sliver of the full river (on a phone
+  // or a Fold that left everything crammed at the top). The camera starts at the middle of its
+  // dates. Going back to the world returns to the full river, unless you've moved on since.
+  const focusStack = useRef<ViewStack | null>(null);
+  useEffect(() => {
+    if (!focusSpace) {
+      if (focusStack.current && view.change.stack === focusStack.current) apply({ stack: FULL_RIVER, anchor: { camera: true } });
+      focusStack.current = null;
+      return;
+    }
+    const now = new Date().getFullYear() + 1;
+    const years = [...focusSpace.people.filter((p) => !p.archived && p.born).map((p) => p.born!.best), ...focusSpace.events.filter((e) => !e.archived).map((e) => e.date.best)]
+      .filter((y) => Number.isFinite(y) && y <= now)
+      .sort((a, b) => a - b);
+    if (!years.length) return;
+    const change = expandCluster(FULL_RIVER, [years[0], years[years.length - 1]]);
+    const next = { ...change, anchor: { at: years[Math.floor(years.length / 2)] } };
+    focusStack.current = next.stack;
+    apply(next);
+  }, [focusSpace?.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Scrolling past the open block opens the next (or previous) one, like Continue does:
   // 1830s → 1840s going forward, → 1820s going back. It goes by where the camera is heading
