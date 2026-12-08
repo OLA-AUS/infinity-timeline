@@ -843,6 +843,13 @@ button.badge { cursor: pointer; min-height: 0; }
 .branch-chip.child { border-color: #7ee0b0aa; }
 .branch-chip.partner { border-color: #ff8fb1aa; transform: translateX(-100%) translateX(-8px); }
 .branch-chip.parents { border-color: #9fc3ffaa; transform: translateY(70%); }
+.branch-chip.ancestor { border-color: #ffd36baa; font-size: 14px; }
+/* Brothers and sisters on a family-history river: there, but quiet. */
+.branch-chip.sibling { opacity: 0.6; font-size: 12px; padding: 3px 8px; border-color: #ffffff33; }
+.branch-chip.sibling small { font-size: 11px; }
+.person-modes { display: flex; gap: 4px; flex: none; }
+.person-toggle.on { background: #5cc8ff55; border-color: #5cc8ff; }
+.person-rivers { margin-top: 6px; gap: 6px; }
 
 /* Find missing births and deaths: findings grouped by person. */
 .finding-group { margin: 10px 0; }

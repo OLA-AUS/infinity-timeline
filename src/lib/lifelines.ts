@@ -20,6 +20,10 @@ export interface Lifeline {
   points: LifelinePoint[];
   /** No death date and not marked living: the end is a guess, so it's drawn fading out. */
   openEnded: boolean;
+  /** Drawn dashed before this year (a partner's life before they joined the family). */
+  dashedUntil?: number;
+  /** Drawn very lightly (brothers and sisters on a family-history river). */
+  faint?: boolean;
 }
 
 export interface FamilyLayout {
