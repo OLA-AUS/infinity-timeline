@@ -11,7 +11,9 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_mig_brac"
+      "src_mig_brac",
+      "src_mig_i3_bha",
+      "src_mig_i3_si2009"
     ]
   },
   "topicIds": [
@@ -24,6 +26,19 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "western-immigration",
-    "researchedAt": "2026-11-30"
-  }
+    "researchedAt": "2026-11-30",
+    "manualEdits": true
+  },
+  "end": {
+    "earliest": 1964,
+    "latest": 1965,
+    "best": 1964.5,
+    "precision": "year",
+    "method": "documented",
+    "sources": [
+      "src_mig_i3_bha",
+      "src_mig_i3_si2009"
+    ]
+  },
+  "dateNote": "The Bracero History Archive dates the agreement to 4 Aug 1942 and says Public Law 78 formalised the programme in 1951. The programme figure is 4.6 million contracts, not people: the Archive says many individuals returned on several contracts, and the Smithsonian (2009) put individual workers at approximately 2 million. A 4.5 million figure was not found in any opened source. Opened sources give the end only as 1964."
 }
