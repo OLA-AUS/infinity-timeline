@@ -115,6 +115,13 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Legrain argues immigrants are neither burden nor threat, which cuts against treating diversification mainly as loss. (opening chapter 'Them and Us?')"
+        },
+        {
+          "id": "gr_claim_value_majority_loss_ev4",
+          "sourceId": "src_gr_j4_kaufmann_sneps",
+          "direction": "for",
+          "relevance": 0.15,
+          "note": "Confirms only the publication details (UK 25 Oct 2018, Penguin Allen Lane; US 28 Jan 2019, Overlook Press); the book's value argument was not opened. (page header)"
         }
       ]
     },
@@ -159,6 +166,45 @@
           "direction": "against",
           "relevance": 0.3,
           "note": "Context only: courts disagree on whether Potsdam plans covered citizens, so the scope of 'remigration' as presented there is contested. (summary paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "gr_j4_claim_orban_mixed_race",
+      "parentClaimId": "gr_claim_value_strength",
+      "stance": "opposes",
+      "text": "Migration amounts to 'population replacement or inundation'; Hungarians are willing to mix with other Europeans but 'do not want to become peoples of mixed-race'.",
+      "claimant": {
+        "id": "claimant_viktor_orban",
+        "name": "Viktor Orban",
+        "kind": "person",
+        "description": "Prime Minister of Hungary, speaking at Tusnadfurdo on 23 July 2022",
+        "source": "src_gr_orban_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "Orban frames this as a democratic preference, not a slur. He says Hungary offered the post-West 'tolerance', 'allowing each to decide for themselves whom they want to live alongside'. He grounds the urgency in demography ('far more funerals than baptisms'). He also cites a projection that around 2050 residents of non-European origin will exceed 50 per cent in some western European cities.",
+      "falsifiableBy": "The value judgement itself cannot be tested empirically. Its demographic premise (over 50 per cent non-European-origin residents in some western cities around 2050) can be tested against national statistics and projections.",
+      "evidence": [
+        {
+          "id": "gr_j4_claim_orban_mixed_race_ev1",
+          "sourceId": "src_gr_orban_2022",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Primary text of the value claim. The same speech also makes a separate agency claim ('Brussels, reinforced with Soros-affiliated troops, simply wants to force migrants on us'), which is logged under gr_topic_orchestrated, not here. (paragraphs beginning 'The second challenge is migration' and 'In such a multi-ethnic context')"
+        },
+        {
+          "id": "gr_j4_claim_orban_mixed_race_ev2",
+          "sourceId": "src_gr13b_politifact_biden",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Biden, 17 Feb 2015, makes the opposite value judgement on a similar demographic premise: fewer than 50% 'white, European stock' is 'not a bad thing'. ('If your time is short' and quoted clip)"
+        },
+        {
+          "id": "gr_j4_claim_orban_mixed_race_ev3",
+          "sourceId": "src_gr_j4_dehaas_2025",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Disputes the replacement premise rather than the value: immigration's overall magnitude is 'simply too small to believe migrants will replace native populations'. (answer to the 'Great Replacement' question)"
         }
       ]
     }

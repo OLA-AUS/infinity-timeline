@@ -47,6 +47,13 @@
           "direction": "for",
           "relevance": 0.3,
           "note": "Shows reach on prime-time TV, not truth. (summary line)"
+        },
+        {
+          "id": "gr_claim_deliberate_ev5",
+          "sourceId": "src_gr_orban_2022",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "An agency claim in a European, not US, context: 'Brussels, reinforced with Soros-affiliated troops, simply wants to force migrants on us'. (same paragraph)"
         }
       ]
     },
@@ -79,6 +86,20 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "'Some immigration is needed to prevent population decline in all countries and regions examined.' (major findings)"
+        },
+        {
+          "id": "gr_claim_un_not_a_plan_ev3",
+          "sourceId": "src_gr_un_press_2000",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "The press release presents replacement migration as scenarios and calls ageing-offset volumes 'entirely out of line with both past experience and reasonable expectations'. (Major findings, final three bullets)"
+        },
+        {
+          "id": "gr_claim_un_not_a_plan_ev4",
+          "sourceId": "src_gr_j4_aap_un_2026",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "AAP FactCheck's verdict: 'False. It is a population analysis that makes no policy recommendations.' (Our verdict)"
         }
       ]
     },
@@ -227,6 +248,52 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "'Throughout, Camus emphasises that he does not believe in a conspiracy.' (review)"
+        }
+      ]
+    },
+    {
+      "id": "gr_claim_un_blueprint",
+      "parentClaimId": "gr_claim_un_not_a_plan",
+      "stance": "opposes",
+      "text": "The UN, together with the European Commission, is knowingly organising Europe's 'submersion migratoire', as shown by UN 'technocrats' asking Europe to take in 120 million non-European immigrants.",
+      "claimant": {
+        "id": "claimant_marine_le_pen",
+        "name": "Marine Le Pen",
+        "kind": "person",
+        "description": "French politician, quoted as speaking during the 2015 migration crisis",
+        "source": "src_gr_j4_vercoustre_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "The UN Population Division did publish a report titled Replacement Migration in March 2000. Its press release states 'Population decline is inevitable in the absence of replacement migration' and lists 'replacement migration and the integration of large numbers of recent migrants' among issues governments must address. Under its working-age scenario, post-1995 immigrants and their descendants would be 30 to 39 per cent of Japan, Germany and Italy in 2050. Le Pen reads this public, institutional framing as a statement of intent.",
+      "falsifiableBy": "A UN resolution, directive or member-state commitment adopting the report's migration volumes as targets would support it. The report's own finding that ageing-offset volumes are 'entirely out of line with both past experience and reasonable expectations', and the absence of any policy recommendation, count against it.",
+      "evidence": [
+        {
+          "id": "gr_claim_un_blueprint_ev1",
+          "sourceId": "src_gr_j4_vercoustre_2022",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Records Le Pen's words and says she tied the 2015 crisis to the UN report of 21 March 2000. The link to the report is Vercoustre's, summarising Heran, not hers in the quoted words. (paragraph 2)"
+        },
+        {
+          "id": "gr_claim_un_blueprint_ev2",
+          "sourceId": "src_gr_j4_vercoustre_2022",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Says the press seized on the most radical of six scenarios, one the UN itself considered unreal, and that scenario 6 proves by absurdity that immigration cannot prevent ageing. (paragraphs 2 and 5)"
+        },
+        {
+          "id": "gr_claim_un_blueprint_ev3",
+          "sourceId": "src_gr_un_press_2000",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "Maintaining support ratios 'would in all cases entail volumes of immigration entirely out of line with both past experience and reasonable expectations'. Raising the working-age limit to about 75 would maintain them. (Major findings, final three bullets)"
+        },
+        {
+          "id": "gr_claim_un_blueprint_ev4",
+          "sourceId": "src_gr_j4_aap_un_2026",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Verdict: 'a population analysis that makes no policy recommendations'. ANU demographer Vladimir Canudas-Romo says the UN can advise countries but cannot impose plans. (Our verdict; paragraphs 2-4 and Canudas-Romo quotes)"
         }
       ]
     }

@@ -242,6 +242,52 @@
           "note": "Under one fixed definition immigrants grew \"de 2,1 % par an en moyenne contre 0,3 % pour l'ensemble de la population\". (Figure 1 text)"
         }
       ]
+    },
+    {
+      "id": "gr_j4_claim_dehaas_magnitude",
+      "parentClaimId": "gr_claim_pace_gradual",
+      "stance": "supports",
+      "text": "Immigration is 'too small in magnitude' to turn Europe into a continent of dying white pensioners replaced by young immigrants; migrants will form a considerable part of the future population but will not replace natives.",
+      "claimant": {
+        "id": "claimant_hein_de_haas",
+        "name": "Hein de Haas",
+        "kind": "person",
+        "description": "Dutch sociologist; author of How Migration Really Works",
+        "source": "src_gr_j4_dehaas_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "De Haas argues that labour demand is the dominant driver of migration and that inflows stop when economies weaken, citing young Spaniards moving to Morocco after 2008. He also rejects the opposite myth: counteracting ageing would need immigration 'five or ten times greater than today'. This matches the UN's finding that such volumes are unrealistic.",
+      "falsifiableBy": "Official projections showing native-origin populations becoming minorities in major European countries within a few decades would count against it.",
+      "evidence": [
+        {
+          "id": "gr_j4_claim_dehaas_magnitude_ev1",
+          "sourceId": "src_gr_j4_dehaas_2025",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "His own words: migrants 'will form a considerable part of future population' but the magnitude is 'simply too small' for replacement. (answers to the 'Great Replacement' and ageing questions)"
+        },
+        {
+          "id": "gr_j4_claim_dehaas_magnitude_ev2",
+          "sourceId": "src_gr_un_press_2000",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "The UN found ageing-offset volumes 'entirely out of line with both past experience and reasonable expectations'. (Major findings, final three bullets)"
+        },
+        {
+          "id": "gr_j4_claim_dehaas_magnitude_ev3",
+          "sourceId": "src_gr_un_press_2000",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Hypothetical only: if working-age-offset flows occurred, post-1995 immigrants and descendants would be 30 to 39 per cent of Japan, Germany and Italy by 2050. (Major findings, working-age bullet)"
+        },
+        {
+          "id": "gr_j4_claim_dehaas_magnitude_ev4",
+          "sourceId": "src_gr_orban_2022",
+          "direction": "against",
+          "relevance": 0.2,
+          "note": "A political projection, not data: some western European cities above 50 per cent non-European origin around 2050. (paragraph beginning 'The second challenge is migration')"
+        }
+      ]
     }
   ]
 }
