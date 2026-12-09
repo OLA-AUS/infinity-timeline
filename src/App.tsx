@@ -744,6 +744,7 @@ export default function App() {
         }}
         lockYears={pr && !resultsRiver ? pr.window : null}
         quietIds={resultsRiver ? undefined : quietIds}
+        slimSpans={!!pr && !resultsRiver}
       />
 
       {/* The main river's header: brand and the big date on one line, the scale bar under it,
