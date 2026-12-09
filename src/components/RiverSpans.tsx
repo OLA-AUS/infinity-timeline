@@ -101,8 +101,12 @@ function bandGeometry(scale: TimeScale, from: number, to: number, lane: Field | 
   return g;
 }
 
-/** A glowing tube and band from the earliest to the latest possible date. */
-export function UncertaintySpan({ resolved, lane, color: laneColor, y, scale, dim = false }: { resolved: ResolvedDate; lane: Field | number; color: string; y: number; scale: TimeScale; dim?: boolean }) {
+/**
+ * A glowing tube and band from the earliest to the latest possible date. `slim` (a person's river,
+ * where threads run straight and close together) draws only a thin, faint line: the full glow and
+ * band read as a thick beam there and hide the threads.
+ */
+export function UncertaintySpan({ resolved, lane, color: laneColor, y, scale, dim = false, slim = false }: { resolved: ResolvedDate; lane: Field | number; color: string; y: number; scale: TimeScale; dim?: boolean; slim?: boolean }) {
   const { date, disputed } = resolved;
   const color = disputed ? DISPUTED_COLOR : laneColor;
 
@@ -117,17 +121,17 @@ export function UncertaintySpan({ resolved, lane, color: laneColor, y, scale, di
     const s0 = scale.toS(date.earliest);
     const best = (scale.toS(date.best) - s0) / (scale.toS(date.latest) - s0);
     const materials = [
-      spanMaterial(color, best, disputed, dim ? 0.5 : 1),
+      spanMaterial(color, best, disputed, slim ? 0.45 : dim ? 0.5 : 1),
       spanMaterial(color, best, disputed, dim ? 0.15 : 0.35),
       spanMaterial(color, best, disputed, dim ? 0.25 : 0.7, true),
     ];
     return {
-      core: new THREE.TubeGeometry(curve, 48, 0.12, 8, false),
+      core: new THREE.TubeGeometry(curve, 48, slim ? 0.05 : 0.12, 8, false),
       halo: new THREE.TubeGeometry(curve, 48, dim ? 0.25 : 0.45, 12, false),
       band: bandGeometry(scale, date.earliest, date.latest, lane, -0.3, dim ? 0.8 : 2),
       materials,
     };
-  }, [date.earliest, date.latest, date.best, lane, y, color, disputed, dim, scale]);
+  }, [date.earliest, date.latest, date.best, lane, y, color, disputed, dim, slim, scale]);
 
   // Free GPU memory when the span goes away or changes.
   useEffect(() => () => {
@@ -144,8 +148,8 @@ export function UncertaintySpan({ resolved, lane, color: laneColor, y, scale, di
   return (
     <group>
       <mesh geometry={core} material={materials[0]} />
-      <mesh geometry={halo} material={materials[1]} />
-      <mesh geometry={band} material={materials[2]} />
+      {!slim && <mesh geometry={halo} material={materials[1]} />}
+      {!slim && <mesh geometry={band} material={materials[2]} />}
       {/* One marker per proposed date still standing, on the band so the event sphere can't hide it. */}
       {disputed &&
         resolved.contenders

@@ -109,6 +109,8 @@ interface Props {
   lockYears?: { start: number; end: number } | null;
   /** Events drawn as dots without a label (a child's birth on a person's river: their branch names them). */
   quietIds?: Set<string>;
+  /** Draw date-uncertainty spans as thin faint lines (a person's river), not glowing bands. */
+  slimSpans?: boolean;
 }
 
 /** A tappable side-stream on a person's river, at a moment and a sideways slot (in threads). */
@@ -1271,7 +1273,7 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void; do
         return (
           <group key={id}>
             <EventNode ev={ev} resolved={r} scale={display} onClick={() => bubbleClick(id)} highlighted={highlightId === id} selected={selectedId === id} showLabel={showLabel && !props.quietIds?.has(id)} labelBelow={labelBelow} mobile={mobile} cursor={cursor} together={together} />
-            {spanVisible(r.date, display) && <UncertaintySpan resolved={r} lane={props.lanes.xOf(ev)} color={colorOf(ev)} y={0.6} scale={display} dim={!!ev.provenance} />}
+            {spanVisible(r.date, display) && <UncertaintySpan resolved={r} lane={props.lanes.xOf(ev)} color={colorOf(ev)} y={0.6} scale={display} dim={!!ev.provenance} slim={props.slimSpans} />}
           </group>
         );
       })}
