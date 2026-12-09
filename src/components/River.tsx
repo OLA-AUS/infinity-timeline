@@ -51,6 +51,7 @@ import { anchorMoments, cameraFrame, cameraTime, dragAxis, easeOut, EXPAND_MS, f
 import { blendScales, formatAtUnit, makeScale, windowTicks, type ScaleLevel, type TimeScale, type TimeWindow } from '../lib/timeScale';
 import { currentWindow, type ViewChange } from '../lib/viewStack';
 import { place, spanVisible, UncertaintySpan } from './RiverSpans';
+import { VIRTUAL } from '../lib/personRiver';
 import { HitArea, MIN_TAP_RADIUS, TAP_SLOP, wasDrag } from './HitArea';
 import { nearestWithin } from '../lib/dotPick';
 import { TopicScene, type TopicProps } from './TopicRiver';
@@ -1273,7 +1274,8 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void; do
         return (
           <group key={id}>
             <EventNode ev={ev} resolved={r} scale={display} onClick={() => bubbleClick(id)} highlighted={highlightId === id} selected={selectedId === id} showLabel={showLabel && !props.quietIds?.has(id)} labelBelow={labelBelow} mobile={mobile} cursor={cursor} together={together} />
-            {spanVisible(r.date, display) && <UncertaintySpan resolved={r} lane={props.lanes.xOf(ev)} color={colorOf(ev)} y={0.6} scale={display} dim={!!ev.provenance} slim={props.slimSpans} />}
+            {/* A made-up marker (an estimated birth, "together by about…") gets no span: its range is only a guess, and a decades-long line reads as a thread of its own. */}
+            {spanVisible(r.date, display) && !ev.id.includes(`:${VIRTUAL}`) && <UncertaintySpan resolved={r} lane={props.lanes.xOf(ev)} color={colorOf(ev)} y={0.6} scale={display} dim={!!ev.provenance} slim={props.slimSpans} />}
           </group>
         );
       })}
