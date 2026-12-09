@@ -72,7 +72,7 @@
           "sourceId": "src_cov_ld_oxfam_ik_2022",
           "direction": "for",
           "relevance": 0.5,
-          "note": "Claimant's statement: 'Central banks pumped trillions of dollars into financial markets to save the economy'. Based on nominal Forbes data. (Bucher quotation)"
+          "note": "Claimant's statement: 'Central banks pumped trillions of dollars into financial markets to save the economy'. Based on nominal Forbes data. (Bucher quotation) Also: Oxfam's own press release (17 Jan 2022): the ten richest men went from $700bn to $1.5tn in the first two years of the pandemic; billionaire wealth up $5tn; 'Extreme inequality is a form of economic violence' resulting from 'policies and political decisions'. The claimant's own words."
         },
         {
           "id": "cov_ld_claim_rich_policy_driven_ev2",
@@ -207,6 +207,31 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "On excluding mining: 'This claim is doubly false.' The Institute says mining profits drove the initial post-COVID inflation. (Introduction and Summary, p.2)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl8_claim_iea_net_wealth",
+      "parentClaimId": "cov_ld_claim_rich_policy_driven",
+      "stance": "opposes",
+      "text": "Oxfam's wealth-concentration headlines rest on a net-wealth method (assets minus debts) that is misleading and produces 'largely meaningless headline fodder'.",
+      "claimant": {
+        "id": "claimant_mark_littlewood",
+        "name": "Mark Littlewood",
+        "kind": "person",
+        "description": "Director General, Institute of Economic Affairs",
+        "source": "src_cov_cl8_iea_littlewood_2017"
+      },
+      "madeAt": "2017-01-16",
+      "steelman": "Net-wealth rankings count an indebted graduate with high future earnings among the world's poorest, so headline comparisons between billionaires and the bottom half say little about poverty or about whether policy caused the gains.",
+      "falsifiableBy": "Showing that Oxfam's billionaire-gain figures (Forbes-type gross fortunes) do not depend on the net-wealth distribution of the poorest, or that conclusions hold under consumption or income measures.",
+      "evidence": [
+        {
+          "id": "cov_cl8_claim_iea_net_wealth_ev1",
+          "sourceId": "src_cov_cl8_iea_littlewood_2017",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Aimed at Oxfam's earlier 'eight people' report, not the 2022 Inequality Kills briefing; the method critique applies only to the net-wealth comparison, not the ten-richest-men fortune figures. madeAt 2017-01-16 is from the IEA media index and City A.M. (16 Jan 2017), which quotes the same line; supplied by the enrichment pass and not opened by me, since the statement page itself is undated. (IEA media statement, paragraphs 2 to 3)"
         }
       ]
     }

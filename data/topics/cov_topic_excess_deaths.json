@@ -250,6 +250,13 @@
           "direction": "for",
           "relevance": 0.6,
           "note": "OWID summarises method and caveats. Latest cumulative global total not captured; the Lancet (Wang et al.) gives The Economist's total for 1 Jan 2020-27 Dec 2021 as 18.0 million (95% UI 12.9-21.0). (Sources and processing: The Economist - Excess Deaths Model)"
+        },
+        {
+          "id": "cov_cl2_claim_economist_model_ev2",
+          "sourceId": "src_cov_cl8_scirep_thailand_2024",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Scientific Reports (8 Apr 2024) quotes The Economist's model at 28.5 million excess deaths worldwide (accessed 27 Jan 2024) against 7 million official deaths; no range given, and it notes such models extrapolate to countries with missing data. Second-hand: the Economist page itself was not opened."
         }
       ]
     },
@@ -492,6 +499,31 @@
           "direction": "against",
           "relevance": 0.8,
           "note": "Working Group estimate for 2021: around +2,000 (+1%) excess deaths, with 1,217 doctor-certified COVID-19 deaths; doctor-certified 2021 total 'not outside the prediction interval for the year across all causes'. (In summary; Total excess deaths in 2020 and 2021)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl8_claim_healthfeedback_dowd",
+      "parentClaimId": "cov_cl2_claim_dowd",
+      "stance": "opposes",
+      "text": "US excess deaths among 25 to 44-year-olds in 2021 and 2022 rose with the Delta and Omicron COVID-19 waves rather than with the January to May 2021 vaccination ramp-up, so attributing them to COVID-19 vaccines is unsupported.",
+      "claimant": {
+        "id": "claimant_health_feedback_science_feedback",
+        "name": "Health Feedback (Science Feedback)",
+        "kind": "institution",
+        "description": "Science fact-checking network (Science Feedback). Its 11 Jan 2023 review describes Dowd as 'a former investment portfolio manager at BlackRock' and also rated as 'Factually inaccurate' his claim that sudden adult death syndrome is new, noting reports of SADS 'date back to the 90s'.",
+        "source": "src_cov_cl2_sciencefeedback_dowd"
+      },
+      "madeAt": "2023-01-11",
+      "steelman": "If vaccines drove the excess, the largest spike would come when vaccination rose fastest. Health Feedback, citing CDC data retrieved 11 Jan 2023, says that 'by mid-May 2021, slightly over 50% of people aged 25 to 49 had already received at least one dose, while about 40% were fully vaccinated', yet excess deaths fell close to pre-vaccine levels then. They spiked in September to December 2021 alongside COVID-19 deaths, when 'only about 10% in this age group had received an updated booster shot' (CDC age band 25 to 49, not 25 to 44).",
+      "falsifiableBy": "Age-specific all-cause mortality by vaccination status showing higher adjusted mortality in vaccinated than unvaccinated 25 to 44-year-olds in 2021 and 2022, or excess concentrated in more-vaccinated places.",
+      "evidence": [
+        {
+          "id": "cov_cl8_claim_healthfeedback_dowd_ev1",
+          "sourceId": "src_cov_cl2_sciencefeedback_dowd",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Compares Dowd's own excess-death graph with Our World in Data COVID-19 deaths and CDC vaccination timing; cites a CDC MMWR study and a JAMA study. (Review, section 'Excess deaths are likely due to COVID-19 directly or indirectly', Figures 1 to 4)"
         }
       ]
     }

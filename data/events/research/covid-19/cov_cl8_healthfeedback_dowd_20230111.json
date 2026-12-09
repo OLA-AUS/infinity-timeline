@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl8_healthfeedback_dowd_20230111",
+  "title": "Health Feedback rates Edward Dowd's vaccine excess-death claim 'Unsupported'",
+  "summary": "Health Feedback (Science Feedback) published a review rating as 'Unsupported' Edward Dowd's claim, made while promoting his book 'Cause Unknown', that COVID-19 vaccines are causing excess deaths. It argued US excess deaths among 25 to 44-year-olds tracked Delta and Omicron COVID-19 waves rather than the timing of vaccination.",
+  "field": "medicine",
+  "date": {
+    "earliest": 2023.027397,
+    "latest": 2023.030137,
+    "best": 2023.028767,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl2_sciencefeedback_dowd"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Posting date shown on the review page.",
+  "tags": [
+    "Dowd",
+    "excess deaths",
+    "fact-check",
+    "Cause Unknown"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-09"
+  }
+}
