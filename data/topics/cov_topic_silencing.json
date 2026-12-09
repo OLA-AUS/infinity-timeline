@@ -813,6 +813,61 @@
           "note": "Meta's figure in Meta's words: the twelve were responsible for about 0.05% of all views of vaccine-related content on Facebook. Views and content share measure different things, so the two figures are not a direct contradiction. (paragraph on the 12 people)"
         }
       ]
+    },
+    {
+      "id": "cov_cl7_claim_strasburger_dossiers",
+      "text": "Members of both Houses of Parliament were included in Counter Disinformation Unit dossiers for criticising the Government.",
+      "claimant": {
+        "id": "claimant_lord_strasburger",
+        "name": "Lord Strasburger",
+        "kind": "person",
+        "description": "Liberal Democrat peer; described by STV/PA as chair of Big Brother Watch",
+        "source": "src_cov_cl7_stv_cdu"
+      },
+      "madeAt": 2023,
+      "steelman": "Records released to Big Brother Watch showed government units collecting critics' posts, including parliamentarians', in media summaries during the pandemic.",
+      "falsifiableBy": "CDU or NSOIT records showing parliamentarians appeared only in routine press summaries, never in files compiled on them or referred to platforms.",
+      "evidence": [
+        {
+          "id": "cov_cl7_claim_strasburger_dossiers_ev1",
+          "sourceId": "src_cov_cl7_stv_cdu",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "His statement in the Lords as reported by PA; no documents quoted in the article. (STV News, 18 Jul 2023, Lord Strasburger's question)"
+        },
+        {
+          "id": "cov_cl7_claim_strasburger_dossiers_ev2",
+          "sourceId": "src_cov_cl7_stv_cdu",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The minister says the unit doesn't monitor individuals or political debate, though parliamentarians' writing could appear in departmental media summaries. (STV News, Viscount Camrose's reply)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl7_claim_cdu_not_monitor",
+      "parentClaimId": "cov_cl7_claim_strasburger_dossiers",
+      "stance": "opposes",
+      "text": "The Counter Disinformation Unit does not monitor individuals or political debate, or refer content from politicians, political parties or journalists to social media companies; parliamentarians' writing may nonetheless appear in departmental media summaries.",
+      "claimant": {
+        "id": "claimant_viscount_camrose_jonathan_berry",
+        "name": "Viscount Camrose (Jonathan Berry)",
+        "kind": "person",
+        "description": "Parliamentary Under-Secretary of State, UK Department for Science, Innovation and Technology",
+        "source": "src_cov_cl7_stv_cdu"
+      },
+      "madeAt": 2023,
+      "steelman": "The CDU's stated remit was to analyse disinformation narratives and attempts to manipulate the information environment, including on COVID-19 and the Russian invasion of Ukraine, and the Government says it does not act against legitimate political debate.",
+      "falsifiableBy": "Disclosure of CDU or NSOIT records showing named MPs, journalists or parties were individually profiled and their content referred to platforms for removal because of lawful criticism of the Government.",
+      "evidence": [
+        {
+          "id": "cov_cl7_claim_cdu_not_monitor_ev1",
+          "sourceId": "src_cov_cl7_stv_cdu",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Minister states the CDU does not monitor individuals or political debate or refer such content to social media companies. (STV News, 18 Jul 2023, Viscount Camrose remarks)"
+        }
+      ]
     }
   ]
 }

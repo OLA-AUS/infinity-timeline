@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl7_malone_twitter_suspension_2021",
+  "title": "Twitter permanently suspends Robert Malone's account",
+  "summary": "Twitter removed the account of Robert Malone, an mRNA-vaccine researcher, for violating its COVID-19 misinformation policy after he shared a Canadian COVID Care Alliance video, according to Fox News's report of his later reinstatement.",
+  "field": "technology",
+  "date": {
+    "earliest": 2021.991781,
+    "latest": 2021.994521,
+    "best": 2021.993151,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl7_fox_malone"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "29 December 2021 per Fox News (13 Dec 2022). Twitter's own statement at the time was not opened.",
+  "tags": [
+    "speech",
+    "moderation",
+    "twitter",
+    "vaccines"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-09"
+  }
+}

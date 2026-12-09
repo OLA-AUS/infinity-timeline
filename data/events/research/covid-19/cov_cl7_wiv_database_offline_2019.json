@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl7_wiv_database_offline_2019",
+  "title": "WIV bat-coronavirus sequence database taken offline (12 September 2019)",
+  "summary": "According to VICE reporting dated 20 August 2021, the Wuhan Institute of Virology shut off public access to its database of bat-coronavirus genetic sequences on 12 September 2019, with Shi Zhengli saying it was taken offline after cyberattacks. Former US CDC director Robert Redfield, who favors a lab-origin hypothesis, questioned the September 2019 timing in a Wall Street Journal op-ed; VICE described such insinuations as largely disputed.",
+  "field": "science",
+  "date": {
+    "earliest": 2019.69589,
+    "latest": 2019.69863,
+    "best": 2019.69726,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl7_vice_database"
+    ]
+  },
+  "topicIds": [],
+  "place": "Wuhan, Hubei Province, China",
+  "dateNote": "Database shutdown date of 12 September 2019 per DRASTIC analysis cited by VICE.",
+  "tags": [
+    "origins",
+    "WIV",
+    "database",
+    "transparency"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-09"
+  }
+}

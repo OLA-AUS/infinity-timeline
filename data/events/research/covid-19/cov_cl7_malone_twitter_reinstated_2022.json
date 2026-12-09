@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl7_malone_twitter_reinstated_2022",
+  "title": "Twitter reinstates Robert Malone's account",
+  "summary": "Fox News reported that on 12 December 2022 Twitter unsuspended the account of Robert Malone, an mRNA-vaccine researcher who had been removed on 29 December 2021 for violating the platform's COVID-19 misinformation policy. The reinstatement followed Twitter's announcement that it would no longer enforce that policy.",
+  "field": "technology",
+  "date": {
+    "earliest": 2022.945205,
+    "latest": 2022.947945,
+    "best": 2022.946575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl7_fox_malone"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "cov_cl7_malone_twitter_suspension_2021",
+      "type": "response_to",
+      "note": "Fox News reports Malone, removed on 29 December 2021 under the COVID-19 misinformation policy, was reinstated on 12 December 2022 after Twitter stopped enforcing that policy.",
+      "sources": [
+        "src_cov_cl7_fox_malone"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "Account unsuspended Monday 12 December 2022; Fox News article published 13 December 2022.",
+  "tags": [
+    "speech",
+    "moderation",
+    "twitter",
+    "vaccines"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-09"
+  }
+}
