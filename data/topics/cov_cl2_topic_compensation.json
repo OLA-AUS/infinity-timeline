@@ -30,6 +30,20 @@
           "direction": "for",
           "relevance": 0.9,
           "note": "14,250 COVID-19 claims filed; 8,369 decisions; 120 eligible; 66 compensated; 8,249 denied (3,585 missing records, 1,670 standard of proof, 2,730 late). The live page later showed, as of 1 Nov 2026: 14,270 claims filed, 8,542 decisions, 124 eligible, 70 compensated, 8,418 denied. ('CICP data for COVID-19 claims (as of October 1, 2026)')"
+        },
+        {
+          "id": "cov_cl2_claim_cicp_standard_ev2",
+          "sourceId": "src_cov_cl3_hrsa_cicp_t1",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "11,198 claims alleging COVID-19 vaccine injury or death filed as of 1 Oct 2026; counts filings only, not decisions. (Table 1 header)"
+        },
+        {
+          "id": "cov_cl2_claim_cicp_standard_ev3",
+          "sourceId": "src_cov_cl3_hrsa_cicp_t4",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Compensated COVID-19 vaccine claims include TTS, VITT, GBS, myocarditis, anaphylaxis and syncope awards from $740.10 to $5,942,538.84 (data as of 1 Nov 2026); the full row count was not rendered. (Table 4 rows 31-72)"
         }
       ]
     },
@@ -60,6 +74,20 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "Official response: sympathy, 'acceptable safety profile'; causation in each case is for expert evidence. (AstraZeneca statement)"
+        },
+        {
+          "id": "cov_cl2_claim_scott_family_ev3",
+          "sourceId": "src_cov_cl2_telegraph_az_2024",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "AstraZeneca's February 2024 defence: 'It is admitted that the AZ vaccine can, in very rare cases, cause TTS'; in May 2023 it had written that it did not accept TTS is caused by the vaccine at a generic level. (quotes from the defence filing)"
+        },
+        {
+          "id": "cov_cl2_claim_scott_family_ev4",
+          "sourceId": "src_cov_cl2_telegraph_az_2024",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "FOI figures: of 163 VDPS payouts by February 2024, at least 158 went to AstraZeneca recipients; counts payouts made, not claims. (paragraph on FOI figures)"
         }
       ]
     },
@@ -120,6 +148,97 @@
           "direction": "for",
           "relevance": 0.9,
           "note": "Panel finding and action. (Vaccines p.14; Immediate action 2, p.18)"
+        },
+        {
+          "id": "cov_cl2_claim_inquiry_review_vcs_ev2",
+          "sourceId": "src_cov_cl3_abc_730_2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Of 4,962 claims received up to the Sep 2024 cut-off: 522 approved (more than $40 million paid), 2,482 denied, 1,045 withdrawn, 722 unresolved; lawyer Tanya Neilson says there is no external right of review. Figures differ from the Services Australia figures reported in Apr 2026: keep both."
+        },
+        {
+          "id": "cov_cl2_claim_inquiry_review_vcs_ev3",
+          "sourceId": "src_cov_cl3_abc_730_2026",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Services Australia figures: 4,964 lodged, 560 resulted in compensation, 2,895 not payable, 535 still active; average 530 days to finalise, including rejections. (section 'Who is accountable?')"
+        },
+        {
+          "id": "cov_cl2_claim_inquiry_review_vcs_ev4",
+          "sourceId": "src_cov_cl3_govresp_excess_2025",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "The Government did not extend the scheme but says the National Immunisation Strategy 2025-30 signals intent to explore a no-fault scheme covering all NIP vaccines. (Group 3, Babet Rec 6)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl3_claim_dressen_cicp",
+      "parentClaimId": "cov_cl2_claim_cicp_standard",
+      "stance": "opposes",
+      "text": "Brianne Dressen, co-founder of React19, says the CICP has failed the COVID-19 vaccine-injured: 'They paid out $41,000 total to 11 people.'",
+      "claimant": {
+        "id": "claimant_brianne_dressen",
+        "name": "Brianne Dressen",
+        "kind": "person",
+        "description": "US AstraZeneca trial participant who went public about her injury; co-founder of React19",
+        "source": "src_cov_cl3_chd_dressen"
+      },
+      "steelman": "HRSA's Table 1 lists 11,198 claims alleging injury or death from COVID-19 vaccines as of 1 October 2026, while many compensated COVID-19 vaccine claims in Table 4 are a few thousand dollars or less, such as $1,160.68 and $1,032.69 for myocarditis.",
+      "falsifiableBy": "HRSA data showing compensated COVID-19 vaccine claims and totals that are substantial relative to claims filed, with decision times comparable to other compensation schemes.",
+      "evidence": [
+        {
+          "id": "cov_cl3_claim_dressen_cicp_ev1",
+          "sourceId": "src_cov_cl3_chd_dressen",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Dressen attributes the 11-payout figure to HRSA's George Reed Grimes at the hearing, where FDA, CDC and HRSA witnesses defended vaccine injury surveillance; page shows no year or byline; see the govinfo NOT OPENED line for the hearing record. (Section on the Feb. 15 House hearing)"
+        },
+        {
+          "id": "cov_cl3_claim_dressen_cicp_ev2",
+          "sourceId": "src_cov_cl3_hrsa_cicp_t1",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "14,250 COVID-19 countermeasure claims filed, 11,198 alleging vaccine injury or death; counts claims filed, not decided or paid. (Table 1 header, data as of 1 Oct 2026)"
+        },
+        {
+          "id": "cov_cl3_claim_dressen_cicp_ev3",
+          "sourceId": "src_cov_cl3_hrsa_cicp_t4",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Later data list larger COVID-19 vaccine awards, including $5,942,538.84 (row 43, TTS), $301,029.62 (row 42, GBS) and $370,376.00 (rows 57 and 71); counts amounts paid; rendering stopped at row 72. (Table 4, rows 31-72 as rendered, data as of 1 Nov 2026)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl3_claim_az_causation_case_by_case",
+      "parentClaimId": "cov_cl2_claim_scott_family",
+      "stance": "refines",
+      "text": "AstraZeneca's High Court defence: 'It is admitted that the AZ vaccine can, in very rare cases, cause TTS. The causal mechanism is not known.' It says causation in each case is for expert evidence.",
+      "claimant": {
+        "id": "claimant_astrazeneca",
+        "name": "AstraZeneca",
+        "kind": "institution",
+        "description": "Manufacturer of the Oxford-AstraZeneca COVID-19 vaccine; defendant in the UK High Court claims",
+        "source": "src_cov_cl2_telegraph_az_2024"
+      },
+      "madeAt": 2024,
+      "steelman": "The defence notes TTS 'can also occur in the absence of the AZ vaccine (or any vaccine)'; product information was updated in April 2021 with UK regulator approval to flag TTS, and the company says regulators find benefits outweigh risks.",
+      "falsifiableBy": "Evidence that TTS after AstraZeneca vaccination is not very rare, or that the mechanism is established well enough to make individual causation routine.",
+      "evidence": [
+        {
+          "id": "cov_cl3_claim_az_causation_case_by_case_ev1",
+          "sourceId": "src_cov_cl2_telegraph_az_2024",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Company denies the filing is an about-turn and cites the April 2021 product-information update. (Defence quote and AstraZeneca statement)"
+        },
+        {
+          "id": "cov_cl3_claim_az_causation_case_by_case_ev2",
+          "sourceId": "src_cov_cl2_telegraph_az_2024",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Claimants' lawyer says it took AstraZeneca a year to formally admit what clinicians accepted from late 2021, accusing AZ and the Government of 'strategic games'. (Sarah Moore (Leigh Day) quote)"
         }
       ]
     }

@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl4_ccdh_reply_bickert_2021",
+  "title": "CCDH's Imran Ahmed publishes rebuttal to Meta's Disinformation Dozen post",
+  "summary": "Imran Ahmed, CEO of the Center for Countering Digital Hate, answered Monika Bickert's post point by point, saying the 73% figure came from CrowdTangle analysis of content shared over 689,000 times. He said the Dozen still had 6.3 million followers across Facebook properties.",
+  "field": "technology",
+  "date": {
+    "earliest": 2021.627397,
+    "latest": 2021.630137,
+    "best": 2021.628767,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl4_techpolicy_ahmed_2021"
+    ]
+  },
+  "topicIds": [],
+  "place": "Online",
+  "dateNote": "Same day as Meta's post (18 Aug 2021). Tech Policy Press metadata gives 15:45 UTC and Meta's page 17:00 UTC, so one of the two timestamps is probably not the true release time; kept at day precision.",
+  "tags": [
+    "ccdh",
+    "disinformation_dozen",
+    "meta"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-08",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "cov_meta_disinfo_dozen_action_2021",
+      "type": "response_to",
+      "note": "Ahmed's piece answers Bickert's 18 Aug 2021 post line by line; both are dated the same day.",
+      "sources": [
+        "src_cov_cl4_techpolicy_ahmed_2021"
+      ]
+    }
+  ]
+}

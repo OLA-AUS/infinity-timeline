@@ -243,6 +243,13 @@
           "direction": "for",
           "relevance": 0.8,
           "note": "Panel also flags falling childhood vaccination and rising measles and whooping cough. (Minimising harm, 'Vaccines', p.14)"
+        },
+        {
+          "id": "cov_cl2_claim_inquiry_mandates_ev2",
+          "sourceId": "src_cov_cl3_ipaa_2024",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Says the Inquiry was very critical of the states' lockdowns, border closures, school closures and vaccine mandates. (section 'What about Australia?')"
         }
       ]
     },
@@ -273,6 +280,36 @@
           "direction": "for",
           "relevance": 0.6,
           "note": "Those excluded by vaccine status 'became increasingly distrustful of public health orders'. (Vaccine rollout phase, p.8)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl3_claim_babet_royal_commission",
+      "text": "Senator Ralph Babet recommends that 'the federal government must establish a royal commission to examine the Australian response to the COVID-19 pandemic', with complementary state legislation.",
+      "claimant": {
+        "id": "claimant_ralph_babet",
+        "name": "Ralph Babet",
+        "kind": "person",
+        "description": "United Australia Party senator; recommendation reproduced verbatim in the Government response",
+        "source": "src_cov_cl3_govresp_excess_2025"
+      },
+      "madeAt": 2025,
+      "steelman": "The Response Inquiry 'was not a Royal Commission' and 'lacked a royal commission's coercive powers of investigation', while the states held key pandemic powers (borders, lockdowns, school closures) that a federal-only review could not fully examine.",
+      "falsifiableBy": "Evidence that the Commonwealth Response Inquiry obtained the documents and testimony it needed, including on state decisions, without coercive powers.",
+      "evidence": [
+        {
+          "id": "cov_cl3_claim_babet_royal_commission_ev1",
+          "sourceId": "src_cov_cl3_ipaa_2024",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Says a joint federal-state royal commission is needed and that the Inquiry's terms of reference precluded assessing the states. (Sections 'What about Australia?' and 'Conclusion')"
+        },
+        {
+          "id": "cov_cl3_claim_babet_royal_commission_ev2",
+          "sourceId": "src_cov_cl3_govresp_excess_2025",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "Government 'does not support this recommendation', citing numerous reviews and the Response Inquiry's nine recommendations and 26 actions of October 2024. (Group 2, Dissenting Recommendation Senator Babet 1)"
         }
       ]
     }

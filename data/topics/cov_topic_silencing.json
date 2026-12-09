@@ -280,6 +280,13 @@
           "direction": "for",
           "relevance": 0.4,
           "note": "para. 3, BMJ says article had no outright errors yet was labelled"
+        },
+        {
+          "id": "cov_claim_removed_true_or_debatable_ev7",
+          "sourceId": "src_cov_cl4_gizmodo_tf2_2022",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Bhattacharya's account carried a Trends Blacklist label; Gizmodo notes a 'recent abuse strike' label alongside and that the link between them is unclear. This is visibility limiting, not removal. (paragraph beginning 'Weiss wrote in one of her examples')"
         }
       ]
     },
@@ -526,6 +533,13 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "Zweig: Twitter 'suppressed true information from doctors and public-health experts that was at odds with U.S. government policy.' (subtitle)"
+        },
+        {
+          "id": "cov_claim_twitter_own_rules_ev4",
+          "sourceId": "src_cov_cl4_gizmodo_tf2_2022",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Twitter had disclosed in 2018 that it would use signals to organise and present content, so the files describe something already announced. (paragraph on the May 2018 'Serving healthy conversation' post)"
         }
       ]
     },
@@ -677,6 +691,20 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "Bickert said focusing on the twelve 'misses the forest for the trees'. (para. 2)"
+        },
+        {
+          "id": "cov_claim_dozen_majority_ev3",
+          "sourceId": "src_cov_cl4_techpolicy_ahmed_2021",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "CCDH says the 73% figure comes from CrowdTangle analysis of content shared over 689,000 times, checked by hand; the claimant's own account. (fact check under 'Deny')"
+        },
+        {
+          "id": "cov_claim_dozen_majority_ev4",
+          "sourceId": "src_cov_cl4_meta_bickert_2021",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Meta says the twelve accounted for about 0.05% of all views of vaccine-related content on Facebook; a share of views, not of content posted."
         }
       ]
     },
@@ -714,6 +742,75 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "Facebook: 'Suggesting that wearing a mask can make you sick could lead to imminent harm, so we're removing the video.' (paras 6-7)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl4_claim_rules_enforced_against_right",
+      "text": "Before the 2022 ownership change, Twitter's visibility rules were enforced against the political right but not against the left.",
+      "claimant": {
+        "id": "claimant_elon_musk",
+        "name": "Elon Musk",
+        "kind": "person",
+        "description": "Owner and then CEO of Twitter",
+        "source": "src_cov_cl4_gizmodo_tf2_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "The internal labels Weiss published sat on accounts popular with the right, such as Bhattacharya, Bongino, Kirk and Libs of TikTok, and Twitter had publicly denied shadow banning.",
+      "falsifiableBy": "A full audit of Twitter's visibility-filtering labels by account political lean, normalised for rule violations, for the same period.",
+      "evidence": [
+        {
+          "id": "cov_cl4_claim_rules_enforced_against_right_ev1",
+          "sourceId": "src_cov_cl4_gizmodo_tf2_2022",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Shows labels on several right-leaning accounts, but it is a selection made by the authors, not a sample. (paragraphs on Bhattacharya, Bongino and Kirk screenshots)"
+        },
+        {
+          "id": "cov_cl4_claim_rules_enforced_against_right_ev2",
+          "sourceId": "src_cov_cl4_gizmodo_tf2_2022",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Gizmodo cites Twitter's own research finding the algorithm amplified the political right, and says the screenshots do not prove only the right was de-amplified. (paragraph citing Twitter's 2018 internal research; closing paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl4_claim_ccdh_73pct_crowdtangle",
+      "parentClaimId": "cov_claim_dozen_majority",
+      "stance": "supports",
+      "text": "The figure that twelve people produced 73% of Facebook anti-vaccine content is backed by CrowdTangle analysis of content shared over 689,000 times, checked by hand.",
+      "claimant": {
+        "id": "claimant_imran_ahmed",
+        "name": "Imran Ahmed",
+        "kind": "person",
+        "description": "Founding CEO of the Center for Countering Digital Hate",
+        "source": "src_cov_cl4_techpolicy_ahmed_2021"
+      },
+      "madeAt": 2021,
+      "steelman": "The figure was taken from Facebook's own analytics tool, and each item was manually traced to a Dozen member or a site linked to one.",
+      "falsifiableBy": "Release of the CCDH sample and coding, or platform-wide view data showing the Dozen's share of anti-vaccine content.",
+      "evidence": [
+        {
+          "id": "cov_cl4_claim_ccdh_73pct_crowdtangle_ev1",
+          "sourceId": "src_cov_cl4_techpolicy_ahmed_2021",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "States the method behind the 73% figure; it is the claimant's own account. (Fact check under Deny: People who have advanced this narrative)"
+        },
+        {
+          "id": "cov_cl4_claim_ccdh_73pct_crowdtangle_ev2",
+          "sourceId": "src_cov_cl4_techpolicy_ahmed_2021",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Records Meta's flat denial in Meta's words ('There isn't any evidence to support this claim'). Meta's 0.05% figure is in Meta's own post (separate evidence). Meta's page metadata gives 17:00 UTC and this piece 15:45 UTC on the same day, so one of the two timestamps is probably not the true release time. (Quoted Bickert passage: There isn't any evidence to support this claim)"
+        },
+        {
+          "id": "cov_cl4_claim_ccdh_73pct_crowdtangle_ev3",
+          "sourceId": "src_cov_cl4_meta_bickert_2021",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Meta's figure in Meta's words: the twelve were responsible for about 0.05% of all views of vaccine-related content on Facebook. Views and content share measure different things, so the two figures are not a direct contradiction. (paragraph on the 12 people)"
         }
       ]
     }

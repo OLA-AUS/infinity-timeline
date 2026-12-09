@@ -2,7 +2,7 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "cov_meta_disinfo_dozen_action_2021",
   "title": "Facebook reports action on 'Disinformation Dozen' and disputes the narrative",
-  "summary": "Facebook said it had removed over three dozen pages, groups and accounts linked to the twelve people. Its content-policy head Monika Bickert argued that focusing on them misses the bigger picture and, per secondary sources only (her original post was not opened), that the twelve drew about 0.05% of views of vaccine-related content on Facebook.",
+  "summary": "Facebook said it had removed over three dozen pages, groups and accounts linked to the twelve people. In her post its content-policy head Monika Bickert argued that focusing on them misses the bigger picture, saying the twelve were responsible for about 0.05% of all views of vaccine-related content on Facebook.",
   "field": "technology",
   "date": {
     "earliest": 2021.627397,
@@ -11,7 +11,8 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_cov_cnn_disinfo_dozen_2021"
+      "src_cov_cnn_disinfo_dozen_2021",
+      "src_cov_cl4_meta_bickert_2021"
     ]
   },
   "topicIds": [
@@ -36,6 +37,7 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "covid-19",
-    "researchedAt": "2026-12-04"
+    "researchedAt": "2026-12-04",
+    "manualEdits": true
   }
 }

@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl4_nih_durc_pepp_rescinded_2025",
+  "title": "NIH rescinds its DURC/PEPP implementation notice",
+  "summary": "NIH marked NOT-OD-25-061 as rescinded on May 7, 2025 and replaced it with NOT-OD-25-112. The 2024 policy therefore did not take effect at NIH as planned.",
+  "field": "science",
+  "date": {
+    "earliest": 2025.345205,
+    "latest": 2025.347945,
+    "best": 2025.346575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl4_nih_not_od_25_061_2025"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "cov_cl4_nih_durc_pepp_notice_2025",
+      "type": "response_to",
+      "note": "The rescission banner on the notice withdraws it and points to NOT-OD-25-112 as its replacement.",
+      "sources": [
+        "src_cov_cl4_nih_not_od_25_061_2025"
+      ]
+    },
+    {
+      "to": "cov_pl_eo14292_2025",
+      "type": "response_to",
+      "note": "Executive Order 14292 (signed 5 May 2025) ordered the 2024 DURC/PEPP policy to be revised or replaced within 120 days; NIH rescinded its implementation notice two days later. The NIH page itself doesn't name the order, so the link rests on the order's text and the timing.",
+      "sources": [
+        "src_cov_pl_eo14292_govinfo_2025"
+      ]
+    }
+  ],
+  "place": "United States",
+  "dateNote": "Rescission date from the banner on the NIH notice; the notice itself does not give a reason. Executive Order 14292 of 5 May 2025 had ordered the 2024 policy replaced (see the link).",
+  "tags": [
+    "durc",
+    "pepp",
+    "nih",
+    "rescission"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-08",
+    "manualEdits": true
+  }
+}

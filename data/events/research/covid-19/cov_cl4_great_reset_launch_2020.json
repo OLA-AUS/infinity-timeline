@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl4_great_reset_launch_2020",
+  "title": "World Economic Forum and the Prince of Wales launch the Great Reset initiative",
+  "summary": "The World Economic Forum launched its Great Reset at a virtual event at which the Prince of Wales said there was a golden opportunity to seize something good from this crisis. The WEF said it would be the theme of a January 2021 summit and grew out of its COVID Action Platform.",
+  "field": "economics",
+  "date": {
+    "earliest": 2020.420765,
+    "latest": 2020.423497,
+    "best": 2020.422131,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl4_wef_great_reset_launch_2020"
+    ]
+  },
+  "topicIds": [],
+  "place": "Online (virtual event)",
+  "dateNote": "WEF story dated 3 Jun 2020 says the launch was on Wednesday.",
+  "tags": [
+    "great_reset",
+    "wef"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-08",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "cov_pl_great_reset_book_2020",
+      "type": "led_to",
+      "note": "The WEF initiative was launched on 3 Jun 2020 and the Schwab and Malleret book of the same name followed in July 2020. The opened WEF page does not mention the book, so this link is chronological and thematic only.",
+      "sources": [
+        "src_cov_cl4_wef_great_reset_launch_2020"
+      ]
+    }
+  ]
+}
