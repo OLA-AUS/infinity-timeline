@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl7_banal_laos_2022",
+  "title": "BANAL Laos bat sarbecoviruses reported with RBDs closest to SARS-CoV-2",
+  "summary": "A study by Temmam and colleagues published in Nature on 16 February 2022 reported three sarbecoviruses (BANAL-52, BANAL-103, BANAL-236) in Rhinolophus cave bats in northern Laos whose receptor-binding domains differ from SARS-CoV-2 by only one or two residues at the ACE2 interface and bind human ACE2 as efficiently as the Wuhan strain, closer than RaTG13. None of the bat viruses contained a furin cleavage site.",
+  "field": "science",
+  "date": {
+    "earliest": 2022.126027,
+    "latest": 2022.128767,
+    "best": 2022.127397,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl7_nature_banal"
+    ]
+  },
+  "topicIds": [],
+  "place": "northern Laos",
+  "dateNote": "Published in Nature 16 February 2022; preprint on Research Square 17 September 2021.",
+  "tags": [
+    "origins",
+    "BANAL",
+    "ACE2",
+    "zoonosis"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-09"
+  }
+}

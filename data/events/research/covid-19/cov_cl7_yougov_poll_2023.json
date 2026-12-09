@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl7_yougov_poll_2023",
+  "title": "Economist/YouGov poll: two-thirds of Americans believe a lab origin",
+  "summary": "An Economist/YouGov poll conducted 4-7 March 2023 among 1,500 US adults and published 10 March 2023 found 66% of Americans, including 53% of Democrats and 85% of Republicans, said it is definitely or probably true that the COVID-19 virus originated from a lab in China. The figure reflects public belief about origin, not evidence of the virus's actual origin.",
+  "field": "politics",
+  "date": {
+    "earliest": 2023.186301,
+    "latest": 2023.189041,
+    "best": 2023.187671,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl7_yougov_2023"
+    ]
+  },
+  "topicIds": [],
+  "place": "United States",
+  "dateNote": "Fieldwork 4-7 March 2023; article published 10 March 2023.",
+  "tags": [
+    "origins",
+    "public-opinion",
+    "polling",
+    "lab-leak"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-09"
+  }
+}
