@@ -242,6 +242,10 @@ export interface PersonalSpace {
    * status. Checks the app can recompute (ages, duplicates, privacy) aren't stored.
    */
   importIssues?: ImportIssue[];
+  /** "This is me": the person in this tree who is using the device (personMap.ts). Never leaves the device. */
+  selfId?: string;
+  /** Questions family members asked about someone, kept until they're answered (personMap.ts). */
+  asked?: { id: string; aboutId: string; text: string; by: string; at: string }[];
   log: SpaceLogEntry[];
 }
 

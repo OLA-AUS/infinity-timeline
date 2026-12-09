@@ -157,6 +157,13 @@ export default function App() {
     setLaneFocus(spaceId);
     setPersonView({ spaceId, id, mode });
   }, []);
+  // ⟲ on the person bar: back to the family's first view (the earliest ancestor's life). The
+  // counter re-runs the opening even when that's already the person shown (after zooming in).
+  const [familyReset, setFamilyReset] = useState(0);
+  const resetFamily = useCallback(() => {
+    setPersonView(null);
+    setFamilyReset((n) => n + 1);
+  }, []);
   // A person's river runs straight: the gentle bends of the world river only got in the way.
   setRiverStraight(!!pr);
   const lanes = useMemo(() => {
@@ -316,7 +323,7 @@ export default function App() {
     const next = { ...change, anchor: { at: years[Math.floor(years.length / 2)] } };
     focusStack.current = next.stack;
     apply(next);
-  }, [focusSpace?.id, personId, personMode, pr?.window.start, pr?.window.end]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [focusSpace?.id, personId, personMode, pr?.window.start, pr?.window.end, familyReset]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Scrolling past the open block opens the next (or previous) one, like Continue does:
   // 1830s → 1840s going forward, → 1820s going back. It goes by where the camera is heading
@@ -745,6 +752,7 @@ export default function App() {
         lockYears={pr && !resultsRiver ? pr.window : null}
         quietIds={resultsRiver ? undefined : quietIds}
         slimSpans={!!pr && !resultsRiver}
+        sidePath={pr && !resultsRiver ? pr.sidePath : null}
       />
 
       {/* The main river's header: brand and the big date on one line, the scale bar under it,
@@ -755,6 +763,8 @@ export default function App() {
         <header className="hud">
           <div className="hud-top">
             <div className="brand">∞ Infinity Timeline <span className="demo-tag">prototype · demo data</span></div>
+            {/* Which of your own rivers this is, between the name and the date. */}
+            {focusSpace && !resultsRiver && <div className="space-title"><i style={{ background: focusSpace.color }} />{focusSpace.name}</div>}
             <div className="year" aria-live="polite">{formatForWindow(year, window_)}</div>
           </div>
           {pr && !resultsRiver
@@ -812,6 +822,8 @@ export default function App() {
           )}
           {pr && !resultsRiver && focusSpace && (
             <div className="results-chip person-bar" role="navigation" aria-label="Whose river this is">
+              {/* Back to how the family opens: the earliest ancestor's own river, over their whole life. */}
+              <button className="person-reset" onClick={resetFamily} title="Start again from the earliest ancestor" aria-label="Start again from the earliest ancestor">⟲</button>
               <span className="person-trail" ref={(el) => { if (el) el.scrollLeft = el.scrollWidth; /* the person shown is at the end */ }}>
                 {personTrail.map((t, i) => (
                   <span key={t.id}>
@@ -819,7 +831,8 @@ export default function App() {
                     {i < personTrail.length - 1 || wholeFamily ? (
                       <button onClick={() => openPerson(focusSpace.id, t.id)}>{t.name}</button>
                     ) : (
-                      <b className="here">{t.name}</b>
+                      // The person shown: tap for their mind map (birth, family, photos, questions…).
+                      <button className="here" onClick={() => setPanel({ kind: 'entity', id: pid(focusSpace.id, t.id) })} title="Show details">{t.name} <span className="details-i" aria-label="details">ⓘ</span></button>
                     )}
                   </span>
                 ))}
@@ -864,7 +877,8 @@ export default function App() {
             {focusSpace && (
               <button className="lane-chip add" onClick={() => openSpaces({ spaceId: focusSpace.id, add: 'resource' })}>📎 {focusSpace.name} resources</button>
             )}
-            {!resultsRiver && laneTags.map((l) => (
+            {/* The focused river's own chip would only lead back to the world (↩ World does that); its name is in the header. */}
+            {!resultsRiver && laneTags.filter((l) => l.id !== focusSpace?.id).map((l) => (
               <button key={l.id} className={`lane-chip ${laneFocus === l.id ? 'on' : ''}`} onClick={() => setLaneFocus(laneFocus === l.id ? 'world' : l.id)} title={`${l.name} — only on this device`}>
                 <i style={{ background: l.color }} />{l.name}
               </button>

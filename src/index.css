@@ -836,16 +836,20 @@ button.badge { cursor: pointer; min-height: 0; }
 .person-trail button { background: none; border: 0; color: #9fc3ff; padding: 4px 2px; font: inherit; cursor: pointer; }
 .person-trail .here { color: #fff; }
 .person-toggle { flex: none; background: #5cc8ff22; color: #fff; border: 1px solid #5cc8ff55; border-radius: 8px; padding: 4px 10px; font: inherit; cursor: pointer; }
-.branch-chip { display: flex; flex-direction: column; align-items: flex-start; white-space: nowrap; font: inherit; font-size: 15px; color: #fff; background: #0b1020e6; border: 1px solid #ffffff55; border-radius: 10px; padding: 5px 10px; cursor: pointer; transform: translateX(8px); }
+.branch-chip { position: relative; display: flex; flex-direction: column; align-items: flex-start; white-space: nowrap; font: inherit; font-size: 15px; color: #fff; background: #0b1020e6; border: 1px solid #ffffff55; border-radius: 10px; padding: 5px 10px; cursor: pointer; transform: translate(10px, -50%); }
 .branch-chip small { color: var(--muted); font-size: 12px; }
-/* On a person's river there are only a few labels at a time, so they can be bigger and easier to read. */
-.person-river .ev-label.personal { font-size: 15px; }
-.branch-chip.child { border-color: #7ee0b0aa; }
-.branch-chip.partner { border-color: #ff8fb1aa; transform: translateX(-100%) translateX(-8px); }
+/* Each name tag is tied to its thread: an edge in the thread's colour on the side that meets the
+   line, and a dot of the same colour right where the line ends (the tag's anchor). */
+.branch-chip::before { content: ''; position: absolute; top: 50%; left: -15px; width: 9px; height: 9px; margin-top: -4.5px; border-radius: 50%; background: var(--c, #ffffff88); box-shadow: 0 0 6px var(--c, transparent); }
+.branch-chip.child, .branch-chip.ancestor, .branch-chip.sibling { border-left: 4px solid var(--c, #7ee0b0aa); }
+.branch-chip.child { border-color: #7ee0b0aa; border-left-color: var(--c, #7ee0b0aa); }
+.branch-chip.partner { border-color: #ff8fb1aa; border-right: 4px solid var(--c, #ff8fb1aa); align-items: flex-end; transform: translate(calc(-100% - 10px), -50%); }
+.branch-chip.partner::before { left: auto; right: -15px; }
 .branch-chip.parents { border-color: #9fc3ffaa; transform: translateY(70%); }
-.branch-chip.ancestor { border-color: #ffd36baa; font-size: 14px; }
+.branch-chip.parents::before { display: none; }
+.branch-chip.ancestor { border-color: #ffd36baa; border-left-color: var(--c, #ffd36baa); font-size: 14px; }
 /* Brothers and sisters on a family-history river: there, but quiet. */
-.branch-chip.sibling { opacity: 0.6; font-size: 12px; padding: 3px 8px; border-color: #ffffff33; }
+.branch-chip.sibling { opacity: 0.6; font-size: 12px; padding: 3px 8px; border-color: #ffffff33; border-left-color: var(--c, #ffffff33); }
 .branch-chip.sibling small { font-size: 11px; }
 .person-modes { display: flex; gap: 4px; flex: none; }
 .person-toggle.on { background: #5cc8ff55; border-color: #5cc8ff; }
@@ -855,3 +859,39 @@ button.badge { cursor: pointer; min-height: 0; }
 .finding-group { margin: 10px 0; }
 .finding-group > .linkish { font-size: 15px; }
 .plain-list { list-style: none; padding: 0; margin: 4px 0; display: flex; flex-wrap: wrap; gap: 6px 14px; }
+
+/* The focused personal river's name, centred in the header between the brand and the date. */
+.space-title { display: flex; align-items: center; gap: 6px; font-weight: 700; font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.space-title i { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.person-reset { flex: none; font-size: 20px; line-height: 1; padding: 4px 10px; border-radius: 10px; background: #ffffff14; border: 1px solid #ffffff33; color: #fff; cursor: pointer; }
+
+/* A person's mind map: the person in the middle, bubbles round them, lines between. */
+.person-map { position: relative; width: 100%; max-width: 440px; aspect-ratio: 1; margin: 34px auto 8px; }
+.person-map-lines { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.person-map-lines line { stroke: #ffffff2e; stroke-width: 0.5; }
+.person-map-lines line.on { stroke: #7ee0b0; stroke-width: 0.9; }
+.person-map-centre { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 34%; aspect-ratio: 1; border-radius: 50%; background: #16203cf2; border: 2px solid #ffcf99; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 6px; gap: 2px; box-shadow: 0 0 24px #ffcf9944; }
+.person-map-centre b { font-size: 14px; line-height: 1.15; }
+.person-map-centre small { font-size: 11px; color: var(--muted); }
+.person-map-centre .you { color: #7ee0b0; font-weight: 700; }
+.map-bubble { position: absolute; transform: translate(-50%, -50%); width: 25%; min-width: 84px; aspect-ratio: 1; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 1px; padding: 4px; font: inherit; color: #fff; background: #0f1830f2; border: 1.5px solid #7aa2ff88; cursor: pointer; }
+.map-bubble span { font-size: 18px; line-height: 1; }
+.map-bubble b { font-size: 12px; line-height: 1.1; }
+.map-bubble small { font-size: 10px; color: var(--muted); line-height: 1.15; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.map-bubble.missing { border-style: dashed; border-color: #ffd36bbb; }
+.map-bubble.on { border-color: #7ee0b0; box-shadow: 0 0 14px #7ee0b077; background: #12304a; }
+.section-head { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+.section-head .linkish { margin-left: auto; font-size: 13px; }
+.date-section label { display: flex; flex-direction: column; gap: 4px; margin: 8px 0; }
+/* Questions in boxes that fold open, with an arrow so it's clear they open. */
+.ask-box { border: 1px solid #ffffff22; border-radius: 12px; margin: 10px 0; background: #ffffff08; }
+.ask-box > summary { list-style: none; cursor: pointer; padding: 12px 14px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+.ask-box > summary::-webkit-details-marker { display: none; }
+.ask-box > summary::before { content: '▸'; transition: transform 0.15s; color: var(--muted); }
+.ask-box[open] > summary::before { transform: rotate(90deg); }
+.ask-box > summary .count { margin-left: auto; font-size: 12px; color: var(--muted); font-weight: 400; background: #ffffff14; border-radius: 10px; padding: 1px 8px; }
+.ask-box > :not(summary) { margin: 0 14px 12px; }
+.ask-add { display: flex; flex-wrap: wrap; gap: 6px; }
+.ask-add input { flex: 1 1 160px; }
+.person-trail .here { font-weight: 700; background: #ffffff14; border-radius: 8px; padding: 4px 8px; }
+.person-trail .details-i { font-size: 0.8em; color: #9fc3ff; }

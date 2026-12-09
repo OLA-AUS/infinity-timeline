@@ -1,4 +1,7 @@
-// One person in a family river, with everything the family tools know about them, in tabs:
+// One person in a family river, as a mind map like an event's on the public river: the person in
+// the middle, and bubbles round them (born, died, family, life, photos, questions, in history,
+// records, to check, "is this you?") that each open their part below (personMap.ts has the
+// logic). The parts:
 //   Life        their events, family (tap to move to that person), notes, stories, the
 //               ships, units, schools and places they share with others in the tree, and the
 //               family records about them.
@@ -9,26 +12,29 @@
 //   Find        one-tap searches of record sites (Trove, FamilySearch, war records…).
 //   Research    (people who have died) instructions for an AI chat, and a review of its reply:
 //               every finding is accepted or skipped one by one; nothing overwrites.
-//   Ask         (people still living) questions to ask them, with the answers kept as stories.
+//   Questions   in three boxes that fold open: about them and their close family; asked by
+//               other family members; gaps elsewhere in the tree. Answers are kept as stories.
+//   Born / Died add a date someone knows, or suggest a different one (a proposal beside it).
 // Everything stays on this device; links only leave it when the person taps them.
 import { useMemo, useState } from 'react';
 import type { FuzzyDate } from '../types';
 import { formatDate } from '../lib/dates';
 import { lifeDates, researchTodo } from '../lib/familyChecks';
 import { lifeContext, nameWords, suggestLinks, type WorldIndex } from '../lib/familyLinks';
-import { interviewQuestions, sharedThings, storyAnchor, THING_LABEL, thingsOf } from '../lib/familyInsights';
+import { sharedThings, storyAnchor, THING_LABEL, thingsOf } from '../lib/familyInsights';
 import { applyFinding, parseResearchReply, recordSearches, researchPrompt, type ReviewItem } from '../lib/familyResearch';
 import { AI_CHAT_URL } from '../lib/bookPrompt';
 import { dismiss, newId, pid, upsert, type PersonalEvent, type PersonalSpace } from '../lib/personal';
-import { issueCounts, markChecked, reviewIssues, setLiving } from '../lib/importStage';
+import { markChecked, setLiving } from '../lib/importStage';
 import { livingStatus } from '../lib/familyLiving';
 import { ReviewList, useUndoable } from './FamilyImport';
 import { PersonRecords } from './FamilyRecords';
-import { PersonAvatar } from './ResourcesHub';
+import { PersonAvatar, ResourcesHub } from './ResourcesHub';
+import { addAskedQuestion, addOrSuggestDate, askSections, bubblePositions, personBubbles, setSelf, type AskQuestion, type MapSection } from '../lib/personMap';
+import { parseDateText } from '../lib/dateInput';
 
 const now = () => new Date().toISOString();
 const live = <T extends { archived?: boolean }>(xs: T[]) => xs.filter((x) => !x.archived);
-type Tab = 'life' | 'history' | 'todo' | 'find' | 'research' | 'ask';
 
 interface Props {
   space: PersonalSpace;
@@ -52,47 +58,59 @@ interface Props {
 
 export function PersonPanel({ space, personId, world, onUpdate, onOpenPerson, onShowEvent, onGoToWorld, onSuggestWorld, onOpenRiver, onBack, onClose }: Props) {
   const p = space.people.find((x) => x.id === personId);
-  const [tab, setTab] = useState<Tab>('life');
+  const [section, setSection] = useState<MapSection | null>(null);
   if (!p) return null;
   const thisYear = new Date().getFullYear();
   const people = live(space.people);
   const events = live(space.events);
   const mine = events.filter((e) => e.peopleIds.includes(p.id)).sort((a, b) => a.date.best - b.date.best);
   const { born, died } = lifeDates(p, events);
-  const toCheck = issueCounts(reviewIssues(space, thisYear)).get(p.id) ?? 0;
   const why = livingStatus(people, events, thisYear).get(p.id)?.reason;
-  const tabs: [Tab, string][] = [
-    ['life', 'Life'],
-    ['history', 'In history'],
-    ['todo', 'To do'],
-    ['find', 'Find records'],
-    p.living ? ['ask', 'Ask them'] : ['research', 'Research'],
-  ];
+  const bubbles = personBubbles(space, p.id, thisYear);
+  const pos = bubblePositions(bubbles.length);
+  const me = space.selfId ? people.find((x) => x.id === space.selfId) : undefined;
+  const open = (id: MapSection) => {
+    if (id === 'me') {
+      onUpdate((s) => setSelf(s, s.selfId === p.id ? null : p.id, now()));
+      return;
+    }
+    setSection(section === id ? null : id);
+    // Bring the opened part into view below the map.
+    setTimeout(() => document.getElementById('person-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
+  };
   return (
     <div className="panel person-panel" role="dialog" aria-label={p.name}>
       <button className="close" onClick={onClose} aria-label="Close">✕</button>
       <button className="back" onClick={onBack}>← {space.name}</button>
-      <div className="person-head">
-        <PersonAvatar space={space} personId={p.id} size={56} />
-        <div>
-          <h3>{p.name}</h3>
-          <p className="muted small">
-            {born ? `b. ${formatDate(born)}` : 'Birth unknown'}{died ? ` · d. ${formatDate(died)}` : ''}
-            {born && died ? ` · aged about ${Math.floor(died.best - born.best)}` : ''}
-            {p.living && <span className="living"> · living · private</span>}
-          </p>
-          <p className="person-flags">
-            {p.checked === false && <span className="unchecked-note">imported, not yet checked <button className="linkish" onClick={() => onUpdate((s) => markChecked(s, [p.id], now()))}>Mark checked</button></span>}
-            {toCheck > 0 && <button className="badge" onClick={() => setTab('todo')}>{toCheck} to check</button>}
-          </p>
-          {onOpenRiver && (
-            <div className="row person-rivers">
-              <button onClick={() => onOpenRiver('life')} title="Their own life, partners and children">🌊 Their river</button>
-              {(p.parentIds ?? []).some((q) => people.some((x) => x.id === q)) && <button onClick={() => onOpenRiver('ancestry')} title="Every known ancestor, both sides, flowing into them">🧬 Family history</button>}
-            </div>
-          )}
+      {/* The mind map: the person in the middle, everything about them round them. */}
+      <div className="person-map" role="group" aria-label={`About ${p.name}`}>
+        <svg className="person-map-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden>
+          {pos.map((q, i) => <line key={i} x1="50" y1="50" x2={q.x * 100} y2={q.y * 100} className={section === bubbles[i].id ? 'on' : ''} />)}
+        </svg>
+        <div className="person-map-centre">
+          <PersonAvatar space={space} personId={p.id} size={56} />
+          <b>{p.name}</b>
+          <small>{born ? `b. ${formatDate(born)}` : 'birth unknown'}{died ? ` · d. ${formatDate(died)}` : ''}</small>
+          {p.living && <small className="living">living · private</small>}
+          {space.selfId === p.id && <small className="you">you</small>}
         </div>
+        {bubbles.map((b, i) => (
+          <button key={b.id} className={`map-bubble${b.missing ? ' missing' : ''}${section === b.id ? ' on' : ''}`} style={{ left: `${pos[i].x * 100}%`, top: `${pos[i].y * 100}%` }} onClick={() => open(b.id)} aria-pressed={section === b.id}>
+            <span aria-hidden>{b.icon}</span>
+            <b>{b.label}</b>
+            <small>{b.value}</small>
+          </button>
+        ))}
       </div>
+      <p className="person-flags">
+        {p.checked === false && <span className="unchecked-note">imported, not yet checked <button className="linkish" onClick={() => onUpdate((s) => markChecked(s, [p.id], now()))}>Mark checked</button></span>}
+      </p>
+      {onOpenRiver && (
+        <div className="row person-rivers">
+          <button onClick={() => onOpenRiver('life')} title="Their own life, partners and children">🌊 Their river</button>
+          {(p.parentIds ?? []).some((q) => people.some((x) => x.id === q)) && <button onClick={() => onOpenRiver('ancestry')} title="Every known ancestor, both sides, flowing into them">🧬 Family history</button>}
+        </div>
+      )}
       <details className="living-set small">
         <summary>{p.living ? 'Kept private as possibly living' : 'Shown as no longer living'}{p.livingSet ? ' (set by hand)' : ''}</summary>
         {!p.livingSet && why && <p className="muted">{why}</p>}
@@ -102,18 +120,62 @@ export function PersonPanel({ space, personId, world, onUpdate, onOpenPerson, on
             : <button onClick={() => onUpdate((s) => setLiving(s, p.id, true, now()))}>They’re still living</button>}
         </div>
       </details>
-      <div className="tabs" role="tablist">
-        {tabs.map(([id, label]) => (
-          <button key={id} role="tab" aria-selected={tab === id} className={tab === id ? 'on' : ''} onClick={() => setTab(id)}>{label}</button>
-        ))}
+      <div id="person-section">
+        {!section && <p className="muted small">Tap a bubble to open it.</p>}
+        {section && <h4 className="section-head">{bubbles.find((b) => b.id === section)?.icon} {bubbles.find((b) => b.id === section)?.label} <button className="linkish" onClick={() => setSection(null)}>close</button></h4>}
+        {(section === 'born' || section === 'died') && <DateSection space={space} personId={p.id} which={section === 'born' ? 'birth' : 'death'} current={section === 'born' ? born : died} me={me?.name} onUpdate={onUpdate} />}
+        {(section === 'family' || section === 'life') && <LifeTab space={space} personId={p.id} mine={mine} onOpenPerson={onOpenPerson} onShowEvent={onShowEvent} onSuggestWorld={onSuggestWorld} />}
+        {section === 'photos' && <ResourcesHub space={space} onUpdate={onUpdate} about={{ personId: p.id }} />}
+        {section === 'history' && <HistoryTab space={space} personId={p.id} mine={mine} born={born} died={died} world={world} thisYear={thisYear} onUpdate={onUpdate} onGoToWorld={onGoToWorld} />}
+        {section === 'todo' && <TodoTab space={space} personId={p.id} thisYear={thisYear} onUpdate={onUpdate} onOpenPerson={onOpenPerson} onFind={() => setSection('records')} />}
+        {section === 'records' && (
+          <>
+            <FindTab space={space} personId={p.id} born={born} died={died} places={mine.map((e) => e.place).filter((x): x is string => !!x)} />
+            {!p.living && <ResearchTab space={space} personId={p.id} thisYear={thisYear} world={world} onUpdate={onUpdate} />}
+          </>
+        )}
+        {section === 'questions' && <AskTab space={space} personId={p.id} people={people} me={me?.name} onUpdate={onUpdate} />}
       </div>
-      {tab === 'life' && <LifeTab space={space} personId={p.id} mine={mine} onOpenPerson={onOpenPerson} onShowEvent={onShowEvent} onSuggestWorld={onSuggestWorld} />}
-      {tab === 'history' && <HistoryTab space={space} personId={p.id} mine={mine} born={born} died={died} world={world} thisYear={thisYear} onUpdate={onUpdate} onGoToWorld={onGoToWorld} />}
-      {tab === 'todo' && <TodoTab space={space} personId={p.id} thisYear={thisYear} onUpdate={onUpdate} onOpenPerson={onOpenPerson} onFind={() => setTab('find')} />}
-      {tab === 'find' && <FindTab space={space} personId={p.id} born={born} died={died} places={mine.map((e) => e.place).filter((x): x is string => !!x)} />}
-      {tab === 'research' && <ResearchTab space={space} personId={p.id} thisYear={thisYear} world={world} onUpdate={onUpdate} />}
-      {tab === 'ask' && <AskTab space={space} personId={p.id} people={people} onUpdate={onUpdate} />}
     </div>
+  );
+}
+
+// ---- Born / Died: add a date someone knows, or suggest a different one ------------------------
+
+function DateSection({ space, personId, which, current, me, onUpdate }: { space: PersonalSpace; personId: string; which: 'birth' | 'death'; current?: FuzzyDate; me?: string; onUpdate: Props['onUpdate'] }) {
+  const [text, setText] = useState('');
+  const [place, setPlace] = useState('');
+  const [by, setBy] = useState(me ?? '');
+  const [msg, setMsg] = useState<string | null>(null);
+  const date = text.trim() ? parseDateText(text, 'documented') : null;
+  const ev = live(space.events).find((e) => e.kind === which && e.peopleIds[0] === personId);
+  const proposals = ev ? live(space.proposals).filter((x) => x.eventId === ev.id) : [];
+  const save = () => {
+    if (!date) return;
+    let message = '';
+    onUpdate((s) => {
+      const r = addOrSuggestDate(s, personId, which, date, by.trim() || 'Me', now(), place.trim() || undefined);
+      message = r.message;
+      return r.space;
+    });
+    setTimeout(() => setMsg(message || 'Saved.'), 0);
+    setText('');
+  };
+  return (
+    <section className="date-section">
+      <p>{current ? <>On record: <b>{formatDate(current)}</b>{ev?.place ? ` · 📍 ${ev.place}` : ''}</> : <span className="muted">No {which} date yet.</span>}</p>
+      {proposals.length > 0 && (
+        <ul className="small">{proposals.map((x) => <li key={x.id}>Suggested: <b>{formatDate(x.date)}</b> by {x.claimantName ?? 'someone in the tree'}{x.note ? ` (${x.note})` : ''}</li>)}</ul>
+      )}
+      <label className="small">{current ? 'Know a different date? Suggest it (it goes beside this one, not over it)' : `Add the ${which} date`}
+        <input value={text} onChange={(e) => setText(e.target.value)} placeholder="e.g. 12 March 1838, or about 1840" />
+      </label>
+      {text.trim() && <small className={date ? 'muted' : 'form-error'}>{date ? `Reads as ${formatDate(date)}` : 'Couldn’t read that date.'}</small>}
+      <label className="small">Place (optional)<input value={place} onChange={(e) => setPlace(e.target.value)} placeholder="Town, region, country" /></label>
+      <label className="small">Who says so<input value={by} onChange={(e) => setBy(e.target.value)} placeholder="Your name, or who told you" /></label>
+      <div className="row"><button className="primary" disabled={!date} onClick={save}>{current ? 'Suggest this date' : 'Add date'}</button></div>
+      {msg && <small className="form-note">{msg}</small>}
+    </section>
   );
 }
 
@@ -363,15 +425,37 @@ function ResearchTab({ space, personId, thisYear, world, onUpdate }: { space: Pe
 
 // ---- Ask (living relatives) ------------------------------------------------------------------
 
-function AskTab({ space, personId, people, onUpdate }: { space: PersonalSpace; personId: string; people: PersonalSpace['people']; onUpdate: Props['onUpdate'] }) {
+function AskTab({ space, personId, people, me, onUpdate }: { space: PersonalSpace; personId: string; people: PersonalSpace['people']; me?: string; onUpdate: Props['onUpdate'] }) {
   const p = people.find((x) => x.id === personId)!;
-  const questions = useMemo(() => interviewQuestions(space, new Date().getFullYear(), 14), [space]);
+  const first = p.name.split(/\s+/)[0];
+  const { personal, asked, tree } = useMemo(() => askSections(space, personId, new Date().getFullYear()), [space, personId]);
+  // Who answers: the person themselves if living; otherwise whoever is using the device.
+  const teller = p.living ? p.name : (me ?? 'Me');
+  const [newQ, setNewQ] = useState('');
+  const [askedBy, setAskedBy] = useState(me ?? '');
+  const List = ({ qs }: { qs: AskQuestion[] }) => (
+    <ul className="ask-list">{qs.map((q) => <Question key={q.id} space={space} q={q} teller={teller} fallbackAbout={personId} onUpdate={onUpdate} />)}</ul>
+  );
   return (
-    <section>
-      <p className="muted small">Questions to ask {p.name.split(/\s+/)[0]}, starting with gaps in the tree. Type or paste their answer and it’s kept as a story told by them, on the person it’s about.</p>
-      <ul className="ask-list">
-        {questions.map((q) => <Question key={q.id} space={space} q={q} teller={p.name} fallbackAbout={personId} onUpdate={onUpdate} />)}
-      </ul>
+    <section className="ask-boxes">
+      <p className="muted small">Type or paste an answer and it’s kept as a story, told by {teller === 'Me' ? 'you' : teller}, on the person it’s about.</p>
+      <details className="ask-box" open>
+        <summary>About {first} and their family <span className="count">{personal.length}</span></summary>
+        {personal.length ? <List qs={personal} /> : <p className="muted small">Nothing missing about {first}’s close family.</p>}
+      </details>
+      <details className="ask-box">
+        <summary>Asked by family members <span className="count">{asked.length}</span></summary>
+        {asked.length ? <List qs={asked.map((q) => ({ ...q, text: q.by ? `${q.text} (asked by ${q.by})` : q.text }))} /> : <p className="muted small">When the tree can be shared, questions other family members ask about {first} will show here. For now, add one someone asked you.</p>}
+        <div className="ask-add">
+          <input value={newQ} onChange={(e) => setNewQ(e.target.value)} placeholder={`A question about ${first}`} aria-label={`A question about ${first}`} />
+          <input value={askedBy} onChange={(e) => setAskedBy(e.target.value)} placeholder="Asked by" aria-label="Asked by" />
+          <button disabled={!newQ.trim()} onClick={() => { onUpdate((s) => addAskedQuestion(s, personId, newQ, askedBy, now())); setNewQ(''); }}>Add question</button>
+        </div>
+      </details>
+      <details className="ask-box">
+        <summary>Gaps elsewhere in the tree <span className="count">{tree.length}</span></summary>
+        {tree.length ? <List qs={tree} /> : <p className="muted small">No gaps found.</p>}
+      </details>
     </section>
   );
 }
