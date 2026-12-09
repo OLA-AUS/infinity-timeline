@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { FuzzyDate } from '../types';
 import type { PersonalEvent, PersonalPerson } from './personal';
-import { ancestryRiver, descendants, estimateBirths, lineage, oldestAncestor, personRiver, virtualPerson, wholeFamilyRiver } from './personRiver';
+import { ancestryRiver, descendants, estimateBirths, lineage, oldestAncestor, personRiver, slotAlong, virtualPerson, wholeFamilyRiver } from './personRiver';
 
 // A made-up family: a convict founder marries twice; one son has a family of his own; the
 // youngest generation has no dates at all (as a family book often leaves the living).
@@ -142,6 +142,24 @@ describe('person rivers', () => {
     expect(R.branches.find((b) => b.personIds[0] === 'ann')?.kind).toBe('sibling');
     expect(R.events.has('wed3')).toBe(true); // Tom and Jane's wedding, where their streams meet
     expect(R.window.start).toBeLessThan(1801);
+  });
+
+  it('colours each name tag like its thread and keeps same-year names from stacking', () => {
+    const kids = [person('a', 'A Smith', 1880, 1950, ['p']), person('b', 'B Smith', 1880, 1950, ['p']), person('c', 'C Smith', 1880, 1950, ['p'])];
+    const R = personRiver([person('p', 'P Smith', 1850, 1920), ...kids], [], 'p', NOW)!;
+    const chips = R.branches.filter((b) => b.kind === 'child');
+    for (const c of chips) expect(c.color).toBe(R.layout.lines.find((l) => l.personId === c.personIds[0])!.color);
+    // Side by side columns; names in neighbouring columns move down a little so they don't overlap.
+    for (const a of chips) for (const b of chips) if (a !== b && Math.abs(a.slot - b.slot) < 2.6) expect(a.year).not.toBe(b.year);
+  });
+
+  it("follows the line of descent sideways on a family-history river", () => {
+    const R = ancestryRiver(people, events, 'neve', NOW)!;
+    const path = R.sidePath!;
+    expect(path[path.length - 1].slot).toBe(0); // ends on the person
+    expect(path[0].year).toBeLessThan(1810); // starts at the earliest-born ancestor
+    expect(slotAlong(path, -1e9)).toBe(path[0].slot);
+    expect(slotAlong([{ year: 0, slot: 0 }, { year: 10, slot: 4 }], 5)).toBe(2);
   });
 
   it('gives a person with no dates a river of their own', () => {

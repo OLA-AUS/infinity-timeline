@@ -51,7 +51,7 @@ import { anchorMoments, cameraFrame, cameraTime, dragAxis, easeOut, EXPAND_MS, f
 import { blendScales, formatAtUnit, makeScale, windowTicks, type ScaleLevel, type TimeScale, type TimeWindow } from '../lib/timeScale';
 import { currentWindow, type ViewChange } from '../lib/viewStack';
 import { place, spanVisible, UncertaintySpan } from './RiverSpans';
-import { VIRTUAL } from '../lib/personRiver';
+import { slotAlong, VIRTUAL } from '../lib/personRiver';
 import { HitArea, MIN_TAP_RADIUS, TAP_SLOP, wasDrag } from './HitArea';
 import { nearestWithin } from '../lib/dotPick';
 import { TopicScene, type TopicProps } from './TopicRiver';
@@ -112,6 +112,8 @@ interface Props {
   quietIds?: Set<string>;
   /** Draw date-uncertainty spans as thin faint lines (a person's river), not glowing bands. */
   slimSpans?: boolean;
+  /** Where to sit sideways as you travel (family history: down the line from the earliest ancestor), in thread slots by year. */
+  sidePath?: { year: number; slot: number }[] | null;
 }
 
 /** A tappable side-stream on a person's river, at a moment and a sideways slot (in threads). */
@@ -123,6 +125,8 @@ export interface RiverBranch {
   label: string;
   detail?: string;
   personIds: string[];
+  /** Its thread's colour: the tag gets an edge and a dot in it, where it meets the line. */
+  color?: string;
 }
 
 /**
@@ -133,8 +137,8 @@ function Branches({ scale, branches, onBranch }: { scale: TimeScale; branches: R
   return (
     <group>
       {branches.map((b) => (
-        <Html key={b.key} position={place(scale, b.year, b.slot * THREAD_SPACING, 0.3)} center={b.kind === 'parents' || b.kind === 'partner'} distanceFactor={14} zIndexRange={[6, 5]}>
-          <button className={`branch-chip ${b.kind}`} onClick={() => onBranch?.(b)} title={b.kind === 'parents' ? 'Up to their parents' : `Open ${b.label}'s river`}>
+        <Html key={b.key} position={place(scale, b.year, b.slot * THREAD_SPACING, 0.3)} center={b.kind === 'parents'} distanceFactor={14} zIndexRange={[6, 5]}>
+          <button className={`branch-chip ${b.kind}`} style={b.color ? ({ '--c': b.color } as React.CSSProperties) : undefined} onClick={() => onBranch?.(b)} title={b.kind === 'parents' ? 'Up to their parents' : `Open ${b.label}'s river`}>
             {b.kind === 'parents' ? '↑ ' : ''}{b.label}{b.kind === 'child' || b.kind === 'ancestor' || b.kind === 'sibling' ? ' ›' : ''}
             {b.detail && <small>{b.detail}</small>}
           </button>
@@ -1078,8 +1082,15 @@ function Scene(props: Props & { fan: FanState; setFan: (f: FanState) => void; do
     applyCamera();
   }, [display]); // eslint-disable-line react-hooks/exhaustive-deps
 
+  const sidePathRef = useRef(props.sidePath);
+  sidePathRef.current = props.sidePath;
   useFrame((_, dt) => {
-    sideways.current += (sidewaysTarget - sideways.current) * Math.min(1, dt * 2);
+    // On a family-history river the camera follows the line of descent sideways as you travel.
+    const path = sidePathRef.current;
+    const goal = path?.length
+      ? Math.max(-props.lanes.extent, Math.min(props.lanes.extent, slotAlong(path, cameraTime(pose.current, displayRef.current)) * THREAD_SPACING + props.pan))
+      : sidewaysTarget;
+    sideways.current += (goal - sideways.current) * Math.min(1, dt * 2);
     const t = trans.current;
     if (t) {
       const u = (performance.now() - t.t0) / EXPAND_MS;
@@ -1335,7 +1346,7 @@ export function River(props: Props) {
   const [pan, setPan] = useState(0);
   const extent = useRef(props.lanes.extent);
   extent.current = props.lanes.extent;
-  useEffect(() => setPan(0), [props.lanes.focus, props.highlightId]);
+  useEffect(() => setPan(0), [props.lanes.focus, props.highlightId, props.sidePath]);
 
   // Scroll / drag / swipe / arrow keys travel through time; + / − step the scale bar.
   // While a cluster is fanned out, the river is locked: scrolling or swiping moves the list

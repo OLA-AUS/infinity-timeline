@@ -38,6 +38,8 @@ const CHIP_YEARS = 3;
 /** On a family-history river: how long an ancestor's stream takes to flow into their child's, and a brother or sister's light branch. */
 const BEND_YEARS = 4;
 const SIB_STUB = 3;
+/** Roughly how wide a child's name tag is, in thread slots. */
+const CHIP_WIDTH = 2.6;
 
 /** Ids of the markers made up for the river (never saved): an estimated birth, a couple with no wedding. */
 export const VIRTUAL = 'virtual-';
@@ -65,6 +67,8 @@ export interface Branch {
   label: string;
   /** e.g. "3 children · 12 descendants" (children only). */
   detail?: string;
+  /** The colour of the thread it belongs to, so the name and its line can be matched up. */
+  color?: string;
 }
 
 export interface PersonRiver {
@@ -81,6 +85,23 @@ export interface PersonRiver {
   branches: Branch[];
   /** The years the river is locked to. */
   window: { start: number; end: number };
+  /**
+   * Where the camera should sit sideways as you travel (thread slots by year): on a family-history
+   * river it follows the line down from the earliest ancestor to the person. Absent: stay centred.
+   */
+  sidePath?: { year: number; slot: number }[];
+}
+
+/** The slot along a `sidePath` at `year` (straight between its points, held at either end). */
+export function slotAlong(path: { year: number; slot: number }[], year: number): number {
+  if (!path.length) return 0;
+  if (year <= path[0].year) return path[0].slot;
+  for (let i = 1; i < path.length; i++) {
+    const a = path[i - 1];
+    const b = path[i];
+    if (year <= b.year) return b.year === a.year ? b.slot : a.slot + ((b.slot - a.slot) * (year - a.year)) / (b.year - a.year);
+  }
+  return path[path.length - 1].slot;
 }
 
 const live = <T extends { archived?: boolean }>(xs: T[]) => xs.filter((x) => !x.archived);
@@ -319,7 +340,8 @@ export function personRiver(peopleIn: PersonalPerson[], eventsIn: PersonalEvent[
     if (t.divorced) pts.push({ year: t.to + 2, slot: out });
     lines.push({ personId: t.id, name: Q.name, color: colorFor(names, Q.name), points: pts, openEnded: false, dashedUntil: t.from });
     personSlot.set(t.id, out);
-    if (qb !== undefined && qb >= start - PAD && qb < t.from - 2) showBirth(t.id, out, true);
+    // Their birth dot carries no label: their name tag (with the year) sits right by it.
+    if (qb !== undefined && qb >= start - PAD && qb < t.from - 2) showBirth(t.id, out, false);
     for (const e of marriages.filter((m) => m.peopleIds.includes(t.id))) {
       shownEvents.add(e.id);
       eventSlot.set(e.id, col / 2);
@@ -351,7 +373,7 @@ export function personRiver(peopleIn: PersonalPerson[], eventsIn: PersonalEvent[
     const before = qb !== undefined && qb < start - PAD;
     const at = first !== undefined && first < t.from - 2 ? first + 1 + (before ? 2.5 * early++ : 0) : t.from - 1;
     const when = qb === undefined ? undefined : est.has(t.id) ? `born about ${Math.round(qb)}, estimated` : `born ${Math.floor(qb)}`;
-    branches.push({ personIds: [t.id], kind: 'partner', year: at, slot: out - 0.4, label: Q.name, ...(when ? { detail: when } : {}) });
+    branches.push({ personIds: [t.id], kind: 'partner', year: at, slot: out, label: Q.name, color: colorFor(names, Q.name), ...(when ? { detail: when } : {}) });
   }
 
   // ---- Their own thread, down the middle ----
@@ -360,7 +382,9 @@ export function personRiver(peopleIn: PersonalPerson[], eventsIn: PersonalEvent[
 
   // ---- Children, branching off to the right at their birth, a column each ----
   // A column is free again once the branch above has faded and its name has room.
+  // Names that would land side by side at the same height move down a little, so none overlap.
   const colFreeFrom: number[] = [];
+  const chips: { year: number; slot: number }[] = [];
   for (const k of kids) {
     const K = F.byId.get(k)!;
     const b = bornOf(k);
@@ -369,9 +393,12 @@ export function personRiver(peopleIn: PersonalPerson[], eventsIn: PersonalEvent[
     const fromSlot = other !== undefined && partnerCol.has(other) ? partnerCol.get(other)! / 2 : 0;
     let j = 0;
     while (colFreeFrom[j] !== undefined && colFreeFrom[j] > b) j++;
-    colFreeFrom[j] = b + STUB + CHIP_YEARS;
     const slot = 1.2 + j * 1.5;
-    lines.push({ personId: k, name: K.name, color: colorFor(names, K.name), points: [{ year: b, slot: fromSlot }, { year: b + 2, slot }, { year: b + STUB, slot }], openEnded: true });
+    let tip = b + STUB;
+    while (chips.some((c) => Math.abs(c.slot - slot) < CHIP_WIDTH && Math.abs(c.year - tip) < CHIP_YEARS * 0.6)) tip += CHIP_YEARS * 0.6;
+    chips.push({ year: tip, slot });
+    colFreeFrom[j] = tip + CHIP_YEARS;
+    lines.push({ personId: k, name: K.name, color: colorFor(names, K.name), points: [{ year: b, slot: fromSlot }, { year: b + 2, slot }, { year: tip, slot }], openEnded: true });
     showBirth(k, fromSlot, false);
     personSlot.set(k, fromSlot);
     const n = F.kidsOf(k).length;
@@ -380,12 +407,13 @@ export function personRiver(peopleIn: PersonalPerson[], eventsIn: PersonalEvent[
     branches.push({
       personIds: [k],
       kind: 'child',
-      year: b + STUB,
+      year: tip,
       slot,
       label: K.name,
+      color: colorFor(names, K.name),
       detail: [when, n ? `${n} ${n === 1 ? 'child' : 'children'}${all > n ? ` · ${all} descendants` : ''}` : null].filter(Boolean).join(' · '),
     });
-    end = Math.max(end, b + STUB + 1);
+    end = Math.max(end, tip + 1);
   }
 
   // ---- Up to their parents ----
@@ -511,7 +539,7 @@ export function ancestryRiver(peopleIn: PersonalPerson[], eventsIn: PersonalEven
     lines.push({ personId: id, name: A.name, color: colorFor(names, A.name), points: [{ year: Math.min(ab, meet - 0.5), slot }, { year: meet, slot }, { year: cb, slot: cs }], openEnded: false });
     personSlot.set(id, slot);
     showBirth(id, slot);
-    branches.push({ personIds: [id], kind: 'ancestor', year: Math.min(ab, meet - 0.5) + 1, slot: slot + 0.15, label: A.name, detail: est.has(id) ? `born about ${Math.round(ab)}, estimated` : `born ${Math.floor(ab)}` });
+    branches.push({ personIds: [id], kind: 'ancestor', year: Math.min(ab, meet - 0.5) + 1, slot: slot + 0.15, label: A.name, color: colorFor(names, A.name), detail: est.has(id) ? `born about ${Math.round(ab)}, estimated` : `born ${Math.floor(ab)}` });
   }
   // Each couple on the line: their wedding where their two streams are about to meet.
   for (const [id] of slotOf) {
@@ -555,12 +583,20 @@ export function ancestryRiver(peopleIn: PersonalPerson[], eventsIn: PersonalEven
       const tip = b + SIB_STUB + n * 1.5;
       lines.push({ personId: k, name: K.name, color: colorFor(names, K.name), points: [{ year: b, slot }, { year: tip, slot: to }], openEnded: true, faint: true });
       const sex = F.byId.get(k)?.sex;
-      branches.push({ personIds: [k], kind: 'sibling', year: tip, slot: to, label: K.name, detail: `${sex === 'M' ? 'brother' : sex === 'F' ? 'sister' : 'brother or sister'} of ${F.byId.get(id)!.name.split(/\s+/)[0]}` });
+      branches.push({ personIds: [k], kind: 'sibling', year: tip, slot: to, label: K.name, color: colorFor(names, K.name), detail: `${sex === 'M' ? 'brother' : sex === 'F' ? 'sister' : 'brother or sister'} of ${F.byId.get(id)!.name.split(/\s+/)[0]}` });
     });
   }
 
   const allYears = lines.flatMap((l) => l.points.map((p) => p.year));
   const first = Math.min(start, ...allYears);
+  // The camera starts at the earliest-born ancestor and follows the line down to the person.
+  let oldest = focusId;
+  for (const id of slotOf.keys()) if ((bornOf(id) ?? Infinity) < (bornOf(oldest) ?? Infinity)) oldest = id;
+  const sidePath: { year: number; slot: number }[] = [];
+  for (let id: string | undefined = oldest; id; id = id === focusId ? undefined : childOf.get(id)) {
+    const y = bornOf(id);
+    if (y !== undefined) sidePath.push({ year: y, slot: slotOf.get(id)! });
+  }
   const slots = [...personSlot.values(), ...lines.flatMap((l) => l.points.map((p) => p.slot))];
   const width = Math.ceil(Math.max(0.5, ...slots.map(Math.abs)) * 2) + 2;
   return {
@@ -571,5 +607,6 @@ export function ancestryRiver(peopleIn: PersonalPerson[], eventsIn: PersonalEven
     virtual,
     branches,
     window: { start: first - PAD, end: Math.min(now + 1, end + PAD) },
+    sidePath: sidePath.sort((a, b) => a.year - b.year),
   };
 }
