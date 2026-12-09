@@ -52,6 +52,27 @@
           "direction": "for",
           "relevance": 0.5,
           "note": "Abstract, excess persisted in all 21 countries in 2022"
+        },
+        {
+          "id": "cov_claim_excess_deaths_pandemic_ev5",
+          "sourceId": "src_cov_cl6_actuaries_2021",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Australia 2021: excess around +2,000 (+1%) against a 2015-19 trend baseline scaled to the 2021 population; Delta and Omicron deaths 'fully eroded the negative excess deaths experienced earlier in the pandemic'. (In summary)"
+        },
+        {
+          "id": "cov_claim_excess_deaths_pandemic_ev6",
+          "sourceId": "src_cov_cl6_actuaries_2022_confirm",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "'Total excess mortality for the full year 2022 is 12% (+20,200 deaths)' against deaths expected had the pandemic not happened; the baseline method was not in the opened text. (page description)"
+        },
+        {
+          "id": "cov_claim_excess_deaths_pandemic_ev7",
+          "sourceId": "src_cov_cl6_actuaries_2020_2023",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "'Australia recorded 8,400 excess deaths in 2023, down from 2022'; baseline method not in the opened text. (page description)"
         }
       ]
     },
@@ -172,6 +193,13 @@
           "direction": "for",
           "relevance": 0.6,
           "note": "The ABS confirmed vaccination status is not reported with death registrations and it does not track deaths by vaccination status. (paras 1.28-1.31)"
+        },
+        {
+          "id": "cov_claim_excess_spike_track_vax_status_ev7",
+          "sourceId": "src_cov_cl6_aap_rennick_2022",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Rennick asked 'If not vaccines what else was it?'; context for his excess-death arguments, not his vaccination-status data point. (paragraph quoting Rennick's email)"
         }
       ]
     },
@@ -245,6 +273,13 @@
           "direction": "for",
           "relevance": 0.9,
           "note": "Removes only pandemic-affected weeks/months from baselines; common method for all four UK nations. (Section 1 Main changes; Section 2 Statistical modelling)"
+        },
+        {
+          "id": "cov_cl2_claim_ons_method_ev2",
+          "sourceId": "src_cov_cl6_ons_method_feb2024",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Section 4: new method 76,412 UK excess deaths in 2020 vs 84,064 under the old method; 2023: 10,994 under the new method, 20,448 fewer than the old; 2019: -34,408 new vs 6,006 old (a difference of -40,415). (Section 4, Table 1)"
         }
       ]
     },
@@ -397,6 +432,66 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Across 21 countries, 2022 excess deaths were mainly non-COVID-19 and vaccination efforts were associated with lower excess mortality; ecological design, 2015-19 baseline. (Abstract, Results and Conclusion)"
+        },
+        {
+          "id": "cov_cl3_claim_babet_vax_excess_ev6",
+          "sourceId": "src_cov_cl6_actuaries_2021",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The 2021 doctor-certified excess of around 2,000 was within the annual prediction interval, with 1,217 doctor-certified COVID-19 deaths; higher heart, cerebrovascular, diabetes and other-cause deaths offset in part by lower respiratory and dementia deaths. (In the full year of 2021 by cause)"
+        },
+        {
+          "id": "cov_cl3_claim_babet_vax_excess_ev7",
+          "sourceId": "src_cov_cl6_actuaries_2022_confirm",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Gives only the 2022 total (+20,200, 12%); the cause breakdown was not in the opened text, so relevance is low. (page description)"
+        },
+        {
+          "id": "cov_cl3_claim_babet_vax_excess_ev8",
+          "sourceId": "src_cov_cl6_apo_senate_excess_2024",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "The committee majority found 'COVID-19 was ... the main cause of excess deaths in 2021, 2022 and up to August 2023'. (APO description)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl6_claim_rennick_2021_vax_deaths",
+      "parentClaimId": "cov_claim_vaccines_drove_excess_deaths",
+      "stance": "supports",
+      "text": "Australia's provisional 2021 death data provide very strong evidence that COVID-19 vaccines caused thousands of excess deaths, with more than 8,000 deaths in 2021 that cannot be attributed to COVID-19 or population growth.",
+      "claimant": {
+        "id": "claimant_gerard_rennick",
+        "name": "Gerard Rennick",
+        "kind": "person",
+        "description": "Liberal National Party senator for Queensland (as described by AAP FactCheck, May 2022)",
+        "source": "src_cov_cl6_aap_rennick_2022"
+      },
+      "madeAt": 2022,
+      "steelman": "Deaths in 2021 were higher than in 2020 for most months while COVID-19 deaths were few; Rennick argued that once COVID-19 and population growth are removed the remaining rise needs an explanation and asked 'If not vaccines what else was it?', allowing only neglected health care or suicides from lockdowns as the alternative.",
+      "falsifiableBy": "Excess-death estimates adjusted for population size, ageing and trend showing a small 2021 excess largely explained by COVID-19 deaths and non-vaccine causes; or linked vaccination-status mortality data showing no excess mortality after vaccination.",
+      "evidence": [
+        {
+          "id": "cov_cl6_claim_rennick_2021_vax_deaths_ev1",
+          "sourceId": "src_cov_cl6_aap_rennick_2022",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Primary statement of the claim in Rennick's words: 'They provide very strong evidence that the vaccines have caused thousands of excess deaths.' (paragraphs quoting the 2 May Facebook post and Rennick's email to AAP)"
+        },
+        {
+          "id": "cov_cl6_claim_rennick_2021_vax_deaths_ev2",
+          "sourceId": "src_cov_cl6_aap_rennick_2022",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Bell: Rennick 'is confusing correlation with causation'; Cutter: the 8,000 figure ignores the fall in deaths in 2020 and a growing, ageing population; Trauer: 2021 deaths are close to expected from population growth versus any year other than 2020. (Our verdict; quotes from Katy Bell, Karen Cutter, James Trauer)"
+        },
+        {
+          "id": "cov_cl6_claim_rennick_2021_vax_deaths_ev3",
+          "sourceId": "src_cov_cl6_actuaries_2021",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Working Group estimate for 2021: around +2,000 (+1%) excess deaths, with 1,217 doctor-certified COVID-19 deaths; doctor-certified 2021 total 'not outside the prediction interval for the year across all causes'. (In summary; Total excess deaths in 2020 and 2021)"
         }
       ]
     }

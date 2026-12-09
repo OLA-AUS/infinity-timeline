@@ -5,18 +5,19 @@
   "summary": "Senator Ralph Babet's dissent, 'Too many dead, too little inquiry, too much suppression', said only 50 submissions were published and argued that COVID-19 vaccines 'may have caused more death and injury than is admitted'. It recorded the ABS confirming that vaccination status is not reported with death registrations.",
   "field": "politics",
   "date": {
-    "earliest": 2024.448087,
-    "latest": 2025,
-    "best": 2024.724044,
-    "precision": "year",
+    "earliest": 2024.661202,
+    "latest": 2024.663934,
+    "best": 2024.662568,
+    "precision": "day",
     "method": "documented",
     "sources": [
-      "src_cov_cl3_babet_dissent_2024"
+      "src_cov_cl3_babet_dissent_2024",
+      "src_cov_cl6_aph_completed_inquiries"
     ]
   },
   "topicIds": [],
   "place": "Canberra, Australia",
-  "dateNote": "The dissent says the Senate voted for the inquiry on 26 March 2024 and refers to the 13 June 2024 public hearing; the opened body does not show the tabling date.",
+  "dateNote": "Tabled with the committee's Excess Mortality report on 30 August 2024 (Parliament of Australia list of completed Community Affairs inquiries). The dissent says the Senate voted for the inquiry on 26 March 2024.",
   "tags": [
     "excess deaths",
     "Australia",
@@ -25,6 +26,17 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "covid-19",
-    "researchedAt": "2026-12-08"
-  }
+    "researchedAt": "2026-12-08",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "cov_cl6_au_senate_excess_report_2024",
+      "type": "part_of",
+      "note": "Senator Babet's dissenting report is published as part of the committee's Excess Mortality report (it sits under the report's own pages on aph.gov.au).",
+      "sources": [
+        "src_cov_cl3_babet_dissent_2024"
+      ]
+    }
+  ]
 }

@@ -44,6 +44,13 @@
           "direction": "for",
           "relevance": 0.4,
           "note": "Compensated COVID-19 vaccine claims include TTS, VITT, GBS, myocarditis, anaphylaxis and syncope awards from $740.10 to $5,942,538.84 (data as of 1 Nov 2026); the full row count was not rendered. (Table 4 rows 31-72)"
+        },
+        {
+          "id": "cov_cl2_claim_cicp_standard_ev4",
+          "sourceId": "src_cov_cl6_govinfo_hearing_54866",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "HRSA's George Reed Grimes, 15 Feb 2024: 'The PREP Act sets a high evidence standard for an individual to be compensated by the CICP'; about 13,000 CICP claims since the 2020 declaration, roughly 9,600 alleging COVID-19 vaccine injury, against about 500 in the program's prior 10 years. (Grimes oral statement)"
         }
       ]
     },
@@ -88,6 +95,20 @@
           "direction": "for",
           "relevance": 0.4,
           "note": "FOI figures: of 163 VDPS payouts by February 2024, at least 158 went to AstraZeneca recipients; counts payouts made, not claims. (paragraph on FOI figures)"
+        },
+        {
+          "id": "cov_cl2_claim_scott_family_ev5",
+          "sourceId": "src_cov_cl6_telegraph_vdps_budget_2025",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Kate Scott: 'The VDPS scheme is failing the very people it was meant to help'; 'This system needs urgent reform so that real people, not red tape, come first.' (section 'Failing the people it was meant to help')"
+        },
+        {
+          "id": "cov_cl2_claim_scott_family_ev6",
+          "sourceId": "src_cov_cl6_nhsbsa_vdps_dataset",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "NHSBSA's own definitions: a fixed GBP 120,000 payment, only for 60% or more severe disablement, and 'The VDPS is not a compensation scheme.' Context for the claim that the payment is inadequate; the quarterly figures were not read."
         }
       ]
     },
@@ -169,6 +190,13 @@
           "direction": "for",
           "relevance": 0.4,
           "note": "The Government did not extend the scheme but says the National Immunisation Strategy 2025-30 signals intent to explore a no-fault scheme covering all NIP vaccines. (Group 3, Babet Rec 6)"
+        },
+        {
+          "id": "cov_cl2_claim_inquiry_review_vcs_ev5",
+          "sourceId": "src_cov_cl6_apo_senate_excess_2024",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Recommendation 2: 'That the Australian Government consider a no-fault compensation scheme for Commonwealth-funded vaccines.' (APO description, recommendations)"
         }
       ]
     },
@@ -207,6 +235,13 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Later data list larger COVID-19 vaccine awards, including $5,942,538.84 (row 43, TTS), $301,029.62 (row 42, GBS) and $370,376.00 (rows 57 and 71); counts amounts paid; rendering stopped at row 72. (Table 4, rows 31-72 as rendered, data as of 1 Nov 2026)"
+        },
+        {
+          "id": "cov_cl3_claim_dressen_cicp_ev4",
+          "sourceId": "src_cov_cl6_govinfo_hearing_54866",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Rep. Greene said Brianne Dressen filed with CICP and had 'gotten no response', and cited 10,640 COVID-19 CICP claims pending or in review and 11 compensated of 40 found eligible as of 1 Jan 2024. (Greene questioning)"
         }
       ]
     },
@@ -239,6 +274,45 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "Claimants' lawyer says it took AstraZeneca a year to formally admit what clinicians accepted from late 2021, accusing AZ and the Government of 'strategic games'. (Sarah Moore (Leigh Day) quote)"
+        }
+      ]
+    },
+    {
+      "id": "cov_cl6_claim_wenstrup_cicp",
+      "parentClaimId": "cov_cl2_claim_cicp_standard",
+      "stance": "refines",
+      "text": "The Countermeasures Injury Compensation Program, which as of January 2024 had compensated 11 of more than 12,000 COVID-19 vaccine claims with payments averaging about USD 3,700, may not be designed or equipped to handle a vaccine as widely distributed and mandated as the COVID-19 vaccines.",
+      "claimant": {
+        "id": "claimant_brad_wenstrup",
+        "name": "Brad Wenstrup",
+        "kind": "person",
+        "description": "US Representative (R-Ohio), physician, Chairman of the House Select Subcommittee on the Coronavirus Pandemic",
+        "source": "src_cov_cl6_govinfo_hearing_54866"
+      },
+      "madeAt": 2024,
+      "steelman": "Because the federal government shields manufacturers from liability under the PREP Act and took on compensation itself, a program paying very few and small awards against a five-figure caseload risks people refusing vaccination in a future pandemic if they feel they will be abandoned.",
+      "falsifiableBy": "HRSA CICP data showing compensation rates and award sizes for COVID-19 vaccine claims comparable to VICP once the backlog is resolved, or evidence that low award counts reflect claims failing the statutory causation standard rather than program capacity.",
+      "evidence": [
+        {
+          "id": "cov_cl6_claim_wenstrup_cicp_ev1",
+          "sourceId": "src_cov_cl6_govinfo_hearing_54866",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Wenstrup: 'As of January 2024, CICP has compensated 11 claims out of the more than 12,000 that have been filed for COVID-19 vaccines' and payments average 'about $3,700 compared with almost $500,000 in VICP'. (Wenstrup opening statement)"
+        },
+        {
+          "id": "cov_cl6_claim_wenstrup_cicp_ev2",
+          "sourceId": "src_cov_cl6_govinfo_hearing_54866",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Grimes: CICP had 'no direct appropriation and only four staff' at the 2020 PREP Act declaration, now 'over 35 full-time staff', and resolved 'more than 90 claims' a month in 2023. (Grimes oral statement)"
+        },
+        {
+          "id": "cov_cl6_claim_wenstrup_cicp_ev3",
+          "sourceId": "src_cov_cl6_govinfo_hearing_54866",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Grimes ties outcomes to the statute: 'By law, we are required to establish that the covered countermeasure directly caused a covered injury, which must be determined based on compelling, reliable, valid, medical, and scientific evidence.' (Grimes oral statement; Grimes answer to Rep. Dingell)"
         }
       ]
     }
