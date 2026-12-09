@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl6_aap_factcheck_rennick_20220509",
+  "title": "AAP FactCheck rates Rennick's vaccine excess-deaths claim false",
+  "summary": "AAP FactCheck rated False Senator Rennick's claim that 2021 death statistics show COVID-19 vaccines caused thousands of excess deaths. It quoted experts saying the 2021 excess was around 2,000 deaths or one per cent once population growth and ageing are accounted for, partly explained by COVID-19 deaths and delayed health care.",
+  "field": "politics",
+  "date": {
+    "earliest": 2022.350685,
+    "latest": 2022.353425,
+    "best": 2022.352055,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl6_aap_rennick_2022"
+    ]
+  },
+  "topicIds": [],
+  "place": "Australia",
+  "dateNote": "Article dated 9 May 2022.",
+  "tags": [
+    "fact-check",
+    "Australia",
+    "excess deaths",
+    "Rennick"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-09",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "cov_cl6_rennick_fb_post_20220502",
+      "type": "response_to",
+      "note": "AAP FactCheck's article examines and rates the claim made in Rennick's 2 May 2022 Facebook post.",
+      "sources": [
+        "src_cov_cl6_aap_rennick_2022"
+      ]
+    }
+  ]
+}

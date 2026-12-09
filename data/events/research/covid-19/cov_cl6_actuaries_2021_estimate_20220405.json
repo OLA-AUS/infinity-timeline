@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cov_cl6_actuaries_2021_estimate_20220405",
+  "title": "Actuaries Institute estimates 2021 Australian excess deaths at around +2,000 (+1%)",
+  "summary": "The Actuaries Institute's COVID-19 Mortality Working Group estimated 2021 excess deaths in Australia at around +2,000 (+1%) and 2020 at around -5,100 (-3%), against a pre-pandemic baseline adjusted for population size, ageing and mortality trend. It counted 1,217 doctor-certified COVID-19 deaths in 2021 and said Delta and Omicron deaths had fully eroded the earlier negative excess.",
+  "field": "science",
+  "date": {
+    "earliest": 2022.257534,
+    "latest": 2022.260274,
+    "best": 2022.258904,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cov_cl6_actuaries_2021"
+    ]
+  },
+  "topicIds": [],
+  "place": "Australia",
+  "dateNote": "Article dated 5 April 2022; based on ABS provisional mortality statistics to 31 December 2021, released 30 March 2022.",
+  "tags": [
+    "Australia",
+    "excess mortality",
+    "Actuaries Institute",
+    "2021"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "covid-19",
+    "researchedAt": "2026-12-09"
+  }
+}
