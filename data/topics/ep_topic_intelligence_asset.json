@@ -85,6 +85,36 @@
           "note": "Statement of 14 Jul 2025; denial by an interested official, not an independent finding. (headline)"
         }
       ]
+    },
+    {
+      "id": "ep_ep1_claim_webb_intel",
+      "text": "The publisher's description of Whitney Webb's One Nation Under Blackmail, Vol. 1 says the book asks how Epstein managed to 'evade justice for decades', who enabled him, and why legal officials were told that Epstein 'belonged to intelligence' and to back off.",
+      "claimant": {
+        "id": "claimant_whitney_webb",
+        "name": "Whitney Webb",
+        "kind": "person",
+        "description": "Author of One Nation Under Blackmail (Trine Day, 2022)",
+        "source": "src_ep_ep1_apple_webb"
+      },
+      "madeAt": 2022,
+      "steelman": "If officials were in fact told that Epstein 'belonged to intelligence', that would help explain the lenient 2007-2008 resolution, which is the question the book sets out to answer.",
+      "falsifiableBy": "Declassified records or sworn testimony from officials involved in the 2007-2008 case showing whether any such message was given.",
+      "evidence": [
+        {
+          "id": "ep_ep1_claim_webb_intel_ev1",
+          "sourceId": "src_ep_ep1_apple_webb",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "States the claim as the book's framing; marketing copy, not evidence. (Publisher Description)"
+        },
+        {
+          "id": "ep_ep1_claim_webb_intel_ev2",
+          "sourceId": "src_ep_ep1_opr_exec_summary",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "OPR found no evidence the NPA decision was based on corruption or impermissible considerations such as Epstein's 'wealth, status, or associations'; the pages read do not address intelligence directly. (pp. ix-x)"
+        }
+      ]
     }
   ]
 }

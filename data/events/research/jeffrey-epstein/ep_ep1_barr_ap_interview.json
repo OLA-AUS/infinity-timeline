@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_ep1_barr_ap_interview",
+  "title": "Barr tells AP Epstein's death was 'a perfect storm of screw-ups'",
+  "summary": "In an AP interview, Attorney General William Barr said he initially had his own suspicions but concluded Epstein's suicide resulted from 'a perfect storm of screw-ups' and a 'series' of mistakes. The interview came days after two MCC officers were charged with falsifying prison records.",
+  "field": "politics",
+  "date": {
+    "earliest": 2019.890411,
+    "latest": 2019.893151,
+    "best": 2019.891781,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_ep1_voa_ap_barr"
+    ]
+  },
+  "topicIds": [],
+  "place": "Aboard U.S. government aircraft",
+  "dateNote": "AP story dated 22 Nov 2019; the opened copy says Barr spoke as he flew to Montana but does not give the interview day.",
+  "tags": [
+    "Barr",
+    "death 2019",
+    "institutional failure"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-09"
+  },
+  "links": [
+    {
+      "to": "ep_death",
+      "type": "response_to",
+      "note": "AP/VOA: Barr explained how he came to conclude the death was a suicide resulting from a series of mistakes.",
+      "sources": [
+        "src_ep_ep1_voa_ap_barr"
+      ]
+    }
+  ]
+}

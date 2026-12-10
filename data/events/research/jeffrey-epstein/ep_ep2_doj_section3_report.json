@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_ep2_doj_section3_report",
+  "title": "DOJ submits EFTA Section 3 report to House and Senate Judiciary Committees",
+  "summary": "The Office of the Deputy Attorney General sent the Judiciary Committee chairs and ranking members the report required by Section 3 of the Epstein Files Transparency Act, covering categories released and withheld, a summary of redactions, and officials and politically exposed persons named in the files. It said withholding was limited to non-segregable Sec. 2(c) material and material covered by deliberative-process, work-product and attorney-client privilege, and that no records were withheld or redacted on the basis of embarrassment, reputational harm or political sensitivity.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.120548,
+    "latest": 2026.123288,
+    "best": 2026.121918,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_ep2_doj_sec3_report",
+      "src_ep_ep2_doj_jan30_letter"
+    ]
+  },
+  "topicIds": [],
+  "place": "Washington, D.C.",
+  "dateNote": "Date on the letter. The report refers to a prior letter of January 29, 2026; the production letter itself is dated January 30, 2026.",
+  "tags": [
+    "EFTA",
+    "DOJ",
+    "Section 3 report",
+    "redactions",
+    "privilege"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-09"
+  }
+}

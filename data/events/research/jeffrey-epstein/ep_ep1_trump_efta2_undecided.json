@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_ep1_trump_efta2_undecided",
+  "title": "Trump says he has not decided whether to sign EFTA II",
+  "summary": "Two days after Senate passage, President Trump told reporters he would take a look at the Epstein Files Transparency Act II but had not yet received it or decided whether to sign it. The House had passed the bill 419 to 4 and the Senate unanimously.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.923288,
+    "latest": 2026.926027,
+    "best": 2026.924658,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_ep1_spectrum_efta2"
+    ]
+  },
+  "topicIds": [],
+  "place": "Washington, DC, USA",
+  "dateNote": "Remarks made Friday 4 Dec 2026 per Spectrum News. No signature or veto found as of 9 Dec 2026.",
+  "tags": [
+    "EFTA II",
+    "Trump",
+    "legislation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-09"
+  },
+  "links": [
+    {
+      "to": "ep_efta2_senate_passed",
+      "type": "response_to",
+      "note": "Spectrum: Trump commented on the bill that passed the House and Senate that week.",
+      "sources": [
+        "src_ep_ep1_spectrum_efta2"
+      ]
+    }
+  ]
+}

@@ -63,6 +63,13 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Pathologists who saw some photos 'agreed that the mark on Epstein's neck was atypical for a hanging'. (para 7)"
+        },
+        {
+          "id": "ep_claim_suicide_ev5",
+          "sourceId": "src_ep_ep1_voa_ap_barr",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Barr says he came to conclude the death was a suicide (para 1)"
         }
       ]
     },
@@ -428,6 +435,13 @@
           "direction": "for",
           "relevance": 0.5,
           "note": "Barr 'has said there were \"serious irregularities\" at the facility'. (final para)"
+        },
+        {
+          "id": "ep_claim_institutional_failure_ev5",
+          "sourceId": "src_ep_ep1_voa_ap_barr",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Barr attributes the death to a 'series' of mistakes and 'a perfect storm of screw-ups' (paras 1-3)"
         }
       ]
     },
@@ -467,6 +481,31 @@
           "direction": "against",
           "relevance": 0.3,
           "note": "A search 'latest on Epstein in jail' was made less than an hour before he was found; Noel: 'I don't recall doing that.' (browsing para)"
+        }
+      ]
+    },
+    {
+      "id": "ep_ep1_claim_barr_perfect_storm",
+      "parentClaimId": "ep_claim_institutional_failure",
+      "stance": "supports",
+      "text": "Attorney General William Barr said Epstein's suicide was the result of 'a perfect storm of screw-ups', a 'series' of mistakes at the MCC that gave him the chance to take his own life.",
+      "claimant": {
+        "id": "claimant_william_barr",
+        "name": "William Barr",
+        "kind": "person",
+        "description": "U.S. Attorney General, 2019-2020",
+        "source": "src_ep_ep1_voa_ap_barr"
+      },
+      "madeAt": 2019,
+      "steelman": "Barr, who oversaw both the FBI and the Bureau of Prisons, said he started out suspicious and changed his view only after the FBI and inspector general investigations showed a series of mistakes.",
+      "falsifiableBy": "Records or findings showing the death was not self-inflicted, or that the jail failures were deliberate rather than mistakes.",
+      "evidence": [
+        {
+          "id": "ep_ep1_claim_barr_perfect_storm_ev1",
+          "sourceId": "src_ep_ep1_voa_ap_barr",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Barr's own quoted words to AP. (paras 1-3)"
         }
       ]
     }
