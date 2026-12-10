@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_ep3_doj_47635_offline",
+  "title": "DOJ confirms 47,635 Epstein files taken offline for review",
+  "summary": "The Justice Department confirmed that 47,635 files had been taken down from the public Epstein library for further review and redaction; DOJ spokesperson Natalie Baldassarre said the department had 'not deleted any files from the library', and the department said the files were expected to be made public by the end of the week. CBS News's analysis, as cited by USA Today, put the removal at more than 47,000 files and roughly 65,500 pages.",
+  "field": "politics",
+  "date": {
+    "earliest": 2026.164384,
+    "latest": 2026.167123,
+    "best": 2026.165753,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_ep3_salon_47635_yahoo",
+      "src_ep_ep3_usatoday_aol"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "USA Today (via AOL) says 'As of March 2, 47,635 files were taken down'; the actual removal dates are not given.",
+  "tags": [
+    "doj",
+    "efta",
+    "files",
+    "redaction"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-10"
+  }
+}

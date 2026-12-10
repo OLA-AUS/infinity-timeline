@@ -2,7 +2,7 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "pz_yougov_poll",
   "title": "Economist/YouGov asks about \"Pizzagate\" code words",
-  "summary": "YouGov asked 1,376 US adults whether leaked campaign emails \"contained code words for pedophilia, human trafficking and satanic ritual abuse\". Results by vote are reported by DCist; not yet read from the table.",
+  "summary": "YouGov asked 1,376 US adults (17-20 Dec 2016) whether leaked campaign emails \"contained code words for pedophilia, human trafficking and satanic ritual abuse\". In Table 52, 46% of Trump voters (11% definitely, 35% probably) and 17% of Clinton voters (4% definitely, 13% probably) said it was true.",
   "field": "politics",
   "date": {
     "earliest": 2016.959016,
@@ -24,6 +24,7 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "pizzagate-podesta-emails",
-    "researchedAt": "2026-12-05"
+    "researchedAt": "2026-12-05",
+    "manualEdits": true
   }
 }
