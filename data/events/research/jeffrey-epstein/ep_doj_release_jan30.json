@@ -12,14 +12,15 @@
     "method": "documented",
     "sources": [
       "src_ep_ap_ksat_jan2026",
-      "src_ep_abc_efta2_2026"
+      "src_ep_abc_efta2_2026",
+      "src_ep_ep2_doj_jan30_letter"
     ]
   },
   "topicIds": [
     "ep_topic_client_list"
   ],
   "place": "Washington, D.C., USA",
-  "dateNote": "Video and image counts come only via the sub-agent (openQuestions).",
+  "dateNote": "DOJ's own production letter (opened in Run K EP2) gives more than 2,000 videos and 180,000 images in the release, nearly 3.5 million pages in total. DOJ's production letter is dated 30 Jan 2026; its 14 Feb 2026 Section 3 report refers to the same letter as 'January 29, 2026'.",
   "tags": [
     "release",
     "efta",
@@ -29,7 +30,8 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "jeffrey-epstein",
-    "researchedAt": "2026-12-05"
+    "researchedAt": "2026-12-05",
+    "manualEdits": true
   },
   "links": [
     {
@@ -70,6 +72,15 @@
       "note": "Axios: she resigned after her name appeared in the recently released files.",
       "sources": [
         "src_ep_pbs_ruemmler_2026"
+      ]
+    },
+    {
+      "to": "ep_ep2_doj_section3_report",
+      "type": "led_to",
+      "note": "The January 30, 2026 letter says a formal report with a summary of redactions and a list of officials and politically exposed persons would be submitted to the Judiciary Committees within 15 days of the release; the February 14 report is that Section 3 report.",
+      "sources": [
+        "src_ep_ep2_doj_jan30_letter",
+        "src_ep_ep2_doj_sec3_report"
       ]
     }
   ]

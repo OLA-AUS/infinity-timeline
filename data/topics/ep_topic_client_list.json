@@ -311,6 +311,27 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "DOJ letter: review will 'demonstrate the Department's good faith work'. ('The other side')"
+        },
+        {
+          "id": "ep_claim_efta_violated_ev5",
+          "sourceId": "src_ep_ep2_doj_jan30_letter",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "DOJ says foreign-language pages and technically incompatible files were not produced (page 5 'Foreign Language Documents and Technically Incompatible Documents')"
+        },
+        {
+          "id": "ep_claim_efta_violated_ev6",
+          "sourceId": "src_ep_ep2_doj_sec3_report",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "DOJ position that only non-segregable permitted and privileged material was withheld; privilege grounded in common law rather than the Act's listed exceptions (pages 2-3)"
+        },
+        {
+          "id": "ep_claim_efta_violated_ev7",
+          "sourceId": "src_ep_ep2_yalejreg_phang",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "district court preliminary injunction on five categories and D.C. Circuit stay denial; preliminary, not a merits ruling (paragraph 2)"
         }
       ]
     },
@@ -357,6 +378,20 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "Survivors: 'numerous victim identities were left unredacted, causing real and immediate harm'. (survivors' statement)"
+        },
+        {
+          "id": "ep_claim_doj_good_faith_ev5",
+          "sourceId": "src_ep_ep2_doj_sec3_report",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "DOJ states no records were withheld or redacted on the basis of embarrassment, reputational harm or political sensitivity (page 2 'Categories of Records Withheld')"
+        },
+        {
+          "id": "ep_claim_doj_good_faith_ev6",
+          "sourceId": "src_ep_ep2_doj_jan30_letter",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "describes 500+ first-level reviewers, a 40-attorney second-level sample review and SDNY and SDFL quality-control layers (pages 2-4 'Document Identification and Review Protocol')"
         }
       ]
     },
@@ -382,6 +417,107 @@
           "direction": "for",
           "relevance": 0.4,
           "note": "Lawmakers' claim; Axios: they 'didn't elaborate on what they meant or specify the conduct at issue'. (lead and bullets)"
+        }
+      ]
+    },
+    {
+      "id": "ep_ep1_claim_berman_doj_holds_more",
+      "text": "Judge Richard Berman wrote that the Epstein grand-jury information 'pales in comparison to the Epstein investigative information and materials in the hands of the Department of Justice', which the government could release itself.",
+      "claimant": {
+        "id": "claimant_richard_m_berman",
+        "name": "Richard M. Berman",
+        "kind": "person",
+        "description": "U.S. District Judge, Southern District of New York",
+        "source": "src_ep_ep1_aljazeera_berman"
+      },
+      "madeAt": 2025,
+      "steelman": "Grand-jury secrecy is strict and the grand-jury material is small; the DOJ holds far more Epstein material that it can disclose without a court order.",
+      "falsifiableBy": "A DOJ inventory showing that grand-jury material is the main body of undisclosed Epstein evidence.",
+      "evidence": [
+        {
+          "id": "ep_ep1_claim_berman_doj_holds_more_ev1",
+          "sourceId": "src_ep_ep1_aljazeera_berman",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Quotes the ruling and its point that the government could release material itself. (paras 1-4)"
+        }
+      ]
+    },
+    {
+      "id": "ep_ep2_claim_phang_noncompliance",
+      "parentClaimId": "ep_claim_efta_violated",
+      "stance": "supports",
+      "text": "In Phang v. Blanche, a journalist alleges that the Justice Department's failure to comply with the Epstein Files Transparency Act has impeded her reporting, and seeks court-ordered review and production of redacted and withheld categories including foreign-language documents.",
+      "claimant": {
+        "id": "claimant_katie_phang",
+        "name": "Katie Phang",
+        "kind": "person",
+        "description": "Journalist and lawyer; named plaintiff in Phang v. Blanche",
+        "source": "src_ep_ep2_yalejreg_phang"
+      },
+      "madeAt": 2026,
+      "steelman": "The district court entered a preliminary injunction covering five categories of redactions and withholding, and the D.C. Circuit refused to stay the foreign-language part, so the claim has survived early judicial scrutiny; DOJ's own January 30 letter says foreign-language pages were not produced.",
+      "falsifiableBy": "A D.C. Circuit or final merits ruling that the Act creates no private right of action, cannot be enforced through the APA, that the plaintiff lacks standing, or that DOJ's withholdings were lawful.",
+      "evidence": [
+        {
+          "id": "ep_ep2_claim_phang_noncompliance_ev1",
+          "sourceId": "src_ep_ep2_cadc_phang_stay",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Stay denied for lack of irreparable harm; a procedural ruling, not a decision on the merits. (order)"
+        },
+        {
+          "id": "ep_ep2_claim_phang_noncompliance_ev2",
+          "sourceId": "src_ep_ep2_yalejreg_phang",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Describes the preliminary injunction and the stay denial; preliminary rulings, not a final merits decision. (paragraph 2)"
+        },
+        {
+          "id": "ep_ep2_claim_phang_noncompliance_ev3",
+          "sourceId": "src_ep_ep2_doj_jan30_letter",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "DOJ states foreign-language pages and technically incompatible files were not produced. (page 5, 'Foreign Language Documents and Technically Incompatible Documents')"
+        },
+        {
+          "id": "ep_ep2_claim_phang_noncompliance_ev4",
+          "sourceId": "src_ep_ep2_doj_sec3_report",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "DOJ's position that withholding was limited to non-segregable permitted and privileged material. (pages 2-3, 'Categories of Records Withheld' and 'Summary of Redactions Made and Legal Basis')"
+        }
+      ]
+    },
+    {
+      "id": "ep_ep2_claim_doj_inconsistencies",
+      "parentClaimId": "ep_claim_doj_good_faith",
+      "stance": "refines",
+      "text": "The Justice Department told Congress that redactions in its EFTA production were likely applied inconsistently because of volume, manual review and changing victim-name guidance, and that about 200,000 pages were redacted or withheld on privilege grounds.",
+      "claimant": {
+        "id": "claimant_u_s_department_of_justice_pamela_j_bondi_and_todd_blanche",
+        "name": "U.S. Department of Justice (Pamela J. Bondi and Todd Blanche)",
+        "kind": "government",
+        "description": "Signatories of the January 30, 2026 EFTA production letter",
+        "source": "src_ep_ep2_doj_jan30_letter"
+      },
+      "madeAt": 2026,
+      "steelman": "A manual review of millions of pages by more than 500 reviewers under a statutory deadline will produce inconsistencies; disclosing this in advance and setting up an inbox for victims to flag redaction problems is consistent with good-faith compliance.",
+      "falsifiableBy": "Evidence from an inspector-general review, court-ordered disclosure or litigation that redaction choices tracked the identity or prominence of named people rather than victim protection or privilege.",
+      "evidence": [
+        {
+          "id": "ep_ep2_claim_doj_inconsistencies_ev1",
+          "sourceId": "src_ep_ep2_doj_jan30_letter",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "DOJ's own statement of the 200,000-page figure and likely inconsistencies. (pages 4-5, 'Privileged-Based Redactions' and 'Duplications, Potential Inconsistencies and Victim Engagement')"
+        },
+        {
+          "id": "ep_ep2_claim_doj_inconsistencies_ev2",
+          "sourceId": "src_ep_ep2_doj_sec3_report",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Says a limited amount of privileged information was redacted and grounds it in common law. (page 3)"
         }
       ]
     }

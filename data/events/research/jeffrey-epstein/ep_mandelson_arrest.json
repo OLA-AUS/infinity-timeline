@@ -12,7 +12,8 @@
     "method": "documented",
     "sources": [
       "src_ep_fortune_mandelson_arrest_2026",
-      "src_ep_pbs_mandelson_arrest_2026"
+      "src_ep_pbs_mandelson_arrest_2026",
+      "src_ep_ep2_itv_mandelson"
     ]
   },
   "topicIds": [
@@ -26,6 +27,17 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "jeffrey-epstein",
-    "researchedAt": "2026-12-05"
-  }
+    "researchedAt": "2026-12-05",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "ep_ep2_mandelson_rui",
+      "type": "led_to",
+      "note": "ITV reports Mandelson was released on bail after his arrest on suspicion of misconduct in public office and later moved to released under investigation.",
+      "sources": [
+        "src_ep_ep2_itv_mandelson"
+      ]
+    }
+  ]
 }
