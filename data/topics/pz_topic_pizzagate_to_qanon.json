@@ -135,6 +135,20 @@
           "direction": "for",
           "relevance": 0.5,
           "note": "Secondhand. (para 7)"
+        },
+        {
+          "id": "pz_claim_fbi_qanon_threat_ev3",
+          "sourceId": "src_pz_pz1_fbi_phoenix_bulletin",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "2, 4, 5 and 9, high-confidence assessment; Pizzagate and QAnon listed as fringe political conspiracy theories (pp. 1)"
+        },
+        {
+          "id": "pz_claim_fbi_qanon_threat_ev4",
+          "sourceId": "src_pz_pz1_yahoo_winter_2019",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "bulletin 'specifically mentions QAnon' and Pizzagate (body)"
         }
       ]
     },
@@ -353,6 +367,29 @@
           "direction": "against",
           "relevance": 0.3,
           "note": "The QAnon and Pizzagate theories had used #SaveTheChildren 'since at least early 2017', showing continuity with the original movement. ('If your time is short')"
+        }
+      ]
+    },
+    {
+      "id": "pz_pz1_claim_isd_facebook_ban_late",
+      "text": "ISD and NewsGuard concluded that 'Facebook's 6 October ban of QAnon content came too late', after QAnon had 'already enjoyed a three-year run on Facebook with little to stop it.'",
+      "claimant": {
+        "id": "claimant_institute_for_strategic_dialogue_and_newsguard",
+        "name": "Institute for Strategic Dialogue and NewsGuard",
+        "kind": "institution",
+        "description": "London-based think tank and US news-rating company, joint report authors",
+        "source": "src_pz_pz1_isd_newsguard_2020"
+      },
+      "madeAt": 2020,
+      "steelman": "Engagement nearly doubled between April and August 2020 while the platform had no QAnon policy, and personal profiles kept spreading the theory after the ban.",
+      "falsifiableBy": "Data showing QAnon reach on Facebook was already falling before 6 Oct 2020, or that earlier moderation would not have changed its spread.",
+      "evidence": [
+        {
+          "id": "pz_pz1_claim_isd_facebook_ban_late_ev1",
+          "sourceId": "src_pz_pz1_isd_newsguard_2020",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Based on analysis of over 200,000 Facebook posts across five months of 2020. (Executive summary, pp. 6-7)"
         }
       ]
     }

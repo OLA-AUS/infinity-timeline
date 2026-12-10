@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_pz1_assange_rich_interview",
+  "title": "Assange discusses Seth Rich's killing in a TV interview",
+  "summary": "On 25 Aug 2016, Assange was asked why he was so interested in Seth Rich's killer and answered: 'We're very interested in anything that might be a threat to alleged Wikileaks sources.' The Special Counsel says WikiLeaks's Rich statements 'implied falsely that he had been the source of the stolen DNC emails.'",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.647541,
+    "latest": 2016.650273,
+    "best": 2016.648907,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_pz1_mueller_vol1"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Mueller Report Vol. I, pp. 48-49; footnote 181 cites a Fox News video of an interview by Megyn Kelly.",
+  "tags": [
+    "seth-rich",
+    "assange",
+    "wikileaks"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-10"
+  }
+}

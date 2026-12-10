@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_pz1_hannity_assange_interview",
+  "title": "Assange tells Hannity 'our source is not the Russian government'",
+  "summary": "Fox News aired Sean Hannity's interview with Julian Assange, recorded at the Ecuadorian embassy in London. Assange said WikiLeaks had said repeatedly 'that our source is not the Russian government and it is not a state party.'",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.005479,
+    "latest": 2017.008219,
+    "best": 2017.006849,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_pz1_fox_hannity_assange"
+    ]
+  },
+  "topicIds": [],
+  "place": "London, United Kingdom (recording)",
+  "dateNote": "Fox News rush transcript dated 3 Jan 2017; Hannity says he traveled to London the day before.",
+  "tags": [
+    "assange",
+    "wikileaks",
+    "attribution-denial"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-10"
+  }
+}

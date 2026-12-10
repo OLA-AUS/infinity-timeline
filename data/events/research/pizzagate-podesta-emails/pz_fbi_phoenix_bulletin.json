@@ -2,15 +2,17 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "pz_fbi_phoenix_bulletin",
   "title": "FBI bulletin flags QAnon as potential domestic terror threat",
-  "summary": "Yahoo News (Jana Winter, 1 Aug 2019; NOT OPENED by me) reported a Phoenix field-office bulletin dated 30 May 2019, which calls itself 'the first FBI product examining the threat from conspiracy theory-driven domestic extremists'. NBC later reported 'Last year, the FBI designated QAnon as a potential domestic terror threat', and Yahoo quoted Joseph Uscinski: 'There is absolutely no evidence that people are more conspiratorial now.'",
+  "summary": "An intelligence bulletin from the FBI's Phoenix field office assessed 'with high confidence' that anti-government, identity-based and fringe political conspiracy theories 'very likely motivate some domestic extremists' to commit criminal and sometimes violent acts. Its appendix lists Pizzagate and QAnon as 'Fringe Political' theories, and it calls itself 'the first FBI product examining the threat from conspiracy theory-driven domestic extremists'.",
   "field": "politics",
   "date": {
-    "earliest": 2019,
-    "latest": 2020,
-    "best": 2019.5,
-    "precision": "year",
+    "earliest": 2019.408219,
+    "latest": 2019.410959,
+    "best": 2019.409589,
+    "precision": "day",
     "method": "documented",
     "sources": [
+      "src_pz_pz1_fbi_phoenix_bulletin",
+      "src_pz_pz1_yahoo_winter_2019",
       "src_pz_cnbc_twitter_2020",
       "src_pz_aljazeera_fb_2020"
     ]
@@ -29,7 +31,7 @@
     }
   ],
   "place": "United States",
-  "dateNote": "Leads: Phoenix field office, 30 May 2019, published by Yahoo News.",
+  "dateNote": "Yahoo News (Jana Winter, 1 Aug 2019) says the bulletin is dated 30 May 2019; the Just Security copy shows no issue date and says its information is current as of 31 Jan 2019.",
   "tags": [
     "fbi",
     "qanon"
@@ -37,6 +39,7 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "pizzagate-podesta-emails",
-    "researchedAt": "2026-12-05"
+    "researchedAt": "2026-12-05",
+    "manualEdits": true
   }
 }

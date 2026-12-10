@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_pz1_wikileaks_archive_confirmation",
+  "title": "WikiLeaks confirms it holds the GRU's DNC archive",
+  "summary": "On 18 Jul 2016, WikiLeaks told the Guccifer 2.0 account by direct message that it had 'the 1 Gb or so archive' and would release the stolen documents 'this week'. The Special Counsel treats the persona as operated by GRU officers.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.543716,
+    "latest": 2016.546448,
+    "best": 2016.545082,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_pz1_mueller_vol1"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Mueller Report Vol. I, p. 46.",
+  "tags": [
+    "hack-and-leak",
+    "wikileaks",
+    "gru",
+    "dnc"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-10"
+  },
+  "links": [
+    {
+      "to": "pz_gru_big_archive_transfer",
+      "type": "response_to",
+      "note": "Mueller Vol. I p. 46: after the 14 Jul 'big archive' email and Twitter file transfer, WikiLeaks confirmed on 18 Jul that it had the archive.",
+      "sources": [
+        "src_pz_pz1_mueller_vol1"
+      ]
+    }
+  ]
+}

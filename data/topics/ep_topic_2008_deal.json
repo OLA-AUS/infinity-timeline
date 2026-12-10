@@ -146,6 +146,13 @@
           "direction": "for",
           "relevance": 0.95,
           "note": "OPR 'concludes that Acosta's decision to resolve the federal investigation through the NPA constitutes poor judgment'; p. ix finds no professional misconduct by any of the five subjects (p. x)"
+        },
+        {
+          "id": "ep_claim_poor_judgment_ev5",
+          "sourceId": "src_ep_ep3_abc_opr_takeaways",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "OPR found no professional misconduct but 'poor judgment' by Acosta on the NPA and victim notification (paras 3-5)"
         }
       ]
     },
@@ -300,6 +307,13 @@
           "direction": "for",
           "relevance": 0.5,
           "note": "Under oath to DOJ investigators Acosta said 'The answer is no'; he reiterated it to lawmakers. (para. 12)"
+        },
+        {
+          "id": "ep_claim_acosta_denies_intel_ev2",
+          "sourceId": "src_ep_ep3_dailycaller_acosta_aol",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Daily Caller on the released transcript: Acosta did not 'recall ever speaking to Bannon about Epstein'; 'I never made that assertion'; 'No one approached me and said that'."
         }
       ]
     },
@@ -346,6 +360,63 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "OPR found poor judgment but no professional misconduct by the prosecutors. (Executive summary)"
+        }
+      ]
+    },
+    {
+      "id": "ep_ep3_claim_sasse_opr",
+      "parentClaimId": "ep_claim_poor_judgment",
+      "stance": "refines",
+      "text": "Sen. Ben Sasse, who requested the review, called the handling of the Epstein case a 'disgusting failure' and said that although 'OPR might have finished its report, but we have an obligation to make sure this never happens again.'",
+      "claimant": {
+        "id": "claimant_ben_sasse",
+        "name": "Ben Sasse",
+        "kind": "person",
+        "description": "U.S. Senator (R-Neb.) who requested the OPR review",
+        "source": "src_ep_ep3_abc_opr_takeaways"
+      },
+      "madeAt": 2020,
+      "steelman": "OPR found no professional misconduct by any of the five prosecutors even though victims were not notified, so a 'poor judgment' finding alone leaves accountability unresolved.",
+      "falsifiableBy": "Congressional or court findings that the NPA process complied with victims' rights law, or further DOJ review reaching a misconduct finding.",
+      "evidence": [
+        {
+          "id": "ep_ep3_claim_sasse_opr_ev1",
+          "sourceId": "src_ep_ep3_abc_opr_takeaways",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "ABC quotes Sasse's statement; the exact date of the statement is not given in the body. (Sasse paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "ep_ep3_claim_cassell_whitewash",
+      "parentClaimId": "ep_claim_poor_judgment",
+      "stance": "opposes",
+      "text": "Paul Cassell, a former federal judge representing Epstein accusers, said the OPR report was 'an effort to paper over what happened' and puts 'the most favorable light on what's clearly misconduct on the part of their attorneys.'",
+      "claimant": {
+        "id": "claimant_paul_cassell",
+        "name": "Paul Cassell",
+        "kind": "person",
+        "description": "Former federal judge; counsel for Epstein accusers in the CVRA litigation",
+        "source": "src_ep_ep3_abc_opr_takeaways"
+      },
+      "madeAt": 2020,
+      "steelman": "The NPA was negotiated without informing victims and conferred immunity on potential co-conspirators; victims' counsel argued this violated the Crime Victims' Rights Act.",
+      "falsifiableBy": "Appellate rulings on whether the CVRA applied before charges were filed; DOJ's position that notification was not required because no federal charges were filed.",
+      "evidence": [
+        {
+          "id": "ep_ep3_claim_cassell_whitewash_ev1",
+          "sourceId": "src_ep_ep3_abc_opr_takeaways",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Cassell and Brad Edwards quoted; ABC also reports DOJ's view that notification was not required because no federal charges were filed. (paras 1-3)"
+        },
+        {
+          "id": "ep_ep3_claim_cassell_whitewash_ev2",
+          "sourceId": "src_ep_ep3_abc_opr_takeaways",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "OPR found the prosecutors did not violate any clear and unambiguous rule. (para 3)"
         }
       ]
     }
