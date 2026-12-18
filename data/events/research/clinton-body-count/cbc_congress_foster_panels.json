@@ -2,7 +2,7 @@
   "$schema": "../../../schema/event.schema.json",
   "id": "cbc_congress_foster_panels",
   "title": "Two congressional panels find suicide",
-  "summary": "The Washington Post reported 'bipartisan findings by two congressional panels' agreeing with Fiske. The panels' own reports were not opened.",
+  "summary": "Two congressional reviews agreed with Fiske that Foster's death was a suicide: Rep. William Clinger's report (12 Aug 1994) and the Senate Banking Committee's report (3 Jan 1995), as recorded in the Starr OIC report. The reports themselves have not been opened.",
   "field": "politics",
   "date": {
     "earliest": 1994.610959,
@@ -11,14 +11,15 @@
     "precision": "month",
     "method": "documented",
     "sources": [
-      "src_cbc_wapo_starr_1997"
+      "src_cbc_wapo_starr_1997",
+      "src_cbc_cb1_wapo_starr_ii"
     ]
   },
   "topicIds": [
     "cbc_topic_foster"
   ],
   "place": "Washington, D.C., USA",
-  "dateNote": "Per the enricher, quoting the Starr report (NOT OPENED by me): Clinger minority report, 12 Aug 1994; Senate Banking Committee report, 3 Jan 1995.",
+  "dateNote": "The Starr OIC report, Part II.C (Washington Post reprint, opened in Run K CB1), dates the Clinger report 12 Aug 1994 and the Senate Banking Committee report 3 Jan 1995; each is now its own event (cbc_cb1_clinger_report, cbc_cb1_senate_banking_report).",
   "tags": [
     "foster",
     "official_finding"
@@ -26,6 +27,7 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "clinton-body-count",
-    "researchedAt": "2026-12-05"
+    "researchedAt": "2026-12-05",
+    "manualEdits": true
   }
 }

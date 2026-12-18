@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_cb1_wt_retraction",
+  "title": "Washington Times retracts the Lyons column and apologizes to Aaron Rich",
+  "summary": "As part of a settlement with Aaron Rich, the Washington Times retracted the Lyons column, saying it 'does not have any basis to believe any part of that statement to be true', acknowledged that Rich had cooperated with law enforcement, deleted all online copies, and apologized 'to Mr. Rich and his family'. A joint motion filed the following Tuesday sought dismissal of the claims against the Times.",
+  "field": "politics",
+  "date": {
+    "earliest": 2018.745205,
+    "latest": 2018.747945,
+    "best": 2018.746575,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_cb1_rollingstone_wt",
+      "src_cbc_cb1_dcist_wt"
+    ]
+  },
+  "topicIds": [
+    "cbc_cb1_topic_rich"
+  ],
+  "links": [
+    {
+      "to": "cbc_cb1_rich_v_butowsky_filed",
+      "type": "part_of",
+      "note": "Rolling Stone and DCist: the retraction and apology were part of a settlement in Aaron Rich's suit.",
+      "sources": [
+        "src_cbc_cb1_rollingstone_wt",
+        "src_cbc_cb1_dcist_wt"
+      ]
+    }
+  ],
+  "place": "Washington, D.C.",
+  "dateNote": "DCist (Tuesday Oct 2, 2018) and Rolling Stone both say it was published 'Sunday evening', which was 30 Sep 2018; a date conflict with a CNN Business report is recorded in openQuestions. The Times' own retraction page was not opened.",
+  "tags": [
+    "seth-rich",
+    "washington-times",
+    "retraction"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-10"
+  }
+}

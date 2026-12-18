@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_cb1_wt_lyons_column",
+  "title": "Washington Times runs James Lyons column on Seth Rich",
+  "summary": "The Washington Times published an opinion column by retired Navy admiral James Lyons titled 'More cover-up questions: The curious murder of Seth Rich poses questions that just won't stay under the official rug'. The column claimed it was 'well known in the intelligence circles' that Seth and Aaron Rich downloaded DNC emails and were paid by WikiLeaks.",
+  "field": "culture",
+  "date": {
+    "earliest": 2018.161644,
+    "latest": 2018.164384,
+    "best": 2018.163014,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_cb1_rollingstone_wt",
+      "src_cbc_cb1_dcist_wt"
+    ]
+  },
+  "topicIds": [
+    "cbc_cb1_topic_rich"
+  ],
+  "links": [
+    {
+      "to": "cbc_cb1_rich_v_butowsky_filed",
+      "type": "led_to",
+      "note": "Rolling Stone: Aaron Rich sued the Washington Times for defamation over the Lyons column.",
+      "sources": [
+        "src_cbc_cb1_rollingstone_wt"
+      ]
+    }
+  ],
+  "place": "Washington, D.C.",
+  "dateNote": "Rolling Stone calls it a 'March 1st opinion column'; DCist says March 2018.",
+  "tags": [
+    "seth-rich",
+    "washington-times",
+    "op-ed"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-10"
+  }
+}

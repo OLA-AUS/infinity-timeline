@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_cb1_rich_v_butowsky_ends",
+  "title": "Rich v. Butowsky terminated after settlement with Butowsky",
+  "summary": "Aaron Rich's defamation suit was terminated on March 29, 2021 after he reached a settlement with Ed Butowsky, following an earlier settlement with Couch and America First Media in January 2021. The settlement terms were not disclosed.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021.238356,
+    "latest": 2021.241096,
+    "best": 2021.239726,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_cb1_pft_rich"
+    ]
+  },
+  "topicIds": [
+    "cbc_cb1_topic_rich"
+  ],
+  "place": "Washington, D.C.",
+  "dateNote": "Per the U.S. Press Freedom Tracker update of March 29, 2021; the docket itself was not opened.",
+  "tags": [
+    "seth-rich",
+    "lawsuit",
+    "settlement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-10"
+  }
+}

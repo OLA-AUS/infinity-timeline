@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_cb1_mcdougal_death",
+  "title": "James McDougal dies after falling ill at Federal Medical Center Fort Worth",
+  "summary": "Whitewater figure James McDougal, 57, who was serving a prison sentence and cooperating with Independent Counsel Kenneth Starr, became ill at the Federal Medical Center in Fort Worth, was seen 'in distress' about 11 a.m. and was pronounced dead at 12:01 p.m. at John Peter Smith Hospital.",
+  "field": "politics",
+  "date": {
+    "earliest": 1998.180822,
+    "latest": 1998.183562,
+    "best": 1998.182192,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_cb1_upi_mcdougal"
+    ]
+  },
+  "topicIds": [],
+  "links": [
+    {
+      "to": "cbc_cb1_mcdougal_autopsy",
+      "type": "led_to",
+      "note": "UPI reports the routine autopsy performed the day after McDougal's death.",
+      "sources": [
+        "src_cbc_cb1_upi_mcdougal"
+      ]
+    }
+  ],
+  "place": "Fort Worth, Texas",
+  "dateNote": "UPI story datelined March 9, 1998 says he became ill 'Sunday'; Sunday was 8 March 1998.",
+  "tags": [
+    "mcdougal",
+    "whitewater",
+    "federal-custody"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-10"
+  }
+}

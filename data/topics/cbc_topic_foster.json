@@ -40,6 +40,13 @@
           "direction": "for",
           "relevance": 0.8,
           "note": "The Park Police, Fiske and Starr all concluded suicide. (pp. 146-148)"
+        },
+        {
+          "id": "cbc_claim_foster_suicide_ev3",
+          "sourceId": "src_cbc_cb1_wapo_starr_ii",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "four prior bodies (Park Police, Fiske, Clinger, Senate Banking) concluded suicide (Part II.A-C)"
         }
       ]
     },
@@ -63,8 +70,8 @@
           "id": "cbc_claim_foster_murder_ev1",
           "sourceId": "src_cbc_eoa_arkansas_project",
           "direction": "for",
-          "relevance": 0.3,
-          "note": "Records that Ruddy made the suggestion; it describes the claim rather than providing evidence for it. (paragraph 4)"
+          "relevance": 0.5,
+          "note": "Records that Ruddy made the suggestion; it describes the claim rather than providing evidence for it. (paragraph 4) Rechecked Dec 2026 (Run K): Ruddy suggested Foster could have been murdered and said Park Police staged the scene; also records Scaife funding (paragraphs on Ruddy)"
         },
         {
           "id": "cbc_claim_foster_murder_ev2",
@@ -79,6 +86,20 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "Successive suicide findings. (pp. 145-148)"
+        },
+        {
+          "id": "cbc_claim_foster_murder_ev4",
+          "sourceId": "src_cbc_cb1_abebooks_ruddy",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "publisher synopsis says the book suggests a flawed FBI investigation, possible cover-up and need for a new criminal investigation (catalogue synopsis)"
+        },
+        {
+          "id": "cbc_claim_foster_murder_ev6",
+          "sourceId": "src_cbc_cb1_wapo_starr_va",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Starr OIC Part V.A-B: the autopsy found no wound other than the one to the head, and the laboratory analyses are recorded as consistent with suicide (Part V.A-B)."
         }
       ]
     },
@@ -111,6 +132,45 @@
           "direction": "against",
           "relevance": 0.7,
           "note": "Starr reached the same result. ('fourth and most definitive investigation')"
+        }
+      ]
+    },
+    {
+      "id": "cbc_cb1_claim_rodriguez_letter",
+      "parentClaimId": "cbc_claim_foster_suicide",
+      "stance": "opposes",
+      "text": "The evidence did not show 'overwhelmingly' that Foster committed suicide where he was found; leads including a second park entrance, inaccurate interview reports and neck trauma recalled by four emergency medical personnel were left uninvestigated when grand jury work was cancelled.",
+      "claimant": {
+        "id": "claimant_miguel_rodriguez",
+        "name": "Miguel Rodriguez",
+        "kind": "person",
+        "description": "Associate Independent Counsel under Kenneth Starr; Assistant U.S. Attorney, E.D. California, per his letter",
+        "source": "src_cbc_cb1_rodriguez_letter"
+      },
+      "madeAt": 1995,
+      "steelman": "The prosecutor leading the grand jury review wrote that he had found new leads and witness recollections of neck trauma, and that the inquiry was stopped before they were run down.",
+      "falsifiableBy": "Original autopsy photographs and the autopsy diagram showing no neck wound, or grand jury and FBI records showing the 12 listed leads were pursued and resolved.",
+      "evidence": [
+        {
+          "id": "cbc_cb1_claim_rodriguez_letter_ev1",
+          "sourceId": "src_cbc_cb1_rodriguez_letter",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "The claimant's own statement; transcription on an advocate's site. (letter p.1, numbered items 1-12; p.2 first paragraph)"
+        },
+        {
+          "id": "cbc_cb1_claim_rodriguez_letter_ev2",
+          "sourceId": "src_cbc_cb1_wapo_starr_va",
+          "direction": "against",
+          "relevance": 0.7,
+          "note": "The autopsy doctor, Dr Beyer, reported no wounds on the neck and no trauma other than the gunshot wound. This answers the neck-trauma lead indirectly, not as a named reply to Rodriguez. (Part V.A Autopsy, paragraph on Dr. Beyer's external examination)"
+        },
+        {
+          "id": "cbc_cb1_claim_rodriguez_letter_ev3",
+          "sourceId": "src_cbc_cb1_wapo_starr_ii",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Park Police, Fiske, Clinger and Senate Banking all concluded suicide. (Part II.A-C)"
         }
       ]
     }

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_gj1_ev_rsf_removals",
+  "title": "RSF removes some Gaza-based individuals from its casualty records",
+  "summary": "The Jerusalem Post reported that in August RSF removed Gaza-based individuals from its media casualty records after information emerged linking them to terrorist organizations. The opened report gives no names or number; a HonestReporting article of 12 Aug 2026 that names removed individuals was opened only by the enricher and is listed in openQuestions.",
+  "field": "culture",
+  "date": {
+    "earliest": 2026.580822,
+    "latest": 2026.665753,
+    "best": 2026.623288,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_gj_gj1_jpost_cpj"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Month only, from the JPost report of 24 Sep 2026 ('In August'); the year 2026 is inferred from that report's date.",
+  "tags": [
+    "RSF",
+    "count revision"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-10"
+  }
+}

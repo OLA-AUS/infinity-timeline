@@ -53,6 +53,27 @@
           "direction": "for",
           "relevance": 0.4,
           "note": "Assertion only: the 'number goes beyond coincidence'. (Dannemeyer paragraph)"
+        },
+        {
+          "id": "cbc_claim_pattern_ev4",
+          "sourceId": "src_cbc_cb1_snopes_ashe",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "Snopes calls the Ashe claim a variation on the long-circulating and equally false body bags rumor and traces it to a fabricating blogger (final paragraphs)"
+        },
+        {
+          "id": "cbc_claim_pattern_ev5",
+          "sourceId": "src_cbc_cb1_factcheck_gingrich",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "no evidence Rich leaked emails or was killed for it (body)"
+        },
+        {
+          "id": "cbc_claim_pattern_ev6",
+          "sourceId": "src_cbc_cb1_salon_2016",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "five investigations concluded Foster shot himself; op-ed (Foster paragraphs)"
         }
       ]
     },
@@ -128,6 +149,13 @@
           "direction": "against",
           "relevance": 0.8,
           "note": "Rated False. (rating box; first paragraph)"
+        },
+        {
+          "id": "cbc_claim_ashe_testify_ev2",
+          "sourceId": "src_cbc_cb1_politifact_ashe",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Ashe was not going to testify against either Clinton (ruling)"
         }
       ]
     },
@@ -235,6 +263,70 @@
           "direction": "for",
           "relevance": 0.6,
           "note": "Qualitative argument; no numbers are computed. Claimant-only. ('So why does the Clinton Body Count sound so plausible?')"
+        }
+      ]
+    },
+    {
+      "id": "cbc_cb1_claim_ashe_me",
+      "parentClaimId": "cbc_claim_ashe_testify",
+      "stance": "opposes",
+      "text": "John Ashe died of traumatic asphyxia when a barbell he was lifting on a bench dropped on his neck, and the death was an accident.",
+      "claimant": {
+        "id": "claimant_westchester_county_medical_examiner_s_office",
+        "name": "Westchester County Medical Examiner's Office",
+        "kind": "institution",
+        "description": "County medical examiner; finding stated by Dr Kunjlata Ashar",
+        "source": "src_cbc_cb1_gleaner_ap_ashe"
+      },
+      "madeAt": 2016,
+      "steelman": "The cause was set at autopsy and the manner of death was set jointly with a local police investigation, which is the standard route for an unwitnessed home death.",
+      "falsifiableBy": "A published autopsy report or police file showing injuries inconsistent with a dropped barbell, or an amended manner-of-death ruling.",
+      "evidence": [
+        {
+          "id": "cbc_cb1_claim_ashe_me_ev1",
+          "sourceId": "src_cbc_cb1_gleaner_ap_ashe",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "AP: cause traumatic asphyxia; accident based on autopsy and Dobbs Ferry PD investigation. (paragraphs 1-3)"
+        },
+        {
+          "id": "cbc_cb1_claim_ashe_me_ev2",
+          "sourceId": "src_cbc_cb1_snopes_ashe",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Laryngeal fractures; SDNY said no portion of the case pertained to Hillary Clinton. (paragraphs 1-2 and SDNY paragraph)"
+        },
+        {
+          "id": "cbc_cb1_claim_ashe_me_ev3",
+          "sourceId": "src_cbc_cb1_politifact_ashe",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Ashe was not going to testify against either Clinton. (back-story section)"
+        }
+      ]
+    },
+    {
+      "id": "cbc_cb1_claim_mcdougal_prelim",
+      "parentClaimId": "cbc_claim_pattern",
+      "stance": "opposes",
+      "text": "James McDougal's preliminary autopsy found the apparent cause of death to be cardiopulmonary arrest, and the death was not suspicious.",
+      "claimant": {
+        "id": "claimant_tarrant_county_medical_examiner_s_office",
+        "name": "Tarrant County Medical Examiner's Office",
+        "kind": "institution",
+        "description": "County medical examiner; finding stated by investigator Tom Gaylor, with BOP spokesman Sue Beasley calling the autopsy routine",
+        "source": "src_cbc_cb1_upi_mcdougal"
+      },
+      "madeAt": 1998,
+      "steelman": "A 57-year-old prisoner died after acute distress, the autopsy found a cardiac cause, and the prison called the death unsuspicious.",
+      "falsifiableBy": "The final Tarrant County ME report or toxicology showing a different cause, or BOP records showing medical neglect that a court found caused the death.",
+      "evidence": [
+        {
+          "id": "cbc_cb1_claim_mcdougal_prelim_ev1",
+          "sourceId": "src_cbc_cb1_upi_mcdougal",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Preliminary only; the final report awaited lab tests. (paragraphs 1-2)"
         }
       ]
     }

@@ -107,7 +107,7 @@
           "sourceId": "src_gj_972_shehada",
           "direction": "against",
           "relevance": 0.7,
-          "note": "59 Press Files pages contain no evidence beyond 'multiple intelligence sources'. (paras 3-6)"
+          "note": "59 Press Files pages contain no evidence beyond 'multiple intelligence sources'. (paras 3-6) Rechecked Dec 2026 (Run K): 59 Press Files pages contain no evidence; Al-Louh and Sammour pages lack even the intelligence-sources line; Murtaja file is one undated snippet (paragraphs 3-9)"
         },
         {
           "id": "gj_cl_tgt_idf_ev5",
@@ -115,6 +115,34 @@
           "direction": "against",
           "relevance": 0.6,
           "note": "Amnesty: forces 'knew or should have known that they were civilians yet attacked them anyway'. (paras 4-7)"
+        },
+        {
+          "id": "gj_cl_tgt_idf_ev6",
+          "sourceId": "src_gj_gj1_idf_pressfiles",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "IDF headline 'HAMAS AND PIJ MILITARY OPERATIVES POSED AS JOURNALISTS' and list of 170 named people; says evidence comes from open-source information, field documents and interrogations (landing page)"
+        },
+        {
+          "id": "gj_cl_tgt_idf_ev7",
+          "sourceId": "src_gj_gj1_idf_alsharif",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "IDF lists Anas Al-Sharif as Hamas 'Company-level Military Officer in the Artillery Company, Northern Gaza Brigade' citing documents found in Gaza (entry header)"
+        },
+        {
+          "id": "gj_cl_tgt_idf_ev8",
+          "sourceId": "src_gj_gj1_idf_thuraya",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "IDF lists Mustafa Thuraya (AFP) as Hamas military operative 'Based on multiple intelligence sources'; no documents shown (entry header)"
+        },
+        {
+          "id": "gj_cl_tgt_idf_ev10",
+          "sourceId": "src_gj_gj1_972_legit",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "three intelligence sources describe a unit tasked with finding journalists to portray as Hamas operatives (paragraphs 1-4)"
         }
       ]
     },
@@ -184,8 +212,8 @@
           "id": "gj_cl_tgt_shehada_ev1",
           "sourceId": "src_gj_972_shehada",
           "direction": "for",
-          "relevance": 0.7,
-          "note": "Counts the blank files and cites examples of undated snippets. (paras 5-12)"
+          "relevance": 0.9,
+          "note": "Counts the blank files and cites examples of undated snippets. (paras 5-12) Rechecked Dec 2026 (Run K): the opened text of Shehada's rebuttal (whole article)"
         },
         {
           "id": "gj_cl_tgt_shehada_ev2",
@@ -342,6 +370,20 @@
           "direction": "against",
           "relevance": 0.3,
           "note": "Civil Defense staff and a Hamas Interior Ministry videographer accompanied the team, which complicates the picture; the IDF says the case is under internal review. (body)"
+        },
+        {
+          "id": "gj_cl_tgt_aj_ev3",
+          "sourceId": "src_gj_gj1_idf_alsharif",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "IDF says Al-Sharif held a Hamas company-level military officer post (entry header)"
+        },
+        {
+          "id": "gj_cl_tgt_aj_ev4",
+          "sourceId": "src_gj_gj1_972_legit",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "+972 says IDF documents on Al-Sharif, even if accurate, suggest no role in the current war (paragraph on Al-Sharif)"
         }
       ]
     },
@@ -413,6 +455,91 @@
           "direction": "for",
           "relevance": 0.4,
           "note": "CPJ could not do on-the-ground research because Israel bars foreign journalists and researchers from Gaza. (s.3)"
+        }
+      ]
+    },
+    {
+      "id": "gj_gj1_cl_rsf_icc_deliberate",
+      "parentClaimId": "gj_cl_tgt_idf",
+      "stance": "opposes",
+      "text": "RSF says it has 'reasonable grounds for thinking that some of these journalists were deliberately killed and that the others were the victims of deliberate IDF attacks against civilians' (third ICC complaint, May 2024).",
+      "claimant": {
+        "id": "claimant_reporters_without_borders_rsf",
+        "name": "Reporters Without Borders (RSF)",
+        "kind": "institution",
+        "description": "Paris-based press freedom NGO; statement by advocacy and assistance director Antoine Bernard's office in the complaint release",
+        "source": "src_gj_gj1_scoop_rsf_icc3"
+      },
+      "madeAt": 2024,
+      "steelman": "RSF points to the Thuraya and Dahdouh case, where it says drone footage published by the Washington Post indicated only journalistic use, against the IDF's claim that the drone posed a threat.",
+      "falsifiableBy": "Release of the IDF's evidence on the drone threat and the men's alleged roles, or an ICC or independent finding on the nine cases in the complaint.",
+      "evidence": [
+        {
+          "id": "gj_gj1_cl_rsf_icc_deliberate_ev1",
+          "sourceId": "src_gj_gj1_scoop_rsf_icc3",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "States the 'reasonable grounds' language and says the Washington Post-published drone footage showed nothing military. (paragraphs 4 and 7)"
+        },
+        {
+          "id": "gj_gj1_cl_rsf_icc_deliberate_ev2",
+          "sourceId": "src_gj_gj1_scoop_rsf_icc3",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Quotes the IDF's 10 January statement that its aircraft struck 'the operators of a drone, posing a threat to our soldiers'. (paragraph 7)"
+        },
+        {
+          "id": "gj_gj1_cl_rsf_icc_deliberate_ev3",
+          "sourceId": "src_gj_gj1_idf_thuraya",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "IDF Press Files lists Thuraya as a Hamas 'Military Operative in the Military Wing', 'Based on multiple intelligence sources'. (entry header)"
+        }
+      ]
+    },
+    {
+      "id": "gj_gj1_cl_972_legit_cell",
+      "parentClaimId": "gj_cl_tgt_idf",
+      "stance": "opposes",
+      "text": "According to three intelligence sources, the Israeli military operated a 'Legitimization Cell' assigned to identify Gaza-based journalists it could portray as undercover Hamas operatives, for public-relations rather than security reasons. In at least one case, the sources say, it misrepresented intelligence about a journalist.",
+      "claimant": {
+        "id": "claimant_yuval_abraham_972_magazine_and_local_call",
+        "name": "Yuval Abraham (+972 Magazine and Local Call)",
+        "kind": "person",
+        "description": "Israeli journalist; author of the joint +972/Local Call investigation",
+        "source": "src_gj_gj1_972_legit"
+      },
+      "madeAt": 2025,
+      "steelman": "The report gives specific cases that can be checked: the IDF's Al-Sharif documents point to activity in 2013-2017, not during the war, and the Al-Ghoul document dates his military rank to when he was 10.",
+      "falsifiableBy": "On-record IDF denial with evidence; declassified records showing the unit's mandate; or contemporaneous documents tying named journalists to combat roles during the war.",
+      "evidence": [
+        {
+          "id": "gj_gj1_cl_972_legit_cell_ev1",
+          "sourceId": "src_gj_gj1_972_legit",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Three sources confirm the unit's existence and mandate; two describe one misrepresentation case. (paragraphs 1-4 and 9-11)"
+        },
+        {
+          "id": "gj_gj1_cl_972_legit_cell_ev2",
+          "sourceId": "src_gj_gj1_idf_pressfiles",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "IDF says its findings rest on open-source information, field documents and interrogations, and that individuals presented as journalists were militants. (landing page intro)"
+        },
+        {
+          "id": "gj_gj1_cl_972_legit_cell_ev3",
+          "sourceId": "src_gj_972_shehada",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Says 59 Press Files entries carry no evidence and others rest on single undated snippets. (paragraphs on Abd Rabou and Murtaja)"
+        },
+        {
+          "id": "gj_gj1_cl_972_legit_cell_ev4",
+          "sourceId": "src_gj_gj1_972_legit",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "The IDF said it does not intentionally harm journalists; after publication, official security sources confirmed that 'research teams' exist in military intelligence to expose Hamas claims and said they do not select targets. (IDF response and post-publication update)"
         }
       ]
     }

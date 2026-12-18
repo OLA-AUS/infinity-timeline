@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_cb1_google_autocomplete_claim",
+  "title": "Infowars and Fox News claim Google hides 'Clinton body count' search suggestions",
+  "summary": "Salon reported that Infowars ran a story accusing Google of hiding the Clinton Body Count by not auto-completing 'clinton body', and that Fox News picked up the story two days later. Salon's Amanda Marcotte wrote that there was no actual evidence Google did this and described the list as 'a right-wing email forward/pamphlet'.",
+  "field": "culture",
+  "date": {
+    "earliest": 2016.581967,
+    "latest": 2016.666667,
+    "best": 2016.624317,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cbc_cb1_salon_2016"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Salon (August 29, 2016) dates the Infowars story to 'last week'; exact days not confirmed on an opened page.",
+  "tags": [
+    "spread",
+    "2016",
+    "infowars",
+    "fox-news"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-10"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema/topic.schema.json",
+  "id": "cbc_cb1_topic_rich",
+  "title": "Seth Rich in the Clinton body count",
+  "question": "What did police, courts and the publishers who retracted their claims find about the claim that Seth Rich was killed because he leaked DNC emails?",
+  "summary": "DC police said they believe Rich was the victim of an attempted robbery and called Rod Wheeler's assertions unfounded. The murder remains unsolved. The Washington Times, Matt Couch and Ed Butowsky retracted statements about Aaron Rich in settlements, and the suit was terminated on March 29, 2021.",
+  "eventIds": [
+    "cbc_cb1_mpd_robbery_statement",
+    "cbc_cb1_wt_lyons_column",
+    "cbc_cb1_rich_v_butowsky_filed",
+    "cbc_cb1_wt_retraction",
+    "cbc_cb1_couch_butowsky_retractions",
+    "cbc_cb1_rich_v_butowsky_ends",
+    "cbc_seth_rich_death"
+  ],
+  "claims": [
+    {
+      "id": "cbc_cb1_claim_gingrich_rich",
+      "text": "Seth Rich 'apparently was assassinated' after giving WikiLeaks tens of thousands of DNC emails and attachments, and nobody is investigating it.",
+      "claimant": {
+        "id": "claimant_newt_gingrich",
+        "name": "Newt Gingrich",
+        "kind": "person",
+        "description": "Former Speaker of the U.S. House of Representatives; said on Fox and Friends, May 21, 2017",
+        "source": "src_cbc_cb1_factcheck_gingrich"
+      },
+      "madeAt": 2017,
+      "steelman": "WikiLeaks offered a reward in the case and a private investigator said on television that he had FBI sources on the laptop, so the question looked open to viewers.",
+      "falsifiableBy": "Forensic or law-enforcement evidence of Rich-WikiLeaks contact, or an arrest showing a non-robbery motive.",
+      "evidence": [
+        {
+          "id": "cbc_cb1_claim_gingrich_rich_ev1",
+          "sourceId": "src_cbc_cb1_factcheck_gingrich",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "Rated Unsupported; the Fox 5 source walked the story back; MPD called Wheeler's assertions unfounded; the FBI is not involved. (body and May 23 update)"
+        },
+        {
+          "id": "cbc_cb1_claim_gingrich_rich_ev2",
+          "sourceId": "src_cbc_cb1_cnn_2021",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "CNN says the Mueller report discredited the theory. (Mueller paragraph)"
+        }
+      ]
+    },
+    {
+      "id": "cbc_cb1_claim_mpd_robbery",
+      "parentClaimId": "cbc_cb1_claim_gingrich_rich",
+      "stance": "opposes",
+      "text": "At this point in the investigation, Seth Rich is believed to have been the victim of an attempted robbery, and Rod Wheeler's assertions are unfounded.",
+      "claimant": {
+        "id": "claimant_metropolitan_police_department_of_the_district_of_columbia",
+        "name": "Metropolitan Police Department of the District of Columbia",
+        "kind": "institution",
+        "description": "DC police; Homicide Branch investigating the case",
+        "source": "src_cbc_cb1_factcheck_gingrich"
+      },
+      "madeAt": 2017,
+      "steelman": "Nearby armed robberies had increased, including three people robbed at gunpoint and a carjacking on Flagler Place in June 2016, according to the Washington Post as quoted by FactCheck.org.",
+      "falsifiableBy": "An arrest or court record establishing a different motive.",
+      "evidence": [
+        {
+          "id": "cbc_cb1_claim_mpd_robbery_ev1",
+          "sourceId": "src_cbc_cb1_factcheck_gingrich",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "MPD statement and robbery pattern in Bloomingdale. (May 23 update; Washington Post July 11 quote)"
+        },
+        {
+          "id": "cbc_cb1_claim_mpd_robbery_ev2",
+          "sourceId": "src_cbc_cb1_rollingstone_wt",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Police believe a botched robbery; no suspects named. (paragraph on Seth Rich's killing)"
+        }
+      ]
+    },
+    {
+      "id": "cbc_cb1_claim_lyons_rich",
+      "text": "It is 'well known in the intelligence circles' that Seth Rich and his brother Aaron Rich downloaded the DNC emails and were paid by WikiLeaks, and Aaron Rich had not been interviewed by law enforcement.",
+      "claimant": {
+        "id": "claimant_james_lyons",
+        "name": "James Lyons",
+        "kind": "person",
+        "description": "Retired U.S. Navy admiral; author of a March 2018 Washington Times column",
+        "source": "src_cbc_cb1_rollingstone_wt"
+      },
+      "madeAt": 2018,
+      "steelman": "The column presented the claim as intelligence-community knowledge and framed unanswered questions about the unsolved murder.",
+      "falsifiableBy": "Any documentary evidence of the download or payment; the publisher's own retraction.",
+      "evidence": [
+        {
+          "id": "cbc_cb1_claim_lyons_rich_ev1",
+          "sourceId": "src_cbc_cb1_rollingstone_wt",
+          "direction": "against",
+          "relevance": 0.95,
+          "note": "The Washington Times retracted, saying it has no basis to believe any part of the statement, and that Rich cooperated with law enforcement. (paragraphs 3-4 and 7)"
+        },
+        {
+          "id": "cbc_cb1_claim_lyons_rich_ev2",
+          "sourceId": "src_cbc_cb1_dcist_wt",
+          "direction": "against",
+          "relevance": 0.9,
+          "note": "Both statements called untrue in the retraction; all online copies deleted. (paragraphs 4-5)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_cb1_couch_butowsky_retractions",
+  "title": "Matt Couch and Ed Butowsky retract statements and apologize in settlement with Aaron Rich",
+  "summary": "Matt Couch said 'we retract and disavow our statements' and Ed Butowsky said he took 'full responsibility' and apologized, as part of an undisclosed settlement with Aaron Rich. Butowsky's lawyer later told CNN he 'retracted only a few limited statements about Aaron Rich'.",
+  "field": "politics",
+  "date": {
+    "earliest": 2021,
+    "latest": 2021.084932,
+    "best": 2021.042466,
+    "precision": "month",
+    "method": "documented",
+    "sources": [
+      "src_cbc_cb1_cnn_2021",
+      "src_cbc_cb1_pft_rich"
+    ]
+  },
+  "topicIds": [
+    "cbc_cb1_topic_rich"
+  ],
+  "links": [
+    {
+      "to": "cbc_cb1_rich_v_butowsky_filed",
+      "type": "part_of",
+      "note": "CNN: the retractions came as part of a settlement of the suit Aaron Rich filed in March 2018.",
+      "sources": [
+        "src_cbc_cb1_cnn_2021"
+      ]
+    }
+  ],
+  "dateNote": "U.S. Press Freedom Tracker says the Couch and America First Media settlement was in January 2021; the CNN URL path gives 2021/01/14, but the body has no date.",
+  "tags": [
+    "seth-rich",
+    "settlement",
+    "retraction"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-10"
+  }
+}

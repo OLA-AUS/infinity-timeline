@@ -101,6 +101,13 @@
           "direction": "against",
           "relevance": 0.5,
           "note": "HonestReporting: 120 of 209 names with 'some terrorism affiliation'."
+        },
+        {
+          "id": "gj_cl_cpj_review_ev5",
+          "sourceId": "src_gj_gj1_jpost_cpj",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "review of 229 deaths Oct 2023 to Aug 2026; 20 removed for combat, 3 removed as non-journalists (one overlap), 6 reinstated, reclassifications between journalist and media worker; external audit found no breach of criteria and recommended clearer combat determinations (paragraphs 2-8)"
         }
       ]
     },
@@ -126,6 +133,13 @@
           "direction": "for",
           "relevance": 0.8,
           "note": "Per-year Gaza splits (78 in 2023, 85 in 2024, 86 by Israel in 2025) seen only in search excerpts. (metadata summary)"
+        },
+        {
+          "id": "gj_cl_cpj_annual_ev2",
+          "sourceId": "src_gj_gj1_jpost_cpj",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "CPJ annual report counted a record 129 journalists and media workers killed in 2025, most deaths attributed to Israel; the IDF disputed the figures (paragraph 10)"
         }
       ]
     },
@@ -156,6 +170,13 @@
           "direction": "for",
           "relevance": 0.4,
           "note": "FPA, CPJ, RSF and UJI: over 220 Palestinian journalists killed, at least 70 targeted because of their work."
+        },
+        {
+          "id": "gj_cl_rsf_count_ev3",
+          "sourceId": "src_gj_gj1_reliefweb_rsf2024",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "RSF 2024 Round-up: more than 145 journalists killed in Palestine since October 2023, at least 35 whose deaths were linked to their journalism; Gaza nearly 30% of journalists killed on the job in 2024 (bullet 'Palestine is the most dangerous country')"
         }
       ]
     },
@@ -262,6 +283,13 @@
           "direction": "for",
           "relevance": 0.6,
           "note": "Relayed statements. ('More than a fifth of journalists killed')"
+        },
+        {
+          "id": "gj_cl_pjs_ev2",
+          "sourceId": "src_gj_gj1_wafa_pjs2024",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "PJS head Nasser Abu Bakr: 193 journalists killed in the Gaza Strip during 2024; no definition or period clarification in the fetched text (lede)"
         }
       ]
     },
@@ -301,6 +329,107 @@
           "direction": "for",
           "relevance": 0.4,
           "note": "CPJ removed five members of military media units."
+        }
+      ]
+    },
+    {
+      "id": "gj_gj1_cl_ohchr_247",
+      "text": "At least 247 Palestinian journalists had been killed in Gaza since 7 October 2023 (OHCHR, 26 Aug 2025). No definition is given: the figure does not separate journalists from media workers or killed from killed while working.",
+      "claimant": {
+        "id": "claimant_office_of_the_un_high_commissioner_for_human_rights_spokespe",
+        "name": "Office of the UN High Commissioner for Human Rights (spokesperson Thameen Al-Kheetan)",
+        "kind": "institution",
+        "description": "UN human rights office; figure given orally at the Geneva bi-weekly press briefing",
+        "source": "src_gj_gj1_unog_247"
+      },
+      "madeAt": 2025,
+      "steelman": "OHCHR says it has 'seen and documented many attacks on journalists', and the figure is framed as a floor ('at least'), not an exact total.",
+      "falsifiableBy": "Publication of OHCHR's underlying list and inclusion criteria, showing whether it counts media workers and deaths unrelated to work, and comparing it name by name with CPJ, RSF and IFJ lists without merging them.",
+      "evidence": [
+        {
+          "id": "gj_gj1_cl_ohchr_247_ev1",
+          "sourceId": "src_gj_gj1_unog_247",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "Verbatim: 'At least 247 Palestinian journalists have been killed in Gaza since the 7th of October, 2023.' No method stated. (soundbite 4, transcript)"
+        }
+      ]
+    },
+    {
+      "id": "gj_gj1_cl_hr_rsf_transparency",
+      "parentClaimId": "gj_cl_rsf_count",
+      "stance": "opposes",
+      "text": "RSF's count of journalists killed in Gaza cannot be independently checked because RSF does not name everyone it reports killed, and it likely includes people HonestReporting says held Hamas roles, such as Hossam Shabat and Anas Al-Sharif.",
+      "claimant": {
+        "id": "claimant_honestreporting_sharon_levy",
+        "name": "HonestReporting (Sharon Levy)",
+        "kind": "institution",
+        "description": "Israel-focused media watchdog",
+        "source": "src_gj_gj1_hr_rsf"
+      },
+      "madeAt": 2025,
+      "steelman": "An annual tally without a published name list cannot be audited by outside parties, and HonestReporting says at least two named people on RSF's line-of-duty list held Hamas roles.",
+      "falsifiableBy": "RSF publishing the full named list behind its 2025 Gaza figure, with its evidence on each person's work status and any combat role.",
+      "evidence": [
+        {
+          "id": "gj_gj1_cl_hr_rsf_transparency_ev1",
+          "sourceId": "src_gj_gj1_hr_rsf",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Argues RSF's data cannot be verified; names Shabat and Al-Sharif. (Key Takeaways and paragraphs 3-6)"
+        },
+        {
+          "id": "gj_gj1_cl_hr_rsf_transparency_ev2",
+          "sourceId": "src_gj_gj1_reliefweb_rsf2024",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "RSF says its online barometer is constantly updated with the names of journalists subject to abuse. (final paragraph)"
+        },
+        {
+          "id": "gj_gj1_cl_hr_rsf_transparency_ev3",
+          "sourceId": "src_gj_gj1_jpost_cpj",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Reports RSF removed some Gaza-based individuals from its records in August 2026 after information linked them to terrorist organizations. (paragraph on other press organizations)"
+        }
+      ]
+    },
+    {
+      "id": "gj_gj1_cl_camera_cpj",
+      "parentClaimId": "gj_cl_cpj_annual",
+      "stance": "opposes",
+      "text": "CPJ's data on 2025 fatalities 'described terrorists as journalists killed on assignment', and news outlets should revisit reporting based on it.",
+      "claimant": {
+        "id": "claimant_committee_for_accuracy_in_middle_east_reporting_and_analysis",
+        "name": "Committee for Accuracy in Middle East Reporting and Analysis (CAMERA)",
+        "kind": "institution",
+        "description": "US-based media-monitoring organization",
+        "source": "src_gj_gj1_camera_adv"
+      },
+      "madeAt": 2026,
+      "steelman": "Hamas and PIJ mourning notices named as combatants some people CPJ had listed as journalists, and CPJ itself then opened a full review.",
+      "falsifiableBy": "CPJ's completed review showing which of its 2025 entries were removed for combat, compared with CAMERA's list of names.",
+      "evidence": [
+        {
+          "id": "gj_gj1_cl_camera_cpj_ev1",
+          "sourceId": "src_gj_gj1_camera_adv",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "States the claim and cites CPJ's 25 June review announcement. (advisory paragraphs 1-3)"
+        },
+        {
+          "id": "gj_gj1_cl_camera_cpj_ev2",
+          "sourceId": "src_gj_gj1_jpost_cpj",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "CPJ removed 20 people after finding they had engaged in combat. (paragraphs 3-4)"
+        },
+        {
+          "id": "gj_gj1_cl_camera_cpj_ev3",
+          "sourceId": "src_gj_gj1_jpost_cpj",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "An external auditor found no evidence CPJ removed or retained individuals in violation of its stated criteria; six people were reinstated. (paragraphs 7-8)"
         }
       ]
     }
