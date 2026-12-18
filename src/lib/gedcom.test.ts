@@ -226,3 +226,47 @@ describe('photos the file links (GEDCOM 5.5.1 and 7.0)', () => {
     expect(byTitle('Listed only, no file (PDF p. 3)')).toEqual({ title: 'Listed only, no file (PDF p. 3)', personIds: [id('Margaret Hartwell'), id('Rose Corey')] });
   });
 });
+
+describe('what the file says about living people', () => {
+  // Made-up people. The rule alone would call Alma (no dates, partner born 1930) not living.
+  const ged = `0 HEAD
+0 @I1@ INDI
+1 NAME Ted /Marsh/
+1 SEX M
+1 REFN MARSH-0001
+1 BIRT
+2 DATE 1930
+1 DEAT
+2 DATE 2019
+1 FAMS @F1@
+0 @I2@ INDI
+1 NAME Alma //
+1 SEX F
+1 FAMS @F1@
+1 NOTE Living. Second wife; name not established.
+0 @I3@ INDI
+1 NAME Joy /Marsh/
+1 _LIVING Y
+0 @I4@ INDI
+1 NAME Old /Marsh/
+1 NOTE Living, said the family
+1 DEAT Y
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+0 TRLR`;
+  const r = importGedcom(ged, 2026);
+  const by = (n: string) => r.people.find((p) => p.name === n)!;
+
+  it('believes "NOTE Living" and "_LIVING Y" unless a death is recorded', () => {
+    expect(by('Alma').living).toBe(true);
+    expect(by('Joy Marsh').living).toBe(true);
+    expect(by('Old Marsh').living).toBe(false);
+    expect(by('Ted Marsh').living).toBe(false);
+  });
+
+  it('keeps the reference number for joining trees later', () => {
+    expect(by('Ted Marsh').refn).toBe('MARSH-0001');
+    expect(by('Alma').refn).toBeUndefined();
+  });
+});

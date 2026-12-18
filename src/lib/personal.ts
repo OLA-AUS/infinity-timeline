@@ -47,6 +47,8 @@ export interface PersonalPerson {
   sex?: 'M' | 'F' | 'X';
   note?: string;
   gedcomId?: string; // the @I12@ it came from, so a re-import can find it
+  /** A family-tree file's reference number for this person (GEDCOM REFN), kept for joining trees. */
+  refn?: string;
   /** Their mother and/or father in this space, so their lifeline branches off their parents' at birth. */
   parentIds?: string[];
   /** Partners (from a family record, even with no dated marriage). Kept on both people. */

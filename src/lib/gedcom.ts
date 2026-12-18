@@ -18,6 +18,9 @@
 //
 // Living people: decided by the family rule in familyLiving.ts (no death or burial recorded, and
 // born within 90 years, or estimated so from a parent born 1912 or later, or from a partner).
+// A file that says someone is living (`_LIVING Y`, or a note that starts "Living") is believed
+// unless it also records their death: a researcher who wrote "Living" knows more than our rule.
+// A reference number (REFN) is kept on the person, so a later tree can be joined onto this one.
 // Everything stays on this device either way, but the flag matters later: living people stay
 // hidden in any public space unless they approve.
 //
@@ -247,6 +250,7 @@ export function importGedcom(text: string, thisYear: number, now = `${thisYear}-
   const stories: PersonalStory[] = [];
   const personByXref = new Map<string, PersonalPerson>();
   const recordedDeath = new Set<string>(); // a DEAT/BURI line, dated or not ("1 DEAT Y")
+  const markedLiving = new Set<string>(); // the file says so: "1 _LIVING Y" or "1 NOTE Living"
   const profileOf = new Map<string, string[]>(); // person id → profile lines
   const addProfile = (id: string, line: string) => profileOf.set(id, [...(profileOf.get(id) ?? []), line]);
   const story = (eventId: string, text: string, l: Line) =>
@@ -284,6 +288,9 @@ export function importGedcom(text: string, thisYear: number, now = `${thisYear}-
     const names = children(r, 'NAME');
     const name = cleanName(names[0]?.value ?? '');
     const person: PersonalPerson = { id: newId('person'), name, gedcomId: r.xref };
+    const refn = child(r, 'REFN')?.value?.trim();
+    if (refn) person.refn = refn;
+    if (child(r, '_LIVING')?.value?.trim().toUpperCase() === 'Y' || notesOf(r).some((n) => /^living\b/i.test(n))) markedLiving.add(person.id);
     const first: PersonalEvent[] = [];
 
     // Other names, nicknames and sex go to the profile.
@@ -392,6 +399,6 @@ export function importGedcom(text: string, thisYear: number, now = `${thisYear}-
     }
   }
   const verdicts = livingStatus(people, events, thisYear);
-  for (const p of people) p.living = !recordedDeath.has(p.id) && (verdicts.get(p.id)?.living ?? false);
+  for (const p of people) p.living = !recordedDeath.has(p.id) && (markedLiving.has(p.id) || (verdicts.get(p.id)?.living ?? false));
   return { people, events, sources, stories, skipped, media: [...mediaByKey.values()] };
 }

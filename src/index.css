@@ -895,3 +895,8 @@ button.badge { cursor: pointer; min-height: 0; }
 .ask-add input { flex: 1 1 160px; }
 .person-trail .here { font-weight: 700; background: #ffffff14; border-radius: 8px; padding: 4px 8px; }
 .person-trail .details-i { font-size: 0.8em; color: #9fc3ff; }
+.join-list { list-style: none; padding: 0; margin: 6px 0; display: grid; gap: 6px; }
+.join-row { padding: 8px 10px; border-radius: 10px; background: #ffffff08; border: 1px solid #ffffff14; }
+.join-row.on { border-color: #7ad0ff55; }
+.join-row p { margin: 4px 0; }
+.join-names { display: flex; flex-direction: column; gap: 2px; }
