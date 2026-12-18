@@ -900,3 +900,14 @@ button.badge { cursor: pointer; min-height: 0; }
 .join-row.on { border-color: #7ad0ff55; }
 .join-row p { margin: 4px 0; }
 .join-names { display: flex; flex-direction: column; gap: 2px; }
+.lookup { margin-bottom: 12px; }
+.lookup h4 { margin: 4px 0; }
+.lookup-list, .hit-list { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 8px; }
+.lookup-archive { display: grid; gap: 4px; padding: 8px 10px; border-radius: 10px; background: #ffffff08; }
+.hit { display: grid; gap: 2px; padding: 8px; border-radius: 8px; background: #ffffff0a; font-size: 13px; }
+.hit small { font-size: 12px; }
+.lookup-error { color: #ffcf7a; }
+.lookup-keys { margin-top: 8px; }
+.lookup-key { display: grid; gap: 4px; padding: 8px 0; border-top: 1px solid #ffffff14; }
+.lookup-key input { width: 100%; margin-top: 4px; }
+.lookup-key ol { margin: 2px 0; padding-left: 18px; }
