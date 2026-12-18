@@ -1,7 +1,8 @@
 // Import a family document, and the review list (spec docs/specs/pdf-family-import.md, Phase 1).
 //
 //   FamilyImport   copy the prompt → read the document in an AI chat → upload its reply (JSON
-//                  bundle, one or more parts) or a GEDCOM file → summary card → review → "Add to
+//                  bundle, one or more parts) or a GEDCOM file → [join onto this tree, when some
+//                  of its people are already here: treeJoin.ts] → summary card → review → "Add to
 //                  the tree". Before committing, everything happens on a staged copy of the space,
 //                  so Cancel leaves the tree untouched; Undo steps back one action at a time.
 //                  Committing with issues left is fine: they stay on the people as "to check".
@@ -22,7 +23,9 @@ import { livingStatus } from '../lib/familyLiving';
 import { planPhotos, readPhotoList, type PhotoPlan } from '../lib/photoImport';
 import { expandUpload, type UploadSet } from '../lib/uploadFiles';
 import { useFileUrl } from '../lib/useFileUrl';
-import { newId, type ImportIssue, type IssueRef, type PersonalSpace } from '../lib/personal';
+import { newId, type ImportIssue, type IssueRef, type PersonalPerson, type PersonalSpace } from '../lib/personal';
+import { formatDate } from '../lib/dates';
+import { joinItems, joinPhotos, planJoin, type JoinPair, type JoinPlan } from '../lib/treeJoin';
 
 const now = () => new Date().toISOString();
 const day = (iso: string) => new Date(iso).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
@@ -110,6 +113,16 @@ const stageInput = (r: ReadResult, at: string, sourceId: string): StageInput => 
   ...(r.kind !== 'photos' ? { record: recordSource({ kind: r.kind as 'bundle' | 'gedcom', fileName: r.fileName, title: r.title, documentKind: r.doc?.kind, year: r.doc?.year, author: r.doc?.author }, at, sourceId) } : {}),
 });
 
+/**
+ * The staged tree: the chosen people joined onto the ones already here (their new relatives,
+ * facts and date proposals), then everyone else staged as new.
+ */
+function prepare(s: PersonalSpace, r: ReadResult, pairs: Map<string, string>, at: string, sourceId: string, thisYear: number) {
+  const j = pairs.size ? joinItems(s, r.items, pairs, r.fileName, at) : null;
+  const joined: ReadResult = j ? { ...r, items: j.items, photos: joinPhotos(r.photos, pairs) } : r;
+  return { items: joined.items, counts: j?.counts, space: stageImport(j?.space ?? s, stageInput(joined, at, sourceId), r.importId, at, thisYear) };
+}
+
 // ---- The importer --------------------------------------------------------------------------------
 
 export function FamilyImport({ space, onUpdate, onOpenPerson }: { space: PersonalSpace; onUpdate: Update; onOpenPerson?: (id: string) => void }) {
@@ -123,7 +136,9 @@ export function FamilyImport({ space, onUpdate, onOpenPerson }: { space: Persona
   const [read, setRead] = useState<ReadResult | null>(null);
   const [repeatOk, setRepeatOk] = useState(false);
   // The staged copy: built once from the tree as it was, then one entry per action (for Undo).
-  const [stage, setStage] = useState<{ importId: string; at: string; sourceId: string; baseAt: string; space: PersonalSpace } | null>(null);
+  const [stage, setStage] = useState<{ importId: string; at: string; sourceId: string; baseAt: string; space: PersonalSpace; pairs: Map<string, string>; items: StagedItems; joined?: { joined: number; proposals: number } } | null>(null);
+  // Join step: who in the file is already in this tree, and which pairs the person chose to join.
+  const [join, setJoin] = useState<{ plan: JoinPlan; chosen: Set<string> } | null>(null);
   const [steps, setSteps] = useState<{ label: string; step: Step; after: PersonalSpace }[]>([]);
   const current = steps.length ? steps[steps.length - 1].after : stage?.space;
   const loading = useRef(0);
@@ -138,10 +153,11 @@ export function FamilyImport({ space, onUpdate, onOpenPerson }: { space: Persona
 
   const copy = (format: 'json' | 'ged') => void navigator.clipboard.writeText(familyPrompt(format, withPhotos)).then(() => setCopied(`${format}${withPhotos ? '+photos' : ''}`));
 
-  const begin = (r: ReadResult) => {
+  const begin = (r: ReadResult, pairs = new Map<string, string>()) => {
     const sourceId = newId('src');
     const at = now();
-    setStage({ importId: r.importId, at, sourceId, baseAt: space.updatedAt, space: stageImport(space, stageInput(r, at, sourceId), r.importId, at, thisYear) });
+    const p = prepare(space, r, pairs, at, sourceId, thisYear);
+    setStage({ importId: r.importId, at, sourceId, baseAt: space.updatedAt, space: p.space, pairs, items: p.items, joined: p.counts });
     setSteps([]);
   };
 
@@ -160,14 +176,17 @@ export function FamilyImport({ space, onUpdate, onOpenPerson }: { space: Persona
       setBusy('');
       setRead(r);
       setRepeatOk(false);
-      if (!sameFileImported(space, r.hash)) begin(r);
+      // Some of these people already in the tree? Ask about joining them first.
+      const plan = r.kind !== 'photos' && space.people.some((p) => !p.archived) ? planJoin(space.people, r.items.people) : null;
+      if (plan && (plan.joined.length || plan.possible.length)) setJoin({ plan, chosen: new Set(plan.joined.map((j) => j.incomingId)) });
+      else if (!sameFileImported(space, r.hash)) begin(r);
     } catch (e) {
       setBusy('');
       setError((e as Error).message);
     }
   };
 
-  const reset = () => { setRead(null); setStage(null); setSteps([]); setPasted(''); };
+  const reset = () => { setRead(null); setStage(null); setSteps([]); setPasted(''); setJoin(null); };
 
   const act = (label: string, step: Step) => {
     if (!current) return;
@@ -179,15 +198,16 @@ export function FamilyImport({ space, onUpdate, onOpenPerson }: { space: Persona
     const replay = steps.map((s) => s.step);
     onUpdate((s) => {
       if (s.updatedAt === stage.baseAt) return current;
-      // The tree changed while reviewing: stage again onto it and repeat each action.
-      let next = stageImport(s, stageInput(read, stage.at, stage.sourceId), stage.importId, stage.at, thisYear);
+      // The tree changed while reviewing: join and stage again onto it and repeat each action.
+      let next = prepare(s, read, stage.pairs, stage.at, stage.sourceId, thisYear).space;
       for (const step of replay) next = step(next);
       return next;
     });
     const left = reviewIssues(current, thisYear).filter((q) => q.severity !== 'info' && isNew(current, stage.importId, q)).length;
     const pics = read.photos.files.size;
     const added = [
-      read.items.people.length ? `Added ${plural(read.items.people.length, 'person', 'people')} to the tree.` : '',
+      stage.joined ? `Joined ${plural(stage.joined.joined, 'person', 'people')} already in the tree${stage.joined.proposals ? ` (${plural(stage.joined.proposals, 'different date')} added as ${stage.joined.proposals === 1 ? 'a proposal' : 'proposals'})` : ''}.` : '',
+      stage.items.people.length ? `Added ${plural(stage.items.people.length, 'new person', 'new people')}.` : '',
       pics ? `${plural(pics, 'photo')} added.` : '',
       left ? `${plural(left, 'thing')} still to check: they’re in ✅ Check the tree, and on each person.` : '',
     ].filter(Boolean).join(' ');
@@ -195,7 +215,7 @@ export function FamilyImport({ space, onUpdate, onOpenPerson }: { space: Persona
     // Write the images to the device (the same store as Photos & files), then keep the tree or
     // reply file itself as a family record, about everyone it added (🗂 Family records).
     const { importId } = stage;
-    const personIds = read.items.people.map((p) => p.id);
+    const personIds = [...stage.items.people.map((p) => p.id), ...stage.pairs.values()];
     const { files, photos, images } = read;
     void (async () => {
       const failed: string[] = [];
@@ -223,12 +243,33 @@ export function FamilyImport({ space, onUpdate, onOpenPerson }: { space: Persona
     reset();
   };
 
+  if (read && join && !stage) {
+    return (
+      <JoinStep
+        space={space}
+        incoming={read.items.people}
+        fileName={read.title || read.fileName}
+        previous={sameFileImported(space, read.hash)?.at}
+        plan={join.plan}
+        chosen={join.chosen}
+        onToggle={(id) => setJoin((j) => { if (!j) return j; const c = new Set(j.chosen); if (c.has(id)) c.delete(id); else c.add(id); return { ...j, chosen: c }; })}
+        onOpenPerson={onOpenPerson}
+        onContinue={() => {
+          const pairs = new Map([...join.plan.joined, ...join.plan.possible].filter((j) => join.chosen.has(j.incomingId)).map((j) => [j.incomingId, j.existingId]));
+          begin(read, pairs);
+        }}
+        onAllNew={() => begin(read)}
+        onCancel={reset}
+      />
+    );
+  }
+
   if (read && !stage) {
     const prev = sameFileImported(space, read.hash)!;
     return (
       <div className="import-warn">
         <p>⚠️ You imported this on {day(prev.at)} ({plural(prev.counts.people, 'person', 'people')}). Importing it again would add everyone a second time.</p>
-        <p className="muted small">Joining a second copy into the people already here is planned. For now, import a file once, or start a new family river for it.</p>
+        <p className="muted small">None of its people matched anyone in this tree now, so it can’t be joined onto the people here.</p>
         <div className="row">
           <button onClick={reset}>Don’t import</button>
           <button onClick={() => { setRepeatOk(true); begin(read); }} disabled={repeatOk}>Import it again anyway</button>
@@ -250,10 +291,11 @@ export function FamilyImport({ space, onUpdate, onOpenPerson }: { space: Persona
           <p className="small"><b>{read.title || read.fileName}</b>{read.pages ? ` · ${read.pages} pages` : ''}{read.parts > 1 ? ` · ${read.parts} parts joined` : ''}</p>
           {!photosOnly && (
             <div className="stat-tiles">
-              <div><b>{newPeople.length}</b><small>people</small></div>
+              <div><b>{newPeople.length}</b><small>{stage.joined ? 'new people' : 'people'}</small></div>
+              {stage.joined && <div><b>{stage.joined.joined}</b><small>joined onto people here</small></div>}
               <div><b>{read.items.families}</b><small>families</small></div>
-              <div><b>{read.items.events.length}</b><small>events</small></div>
-              <div><b>{read.items.stories.length}</b><small>stories</small></div>
+              <div><b>{stage.items.events.length}</b><small>{stage.joined ? 'new events' : 'events'}</small></div>
+              <div><b>{stage.items.stories.length}</b><small>stories</small></div>
               <div><b>{read.items.sources.length}</b><small>sources</small></div>
             </div>
           )}
@@ -343,6 +385,91 @@ export function FamilyImport({ space, onUpdate, onOpenPerson }: { space: Persona
 }
 
 /** A stored issue from this import, or a check that involves someone it added. */
+// ---- Join onto this tree ---------------------------------------------------------------------------
+
+const lifeSpan = (p?: PersonalPerson) => (p ? [p.born ? formatDate(p.born) : '', p.died ? formatDate(p.died) : p.living ? 'living' : ''].filter(Boolean).join(' – ') : '');
+
+interface JoinStepProps {
+  space: PersonalSpace;
+  incoming: PersonalPerson[];
+  fileName: string;
+  /** When this same file was imported before, if it was. */
+  previous?: string;
+  plan: JoinPlan;
+  chosen: Set<string>;
+  onToggle: (incomingId: string) => void;
+  onOpenPerson?: (id: string) => void;
+  onContinue: () => void;
+  onAllNew: () => void;
+  onCancel: () => void;
+}
+
+/** Who in the new file is already in this tree, why, and what's different: choose before anything is staged. */
+function JoinStep({ space, incoming, fileName, previous, plan, chosen, onToggle, onOpenPerson, onContinue, onAllNew, onCancel }: JoinStepProps) {
+  const [shown, setShown] = useState(20);
+  const here = useMemo(() => new Map(space.people.map((p) => [p.id, p])), [space.people]);
+  const theirs = useMemo(() => new Map(incoming.map((p) => [p.id, p])), [incoming]);
+  const joining = [...plan.joined, ...plan.possible].filter((j) => chosen.has(j.incomingId)).length;
+  const row = (j: JoinPair, sure: boolean) => {
+    const a = theirs.get(j.incomingId);
+    const b = here.get(j.existingId);
+    const diffs = plan.differences.filter((d) => d.incomingId === j.incomingId);
+    const on = chosen.has(j.incomingId);
+    return (
+      <li key={j.incomingId} className={`join-row${on ? ' on' : ''}`}>
+        <div className="join-names">
+          <span>{onOpenPerson ? <button className="linkish" onClick={() => onOpenPerson(j.existingId)}>{b?.name}</button> : b?.name} <small className="muted">{lifeSpan(b)}</small></span>
+          <span className="muted small">in the file: {a?.name} <small>{lifeSpan(a)}</small></span>
+        </div>
+        <p className="small muted">{j.reasons.join(' · ')}</p>
+        {diffs.length > 0 && <p className="small">Different: {diffs.map((d) => `${d.what === 'born' ? 'born' : d.what === 'died' ? 'died' : d.what} ${d.existing} here, ${d.incoming} in the file`).join('; ')}{diffs.some((d) => d.what === 'born' || d.what === 'died') ? ' (a different date is added as a proposal, not an overwrite)' : ''}</p>}
+        <div className="row">
+          {sure
+            ? <label className="small"><input type="checkbox" checked={on} onChange={() => onToggle(j.incomingId)} /> Same person: join</label>
+            : <>
+                <button className={on ? 'primary' : ''} onClick={() => !on && onToggle(j.incomingId)}>Same person</button>
+                <button className={on ? '' : 'primary'} onClick={() => on && onToggle(j.incomingId)}>Keep separate</button>
+              </>}
+        </div>
+      </li>
+    );
+  };
+  return (
+    <div className="import-review import-join">
+      <section className="import-summary" aria-label="Join onto this tree">
+        <p className="small"><b>{fileName}</b></p>
+        <p>Some people in this file are already in this tree. Joining them keeps one copy of each, and adds what the file knows about them (parents, partners, children, sources) to the people here.</p>
+        {previous && <p className="muted small">You imported this file on {day(previous)}. Joining it again adds only what’s new.</p>}
+        <div className="stat-tiles">
+          <div><b>{plan.joined.length}</b><small>already here</small></div>
+          <div><b>{plan.possible.length}</b><small>might be the same</small></div>
+          <div><b>{incoming.length - joining}</b><small>new people</small></div>
+        </div>
+        <p className="muted small">Nothing is joined or added yet. Living people stay private: anyone either tree says is living stays living.</p>
+        <div className="row wrap">
+          <button className="primary" onClick={onContinue}>{joining ? `Join ${plural(joining, 'person', 'people')} and continue` : 'Continue'}</button>
+          <button onClick={onAllNew}>Add everyone as new</button>
+          <button onClick={onCancel}>Cancel</button>
+        </div>
+      </section>
+      {plan.possible.length > 0 && (
+        <section>
+          <h4>Might be the same person</h4>
+          <p className="muted small">These look alike, but not enough to join without asking.</p>
+          <ul className="join-list">{plan.possible.map((j) => row(j, false))}</ul>
+        </section>
+      )}
+      {plan.joined.length > 0 && (
+        <section>
+          <h4>Already in this tree</h4>
+          <ul className="join-list">{plan.joined.slice(0, shown).map((j) => row(j, true))}</ul>
+          {plan.joined.length > shown && <button onClick={() => setShown((n) => n + 20)}>Show {Math.min(20, plan.joined.length - shown)} more of {plan.joined.length - shown}</button>}
+        </section>
+      )}
+    </div>
+  );
+}
+
 function isNew(space: PersonalSpace, importId: string, q: ReviewIssue): boolean {
   if (!q.live) return q.importId === importId;
   const added = new Set(space.people.filter((p) => p.importId === importId).map((p) => p.id));

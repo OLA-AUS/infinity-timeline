@@ -14,14 +14,15 @@
 | **Phase 1** upload a bundle (JSON, one or more parts, or a pasted reply) or GEDCOM → checks → review → commit | ✅ Staged on a copy of the space; Cancel leaves the tree untouched. | `src/lib/importBundle.ts`, `importStage.ts`, `src/components/FamilyImport.tsx` |
 | **Phase 1** acceptance: the answer key gives 262 people, 71 families, the date conflicts, the living count | ✅ 262 / 71; two death dates, two "aged 82" mismatches and the other checks raised; 86 living, matching the key's count (two people differ: one set living by hand in the key, one estimated from a partner by rule). | `importAnswerKey.test.ts` (local only) |
 | §1 commit now, fix later: "imported — not yet checked", badges, "Needs checking" list | ✅ Dashed "not yet checked" mark and "N to check" badges in the people list and on a person's page; ✅ Check the tree is the needs-checking list (document issues + the app's checks). | `SpacesPanel.tsx`, `PersonPanel.tsx`, `FamilyTools.tsx` |
-| §1 re-import detection | ✅ by file hash, with a warning. Joining a second copy into existing people ⬜ (Phase 3 merge). | `importStage.ts` `sameFileImported` |
+| §1 re-import detection | ✅ by file hash, with a warning; when people in the file are already in the tree, the join step below runs instead. | `importStage.ts` `sameFileImported` |
+| Phase 3 join onto this tree | ✅ (Dec 2026) A GEDCOM or bundle whose people are partly in the tree already (Mum's side joined onto Dad's, an updated research file, the same file again) gets a **Join onto this tree** step before the summary: who is already here (with the reasons), who might be (Same person · Keep separate), new people and differences. Joined people keep their place and gain the file's relatives, sources, notes and other names; a different birth or death date becomes a proposal, never an overwrite; living in either file means living. Joining the same file again adds nobody twice, and joining an updated file adds only what's new: new sources (a source with the same title is reused), new note and story lines, and a more exact date as a suggestion beside the one here. See §6a. | `treeJoin.ts`, `FamilyImport.tsx` `JoinStep` |
 | §5 checks | ✅ all listed, with plain wording; "event after death" excludes burial and probate. | `src/lib/familyChecks.ts` |
 | §6 living rule | ✅ incl. the 1912 parent rule (estimates pass down generations), partners, and a by-hand override on each person. ⬜ warning before public/marketing use (nothing is shared yet). | `src/lib/familyLiving.ts` |
 | §7 review screen | 🟡 summary, filters (type, name, page), progress, one-tap actions (Use this one · Edit · Keep both · Not a problem · Later), bulk ("mark all notes as seen", "accept these worked-out links"), Undo, import log, works on a phone ✅. Page snippets with highlighted words ⬜ (needs page images: Phase 2); branch filter ⬜; dashed outline on the river itself ⬜ (the people list has it). | `FamilyImport.tsx` |
 | The uploaded file as a family record | ✅ kept in Photos & files on commit, cited by every imported fact, listed in 🗂 Family records. Read-only sharing with family members ⬜ (backend: [PERSONAL_SPACES.md](../PERSONAL_SPACES.md#sharing-family-records-read-only)). | `familyRecords.ts`, `FamilyRecords.tsx` |
 | §3 media → Photos & files | 🟡 listed on the person's profile with their page; cropping into Photos & files ⬜ (Phase 3). | |
 | Phase 2 built-in reading | ⬜ The owner decided on 7 Dec 2026 to stay with bring-your-own-AI (the user's own chat writes a file they upload). Revisit only if the owner asks; it needs an API key or hosting. | |
-| Phase 3 extras | ⬜ (links to public events and record searches already exist in the family tools) | |
+| Phase 3 extras | 🟡 joining onto an existing tree ✅ (above); the rest ⬜ (links to public events and record searches already exist in the family tools) | |
 
 ---
 
@@ -33,6 +34,25 @@
 4. **Review screen**: the new people appear in the tree straight away, marked "imported — not yet checked". The issue list sits beside it. Each issue shows the fact, both versions if they disagree, the **page it came from (with the picture of that part of the page)**, and one-tap fixes.
 5. The user can **commit now and fix later**. Unresolved issues stay as small badges on people ("2 to check") and in a "Needs checking" panel, which anyone with write access can work through.
 6. Re-importing the same document, or a second document about the same family, **merges**: matches existing people, adds only what's new and raises conflicts as issues. Nothing is overwritten silently.
+
+### 6a. How joining matches people (`src/lib/treeJoin.ts`)
+
+Every match shows its reasons; there are no hidden weights.
+
+| What agrees | Points |
+|---|---|
+| The same reference number (GEDCOM `REFN`) | +100 |
+| The same name | +40 |
+| First name and surname the same, middle names that fit ("Ada R J" / "Ada Rose"), or another name they go by | +30 |
+| The same single name ("Margaret") | +30, never joined on this alone |
+| The same sex | +5 (different sex rules the pair out) |
+| The same ID in both files (`@I253@`) | +10, support only: files reuse IDs |
+| Births or deaths within about a year | +25 each; overlapping +10; a few years apart −20; far apart rules the pair out |
+| Living in one file, a death in the other | rules the pair out |
+| Each parent, partner, child, brother or sister already joined | +30 |
+| Their family is likely to match too | up to +45 |
+
+Joined from 60 when nobody else comes within 15 points; asked about from 45. No name agreement means no match, so a farmer called Tom Hale and a miner called Tom J Hale, with nothing else in common, stay two people. Someone with no name ("Unknown") joins only by reference number or through two relatives already joined; someone with one name only can be asked about but joins only that way too. Families meet through living people with no dates, so matches are made in rounds: each join adds support to that person's relatives.
 
 The marketing demo is this flow: upload the book, watch the tree grow page by page, open the issue list, fix a date, move through the river.
 
