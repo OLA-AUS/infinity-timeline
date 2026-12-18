@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_pz1_dcleaks_submission_email",
+  "title": "DCLeaks account emails WikiLeaks a 'Submission'",
+  "summary": "On 22 Sep 2016, the DCLeaks account dcleaksproject@gmail.com sent WikiLeaks an email titled 'Submission' with a PGP-encrypted file; the Special Counsel notes its similarities to the 14 Jul 'big archive' email. The Podesta emails on the WikiLeaks site carry a creation date of 19 Sep 2016, which the report says may mark when the GRU staged them for transfer.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.724044,
+    "latest": 2016.726776,
+    "best": 2016.72541,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_pz1_mueller_vol1"
+    ]
+  },
+  "topicIds": [],
+  "dateNote": "Mueller Report Vol. I, p. 47.",
+  "tags": [
+    "hack-and-leak",
+    "dcleaks",
+    "wikileaks",
+    "podesta-emails"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-10"
+  }
+}

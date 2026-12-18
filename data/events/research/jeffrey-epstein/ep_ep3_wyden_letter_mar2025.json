@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "ep_ep3_wyden_letter_mar2025",
+  "title": "Wyden letter to DOJ, Treasury and FBI puts Black's payments to Epstein above $170 million",
+  "summary": "Sen. Ron Wyden wrote to Bondi, Bessent and Patel that staff found previously unknown wires from Black to Epstein totalling $12 million, raising the total above the $158 million found by Apollo's board review to more than $170 million. He also said a major bank waited nearly seven years to report the payments and requested documents by 27 March 2025.",
+  "field": "politics",
+  "date": {
+    "earliest": 2025.189041,
+    "latest": 2025.191781,
+    "best": 2025.190411,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_ep_ep3_wyden_letter_mar2025"
+    ]
+  },
+  "topicIds": [],
+  "place": "Washington, D.C.",
+  "dateNote": "Date printed on the letter.",
+  "tags": [
+    "wyden",
+    "leon-black",
+    "senate-finance",
+    "banks"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "jeffrey-epstein",
+    "researchedAt": "2026-12-10"
+  },
+  "links": [
+    {
+      "to": "ep_doj_phase1_release",
+      "type": "response_to",
+      "note": "The letter says Wyden is 'concerned that Attorney General Bondi's February 27th release of documents related to the Epstein case failed to provide any meaningful new information'.",
+      "sources": [
+        "src_ep_ep3_wyden_letter_mar2025"
+      ]
+    }
+  ]
+}

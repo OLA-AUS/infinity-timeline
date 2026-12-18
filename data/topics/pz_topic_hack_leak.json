@@ -311,6 +311,20 @@
           "direction": "for",
           "relevance": 0.9,
           "note": "'Russian government not the source' section, replaces the Murray relay as the primary evidence for Assange's position"
+        },
+        {
+          "id": "pz_claim_assange_not_state_ev6",
+          "sourceId": "src_pz_pz1_mueller_vol1",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "file-transfer evidence 'discredit WikiLeaks's claims about the source of material that it posted' (Vol. I p. 48)"
+        },
+        {
+          "id": "pz_claim_assange_not_state_ev7",
+          "sourceId": "src_pz_pz1_fox_hannity_assange",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Assange's own statement 'our source is not the Russian government and it is not a state party'; a proponent statement, not independent evidence (Hannity transcript 3 Jan 2017)"
         }
       ]
     },
@@ -460,6 +474,13 @@
           "direction": "against",
           "relevance": 0.9,
           "note": "Vol. I p.48, 'implied falsely that he had been the source'"
+        },
+        {
+          "id": "pz_claim_seth_rich_leaker_ev4",
+          "sourceId": "src_pz_pz1_mueller_vol1",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Rich statements 'implied falsely' he was the source (Vol. I p. 48)"
         }
       ]
     },
@@ -613,6 +634,13 @@
           "direction": "against",
           "relevance": 0.7,
           "note": "WikiLeaks 'very likely knew it was assisting a Russian intelligence influence effort'. (Key Findings, bullet 2)"
+        },
+        {
+          "id": "pz_claim_assange_own_denial_2016_ev4",
+          "sourceId": "src_pz_pz1_consortium_pilger",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Assange: 'we can say that the Russian government is not the source'; a proponent statement, not independent evidence (Pilger transcript)"
         }
       ]
     },
@@ -659,6 +687,13 @@
           "direction": "against",
           "relevance": 0.3,
           "note": "Self-qualification: 'cannot rule out that stolen documents were transferred to WikiLeaks through intermediaries'. Concerns route, not origin. (Vol. I p.47)"
+        },
+        {
+          "id": "pz_claim_mueller_gru_transfer_ev5",
+          "sourceId": "src_pz_pz1_mueller_vol1",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "14 Jul 2016 'big archive' email, 18 Jul confirmation of 'the 1 Gb or so archive', 22 Jul release (Vol. I Sec. III.B.3.c pp. 45-47)"
         }
       ]
     },
@@ -684,6 +719,13 @@
           "direction": "for",
           "relevance": 0.9,
           "note": "'The statements about Rich implied falsely that he had been the source of the stolen DNC emails.' (Vol. I p.48) Also: The DNC archive was transferred by GRU officers via the Guccifer 2.0 persona. (Vol. I p.46)"
+        },
+        {
+          "id": "pz_claim_mueller_rich_false_ev2",
+          "sourceId": "src_pz_pz1_mueller_vol1",
+          "direction": "for",
+          "relevance": 0.95,
+          "note": "statements about Rich 'implied falsely that he had been the source of the stolen DNC emails' (Vol. I Sec. III.B.3.d pp. 48-49)"
         }
       ]
     }

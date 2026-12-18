@@ -74,6 +74,13 @@
           "direction": "against",
           "relevance": 0.4,
           "note": "origin para., 'A 4chan participant then connected the phrase \"cheese pizza\" to pedophiles'"
+        },
+        {
+          "id": "pz_claim_pizza_code_ev7",
+          "sourceId": "src_pz_pz1_skeptinq_blaskiewicz",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "149 'pizza' uses in some 50,000 Podesta emails, mostly dinners and canvassing; 'cheese pizza' absent; the author's own 109,058 emails had 154 mentions (paragraphs on the pizza search)"
         }
       ]
     },
@@ -222,7 +229,103 @@
           "sourceId": "src_ep_snopes_vance_2026",
           "direction": "against",
           "relevance": 0.9,
-          "note": "Rated False; 'No credible evidence shows that anyone named in the documents used the words \"pizza\" or \"grape soda\"' as code. (Claim/Rating box; 'In short' para.)"
+          "note": "Rated False; 'No credible evidence shows that anyone named in the documents used the words \"pizza\" or \"grape soda\"' as code. (Claim/Rating box; 'In short' para.) Rechecked Dec 2026 (Run K PZ1): pizza and grape soda references were actual food and drink (body after rating)"
+        }
+      ]
+    },
+    {
+      "id": "pz_pz1_claim_handkerchief_map_code",
+      "parentClaimId": "pz_claim_pizza_code",
+      "stance": "supports",
+      "text": "Proponents wrote that Podesta's handkerchief, described as having a 'map that seems pizza-related', may refer to child sex abuse: 'Given the common pedophile code phrase cheese pizza, some readers suspected pizza-related may have been a reference to child sex abuse.'",
+      "claimant": {
+        "id": "claimant_concrete_conspiracy_pseudonymous_substack_author",
+        "name": "Concrete Conspiracy (pseudonymous Substack author)",
+        "kind": "person",
+        "description": "Anonymous Substack newsletter that republishes the 2016 Pizzagate summary",
+        "source": "src_pz_pz1_concrete_substack"
+      },
+      "madeAt": 2022,
+      "steelman": "The phrase is oddly worded for a lost handkerchief, and if 'cheese pizza' were an established code, an unexplained 'pizza-related' item in a powerful person's email might seem worth a second look.",
+      "falsifiableBy": "The full email thread showing an ordinary object; a count of 'pizza' and 'handkerchief' uses in the archive showing ordinary contexts; and the absence of 'cheese pizza' from the emails.",
+      "evidence": [
+        {
+          "id": "pz_pz1_claim_handkerchief_map_code_ev1",
+          "sourceId": "src_pz_pz1_concrete_substack",
+          "direction": "for",
+          "relevance": 0.3,
+          "note": "Proponents' own wording; it asserts the code reading but offers no independent evidence for it. (Executive summary, Introduction and Exhibit B)"
+        },
+        {
+          "id": "pz_pz1_claim_handkerchief_map_code_ev2",
+          "sourceId": "src_pz_pz1_skeptinq_blaskiewicz",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "Nine 'handkerchief' mentions in five threads; this thread is the only place 'handkerchief' and 'pizza' appear together; Podesta never uses the words himself; 'cheese pizza' does not appear in the emails. (paragraphs on the handkerchief search and the cheese pizza search)"
+        }
+      ]
+    },
+    {
+      "id": "pz_pz1_claim_fbi_symbols_match",
+      "parentClaimId": "pz_claim_comet_hub",
+      "stance": "supports",
+      "text": "Proponents told readers to 'examine these symbols designated by the FBI as pedophile symbols' and argued that logos of businesses near Comet, and Comet's own logo, resemble them.",
+      "claimant": {
+        "id": "claimant_concrete_conspiracy_pseudonymous_substack_author",
+        "name": "Concrete Conspiracy (pseudonymous Substack author)",
+        "kind": "person",
+        "description": "Anonymous Substack newsletter that republishes the 2016 Pizzagate summary",
+        "source": "src_pz_pz1_concrete_substack"
+      },
+      "madeAt": 2022,
+      "steelman": "A 2007 document presented as an FBI bulletin does list logo-style symbols said to be used by pedophiles, so a visual match could seem meaningful to readers.",
+      "falsifiableBy": "Confirmation of the document's provenance; evidence that triangle, circle and swirl shapes are common in ordinary commercial logos; or any investigation linking the businesses to the alleged conduct.",
+      "evidence": [
+        {
+          "id": "pz_pz1_claim_fbi_symbols_match_ev1",
+          "sourceId": "src_pz_pz1_concrete_substack",
+          "direction": "for",
+          "relevance": 0.2,
+          "note": "Proponents' assertion of a resemblance. (Exhibit A, paragraph on FBI symbols)"
+        },
+        {
+          "id": "pz_pz1_claim_fbi_symbols_match_ev2",
+          "sourceId": "src_pz_pz1_politifact_huggies",
+          "direction": "against",
+          "relevance": 0.6,
+          "note": "The FBI has not confirmed the document's authenticity, and such shapes are not uncommon in American companies' logos; PolitiFact calls the Pizzagate symbol claims debunked. (body paragraphs on the 2007 FBI document)"
+        },
+        {
+          "id": "pz_pz1_claim_fbi_symbols_match_ev3",
+          "sourceId": "src_pz_pz1_skeptinq_blaskiewicz",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "The Metropolitan Police Department told the author: 'After investigating those claims, we have determined those allegations to be false.' (closing paragraphs)"
+        }
+      ]
+    },
+    {
+      "id": "pz_pz1_claim_vance_grape_soda",
+      "parentClaimId": "pz_claim_epstein_confirms_pizzagate",
+      "stance": "refines",
+      "text": "JD Vance said an Epstein-files email mentioning pizza and grape soda 'sounded like the pizzagate conspiracy theory' and that he would follow up on whether authorities had investigated it.",
+      "claimant": {
+        "id": "claimant_jd_vance",
+        "name": "JD Vance",
+        "kind": "person",
+        "description": "Vice President of the United States",
+        "source": "src_ep_snopes_vance_2026"
+      },
+      "madeAt": 2026,
+      "steelman": "Vance did not say the email proved Pizzagate, only that its wording was unusual enough to check whether investigators had looked at it.",
+      "falsifiableBy": "Context elsewhere in the case files showing the pizza and grape soda messages referred to actual food and drink.",
+      "evidence": [
+        {
+          "id": "pz_pz1_claim_vance_grape_soda_ev1",
+          "sourceId": "src_ep_snopes_vance_2026",
+          "direction": "against",
+          "relevance": 0.8,
+          "note": "The messages came from a urologist who sent Epstein photos of actual pizza and grape soda; Snopes found no credible evidence that anyone in the files used the words as code. (paragraphs after the rating)"
         }
       ]
     }

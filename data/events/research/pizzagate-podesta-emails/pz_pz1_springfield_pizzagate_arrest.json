@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "pz_pz1_springfield_pizzagate_arrest",
+  "title": "California man arrested over plan to bomb a satanic monument to publicize Pizzagate",
+  "summary": "According to the FBI Phoenix bulletin, a California man was arrested on 19 Dec 2018 holding bomb-making materials. He said he planned to blow up a satanic temple monument in the Illinois Capitol rotunda to make Americans aware of Pizzagate and the New World Order.",
+  "field": "politics",
+  "date": {
+    "earliest": 2018.964384,
+    "latest": 2018.967123,
+    "best": 2018.965753,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_pz_pz1_fbi_phoenix_bulletin",
+      "src_pz_pz1_yahoo_winter_2019"
+    ]
+  },
+  "topicIds": [],
+  "place": "California, United States",
+  "dateNote": "FBI Phoenix bulletin, p. 2; Yahoo News also reports the date.",
+  "tags": [
+    "pizzagate",
+    "violence",
+    "fbi"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "pizzagate-podesta-emails",
+    "researchedAt": "2026-12-10"
+  },
+  "links": [
+    {
+      "to": "pz_fbi_phoenix_bulletin",
+      "type": "led_to",
+      "note": "The bulletin (p. 2) says its assessment is based on events like this one and cites this arrest first.",
+      "sources": [
+        "src_pz_pz1_fbi_phoenix_bulletin"
+      ]
+    }
+  ]
+}

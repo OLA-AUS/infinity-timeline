@@ -678,6 +678,20 @@
           "direction": "for",
           "relevance": 0.6,
           "note": "'A business relationship' section: Black told the committee he paid Epstein over $100M for tax and estate work and denies wrongdoing."
+        },
+        {
+          "id": "ep_claim_black_account_ev3",
+          "sourceId": "src_ep_ep3_wyden_letter_mar2025",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Black's attorneys 'have not been able to explain' why Epstein was paid more than other advisers; letter also quotes Paul Weiss memo minimising Epstein's role (pp. 2 and 5)"
+        },
+        {
+          "id": "ep_claim_black_account_ev4",
+          "sourceId": "src_ep_ep3_ap_black_garcia_yahoo",
+          "direction": "for",
+          "relevance": 0.5,
+          "note": "Black denied knowledge of Epstein's trafficking network in June interview; lawyers maintain he had no knowledge (para 3 and last para)"
         }
       ]
     },
@@ -717,6 +731,13 @@
           "direction": "for",
           "relevance": 0.7,
           "note": "pp. 1-2: Dechert's $158M figure and gift-tax questions. Rechecked Dec 2026 (Run K EP2): Wyden says Black's responses were 'inadequate' and that he refused to explain how Epstein's payments were calculated (pages 1-3)"
+        },
+        {
+          "id": "ep_claim_wyden_black_ev4",
+          "sourceId": "src_ep_ep3_wyden_letter_mar2025",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "Wyden's assertions on Black's payments and the USVI settlement recital (pp. 1-2)"
         }
       ]
     },
@@ -937,6 +958,13 @@
           "direction": "for",
           "relevance": 0.6,
           "note": "Hoffman's Feb 2026 X post: knew Epstein only through MIT fundraising; corrects his 2019 account to add fundraising meetings in 2016 and 2018 (paragraphs 1-2)"
+        },
+        {
+          "id": "ep_claim_hoffman_account_ev4",
+          "sourceId": "src_ep_ep3_beast_hoffman_yahoo",
+          "direction": "against",
+          "relevance": 0.5,
+          "note": "Hoffman concedes his 2019 Axios statement (last meeting 2015) was mistaken; lists meetings and Skype calls 2016-2018 (paras 2-3)"
         }
       ]
     },
@@ -1182,6 +1210,13 @@
           "direction": "for",
           "relevance": 0.6,
           "note": "Chomsky says 'none of the $270,000 transferred to him from the Epstein-linked account belonged to the disgraced financier'. (paras 1-2)"
+        },
+        {
+          "id": "ep_claim_chomsky_transfer_ev2",
+          "sourceId": "src_ep_ep3_dailycaller_chomsky",
+          "direction": "for",
+          "relevance": 0.7,
+          "note": "Daily Caller relays WSJ: Chomsky confirmed receiving a March 2018 transfer of $270,000 by way of Epstein's office (para 1-2)"
         }
       ]
     },
@@ -1207,6 +1242,13 @@
           "direction": "for",
           "relevance": 0.5,
           "note": "'The simplest way seemed to be to transfer funds from one account in my name to another, by way of his office.' (para 3)"
+        },
+        {
+          "id": "ep_claim_chomsky_account_ev2",
+          "sourceId": "src_ep_ep3_dailycaller_chomsky",
+          "direction": "for",
+          "relevance": 0.8,
+          "note": "Chomsky: transfer 'restricted to rearrangement of my own funds, and did not involve one penny from Epstein'; 'none of your business. Or anyone's'; 'no one knew what couldn't be known' (paras 2 and 5-7)"
         }
       ]
     },
@@ -1476,6 +1518,13 @@
           "direction": "for",
           "relevance": 0.9,
           "note": "Claimant document. 'the inadequate responses you have provided the Committee only raise more questions than answers'. Black's 'cooperated extensively' reply is in the Daily Beast, not opened. (pp. 1-2) Rechecked Dec 2026 (Run K EP2): 'the Committee is investigating the $158 million in payments you made to Epstein' and 'The Dechert report indicated that you paid Epstein $158 million between 2012 and 2017' (pages 1-2)"
+        },
+        {
+          "id": "ep_claim_wyden_dechert_figure_ev2",
+          "sourceId": "src_ep_ep3_wyden_letter_mar2025",
+          "direction": "for",
+          "relevance": 0.9,
+          "note": "staff found $12M in previously unknown wires; true total 'more than $170 million' vs Apollo board review's $158M (pp. 3-4)"
         }
       ]
     },
@@ -1526,6 +1575,13 @@
           "direction": "for",
           "relevance": 0.7,
           "note": "Claimant statements (Trump, White House, Bondi). The White House said the administration 'has done more for the victims than Democrats ever have.' (paras 3-6) Rechecked Dec 2026 (Run K EP2): Trump ordered a DOJ investigation into Hoffman and others; Bondi confirmed on Nov 13, 2025 she would launch the probe; Bondi called Hoffman 'one of Epstein's closest confidants' (paragraphs 3-6)"
+        },
+        {
+          "id": "ep_claim_hoffman_doj_inquiry_ev2",
+          "sourceId": "src_ep_ep3_beast_hoffman_yahoo",
+          "direction": "against",
+          "relevance": 0.3,
+          "note": "Hoffman states an FBI investigation cleared him (his own assertion; underlying record not opened) (para 5)"
         }
       ]
     },
@@ -1661,6 +1717,70 @@
           "direction": "for",
           "relevance": 0.5,
           "note": "Confirms the estate's production of the book and the page shown by Democrats; authorship remains disputed. (intro)"
+        }
+      ]
+    },
+    {
+      "id": "ep_ep3_claim_black_garcia_false",
+      "parentClaimId": "ep_claim_network_questions",
+      "stance": "opposes",
+      "text": "Leon Black, through his SDNY defamation complaint, says Rep. Garcia's statements that Black is 'at the center of Jeffrey Epstein's crimes' and was credibly named by survivors as involved in abuse are false and were made maliciously.",
+      "claimant": {
+        "id": "claimant_leon_black",
+        "name": "Leon Black",
+        "kind": "person",
+        "description": "Co-founder of Apollo Global Management; plaintiff in Black v. Garcia",
+        "source": "src_ep_ep3_ap_black_garcia_yahoo"
+      },
+      "madeAt": 2026,
+      "steelman": "Black told the Oversight Committee in a voluntary June interview that he had no knowledge of Epstein's trafficking network, and he says the remarks have threatened his safety and harmed his business and philanthropy.",
+      "falsifiableBy": "The SDNY court's rulings on the falsity and actual-malice elements, and any sworn evidence produced in discovery about the survivor accounts Garcia cited.",
+      "evidence": [
+        {
+          "id": "ep_ep3_claim_black_garcia_false_ev1",
+          "sourceId": "src_ep_ep3_ap_black_garcia_yahoo",
+          "direction": "for",
+          "relevance": 0.6,
+          "note": "AP reports the complaint's assertions and damages sought ($7.25M); these are allegations in a filing, not findings. (paras 4-8)"
+        },
+        {
+          "id": "ep_ep3_claim_black_garcia_false_ev2",
+          "sourceId": "src_ep_ep3_ap_black_garcia_yahoo",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "The House voted to hold Black in contempt; Garcia called that 'an important step toward justice and accountability'; Garcia's office had not responded to the suit. (paras 2, 9-10)"
+        }
+      ]
+    },
+    {
+      "id": "ep_ep3_claim_musk_hoffman_clearance",
+      "parentClaimId": "ep_claim_hoffman_account",
+      "stance": "opposes",
+      "text": "Elon Musk mocked Reid Hoffman's statement that an FBI investigation had cleared him, replying 'While you're at it, maybe you can help OJ find the real killer.'",
+      "claimant": {
+        "id": "claimant_elon_musk",
+        "name": "Elon Musk",
+        "kind": "person",
+        "description": "CEO of Tesla and SpaceX; also named in the Epstein files",
+        "source": "src_ep_ep3_beast_hoffman_yahoo"
+      },
+      "madeAt": 2026,
+      "steelman": "Hoffman himself acknowledged that his 2019 account of when he last met Epstein was wrong and disclosed further meetings in 2016-2018, so his self-description deserves scrutiny.",
+      "falsifiableBy": "Publication of the FBI records Hoffman relies on for his clearance statement, or any DOJ/FBI statement on whether Hoffman was investigated.",
+      "evidence": [
+        {
+          "id": "ep_ep3_claim_musk_hoffman_clearance_ev1",
+          "sourceId": "src_ep_ep3_beast_hoffman_yahoo",
+          "direction": "for",
+          "relevance": 0.4,
+          "note": "Hoffman's own correction of his 2019 Axios statement. (paras 2-3)"
+        },
+        {
+          "id": "ep_ep3_claim_musk_hoffman_clearance_ev2",
+          "sourceId": "src_ep_ep3_beast_hoffman_yahoo",
+          "direction": "against",
+          "relevance": 0.4,
+          "note": "Hoffman replied by posting a Musk email to Epstein about visiting the island; neither man has been accused of wrongdoing in the article. (para 5)"
         }
       ]
     }
