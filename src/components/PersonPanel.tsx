@@ -29,6 +29,7 @@ import { markChecked, setLiving } from '../lib/importStage';
 import { livingStatus } from '../lib/familyLiving';
 import { ReviewList, useUndoable } from './FamilyImport';
 import { PersonRecords } from './FamilyRecords';
+import { RecordLookup } from './RecordLookup';
 import { PersonAvatar, ResourcesHub } from './ResourcesHub';
 import { addAskedQuestion, addOrSuggestDate, askSections, bubblePositions, personBubbles, setSelf, type AskQuestion, type MapSection } from '../lib/personMap';
 import { parseDateText } from '../lib/dateInput';
@@ -130,7 +131,7 @@ export function PersonPanel({ space, personId, world, onUpdate, onOpenPerson, on
         {section === 'todo' && <TodoTab space={space} personId={p.id} thisYear={thisYear} onUpdate={onUpdate} onOpenPerson={onOpenPerson} onFind={() => setSection('records')} />}
         {section === 'records' && (
           <>
-            <FindTab space={space} personId={p.id} born={born} died={died} places={mine.map((e) => e.place).filter((x): x is string => !!x)} />
+            <FindTab space={space} personId={p.id} born={born} died={died} places={mine.map((e) => e.place).filter((x): x is string => !!x)} onUpdate={onUpdate} />
             {!p.living && <ResearchTab space={space} personId={p.id} thisYear={thisYear} world={world} onUpdate={onUpdate} />}
           </>
         )}
@@ -320,7 +321,7 @@ function TodoTab({ space, personId, thisYear, onUpdate, onOpenPerson, onFind }: 
 
 // ---- Find records ----------------------------------------------------------------------------
 
-function FindTab({ space, personId, born, died, places }: { space: PersonalSpace; personId: string; born?: FuzzyDate; died?: FuzzyDate; places: string[] }) {
+function FindTab({ space, personId, born, died, places, onUpdate }: { space: PersonalSpace; personId: string; born?: FuzzyDate; died?: FuzzyDate; places: string[]; onUpdate: Props['onUpdate'] }) {
   const p = space.people.find((x) => x.id === personId)!;
   const [copied, setCopied] = useState<string | null>(null);
   const all = recordSearches(p, born, died, places);
@@ -334,6 +335,8 @@ function FindTab({ space, personId, born, died, places }: { space: PersonalSpace
   };
   return (
     <section>
+      <RecordLookup space={space} personId={personId} born={born} died={died} places={places} onUpdate={onUpdate} />
+      <h4>More places to look</h4>
       <p className="muted small">Each opens the site in a new tab. Where the site can’t take a search in its link, the name is copied so you can paste it into its search box. {p.living && 'They’re living, so most records about them will be closed.'}</p>
       <ul className="record-list">
         {shown.map((r) => (
