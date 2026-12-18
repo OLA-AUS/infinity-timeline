@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_cb1_rich_v_butowsky_filed",
+  "title": "Aaron Rich files defamation suit in D.D.C. against Butowsky, Couch, America First Media and the Washington Times",
+  "summary": "Aaron Rich, brother of Seth Rich, sued Ed Butowsky, Matt Couch, America First Media Group and The Washington Times in federal court in Washington, alleging they falsely linked him and his brother to the DNC email release with 'reckless disregard for the truth'. His complaint said he had appeared before a grand jury and assisted law enforcement.",
+  "field": "politics",
+  "date": {
+    "earliest": 2018.230137,
+    "latest": 2018.232877,
+    "best": 2018.231507,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_cb1_pft_rich",
+      "src_cbc_cb1_rollingstone_wt"
+    ]
+  },
+  "end": {
+    "earliest": 2021.238356,
+    "latest": 2021.241096,
+    "best": 2021.239726,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_cb1_pft_rich",
+      "src_cbc_cb1_rollingstone_wt"
+    ]
+  },
+  "topicIds": [
+    "cbc_cb1_topic_rich"
+  ],
+  "links": [
+    {
+      "to": "cbc_cb1_rich_v_butowsky_ends",
+      "type": "led_to",
+      "note": "U.S. Press Freedom Tracker: the suit filed March 26, 2018 was terminated March 29, 2021 after settlement.",
+      "sources": [
+        "src_cbc_cb1_pft_rich"
+      ]
+    }
+  ],
+  "place": "Washington, D.C.",
+  "dateNote": "Filing date March 26, 2018 per U.S. Press Freedom Tracker and Rolling Stone; terminated March 29, 2021 per U.S. Press Freedom Tracker.",
+  "tags": [
+    "seth-rich",
+    "lawsuit",
+    "defamation"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-10"
+  }
+}

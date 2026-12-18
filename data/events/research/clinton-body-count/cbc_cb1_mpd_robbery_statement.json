@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_cb1_mpd_robbery_statement",
+  "title": "DC police tell FactCheck.org Seth Rich is believed to have been victim of an attempted robbery",
+  "summary": "The Metropolitan Police Department stated that 'it is believed that Seth Rich was the victim of an attempted robbery' and that 'the assertions put forward by Mr. Wheeler are unfounded', and confirmed the FBI was not involved in the murder investigation. FactCheck.org rated Newt Gingrich's claim that Rich 'apparently was assassinated' after giving WikiLeaks emails as Unsupported.",
+  "field": "politics",
+  "date": {
+    "earliest": 2017.389041,
+    "latest": 2017.391781,
+    "best": 2017.390411,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_cb1_factcheck_gingrich"
+    ]
+  },
+  "topicIds": [
+    "cbc_cb1_topic_rich"
+  ],
+  "place": "Washington, D.C.",
+  "dateNote": "The statement appears in FactCheck.org's update of May 23, 2017; police responded after the May 22 posting. FactCheck says MPD had issued a statement calling Wheeler's assertions unfounded on the day of the Fox 5 report (May 16, 2017).",
+  "tags": [
+    "seth-rich",
+    "police",
+    "statement"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-10"
+  },
+  "links": [
+    {
+      "to": "cbc_seth_rich_death",
+      "type": "response_to",
+      "note": "FactCheck.org: MPD Homicide Branch statement on its investigation of the July 10, 2016 killing.",
+      "sources": [
+        "src_cbc_cb1_factcheck_gingrich"
+      ]
+    }
+  ]
+}

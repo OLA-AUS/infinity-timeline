@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_gj1_ev_camera_adv",
+  "title": "CAMERA press advisory on CPJ data",
+  "summary": "CAMERA issued a press advisory calling on major news outlets to revisit reporting based on CPJ claims, citing Hamas and Islamic Jihad mourning notices and CPJ's 25 June review announcement. It named CBS and the BBC among outlets that featured CPJ's 2025 fatality data.",
+  "field": "culture",
+  "date": {
+    "earliest": 2026.49863,
+    "latest": 2026.50137,
+    "best": 2026.5,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gj_gj1_camera_adv"
+    ]
+  },
+  "topicIds": [],
+  "place": "Jerusalem",
+  "dateNote": "Advisory dated 2 July 2026.",
+  "tags": [
+    "critique",
+    "CAMERA",
+    "CPJ"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-10"
+  },
+  "links": [
+    {
+      "to": "gj_ev_cpj_review",
+      "type": "response_to",
+      "note": "CAMERA's advisory cites CPJ's 25 June 2026 announcement of a full review and urges outlets to revisit CPJ-based reporting.",
+      "sources": [
+        "src_gj_gj1_camera_adv"
+      ]
+    }
+  ]
+}

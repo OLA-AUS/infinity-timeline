@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_cb1_ashe_me_finding",
+  "title": "Westchester County Medical Examiner rules John Ashe's death an accidental traumatic asphyxia",
+  "summary": "Westchester County medical examiner Dr Kunjlata Ashar said an autopsy found the cause of death of former UN General Assembly president John Ashe to be traumatic asphyxia, after a barbell he was lifting on a bench dropped on his neck. The death was deemed an accident on the autopsy plus a Dobbs Ferry Police Department investigation, correcting an earlier UN statement that he died of a heart attack.",
+  "field": "politics",
+  "date": {
+    "earliest": 2016.47541,
+    "latest": 2016.478142,
+    "best": 2016.476776,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_cb1_gleaner_ap_ashe",
+      "src_cbc_cb1_snopes_ashe"
+    ]
+  },
+  "topicIds": [],
+  "place": "Dobbs Ferry, Westchester County, New York",
+  "dateNote": "AP copy dated Thursday June 23, 2016 says the autopsy finding was revealed Thursday; Ashe was declared dead late Wednesday, 22 June 2016 per Snopes. Snopes quotes the ME clarification as traumatic asphyxia with laryngeal fractures.",
+  "tags": [
+    "ashe",
+    "medical-examiner",
+    "accident"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-10"
+  }
+}

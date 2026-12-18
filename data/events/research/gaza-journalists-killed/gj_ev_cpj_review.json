@@ -11,7 +11,8 @@
     "precision": "day",
     "method": "documented",
     "sources": [
-      "src_gj_cpj_review"
+      "src_gj_cpj_review",
+      "src_gj_gj1_jpost_cpj"
     ]
   },
   "topicIds": [
@@ -26,6 +27,14 @@
       "sources": [
         "src_gj_cpj_live"
       ]
+    },
+    {
+      "to": "gj_gj1_ev_cpj_review_done",
+      "type": "led_to",
+      "note": "JPost says the review begun in June after Hamas and PIJ obituaries ended with the findings published 24 Sep 2026.",
+      "sources": [
+        "src_gj_gj1_jpost_cpj"
+      ]
     }
   ],
   "place": "New York",
@@ -36,6 +45,7 @@
   "provenance": {
     "importedFrom": "research",
     "bundle": "gaza-journalists-killed",
-    "researchedAt": "2026-12-05"
+    "researchedAt": "2026-12-05",
+    "manualEdits": true
   }
 }

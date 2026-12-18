@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_cb1_senate_banking_report",
+  "title": "Senate Banking Committee report finds the evidence overwhelmingly supports Park Police suicide conclusion",
+  "summary": "The Senate Committee on Banking, Housing, and Urban Affairs concluded its inquiry into the Park Police investigation with a report stating that the evidence 'overwhelmingly supports the conclusion of the Park Police' that Foster died in Fort Marcy Park from a self-inflicted gunshot wound. Additional views by Senators D'Amato, Faircloth, Bond, Hatch, Shelby, Mack and Domenici agreed that Foster took his own life.",
+  "field": "politics",
+  "date": {
+    "earliest": 1995.005479,
+    "latest": 1995.008219,
+    "best": 1995.006849,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_cb1_wapo_starr_ii"
+    ]
+  },
+  "topicIds": [],
+  "place": "Washington, D.C.",
+  "dateNote": "Date and quotations as given in the Starr OIC report, Part II.C (Washington Post reprint). The report itself was not opened.",
+  "tags": [
+    "foster",
+    "congress",
+    "senate-banking"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-10",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "cbc_congress_foster_panels",
+      "type": "part_of",
+      "note": "One of the two congressional reviews recorded together in the Starr OIC report, Part II.C.",
+      "sources": [
+        "src_cbc_cb1_wapo_starr_ii"
+      ]
+    }
+  ]
+}

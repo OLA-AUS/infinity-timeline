@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "gj_gj1_ev_cpj_review_done",
+  "title": "CPJ completes review of Israel-Gaza journalist deaths",
+  "summary": "CPJ published the results of its review of deaths from October 2023 to August 2026. It removed 20 people found to have engaged in combat, removed three found not to be journalists or media workers (one person was in both groups), reinstated six, and reclassified others between journalist and media worker. An external auditor found no evidence that CPJ breached its stated criteria and recommended clearer rules on combat determinations.",
+  "field": "culture",
+  "date": {
+    "earliest": 2026.728767,
+    "latest": 2026.731507,
+    "best": 2026.730137,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_gj_gj1_jpost_cpj"
+    ]
+  },
+  "topicIds": [],
+  "place": "New York",
+  "dateNote": "JPost dated 24 Sep 2026, says CPJ announced 'on Thursday'.",
+  "tags": [
+    "CPJ",
+    "review",
+    "count revision"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "gaza-journalists-killed",
+    "researchedAt": "2026-12-10"
+  }
+}

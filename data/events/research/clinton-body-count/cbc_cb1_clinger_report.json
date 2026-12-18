@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schema/event.schema.json",
+  "id": "cbc_cb1_clinger_report",
+  "title": "Rep. William Clinger's report concludes Foster took his own life",
+  "summary": "Rep. William F. Clinger Jr., ranking Republican on the House Committee on Government Operations, issued a report concluding that 'all available facts lead to the undeniable conclusion that Vincent W. Foster, Jr. took his own life in Fort Marcy Park, Virginia on July 20, 1993.' His staff had interviewed rescue personnel and law enforcement and reviewed Park Police reports and scene and autopsy photographs, according to the Starr OIC report.",
+  "field": "politics",
+  "date": {
+    "earliest": 1994.610959,
+    "latest": 1994.613699,
+    "best": 1994.612329,
+    "precision": "day",
+    "method": "documented",
+    "sources": [
+      "src_cbc_cb1_wapo_starr_ii"
+    ]
+  },
+  "topicIds": [],
+  "place": "Washington, D.C.",
+  "dateNote": "Date and quotation as given in the Starr OIC report, Part II.C (Washington Post reprint). The report itself was not opened. The brief's 'Aug 1995?' is incorrect.",
+  "tags": [
+    "foster",
+    "congress",
+    "clinger"
+  ],
+  "provenance": {
+    "importedFrom": "research",
+    "bundle": "clinton-body-count",
+    "researchedAt": "2026-12-10",
+    "manualEdits": true
+  },
+  "links": [
+    {
+      "to": "cbc_congress_foster_panels",
+      "type": "part_of",
+      "note": "One of the two congressional reviews recorded together in the Starr OIC report, Part II.C.",
+      "sources": [
+        "src_cbc_cb1_wapo_starr_ii"
+      ]
+    }
+  ]
+}
