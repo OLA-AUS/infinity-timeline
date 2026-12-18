@@ -339,6 +339,16 @@ export function differencesOf(i: PersonalPerson, e: PersonalPerson): JoinDiffere
 
 // ---- Applying -------------------------------------------------------------------------------
 
+/** The lines of `text` that `have` doesn't already contain (joined back up), or '' if none. */
+function newLinesOf(text: string | undefined, have: string): string {
+  if (!text?.trim()) return '';
+  const known = norm(have);
+  return text
+    .split('\n')
+    .filter((l) => l.trim() && !known.includes(norm(l)))
+    .join('\n');
+}
+
 export interface JoinResult {
   /** The tree with the joined people updated (their new facts, relatives and proposals). */
   space: PersonalSpace;
@@ -374,12 +384,42 @@ export function joinItems(space: PersonalSpace, items: StagedItems, pairs: Map<s
   for (const e of live) byKey.set(sameKey(e), [...(byKey.get(sameKey(e)) ?? []), e]);
   const eventMap = new Map<string, string>(); // incoming event id → existing event id
   const events: PersonalEvent[] = [];
+  // Sources the tree already has (same title, and the same address when both give one) are reused,
+  // so joining an updated file doesn't add every source again.
+  const srcKey = (t: string) => norm(t);
+  const known = new Map(space.sources.filter((x) => !x.archived).map((x) => [srcKey(x.title), x]));
+  const srcMap = new Map<string, string>();
+  for (const src of items.sources) {
+    const here = known.get(srcKey(src.title));
+    if (here && (!here.url || !src.url || here.url === src.url)) srcMap.set(src.id, here.id);
+  }
+  const mapSrc = (ids: string[]) => [...new Set(ids.map((id) => srcMap.get(id) ?? id))];
   let next = space;
   let proposals = 0;
   let eventsMerged = 0;
   const vitalLater: { ev: PersonalEvent; personId: string; which: 'birth' | 'death' }[] = [];
+  // A more exact date for an event the tree has (1 Dec 1810 for "1810"): suggested beside it, not
+  // swapped in, so the person sees where it came from. Returns 1 if a proposal was added.
+  const proposeExact = (here: PersonalEvent, inc: PersonalEvent): number => {
+    const span = (d: FuzzyDate) => d.latest - d.earliest;
+    const inside = inc.date.earliest >= here.date.earliest && inc.date.latest <= here.date.latest;
+    if (!inside || span(inc.date) >= span(here.date) * 0.9) return 0;
+    if (next.proposals.some((p) => !p.archived && p.eventId === here.id && p.date.earliest === inc.date.earliest && p.date.latest === inc.date.latest)) return 0;
+    const proposal: DateProposal = {
+      id: newId('prop'),
+      eventId: here.id,
+      claimantId: '',
+      claimantName: label,
+      date: inc.date,
+      note: `A more exact date${[inc.place, inc.summary].filter(Boolean).length ? `: ${[inc.place, inc.summary].filter(Boolean).join(' · ')}` : ''}`,
+      evidence: [],
+      agree: { up: 0, down: 0 },
+    };
+    next = upsert(next, 'proposal', proposal, now, `${label} gives ${formatDate(inc.date)} for “${here.title}”`);
+    return 1;
+  };
   for (const e0 of items.events) {
-    const e = { ...e0, peopleIds: mapAll(e0.peopleIds)! };
+    const e = { ...e0, peopleIds: mapAll(e0.peopleIds)!, sourceIds: mapSrc(e0.sourceIds) };
     const touchesJoined = e0.peopleIds.some((id) => pairs.has(id));
     if (touchesJoined) {
       const same = (byKey.get(sameKey(e)) ?? []).find((x) => overlaps(x.date, e.date) && (x.kind !== 'other' && !!x.kind ? true : x.title === e.title));
@@ -388,6 +428,7 @@ export function joinItems(space: PersonalSpace, items: StagedItems, pairs: Map<s
         next = upsert(next, 'event', merged, now);
         eventMap.set(e0.id, same.id);
         eventsMerged++;
+        proposals += proposeExact(merged, e);
         continue;
       }
       const solo = e0.peopleIds.length === 1 && pairs.has(e0.peopleIds[0]) && (e.kind === 'birth' || e.kind === 'death');
@@ -404,7 +445,9 @@ export function joinItems(space: PersonalSpace, items: StagedItems, pairs: Map<s
     const inc = incomingById.get(iid);
     const ex = next.people.find((p) => p.id === eid);
     if (!inc || !ex) continue;
-    const noteFromFile = inc.note && inc.note !== ex.note ? `From ${label}:\n${inc.note}` : undefined;
+    // Only the note's lines the tree doesn't have yet (an updated file adds to its notes).
+    const newLines = newLinesOf(inc.note, ex.note ?? '');
+    const noteFromFile = newLines ? `From ${label}:\n${newLines}` : undefined;
     const otherName = norm(inc.name) !== norm(ex.name) && !namesOf(ex).includes(norm(inc.name)) ? `Also known as: ${inc.name}` : undefined;
     const updated: PersonalPerson = {
       ...ex,
@@ -443,7 +486,11 @@ export function joinItems(space: PersonalSpace, items: StagedItems, pairs: Map<s
     }
     const date = here?.date ?? current!;
     if (overlaps(date, ev.date)) {
-      if (here) next = upsert(next, 'event', { ...here, sourceIds: [...new Set([...here.sourceIds, ...ev.sourceIds])] }, now);
+      if (here) {
+        const merged = { ...here, sourceIds: [...new Set([...here.sourceIds, ...ev.sourceIds])] };
+        next = upsert(next, 'event', merged, now);
+        proposals += proposeExact(merged, ev);
+      }
       eventMap.set(ev.id, here?.id ?? ev.id);
       if (!here) events.push(ev);
       eventsMerged++;
@@ -474,13 +521,22 @@ export function joinItems(space: PersonalSpace, items: StagedItems, pairs: Map<s
     proposals++;
   }
 
-  const stories = items.stories.map((s) => ({ ...s, eventId: eventMap.get(s.eventId) ?? s.eventId }));
-  // Stories on an event that's already in the tree are added like any story; others go with their event.
+  // Stories: on an event already in the tree, only what that event's stories don't say yet.
+  const told = new Map<string, string>();
+  for (const st of next.stories) if (!st.archived) told.set(st.eventId, `${told.get(st.eventId) ?? ''}\n${st.text}`);
+  const stories = items.stories.flatMap((st) => {
+    const eventId = eventMap.get(st.eventId) ?? st.eventId;
+    const text = newLinesOf(st.text, told.get(eventId) ?? '');
+    if (!text) return [];
+    told.set(eventId, `${told.get(eventId) ?? ''}\n${text}`);
+    return [{ ...st, eventId, text }];
+  });
+  const sources = items.sources.filter((x) => !srcMap.has(x.id));
   const media = items.media.map((m) => ({ ...m, personIds: [...new Set(m.personIds.map(map))] }));
   const issues = items.issues.map((q) => ({ ...q, personIds: [...new Set(q.personIds.map(map))], ...(q.options ? { options: q.options.map((o) => (o.personIds ? { ...o, personIds: [...new Set(o.personIds.map(map))] } : o)) } : {}) }));
   return {
     space: next,
-    items: { ...items, people, events, stories, media, issues },
+    items: { ...items, people, events, stories, sources, media, issues },
     counts: { joined: pairs.size, added: people.length, proposals, eventsMerged },
   };
 }

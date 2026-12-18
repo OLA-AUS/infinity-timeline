@@ -227,3 +227,44 @@ describe('one name only, and brothers and sisters', () => {
     expect(plan.joined.find((j) => j.incomingId === 'n_b')!.reasons.join(' · ')).toMatch(/Same brother or sister \(Eliza Reed\)/);
   });
 });
+
+describe('joining an updated file', () => {
+  const tree = (): PersonalSpace => ({
+    ...createSpace('Family', 'family', NOW, [], 'space_upd'),
+    people: [{ id: 'g', name: 'Gus Hale', sex: 'M', born: fd(1771), note: 'A farmer.' }],
+    events: [{ id: 'e_addr', title: 'Civic: Gus Hale', date: fd(1810), summary: '', peopleIds: ['g'], sourceIds: ['s1'], kind: 'other' }],
+    sources: [{ id: 's1', title: 'Compiled tree', type: 'reference_work' }],
+    stories: [{ id: 'st1', eventId: 'e_addr', text: 'Signed the address.', toldBy: 'x', recordedAt: NOW }],
+  });
+  const updated = (): StagedItems => ({
+    people: [{ id: 'n_g', name: 'Gus Hale', sex: 'M', born: fd(1771), note: 'A farmer.\nSigned as "Gus Hayle".' }],
+    events: [{ id: 'n_e', title: 'Civic: Gus Hale', date: fd(1810.917, 1810.92, 'day'), summary: '', place: 'Windsor', peopleIds: ['n_g'], sourceIds: ['n_s1', 'n_s2'], kind: 'other' }],
+    sources: [{ id: 'n_s1', title: 'Compiled tree', type: 'reference_work' }, { id: 'n_s2', title: 'Gazette list', type: 'primary_document' }],
+    stories: [{ id: 'n_st', eventId: 'n_e', text: 'Signed the address.\nOne of 94 names.', toldBy: 'x', recordedAt: NOW }],
+    issues: [], skipped: [], families: 0, media: [],
+  });
+
+  it('adds only what is new: sources, note lines and story lines', () => {
+    const items = updated();
+    const r = joinItems(tree(), items, pairsOf(planJoin(tree().people, items.people)), 'v2.ged', NOW);
+    expect(r.items.sources.map((x) => x.title)).toEqual(['Gazette list']);
+    expect(r.space.events[0].sourceIds).toEqual(['s1', 'n_s2']);
+    expect(r.space.people[0].note).toBe('A farmer.\nFrom v2.ged:\nSigned as "Gus Hayle".');
+    expect(r.items.stories.map((x) => x.text)).toEqual(['One of 94 names.']);
+  });
+
+  it('suggests a more exact date beside the one here, once', () => {
+    const items = updated();
+    const r = joinItems(tree(), items, pairsOf(planJoin(tree().people, items.people)), 'v2.ged', NOW);
+    expect(r.space.events[0].date.best).toBe(fd(1810).best);
+    expect(r.space.proposals).toHaveLength(1);
+    expect(r.space.proposals[0].note).toMatch(/A more exact date: Windsor/);
+    // As the import would: the new sources and stories are staged into the tree.
+    const staged: PersonalSpace = { ...r.space, sources: [...r.space.sources, ...r.items.sources], stories: [...r.space.stories, ...r.items.stories] };
+    const again = joinItems(staged, updated(), pairsOf(planJoin(staged.people, updated().people)), 'v2.ged', NOW);
+    expect(again.items.sources).toEqual([]);
+    expect(again.space.proposals).toHaveLength(1);
+    expect(again.space.people[0].note).toBe(r.space.people[0].note);
+    expect(again.items.stories).toEqual([]);
+  });
+});
