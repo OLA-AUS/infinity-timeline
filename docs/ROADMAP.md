@@ -39,7 +39,7 @@ Status marks (updated 5 Dec 2026): ✅ implemented · 🟡 partly · ⬜ not yet
 - ✅ **Family records** (Dec 2026): each imported file is kept as a family record (stored copy in Photos & files, a "Family record" source every imported fact cites) and listed with research, stories, sources and files in 🗂 Family records and on each person's page
 - ⬜ **Sharing family records read-only with family members** (asked for 7 Dec 2026): needs accounts, end-to-end encrypted sync with Viewer/Contributor roles, "added by" on each record, a records-only share, encrypted file storage (paid: owner to decide), and a living-people check before the first share — full list in [PERSONAL_SPACES.md](PERSONAL_SPACES.md#sharing-family-records-read-only)
 - ⬜ Family tools that need the backend: AI research run from the site (not copy-paste), a migration map of journeys (needs place lookup), and privacy-safe cousin matching across trees (shared ancestors, both sides opt in)
-- ⬜ Next: end-to-end encrypted sync, invite links with viewer / contributor / editor roles, revocation, consent rules for publishing (living people hidden unless they approve; minors always private), paid encrypted media storage — see [PERSONAL_SPACES.md](PERSONAL_SPACES.md)
+- ⬜ Next: end-to-end encrypted sync, river chat and private messages ([spec](specs/river-chat.md)), invite links with viewer / contributor / editor roles, revocation, consent rules for publishing (living people hidden unless they approve; minors always private), paid encrypted media storage — see [PERSONAL_SPACES.md](PERSONAL_SPACES.md)
 
 ## Phase 2 — Community 🟡
 - ⬜ Open editing with versioning and "view as of date" — editing is by pull request (and "Suggest a world event" / "List your business", which open GitHub issues)
@@ -72,6 +72,7 @@ Status marks (updated 5 Dec 2026): ✅ implemented · 🟡 partly · ⬜ not yet
 ## Asked for by the owner (from the project notes), with status
 - ✅ The biggest historical events (e.g. WW2) visible on the river even before they're researched, even with only a Wikipedia link — the landmark list (`data/landmarks.json`, 38 events) and `data/events/landmarks/` (Dec 2026)
 - ⬜ Rename the site to "EverRiver: An Infinity Timeline" (header and tab still say "Infinity Timeline — prototype")
+- 🟡 **River chat and private messages** for shared rivers (asked for 18 Dec 2026): one chat per river, private one-to-one and group conversations within it, end-to-end encrypted, messages pinned to events and people, a guardian in any private chat with someone under 18 — model and encryption ✅ (`src/lib/chat.ts`), screens ⬜, relay, accounts and invites ⬜ (backend; hosting and push-notification keys are the owner's call) — [spec](specs/river-chat.md)
 - 🟡 A human discussion and event board that records everything, including controversial and suppressed topics — recording ✅ (researched bundles), discussion and comments ⬜ (needs the backend)
 - 🟡 Accounts; a never-deleted public river; private encrypted family/diary rivers shared by explicit permission with owner-set write access; family groups run by member moderators (2+ to approve invites, a majority for deletions) — never-delete ✅ (PRs + git history), private rivers ✅ on the device only, accounts/encryption/sharing/moderators ⬜
 - ⬜ Accounts with no personal information but real-person (anti-bot) checks

@@ -221,6 +221,15 @@ Version 1 never leaves the device. The next phase adds sharing between family me
 - **Leaving and removal:** the key rotation in Revocation below. A removed member keeps what they already downloaded; the UI says so.
 - **Until then:** **Back up** makes one .zip with every record and file, which a relative can open on their own device (restored as their own copy, not a live share).
 
+### River chat and private messages
+
+**Asked for by the owner (18 Dec 2026):** every shared river gets a **river chat** with all its members, and members can talk **privately** with one or more others in the same river, all end-to-end encrypted. Spec: [specs/river-chat.md](specs/river-chat.md).
+
+- Each conversation has its own key, encrypted to the devices of the people in it, so others in the river can't read a private conversation, and neither can the server. It uses the same device keys as the sync above.
+- You can only message people you share a river with. A private conversation with someone under 18 must include one of their parents or guardians.
+- Messages can be about an event or a person, and show as 💬 on the river.
+- Built: the model and the encryption (`src/lib/chat.ts`). The screens and the relay wait for the backend.
+
 ### Invite links and roles
 
 **Invites:** an invite is a link that carries a one-time secret in the URL **fragment** (`#…`). Browsers never send the fragment to the server.
